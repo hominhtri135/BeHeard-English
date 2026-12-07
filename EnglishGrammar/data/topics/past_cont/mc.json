@@ -1952,6 +1952,981 @@
       "a": "C",
       "exp": "Bẫy động từ trạng thái! 'contain' (chứa đựng, có thành phần) chỉ tính chất/thành phần bên trong nên KHÔNG chia thì tiếp diễn ('was/were containing' sai). Dù đầu câu dùng 'was unpacking', vế sau vẫn chia quá khứ đơn 'contained'.",
       "trans": "Khi cô Ngọc đang mở hộp thiếc bánh trung thu tự làm, mọi người nhanh chóng nhận ra bên trong có nhân trứng muối."
+    },
+    {
+      "id": "pac_mc_0101",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "specific_past_time",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "At 10:15 yesterday morning, I ____ two paper checks at the credit union teller window.",
+      "opts": [
+        "was depositing",
+        "were depositing",
+        "am depositing",
+        "deposit"
+      ],
+      "a": "A",
+      "exp": "Cụm thời gian cụ thể trong quá khứ 'At 10:15 yesterday morning' diễn tả hành động đang diễn ra đúng lúc đó, nên dùng quá khứ tiếp diễn. Chủ ngữ 'I' đi với 'was + V-ing' → 'was depositing'. Loại 'were depositing' (sai ngôi) và 'am depositing'/'deposit' (hiện tại).",
+      "trans": "Vào lúc 10 giờ 15 sáng hôm qua, mình đang nộp hai tờ séc giấy ở quầy giao dịch hợp tác xã tín dụng.",
+      "tip": "Từ 'deposit' (nộp tiền/séc) nhấn âm hai /dɪˈpɑːzɪt/, không nhấn âm đầu; còn 'credit union' dùng rất phổ biến ở Mỹ."
+    },
+    {
+      "id": "pac_mc_0102",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "yn_question",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: ____ your cousins wrapping banh chung on the bamboo mat when you stopped by for Tet prep?\nB: Yeah, they had already tied six square cakes.",
+      "opts": [
+        "Was",
+        "Were",
+        "Did",
+        "Are"
+      ],
+      "a": "B",
+      "exp": "Câu hỏi Yes/No thì quá khứ tiếp diễn dùng 'Was/Were + S + V-ing?'. Chủ ngữ 'your cousins' là số nhiều nên phải chọn 'Were' (loại 'Was' cho số ít, 'Did' không đi với 'wrapping', và 'Are' là hiện tại).",
+      "trans": "A: Lúc bạn ghé qua chuẩn bị Tết thì mấy anh chị em họ có đang gói bánh chưng trên chiếu tre không?\nB: Có chứ, mọi người buộc xong sáu cái bánh vuông rồi."
+    },
+    {
+      "id": "pac_mc_0103",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "interrupted_when",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Brenda ____ gravy into a ceramic boat for Thanksgiving dinner when the doorbell chimed.",
+      "opts": [
+        "were pouring",
+        "pours",
+        "was pouring",
+        "is pouring"
+      ],
+      "a": "C",
+      "exp": "Hành động đang diễn ra ('rót nước sốt') bị hành động ngắn ('chuông cửa reo — chimed') cắt ngang trong quá khứ nên dùng quá khứ tiếp diễn. Chủ ngữ số ít 'Brenda' đi với 'was pouring'.",
+      "trans": "Brenda đang rót nước sốt vào bát gốm cho bữa tối Lễ Tạ ơn thì chuông cửa reo.",
+      "tip": "Động từ 'pour' (rót) trong tiếng Anh Mỹ đọc /pɔːr/ với âm /r/ cong lưỡi cuối, vần giống 'more' /mɔːr/."
+    },
+    {
+      "id": "pac_mc_0104",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "interrupted_while",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A buyer sent three rush orders while Garrett ____ shipping labels for his weekend candle side hustle.",
+      "opts": [
+        "prints",
+        "were printing",
+        "is printing",
+        "was printing"
+      ],
+      "a": "D",
+      "exp": "Sau 'while' trong câu kể quá khứ ('sent'), hành động nền đang diễn ra liên tục ('in nhãn giao hàng') chia quá khứ tiếp diễn. 'Garrett' là chủ ngữ số ít → 'was printing'.",
+      "trans": "Một khách hàng gửi liền ba đơn gấp trong lúc Garrett đang in nhãn giao hàng cho tiệm nến làm thêm cuối tuần của anh ấy."
+    },
+    {
+      "id": "pac_mc_0105",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "wh_question",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: What ____ you printing at the library kiosk at 8:30 AM yesterday?\nB: Two copies of my resume for the campus career workshop.",
+      "opts": [
+        "was",
+        "were",
+        "did",
+        "are"
+      ],
+      "a": "B",
+      "exp": "Mốc 'at 8:30 AM yesterday' xác định quá khứ nên loại 'are' (hiện tại). Câu hỏi Wh- ở thì quá khứ tiếp diễn có công thức 'Wh- + was/were + S + V-ing?'; chủ ngữ 'you' luôn đi với 'were' (loại 'was' sai ngôi và 'did' không đi kèm V-ing 'printing').",
+      "trans": "A: Lúc 8 giờ 30 sáng hôm qua bạn đang in gì ở máy in thư viện vậy?\nB: Hai bản sơ yếu lý lịch cho buổi hội thảo nghề nghiệp ở trường.",
+      "tip": "Từ 'resume' (CV/sơ yếu lý lịch) trong tiếng Anh Mỹ có 3 âm tiết, nhấn âm đầu: /ˈrezəmeɪ/."
+    },
+    {
+      "id": "pac_mc_0106",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "specific_past_time",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "At 6:40 yesterday evening, our Amtrak train ____ smoothly along the Hudson River.",
+      "opts": [
+        "was gliding",
+        "were gliding",
+        "glides",
+        "is gliding"
+      ],
+      "a": "A",
+      "exp": "Mốc giờ cụ thể trong quá khứ 'At 6:40 yesterday evening' yêu cầu thì quá khứ tiếp diễn. 'our Amtrak train' là danh từ số ít nên chọn 'was gliding'.",
+      "trans": "Vào 6 giờ 40 tối hôm qua, chuyến tàu Amtrak của tụi mình đang lướt êm dọc theo sông Hudson."
+    },
+    {
+      "id": "pac_mc_0107",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "negative_form",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Around 2 PM, I ____ for expensive coats — I was just grabbing cedar hangers for the closet.",
+      "opts": [
+        "weren't looking",
+        "didn't looking",
+        "am not looking",
+        "wasn't looking"
+      ],
+      "a": "D",
+      "exp": "Vế sau có 'was just grabbing' và mốc 'Around 2 PM' cho thấy ngữ cảnh phủ định quá khứ tiếp diễn. Chủ ngữ 'I' dùng 'wasn't + V-ing' → 'wasn't looking' (cấm dùng 'didn't + V-ing').",
+      "trans": "Khoảng 2 giờ chiều mình không có đi tìm áo khoác đắt tiền đâu — mình chỉ ghé mua móc gỗ tuyết tùng cho tủ đồ thôi.",
+      "tip": "Từ 'cedar' (gỗ tuyết tùng) gồm 2 âm tiết, đọc /ˈsiːdər/ với âm cuối /ər/ cong lưỡi."
+    },
+    {
+      "id": "pac_mc_0108",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "specific_past_time",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Did you catch the vet clinic receptionist at noon?\nB: Not right away — she ____ a goldendoodle puppy on the digital scale.",
+      "opts": [
+        "were weighing",
+        "weighs",
+        "was weighing",
+        "is weighing"
+      ],
+      "a": "C",
+      "exp": "Đáp lời câu hỏi quá khứ tại mốc 'at noon', hành động đang diễn ra lúc đó chia quá khứ tiếp diễn. Chủ ngữ 'she' số ít đi với 'was weighing'.",
+      "trans": "A: Trưa nay bạn có gặp được cô lễ tân phòng khám thú y không?\nB: Không gặp liền — lúc đó cô ấy đang cân một bé cún golden doodle trên cân điện tử."
+    },
+    {
+      "id": "pac_mc_0109",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "interrupted_when",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Bright ocean waves ____ below the wooden boardwalk when we unlocked our rental bikes.",
+      "opts": [
+        "were crashing",
+        "was crashing",
+        "are crashing",
+        "crash"
+      ],
+      "a": "A",
+      "exp": "Khung cảnh đang diễn ra lúc 'we unlocked' (quá khứ đơn) chia quá khứ tiếp diễn. Chủ ngữ số nhiều 'Bright ocean waves' đi với 'were crashing'.",
+      "trans": "Những con sóng biển rực nắng đang vỗ bên dưới lối đi lát gỗ khi tụi mình mở khóa xe đạp thuê.",
+      "tip": "Từ 'boardwalk' (lối đi lát gỗ ven biển) ở Mỹ nhấn âm đầu /ˈbɔːrdwɔːk/ (2 âm tiết, nhớ cong lưỡi âm /r/ ở 'board')."
+    },
+    {
+      "id": "pac_mc_0110",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "parallel_actions",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "While Curtis was testing his gaming headset, his teammate ____ the co-op map in the game.",
+      "opts": [
+        "loads",
+        "was loading",
+        "were loading",
+        "is loading"
+      ],
+      "a": "B",
+      "exp": "Hai hành động song song cùng đang diễn ra trong quá khứ nối bằng 'While' đều chia quá khứ tiếp diễn. Chủ ngữ số ít 'his teammate' đi với 'was loading'.",
+      "trans": "Trong lúc Curtis đang thử tai nghe chơi game thì đồng đội của cậu ấy đang tải bản đồ chơi chung trong game."
+    },
+    {
+      "id": "pac_mc_0111",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "yn_question",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: ____ your tabby cat hiding inside the carrier when the vet stepped into the room?\nB: Yes, she refused to budge until we offered tuna treats.",
+      "opts": [
+        "Were",
+        "Did",
+        "Was",
+        "Is"
+      ],
+      "a": "C",
+      "exp": "Câu hỏi Yes/No quá khứ tiếp diễn với chủ ngữ số ít 'your tabby cat' dùng 'Was' đứng đầu câu ('Was your tabby cat hiding...?'). 'Did' không đi với V-ing và 'Is' sai thì quá khứ ('stepped').",
+      "trans": "A: Lúc bác sĩ thú y bước vào phòng thì bé mèo mướp nhà bạn có đang trốn trong lồng vận chuyển không?\nB: Có, nó nhất quyết không chịu ra cho đến khi tụi mình đưa bánh thưởng vị cá ngừ.",
+      "tip": "Từ 'carrier' (lồng vận chuyển thú cưng) đọc 3 âm tiết /ˈkæriər/, nhấn mạnh âm đầu 'ca-'."
+    },
+    {
+      "id": "pac_mc_0112",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "interrupted_while",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Everyone cheered on the balcony while red sparklers ____ brightly at the New Year countdown.",
+      "opts": [
+        "was glowing",
+        "glow",
+        "are glowing",
+        "were glowing"
+      ],
+      "a": "D",
+      "exp": "Sau 'while' trong câu kể quá khứ ('cheered'), hành động đang diễn ra dùng quá khứ tiếp diễn. 'red sparklers' là danh từ số nhiều → 'were glowing'.",
+      "trans": "Mọi người reo hò ngoài ban công trong lúc những que pháo bông đỏ đang tỏa sáng rực rỡ vào thời khắc đếm ngược năm mới."
+    },
+    {
+      "id": "pac_mc_0113",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "interrupted_when",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "The hotel attendant ____ fresh waffles onto the breakfast buffet tray when the elevator opened.",
+      "opts": [
+        "was placing",
+        "were placing",
+        "places",
+        "is placing"
+      ],
+      "a": "A",
+      "exp": "Hành động đang diễn ra lúc thang máy mở ra ('opened' — quá khứ đơn) chia quá khứ tiếp diễn. Chủ ngữ số ít 'The hotel attendant' đi với 'was placing'.",
+      "trans": "Nhân viên khách sạn đang xếp bánh quế mới nướng lên khay buffet sáng thì thang máy mở ra.",
+      "tip": "Từ 'buffet' (tiệc tự chọn) trong tiếng Anh Mỹ nhấn âm hai, chữ 't' câm: /bəˈfeɪ/."
+    },
+    {
+      "id": "pac_mc_0114",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "negative_form",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Were you and Huong pitching investors at 4 PM yesterday?\nB: No, we ____ yet — we were still double-checking our bank statements.",
+      "opts": [
+        "wasn't pitching",
+        "didn't pitching",
+        "weren't pitching",
+        "aren't pitching"
+      ],
+      "a": "C",
+      "exp": "Phủ định thì quá khứ tiếp diễn với chủ ngữ 'we' là 'weren't + V-ing' → 'weren't pitching'. Loại 'wasn't pitching' (sai ngôi) và 'didn't pitching' (sai cấu trúc).",
+      "trans": "A: Lúc 4 giờ chiều hôm qua bạn và Hương có đang gọi vốn với nhà đầu tư không?\nB: Chưa đâu, tụi mình chưa thuyết trình — lúc đó vẫn đang kiểm tra lại sao kê ngân hàng."
+    },
+    {
+      "id": "pac_mc_0115",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "parallel_actions",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "At the Saturday pottery workshop, students were shaping clay bowls while the instructor ____ helpful tips.",
+      "opts": [
+        "were sharing",
+        "was sharing",
+        "shares",
+        "is sharing"
+      ],
+      "a": "B",
+      "exp": "Hai hoạt động diễn ra đồng thời trong quá khứ ('were shaping ... while ...') cùng chia quá khứ tiếp diễn. Chủ ngữ số ít 'the instructor' đi với 'was sharing'.",
+      "trans": "Ở buổi thực hành làm gốm thứ Bảy, học viên đang nặn bát đất sét trong lúc giảng viên chia sẻ những mẹo hữu ích.",
+      "tip": "Từ 'pottery' (đồ gốm) trong tiếng Anh Mỹ bật flap-T nhẹ /ɾ/: /ˈpɑːɾəri/ (3 âm tiết, nhấn âm đầu)."
+    },
+    {
+      "id": "pac_mc_0116",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "interrupted_while",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "My commuter train ticket slipped out of my pocket while I ____ my backpack onto the overhead rack.",
+      "opts": [
+        "lift",
+        "were lifting",
+        "am lifting",
+        "was lifting"
+      ],
+      "a": "D",
+      "exp": "Hành động nền sau 'while' trong câu kể quá khứ ('slipped') chia quá khứ tiếp diễn. Chủ ngữ 'I' đi với 'was lifting'.",
+      "trans": "Vé tàu ngoại ô trượt khỏi túi quần mình trong lúc mình đang nhấc ba lô lên giá hành lý phía trên."
+    },
+    {
+      "id": "pac_mc_0117",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "wh_question",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Where ____ Thuy picking up miniature kumquat trees before Tet last year?\nB: At the outdoor plant nursery near the highway.",
+      "opts": [
+        "was",
+        "were",
+        "did",
+        "is"
+      ],
+      "a": "A",
+      "exp": "Mốc quá khứ 'before Tet last year' loại 'is' (hiện tại/kế hoạch tương lai). Câu hỏi Wh- thì quá khứ tiếp diễn với chủ ngữ số ít 'Thuy' dùng 'was' (loại 'were' cho số nhiều và 'did' không đi với V-ing).",
+      "trans": "A: Trước Tết năm ngoái Thúy đang đi mua cây quất mini ở đâu thế?\nB: Ở vườn ươm cây ngoài trời gần đường cao tốc ấy.",
+      "tip": "Từ 'nursery' (vườn ươm cây) đọc 3 âm tiết /ˈnɜːrsəri/, nhớ cong lưỡi cả hai âm /r/."
+    },
+    {
+      "id": "pac_mc_0118",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "specific_past_time",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "This time yesterday, two dog walkers ____ six energetic beagles across the fenced park lawn.",
+      "opts": [
+        "was leading",
+        "were leading",
+        "are leading",
+        "lead"
+      ],
+      "a": "B",
+      "exp": "Cụm 'This time yesterday' báo hiệu hành động đang diễn ra đúng giờ này hôm qua → quá khứ tiếp diễn. Chủ ngữ số nhiều 'two dog walkers' đi với 'were leading'.",
+      "trans": "Giờ này hôm qua, hai người dắt chó thuê đang dẫn sáu chú chó beagle hiếu động băng qua bãi cỏ có rào trong công viên."
+    },
+    {
+      "id": "pac_mc_0119",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "specific_past_time",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Right around 5 PM last Sunday, families ____ sea stars inside the shallow tide pools at Laguna Beach.",
+      "opts": [
+        "was watching",
+        "watch",
+        "are watching",
+        "were watching"
+      ],
+      "a": "D",
+      "exp": "Mốc thời gian cụ thể 'Right around 5 PM last Sunday' đi với thì quá khứ tiếp diễn. Chủ ngữ số nhiều 'families' chọn 'were watching'.",
+      "trans": "Đúng khoảng 5 giờ chiều Chủ nhật tuần trước, các gia đình đang ngắm sao biển trong những vũng thủy triều cạn ở bãi biển Laguna.",
+      "tip": "Từ 'shallow' (cạn/nông) có 2 âm tiết /ˈʃæloʊ/, âm đầu 'sh' chu môi /ʃ/ khác hẳn 's' nhẹ."
+    },
+    {
+      "id": "pac_mc_0120",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "specific_past_time",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Why did you miss the comedy club host's opening line at 8 PM?\nB: Because my brother and I ____ our coats at the front counter right then.",
+      "opts": [
+        "was checking",
+        "check",
+        "were checking",
+        "are checking"
+      ],
+      "a": "C",
+      "exp": "Cụm 'right then' gắn với mốc 'at 8 PM' trong quá khứ diễn tả việc đang làm đúng khoảnh khắc đó. Chủ ngữ ghép 'my brother and I' là số nhiều → 'were checking'.",
+      "trans": "A: Sao lúc 8 giờ bạn lại lỡ câu mở màn của MC câu lạc bộ hài thế?\nB: Tại đúng lúc đó anh mình và mình đang gửi áo khoác ở quầy trước."
+    },
+    {
+      "id": "pac_mc_0121",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "interrupted_while",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "The bank notary stamped my lease renewal while I ____ a fresh black pen from my tote bag.",
+      "opts": [
+        "grab",
+        "was grabbing",
+        "were grabbing",
+        "am grabbing"
+      ],
+      "a": "B",
+      "exp": "Sau 'while' trong câu kể quá khứ ('stamped'), hành động đang thực hiện dở ('lấy cây bút') chia quá khứ tiếp diễn. Chủ ngữ 'I' đi với 'was grabbing'.",
+      "trans": "Công chứng viên ngân hàng đã đóng dấu gia hạn hợp đồng thuê nhà trong lúc mình đang lấy cây bút đen mới từ túi vải.",
+      "tip": "Từ 'notary' (công chứng viên) có 3 âm tiết, tiếng Anh Mỹ dùng flap-T /ɾ/: /ˈnoʊɾəri/."
+    },
+    {
+      "id": "pac_mc_0122",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "negative_form",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "At 11:45 PM on New Year's Eve, Grandpa ____ — he stayed wide awake waiting for the fireworks.",
+      "opts": [
+        "wasn't sleeping",
+        "weren't sleeping",
+        "didn't sleeping",
+        "isn't sleeping"
+      ],
+      "a": "A",
+      "exp": "Vế sau ('stayed wide awake') và mốc giờ 'At 11:45 PM on New Year's Eve' xác nhận ngữ cảnh quá khứ tiếp diễn phủ định. Chủ ngữ số ít 'Grandpa' đi với 'wasn't sleeping'.",
+      "trans": "Lúc 11 giờ 45 đêm Giao thừa, ông nội không ngủ đâu — ông thức tỉnh táo chờ xem pháo hoa."
+    },
+    {
+      "id": "pac_mc_0123",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "interrupted_when",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Naomi ____ spiced cranberry sauce on the back burner when her baking timer buzzed for the pumpkin pie.",
+      "opts": [
+        "were stirring",
+        "stirs",
+        "has stirred",
+        "was stirring"
+      ],
+      "a": "D",
+      "exp": "Hành động đang làm dở ('khuấy sốt nam việt quất') bị tiếng hẹn giờ ('buzzed' — quá khứ đơn) cắt ngang → quá khứ tiếp diễn. 'Naomi' là chủ ngữ số ít → 'was stirring'.",
+      "trans": "Naomi đang khuấy sốt nam việt quất có gia vị ở bếp sau thì đồng hồ hẹn giờ bánh bí đỏ reo.",
+      "tip": "Động từ 'stirring' đọc /ˈstɜːrɪŋ/ (2 âm tiết); nhớ gấp đôi chữ 'r' khi thêm '-ing' vì 'stir' là CVC 1 âm tiết."
+    },
+    {
+      "id": "pac_mc_0124",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "negative_form",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Did the neighborhood ATM dispense twenty-dollar bills around lunchtime?\nB: No, it ____ cash at all — a tiny screen message said 'Deposits only.'",
+      "opts": [
+        "weren't giving",
+        "wasn't giving",
+        "didn't giving",
+        "isn't giving"
+      ],
+      "a": "B",
+      "exp": "Mốc quá khứ 'around lunchtime' và vế sau 'said' cho thấy cần phủ định quá khứ tiếp diễn với chủ ngữ số ít 'it' → 'wasn't giving'. Không bao giờ dùng 'didn't + V-ing'.",
+      "trans": "A: Khoảng giờ trưa cây ATM gần khu mình có nhả tờ 20 đô không?\nB: Không, lúc đó nó chẳng nhả tiền mặt gì cả — màn hình hiện dòng nhỏ 'Chỉ nhận nộp tiền'."
+    },
+    {
+      "id": "pac_mc_0125",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "subject_verb_agreement",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "At 11 AM yesterday, every single librarian on the second floor ____ carts of returned midterm reserves.",
+      "opts": [
+        "were sorting",
+        "are sorting",
+        "was sorting",
+        "sort"
+      ],
+      "a": "C",
+      "exp": "Cụm 'every single + danh từ số ít' ('every single librarian') LUÔN chia động từ SỐ ÍT! Cùng mốc quá khứ 'At 11 AM yesterday', chọn 'was sorting' (tránh bẫy 'were sorting').",
+      "trans": "Lúc 11 giờ sáng hôm qua, từng thủ thư ở tầng hai đều đang phân loại các xe sách ôn thi giữa kỳ vừa được trả.",
+      "tip": "Từ 'librarian' (thủ thư) đọc 4 âm tiết, nhấn âm hai: /laɪˈbreriən/, đừng bỏ sót âm /r/ đầu tiên."
+    },
+    {
+      "id": "pac_mc_0126",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "parallel_actions",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "While the hotel concierge was printing our museum vouchers, Malcolm ____ our digital room key.",
+      "opts": [
+        "was activating",
+        "were activating",
+        "activates",
+        "is activating"
+      ],
+      "a": "A",
+      "exp": "Hai hành động cùng đang diễn ra song song trong quá khứ nối bằng 'While' đều chia quá khứ tiếp diễn. 'Malcolm' là chủ ngữ số ít → 'was activating'.",
+      "trans": "Trong lúc nhân viên hỗ trợ khách sạn đang in phiếu vào bảo tàng cho tụi mình thì Malcolm đang kích hoạt chìa khóa phòng điện tử."
+    },
+    {
+      "id": "pac_mc_0127",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "yn_question",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: ____ the pop-up jewelry booth still taking Venmo when the street fair wrapped up?\nB: Yeah, their card reader ran out of battery, so Venmo saved the day!",
+      "opts": [
+        "Were",
+        "Did",
+        "Was",
+        "Has"
+      ],
+      "a": "C",
+      "exp": "Chủ ngữ 'the pop-up jewelry booth' là danh từ số ít ('gian hàng trang sức tạm thời'), kết hợp với 'taking' và vế quá khứ 'wrapped up' nên chọn 'Was'.",
+      "trans": "A: Lúc hội chợ đường phố sắp tan thì gian hàng trang sức pop-up có còn nhận thanh toán Venmo không?\nB: Có chứ, máy quẹt thẻ của họ hết pin nên Venmo cứu nguyên bàn thua luôn!",
+      "tip": "Từ 'jewelry' (trang sức) trong tiếng Anh Mỹ đọc 3 âm tiết /ˈdʒuːəlri/ (hoặc gọn 2 âm tiết /ˈdʒuːlri/)."
+    },
+    {
+      "id": "pac_mc_0128",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "interrupted_when",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A rescue bunny ____ fresh timothy hay inside its travel pen right when the vet tech called our number.",
+      "opts": [
+        "nibbles",
+        "were nibbling",
+        "is nibbling",
+        "was nibbling"
+      ],
+      "a": "D",
+      "exp": "Cụm 'right when the vet tech called' (quá khứ đơn) cắt ngang hành động đang diễn ra → quá khứ tiếp diễn. Chủ ngữ số ít 'A rescue bunny' đi với 'was nibbling'.",
+      "trans": "Một chú thỏ cứu hộ đang gặm cỏ khô timothy tươi trong chuồng mang đi đúng lúc kỹ thuật viên thú y gọi số của tụi mình."
+    },
+    {
+      "id": "pac_mc_0129",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "parallel_actions",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "As afternoon fog ____ across the cypress trailhead, weekend hikers were zipping up their windbreakers.",
+      "opts": [
+        "were drifting",
+        "was drifting",
+        "is drifting",
+        "drifts"
+      ],
+      "a": "B",
+      "exp": "'As + quá khứ tiếp diễn, quá khứ tiếp diễn' diễn tả hai diễn biến song song tạo bối cảnh ('were zipping up'). 'afternoon fog' là danh từ không đếm được (số ít) → 'was drifting'.",
+      "trans": "Khi sương mù buổi chiều đang trôi qua đầu đường mòn cây bách, những người đi bộ đường dài cuối tuần đang kéo khóa áo khoác gió.",
+      "tip": "Từ 'cypress' (cây bách) nhấn âm đầu /ˈsaɪprəs/ (2 âm tiết), chữ 'c' trước 'y' đọc /s/."
+    },
+    {
+      "id": "pac_mc_0130",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "wh_question",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Which true-crime podcast ____ you and Denise listening to during the drive back from San Diego?\nB: That six-part series about the museum heist — we couldn't stop!",
+      "opts": [
+        "were",
+        "was",
+        "did",
+        "are"
+      ],
+      "a": "A",
+      "exp": "Chủ ngữ ghép 'you and Denise' là số nhiều, câu hỏi có mốc quá khứ ('couldn't stop') và V-ing 'listening' → dùng 'were'.",
+      "trans": "A: Trên đường lái xe từ San Diego về, bạn và Denise đang nghe podcast phá án có thật nào vậy?\nB: Loạt sáu tập về vụ trộm bảo tàng ấy — tụi mình nghe không dứt ra được!"
+    },
+    {
+      "id": "pac_mc_0131",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "subject_verb_agreement",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Yesterday afternoon, neither the dog groomer nor her two assistants ____ the front phone while they were bathing three muddy huskies.",
+      "opts": [
+        "was answering",
+        "is answering",
+        "answer",
+        "were answering"
+      ],
+      "a": "D",
+      "exp": "Mốc 'Yesterday afternoon' và vế 'while they were bathing' khóa ngữ cảnh quá khứ tiếp diễn (loại 'answer', 'is answering'). Quy tắc 'Neither A nor B': động từ chia theo chủ ngữ gần nó nhất (B = 'her two assistants' — số nhiều) → chọn 'were answering'.",
+      "trans": "Chiều hôm qua, cả người tỉa lông chó lẫn hai trợ lý đều không nghe điện thoại quầy trước trong lúc đang tắm cho ba bé husky lấm bùn.",
+      "tip": "Từ 'huskies' (số nhiều của chó husky) đọc 2 âm tiết /ˈhʌskiz/, âm /ʌ/ mở miệng ngắn gọn."
+    },
+    {
+      "id": "pac_mc_0132",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "interrupted_while",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Uncle Tung laughed out loud while the younger kids ____ red lucky-money envelopes under the couch cushions.",
+      "opts": [
+        "hunt for",
+        "was hunting for",
+        "were hunting for",
+        "are hunting for"
+      ],
+      "a": "C",
+      "exp": "Sau 'while' trong câu kể quá khứ ('laughed'), hành động đang diễn ra dùng quá khứ tiếp diễn. Chủ ngữ số nhiều 'the younger kids' đi với 'were hunting for'.",
+      "trans": "Chú Tùng cười phá lên trong lúc mấy đứa nhỏ đang lục tìm bao lì xì đỏ dưới đệm ghế sofa."
+    },
+    {
+      "id": "pac_mc_0133",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "polite_soft_request",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Hi there! Welcome to Cedar Roasters. What can I get started for you?\nB: Hey, I ____ if you still had any warm pecan pie slices from this morning.",
+      "opts": [
+        "were wondering",
+        "was wondering",
+        "was wondered",
+        "am wonder"
+      ],
+      "a": "B",
+      "exp": "'I was wondering if...' là mẫu câu hỏi lịch sự, mềm mại cực kỳ phổ biến trong tiếng Anh Mỹ giao tiếp. Chủ ngữ 'I' đi với 'was wondering' (loại 'were wondering' sai ngôi, 'was wondered' sai bị động, 'am wonder' sai dạng).",
+      "trans": "A: Chào bạn! Chào mừng đến Cedar Roasters. Mình có thể pha gì cho bạn trước nào?\nB: Chào bạn, mình muốn hỏi nhẹ xem quán còn miếng bánh hồ đào ấm nào từ sáng nay không.",
+      "tip": "Ở Mỹ, từ 'pecan' (hạt hồ đào) rất hay đọc /pɪˈkɑːn/ (nhấn âm hai) hoặc /ˈpiːkæn/ (miền Bắc)."
+    },
+    {
+      "id": "pac_mc_0134",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "interrupted_when",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "My photography laptop ____ sixty graduation portraits to the client gallery when the cafe outlet tripped.",
+      "opts": [
+        "was exporting",
+        "were exporting",
+        "exports",
+        "is exporting"
+      ],
+      "a": "A",
+      "exp": "Hành động xuất ảnh đang chạy dở thì ổ điện quán cà phê bị ngắt ('tripped' — quá khứ đơn) → quá khứ tiếp diễn. Chủ ngữ số ít 'My photography laptop' đi với 'was exporting'.",
+      "trans": "Laptop chỉnh ảnh của mình đang xuất 60 tấm chân dung tốt nghiệp lên thư viện khách hàng thì ổ cắm ở quán cà phê nhảy cầu dao."
+    },
+    {
+      "id": "pac_mc_0135",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "subject_verb_agreement",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "During yesterday's woodworking workshop, about two-thirds of the participants ____ pine bookshelves by hand.",
+      "opts": [
+        "was sanding",
+        "sands",
+        "is sanding",
+        "were sanding"
+      ],
+      "a": "D",
+      "exp": "Với phân số 'two-thirds of + danh từ', động từ chia theo danh từ sau 'of'. Ở đây 'the participants' là số nhiều đếm được → 'were sanding'.",
+      "trans": "Trong buổi học mộc hôm qua, khoảng hai phần ba học viên đang chà nhám kệ sách gỗ thông bằng tay.",
+      "tip": "Từ 'participant' (người tham gia) đọc 4 âm tiết, nhấn âm hai: /pɑːrˈtɪsɪpənt/ (nhớ cong lưỡi âm /r/ ở 'par-')."
+    },
+    {
+      "id": "pac_mc_0136",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "interrupted_while",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: How did you end up sitting beside your old roommate on the Boston train?\nB: She tapped my shoulder while I ____ my boarding code on the Amtrak app!",
+      "opts": [
+        "pull up",
+        "were pulling up",
+        "was pulling up",
+        "am pulling up"
+      ],
+      "a": "C",
+      "exp": "Vế 'while I ____' diễn tả hành động đang kéo dài ('đang mở mã lên tàu') khi 'she tapped my shoulder' cắt ngang trong quá khứ → chọn quá khứ tiếp diễn 'was pulling up'. Loại 'pull up' và 'am pulling up' (hiện tại) cùng 'were pulling up' (sai ngôi).",
+      "trans": "A: Sao tự dưng bạn lại ngồi cạnh bạn cùng phòng cũ trên chuyến tàu đi Boston thế?\nB: Bạn ấy vỗ vai mình đúng lúc mình đang mở mã lên tàu trên ứng dụng Amtrak đó!"
+    },
+    {
+      "id": "pac_mc_0137",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "negative_form",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "During the Saturday bakery pop-up, the sisters ____ plain croissants after 10 AM because the batch had sold out.",
+      "opts": [
+        "wasn't selling",
+        "weren't selling",
+        "didn't selling",
+        "aren't selling"
+      ],
+      "a": "B",
+      "exp": "Ngữ cảnh quá khứ ('had sold out') diễn tả trạng thái không còn bán trong khoảng sau 10 giờ sáng hôm đó → phủ định quá khứ tiếp diễn. Chủ ngữ số nhiều 'the sisters' đi với 'weren't selling'.",
+      "trans": "Ở quầy bánh pop-up thứ Bảy, hai chị em không còn bán bánh sừng bò truyền thống sau 10 giờ sáng vì mẻ bánh đã bán hết sạch.",
+      "tip": "Từ 'croissant' trong tiếng Anh Mỹ thường đọc /krəˈsɑːnt/ (nhấn âm hai, âm cuối /nt/ nghe nhẹ)."
+    },
+    {
+      "id": "pac_mc_0138",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "yn_question",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "____ Dr. Ramirez still scanning microchips for the shelter pets when you arrived at 4:45?",
+      "opts": [
+        "Was",
+        "Were",
+        "Did",
+        "Is"
+      ],
+      "a": "A",
+      "exp": "Câu hỏi Yes/No quá khứ tiếp diễn với chủ ngữ số ít 'Dr. Ramirez' và V-ing 'scanning' → dùng 'Was' ('arrived' xác nhận bối cảnh quá khứ).",
+      "trans": "Lúc bạn đến vào 4 giờ 45 thì bác sĩ Ramirez có còn đang quét vi mạch cho các bé thú cưng ở trại cứu hộ không?"
+    },
+    {
+      "id": "pac_mc_0139",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "wh_question",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Why ____ the kayak dock workers pulling all the yellow boats onshore at 3 PM?\nB: A sudden thunderstorm advisory popped up on their marine radio.",
+      "opts": [
+        "is",
+        "did",
+        "were",
+        "has"
+      ],
+      "a": "C",
+      "exp": "Chủ ngữ số nhiều 'the kayak dock workers' (các nhân viên bến kayak) đi với V-ing 'pulling' và mốc quá khứ ('at 3 PM', 'popped up') nên chọn 'were'. Ba phương án 'is', 'did', 'has' đều sai thì hoặc không đi với V-ing.",
+      "trans": "A: Sao lúc 3 giờ chiều các nhân viên bến kayak lại đang kéo hết mấy chiếc thuyền vàng lên bờ thế?\nB: Có cảnh báo mưa dông bất ngờ hiện lên trên bộ đàm hàng hải của họ.",
+      "tip": "Từ 'kayak' (thuyền kayak) có 2 âm tiết, nhấn âm đầu: /ˈkaɪæk/."
+    },
+    {
+      "id": "pac_mc_0140",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "parallel_actions",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Throughout the theater intermission, ushers were handing out cold bottled water while stagehands ____ the spotlight filters.",
+      "opts": [
+        "was adjusting",
+        "adjust",
+        "are adjusting",
+        "were adjusting"
+      ],
+      "a": "D",
+      "exp": "'Throughout the theater intermission' + 'were handing out ... while ...' diễn tả hai công việc diễn ra song song trong suốt giờ giải lao quá khứ. Chủ ngữ số nhiều 'stagehands' đi với 'were adjusting'.",
+      "trans": "Suốt giờ giải lao ở nhà hát, nhân viên soát vé phát nước suối lạnh trong lúc nhân viên hậu đài đang chỉnh kính lọc đèn sân khấu."
+    },
+    {
+      "id": "pac_mc_0141",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "stative_vs_dynamic",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Even while I was filling out the wire transfer form, I already ____ the routing number from memory.",
+      "opts": [
+        "knew",
+        "was knowing",
+        "were knowing",
+        "am knowing"
+      ],
+      "a": "A",
+      "exp": "Bẫy động từ trạng thái! 'know' (biết) chỉ trạng thái nhận thức nên KHÔNG chia thì tiếp diễn ('was/were/am knowing' đều sai). Trong bối cảnh quá khứ ('was filling out'), chia quá khứ đơn 'knew'.",
+      "trans": "Ngay cả trong lúc đang điền mẫu chuyển khoản ngân hàng, mình đã thuộc sẵn mã định tuyến trong đầu rồi.",
+      "tip": "Trong 'routing number' (mã định tuyến ngân hàng Mỹ), người Mỹ thường đọc 'routing' là /ˈraʊɾɪŋ/ với flap-T /ɾ/."
+    },
+    {
+      "id": "pac_mc_0142",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "polite_soft_request",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Hey Cam and Quan, we ____ to swing by with homemade banana cake before your New Year toast tonight.",
+      "opts": [
+        "was hoping",
+        "were hoping",
+        "are hope",
+        "were hoped"
+      ],
+      "a": "B",
+      "exp": "'We were hoping to...' là cách ngỏ ý/đề nghị nhẹ nhàng, lịch sự (chừa đường cho đối phương thoải mái trả lời). Chủ ngữ 'we' đi với 'were hoping' (loại 'was hoping' sai ngôi, 'are hope'/'were hoped' sai dạng).",
+      "trans": "Này Cẩm với Quân ơi, tụi mình định ghé qua mang bánh chuối tự làm trước khi hai bạn nâng ly đón năm mới tối nay nhé."
+    },
+    {
+      "id": "pac_mc_0143",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "stative_vs_dynamic",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "As the chef was glazing the roasted turkey, everyone near the oven noticed the glaze ____ strongly of orange peel.",
+      "opts": [
+        "was smelling",
+        "were smelling",
+        "smelled",
+        "is smelling"
+      ],
+      "a": "C",
+      "exp": "Phân biệt động từ trạng thái giác quan! Khi 'smell of...' mang nghĩa 'tỏa ra mùi / có mùi gì' (tính chất tự nhiên, không phải hành động chủ động cúi xuống ngửi), KHÔNG dùng thì tiếp diễn → chia quá khứ đơn 'smelled' (chuẩn Anh-Mỹ).",
+      "trans": "Khi đầu bếp đang phết lớp sốt lên con gà tây quay, mọi người đứng gần lò nhận thấy lớp sốt thơm đậm mùi vỏ cam.",
+      "tip": "Tiếng Anh Mỹ ưu tiên 'smelled' /smeld/ (1 âm tiết, đuôi /d/) thay vì 'smelt'."
+    },
+    {
+      "id": "pac_mc_0144",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "annoying_habit_always",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Back when I tutored online through that agency, one billing coordinator ____ my monthly payout dates without warning.",
+      "opts": [
+        "was changing always",
+        "were always changing",
+        "always was change",
+        "was always changing"
+      ],
+      "a": "D",
+      "exp": "Phàn nàn thói quen cũ gây khó chịu dùng 'was/were + always/constantly + V-ing'. Trạng từ 'always' đứng GIỮA 'was' và 'changing' → 'was always changing' (loại 'was changing always' sai vị trí, 'were always changing' sai ngôi số ít 'one billing coordinator').",
+      "trans": "Hồi mình còn dạy kèm online qua trung tâm đó, có một điều phối viên thanh toán cứ liên tục đổi ngày trả lương tháng của mình mà không báo trước."
+    },
+    {
+      "id": "pac_mc_0145",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "polite_soft_request",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Excuse me, I ____ whether the quiet study rooms on the fourth floor are still open until midnight.\nB: Yes, just scan your student ID by the glass elevator.",
+      "opts": [
+        "was wondering",
+        "were wondering",
+        "was wonder",
+        "had wondered"
+      ],
+      "a": "A",
+      "exp": "'I was wondering whether...' dùng quá khứ tiếp diễn để mở đầu câu hỏi lịch sự nơi công cộng (như quầy thư viện đại học). Chủ ngữ 'I' chọn 'was wondering' ('had wondered' sai sắc thái quá khứ hoàn thành).",
+      "trans": "A: Xin lỗi, mình muốn hỏi xem các phòng tự học yên tĩnh ở tầng bốn có còn mở đến nửa đêm không ạ?\nB: Có nhé, bạn chỉ cần quẹt thẻ sinh viên cạnh thang máy kính thôi.",
+      "tip": "Từ 'whether' (liệu xem) đọc giống hệt 'weather' trong tiếng Anh Mỹ: /ˈweðər/ (2 âm tiết)."
+    },
+    {
+      "id": "pac_mc_0146",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "subject_verb_agreement",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Throughout the midnight baggage delay, the station supervisor, along with three interns, ____ complimentary hotel vouchers.",
+      "opts": [
+        "were handing out",
+        "was handing out",
+        "are handing out",
+        "hand out"
+      ],
+      "a": "B",
+      "exp": "Bẫy chủ ngữ giả! Với cấu trúc 'A, along with B', động từ chia theo CHỦ NGỮ CHÍNH A ('the station supervisor' — số ít), KHÔNG chia theo 'three interns'. Kết hợp 'Throughout the midnight baggage delay', chọn 'was handing out'.",
+      "trans": "Suốt đợt trễ hành lý lúc nửa đêm, quản lý nhà ga cùng ba thực tập sinh đang phát phiếu ở khách sạn miễn phí."
+    },
+    {
+      "id": "pac_mc_0147",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "stative_vs_dynamic",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "While we were comparing two hand-carved jewelry boxes at the craft stall, neither price tag ____ sales tax.",
+      "opts": [
+        "was including",
+        "were including",
+        "is including",
+        "included"
+      ],
+      "a": "D",
+      "exp": "Bẫy động từ trạng thái! 'include' (bao gồm) diễn tả thành phần/mục đã tính sẵn trên tem giá nên KHÔNG chia thì tiếp diễn ('was/were including' sai). Trong mạch kể quá khứ ('were comparing'), chia quá khứ đơn 'included'.",
+      "trans": "Trong lúc tụi mình so sánh hai chiếc hộp trang sức chạm khắc tay ở quầy thủ công, không tem giá nào bao gồm thuế bán hàng cả.",
+      "tip": "Đuôi '-ed' của 'included' sau âm /d/ đọc thành 1 âm tiết riêng /ɪd/: /ɪnˈkluːdɪd/ (3 âm tiết)."
+    },
+    {
+      "id": "pac_mc_0148",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "annoying_habit_always",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Before we moved near the river dog park, our neighbor's parrot ____ the sound of our phone alarm at 5 AM.",
+      "opts": [
+        "constantly was mimicking",
+        "were constantly mimicking",
+        "was constantly mimicking",
+        "was constantly mimic"
+      ],
+      "a": "C",
+      "exp": "Cấu trúc phàn nàn thói quen cũ gây phiền toái là 'was/were + constantly + V-ing'. Chủ ngữ số ít 'our neighbor's parrot' đi với 'was constantly mimicking' (lưu ý 'mimic' thêm 'k' trước '-ing' → 'mimicking').",
+      "trans": "Trước khi tụi mình chuyển về gần công viên chó ven sông, con vẹt nhà hàng xóm cứ liên tục nhại tiếng chuông báo thức điện thoại lúc 5 giờ sáng."
+    },
+    {
+      "id": "pac_mc_0149",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "annoying_habit_always",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Why did you stop signing up for Todd's Sunday hiking group?\nB: Honestly, he ____ the meeting spot ten minutes before departure.",
+      "opts": [
+        "was switching always",
+        "was always switching",
+        "were always switching",
+        "was always switched"
+      ],
+      "a": "B",
+      "exp": "Người nói giải thích lý do bực mình về thói quen lặp lại trong quá khứ bằng 'was always + V-ing' → 'was always switching'. Tránh đặt 'always' sau 'switching' hoặc dùng bị động sai 'was always switched'.",
+      "trans": "A: Sao bạn không đăng ký đi nhóm leo núi Chủ nhật của Todd nữa thế?\nB: Nói thật là anh ấy cứ suốt ngày đổi điểm hẹn trước giờ xuất phát có mười phút.",
+      "tip": "Từ 'departure' (giờ khởi hành) nhấn âm hai, đuôi '-ture' đọc /tʃər/: /dɪˈpɑːrtʃər/ (3 âm tiết)."
+    },
+    {
+      "id": "pac_mc_0150",
+      "type": "mc",
+      "tag": "past_cont",
+      "subskill": "stative_vs_dynamic",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "During the soundcheck, the venue engineer quickly noticed that the vintage guitar amp ____ a second power adapter.",
+      "opts": [
+        "needed",
+        "was needing",
+        "were needing",
+        "is needing"
+      ],
+      "a": "A",
+      "exp": "Bẫy động từ trạng thái! 'need' (cần) diễn tả nhu cầu/trạng thái nên KHÔNG chia tiếp diễn ('was/were/is needing' sai). Phù hợp với mốc quá khứ 'noticed', chọn quá khứ đơn 'needed'.",
+      "trans": "Trong buổi thử âm thanh, kỹ sư sân khấu nhanh chóng nhận ra chiếc ampli guitar cổ cần thêm một bộ chuyển nguồn thứ hai."
     }
   ]
 }

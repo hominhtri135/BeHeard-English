@@ -4,13 +4,13 @@
 
 ## ✨ Tính năng nổi bật
 
-- **Ngân hàng 8.400 câu biên soạn thủ công** (Phase 3: 14 chủ đề × 4 thể loại × 150 câu — **30%** mục tiêu mở rộng **500 câu / thể loại / chủ đề = 28.000 câu**).
+- **Ngân hàng 12.000 câu biên soạn thủ công** (20 chủ đề × 4 thể loại × 150 câu — **30%** mục tiêu mở rộng **500 câu / thể loại / chủ đề = 40.000 câu**).
 - **4 dạng bài tập tương tác**:
   - 📝 **Trắc nghiệm (`mc`)** — chọn đáp án đúng A/B/C/D (có hội thoại ngắn `A:/B:` và gợi ý từ loại cho `word_type`).
   - 🧩 **Sắp xếp câu (`order`)** — chạm từ tạo câu, hỗ trợ Hoàn tác / Xóa hết và nhiều đáp án tương đương (`altAnswers`).
   - ✍️ **Điền từ (`fill`)** — tự động chấp nhận dạng viết tắt (`doesn't` = `does not`, `won't` = `will not`, `can't` = `cannot`), biến thể Anh–Mỹ (`traveled`/`travelled`, `gotten`/`got`, `canceled`/`cancelled`...) mà vẫn bảo vệ sở hữu cách (`Tom's`).
   - 🔍 **Tìm lỗi sai (`error`)** — giữ nguyên thứ tự `[A:] → [D:]` trong câu, chạm trực tiếp vào cụm gạch chân hoặc nút A/B/C/D bên dưới; hiện sửa lỗi chi tiết + câu hoàn chỉnh.
-- **Không giới hạn số chủ đề** (chọn 1 đến toàn bộ 14+ chủ đề), kèm lọc theo **độ khó (A1/A2/B1)**, **10 ngữ cảnh giao tiếp thực tế**, và **câu đơn / hội thoại A–B**.
+- **Không giới hạn số chủ đề** (chọn 1 đến toàn bộ 20 chủ đề), kèm lọc theo **độ khó (A1/A2/B1)**, **10 ngữ cảnh giao tiếp thực tế**, và **câu đơn / hội thoại A–B**.
 - **Ưu tiên câu chưa làm (`unseen_first`)** và tự xoay vòng các câu cũ nhất khi đã phủ hết ngân hàng.
 - **Chế độ Thi (`exam`) & Chấm ngay (`instant`)**, hiển thị **Cuộn (`scroll`) & Từng câu (`focus`)**, đồng hồ bấm giờ (có **Tạm dừng** che đề), **🗣️ Mẹo nói kiểu Mỹ**, kho **Ôn câu sai**, thống kê độ phủ & sao lưu **Export / Import JSON** trong `localStorage`.
 - Thuần nhẹ, **không âm thanh / TTS**, không cần build step hay backend.
@@ -117,10 +117,10 @@ Chọn chủ đề và thể loại tại `data/topics/<topic_id>/<mode>.json` (
 ```bash
 cd EnglishGrammar
 
-# Kiểm tra toàn bộ 56 tệp ở chế độ nghiêm ngặt + báo cáo chi tiết
+# Kiểm tra toàn bộ 80 tệp ở chế độ nghiêm ngặt + báo cáo chi tiết
 python3 scripts/validate_db.py --all --strict --report
 
-# Xem tiến độ mở rộng hướng tới 500 câu / mode (28.000 câu)
+# Xem tiến độ mở rộng hướng tới 500 câu / mode (40.000 câu)
 python3 scripts/validate_db.py --progress
 ```
 

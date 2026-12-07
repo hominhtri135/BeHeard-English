@@ -6,16 +6,16 @@ Tài liệu này hướng dẫn sửa câu hỏi, mở rộng ngân hàng cuốn
 
 ---
 
-## 1. Hiện Trạng Kho Dữ Liệu (Phase 3 — Hoàn Tất)
+## 1. Hiện Trạng Kho Dữ Liệu (v2.5.0 — 20 Chủ Đề × 150/Mode)
 
-Số liệu thực tế từ `data/manifest.json` (`schemaVersion: 2`, `version: "2.2.0"`, cập nhật `2026-12-07`):
+Số liệu thực tế từ `data/manifest.json` (`schemaVersion: 2`, `version: "2.5.0"`, cập nhật `2026-12-07`):
 
-- **Tổng số câu:** **`8.400 / 8.400`** Phase 3 (`300%` Phase 1 · **`30.0%`** mục tiêu dài hạn **`28.000`** câu).
-- **Tệp dữ liệu:** **`56 / 56`** file (`14` chủ đề × `4` mode × `150` câu/file = `2.100` `mc` + `2.100` `order` + `2.100` `fill` + `2.100` `error`).
-- **Nguồn gốc (`sources`):** `280` `curated` (10 `mc` + 10 `order` / chủ đề, bảo tồn từ `data/curated/`) + `8.120` `authored` + `0` `manual`.
-- **Phân bổ độ khó:** `easy: 3.752 (44.7%)` · `medium: 3.360 (40.0%)` · `hard: 1.288 (15.3%)`.
-- **Hội thoại ngắn A/B (`miniDialogues`):** `1.260` (`630` `mc` + `630` `fill` = `30.0%` trên `4.200` câu `mc` + `fill`; `0` ở `order` & `error`).
-- **Mẹo nói kiểu Mỹ (`tips`):** `3.772` (`44.9%` tổng số câu).
+- **Tổng số câu:** **`12.000`** câu (`300%` Phase 1 `4.000` · **`30.0%`** mục tiêu dài hạn **`40.000`** câu).
+- **Tệp dữ liệu:** **`80 / 80`** file (`20` chủ đề × `4` mode × `150` câu/file = `3.000` `mc` + `3.000` `order` + `3.000` `fill` + `3.000` `error`).
+- **Nguồn gốc (`sources`):** `280` `curated` (10 `mc` + 10 `order` / 14 chủ đề gốc, bảo tồn từ `data/curated/`) + `11.720` `authored` + `0` `manual`.
+- **Phân bổ độ khó:** `easy: 5.360 (44.7%)` · `medium: 4.800 (40.0%)` · `hard: 1.840 (15.3%)`.
+- **Hội thoại ngắn A/B (`miniDialogues`):** `1.800` (`900` `mc` + `900` `fill` = `30.0%` trên `6.000` câu `mc` + `fill`; `0` ở `order` & `error`).
+- **Mẹo nói kiểu Mỹ (`tips`):** `5.675` (`47.3%` tổng số câu).
 - **Trạng thái kiểm định:** `0` error, `0` warning (`validate_db.py --all --strict --min-count 150`), `30/30` unit test (`test_engine.mjs`).
 
 ---
@@ -70,9 +70,9 @@ Số liệu thực tế từ `data/manifest.json` (`schemaVersion: 2`, `version:
 
 ---
 
-## 4. Quy Trình Thêm 6 Thì Tiếng Anh Còn Thiếu
+## 4. 6 Thì Tiếng Anh Mở Rộng (Đã Hoàn Tất — 12/12 Thì)
 
-Hiện tại nhóm `tenses` có 6/12 thì. Khi bổ sung 6 thì còn thiếu (`category: "tenses"`):
+Cả 6 thì bổ sung (`category: "tenses"`) đã được tích hợp đủ và đồng bộ `150` câu/mode (tổng `20` chủ đề):
 
 | # | `topic.id` | Prefix gợi ý | Tên tiếng Anh | Tên tiếng Việt | Level gợi ý |
 | :-: | --- | :-: | --- | --- | :-: |
@@ -105,7 +105,7 @@ Chạy tất cả lệnh bên dưới trong thư mục `EnglishGrammar/`.
 | Cờ CLI | Ý nghĩa |
 | --- | --- |
 | `--topic ID` | Kiểm tra 1 chủ đề (có thể lặp lại nhiều lần) |
-| `--all` | Kiểm tra toàn bộ 14 chủ đề |
+| `--all` | Kiểm tra toàn bộ 20 chủ đề |
 | `--strict` | Nâng thiếu file, thiếu `min-count` và mọi lệch tỷ lệ thành **error** (exit code khác `0`) |
 | `--report` | In bảng thống kê chi tiết độ khó, ngữ cảnh, hội thoại, `tip`, cân bằng A/B/C/D |
 | `--progress` | In bảng tiến độ tất cả chủ đề × 4 mode so với `--min-count` và `--target-count` |
@@ -126,7 +126,7 @@ python3 scripts/validate_db.py --topic word_type --sample 12 --seed 42
 
 | Cờ CLI | Ý nghĩa |
 | --- | --- |
-| `--require-all` | Thoát khác `0` nếu thiếu bất kỳ file nào trong 56 file `<topic>/<mode>.json` |
+| `--require-all` | Thoát khác `0` nếu thiếu bất kỳ file nào trong 80 file `<topic>/<mode>.json` |
 | `--data-dir PATH` | Trỏ tới thư mục `data` tùy chỉnh (mặc định tự nhận diện) |
 | `--output PATH` | Ghi đè đường dẫn file output (mặc định `<data-dir>/manifest.json`) |
 | `--quiet` | Tắt log thông tin |
@@ -137,7 +137,7 @@ python3 scripts/build_manifest.py --require-all
 
 ### `scripts/test_engine.mjs` (Node.js Unit & Full-Bank Tests)
 
-Không dùng cờ CLI — chạy trực tiếp `30` bài test (`db-loader`, `quiz-engine`, `grader`, `storage`) kèm tự chấm 100% kho câu hỏi thật (`8.400` đáp án chính + `2.793` `altAnswers` + `2.100/2.100` `order` token multisets):
+Không dùng cờ CLI — chạy trực tiếp `30` bài test (`db-loader`, `quiz-engine`, `grader`, `storage`) kèm tự chấm 100% kho câu hỏi thật (`12.000` đáp án chính + `4.301` `altAnswers` + `3.000/3.000` `order` token multisets):
 
 ```bash
 node scripts/test_engine.mjs

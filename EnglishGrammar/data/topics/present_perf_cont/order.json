@@ -2458,6 +2458,1314 @@
       "a": "How many chapters of that mystery audiobook have you finished today?",
       "exp": "Câu đối chiếu với thì hiện tại hoàn thành đơn: 'How many chapters...' hỏi SỐ LƯỢNG đã xong nên dùng 'have you finished', KHÔNG dùng 'have you been finishing'. Đảo 'have' lên trước 'you' sau cả cụm danh từ hỏi.",
       "trans": "Hôm nay bạn đã nghe xong bao nhiêu chương của cuốn sách nói trinh thám đó rồi?"
+    },
+    {
+      "id": "ppc_order_0101",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "all_day_duration",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "turkey",
+        "all",
+        "Brian",
+        "day",
+        "brining",
+        "a",
+        "been",
+        "has"
+      ],
+      "a": "Brian has been brining a turkey all day.",
+      "altAnswers": [
+        "All day, Brian has been brining a turkey."
+      ],
+      "exp": "Trật tự chuẩn của thì hiện tại hoàn thành tiếp diễn là 'S + have/has + been + V-ing + O + cụm thời gian'. 'Brian has been brining a turkey' (ngâm gà tây nước muối trước khi nướng) đi kèm 'all day' ở cuối câu.",
+      "trans": "Cả ngày nay Brian đã ngâm một con gà tây trong nước muối gia vị rồi.",
+      "tip": "Từ 'brining' có hai âm tiết /ˈbraɪnɪŋ/, là động từ rất phổ biến ở Mỹ dịp Lễ Tạ ơn khi ướp gà tây cho mềm thịt."
+    },
+    {
+      "id": "ppc_order_0102",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "ongoing_for",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "online",
+        "for",
+        "Alice",
+        "months",
+        "been",
+        "has",
+        "tutoring"
+      ],
+      "a": "Alice has been tutoring online for months.",
+      "altAnswers": [
+        "For months, Alice has been tutoring online."
+      ],
+      "exp": "Chủ ngữ số ít 'Alice' đi với 'has been tutoring'. Trạng từ chỉ cách thức/nơi chốn 'online' đứng trước cụm thời gian 'for months'.",
+      "trans": "Alice đã dạy gia sư trực tuyến được nhiều tháng nay rồi."
+    },
+    {
+      "id": "ppc_order_0103",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "ongoing_since",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "since",
+        "Korean",
+        "we've",
+        "October",
+        "practicing",
+        "been"
+      ],
+      "a": "We've been practicing Korean since October.",
+      "altAnswers": [
+        "Since October, we've been practicing Korean."
+      ],
+      "exp": "Dạng rút gọn 'We've been' + V-ing ('practicing') + tân ngữ ('Korean') + mốc thời gian ('since October'). Có thể đưa 'Since October,' lên đầu câu để nhấn mạnh mốc bắt đầu.",
+      "trans": "Tụi mình đã luyện tiếng Hàn từ tháng Mười đến giờ.",
+      "tip": "Cụm 'we've been' trong giọng Mỹ đọc nối mượt /wiːv bɪn/ (âm 'been' ngắn /bɪn/); từ 'October' nhấn âm hai /ɑːkˈtoʊbɚ/."
+    },
+    {
+      "id": "ppc_order_0104",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "ongoing_since",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "since",
+        "luggage",
+        "been",
+        "passengers",
+        "noon",
+        "have",
+        "checking"
+      ],
+      "a": "Passengers have been checking luggage since noon.",
+      "altAnswers": [
+        "Since noon, passengers have been checking luggage."
+      ],
+      "exp": "Chủ ngữ số nhiều 'Passengers' đi với 'have been checking', theo sau là danh từ không đếm được 'luggage' (hành lý ký gửi) và mốc thời gian 'since noon'.",
+      "trans": "Hành khách đã làm thủ tục ký gửi hành lý từ giữa trưa."
+    },
+    {
+      "id": "ppc_order_0105",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "recent_lately",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "lately",
+        "flight",
+        "I've",
+        "prices",
+        "comparing",
+        "been"
+      ],
+      "a": "I've been comparing flight prices lately.",
+      "altAnswers": [
+        "Lately, I've been comparing flight prices."
+      ],
+      "exp": "Trạng từ 'lately' thường đặt cuối câu sau cụm động từ 'I've been comparing flight prices', hoặc đưa lên đầu câu có dấu phẩy để nhấn mạnh.",
+      "trans": "Gần đây mình đang so sánh giá vé máy bay.",
+      "tip": "Cụm 'flight prices' nhớ đọc nhẹ âm /t/ ở cuối 'flight' để chuyển mượt sang /p/ của 'prices': /flaɪt ˈpraɪsɪz/."
+    },
+    {
+      "id": "ppc_order_0106",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "yn_question",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "recently",
+        "pickleball",
+        "have",
+        "been",
+        "you",
+        "playing",
+        "?"
+      ],
+      "a": "Have you been playing pickleball recently?",
+      "exp": "Câu hỏi Yes/No đảo 'Have' lên đầu: 'Have + you + been + playing + pickleball + recently?'. Không đặt 'been' trước chủ ngữ 'you'.",
+      "trans": "Gần đây cậu có chơi pickleball không?"
+    },
+    {
+      "id": "ppc_order_0107",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "ongoing_since",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "filling",
+        "up",
+        "sunrise",
+        "pools",
+        "have",
+        "since",
+        "tide",
+        "been"
+      ],
+      "a": "Tide pools have been filling up since sunrise.",
+      "altAnswers": [
+        "Since sunrise, tide pools have been filling up."
+      ],
+      "exp": "Danh từ ghép 'Tide pools' (vũng nước thủy triều ven đá) là số nhiều nên đi với cụm động từ 'have been filling up' (dâng đầy dần), theo sau là mốc 'since sunrise'.",
+      "trans": "Các vũng nước thủy triều đã dâng đầy dần từ lúc bình minh.",
+      "tip": "Từ 'sunrise' có hai âm tiết, nhấn âm đầu /ˈsʌnraɪz/ (kết thúc bằng âm /z/ hữu thanh, không phải /s/)."
+    },
+    {
+      "id": "ppc_order_0108",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "recent_lately",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "nights",
+        "hosting",
+        "lately",
+        "Eric",
+        "been",
+        "trivia",
+        "has"
+      ],
+      "a": "Eric has been hosting trivia nights lately.",
+      "altAnswers": [
+        "Lately, Eric has been hosting trivia nights."
+      ],
+      "exp": "Danh từ ghép 'trivia nights' (đêm đố vui tại quán cà phê/bar) làm tân ngữ cho 'has been hosting'. Trạng từ 'lately' nằm cuối câu (hoặc đầu câu).",
+      "trans": "Gần đây Eric đang làm MC cho các đêm đố vui."
+    },
+    {
+      "id": "ppc_order_0109",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "present_evidence",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "slippers",
+        "today",
+        "puppy",
+        "been",
+        "our",
+        "chewing",
+        "has"
+      ],
+      "a": "Our puppy has been chewing slippers today.",
+      "altAnswers": [
+        "Today, our puppy has been chewing slippers."
+      ],
+      "exp": "Chủ ngữ số ít 'Our puppy' kết hợp 'has been chewing' và tân ngữ 'slippers' (dép đi trong nhà), khép lại bằng 'today'.",
+      "trans": "Hôm nay chú cún nhà mình cứ gặm dép đi trong nhà mãi.",
+      "tip": "Từ 'chewing' bắt đầu bằng âm /tʃ/ bật gió giống 'ch' mạnh: /ˈtʃuːɪŋ/, còn 'slippers' đọc /ˈslɪpɚz/."
+    },
+    {
+      "id": "ppc_order_0110",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "present_evidence",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "red",
+        "hanging",
+        "outside",
+        "they've",
+        "lanterns",
+        "been"
+      ],
+      "a": "They've been hanging red lanterns outside.",
+      "altAnswers": [
+        "Outside, they've been hanging red lanterns."
+      ],
+      "exp": "Tính từ màu sắc 'red' đứng trước danh từ 'lanterns'. Trạng từ nơi chốn 'outside' thường đặt cuối câu sau 'They've been hanging red lanterns'.",
+      "trans": "Họ đang treo đèn lồng đỏ ở ngoài sân."
+    },
+    {
+      "id": "ppc_order_0111",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "negative_form",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "ordering",
+        "boba",
+        "lately",
+        "I",
+        "been",
+        "haven't"
+      ],
+      "a": "I haven't been ordering boba lately.",
+      "altAnswers": [
+        "Lately, I haven't been ordering boba."
+      ],
+      "exp": "Câu phủ định với 'I' dùng 'haven't been + V-ing': 'I haven't been ordering boba lately' (ở Mỹ, 'boba' là cách gọi quen thuộc của trà sữa trân châu).",
+      "trans": "Gần đây mình không gọi trà sữa trân châu nữa.",
+      "tip": "Từ 'boba' (trà sữa trân châu) rất phổ biến trong tiếng Anh Mỹ giao tiếp, đọc hai âm tiết /ˈboʊbə/ (nhấn âm đầu)."
+    },
+    {
+      "id": "ppc_order_0112",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "yn_question",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "portfolio",
+        "updating",
+        "has",
+        "her",
+        "Erin",
+        "been",
+        "?"
+      ],
+      "a": "Has Erin been updating her portfolio?",
+      "exp": "Câu hỏi Yes/No với chủ ngữ ngôi ba số ít 'Erin' đảo 'Has' lên trước: 'Has Erin been updating her portfolio?'.",
+      "trans": "Erin dạo này có đang cập nhật hồ sơ năng lực không?"
+    },
+    {
+      "id": "ppc_order_0113",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "how_long_question",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "studying",
+        "Ella",
+        "how",
+        "German",
+        "been",
+        "has",
+        "long",
+        "?"
+      ],
+      "a": "How long has Ella been studying German?",
+      "exp": "Cụm từ hỏi 'How long' đứng đầu, đảo trợ động từ 'has' lên trước chủ ngữ số ít 'Ella', rồi đến 'been studying German?'.",
+      "trans": "Ella đã học tiếng Đức được bao lâu rồi?",
+      "tip": "Từ 'German' có hai âm tiết, nhấn âm đầu /ˈdʒɝːmən/; nhớ cong lưỡi rõ nguyên âm /ɝː/ theo chuẩn Mỹ."
+    },
+    {
+      "id": "ppc_order_0114",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "negative_form",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "running",
+        "hotel",
+        "shuttle",
+        "today",
+        "the",
+        "been",
+        "hasn't"
+      ],
+      "a": "The hotel shuttle hasn't been running today.",
+      "altAnswers": [
+        "Today, the hotel shuttle hasn't been running."
+      ],
+      "exp": "Cụm danh từ số ít 'The hotel shuttle' (xe trung chuyển của khách sạn) đi với phủ định 'hasn't been running' và 'today'.",
+      "trans": "Hôm nay xe trung chuyển của khách sạn không chạy."
+    },
+    {
+      "id": "ppc_order_0115",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "ongoing_for",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "coins",
+        "years",
+        "for",
+        "Eva",
+        "saving",
+        "been",
+        "has"
+      ],
+      "a": "Eva has been saving coins for years.",
+      "altAnswers": [
+        "For years, Eva has been saving coins."
+      ],
+      "exp": "Thứ tự chuẩn: 'Eva' (S) + 'has been saving' (V) + 'coins' (O) + 'for years' (khoảng thời gian).",
+      "trans": "Eva đã để dành tiền xu suốt nhiều năm rồi.",
+      "tip": "Từ 'coins' đọc /kɔɪnz/ với âm /z/ hữu thanh ở cuối (tránh đọc rơi âm cuối thành 'coin')."
+    },
+    {
+      "id": "ppc_order_0116",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "ongoing_since",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "summer",
+        "last",
+        "Henry",
+        "since",
+        "been",
+        "surfing",
+        "has"
+      ],
+      "a": "Henry has been surfing since last summer.",
+      "altAnswers": [
+        "Since last summer, Henry has been surfing."
+      ],
+      "exp": "'Last summer' đi sau 'since' để chỉ mốc thời gian bắt đầu việc lướt sóng của Henry. 'Henry' số ít nên dùng 'has been surfing'.",
+      "trans": "Henry đã tập lướt sóng từ mùa hè năm ngoái."
+    },
+    {
+      "id": "ppc_order_0117",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "present_evidence",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "wet",
+        "beach",
+        "towels",
+        "been",
+        "we've",
+        "drying"
+      ],
+      "a": "We've been drying wet beach towels.",
+      "exp": "Trật tự tính từ và danh từ bổ nghĩa: 'wet' (trạng thái) đứng trước danh từ ghép 'beach towels' (khăn tắm biển). Tránh xếp nhầm 'beach wet towels'.",
+      "trans": "Tụi mình vừa phơi sấy mấy chiếc khăn tắm biển bị ướt.",
+      "tip": "Từ 'towels' thường đọc một hoặc hai âm tiết nhẹ /ˈtaʊəlz/ (giữ âm /l/ tối trước /z/ cuối)."
+    },
+    {
+      "id": "ppc_order_0118",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "how_long_question",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "games",
+        "been",
+        "streaming",
+        "Kiet",
+        "long",
+        "has",
+        "how",
+        "?"
+      ],
+      "a": "How long has Kiet been streaming games?",
+      "exp": "Đảo trợ động từ 'has' lên trước chủ ngữ số ít 'Kiet' ngay sau 'How long': 'How long has Kiet been streaming games?'.",
+      "trans": "Kiệt đã phát trực tiếp chơi game được bao lâu rồi?"
+    },
+    {
+      "id": "ppc_order_0119",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "negative_form",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "scanning",
+        "card",
+        "properly",
+        "my",
+        "been",
+        "transit",
+        "hasn't"
+      ],
+      "a": "My transit card hasn't been scanning properly.",
+      "exp": "Chủ ngữ số ít 'My transit card' (thẻ tàu xe công cộng) đi với phủ định 'hasn't been scanning', kết thúc bằng trạng từ chỉ cách thức 'properly'.",
+      "trans": "Thẻ đi tàu xe của mình dạo này quẹt không ăn lắm.",
+      "tip": "Từ 'properly' có ba âm tiết, nhấn âm đầu /ˈprɑːpɚli/ (âm 'o' mở rộng kiểu Mỹ thành /ɑː/)."
+    },
+    {
+      "id": "ppc_order_0120",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "yn_question",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "Tet",
+        "gifts",
+        "have",
+        "been",
+        "preparing",
+        "they",
+        "?"
+      ],
+      "a": "Have they been preparing Tet gifts?",
+      "exp": "Câu hỏi Yes/No với 'they' dùng 'Have they been preparing + O?'. 'Tet' đứng trước 'gifts' để bổ nghĩa thành 'quà Tết'.",
+      "trans": "Họ đang chuẩn bị quà Tết rồi à?"
+    },
+    {
+      "id": "ppc_order_0121",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "repeated_recent",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "pumpkin",
+        "week",
+        "she's",
+        "all",
+        "pies",
+        "baking",
+        "been"
+      ],
+      "a": "She's been baking pumpkin pies all week.",
+      "altAnswers": [
+        "All week, she's been baking pumpkin pies."
+      ],
+      "exp": "'She's' ở đây là viết tắt của 'She has' (vì theo sau là 'been baking'). 'All week' chỉ khoảng thời gian kéo dài suốt tuần, đặt cuối hoặc đầu câu.",
+      "trans": "Cô ấy đã nướng bánh bí ngô suốt cả tuần nay rồi.",
+      "tip": "Từ 'pumpkin' có hai âm tiết /ˈpʌmpkɪn/; nhiều người Mỹ đọc gọn nhẹ âm /p/ thứ hai khi nói tự nhiên (/ˈpʌmkɪn/)."
+    },
+    {
+      "id": "ppc_order_0122",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "present_evidence",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "labels",
+        "evening",
+        "I've",
+        "shipping",
+        "all",
+        "printing",
+        "been"
+      ],
+      "a": "I've been printing shipping labels all evening.",
+      "altAnswers": [
+        "All evening, I've been printing shipping labels."
+      ],
+      "exp": "'Shipping labels' (tem vận chuyển) đứng sau 'I've been printing', tiếp nối bằng cụm thời gian 'all evening'.",
+      "trans": "Cả tối nay mình đã ngồi in tem giao hàng rồi."
+    },
+    {
+      "id": "ppc_order_0123",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "all_day_duration",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "carrels",
+        "week",
+        "classmates",
+        "reserving",
+        "all",
+        "library",
+        "have",
+        "our",
+        "been"
+      ],
+      "a": "Our classmates have been reserving library carrels all week.",
+      "altAnswers": [
+        "All week, our classmates have been reserving library carrels."
+      ],
+      "exp": "Chủ ngữ số nhiều 'Our classmates' đi với 'have been reserving', tân ngữ là 'library carrels' (bàn học có vách ngăn trong thư viện), khép lại bằng 'all week'.",
+      "trans": "Các bạn cùng lớp mình đã đặt chỗ bàn học riêng trong thư viện suốt cả tuần.",
+      "tip": "Từ 'carrel' (góc bàn học cá nhân có vách ngăn ở thư viện đại học Mỹ) đọc /ˈkærəl/ (hai âm tiết, nhấn âm đầu)."
+    },
+    {
+      "id": "ppc_order_0124",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "how_long_question",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "airport",
+        "circling",
+        "we",
+        "above",
+        "how",
+        "the",
+        "been",
+        "have",
+        "long",
+        "?"
+      ],
+      "a": "How long have we been circling above the airport?",
+      "exp": "Cấu trúc 'How long + have + we + been + circling + cụm nơi chốn (above the airport)?'. Đảo 'have' lên ngay sau 'How long'.",
+      "trans": "Máy bay tụi mình đã bay vòng phía trên sân bay bao lâu rồi?"
+    },
+    {
+      "id": "ppc_order_0125",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "ongoing_for",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "earrings",
+        "for",
+        "Chi",
+        "handmade",
+        "months",
+        "selling",
+        "been",
+        "clay",
+        "has"
+      ],
+      "a": "Chi has been selling handmade clay earrings for months.",
+      "altAnswers": [
+        "For months, Chi has been selling handmade clay earrings."
+      ],
+      "exp": "Tính từ nguồn gốc/cách làm 'handmade' đứng trước chất liệu 'clay' và danh từ chính 'earrings'. 'Chi' số ít nên dùng 'has been selling'.",
+      "trans": "Chi đã bán bông tai đất sét thủ công được nhiều tháng nay rồi.",
+      "tip": "Từ 'earrings' đọc /ˈɪrɪŋz/ (hai âm tiết, nhấn âm đầu, nối mượt âm /r/ giữa hai âm tiết)."
+    },
+    {
+      "id": "ppc_order_0126",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "ongoing_since",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "field",
+        "since",
+        "three",
+        "league",
+        "using",
+        "April",
+        "softball",
+        "our",
+        "has",
+        "been"
+      ],
+      "a": "Our softball league has been using field three since April.",
+      "altAnswers": [
+        "Since April, our softball league has been using field three."
+      ],
+      "exp": "Số thứ tự sân trong tiếng Anh đặt sau danh từ không cần 'the': 'field three' (sân số 3). Chủ ngữ số ít 'Our softball league' đi với 'has been using'.",
+      "trans": "Giải bóng mềm của tụi mình đã dùng sân số ba từ tháng Tư."
+    },
+    {
+      "id": "ppc_order_0127",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "negative_form",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "choppy",
+        "crossing",
+        "bay",
+        "noon",
+        "ferry",
+        "the",
+        "since",
+        "the",
+        "been",
+        "hasn't"
+      ],
+      "a": "The ferry hasn't been crossing the choppy bay since noon.",
+      "altAnswers": [
+        "Since noon, the ferry hasn't been crossing the choppy bay."
+      ],
+      "exp": "Chủ ngữ 'The ferry' đi với phủ định 'hasn't been crossing', tân ngữ 'the choppy bay' (vịnh biển sóng lớn), theo sau là mốc 'since noon'.",
+      "trans": "Từ trưa đến giờ phà không chạy qua vùng vịnh sóng lớn nữa.",
+      "tip": "Từ 'ferry' đọc /ˈfɛri/ (giống âm 'fairy' trong hầu hết giọng Mỹ chuẩn — Mary–marry–merry merger)."
+    },
+    {
+      "id": "ppc_order_0128",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "repeated_recent",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "wristbands",
+        "dawn",
+        "lining",
+        "concert",
+        "for",
+        "fans",
+        "since",
+        "up",
+        "have",
+        "been"
+      ],
+      "a": "Fans have been lining up for concert wristbands since dawn.",
+      "altAnswers": [
+        "Since dawn, fans have been lining up for concert wristbands.",
+        "Concert fans have been lining up for wristbands since dawn.",
+        "Since dawn, concert fans have been lining up for wristbands."
+      ],
+      "exp": "Cụm động từ 'line up for sth' (xếp hàng lấy cái gì) đi liền 'lining up for concert wristbands'. Cuối câu là mốc thời gian 'since dawn'.",
+      "trans": "Người hâm mộ đã xếp hàng lấy vòng tay vào xem hòa nhạc từ lúc rạng sáng."
+    },
+    {
+      "id": "ppc_order_0129",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "present_evidence",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "jingle",
+        "whistling",
+        "neighbor's",
+        "that",
+        "has",
+        "parrot",
+        "why",
+        "our",
+        "been",
+        "?"
+      ],
+      "a": "Why has our neighbor's parrot been whistling that jingle?",
+      "exp": "Câu hỏi 'Why' đảo 'has' lên trước cả cụm chủ ngữ sở hữu cách 'our neighbor's parrot', tiếp theo là 'been whistling that jingle?'.",
+      "trans": "Sao con vẹt nhà hàng xóm cứ huýt sáo đoạn nhạc quảng cáo đó mãi thế?",
+      "tip": "Từ 'whistling' có chữ 't' câm: đọc hai âm tiết /ˈwɪslɪŋ/ (hoặc /ˈwɪsəlɪŋ/), tương tự 'listen' và 'castle'."
+    },
+    {
+      "id": "ppc_order_0130",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "ongoing_for",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "dinner",
+        "weeks",
+        "Uncle",
+        "for",
+        "Hung",
+        "planning",
+        "have",
+        "Grandma",
+        "and",
+        "been"
+      ],
+      "a": "Grandma and Uncle Hung have been planning dinner for weeks.",
+      "altAnswers": [
+        "Uncle Hung and Grandma have been planning dinner for weeks.",
+        "For weeks, Grandma and Uncle Hung have been planning dinner.",
+        "For weeks, Uncle Hung and Grandma have been planning dinner."
+      ],
+      "exp": "Chủ ngữ ghép hai người ('Grandma and Uncle Hung') chia số nhiều 'have been planning'. Có thể đổi thứ tự hai người quanh 'and' hoặc đảo 'For weeks,' lên đầu câu.",
+      "trans": "Bà nội và chú Hùng đã lên kế hoạch cho bữa tối suốt nhiều tuần rồi."
+    },
+    {
+      "id": "ppc_order_0131",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "yn_question",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "corn",
+        "market",
+        "lately",
+        "serving",
+        "grilled",
+        "night",
+        "been",
+        "has",
+        "the",
+        "?"
+      ],
+      "a": "Has the night market been serving grilled corn lately?",
+      "exp": "Đảo 'Has' lên trước cụm chủ ngữ số ít 'the night market', theo sau là 'been serving grilled corn lately?'.",
+      "trans": "Gần đây chợ đêm có bán bắp nướng không?",
+      "tip": "Cụm 'grilled corn' có đuôi '-ed' trong 'grilled' đọc thành /d/ (/ɡrɪld/) sau âm hữu thanh /l/; đừng tách thêm âm tiết thành 'gril-lẹd'."
+    },
+    {
+      "id": "ppc_order_0132",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "negative_form",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "invoices",
+        "clients",
+        "time",
+        "on",
+        "paying",
+        "my",
+        "lately",
+        "freelance",
+        "haven't",
+        "been"
+      ],
+      "a": "My freelance clients haven't been paying invoices on time lately.",
+      "altAnswers": [
+        "Lately, my freelance clients haven't been paying invoices on time.",
+        "Freelance clients haven't been paying my invoices on time lately.",
+        "Lately, freelance clients haven't been paying my invoices on time.",
+        "Clients haven't been paying my freelance invoices on time lately.",
+        "Lately, clients haven't been paying my freelance invoices on time.",
+        "My clients haven't been paying freelance invoices on time lately.",
+        "Lately, my clients haven't been paying freelance invoices on time."
+      ],
+      "exp": "Cụm trạng ngữ 'on time' (đúng hạn) đi ngay sau 'paying invoices', còn 'lately' đặt cuối câu (hoặc đầu câu). Chủ ngữ số nhiều 'My freelance clients' dùng 'haven't been'.",
+      "trans": "Gần đây mấy khách hàng freelance của mình không thanh toán hóa đơn đúng hạn."
+    },
+    {
+      "id": "ppc_order_0133",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "how_long_question",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "tones",
+        "long",
+        "Daniel",
+        "Vietnamese",
+        "has",
+        "practicing",
+        "been",
+        "how",
+        "?"
+      ],
+      "a": "How long has Daniel been practicing Vietnamese tones?",
+      "exp": "Từ hỏi 'How long' + đảo 'has' trước chủ ngữ số ít 'Daniel' + 'been practicing Vietnamese tones?' (thanh điệu tiếng Việt).",
+      "trans": "Daniel đã luyện thanh điệu tiếng Việt được bao lâu rồi?",
+      "tip": "Từ 'Vietnamese' có bốn âm tiết, nhấn trọng âm chính ở âm cuối: /ˌviːɛtnəˈmiːz/ (hoặc ba âm tiết nhanh /ˌvjɛtnəˈmiːz/)."
+    },
+    {
+      "id": "ppc_order_0134",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "ongoing_since",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "shuttles",
+        "since",
+        "hotel",
+        "free",
+        "offering",
+        "March",
+        "airport",
+        "that",
+        "has",
+        "been"
+      ],
+      "a": "That hotel has been offering free airport shuttles since March.",
+      "altAnswers": [
+        "Since March, that hotel has been offering free airport shuttles.",
+        "That airport hotel has been offering free shuttles since March.",
+        "Since March, that airport hotel has been offering free shuttles.",
+        "That airport has been offering free hotel shuttles since March.",
+        "Since March, that airport has been offering free hotel shuttles."
+      ],
+      "exp": "Tính từ 'free' đứng trước danh từ ghép 'airport shuttles'. Mốc 'since March' đặt cuối câu hoặc đảo lên đầu câu có dấu phẩy.",
+      "trans": "Khách sạn đó đã có xe đưa đón sân bay miễn phí từ tháng Ba."
+    },
+    {
+      "id": "ppc_order_0135",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "recent_lately",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "cameras",
+        "for",
+        "film",
+        "shops",
+        "checking",
+        "pawn",
+        "Diego",
+        "lately",
+        "has",
+        "been"
+      ],
+      "a": "Diego has been checking pawn shops for film cameras lately.",
+      "altAnswers": [
+        "Lately, Diego has been checking pawn shops for film cameras."
+      ],
+      "exp": "Cấu trúc 'check <place> for <item>' (ghé tìm món gì ở đâu): 'checking pawn shops for film cameras' (tìm máy ảnh phim ở các tiệm cầm đồ).",
+      "trans": "Gần đây Diego hay lượn các tiệm cầm đồ để săn máy ảnh phim.",
+      "tip": "Cụm 'pawn shop' đọc /ˈpɔːn ʃɑːp/ (hoặc /ˈpɑːn ʃɑːp/ ở nhiều vùng của Mỹ); 'camera' thường đọc gọn hai âm tiết /ˈkæmrə/."
+    },
+    {
+      "id": "ppc_order_0136",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "repeated_recent",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "volleyball",
+        "morning",
+        "I've",
+        "Sunday",
+        "beach",
+        "every",
+        "playing",
+        "lately",
+        "been"
+      ],
+      "a": "I've been playing beach volleyball every Sunday morning lately.",
+      "altAnswers": [
+        "Lately, I've been playing beach volleyball every Sunday morning.",
+        "Every Sunday morning lately, I've been playing beach volleyball."
+      ],
+      "exp": "Cụm tần suất cụ thể 'every Sunday morning' đứng trước trạng từ tổng quát 'lately'. Có thể đưa 'Lately,' hoặc 'Every Sunday morning lately,' lên đầu câu.",
+      "trans": "Gần đây sáng Chủ nhật nào mình cũng đi đánh bóng chuyền bãi biển."
+    },
+    {
+      "id": "ppc_order_0137",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "ongoing_for",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "hours",
+        "signs",
+        "two",
+        "for",
+        "trailhead",
+        "checking",
+        "the",
+        "ranger",
+        "has",
+        "been"
+      ],
+      "a": "The ranger has been checking trailhead signs for two hours.",
+      "altAnswers": [
+        "For two hours, the ranger has been checking trailhead signs."
+      ],
+      "exp": "'The ranger' (nhân viên kiểm lâm) là chủ ngữ số ít đi với 'has been checking'. 'Trailhead signs' (biển chỉ dẫn đầu đường mòn) đứng trước 'for two hours'.",
+      "trans": "Nhân viên kiểm lâm đã kiểm tra các biển báo đầu đường mòn suốt hai tiếng rồi.",
+      "tip": "Từ 'signs' có chữ 'g' câm, đọc /saɪnz/ (vần với 'lines'); còn 'ranger' đọc /ˈreɪndʒɚ/ (nhấn âm đầu)."
+    },
+    {
+      "id": "ppc_order_0138",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "recent_lately",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "to",
+        "podcast",
+        "listening",
+        "history",
+        "which",
+        "lately",
+        "you",
+        "have",
+        "been",
+        "?"
+      ],
+      "a": "Which history podcast have you been listening to lately?",
+      "exp": "Cụm từ hỏi 'Which history podcast' đứng đầu, đảo 'have' trước 'you', giữ nguyên giới từ 'to' sau 'listening' (trong tiếng Anh giao tiếp, giới từ đứng sau động từ: 'listening to lately?').",
+      "trans": "Gần đây cậu đang nghe podcast lịch sử nào thế?"
+    },
+    {
+      "id": "ppc_order_0139",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "subject_verb_have_has",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "clinic",
+        "kitten",
+        "vet",
+        "greeting",
+        "the",
+        "our",
+        "at",
+        "everyone",
+        "has",
+        "been"
+      ],
+      "a": "Everyone at the vet clinic has been greeting our kitten.",
+      "altAnswers": [
+        "Everyone has been greeting our kitten at the vet clinic.",
+        "At the vet clinic, everyone has been greeting our kitten.",
+        "Everyone at our vet clinic has been greeting the kitten.",
+        "Everyone has been greeting the kitten at our vet clinic.",
+        "At our vet clinic, everyone has been greeting the kitten."
+      ],
+      "exp": "Cụm giới từ 'at the vet clinic' bổ nghĩa ngay sau đại từ bất định 'Everyone' (hoặc đặt cuối/đầu câu). 'Everyone' luôn đi với động từ số ít 'has been greeting'.",
+      "trans": "Nãy giờ mọi người ở phòng khám thú y đều chào hỏi bé mèo con nhà mình.",
+      "tip": "Từ 'kitten' trong giọng Mỹ thường đọc chặn âm /t/ trước âm mũi /n̩/: /ˈkɪʔn̩/ (hai âm tiết, không bật /t/ mạnh)."
+    },
+    {
+      "id": "ppc_order_0140",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "negative_form",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "out",
+        "trash",
+        "lately",
+        "roommate",
+        "taking",
+        "the",
+        "my",
+        "hasn't",
+        "been"
+      ],
+      "a": "My roommate hasn't been taking out the trash lately.",
+      "altAnswers": [
+        "My roommate hasn't been taking the trash out lately.",
+        "Lately, my roommate hasn't been taking out the trash.",
+        "Lately, my roommate hasn't been taking the trash out."
+      ],
+      "exp": "'Take out' là cụm động từ tách được (separable phrasal verb), nên với tân ngữ danh từ 'the trash', bạn có thể nói 'taking out the trash' hoặc 'taking the trash out' đều chuẩn Mỹ.",
+      "trans": "Gần đây bạn cùng phòng mình không chịu mang rác đi đổ."
+    },
+    {
+      "id": "ppc_order_0141",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "ongoing_for",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "minutes",
+        "creamy",
+        "for",
+        "gravy",
+        "thirty",
+        "turkey",
+        "Amanda",
+        "making",
+        "has",
+        "been"
+      ],
+      "a": "Amanda has been making creamy turkey gravy for thirty minutes.",
+      "altAnswers": [
+        "For thirty minutes, Amanda has been making creamy turkey gravy."
+      ],
+      "exp": "Tính từ mô tả 'creamy' (sánh mịn) đứng trước danh từ ghép 'turkey gravy' (nước sốt gà tây). Cụm 'for thirty minutes' chỉ khoảng thời gian.",
+      "trans": "Amanda đã nấu nước sốt gà tây sánh mịn suốt ba mươi phút rồi.",
+      "tip": "Từ 'thirty' trong giọng Mỹ đọc /ˈθɝːɾi/ với một âm flap-T /ɾ/ thay cho chữ 't' thứ hai (khác với 'thirteen' nhấn âm hai /ˌθɝːˈtiːn/)."
+    },
+    {
+      "id": "ppc_order_0142",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "subject_verb_have_has",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "chat",
+        "budget",
+        "group",
+        "questions",
+        "answering",
+        "in",
+        "our",
+        "nobody",
+        "has",
+        "been"
+      ],
+      "a": "Nobody in our group chat has been answering budget questions.",
+      "altAnswers": [
+        "Nobody has been answering budget questions in our group chat.",
+        "In our group chat, nobody has been answering budget questions.",
+        "Nobody in our budget group chat has been answering questions.",
+        "Nobody has been answering questions in our budget group chat.",
+        "In our budget group chat, nobody has been answering questions."
+      ],
+      "exp": "Đại từ phủ định 'Nobody' (kèm cụm 'in our group chat') luôn chia động từ số ít 'has been answering' — không dùng thêm 'not' tránh phủ định kép.",
+      "trans": "Không ai trong nhóm chat của tụi mình trả lời các câu hỏi về ngân sách cả."
+    },
+    {
+      "id": "ppc_order_0143",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "all_day_duration",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "capstone",
+        "rehearsing",
+        "early",
+        "seniors",
+        "morning",
+        "presentation",
+        "their",
+        "since",
+        "three",
+        "have",
+        "been"
+      ],
+      "a": "Three seniors have been rehearsing their capstone presentation since early morning.",
+      "altAnswers": [
+        "Since early morning, three seniors have been rehearsing their capstone presentation."
+      ],
+      "exp": "Chủ ngữ số nhiều 'Three seniors' (ba sinh viên năm cuối) đi với 'have been rehearsing', tân ngữ dài 'their capstone presentation' (bài thuyết trình đồ án tốt nghiệp), và mốc 'since early morning'.",
+      "trans": "Ba sinh viên năm cuối đã tập duyệt bài thuyết trình đồ án tốt nghiệp từ sáng sớm.",
+      "tip": "Từ 'presentation' ở Mỹ thường đọc /ˌprɛzənˈteɪʃən/ hoặc /ˌpriːzənˈteɪʃən/ (bốn âm tiết, nhấn chính âm ba)."
+    },
+    {
+      "id": "ppc_order_0144",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "ongoing_since",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "delayed",
+        "vouchers",
+        "ever",
+        "meal",
+        "got",
+        "flight",
+        "requesting",
+        "the",
+        "since",
+        "passengers",
+        "have",
+        "been"
+      ],
+      "a": "Passengers have been requesting meal vouchers ever since the flight got delayed.",
+      "altAnswers": [
+        "Ever since the flight got delayed, passengers have been requesting meal vouchers."
+      ],
+      "exp": "Mệnh đề chính dùng hiện tại hoàn thành tiếp diễn ('Passengers have been requesting meal vouchers'), nối bằng 'ever since' với mệnh đề mốc quá khứ đơn ('the flight got delayed').",
+      "trans": "Hành khách đã yêu cầu phiếu ăn uống kể từ khi chuyến bay bị hoãn."
+    },
+    {
+      "id": "ppc_order_0145",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "stative_contrast",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "withdrawals",
+        "union",
+        "free",
+        "online",
+        "ATM",
+        "included",
+        "since",
+        "credit",
+        "2020",
+        "that",
+        "has"
+      ],
+      "a": "That online credit union has included free ATM withdrawals since 2020.",
+      "altAnswers": [
+        "Since 2020, that online credit union has included free ATM withdrawals."
+      ],
+      "exp": "Câu đối chiếu động từ trạng thái: 'include' không dùng dạng tiếp diễn 'has been including', nên đi với mốc 'since 2020' dùng hiện tại hoàn thành đơn 'has included'.",
+      "trans": "Hiệp hội tín dụng trực tuyến đó đã bao gồm rút tiền ATM miễn phí từ năm 2020.",
+      "tip": "Từ 'credit' có hai âm tiết, nhấn âm đầu /ˈkrɛdɪt/; từ viết tắt 'ATM' đọc tách ba chữ cái, nhấn chữ cuối /ˌeɪ tiː ˈɛm/."
+    },
+    {
+      "id": "ppc_order_0146",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "how_long_question",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "team",
+        "sister",
+        "rowing",
+        "with",
+        "your",
+        "college",
+        "long",
+        "training",
+        "the",
+        "has",
+        "been",
+        "how",
+        "?"
+      ],
+      "a": "How long has your sister been training with the college rowing team?",
+      "exp": "Câu hỏi dài với 'How long': đảo 'has' trước 'your sister', theo sau là 'been training' + cụm giới từ 'with the college rowing team?'.",
+      "trans": "Em gái cậu đã tập luyện cùng đội chèo thuyền của trường đại học được bao lâu rồi?"
+    },
+    {
+      "id": "ppc_order_0147",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "ongoing_since",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "passed",
+        "boardwalk",
+        "ever",
+        "storm",
+        "debris",
+        "the",
+        "cleaning",
+        "off",
+        "the",
+        "since",
+        "locals",
+        "have",
+        "been"
+      ],
+      "a": "Locals have been cleaning debris off the boardwalk ever since the storm passed.",
+      "altAnswers": [
+        "Ever since the storm passed, locals have been cleaning debris off the boardwalk."
+      ],
+      "exp": "Cấu trúc 'clean <sth> off <surface>' (dọn sạch rác/mảnh vụn khỏi bề mặt): 'cleaning debris off the boardwalk'. Sau 'ever since' là mệnh đề quá khứ đơn 'the storm passed'.",
+      "trans": "Người dân địa phương đã dọn rác mảnh vụn khỏi lối đi gỗ ven biển kể từ khi cơn bão đi qua.",
+      "tip": "Từ 'debris' (mảnh vụn) có chữ 's' câm, trong tiếng Anh Mỹ nhấn âm hai /dəˈbriː/ (mượn từ tiếng Pháp)."
+    },
+    {
+      "id": "ppc_order_0148",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "how_many_contrast",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "year",
+        "roommates",
+        "this",
+        "concerts",
+        "with",
+        "many",
+        "attended",
+        "your",
+        "indie",
+        "you",
+        "have",
+        "how",
+        "?"
+      ],
+      "a": "How many indie concerts have you attended with your roommates this year?",
+      "altAnswers": [
+        "How many indie concerts have you attended this year with your roommates?"
+      ],
+      "exp": "Đối chiếu số lượng: 'How many indie concerts' hỏi con số đã tham dự nên dùng hiện tại hoàn thành đơn 'have you attended', không dùng 'have you been attending'. Đảo 'have' sau cả cụm danh từ hỏi.",
+      "trans": "Năm nay cậu đã đi xem bao nhiêu buổi hòa nhạc indie cùng bạn cùng phòng rồi?"
+    },
+    {
+      "id": "ppc_order_0149",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "ongoing_for",
+      "context": "daily_life",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "minutes",
+        "veterinarian",
+        "paws",
+        "rescue",
+        "ten",
+        "dog's",
+        "checking",
+        "for",
+        "our",
+        "the",
+        "has",
+        "been"
+      ],
+      "a": "The veterinarian has been checking our rescue dog's paws for ten minutes.",
+      "altAnswers": [
+        "For ten minutes, the veterinarian has been checking our rescue dog's paws.",
+        "Our veterinarian has been checking the rescue dog's paws for ten minutes.",
+        "For ten minutes, our veterinarian has been checking the rescue dog's paws."
+      ],
+      "exp": "Cụm sở hữu cách 'our rescue dog's paws' (bàn chân của chú chó cứu hộ nhà mình) đứng sau 'has been checking'. Trong giao tiếp nhanh, người Mỹ hay gọi tắt 'veterinarian' là 'vet'.",
+      "trans": "Bác sĩ thú y đã kiểm tra bàn chân của chú chó cứu hộ nhà mình được mười phút rồi.",
+      "tip": "Từ 'veterinarian' dài sáu âm tiết /ˌvɛɾɚɪˈnɛriən/ (có một âm flap-T /ɾ/ thay cho chữ 't'); khi nói chuyện hằng ngày, người Mỹ hay nói ngắn gọn là 'vet' /vɛt/."
+    },
+    {
+      "id": "ppc_order_0150",
+      "type": "order",
+      "tag": "present_perf_cont",
+      "subskill": "ongoing_since",
+      "context": "family_friends",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "ended",
+        "envelopes",
+        "lucky",
+        "ever",
+        "aunts",
+        "money",
+        "breakfast",
+        "stuffing",
+        "since",
+        "my",
+        "have",
+        "been"
+      ],
+      "a": "My aunts have been stuffing lucky money envelopes ever since breakfast ended.",
+      "altAnswers": [
+        "Ever since breakfast ended, my aunts have been stuffing lucky money envelopes."
+      ],
+      "exp": "Danh từ ghép 'lucky money envelopes' (phong bao lì xì) làm tân ngữ cho 'have been stuffing' (cho tiền vào phong bao). Mệnh đề sau 'ever since' dùng quá khứ đơn 'breakfast ended'.",
+      "trans": "Các cô dì mình đã cho tiền vào bao lì xì kể từ khi ăn sáng xong."
     }
   ]
 }
