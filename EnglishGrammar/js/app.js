@@ -440,7 +440,7 @@ function applyPreset(presetName) {
       feedbackMode: 'exam',
       timerMode: 'none',
     });
-    showToast('Đã áp dụng: Tổng ôn 14 chủ đề · 40 câu (10 câu/dạng).', 'success');
+    showToast(`Đã áp dụng: Tổng ôn ${allTopicIds.length} chủ đề · 40 câu (10 câu/dạng).`, 'success');
   } else if (presetName === 'mock_exam') {
     updateSettings({
       selectedTopics: currentTopics,
@@ -1332,10 +1332,12 @@ function bindEvents() {
         }
         break;
       }
-      case 'confirm-reset-seen-all':
+      case 'confirm-reset-seen-all': {
+        const total = state.manifest?.totalQuestions || 0;
+        const totalLabel = total > 0 ? `Tất cả ${formatNumber(total)} câu hỏi` : 'Tất cả câu hỏi';
         openConfirmModal({
           title: 'Đặt lại toàn bộ câu đã làm?',
-          message: 'Tất cả 2.800 câu hỏi sẽ được đánh dấu lại là "chưa làm". Điểm thống kê và lịch sử vẫn giữ nguyên.',
+          message: `${totalLabel} sẽ được đánh dấu lại là "chưa làm". Điểm thống kê và lịch sử vẫn giữ nguyên.`,
           okLabel: 'Đặt lại tất cả',
           danger: false,
           onConfirm: () => {
@@ -1346,6 +1348,7 @@ function bindEvents() {
           },
         });
         break;
+      }
       case 'confirm-clear-all':
         openConfirmModal({
           title: 'Xóa toàn bộ dữ liệu học tập?',

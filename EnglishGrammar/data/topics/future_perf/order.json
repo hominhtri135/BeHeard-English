@@ -1,0 +1,1286 @@
+{
+  "topic": "future_perf",
+  "mode": "order",
+  "schemaVersion": 2,
+  "items": [
+    {
+      "id": "fp_order_0001",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "affirmative_by_deadline",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "have",
+        "the",
+        "I'll",
+        "by",
+        "dishes",
+        "washed",
+        "nine"
+      ],
+      "a": "I'll have washed the dishes by nine.",
+      "altAnswers": [
+        "By nine, I'll have washed the dishes."
+      ],
+      "exp": "Câu khẳng định tương lai hoàn thành: 'I'll have + V3 (washed) + tân ngữ (the dishes) + by nine'. Cụm thời gian 'by nine' có thể đặt ở cuối câu hoặc đảo lên đầu kèm dấu phẩy. Đừng quên 'have' sau 'I'll'—người Việt hay nhầm nói 'I'll washed'.",
+      "trans": "Trước chín giờ mình sẽ đã rửa xong bát đĩa rồi.",
+      "tip": "Khi nói chuyện tự nhiên ở Mỹ, 'I'll have' nối âm nghe rất nhẹ: /aɪl əv/, còn đuôi '-ed' của 'washed' đọc là /t/ (/wɑːʃt/)."
+    },
+    {
+      "id": "fp_order_0002",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "negative_wont_have",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "won't",
+        "Sam",
+        "yet",
+        "have",
+        "up",
+        "woken"
+      ],
+      "a": "Sam won't have woken up yet.",
+      "exp": "Phủ định tương lai hoàn thành dùng 'won't have + V3' ('woken up') kết hợp 'yet' ở cuối câu. Động từ 'wake' là bất quy tắc ('wake – woke – woken'), tránh nhầm sang V2 'woke'.",
+      "trans": "Sam vẫn sẽ chưa tỉnh dậy đâu."
+    },
+    {
+      "id": "fp_order_0003",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "yn_question",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "charged",
+        "will",
+        "your",
+        "by",
+        "have",
+        "scooter",
+        "you",
+        "noon",
+        "?"
+      ],
+      "a": "Will you have charged your scooter by noon?",
+      "exp": "Câu hỏi Yes/No đảo 'Will' lên trước chủ ngữ: 'Will + you + have + V3 (charged) + your scooter + by noon?'. Giữ nguyên 'have' đứng ngay sau chủ ngữ 'you', không đảo cả cụm 'will have' lên đầu.",
+      "trans": "Đến trưa bạn sẽ đã sạc xong xe máy điện chưa?",
+      "tip": "Từ 'scooter' trong giọng Mỹ có flap-t mềm và âm r cuối rõ: /ˈskuːtər/ (gần như /ˈskuːɾər/)."
+    },
+    {
+      "id": "fp_order_0004",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "already_yet_placement",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "recycling",
+        "out",
+        "already",
+        "taken",
+        "have",
+        "will",
+        "the",
+        "Leo"
+      ],
+      "a": "Leo will have already taken out the recycling.",
+      "altAnswers": [
+        "Leo will already have taken out the recycling.",
+        "Leo will have already taken the recycling out.",
+        "Leo will already have taken the recycling out.",
+        "Leo will have taken out the recycling already.",
+        "Leo will have taken the recycling out already."
+      ],
+      "exp": "Cụm động từ tách được 'take out the recycling' (mang đồ tái chế ra bỏ) đi với V3 'taken'. Trạng từ 'already' có thể đứng giữa 'will' và 'have', ngay sau 'have', hoặc cuối câu trong tiếng Anh Mỹ giao tiếp.",
+      "trans": "Leo sẽ đã mang đồ tái chế ra ngoài bỏ sẵn rồi."
+    },
+    {
+      "id": "fp_order_0005",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "before_when_clause",
+      "context": "daily_life",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "have",
+        "arrives",
+        "the",
+        "before",
+        "we'll",
+        "hallway",
+        "the",
+        "mopped",
+        "inspector",
+        "apartment"
+      ],
+      "a": "We'll have mopped the apartment hallway before the inspector arrives.",
+      "altAnswers": [
+        "Before the inspector arrives, we'll have mopped the apartment hallway.",
+        "We'll have mopped the hallway before the apartment inspector arrives.",
+        "Before the apartment inspector arrives, we'll have mopped the hallway."
+      ],
+      "exp": "Mệnh đề 'before' chia hiện tại đơn ('the inspector arrives'—không dùng 'will'), còn mệnh đề chính chia tương lai hoàn thành ('we'll have mopped'). Lưu ý 'apartment' làm danh từ bổ nghĩa đứng trước 'hallway', và khi đảo 'Before...' lên đầu phải có dấu phẩy.",
+      "trans": "Tụi mình sẽ đã lau sạch hành lang căn hộ trước khi nhân viên kiểm tra đến.",
+      "tip": "Đọc 'inspector' rõ âm r cuối theo giọng Mỹ: /ɪnˈspɛktər/, còn 'apartment' nhấn âm hai: /əˈpɑːrtmənt/."
+    },
+    {
+      "id": "fp_order_0006",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "irregular_participle",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "by",
+        "will",
+        "Mom",
+        "gotten",
+        "back",
+        "five",
+        "have"
+      ],
+      "a": "Mom will have gotten back by five.",
+      "altAnswers": [
+        "By five, Mom will have gotten back."
+      ],
+      "exp": "Tiếng Anh Mỹ dùng 'gotten' làm V3 của 'get' ('will have gotten back' = sẽ đã quay về). Nhớ dùng 'have' nguyên mẫu sau 'will' dù chủ ngữ là 'Mom' (ngôi thứ ba số ít).",
+      "trans": "Trước năm giờ mẹ sẽ đã về lại nhà rồi."
+    },
+    {
+      "id": "fp_order_0007",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "affirmative_by_deadline",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "by",
+        "all",
+        "we'll",
+        "have",
+        "Sunday",
+        "the",
+        "gifts",
+        "wrapped"
+      ],
+      "a": "We'll have wrapped all the gifts by Sunday.",
+      "altAnswers": [
+        "By Sunday, we'll have wrapped all the gifts."
+      ],
+      "exp": "Trật tự chuẩn: 'We'll have + V3 (wrapped) + all the gifts + by Sunday'. Cụm 'all the + danh từ số nhiều' đặt 'all' trước 'the', và chữ 'w' trong 'wrapped' là âm câm.",
+      "trans": "Đến Chủ Nhật tụi mình sẽ đã gói xong toàn bộ quà tặng rồi.",
+      "tip": "Động từ 'wrapped' có chữ 'w' câm và đuôi '-ed' đọc là /t/: /ræpt/. Cụm 'we'll have' nối gọn thành /wiːl əv/."
+    },
+    {
+      "id": "fp_order_0008",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "duration_by_future",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "for",
+        "been",
+        "married",
+        "years",
+        "they'll",
+        "ten",
+        "June",
+        "have",
+        "by"
+      ],
+      "a": "They'll have been married for ten years by June.",
+      "altAnswers": [
+        "By June, they'll have been married for ten years."
+      ],
+      "exp": "Diễn tả thời gian kết hôn tính đến tháng Sáu tới dùng 'will have been married + for + khoảng thời gian + by + mốc tương lai'. Lưu ý dùng 'for' (không dùng 'since') trước 'ten years'.",
+      "trans": "Đến tháng Sáu là họ sẽ kết hôn được mười năm rồi."
+    },
+    {
+      "id": "fp_order_0009",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "yn_question",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "the",
+        "have",
+        "will",
+        "texted",
+        "you",
+        "party",
+        "Nora",
+        "before",
+        "?"
+      ],
+      "a": "Will you have texted Nora before the party?",
+      "exp": "Câu hỏi Yes/No ở tương lai hoàn thành: 'Will + you + have + texted + Nora + before the party?'. Động từ 'text' thêm '-ed' thành 'texted', theo sau là tân ngữ trực tiếp 'Nora' (không cần giới từ 'to').",
+      "trans": "Bạn sẽ đã nhắn tin cho Nora trước bữa tiệc chưa?",
+      "tip": "Từ 'party' giọng Mỹ đọc rõ âm r và flap-t mềm: /ˈpɑːrti/ (nghe như /ˈpɑːrɾi/), còn 'texted' đọc là /ˈtɛkstɪd/."
+    },
+    {
+      "id": "fp_order_0010",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "by_the_time_clause",
+      "context": "family_friends",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "by",
+        "the",
+        "time",
+        "calls",
+        "will",
+        "fallen",
+        "asleep",
+        "Grandpa",
+        "have",
+        "Dad"
+      ],
+      "a": "By the time Dad calls, Grandpa will have fallen asleep.",
+      "altAnswers": [
+        "Grandpa will have fallen asleep by the time Dad calls.",
+        "By the time Grandpa calls, Dad will have fallen asleep.",
+        "Dad will have fallen asleep by the time Grandpa calls."
+      ],
+      "exp": "Cấu trúc 'By the time + S + V (hiện tại đơn), S + will have + V3' ('fallen asleep'). Vì cả 'Dad' và 'Grandpa' đều là danh từ số ít có thể hoán đổi vai trò hợp lý về ngữ pháp, hệ thống chấp nhận cả hai chiều.",
+      "trans": "Đến lúc bố gọi điện thì ông nội sẽ đã ngủ thiếp đi mất rồi."
+    },
+    {
+      "id": "fp_order_0011",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "affirmative_by_deadline",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "cooled",
+        "the",
+        "have",
+        "soup",
+        "by",
+        "will",
+        "then"
+      ],
+      "a": "The soup will have cooled by then.",
+      "altAnswers": [
+        "By then, the soup will have cooled."
+      ],
+      "exp": "Câu khẳng định tương lai hoàn thành: 'The soup + will have + cooled + by then'. Mốc 'by then' (= trước lúc đó) là dấu hiệu cực kỳ tự nhiên trong hội thoại để tránh lặp lại giờ giấc đã nói ở câu trước.",
+      "trans": "Đến lúc đó thì súp sẽ đã nguội rồi.",
+      "tip": "Đuôi '-ed' của 'cooled' đọc là /d/ (/kuːld/), đừng bật thêm âm 'ịt'. Cụm 'by then' (/baɪ ðɛn/) giúp câu nói gọn hơn nhiều."
+    },
+    {
+      "id": "fp_order_0012",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "negative_wont_have",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "the",
+        "won't",
+        "yet",
+        "risen",
+        "dough",
+        "have"
+      ],
+      "a": "The dough won't have risen yet.",
+      "exp": "Động từ bất quy tắc 'rise' (nở bột) chia là 'rise – rose – risen'. Câu phủ định đặt 'won't have + risen' sau chủ ngữ 'The dough' và 'yet' ở cuối câu.",
+      "trans": "Bột làm bánh vẫn sẽ chưa nở xong đâu."
+    },
+    {
+      "id": "fp_order_0013",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "irregular_participle",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "by",
+        "have",
+        "Mai",
+        "made",
+        "will",
+        "eight",
+        "pancakes",
+        "blueberry"
+      ],
+      "a": "Mai will have made blueberry pancakes by eight.",
+      "altAnswers": [
+        "By eight, Mai will have made blueberry pancakes."
+      ],
+      "exp": "Chủ ngữ 'Mai' + 'will have made' (V3 của 'make') + cụm danh từ 'blueberry pancakes' + 'by eight'. Nhớ đặt danh từ chỉ hương vị 'blueberry' trước 'pancakes' và luôn dùng 'have' (không dùng 'has') sau 'will'.",
+      "trans": "Trước tám giờ Mai sẽ đã làm xong bánh kếp việt quất rồi.",
+      "tip": "Từ 'blueberry' giọng Mỹ nhấn âm một và đọc rõ âm r: /ˈbluːˌbɛri/ (khác giọng Anh rút gọn)."
+    },
+    {
+      "id": "fp_order_0014",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "already_yet_placement",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "bakery",
+        "already",
+        "closed",
+        "will",
+        "have",
+        "the",
+        "midnight",
+        "by"
+      ],
+      "a": "The bakery will have already closed by midnight.",
+      "altAnswers": [
+        "The bakery will already have closed by midnight.",
+        "The bakery will have closed already by midnight.",
+        "The bakery will have closed by midnight already.",
+        "By midnight, the bakery will have already closed.",
+        "By midnight, the bakery will already have closed.",
+        "By midnight, the bakery will have closed already."
+      ],
+      "exp": "Tiệm bánh đóng cửa trước nửa đêm: 'The bakery will have already closed by midnight'. Có thể đặt 'already' trước hoặc sau 'have', và đảo 'By midnight,' lên đầu câu.",
+      "trans": "Đến nửa đêm thì tiệm bánh sẽ đã đóng cửa rồi."
+    },
+    {
+      "id": "fp_order_0015",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "wh_question",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "how",
+        "pies",
+        "many",
+        "will",
+        "have",
+        "baked",
+        "before",
+        "Emma",
+        "Thanksgiving",
+        "?"
+      ],
+      "a": "How many pies will Emma have baked before Thanksgiving?",
+      "altAnswers": [
+        "Before Thanksgiving, how many pies will Emma have baked?"
+      ],
+      "exp": "Câu hỏi số lượng ở tương lai hoàn thành: 'How many + danh từ số nhiều (pies) + will + S (Emma) + have + V3 (baked) + before Thanksgiving?'. Nhớ đừng tách rời 'How many pies' và không đưa 'have' lên trước 'Emma'.",
+      "trans": "Emma sẽ đã nướng bao nhiêu chiếc bánh nướng trước lễ Tạ ơn?",
+      "tip": "Từ 'before' phát âm rõ âm r cuối theo giọng Mỹ: /bɪˈfɔːr/, còn 'Thanksgiving' nhấn âm hai: /ˌθæŋksˈɡɪvɪŋ/."
+    },
+    {
+      "id": "fp_order_0016",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "irregular_participle",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "have",
+        "sent",
+        "Friday",
+        "by",
+        "the",
+        "I'll",
+        "memo"
+      ],
+      "a": "I'll have sent the memo by Friday.",
+      "altAnswers": [
+        "By Friday, I'll have sent the memo."
+      ],
+      "exp": "Động từ bất quy tắc 'send' có V3 là 'sent' ('send – sent – sent'). Tránh nhầm sang 'sended' (sai hoàn toàn). 'By Friday' có thể đặt cuối hoặc đầu câu kèm dấu phẩy.",
+      "trans": "Trước thứ Sáu mình sẽ đã gửi bản thông báo nội bộ rồi."
+    },
+    {
+      "id": "fp_order_0017",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "negative_wont_have",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "replied",
+        "have",
+        "HR",
+        "won't",
+        "tomorrow",
+        "by"
+      ],
+      "a": "HR won't have replied by tomorrow.",
+      "altAnswers": [
+        "By tomorrow, HR won't have replied."
+      ],
+      "exp": "Phủ định tương lai hoàn thành với 'HR' (phòng Nhân sự): 'HR won't have replied by tomorrow'. Lưu ý 'reply' đổi 'y' thành 'i' rồi thêm '-ed' ('replied'), và không dùng 'won't has'.",
+      "trans": "Đến ngày mai phòng Nhân sự sẽ chưa kịp phản hồi đâu.",
+      "tip": "Chữ viết tắt 'HR' (Human Resources) đọc tách hai chữ cái nhấn âm hai: /ˌeɪtʃ ˈɑːr/ (nhớ cong lưỡi ở 'R')."
+    },
+    {
+      "id": "fp_order_0018",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "yn_question",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "draft",
+        "have",
+        "will",
+        "the",
+        "reviewed",
+        "before",
+        "our",
+        "call",
+        "Kevin",
+        "?"
+      ],
+      "a": "Will Kevin have reviewed the draft before our call?",
+      "altAnswers": [
+        "Will Kevin have reviewed our draft before the call?"
+      ],
+      "exp": "Câu hỏi Yes/No: 'Will + Kevin + have + reviewed (V3) + the draft + before our call?'. Nhớ đảo 'Will' lên đầu câu và giữ 'have reviewed' đứng sau chủ ngữ 'Kevin'.",
+      "trans": "Kevin sẽ đã xem qua bản nháp trước cuộc gọi của tụi mình chưa?"
+    },
+    {
+      "id": "fp_order_0019",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "duration_by_future",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "led",
+        "have",
+        "this",
+        "for",
+        "will",
+        "department",
+        "years",
+        "Sarah",
+        "five"
+      ],
+      "a": "Sarah will have led this department for five years.",
+      "exp": "Động từ 'lead' (dẫn dắt) chia bất quy tắc 'lead – led – led' (cẩn thận đừng viết nhầm 'lead' hay 'leaded'!). 'For five years' diễn tả tổng thời gian dẫn dắt tính đến mốc tương lai.",
+      "trans": "Sarah sẽ đã dẫn dắt phòng ban này được năm năm rồi.",
+      "tip": "Chú ý 'led' đọc là /lɛd/ (âm e ngắn), khác 'lead' /liːd/. Từ 'department' có âm r rõ ở âm hai: /dɪˈpɑːrtmənt/."
+    },
+    {
+      "id": "fp_order_0020",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "by_the_time_clause",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "the",
+        "by",
+        "time",
+        "join",
+        "they",
+        "Slack",
+        "updated",
+        "we'll",
+        "the",
+        "roadmap",
+        "have"
+      ],
+      "a": "By the time they join Slack, we'll have updated the roadmap.",
+      "altAnswers": [
+        "We'll have updated the roadmap by the time they join Slack."
+      ],
+      "exp": "Mệnh đề 'By the time they join Slack' dùng hiện tại đơn (không dùng 'will join'), mệnh đề chính dùng tương lai hoàn thành 'we'll have updated the roadmap'. Khi 'By the time...' đứng đầu câu, nhớ thêm dấu phẩy ngăn cách.",
+      "trans": "Đến lúc họ tham gia Slack thì tụi mình sẽ đã cập nhật xong lộ trình rồi."
+    },
+    {
+      "id": "fp_order_0021",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "affirmative_by_deadline",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "graduated",
+        "have",
+        "Linh",
+        "by",
+        "will",
+        "July"
+      ],
+      "a": "Linh will have graduated by July.",
+      "altAnswers": [
+        "By July, Linh will have graduated."
+      ],
+      "exp": "Cấu trúc gọn chuẩn: 'Linh + will have + graduated + by July'. Không chia 'will has' dù chủ ngữ là tên riêng số ít 'Linh'.",
+      "trans": "Đến tháng Bảy Linh sẽ đã tốt nghiệp rồi.",
+      "tip": "Trong tiếng Anh Mỹ, 'graduated' có âm /dʒu/ và đọc 4 âm tiết: /ˈɡrædʒuˌeɪtɪd/ (t nhẹ thành /ɾ/)."
+    },
+    {
+      "id": "fp_order_0022",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "irregular_participle",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "by",
+        "book",
+        "have",
+        "Monday",
+        "read",
+        "that",
+        "she'll"
+      ],
+      "a": "She'll have read that book by Monday.",
+      "altAnswers": [
+        "By Monday, she'll have read that book."
+      ],
+      "exp": "Động từ 'read' viết giống nhau cả 3 cột ('read – read – read'), nhưng V2 và V3 đọc là /rɛd/ (giống màu đỏ 'red'). Cấu trúc: 'She'll have read that book by Monday'.",
+      "trans": "Trước thứ Hai cô ấy sẽ đã đọc xong cuốn sách đó rồi."
+    },
+    {
+      "id": "fp_order_0023",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "negative_wont_have",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "have",
+        "essays",
+        "the",
+        "our",
+        "graded",
+        "won't",
+        "yet",
+        "teacher"
+      ],
+      "a": "Our teacher won't have graded the essays yet.",
+      "altAnswers": [
+        "The teacher won't have graded our essays yet."
+      ],
+      "exp": "Phủ định tương lai hoàn thành: 'Our teacher + won't have + graded (V3) + the essays + yet'. Trong tiếng Anh Mỹ, chấm bài tập/bài luận dùng động từ 'grade' (thay vì 'mark' của Anh-Anh).",
+      "trans": "Thầy cô của tụi mình vẫn sẽ chưa chấm xong các bài luận đâu.",
+      "tip": "Người Mỹ nói 'grade papers / grade essays' (/ɡreɪd ˈɛseɪz/), còn 'teacher' đọc cong lưỡi âm cuối: /ˈtiːtʃər/."
+    },
+    {
+      "id": "fp_order_0024",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "wh_question",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "what",
+        "you",
+        "learned",
+        "have",
+        "December",
+        "will",
+        "by",
+        "?"
+      ],
+      "a": "What will you have learned by December?",
+      "altAnswers": [
+        "By December, what will you have learned?"
+      ],
+      "exp": "Câu hỏi Wh- với 'What': 'What + will + you + have + learned + by December?'. Tiếng Anh Mỹ ưa dùng dạng có quy tắc 'learned' hơn là 'learnt' (Anh-Anh).",
+      "trans": "Đến tháng Mười Hai bạn sẽ đã học được những gì?"
+    },
+    {
+      "id": "fp_order_0025",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "passive_future_perf",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "been",
+        "results",
+        "scholarship",
+        "the",
+        "by",
+        "posted",
+        "have",
+        "October",
+        "will",
+        "online"
+      ],
+      "a": "The scholarship results will have been posted online by October.",
+      "altAnswers": [
+        "By October, the scholarship results will have been posted online."
+      ],
+      "exp": "Câu bị động tương lai hoàn thành: 'The scholarship results + will have been + posted (V3) + online + by October'. Nhớ trật tự chuẩn 'will have been + V3' và đặt 'scholarship' trước 'results'.",
+      "trans": "Kết quả học bổng sẽ đã được đăng trực tuyến trước tháng Mười.",
+      "tip": "Từ 'scholarship' nhấn âm một (/ˈskɑːlərʃɪp/), còn 'October' có âm r cuối rõ: /ɑːkˈtoʊbər/."
+    },
+    {
+      "id": "fp_order_0026",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "affirmative_by_deadline",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "train",
+        "the",
+        "departed",
+        "seven",
+        "will",
+        "by",
+        "have"
+      ],
+      "a": "The train will have departed by seven.",
+      "altAnswers": [
+        "By seven, the train will have departed."
+      ],
+      "exp": "Cấu trúc khẳng định: 'The train + will have + departed + by seven'. Động từ 'depart' (khởi hành) dùng phổ biến cho tàu hỏa và máy bay, không cần tân ngữ theo sau.",
+      "trans": "Trước bảy giờ chuyến tàu sẽ đã khởi hành rồi."
+    },
+    {
+      "id": "fp_order_0027",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "yn_question",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "packed",
+        "will",
+        "have",
+        "bags",
+        "your",
+        "you",
+        "?"
+      ],
+      "a": "Will you have packed your bags?",
+      "exp": "Câu hỏi Yes/No ngắn gọn ở tương lai hoàn thành: 'Will + you + have + packed + your bags?'. Người Việt hay quên đảo 'Will' hoặc bỏ thiếu 'have' thành 'Will you packed?'.",
+      "trans": "Lúc đó bạn sẽ đã xếp xong hành lý chưa?",
+      "tip": "Khi đọc 'packed your', người Mỹ nối âm /t/ với /j/ hơi nhẹ hoặc tách gọn /pækt jʊr/, còn 'bags' kết thúc bằng âm /z/ (/bæɡz/)."
+    },
+    {
+      "id": "fp_order_0028",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "irregular_participle",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "already",
+        "will",
+        "have",
+        "gone",
+        "through",
+        "they",
+        "airport",
+        "security"
+      ],
+      "a": "They will have already gone through airport security.",
+      "altAnswers": [
+        "They will already have gone through airport security.",
+        "They will have gone through airport security already."
+      ],
+      "exp": "Động từ bất quy tắc 'go' chia 'go – went – gone'. Cụm 'go through airport security' nghĩa là qua cổng kiểm tra an ninh sân bay. 'Already' đặt trước hoặc sau 'have' đều đúng chuẩn.",
+      "trans": "Họ sẽ đã đi qua cửa kiểm tra an ninh sân bay rồi."
+    },
+    {
+      "id": "fp_order_0029",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "before_when_clause",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "passport",
+        "have",
+        "will",
+        "renewed",
+        "his",
+        "before",
+        "Nam",
+        "August"
+      ],
+      "a": "Nam will have renewed his passport before August.",
+      "altAnswers": [
+        "Before August, Nam will have renewed his passport."
+      ],
+      "exp": "Hành động gia hạn hộ chiếu hoàn thành trước tháng Tám: 'Nam + will have + renewed (V3) + his passport + before August'. Lưu ý dùng 'renew' (gia hạn giấy tờ) chứ không dùng 'extend' cho hộ chiếu hết hạn.",
+      "trans": "Nam sẽ đã gia hạn xong hộ chiếu trước tháng Tám.",
+      "tip": "Từ 'passport' trong giọng Mỹ đọc âm a bẹt /æ/ và âm r rõ: /ˈpæspɔːrt/ (khác giọng Anh /ˈpɑːspɔːt/)."
+    },
+    {
+      "id": "fp_order_0030",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "by_the_time_clause",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "by",
+        "the",
+        "time",
+        "ferry",
+        "docks",
+        "the",
+        "will",
+        "rented",
+        "a",
+        "car",
+        "we",
+        "have"
+      ],
+      "a": "By the time the ferry docks, we will have rented a car.",
+      "altAnswers": [
+        "We will have rented a car by the time the ferry docks."
+      ],
+      "exp": "Mệnh đề 'By the time the ferry docks' chia hiện tại đơn (chủ ngữ số ít 'the ferry' → 'docks', không thêm 'will'). Mệnh đề chính dùng 'we will have rented a car'.",
+      "trans": "Đến lúc phà cập bến thì tụi mình sẽ đã thuê xong một chiếc ô tô rồi."
+    },
+    {
+      "id": "fp_order_0031",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "irregular_participle",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "will",
+        "bought",
+        "have",
+        "groceries",
+        "Ben",
+        "noon",
+        "by"
+      ],
+      "a": "Ben will have bought groceries by noon.",
+      "altAnswers": [
+        "By noon, Ben will have bought groceries."
+      ],
+      "exp": "Động từ bất quy tắc 'buy' có V3 là 'bought' ('buy – bought – bought'). Tránh lỗi phổ biến thêm '-ed' thành 'buyed'.",
+      "trans": "Trước trưa Ben sẽ đã mua xong đồ tạp hóa rồi.",
+      "tip": "Người Mỹ thường đọc 'groceries' gọn thành /ˈɡroʊsəriz/ hoặc /ˈɡroʊʃriz/, còn 'bought' có âm 'gh' câm: /bɔːt/."
+    },
+    {
+      "id": "fp_order_0032",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "negative_wont_have",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "paid",
+        "won't",
+        "off",
+        "yet",
+        "have",
+        "the",
+        "loan",
+        "I"
+      ],
+      "a": "I won't have paid off the loan yet.",
+      "altAnswers": [
+        "I won't have paid the loan off yet."
+      ],
+      "exp": "Cụm động từ tách được 'pay off' (trả hết nợ) dùng V3 'paid' ('pay – paid – paid', đừng viết nhầm 'payed'!). 'Yet' đứng cuối câu phủ định.",
+      "trans": "Lúc đó mình vẫn sẽ chưa trả hết khoản vay đâu."
+    },
+    {
+      "id": "fp_order_0033",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "already_yet_placement",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "delivered",
+        "will",
+        "the",
+        "have",
+        "package",
+        "already",
+        "courier",
+        "the"
+      ],
+      "a": "The courier will have already delivered the package.",
+      "altAnswers": [
+        "The courier will already have delivered the package.",
+        "The courier will have delivered the package already."
+      ],
+      "exp": "Trật tự chuẩn: 'The courier + will have already delivered + the package' (hoặc 'will already have delivered'). Nhớ đặt mạo từ 'the' trước cả hai danh từ đếm được số ít 'courier' và 'package'.",
+      "trans": "Nhân viên giao hàng sẽ đã giao kiện hàng xong rồi.",
+      "tip": "Từ 'courier' giọng Mỹ đọc là /ˈkɜːriər/ (hoặc /ˈkʊriər/), rõ âm r cuối; trong đời sống thường ngày cũng hay nói 'delivery driver'."
+    },
+    {
+      "id": "fp_order_0034",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "yn_question",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "will",
+        "saved",
+        "for",
+        "have",
+        "a",
+        "you",
+        "enough",
+        "laptop",
+        "?"
+      ],
+      "a": "Will you have saved enough for a laptop?",
+      "exp": "Câu hỏi Yes/No ở tương lai hoàn thành: 'Will + you + have + saved + enough + for a laptop?'. 'Enough' đóng vai trò đại từ đứng ngay sau động từ 'saved' (= tiết kiệm đủ tiền).",
+      "trans": "Lúc đó bạn sẽ đã tiết kiệm đủ tiền mua một chiếc laptop chưa?"
+    },
+    {
+      "id": "fp_order_0035",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "passive_future_perf",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "refund",
+        "your",
+        "been",
+        "by",
+        "will",
+        "Wednesday",
+        "processed",
+        "have",
+        "morning"
+      ],
+      "a": "Your refund will have been processed by Wednesday morning.",
+      "altAnswers": [
+        "By Wednesday morning, your refund will have been processed."
+      ],
+      "exp": "Khoản tiền hoàn ('your refund') được xử lý → bị động tương lai hoàn thành: 'will have been + processed (V3)'. Cụm 'by Wednesday morning' có thể đặt đầu câu kèm dấu phẩy.",
+      "trans": "Khoản hoàn tiền của bạn sẽ đã được xử lý xong trước sáng thứ Tư.",
+      "tip": "Từ 'refund' khi là danh từ nhấn âm một: /ˈriːfʌnd/. Từ 'Wednesday' có chữ 'd' đầu câm, chỉ đọc 2 âm tiết: /ˈwɛnzdeɪ/."
+    },
+    {
+      "id": "fp_order_0036",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "affirmative_by_deadline",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "finished",
+        "by",
+        "workout",
+        "have",
+        "my",
+        "I'll",
+        "seven"
+      ],
+      "a": "I'll have finished my workout by seven.",
+      "altAnswers": [
+        "By seven, I'll have finished my workout."
+      ],
+      "exp": "Cấu trúc khẳng định: 'I'll have + finished + my workout + by seven'. Lưu ý danh từ 'workout' viết liền một chữ (khác cụm động từ 'work out' viết tách hai chữ).",
+      "trans": "Trước bảy giờ mình sẽ đã tập xong buổi tập thể dục rồi."
+    },
+    {
+      "id": "fp_order_0037",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "irregular_participle",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "swum",
+        "twenty",
+        "will",
+        "by",
+        "laps",
+        "have",
+        "six",
+        "Maya"
+      ],
+      "a": "Maya will have swum twenty laps by six.",
+      "altAnswers": [
+        "By six, Maya will have swum twenty laps."
+      ],
+      "exp": "Động từ bất quy tắc 'swim' chia 'swim – swam – swum'. Sau 'will have' phải dùng V3 'swum', đừng nhầm với V2 'swam'. Cụm 'by six' có thể đảo lên đầu câu kèm dấu phẩy.",
+      "trans": "Trước sáu giờ Maya sẽ đã bơi xong hai mươi vòng hồ.",
+      "tip": "Phân biệt rõ nguyên âm: 'swam' /swæm/ (V2) vs 'swum' /swʌm/ (V3). Trong bơi lội Mỹ, 'lap' (/læp/) là một lượt bơi dọc hồ."
+    },
+    {
+      "id": "fp_order_0038",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "negative_wont_have",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "his",
+        "won't",
+        "by",
+        "recovered",
+        "from",
+        "Friday",
+        "cold",
+        "have",
+        "Jake"
+      ],
+      "a": "Jake won't have recovered from his cold by Friday.",
+      "altAnswers": [
+        "By Friday, Jake won't have recovered from his cold."
+      ],
+      "exp": "Động từ 'recover' luôn đi với giới từ 'from' (hồi phục khỏi bệnh gì). Phủ định tương lai hoàn thành: 'Jake won't have recovered from his cold by Friday'.",
+      "trans": "Đến thứ Sáu Jake vẫn sẽ chưa khỏi hẳn cơn cảm lạnh đâu."
+    },
+    {
+      "id": "fp_order_0039",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "irregular_participle",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "broken",
+        "will",
+        "have",
+        "record",
+        "the",
+        "by",
+        "school",
+        "fall",
+        "Chloe"
+      ],
+      "a": "Chloe will have broken the school record by fall.",
+      "altAnswers": [
+        "By fall, Chloe will have broken the school record."
+      ],
+      "exp": "Cụm 'break a record' (phá kỷ lục) chia V3 là 'broken' ('break – broke – broken'). Tiếng Anh Mỹ dùng 'fall' (mùa thu) tự nhiên hơn 'autumn'.",
+      "trans": "Đến mùa thu Chloe sẽ đã phá vỡ kỷ lục của trường rồi.",
+      "tip": "Danh từ 'record' nhấn âm một: /ˈrɛkərd/ (khác động từ 'record' nhấn âm hai: /rɪˈkɔːrd/)."
+    },
+    {
+      "id": "fp_order_0040",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "before_when_clause",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "before",
+        "have",
+        "the",
+        "will",
+        "Coach",
+        "starts",
+        "picked",
+        "season",
+        "our",
+        "starters"
+      ],
+      "a": "Coach will have picked our starters before the season starts.",
+      "altAnswers": [
+        "Before the season starts, Coach will have picked our starters.",
+        "Coach will have picked the starters before our season starts.",
+        "Before our season starts, Coach will have picked the starters."
+      ],
+      "exp": "Mệnh đề 'before the season starts' chia hiện tại đơn (không có 'will'), mệnh đề chính dùng tương lai hoàn thành 'Coach will have picked our starters' (đội hình xuất phát).",
+      "trans": "Huấn luyện viên sẽ đã chọn xong đội hình đá chính trước khi mùa giải khởi tranh."
+    },
+    {
+      "id": "fp_order_0041",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "affirmative_by_deadline",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "storm",
+        "the",
+        "midnight",
+        "passed",
+        "by",
+        "will",
+        "have"
+      ],
+      "a": "The storm will have passed by midnight.",
+      "altAnswers": [
+        "By midnight, the storm will have passed."
+      ],
+      "exp": "Cơn bão đi qua trước nửa đêm: 'The storm + will have + passed + by midnight'. Đừng nhầm động từ 'passed' (V3 của 'pass') với giới từ/danh từ 'past'.",
+      "trans": "Trước nửa đêm cơn bão sẽ đã đi qua rồi.",
+      "tip": "Từ 'storm' đọc rõ âm r giọng Mỹ: /stɔːrm/, còn 'passed' kết thúc bằng âm /t/: /pæst/."
+    },
+    {
+      "id": "fp_order_0042",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "irregular_participle",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "frozen",
+        "will",
+        "lake",
+        "have",
+        "January",
+        "the",
+        "by"
+      ],
+      "a": "The lake will have frozen by January.",
+      "altAnswers": [
+        "By January, the lake will have frozen."
+      ],
+      "exp": "Động từ bất quy tắc 'freeze' (đóng băng) chia 'freeze – froze – frozen'. Sau 'will have' bắt buộc dùng V3 'frozen', không dùng V2 'froze'.",
+      "trans": "Đến tháng Một mặt hồ sẽ đã đóng băng rồi."
+    },
+    {
+      "id": "fp_order_0043",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "affirmative_by_deadline",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "melted",
+        "have",
+        "afternoon",
+        "snow",
+        "the",
+        "by",
+        "will"
+      ],
+      "a": "The snow will have melted by afternoon.",
+      "altAnswers": [
+        "By afternoon, the snow will have melted."
+      ],
+      "exp": "Trật tự chuẩn tương lai hoàn thành: 'The snow + will have + melted + by afternoon'. 'Snow' là danh từ không đếm được nhưng vẫn dùng 'will have' (không chia 'has').",
+      "trans": "Đến chiều tuyết sẽ đã tan hết rồi.",
+      "tip": "Đuôi '-ed' sau âm /t/ trong 'melted' đọc thành một âm tiết riêng /ɪd/: /ˈmɛltɪd/. Từ 'afternoon' nhấn âm cuối: /ˌæftərˈnuːn/."
+    },
+    {
+      "id": "fp_order_0044",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "negative_wont_have",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "trails",
+        "won't",
+        "have",
+        "the",
+        "Saturday",
+        "dried",
+        "by",
+        "muddy"
+      ],
+      "a": "The muddy trails won't have dried by Saturday.",
+      "altAnswers": [
+        "By Saturday, the muddy trails won't have dried."
+      ],
+      "exp": "Phủ định tương lai hoàn thành: 'The muddy trails + won't have + dried (V3) + by Saturday'. Tính từ 'muddy' (lầy lội) đứng trước danh từ 'trails' (đường mòn), và 'dry' đổi 'y' thành 'ied'.",
+      "trans": "Đến thứ Bảy mấy con đường mòn lầy lội vẫn sẽ chưa khô đâu."
+    },
+    {
+      "id": "fp_order_0045",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "before_when_clause",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "have",
+        "reached",
+        "we'll",
+        "sunset",
+        "before",
+        "campground",
+        "the"
+      ],
+      "a": "We'll have reached the campground before sunset.",
+      "altAnswers": [
+        "Before sunset, we'll have reached the campground."
+      ],
+      "exp": "Động từ 'reach' (đến nơi) không đi với giới từ 'to' hay 'at'—đặt thẳng tân ngữ 'the campground' sau 'reached'. 'Before sunset' có thể đảo lên đầu câu kèm dấu phẩy.",
+      "trans": "Tụi mình sẽ đã tới khu cắm trại trước hoàng hôn rồi.",
+      "tip": "Đuôi '-ed' của 'reached' đọc là /t/ (/riːtʃt/). Người Mỹ rất hay nói 'campground' (/ˈkæmpɡraʊnd/) cho bãi cắm trại chính thức."
+    },
+    {
+      "id": "fp_order_0046",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "irregular_participle",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "seen",
+        "by",
+        "that",
+        "will",
+        "have",
+        "everyone",
+        "clip",
+        "noon"
+      ],
+      "a": "Everyone will have seen that clip by noon.",
+      "altAnswers": [
+        "By noon, everyone will have seen that clip."
+      ],
+      "exp": "Động từ bất quy tắc 'see' chia 'see – saw – seen'. Sau 'everyone will have' dùng V3 'seen', tránh lỗi nhầm V2 'saw' hoặc chia 'will has'.",
+      "trans": "Đến trưa là ai cũng sẽ đã xem đoạn clip đó rồi."
+    },
+    {
+      "id": "fp_order_0047",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "affirmative_by_deadline",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "will",
+        "dropped",
+        "have",
+        "Friday",
+        "by",
+        "album",
+        "the"
+      ],
+      "a": "The album will have dropped by Friday.",
+      "altAnswers": [
+        "By Friday, the album will have dropped."
+      ],
+      "exp": "Cấu trúc khẳng định: 'The album + will have + dropped + by Friday'. Động từ 'drop' (ra mắt album/bài hát) gấp đôi phụ âm 'p' khi thêm '-ed' ('dropped').",
+      "trans": "Trước thứ Sáu album mới sẽ đã ra mắt rồi.",
+      "tip": "Trong tiếng Anh Mỹ hiện đại, 'drop an album / the album dropped' (/drɑːpt/) là cách nói cực tự nhiên thay cho 'be released'."
+    },
+    {
+      "id": "fp_order_0048",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "irregular_participle",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "sung",
+        "songs",
+        "will",
+        "three",
+        "have",
+        "by",
+        "she",
+        "nine"
+      ],
+      "a": "She will have sung three songs by nine.",
+      "altAnswers": [
+        "By nine, she will have sung three songs."
+      ],
+      "exp": "Động từ bất quy tắc 'sing' có dạng 'sing – sang – sung'. Sau 'will have' phải dùng V3 'sung' (không dùng V2 'sang'). 'By nine' đặt cuối hoặc đầu câu kèm dấu phẩy đều đúng.",
+      "trans": "Trước chín giờ cô ấy sẽ đã hát xong ba bài rồi."
+    },
+    {
+      "id": "fp_order_0049",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "already_yet_placement",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "tickets",
+        "already",
+        "sold",
+        "the",
+        "have",
+        "out",
+        "concert",
+        "will"
+      ],
+      "a": "The concert tickets will have already sold out.",
+      "altAnswers": [
+        "The concert tickets will already have sold out.",
+        "The concert tickets will have sold out already."
+      ],
+      "exp": "Cụm 'sell out' dùng ở dạng nội động từ ('tickets sell out' = vé bán hết sạch) với V3 'sold out'. 'Already' đứng trước hoặc sau 'have' đều đúng chuẩn tiếng Anh Mỹ.",
+      "trans": "Vé hòa nhạc sẽ đã bán hết sạch rồi.",
+      "tip": "Từ 'concert' nhấn âm một và đọc rõ âm r: /ˈkɑːnsərt/. Nhớ phát âm dứt khoát đuôi /t/ ở 'out' (/soʊld aʊt/)."
+    },
+    {
+      "id": "fp_order_0050",
+      "type": "order",
+      "tag": "future_perf",
+      "subskill": "wh_question",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "many",
+        "how",
+        "have",
+        "will",
+        "beaten",
+        "levels",
+        "tonight",
+        "Ryan",
+        "by",
+        "?"
+      ],
+      "a": "How many levels will Ryan have beaten by tonight?",
+      "altAnswers": [
+        "By tonight, how many levels will Ryan have beaten?"
+      ],
+      "exp": "Câu hỏi Wh- về số màn chơi vượt qua trước tối nay: 'How many levels + will + Ryan + have + beaten + by tonight?'. Động từ 'beat' có V3 là 'beaten' ('beat – beat – beaten').",
+      "trans": "Đến tối nay Ryan sẽ đã phá đảo bao nhiêu màn chơi rồi?"
+    }
+  ]
+}

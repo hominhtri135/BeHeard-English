@@ -1,0 +1,1296 @@
+{
+  "topic": "future_cont",
+  "mode": "order",
+  "schemaVersion": 2,
+  "items": [
+    {
+      "id": "fc_order_0001",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "point_in_time",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "at",
+        "taking",
+        "I'll",
+        "shower",
+        "be",
+        "seven",
+        "a"
+      ],
+      "a": "I'll be taking a shower at seven.",
+      "altAnswers": [
+        "At seven, I'll be taking a shower.",
+        "At seven I'll be taking a shower."
+      ],
+      "exp": "Trật tự câu khẳng định thì tương lai tiếp diễn: S + 'll/will + be + V-ing + tân ngữ + mốc thời gian ('at seven'). Trong tiếng Mỹ, nói 'take a shower' (có mạo từ 'a'), tránh lỗi người Việt bỏ 'a' hoặc viết thiếu 'be'.",
+      "trans": "Lúc 7 giờ mình sẽ đang đi tắm.",
+      "tip": "Người Mỹ nối gọn 'I'll be taking a' thành /aɪl bi ˈteɪkɪŋ ə/, và chữ 'shower' đọc rõ âm /r/ cuối: /ˈʃaʊər/."
+    },
+    {
+      "id": "fc_order_0002",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "yn_question",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "joining",
+        "Sam",
+        "tonight",
+        "be",
+        "will",
+        "us",
+        "?"
+      ],
+      "a": "Will Sam be joining us tonight?",
+      "exp": "Câu hỏi Yes/No thì tương lai tiếp diễn đảo 'Will' lên đầu câu: Will + S (Sam) + be + V-ing (joining) + tân ngữ (us) + tonight? Không đặt 'be' trước 'Sam' ('Will be Sam joining').",
+      "trans": "Tối nay Sam có tham gia cùng tụi mình không?",
+      "tip": "Khi hỏi câu Yes/No như 'Will Sam be joining us tonight?', nhớ lên giọng nhẹ ở cuối từ 'tonight' (/təˈnaɪt↗/)."
+    },
+    {
+      "id": "fc_order_0003",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "negative_form",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "cooking",
+        "we",
+        "tomorrow",
+        "be",
+        "breakfast",
+        "won't"
+      ],
+      "a": "We won't be cooking breakfast tomorrow.",
+      "altAnswers": [
+        "Tomorrow, we won't be cooking breakfast.",
+        "Tomorrow we won't be cooking breakfast."
+      ],
+      "exp": "Câu phủ định tương lai tiếp diễn theo cấu trúc: S + won't + be + V-ing + tân ngữ + trạng từ thời gian. Không thêm mạo từ trước tên bữa ăn 'breakfast' khi nói chung chung.",
+      "trans": "Ngày mai tụi mình sẽ không nấu bữa sáng đâu.",
+      "tip": "Từ 'breakfast' đọc là /ˈbrekfəst/ (âm /e/ ngắn, không đọc là 'brếch-phát'), nhấn mạnh âm đầu."
+    },
+    {
+      "id": "fc_order_0004",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "expected_routine",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "emails",
+        "be",
+        "morning",
+        "she'll",
+        "answering",
+        "all"
+      ],
+      "a": "She'll be answering emails all morning.",
+      "exp": "Cụm 'all morning' (suốt cả buổi sáng) đặt ở cuối câu để nhấn mạnh công việc kéo dài liên tục: She'll + be + answering + emails + all morning. Không dùng giới từ 'in' trước 'all morning'.",
+      "trans": "Cô ấy sẽ trả lời email suốt cả buổi sáng."
+    },
+    {
+      "id": "fc_order_0005",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "wh_question",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "be",
+        "studying",
+        "tomorrow",
+        "will",
+        "they",
+        "what",
+        "?"
+      ],
+      "a": "What will they be studying tomorrow?",
+      "exp": "Câu hỏi Wh- ở tương lai tiếp diễn bắt buộc đảo 'will' lên trước chủ ngữ 'they': What + will + they + be + studying + tomorrow? Lưu ý giữ nguyên 'y' khi thêm '-ing' vào 'study' → 'studying'.",
+      "trans": "Ngày mai họ sẽ đang học môn gì thế?",
+      "tip": "Câu hỏi bắt đầu bằng 'What' thường hạ giọng ở cuối câu: /ˈwʌt wɪl ðeɪ bi ˈstʌdiɪŋ təˈmɑːroʊ↘/."
+    },
+    {
+      "id": "fc_order_0006",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "point_in_time",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "boarding",
+        "noon",
+        "I'll",
+        "flight",
+        "at",
+        "be",
+        "my"
+      ],
+      "a": "I'll be boarding my flight at noon.",
+      "altAnswers": [
+        "At noon, I'll be boarding my flight.",
+        "At noon I'll be boarding my flight."
+      ],
+      "exp": "Động từ 'board' (lên máy bay) đi thẳng với tân ngữ 'my flight', không cần giới từ 'on'. Mốc thời gian 'at noon' có thể đứng cuối câu hoặc đảo lên đầu câu kèm dấu phẩy.",
+      "trans": "Vào buổi trưa mình sẽ đang lên chuyến bay của mình."
+    },
+    {
+      "id": "fc_order_0007",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "negative_form",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "early",
+        "Target",
+        "Sunday",
+        "won't",
+        "opening",
+        "on",
+        "be"
+      ],
+      "a": "Target won't be opening early on Sunday.",
+      "altAnswers": [
+        "On Sunday, Target won't be opening early.",
+        "On Sunday Target won't be opening early."
+      ],
+      "exp": "Cấu trúc phủ định 'won't be opening' đi với trạng từ 'early' ngay sau động từ, rồi mới đến 'on Sunday'. Nhớ luôn dùng giới từ 'on' trước các thứ trong tuần, không dùng 'in'.",
+      "trans": "Siêu thị Target sẽ không mở cửa sớm vào Chủ nhật đâu.",
+      "tip": "Chú ý âm /ɜːr/ trong 'early' (/ˈɜːrli/) và 'Target' (/ˈtɑːrɡɪt/) — giữ đầu lưỡi hơi cong để ra đúng chất giọng Mỹ."
+    },
+    {
+      "id": "fc_order_0008",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "polite_inquiry",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "wearing",
+        "you",
+        "be",
+        "running",
+        "will",
+        "shoes",
+        "those",
+        "?"
+      ],
+      "a": "Will you be wearing those running shoes?",
+      "exp": "Dùng 'Will you be wearing...?' để hỏi lịch sự về kế hoạch dùng đồ (ví dụ trước khi mượn hoặc cất đồ). Cụm danh từ ghép đúng trật tự là 'those running shoes' (chỉ định từ + mục đích + danh từ chính).",
+      "trans": "Cậu có định mang đôi giày chạy bộ đó không?"
+    },
+    {
+      "id": "fc_order_0009",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "expected_routine",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "Denver",
+        "snowing",
+        "will",
+        "in",
+        "it",
+        "be",
+        "tonight"
+      ],
+      "a": "It will be snowing in Denver tonight.",
+      "altAnswers": [
+        "Tonight, it will be snowing in Denver.",
+        "Tonight it will be snowing in Denver.",
+        "It will be snowing tonight in Denver."
+      ],
+      "exp": "Trong tiếng Anh, nói về thời tiết phải có chủ ngữ giả 'It' (không bỏ trống như tiếng Việt 'Tối nay sẽ có tuyết'). Trật tự tự nhiên nhất là nơi chốn ('in Denver') trước, thời gian ('tonight') sau.",
+      "trans": "Tối nay ở Denver trời sẽ đang có tuyết rơi.",
+      "tip": "Từ 'Denver' đọc là /ˈdenvər/ (nhấn âm đầu, rõ âm /r/ cuối) và 'snowing' là /ˈsnoʊɪŋ/ (âm đôi /oʊ/, tránh đọc thành /o/ phẳng)."
+    },
+    {
+      "id": "fc_order_0010",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "point_in_time",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "watching",
+        "eight",
+        "they'll",
+        "playoffs",
+        "be",
+        "at",
+        "the"
+      ],
+      "a": "They'll be watching the playoffs at eight.",
+      "altAnswers": [
+        "At eight, they'll be watching the playoffs.",
+        "At eight they'll be watching the playoffs."
+      ],
+      "exp": "Chủ ngữ rút gọn 'They'll' + be + watching + the playoffs + at eight. Cụm 'the playoffs' (vòng loại trực tiếp) luôn có mạo từ 'the' và ở dạng số nhiều trong thể thao Mỹ.",
+      "trans": "Lúc 8 giờ họ sẽ đang xem vòng đấu loại trực tiếp."
+    },
+    {
+      "id": "fc_order_0011",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "polite_inquiry",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "evening",
+        "driving",
+        "will",
+        "be",
+        "downtown",
+        "this",
+        "you",
+        "?"
+      ],
+      "a": "Will you be driving downtown this evening?",
+      "exp": "Từ 'downtown' đã là trạng từ chỉ hướng nên đi trực tiếp sau 'driving', KHÔNG thêm giới từ 'to' ('driving downtown', không nói 'driving to downtown').",
+      "trans": "Tối nay anh có lái xe vào khu trung tâm không?",
+      "tip": "Người Mỹ thường đọc gọn 'evening' thành 2 âm tiết /ˈiːvnɪŋ/ thay vì 3 âm tiết /ˈiːvənɪŋ/."
+    },
+    {
+      "id": "fc_order_0012",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "yn_question",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "visiting",
+        "weekend",
+        "uncle",
+        "be",
+        "will",
+        "this",
+        "your",
+        "?"
+      ],
+      "a": "Will your uncle be visiting this weekend?",
+      "exp": "Cụm chủ ngữ 'your uncle' nằm giữa 'Will' và 'be visiting'. Không dùng giới từ 'on' hay 'in' trước 'this weekend' khi có từ chỉ định 'this'.",
+      "trans": "Cuối tuần này chú của cậu có ghé thăm không?"
+    },
+    {
+      "id": "fc_order_0013",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "negative_form",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "dessert",
+        "Leo",
+        "after",
+        "won't",
+        "lunch",
+        "ordering",
+        "be"
+      ],
+      "a": "Leo won't be ordering dessert after lunch.",
+      "altAnswers": [
+        "After lunch, Leo won't be ordering dessert.",
+        "After lunch Leo won't be ordering dessert."
+      ],
+      "exp": "Dạng phủ định 'won't be ordering' diễn tả dự định chắc chắn không gọi món tráng miệng sau bữa trưa. Phân biệt 'dessert' (2 chữ s: tráng miệng) với 'desert' (1 chữ s: sa mạc).",
+      "trans": "Sau bữa trưa Leo sẽ không gọi món tráng miệng đâu.",
+      "tip": "Mẹo phát âm khỏi nhầm: 'dessert' (tráng miệng) nhấn âm HAI /dɪˈzɜːrt/, còn 'desert' (sa mạc) nhấn âm ĐẦU /ˈdezərt/."
+    },
+    {
+      "id": "fc_order_0014",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "expected_routine",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "interns",
+        "week",
+        "I'll",
+        "training",
+        "next",
+        "be",
+        "two"
+      ],
+      "a": "I'll be training two interns next week.",
+      "altAnswers": [
+        "Next week, I'll be training two interns.",
+        "Next week I'll be training two interns."
+      ],
+      "exp": "Trật tự chuẩn: I'll + be + training + two interns + next week. Không dùng giới từ 'in/on' trước 'next week'. Nhớ đuôi số nhiều '-s' ở 'interns' sau số đếm 'two'.",
+      "trans": "Tuần tới mình sẽ hướng dẫn cho hai bạn thực tập sinh."
+    },
+    {
+      "id": "fc_order_0015",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "point_in_time",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "quizzes",
+        "four",
+        "be",
+        "Emma",
+        "grading",
+        "will",
+        "at"
+      ],
+      "a": "Emma will be grading quizzes at four.",
+      "altAnswers": [
+        "At four, Emma will be grading quizzes.",
+        "At four Emma will be grading quizzes."
+      ],
+      "exp": "Trong tiếng Anh Mỹ học đường, chấm bài dùng động từ 'grade' (bỏ 'e' → 'grading'). Lưu ý 'quiz' chuyển sang số nhiều phải gấp đôi 'z' thành 'quizzes'.",
+      "trans": "Lúc 4 giờ Emma sẽ đang chấm các bài kiểm tra ngắn.",
+      "tip": "Tiếng Mỹ dùng 'grade' (/ɡreɪdɪŋ/) cho chấm bài, thay vì 'mark' như tiếng Anh-Anh. Đọc 'quizzes' là /ˈkwɪzɪz/."
+    },
+    {
+      "id": "fc_order_0016",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "wh_question",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "flying",
+        "next",
+        "Alex",
+        "month",
+        "will",
+        "where",
+        "be",
+        "?"
+      ],
+      "a": "Where will Alex be flying next month?",
+      "exp": "Câu hỏi địa điểm bắt đầu bằng 'Where', tiếp theo là 'will + chủ ngữ (Alex) + be + flying + next month?'. Đừng quên dấu hỏi ở cuối và đừng đặt 'be' trước 'Alex'.",
+      "trans": "Tháng tới Alex sẽ bay đi đâu thế?",
+      "tip": "Từ 'where' (/wer/) có âm /r/ rõ ở cuối; khi nối 'Where will' nói nhanh nghe gần như /ˈwerəl/."
+    },
+    {
+      "id": "fc_order_0017",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "polite_inquiry",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "pharmacy",
+        "stopping",
+        "be",
+        "will",
+        "by",
+        "you",
+        "the",
+        "?"
+      ],
+      "a": "Will you be stopping by the pharmacy?",
+      "exp": "Cụm động từ 'stop by' (ghé ngang qua) luôn đi liền nhau ('stopping by', gấp đôi 'p' vì 'stop' là 1 âm tiết kết thúc nguyên âm + phụ âm), dùng để hỏi lịch sự xem ai đó có tiện ghé tiệm thuốc không.",
+      "trans": "Cậu có tiện ghé qua tiệm thuốc không?",
+      "tip": "Ở Mỹ, người ta gọi tiệm thuốc là 'pharmacy' (/ˈfɑːrməsi/) hoặc 'drugstore' (/ˈdrʌɡstɔːr/), không dùng 'chemist'."
+    },
+    {
+      "id": "fc_order_0018",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "negative_form",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "weights",
+        "week",
+        "won't",
+        "be",
+        "lifting",
+        "he",
+        "this"
+      ],
+      "a": "He won't be lifting weights this week.",
+      "altAnswers": [
+        "This week, he won't be lifting weights.",
+        "This week he won't be lifting weights."
+      ],
+      "exp": "Cụm cố định 'lift weights' (tập tạ) đi cùng phủ định 'won't be' diễn tả việc tạm nghỉ tập trong tuần này. Chú ý 'weights' có 's' ở cuối khi nói chung về tập tạ.",
+      "trans": "Tuần này anh ấy sẽ không tập tạ đâu."
+    },
+    {
+      "id": "fc_order_0019",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "point_in_time",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "kayaking",
+        "tomorrow",
+        "we'll",
+        "river",
+        "be",
+        "down",
+        "the"
+      ],
+      "a": "We'll be kayaking down the river tomorrow.",
+      "altAnswers": [
+        "Tomorrow, we'll be kayaking down the river.",
+        "Tomorrow we'll be kayaking down the river."
+      ],
+      "exp": "Cụm 'kayak down the river' (chèo thuyền kayak xuôi dòng sông) chia tương lai tiếp diễn: 'We'll be kayaking down the river tomorrow.' Có thể đưa 'Tomorrow' lên đầu câu kèm dấu phẩy.",
+      "trans": "Ngày mai tụi mình sẽ đang chèo thuyền kayak xuôi dòng sông.",
+      "tip": "Từ 'kayaking' đọc là /ˈkaɪækɪŋ/ (nhấn âm đầu 'kai'), và 'river' là /ˈrɪvər/."
+    },
+    {
+      "id": "fc_order_0020",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "yn_question",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "songs",
+        "band",
+        "new",
+        "be",
+        "the",
+        "playing",
+        "will",
+        "?"
+      ],
+      "a": "Will the band be playing new songs?",
+      "exp": "Đảo 'Will' trước cụm chủ ngữ 'the band', sau đó là 'be playing' và cụm danh từ 'new songs' (tính từ 'new' đứng trước danh từ 'songs', ngược với trật tự tiếng Việt 'bài hát mới').",
+      "trans": "Ban nhạc có biểu diễn những bài hát mới không?"
+    },
+    {
+      "id": "fc_order_0021",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "polite_inquiry",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "key",
+        "using",
+        "spare",
+        "be",
+        "will",
+        "you",
+        "the",
+        "?"
+      ],
+      "a": "Will you be using the spare key?",
+      "exp": "Câu hỏi mượn đồ cực kỳ lịch sự: 'Will you be using + the spare key?'. Tính từ 'spare' (dự phòng) đứng giữa 'the' và 'key'. Bỏ 'e' ở 'use' trước khi thêm '-ing'.",
+      "trans": "Cậu có định dùng chìa khóa dự phòng không?",
+      "tip": "Chữ 'spare' phát âm là /sper/ (với âm /r/ cuộn lưỡi ở cuối); 'spare key' nghĩa là chìa khóa sơ-cua."
+    },
+    {
+      "id": "fc_order_0022",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "wh_question",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "Thanksgiving",
+        "hosting",
+        "year",
+        "will",
+        "this",
+        "who",
+        "be",
+        "?"
+      ],
+      "a": "Who will be hosting Thanksgiving this year?",
+      "exp": "Khi 'Who' đóng vai trò làm CHỦ NGỮ, không cần thêm chủ ngữ khác mà đi thẳng: Who + will + be + hosting + Thanksgiving + this year? Viết hoa tên ngày lễ 'Thanksgiving'.",
+      "trans": "Năm nay ai sẽ đứng ra tổ chức Lễ Tạ ơn thế?"
+    },
+    {
+      "id": "fc_order_0023",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "when_clause",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "brewing",
+        "tea",
+        "when",
+        "I'll",
+        "fresh",
+        "arrive",
+        "you",
+        "be",
+        "green"
+      ],
+      "a": "When you arrive, I'll be brewing fresh green tea.",
+      "altAnswers": [
+        "I'll be brewing fresh green tea when you arrive."
+      ],
+      "exp": "Mệnh đề 'When you arrive' chia hiện tại đơn (không có 'will'), mệnh đề chính chia tương lai tiếp diễn 'I'll be brewing fresh green tea'. Khi vế 'When' đứng đầu cần có dấu phẩy; tính từ 'fresh' đứng trước cụm 'green tea'.",
+      "trans": "Khi cậu tới nơi, mình sẽ đang pha trà xanh tươi đấy.",
+      "tip": "Động từ 'brew' (/bruːɪŋ/) dùng rất chuẩn để nói pha trà hoặc pha cà phê phin/máy, tự nhiên hơn chỉ dùng 'make'."
+    },
+    {
+      "id": "fc_order_0024",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "while_parallel",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "checks",
+        "audio",
+        "while",
+        "I'll",
+        "camera",
+        "be",
+        "the",
+        "recording",
+        "Kate"
+      ],
+      "a": "I'll be recording audio while Kate checks the camera.",
+      "altAnswers": [
+        "While Kate checks the camera, I'll be recording audio."
+      ],
+      "exp": "Hai hành động diễn ra đồng thời trong tương lai: 'I'll be recording audio' (tương lai tiếp diễn) nối với 'while Kate checks the camera' (hiện tại đơn sau 'while'). Có thể đảo mệnh đề 'While' lên đầu kèm dấu phẩy.",
+      "trans": "Mình sẽ thu âm trong lúc Kate kiểm tra máy quay."
+    },
+    {
+      "id": "fc_order_0025",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "negative_form",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "shuttle",
+        "winter",
+        "running",
+        "during",
+        "campus",
+        "be",
+        "the",
+        "break",
+        "won't"
+      ],
+      "a": "The campus shuttle won't be running during winter break.",
+      "altAnswers": [
+        "During winter break, the campus shuttle won't be running.",
+        "During winter break the campus shuttle won't be running."
+      ],
+      "exp": "Cụm chủ ngữ 'The campus shuttle' (xe buýt nội khu trường) + 'won't be running' (gấp đôi 'n' ở 'run') + cụm thời gian 'during winter break'. Nhớ đặt 'campus' trước 'shuttle' và 'winter' trước 'break'.",
+      "trans": "Xe buýt nội khu trường sẽ không chạy trong kỳ nghỉ đông.",
+      "tip": "Từ 'shuttle' (/ˈʃʌɾəl/) trong tiếng Mỹ có âm /t/ vỗ nhẹ như /d/, và 'winter' thường đọc là /ˈwɪntər/ hoặc lược /t/ nhẹ thành /ˈwɪnər/."
+    },
+    {
+      "id": "fc_order_0026",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "point_in_time",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "hotel",
+        "time",
+        "checking",
+        "tomorrow",
+        "into",
+        "we'll",
+        "our",
+        "this",
+        "be"
+      ],
+      "a": "This time tomorrow, we'll be checking into our hotel.",
+      "altAnswers": [
+        "This time tomorrow we'll be checking into our hotel.",
+        "We'll be checking into our hotel this time tomorrow."
+      ],
+      "exp": "Cụm thời gian 'This time tomorrow' thường đứng đầu câu kèm dấu phẩy (hoặc đứng cuối câu). Động từ 'check into' (nhận phòng) đi trực tiếp với 'our hotel'.",
+      "trans": "Đúng giờ này ngày mai, tụi mình sẽ đang làm thủ tục nhận phòng khách sạn."
+    },
+    {
+      "id": "fc_order_0027",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "polite_inquiry",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "fruit",
+        "work",
+        "passing",
+        "will",
+        "after",
+        "that",
+        "stand",
+        "you",
+        "be",
+        "?"
+      ],
+      "a": "Will you be passing that fruit stand after work?",
+      "exp": "Hỏi lịch sự xem ai đó có đi ngang sạp trái cây sau giờ làm không: 'Will you be passing' + 'that fruit stand' + 'after work?'. 'pass' có thể đi thẳng với tân ngữ không cần 'by'.",
+      "trans": "Sau giờ làm cậu có đi ngang sạp trái cây đó không?",
+      "tip": "Từ 'fruit' chỉ đọc 1 âm tiết với nguyên âm /uː/ (/fruːt/), không đọc tách chữ 'i' thành 'phờ-ru-ít'."
+    },
+    {
+      "id": "fc_order_0028",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "yn_question",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "track",
+        "starts",
+        "stretching",
+        "meet",
+        "before",
+        "Chloe",
+        "be",
+        "the",
+        "will",
+        "?"
+      ],
+      "a": "Will Chloe be stretching before the track meet starts?",
+      "exp": "Vế hỏi dùng tương lai tiếp diễn ('Will Chloe be stretching'), theo sau là mệnh đề thời gian 'before the track meet starts' chia hiện tại đơn ('starts' số ít). Cụm 'track meet' nghĩa là giải điền kinh.",
+      "trans": "Trước khi giải điền kinh bắt đầu, Chloe có đang giãn cơ không?"
+    },
+    {
+      "id": "fc_order_0029",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "expected_routine",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "breezes",
+        "ocean",
+        "blowing",
+        "Nang",
+        "will",
+        "cool",
+        "across",
+        "be",
+        "Da"
+      ],
+      "a": "Cool ocean breezes will be blowing across Da Nang.",
+      "exp": "Trật tự cụm chủ ngữ: tính từ 'Cool' (mát mẻ) + danh từ bổ nghĩa 'ocean' + danh từ chính số nhiều 'breezes' (những làn gió biển), theo sau là 'will be blowing across Da Nang'.",
+      "trans": "Những làn gió biển mát rượi sẽ đang thổi khắp Đà Nẵng.",
+      "tip": "Từ 'ocean' đọc âm /ʃ/ chứ không phải /s/: /ˈoʊʃən/. 'breezes' có âm /z/ rung cả hai chỗ: /ˈbriːzɪz/."
+    },
+    {
+      "id": "fc_order_0030",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "when_clause",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "hits",
+        "cheering",
+        "everyone",
+        "when",
+        "outside",
+        "midnight",
+        "will",
+        "be",
+        "together"
+      ],
+      "a": "When midnight hits, everyone will be cheering outside together.",
+      "altAnswers": [
+        "Everyone will be cheering outside together when midnight hits.",
+        "When midnight hits, everyone will be cheering together outside.",
+        "Everyone will be cheering together outside when midnight hits."
+      ],
+      "exp": "Cụm 'When midnight hits' (khi đồng hồ điểm nửa đêm) chia hiện tại đơn ('hits'), kết hợp mệnh đề chính 'everyone will be cheering outside together'. Đặt trạng từ nơi chốn 'outside' trước 'together'.",
+      "trans": "Khi đồng hồ điểm nửa đêm, mọi người sẽ đang cùng nhau reo hò bên ngoài."
+    },
+    {
+      "id": "fc_order_0031",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "adverb_placement",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "sink",
+        "still",
+        "fixing",
+        "Dad",
+        "leaky",
+        "will",
+        "be",
+        "the",
+        "tonight"
+      ],
+      "a": "Dad will still be fixing the leaky sink tonight.",
+      "altAnswers": [
+        "Tonight, Dad will still be fixing the leaky sink.",
+        "Tonight Dad will still be fixing the leaky sink."
+      ],
+      "exp": "Trạng từ 'still' đứng giữa 'will' và 'be': 'Dad will still be fixing'. Tính từ 'leaky' (bị rò rỉ nước) đứng giữa 'the' và 'sink' (bồn rửa).",
+      "trans": "Tối nay bố vẫn sẽ đang sửa cái bồn rửa bị rò nước.",
+      "tip": "Chú ý nối âm trong 'the leaky sink': /ðə ˈliːki sɪŋk/ — đọc rõ âm /k/ bật nhẹ ở cuối 'sink' để không nhầm sang 'sing'."
+    },
+    {
+      "id": "fc_order_0032",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "polite_inquiry",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "Tet",
+        "parents",
+        "over",
+        "staying",
+        "with",
+        "be",
+        "will",
+        "your",
+        "us",
+        "?"
+      ],
+      "a": "Will your parents be staying with us over Tet?",
+      "exp": "Đảo 'Will' trước cụm chủ ngữ 'your parents', sau đó 'be staying with us over Tet?'. Giới từ 'over' + tên kỳ nghỉ ('over Tet', 'over Christmas') là cách nói rất tự nhiên nghĩa là 'trong suốt dịp...'.",
+      "trans": "Dịp Tết này bố mẹ anh có ở lại nhà mình không?"
+    },
+    {
+      "id": "fc_order_0033",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "while_parallel",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "herbs",
+        "noodles",
+        "while",
+        "chops",
+        "I'll",
+        "the",
+        "boiling",
+        "Nora",
+        "be"
+      ],
+      "a": "While Nora chops the herbs, I'll be boiling noodles.",
+      "altAnswers": [
+        "I'll be boiling noodles while Nora chops the herbs.",
+        "While Nora chops herbs, I'll be boiling the noodles.",
+        "I'll be boiling the noodles while Nora chops herbs."
+      ],
+      "exp": "Mệnh đề 'While Nora chops the herbs' chia hiện tại đơn (chủ ngữ số ít 'Nora' → 'chops'), song song với 'I'll be boiling noodles' ở tương lai tiếp diễn. Đừng quên dấu phẩy khi vế 'While' đứng đầu.",
+      "trans": "Trong lúc Nora thái rau thơm, mình sẽ đang trụng mì.",
+      "tip": "Điểm cực đặc trưng của tiếng Anh Mỹ: chữ 'h' trong 'herbs' bị CÂM → đọc là /ɜːrbz/ (không đọc /hɜːbz/ như Anh-Anh)!"
+    },
+    {
+      "id": "fc_order_0034",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "negative_form",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "Zoom",
+        "joining",
+        "call",
+        "won't",
+        "manager",
+        "morning",
+        "be",
+        "the",
+        "our"
+      ],
+      "a": "Our manager won't be joining the morning Zoom call.",
+      "exp": "Chủ ngữ 'Our manager' + phủ định 'won't be joining' + cụm danh từ 'the morning Zoom call'. 'join' là ngoại động từ nên đi trực tiếp với 'the morning Zoom call', không thêm 'in' hay 'to'.",
+      "trans": "Quản lý của tụi mình sẽ không tham gia cuộc họp Zoom buổi sáng đâu."
+    },
+    {
+      "id": "fc_order_0035",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "when_clause",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "rises",
+        "sketching",
+        "when",
+        "sun",
+        "students",
+        "outside",
+        "will",
+        "the",
+        "be"
+      ],
+      "a": "Students will be sketching outside when the sun rises.",
+      "altAnswers": [
+        "When the sun rises, students will be sketching outside."
+      ],
+      "exp": "Hành động đang vẽ phác thảo ngoài trời ('Students will be sketching outside') diễn ra đúng lúc mặt trời mọc ('when the sun rises' — chia hiện tại đơn, không dùng 'will rise').",
+      "trans": "Khi mặt trời mọc, các sinh viên sẽ đang ký họa ngoài trời.",
+      "tip": "Đọc 'students' trong tiếng Mỹ là /ˈstuːdənts/ (âm /tuː/, không thêm /j/ như Anh-Anh /ˈstjuːdənts/)."
+    },
+    {
+      "id": "fc_order_0036",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "point_in_time",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "clearing",
+        "tomorrow",
+        "at",
+        "customs",
+        "6",
+        "Ryan",
+        "be",
+        "AM",
+        "will"
+      ],
+      "a": "At 6 AM tomorrow, Ryan will be clearing customs.",
+      "altAnswers": [
+        "At 6 AM tomorrow Ryan will be clearing customs.",
+        "Ryan will be clearing customs at 6 AM tomorrow.",
+        "Tomorrow at 6 AM, Ryan will be clearing customs.",
+        "Ryan will be clearing customs tomorrow at 6 AM.",
+        "Tomorrow, Ryan will be clearing customs at 6 AM."
+      ],
+      "exp": "Cụm từ sân bay chuẩn 'clear customs' (làm thủ tục hải quan — 'customs' luôn có 's'). Cụm thời gian 'at 6 AM tomorrow' đặt ở đầu câu (có dấu phẩy) hoặc cuối câu đều tự nhiên.",
+      "trans": "Lúc 6 giờ sáng mai, Ryan sẽ đang làm thủ tục hải quan."
+    },
+    {
+      "id": "fc_order_0037",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "yn_question",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "pants",
+        "before",
+        "hemming",
+        "tailor",
+        "Friday",
+        "be",
+        "will",
+        "the",
+        "those",
+        "?"
+      ],
+      "a": "Will the tailor be hemming those pants before Friday?",
+      "exp": "Câu hỏi Yes/No đảo 'Will' trước 'the tailor', theo sau là 'be hemming' (lên lai quần — gấp đôi 'm' ở 'hem') + 'those pants' (luôn số nhiều) + 'before Friday?'.",
+      "trans": "Thợ may có lên lai mấy chiếc quần đó trước thứ Sáu không?",
+      "tip": "Trong tiếng Mỹ, quần dài là 'pants' (/pænts/), tránh dùng từ Anh-Anh 'trousers'. 'Tailor' đọc là /ˈteɪlər/."
+    },
+    {
+      "id": "fc_order_0038",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "adverb_placement",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "dental",
+        "probably",
+        "resting",
+        "her",
+        "after",
+        "Grace",
+        "will",
+        "be",
+        "appointment"
+      ],
+      "a": "Grace will probably be resting after her dental appointment.",
+      "altAnswers": [
+        "After her dental appointment, Grace will probably be resting.",
+        "After her dental appointment Grace will probably be resting."
+      ],
+      "exp": "Trạng từ 'probably' đứng ngay sau 'will' và trước 'be resting': 'will probably be resting'. Cụm 'after her dental appointment' có thể đứng cuối hoặc đảo lên đầu câu kèm dấu phẩy.",
+      "trans": "Grace có lẽ sẽ đang nghỉ ngơi sau lịch hẹn nha khoa của cô ấy."
+    },
+    {
+      "id": "fc_order_0039",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "wh_question",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "coat",
+        "packing",
+        "what",
+        "tomorrow",
+        "kind",
+        "will",
+        "you",
+        "of",
+        "be",
+        "?"
+      ],
+      "a": "What kind of coat will you be packing tomorrow?",
+      "exp": "Cả cụm từ để hỏi 'What kind of coat' đứng đầu câu, ngay sau đó mới đảo 'will' lên trước 'you': 'What kind of coat + will + you + be packing + tomorrow?'.",
+      "trans": "Ngày mai cậu sẽ xếp loại áo khoác nào vào hành lý thế?",
+      "tip": "Khi nói nhanh ở Mỹ, 'What kind of' thường đọc lướt thành /wʌt ˈkaɪndə/, còn 'coat' giữ âm /oʊ/ rõ: /koʊt/."
+    },
+    {
+      "id": "fc_order_0040",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "while_parallel",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "thumbnail",
+        "filming",
+        "edits",
+        "while",
+        "Owen",
+        "the",
+        "Zoe",
+        "will",
+        "be"
+      ],
+      "a": "While Owen edits the thumbnail, Zoe will be filming.",
+      "altAnswers": [
+        "Zoe will be filming while Owen edits the thumbnail.",
+        "While Zoe edits the thumbnail, Owen will be filming.",
+        "Owen will be filming while Zoe edits the thumbnail."
+      ],
+      "exp": "Hai công việc quay dựng video diễn ra song song: vế 'While' dùng hiện tại đơn ('Owen edits the thumbnail'), vế chính dùng tương lai tiếp diễn ('Zoe will be filming'). Lưu ý chỉ có 'edits' đi với tân ngữ 'the thumbnail'.",
+      "trans": "Trong lúc Owen chỉnh ảnh bìa video, Zoe sẽ đang quay hình."
+    },
+    {
+      "id": "fc_order_0041",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "expected_routine",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "resurfacing",
+        "lot",
+        "parking",
+        "next",
+        "apartment",
+        "they'll",
+        "be",
+        "Tuesday",
+        "our"
+      ],
+      "a": "They'll be resurfacing our apartment parking lot next Tuesday.",
+      "altAnswers": [
+        "Next Tuesday, they'll be resurfacing our apartment parking lot.",
+        "Next Tuesday they'll be resurfacing our apartment parking lot."
+      ],
+      "exp": "Trật tự chuỗi danh từ ghép: sở hữu 'our' + 'apartment' + 'parking' + danh từ chính 'lot' (bãi đậu xe chung cư). Bỏ 'e' ở 'resurface' (trải nhựa lại) trước khi thêm '-ing'.",
+      "trans": "Thứ Ba tuần sau họ sẽ trải lại mặt bãi đậu xe chung cư mình.",
+      "tip": "Tiếng Mỹ dùng 'apartment' (/əˈpɑːrtmənt/) và 'parking lot' (/ˈpɑːrkɪŋ lɑːt/) thay vì 'flat' và 'car park' (Anh-Anh)."
+    },
+    {
+      "id": "fc_order_0042",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "stative_verb_trap",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "cousin",
+        "first",
+        "next",
+        "own",
+        "year",
+        "will",
+        "her",
+        "my",
+        "home"
+      ],
+      "a": "Next year, my cousin will own her first home.",
+      "altAnswers": [
+        "Next year my cousin will own her first home.",
+        "My cousin will own her first home next year."
+      ],
+      "exp": "Ôn bẫy động từ trạng thái (stative verb): 'own' (sở hữu) KHÔNG chia tiếp diễn ('will be owning'), nên dùng tương lai đơn 'will own'. Đặt 'my cousin' làm chủ ngữ và 'her first home' làm tân ngữ.",
+      "trans": "Năm sau chị họ của mình sẽ sở hữu căn nhà đầu tiên của chị ấy."
+    },
+    {
+      "id": "fc_order_0043",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "when_clause",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "pouring",
+        "diner",
+        "when",
+        "server",
+        "coffee",
+        "we",
+        "inside",
+        "the",
+        "step",
+        "will",
+        "be",
+        "the"
+      ],
+      "a": "When we step inside the diner, the server will be pouring coffee.",
+      "altAnswers": [
+        "The server will be pouring coffee when we step inside the diner."
+      ],
+      "exp": "Câu ghép gồm mệnh đề thời gian hiện tại đơn 'When we step inside the diner' và mệnh đề chính tương lai tiếp diễn 'the server will be pouring coffee'. Chú ý hai mạo từ 'the' đi với 'diner' và 'server', còn 'coffee' không đếm được nên không có 'the'.",
+      "trans": "Khi tụi mình bước vào quán ăn, nhân viên phục vụ sẽ đang rót cà phê.",
+      "tip": "Từ 'server' (/ˈsɜːrvər/) là cách gọi trung tính, hiện đại và lịch sự nhất cho nhân viên phục vụ ở Mỹ, và 'diner' đọc là /ˈdaɪnər/."
+    },
+    {
+      "id": "fc_order_0044",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "while_parallel",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "testing",
+        "commuting",
+        "while",
+        "Saigon",
+        "updates",
+        "you're",
+        "desk",
+        "to",
+        "support",
+        "will",
+        "our",
+        "be"
+      ],
+      "a": "While you're commuting to Saigon, our support desk will be testing updates.",
+      "altAnswers": [
+        "Our support desk will be testing updates while you're commuting to Saigon."
+      ],
+      "exp": "Hai quá trình song song ở tương lai: vế 'While' dùng hiện tại tiếp diễn 'you're commuting to Saigon' (KHÔNG có 'will'), vế chính dùng tương lai tiếp diễn 'our support desk will be testing updates'.",
+      "trans": "Trong lúc bạn đang di chuyển vào Sài Gòn, bộ phận hỗ trợ của chúng tôi sẽ đang kiểm thử các bản cập nhật."
+    },
+    {
+      "id": "fc_order_0045",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "adverb_placement",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "rewriting",
+        "midnight",
+        "report",
+        "even",
+        "Maya",
+        "tonight",
+        "at",
+        "still",
+        "will",
+        "her",
+        "be",
+        "lab"
+      ],
+      "a": "Even at midnight tonight, Maya will still be rewriting her lab report.",
+      "altAnswers": [
+        "Maya will still be rewriting her lab report even at midnight tonight."
+      ],
+      "exp": "Cụm nhấn mạnh 'Even at midnight tonight' (ngay cả vào nửa đêm nay) đi kèm 'will still be rewriting' ('still' nằm giữa 'will' và 'be'). Bỏ 'e' ở 'rewrite' → 'rewriting'; 'lab' bổ nghĩa đứng trước 'report'.",
+      "trans": "Ngay cả vào nửa đêm nay, Maya vẫn sẽ đang viết lại bài báo cáo thí nghiệm của cậu ấy.",
+      "tip": "Cụm 'lab report' nhấn rõ /rɪˈpɔːrt/ ở âm hai, và 'even' nhấn âm đầu /ˈiːvən/ để tạo cảm giác ngạc nhiên/nhấn mạnh."
+    },
+    {
+      "id": "fc_order_0046",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "yn_question",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "claim",
+        "guide",
+        "baggage",
+        "waiting",
+        "outside",
+        "tour",
+        "will",
+        "still",
+        "midnight",
+        "the",
+        "be",
+        "at",
+        "?"
+      ],
+      "a": "Will the tour guide still be waiting outside baggage claim at midnight?",
+      "exp": "Trong câu hỏi Yes/No có 'still', trạng từ 'still' đứng ngay SAU chủ ngữ 'the tour guide' và TRƯỚC 'be waiting': Will + S + still + be + V-ing? 'outside' đi thẳng với 'baggage claim' (khu nhận hành lý), không cần 'of'.",
+      "trans": "Lúc nửa đêm hướng dẫn viên du lịch có còn đang đợi bên ngoài khu nhận hành lý không?"
+    },
+    {
+      "id": "fc_order_0047",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "when_clause",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "lining",
+        "hunters",
+        "when",
+        "doors",
+        "unlocks",
+        "mall",
+        "already",
+        "up",
+        "its",
+        "the",
+        "will",
+        "be",
+        "bargain"
+      ],
+      "a": "When the mall unlocks its doors, bargain hunters will already be lining up.",
+      "altAnswers": [
+        "Bargain hunters will already be lining up when the mall unlocks its doors."
+      ],
+      "exp": "Vế 'When the mall unlocks its doors' chia hiện tại đơn ('its' không có dấu nháy trên là tính từ sở hữu). Vế chính đặt 'already' giữa 'will' và 'be': 'will already be lining up' (bỏ 'e' ở 'line').",
+      "trans": "Khi trung tâm thương mại mở khóa cửa, những người săn hàng giảm giá lúc đó đã đang xếp hàng sẵn rồi.",
+      "tip": "Từ 'bargain' đọc là /ˈbɑːrɡɪn/ (âm cuối nhẹ, không đọc là 'gên'), và 'line up' (/laɪn ʌp/) nối âm thành /laɪˈnʌp/."
+    },
+    {
+      "id": "fc_order_0048",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "wh_question",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "season",
+        "coaching",
+        "team",
+        "freshman",
+        "fall",
+        "basketball",
+        "who",
+        "during",
+        "will",
+        "the",
+        "be",
+        "the",
+        "?"
+      ],
+      "a": "Who will be coaching the freshman basketball team during the fall season?",
+      "exp": "'Who' làm chủ ngữ nên theo sau là 'will be coaching' luôn. Chú ý trật tự chuỗi bổ nghĩa: 'the freshman basketball team' (đội bóng rổ sinh viên năm nhất) và 'during the fall season' (tiếng Mỹ dùng 'fall' thay cho 'autumn').",
+      "trans": "Ai sẽ huấn luyện đội bóng rổ sinh viên năm nhất trong suốt mùa giải mùa thu?"
+    },
+    {
+      "id": "fc_order_0049",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "while_parallel",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "ashore",
+        "clouds",
+        "heading",
+        "storm",
+        "gather",
+        "while",
+        "back",
+        "dark",
+        "fishermen",
+        "overhead",
+        "will",
+        "be"
+      ],
+      "a": "While dark storm clouds gather overhead, fishermen will be heading back ashore.",
+      "altAnswers": [
+        "Fishermen will be heading back ashore while dark storm clouds gather overhead."
+      ],
+      "exp": "Vế 'While' mô tả bối cảnh tự nhiên ở hiện tại đơn ('dark storm clouds gather overhead' — tính từ 'dark' đứng trước danh từ ghép 'storm clouds'), vế chính chia tương lai tiếp diễn 'fishermen will be heading back ashore'.",
+      "trans": "Trong lúc những đám mây bão đen kịt kéo đến trên đầu, ngư dân sẽ đang quay thuyền trở vào bờ.",
+      "tip": "Phân biệt rõ 'overhead' (/ˌoʊvərˈhed/ — trên đầu) và 'ashore' (/əˈʃɔːr/ — vào bờ), giữ âm /r/ cuộn lưỡi rõ ràng."
+    },
+    {
+      "id": "fc_order_0050",
+      "type": "order",
+      "tag": "future_cont",
+      "subskill": "stative_verb_trap",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "season",
+        "roll",
+        "when",
+        "second",
+        "credits",
+        "viewers",
+        "tonight",
+        "a",
+        "still",
+        "want",
+        "will",
+        "the"
+      ],
+      "a": "When the credits roll tonight, viewers will still want a second season.",
+      "altAnswers": [
+        "Viewers will still want a second season when the credits roll tonight."
+      ],
+      "exp": "Động từ trạng thái 'want' (mong muốn) KHÔNG chia tiếp diễn ('will still be wanting'), nên câu dùng 'will still want' với 'still' đứng ngay sau 'will'. Vế 'When the credits roll tonight' chia hiện tại đơn ('credits' số nhiều → 'roll').",
+      "trans": "Khi phần danh đề cuối phim chạy tối nay, khán giả vẫn sẽ mong có phần hai."
+    }
+  ]
+}

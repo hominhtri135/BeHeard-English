@@ -39,8 +39,14 @@ TOPIC_PREFIXES: dict[str, str] = {
     "past_simple": "pas",
     "future_simple": "fs",
     "present_cont": "pc",
+    "past_cont": "pac",
+    "future_cont": "fc",
     "present_perf": "pp",
     "past_perf": "pap",
+    "future_perf": "fp",
+    "present_perf_cont": "ppc",
+    "past_perf_cont": "papc",
+    "future_perf_cont": "fpc",
     "cond_3": "c3",
     "wish": "wsh",
     "passive": "pasv",
@@ -50,6 +56,25 @@ TOPIC_PREFIXES: dict[str, str] = {
     "possessive": "pos",
     "word_type": "wt",
 }
+
+# Original 14 topics that have immutable legacy snapshots in data/curated/<topic>.json.
+# The 6 newly added tenses are 100% hand-authored (curated_n == 0).
+LEGACY_TOPICS: frozenset[str] = frozenset({
+    "present_simple",
+    "past_simple",
+    "future_simple",
+    "present_cont",
+    "present_perf",
+    "past_perf",
+    "cond_3",
+    "wish",
+    "passive",
+    "modal_verbs",
+    "comp_adj",
+    "sup_adj",
+    "possessive",
+    "word_type",
+})
 
 TOPICS: list[str] = list(TOPIC_PREFIXES.keys())
 MODES: list[str] = ["mc", "order", "fill", "error"]
@@ -1264,8 +1289,8 @@ def validate_file(
         else:
             stats.warnings.append(msg)
 
-    # Curated legacy preservation (>= 10 in mc & order when N >= 50)
-    if mode in ("mc", "order") and n >= 50:
+    # Curated legacy preservation (>= 10 in mc & order when N >= 50, original 14 legacy topics only)
+    if topic in LEGACY_TOPICS and mode in ("mc", "order") and n >= 50:
         curated_n = stats.sources["curated"]
         if curated_n < 10:
             stats.errors.append(f"[{rel}] curated count {curated_n} < 10 (preserve 10 legacy items as source:'curated')")
@@ -1372,7 +1397,7 @@ def check_cross_mode_overlaps(topic: str, mode_stats: dict[str, FileStats]) -> t
 def print_progress(data_dir: Path, min_count: int, target_count: int) -> None:
     topics_dir = data_dir / "topics"
     header = (
-        f"{'Topic':<16} {'Pref':<5} "
+        f"{'Topic':<18} {'Pref':<5} "
         f"{'mc':>8} {'order':>8} {'fill':>8} {'error':>8} "
         f"{'Total':>11} {'Phase1%':>8} {'Target%':>8}"
     )
@@ -1424,7 +1449,7 @@ def print_progress(data_dir: Path, min_count: int, target_count: int) -> None:
         p1_pct = (topic_sum / phase1_topic_goal * 100.0) if phase1_topic_goal else 0.0
         tgt_pct = (topic_sum / long_topic_goal * 100.0) if long_topic_goal else 0.0
         print(
-            f"{topic:<16} {prefix:<5} "
+            f"{topic:<18} {prefix:<5} "
             f"{fmt_cell(counts['mc'])} {fmt_cell(counts['order'])} "
             f"{fmt_cell(counts['fill'])} {fmt_cell(counts['error'])} "
             f"{f'{topic_sum}/{phase1_topic_goal}':>11} {p1_pct:>7.1f}% {tgt_pct:>7.1f}%"
@@ -1436,7 +1461,7 @@ def print_progress(data_dir: Path, min_count: int, target_count: int) -> None:
     gp1 = (grand_total / total_phase1 * 100.0) if total_phase1 else 0.0
     gtgt = (grand_total / total_target * 100.0) if total_target else 0.0
     print(
-        f"{'TOTAL':<16} {'14':<5} "
+        f"{'TOTAL':<18} {str(len(TOPICS)):<5} "
         f"{mode_totals['mc']:>8} {mode_totals['order']:>8} "
         f"{mode_totals['fill']:>8} {mode_totals['error']:>8} "
         f"{f'{grand_total}/{total_phase1}':>11} {gp1:>7.1f}% {gtgt:>7.1f}%"
@@ -1538,7 +1563,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         metavar="ID",
         help="Topic ID to validate (repeatable). Valid: " + ", ".join(TOPICS),
     )
-    parser.add_argument("--all", action="store_true", help="Validate all 14 topics.")
+    parser.add_argument("--all", action="store_true", help=f"Validate all {len(TOPICS)} topics.")
     parser.add_argument(
         "--strict",
         action="store_true",
@@ -1548,7 +1573,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument(
         "--progress",
         action="store_true",
-        help="Print progress table of all 14 topics x 4 modes against min and target counts.",
+        help=f"Print progress table of all {len(TOPICS)} topics x {len(MODES)} modes against min and target counts.",
     )
     parser.add_argument("--min-count", type=int, default=50, help="Minimum items per mode file (default: 50).")
     parser.add_argument(

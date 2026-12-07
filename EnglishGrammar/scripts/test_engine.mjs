@@ -134,7 +134,15 @@ await suite('1. db-loader (real manifest + lazy loading + caching + legacy)', as
     assert.equal(fetchLog.length, 1);
     assert.equal(fetchLog[0].url, './data/manifest.json');
     assert.equal(fetchLog[0].options?.cache, 'no-cache');
-    assert.equal(manifest.topics.length, 14, 'Expected 14 topics in manifest');
+    assert.ok(
+      manifest.topics.length >= 14,
+      `Expected at least 14 topics in manifest, got ${manifest.topics.length}`
+    );
+    assert.equal(
+      new Set(ALL_TOPIC_IDS).size,
+      manifest.topics.length,
+      'Expected unique topic IDs in manifest'
+    );
     assert.equal(manifest.contexts.length, 10, 'Expected 10 contexts in manifest');
     const summedQuestions = manifest.topics.reduce((sum, t) => {
       const modeSum = MODE_ORDER.reduce((ms, m) => {
@@ -293,7 +301,8 @@ assert.equal(
 
 /* ==================== 2. QUIZ-ENGINE ==================== */
 await suite('2. quiz-engine (unlimited topics, quotas, filters, distributions, unseen-first)', async () => {
-  await test('Unlimited topic selection: 1, 5, and all 14 topics x 1, 2, 3, and 4 modes', () => {
+  await test(`Unlimited topic selection: 1, 5, and all ${ALL_TOPIC_IDS.length} topics x 1, 2, 3, and 4 modes`, () => {
+    const allCount = ALL_TOPIC_IDS.length;
     const topicSets = [
       ALL_TOPIC_IDS.slice(0, 1),
       ALL_TOPIC_IDS.slice(0, 5),
@@ -314,14 +323,14 @@ await suite('2. quiz-engine (unlimited topics, quotas, filters, distributions, u
             selectedTopics: topics,
             enabledModes: modes,
             countMode: 'per_mode',
-            perModeCounts: { mc: 14, order: 14, fill: 14, error: 14 },
+            perModeCounts: { mc: allCount, order: allCount, fill: allCount, error: allCount },
             topicDistribution: 'balanced',
             poolStrategy: 'all',
           },
           rng: mulberry32(42 + topics.length * 10 + modes.length),
         });
 
-        assert.equal(res.actualTotal, modes.length * 14);
+        assert.equal(res.actualTotal, modes.length * allCount);
         assert.equal(res.warnings.length, 0);
 
         const uniqueIds = new Set(res.items.map((it) => it.id));
@@ -329,7 +338,10 @@ await suite('2. quiz-engine (unlimited topics, quotas, filters, distributions, u
 
         const seenTopics = new Set(res.items.map((it) => it.tag));
         for (const t of topics) {
-          assert.ok(seenTopics.has(t), `Topic ${t} missing when quota=14 and ${topics.length} topics selected`);
+          assert.ok(
+            seenTopics.has(t),
+            `Topic ${t} missing when quota=${allCount} and ${topics.length} topics selected`
+          );
         }
 
         const seenModes = new Set(res.items.map((it) => it.type));
@@ -338,7 +350,7 @@ await suite('2. quiz-engine (unlimited topics, quotas, filters, distributions, u
     }
   });
 
-  await test('All 14 topics x 4 modes huge per_mode quota (200/mode -> 800 total items)', () => {
+  await test(`All ${ALL_TOPIC_IDS.length} topics x 4 modes huge per_mode quota (200/mode -> 800 total items)`, () => {
     const res = buildQuiz({
       pools: allPools,
       config: {
@@ -1311,7 +1323,7 @@ await suite('4. storage (settings, backup round-trip, malformed rejection, scope
       showSpeakingTip: false,
     });
 
-    assert.equal(saved.selectedTopics.length, 14);
+    assert.equal(saved.selectedTopics.length, ALL_TOPIC_IDS.length);
     assert.deepEqual(saved.enabledModes, ['mc', 'fill']);
     assert.equal(saved.countMode, 'total');
     assert.equal(saved.totalCount, 800);

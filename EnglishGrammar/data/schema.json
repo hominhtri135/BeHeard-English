@@ -9,7 +9,7 @@
   "properties": {
     "topic": {
       "$ref": "#/$defs/topicId",
-      "description": "One of the 14 configured grammar topic IDs."
+      "description": "One of the 20 configured grammar topic IDs."
     },
     "mode": {
       "$ref": "#/$defs/modeId",
@@ -37,8 +37,14 @@
         "past_simple",
         "future_simple",
         "present_cont",
+        "past_cont",
+        "future_cont",
         "present_perf",
         "past_perf",
+        "future_perf",
+        "present_perf_cont",
+        "past_perf_cont",
+        "future_perf_cont",
         "cond_3",
         "wish",
         "passive",

@@ -28,7 +28,7 @@ from typing import Any
 # ---------------------------------------------------------------------------
 
 SCHEMA_VERSION = 2
-MANIFEST_VERSION = "2.2.0"
+MANIFEST_VERSION = "2.3.0"
 PHASE1_TARGET_PER_MODE = 50
 TARGET_PER_MODE = 500
 
@@ -114,6 +114,22 @@ TOPICS_META: list[dict[str, str]] = [
         "prefix": "pc",
     },
     {
+        "id": "past_cont",
+        "name": "Past Continuous",
+        "nameVi": "Quá khứ tiếp diễn",
+        "category": "tenses",
+        "level": "A2",
+        "prefix": "pac",
+    },
+    {
+        "id": "future_cont",
+        "name": "Future Continuous",
+        "nameVi": "Tương lai tiếp diễn",
+        "category": "tenses",
+        "level": "B1",
+        "prefix": "fc",
+    },
+    {
         "id": "present_perf",
         "name": "Present Perfect",
         "nameVi": "Hiện tại hoàn thành",
@@ -128,6 +144,38 @@ TOPICS_META: list[dict[str, str]] = [
         "category": "tenses",
         "level": "B1",
         "prefix": "pap",
+    },
+    {
+        "id": "future_perf",
+        "name": "Future Perfect",
+        "nameVi": "Tương lai hoàn thành",
+        "category": "tenses",
+        "level": "B1",
+        "prefix": "fp",
+    },
+    {
+        "id": "present_perf_cont",
+        "name": "Present Perfect Continuous",
+        "nameVi": "Hiện tại hoàn thành tiếp diễn",
+        "category": "tenses",
+        "level": "B1",
+        "prefix": "ppc",
+    },
+    {
+        "id": "past_perf_cont",
+        "name": "Past Perfect Continuous",
+        "nameVi": "Quá khứ hoàn thành tiếp diễn",
+        "category": "tenses",
+        "level": "B1",
+        "prefix": "papc",
+    },
+    {
+        "id": "future_perf_cont",
+        "name": "Future Perfect Continuous",
+        "nameVi": "Tương lai hoàn thành tiếp diễn",
+        "category": "tenses",
+        "level": "B1",
+        "prefix": "fpc",
     },
     {
         "id": "cond_3",
@@ -386,7 +434,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument(
         "--require-all",
         action="store_true",
-        help="Exit non-zero if any of the 56 topic/mode files is missing.",
+        help=f"Exit non-zero if any of the {len(TOPICS_META) * len(MODE_IDS)} topic/mode files is missing.",
     )
     parser.add_argument(
         "--data-dir",
