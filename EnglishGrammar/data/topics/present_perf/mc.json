@@ -2942,6 +2942,981 @@
       "exp": "Vế đầu dùng hiện tại hoàn thành ('has hosted') để nói về thành tích từ xưa đến nay. Vế sau nêu mốc năm đã chấm dứt 'in 1954' kèm 'first' nên phải dùng quá khứ đơn 'opened', không dùng 'has opened'.",
       "trans": "Rạp chiếu phim cổ kính trong khu phố đó đã tổ chức hàng chục liên hoan phim, và rạp mở cửa lần đầu vào năm 1954.",
       "tip": "Thành ngữ 'open its doors' (= khai trương / bắt đầu hoạt động) là cách nói rất tự nhiên và giàu hình ảnh cho quán cà phê, cửa hàng hay rạp phim."
+    },
+    {
+      "id": "pp_mc_0151",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "have_has_agree",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Where can I grab the link for today's hybrid standup?\nB: Our product lead ____ uploaded the revised deck to Slack.",
+      "opts": [
+        "have",
+        "is",
+        "has",
+        "was"
+      ],
+      "a": "C",
+      "exp": "Chủ ngữ số ít 'Our product lead' (trưởng nhóm sản phẩm) đi với trợ động từ 'has' trước V3 'uploaded' để tạo thì hiện tại hoàn thành. Tránh chọn 'have' (dùng cho số nhiều/I/you) hoặc 'is/was' vì câu mang nghĩa chủ động, không phải bị động.",
+      "trans": "A: Mình lấy link cho buổi họp đứng kết hợp hôm nay ở đâu vậy?\nB: Trưởng nhóm sản phẩm đã tải bản slide chỉnh sửa lên Slack rồi.",
+      "tip": "Từ 'product' (/ˈprɑːdʌkt/, 2 âm tiết) có trọng âm rơi vào âm tiết đầu, còn 'hybrid' đọc là /ˈhaɪbrɪd/ (2 âm tiết) trong tiếng Anh Mỹ."
+    },
+    {
+      "id": "pp_mc_0152",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "present_result",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Look how spotless the living room floor is — our robot vacuum ____ cleaned right under the couch.",
+      "opts": [
+        "has",
+        "have",
+        "did",
+        "is"
+      ],
+      "a": "A",
+      "exp": "Câu nêu kết quả rõ ràng ở hiện tại ('Look how spotless the living room floor is') nên dùng hiện tại hoàn thành 'has + V3'. Chủ ngữ 'our robot vacuum' là số ít nên dùng 'has'; không dùng 'did' trước 'cleaned'.",
+      "trans": "Nhìn sàn phòng khách sạch bóng kìa — con robot hút bụi đã dọn sạch ngay dưới gầm ghế sofa rồi."
+    },
+    {
+      "id": "pp_mc_0153",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "since_for",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "My cousin Khanh has worked as a freelance video editor ____ 2022.",
+      "opts": [
+        "for",
+        "from",
+        "during",
+        "since"
+      ],
+      "a": "D",
+      "exp": "'2022' là một mốc thời gian bắt đầu cụ thể nên phải đi với 'since' trong thì hiện tại hoàn thành. Người Việt hay dịch 'từ năm 2022' thành 'from 2022', nhưng 'from' không đi với hiện tại hoàn thành khi không có mốc kết thúc.",
+      "trans": "Anh họ Khanh của mình đã làm biên tập viên video tự do từ năm 2022.",
+      "tip": "Từ 'editor' (/ˈɛdɪɾər/, 3 âm tiết) trong tiếng Anh Mỹ vỗ nhẹ âm 't' thành /ɾ/ giữa hai nguyên âm yếu và giữ rõ âm /r/ cuối."
+    },
+    {
+      "id": "pp_mc_0154",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "ever_q",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: ____ you ever ordered a poke bowl from that lunch kiosk near the office?\nB: Yeah, the spicy salmon one is awesome.",
+      "opts": [
+        "Has",
+        "Have",
+        "Are",
+        "Do"
+      ],
+      "a": "B",
+      "exp": "Câu hỏi trải nghiệm dùng 'Have/Has + S + ever + V3?'. Với chủ ngữ 'you', ta bắt buộc dùng 'Have'. Không dùng 'Do' hoặc 'Are' trước phân từ 'ordered' trong câu chủ động.",
+      "trans": "A: Bạn đã bao giờ đặt tô cơm trộn poke ở quầy ăn trưa gần văn phòng chưa?\nB: Rồi, món cá hồi cay ở đó ngon tuyệt."
+    },
+    {
+      "id": "pp_mc_0155",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "yet_neg",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "I haven't printed my updated resume for tomorrow's campus career fair ____.",
+      "opts": [
+        "already",
+        "just",
+        "ever",
+        "yet"
+      ],
+      "a": "D",
+      "exp": "Ở cuối câu phủ định thì hiện tại hoàn thành ('haven't printed ...'), ta dùng 'yet' với nghĩa 'vẫn chưa'. Không dùng 'already' hay 'just' ở cuối câu phủ định thông thường.",
+      "trans": "Mình vẫn chưa in bản sơ yếu lý lịch mới cập nhật cho ngày hội việc làm ở trường ngày mai.",
+      "tip": "Người Mỹ dùng 'resume' (/ˈrɛzəmeɪ/, 3 âm tiết) cho bản tóm tắt hồ sơ xin việc phổ thông, thay vì 'CV' (chỉ dùng cho học thuật ở Mỹ)."
+    },
+    {
+      "id": "pp_mc_0156",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "never",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Liam is double-checking the gate map because he has ____ flown out of this regional airport before.",
+      "opts": [
+        "never",
+        "yet",
+        "ever",
+        "already"
+      ],
+      "a": "A",
+      "exp": "Ngữ cảnh Liam phải kiểm tra kỹ bản đồ cổng bay cho thấy anh ấy CHƯA TỪNG bay từ sân bay này trước đây, nên dùng 'never' sau 'has'. Không dùng 'ever' trong câu khẳng định thông thường hay 'already' vì trái nghĩa hoàn cảnh.",
+      "trans": "Liam đang xem kỹ lại bản đồ cổng bay vì anh ấy chưa từng bay từ sân bay khu vực này trước đây."
+    },
+    {
+      "id": "pp_mc_0157",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "just_already",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Should we buy a spare USB-C hub before your business trip?\nB: No need — I've ____ ordered two from the electronics store.",
+      "opts": [
+        "yet",
+        "ever",
+        "already",
+        "since"
+      ],
+      "a": "C",
+      "exp": "Câu khẳng định diễn tả việc đã hoàn tất sớm hơn dự kiến ('No need' — khỏi cần mua thêm) nên đặt 'already' giữa 'have' ('ve) và V3 'ordered'. Tránh dùng 'yet' trong câu khẳng định.",
+      "trans": "A: Tụi mình có nên mua thêm một bộ chuyển USB-C dự phòng trước chuyến công tác của bạn không?\nB: Khỏi cần đâu — mình đã đặt hai cái ở cửa hàng điện tử rồi.",
+      "tip": "Cụm 'ordered' (/ˈɔːrdərd/, 2 âm tiết) giữ cả hai âm /r/ cuộn lưỡi rõ trong tiếng Anh Mỹ; 'already' đọc là /ɔːlˈrɛdi/ (3 âm tiết)."
+    },
+    {
+      "id": "pp_mc_0158",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "since_for",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Grace has worn a smart ring to track her sleep quality ____ eight months.",
+      "opts": [
+        "since",
+        "for",
+        "from",
+        "ago"
+      ],
+      "a": "B",
+      "exp": "'Eight months' là một khoảng thời gian (duration) nên dùng 'for', không dùng 'since' (dùng cho mốc thời gian). 'Ago' chỉ đứng sau khoảng thời gian trong câu quá khứ đơn ('eight months ago').",
+      "trans": "Grace đã đeo nhẫn thông minh để theo dõi chất lượng giấc ngủ được tám tháng rồi."
+    },
+    {
+      "id": "pp_mc_0159",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "present_result",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Good news for evening commuters — the floodwater on Pine Avenue ____ gone down completely.",
+      "opts": [
+        "has",
+        "have",
+        "did",
+        "are"
+      ],
+      "a": "A",
+      "exp": "'The floodwater' là danh từ không đếm được (số ít) đi cùng V3 'gone' để báo kết quả vừa mới xảy ra ở hiện tại, nên dùng trợ động từ 'has'. Không dùng 'have' hay 'did' trước 'gone'.",
+      "trans": "Tin vui cho người đi làm về buổi tối — nước ngập trên đại lộ Pine đã rút hết hoàn toàn rồi.",
+      "tip": "Từ 'commuters' (/kəˈmjuːɾərz/, 3 âm tiết) có âm 't' vỗ lưỡi /ɾ/ rất mềm, chỉ những người di chuyển đi làm hằng ngày bằng xe buýt, tàu hoặc xe máy."
+    },
+    {
+      "id": "pp_mc_0160",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Do you follow that tech-interview podcast on your subway ride?\nB: Definitely! I've ____ every single episode about freelancing this month.",
+      "opts": [
+        "hear",
+        "hearing",
+        "hears",
+        "heard"
+      ],
+      "a": "D",
+      "exp": "Sau 'I've' (= I have) bắt buộc dùng phân từ hai V3. Động từ bất quy tắc 'hear' chia là hear – heard – heard, nên đáp án đúng là 'heard'.",
+      "trans": "A: Bạn có theo dõi podcast phỏng vấn ngành công nghệ khi đi tàu điện ngầm không?\nB: Chắc chắn rồi! Tháng này mình đã nghe không sót tập nào về làm việc tự do."
+    },
+    {
+      "id": "pp_mc_0161",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Nadia is thrilled because the recruiter has ____ her an official offer for the remote analyst role.",
+      "opts": [
+        "send",
+        "sent",
+        "sending",
+        "sends"
+      ],
+      "a": "B",
+      "exp": "Thì hiện tại hoàn thành cần cấu trúc 'has + V3'. Động từ bất quy tắc 'send' chuyển thành 'sent' (send – sent – sent), không dùng nguyên mẫu 'send' hay V-ing 'sending'.",
+      "trans": "Nadia vui sướng lắm vì nhà tuyển dụng đã gửi cho cô ấy thư mời làm việc chính thức cho vị trí chuyên viên phân tích từ xa.",
+      "tip": "Từ 'recruiter' (/rɪˈkruːɾər/, 3 âm tiết) có âm /t/ vỗ lưỡi thành /ɾ/ và nhấn trọng âm ở âm tiết thứ hai."
+    },
+    {
+      "id": "pp_mc_0162",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "yet_q",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "____ the smart thermostat synced with your new phone yet?",
+      "opts": [
+        "Do",
+        "Does",
+        "Has",
+        "Have"
+      ],
+      "a": "C",
+      "exp": "Câu hỏi hiện tại hoàn thành với phân từ 'synced' và chủ ngữ số ít 'the smart thermostat' (bộ điều nhiệt thông minh) phải mở đầu bằng 'Has'. Không dùng 'Do/Does' trước động từ thêm '-ed'.",
+      "trans": "Bộ điều nhiệt thông minh đã đồng bộ với điện thoại mới của bạn chưa?"
+    },
+    {
+      "id": "pp_mc_0163",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Which jacket are you wearing for tomorrow's Zoom panel interview?\nB: I've ____ the dark navy blazer because it looks sharp on camera.",
+      "opts": [
+        "chosen",
+        "chose",
+        "choose",
+        "choosing"
+      ],
+      "a": "A",
+      "exp": "Sau 'I've' (= I have) phải dùng V3 'chosen' (choose – chose – chosen). Người học rất hay chọn nhầm V2 'chose' đứng sau 'have/has'.",
+      "trans": "A: Ngày mai bạn mặc áo khoác nào cho buổi phỏng vấn hội đồng qua Zoom?\nB: Mình đã chọn chiếc áo blazer xanh đậm vì lên camera trông rất gọn gàng lịch sự.",
+      "tip": "Chú ý nguyên âm dài /oʊ/ trong 'chosen' (/ˈtʃoʊzən/, 2 âm tiết), khác với /uː/ trong 'choose' (/tʃuːz/)."
+    },
+    {
+      "id": "pp_mc_0164",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "just_already",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Careful pouring from that smart kettle — it has ____ boiled water for our afternoon green tea.",
+      "opts": [
+        "yet",
+        "ever",
+        "since",
+        "just"
+      ],
+      "a": "D",
+      "exp": "Cảnh báo 'Careful pouring' cho thấy ấm nước VỪA MỚI đun sôi xong tức thì, nên dùng 'just' giữa 'has' và V3 'boiled'. 'Yet' chỉ dùng cho phủ định/câu hỏi và thường đứng cuối câu.",
+      "trans": "Cẩn thận khi rót từ chiếc ấm thông minh đó nhé — nó vừa mới đun sôi nước pha trà xanh buổi chiều xong."
+    },
+    {
+      "id": "pp_mc_0165",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "have_has_agree",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Both career advisors ____ reviewed my cover letter and suggested tighter bullet points.",
+      "opts": [
+        "has",
+        "have",
+        "is",
+        "was"
+      ],
+      "a": "B",
+      "exp": "'Both career advisors' là chủ ngữ số nhiều (cả hai cố vấn nghề nghiệp) nên đi với 'have' + V3 'reviewed'. Tránh dùng nhầm 'has' cho danh từ số nhiều có 'both'.",
+      "trans": "Cả hai cố vấn nghề nghiệp đều đã xem thư xin việc của mình và gợi ý viết các gạch đầu dòng gọn hơn.",
+      "tip": "Từ 'career' (/kəˈrɪr/, 2 âm tiết) nhấn âm hai, còn 'letter' (/ˈlɛɾər/) dùng âm vỗ lưỡi /ɾ/ rất đặc trưng của tiếng Anh Mỹ."
+    },
+    {
+      "id": "pp_mc_0166",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "been_vs_gone",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Do you have hotel tips near the Denver convention center?\nB: Sure! I've ____ to Denver three times for annual sales summits.",
+      "opts": [
+        "gone",
+        "went",
+        "been",
+        "going"
+      ],
+      "a": "C",
+      "exp": "Khi kể trải nghiệm 'đã từng đến đâu và đã quay về' ('three times'), ta dùng 'have/has been to', KHÔNG dùng 'gone to' (nghĩa là hiện vẫn đang ở đó hoặc đang trên đường tới đó).",
+      "trans": "A: Bạn có gợi ý khách sạn nào gần trung tâm hội nghị Denver không?\nB: Có chứ! Mình từng đến Denver ba lần dự hội nghị kinh doanh thường niên rồi."
+    },
+    {
+      "id": "pp_mc_0167",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "yet_neg",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "I ____ unboxed my new standing-desk converter yet because my calendar is packed today.",
+      "opts": [
+        "hasn't",
+        "don't",
+        "am not",
+        "haven't"
+      ],
+      "a": "D",
+      "exp": "Với chủ ngữ 'I', phân từ 'unboxed' và trạng từ 'yet', ta dùng dạng phủ định 'haven't' (= have not). Không dùng 'hasn't' (cho he/she/it) hay 'don't' trước V3.",
+      "trans": "Mình vẫn chưa khui hộp giá nâng bàn đứng mới vì lịch hôm nay kín đặc.",
+      "tip": "Động từ 'unbox' (/ʌnˈbɑːks/) có đuôi '-ed' đọc thành âm /t/ vì đứng sau /s/: 'unboxed' (/ʌnˈbɑːkst/, 2 âm tiết)."
+    },
+    {
+      "id": "pp_mc_0168",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Since switching to hybrid work, Owen has ____ six hundred miles on his commuter e-bike.",
+      "opts": [
+        "ridden",
+        "rode",
+        "ride",
+        "riding"
+      ],
+      "a": "A",
+      "exp": "Sau 'has' phải dùng V3 của 'ride' là 'ridden' (ride – rode – ridden). Lỗi phổ biến nhất của người học là dùng nhầm V2 'rode' sau 'has/have'.",
+      "trans": "Từ khi chuyển sang làm việc kết hợp, Owen đã đạp được sáu trăm dặm trên chiếc xe đạp điện đi làm của mình."
+    },
+    {
+      "id": "pp_mc_0169",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "unfinished_time",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Our team has logged off at 3 PM on every sunny Friday ____.",
+      "opts": [
+        "last summer",
+        "two summers ago",
+        "this summer",
+        "in 2023"
+      ],
+      "a": "C",
+      "exp": "Thì hiện tại hoàn thành 'has logged off' đi với khoảng thời gian CHƯA KẾT THÚC là 'this summer' (mùa hè này). Các mốc 'last summer', 'two summers ago' và 'in 2023' đều đã chấm dứt nên chỉ dùng với quá khứ đơn.",
+      "trans": "Nhóm mình đã tan làm lúc 3 giờ chiều vào mỗi thứ Sáu nắng đẹp trong mùa hè này.",
+      "tip": "Cụm động từ 'log off' (/lɔːɡ ˈɔːf/) là cách nói tự nhiên của dân làm việc từ xa để chỉ việc đăng xuất, kết thúc ngày làm việc."
+    },
+    {
+      "id": "pp_mc_0170",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "never",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Did you test the office VR headset during the break?\nB: No, I've ____ played a virtual reality game before.",
+      "opts": [
+        "already",
+        "never",
+        "yet",
+        "since"
+      ],
+      "a": "B",
+      "exp": "Câu trả lời 'No' kèm 'before' ở cuối diễn tả việc chưa từng trải nghiệm trong đời nên điền 'never' giữa 'I've' và 'played'. Không thêm 'not' cùng 'never' để tránh phủ định kép.",
+      "trans": "A: Lúc nghỉ giải lao bạn có thử kính thực tế ảo ở văn phòng không?\nB: Chưa, mình chưa từng chơi trò chơi thực tế ảo bao giờ."
+    },
+    {
+      "id": "pp_mc_0171",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "how_long",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "How long ____ you managed the freelance design squad in Ho Chi Minh City?",
+      "opts": [
+        "have",
+        "has",
+        "are",
+        "do"
+      ],
+      "a": "A",
+      "exp": "Hỏi về khoảng thời gian kéo dài từ quá khứ tới hiện tại dùng 'How long + have/has + S + V3?'. Chủ ngữ 'you' đi với 'have'. Người Việt hay dịch từng từ sang 'do you manage', nhưng khi đi với 'How long' và 'managed' thì bắt buộc dùng 'have'.",
+      "trans": "Bạn đã quản lý nhóm thiết kế tự do ở TP.HCM được bao lâu rồi?",
+      "tip": "Khi nói nhanh, 'How long have you' thường rút nhẹ 'have' thành /əv/: /haʊ ˈlɔːŋ əv juː/ nghe mượt hơn nhiều."
+    },
+    {
+      "id": "pp_mc_0172",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "since_for",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "That automatic porch-light sensor has worked without a single glitch ____ last spring.",
+      "opts": [
+        "for",
+        "from",
+        "during",
+        "since"
+      ],
+      "a": "D",
+      "exp": "'Last spring' (mùa xuân năm ngoái) là mốc thời gian bắt đầu, nên đi với 'since' trong thì hiện tại hoàn thành. Tránh dùng 'for' (chỉ khoảng thời gian) hoặc 'from'.",
+      "trans": "Cảm biến đèn hiên tự động đó đã hoạt động không một lỗi nhỏ nào từ mùa xuân năm ngoái."
+    },
+    {
+      "id": "pp_mc_0173",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "life_experience",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "My older brother has hosted a career mentorship webinar for college grads ____.",
+      "opts": [
+        "yesterday",
+        "twice",
+        "last week",
+        "in April"
+      ],
+      "a": "B",
+      "exp": "Thì hiện tại hoàn thành thường đi với từ chỉ số lần trải nghiệm như 'once', 'twice', 'three times'. Các mốc quá khứ đã xong ('yesterday', 'last week', 'in April') không đi cùng 'has hosted'.",
+      "trans": "Anh trai mình đã tổ chức hội thảo trực tuyến cố vấn nghề nghiệp cho sinh viên mới ra trường hai lần rồi.",
+      "tip": "Từ 'webinar' (/ˈwɛbɪnɑːr/, 3 âm tiết, ghép từ web + seminar) nhấn âm đầu và phát âm rõ /r/ ở cuối trong tiếng Anh Mỹ."
+    },
+    {
+      "id": "pp_mc_0174",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "been_vs_gone",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Can I ask Dat a quick question about the billing dashboard?\nB: He's away from his desk — he's ____ to the downtown branch for a hiring interview.",
+      "opts": [
+        "been",
+        "went",
+        "gone",
+        "being"
+      ],
+      "a": "C",
+      "exp": "'He's away from his desk' cho biết Đạt hiện KHÔNG có mặt ở đây vì đã đi sang chi nhánh trung tâm và chưa quay về, nên dùng 'has gone to' ('he's gone'). Dùng 'been' chỉ khi người đó đã đi và trở lại rồi.",
+      "trans": "A: Mình hỏi Đạt nhanh một câu về bảng thanh toán được không?\nB: Anh ấy không có ở bàn làm việc — anh ấy đã sang chi nhánh trung tâm phỏng vấn tuyển dụng rồi."
+    },
+    {
+      "id": "pp_mc_0175",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Our smart-home hub has ____ noticeably faster since we moved it away from the brick wall.",
+      "opts": [
+        "get",
+        "gotten",
+        "getting",
+        "gets"
+      ],
+      "a": "B",
+      "exp": "Trong tiếng Anh Mỹ chuẩn, V3 của 'get' với nghĩa 'trở nên' (become) là 'gotten' (get – got – gotten): 'has gotten noticeably faster'. Không dùng 'get' hay 'getting' sau 'has'.",
+      "trans": "Bộ điều khiển nhà thông minh của nhà mình đã chạy nhanh hơn hẳn từ khi chuyển nó ra xa bức tường gạch.",
+      "tip": "Người Mỹ dùng 'gotten' (/ˈɡɑːtən/, 2 âm tiết) cho nghĩa 'nhận được / trở nên / đến nơi', còn người Anh dùng 'got'. Đừng nhầm với 'have got' (= sở hữu/phải làm)."
+    },
+    {
+      "id": "pp_mc_0176",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "how_long",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "How long ____ your roommate been a freelance copywriter?",
+      "opts": [
+        "have",
+        "is",
+        "did",
+        "has"
+      ],
+      "a": "D",
+      "exp": "Cấu trúc 'How long + has + S (số ít) + been + ...?' hỏi nghề nghiệp/trạng thái kéo dài tới hiện tại. 'Your roommate' là số ít nên dùng 'has'; không dùng 'is' hay 'did' trước 'been'.",
+      "trans": "Bạn cùng phòng của bạn đã làm người viết nội dung quảng cáo tự do được bao lâu rồi?"
+    },
+    {
+      "id": "pp_mc_0177",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: You're switching from iced americanos to herbal tea?\nB: Yeah, I've ____ way too much caffeine before morning standups lately.",
+      "opts": [
+        "drunk",
+        "drank",
+        "drink",
+        "drinking"
+      ],
+      "a": "A",
+      "exp": "Động từ bất quy tắc 'drink' chia là drink – drank – drunk. Sau 'I've' (= I have) phải dùng V3 'drunk', tránh lỗi rất thường gặp là dùng V2 'drank'.",
+      "trans": "A: Bạn chuyển từ americano đá sang trà thảo mộc à?\nB: Ừ, dạo này mình uống quá nhiều caffeine trước các buổi họp sáng rồi.",
+      "tip": "Đừng ngại nói 'I've drunk' (/aɪv drʌŋk/) vì đây là V3 chuẩn ngữ pháp của 'drink'; nó chỉ có nghĩa 'say xỉn' khi là tính từ sau 'be/get' (be drunk)."
+    },
+    {
+      "id": "pp_mc_0178",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "how_many",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "How many mock technical interviews ____ Quynh completed with alumni mentors this month?",
+      "opts": [
+        "have",
+        "is",
+        "has",
+        "were"
+      ],
+      "a": "C",
+      "exp": "Dù 'interviews' là số nhiều, trợ động từ phải chia theo CHỦ NGỮ thật của câu là 'Quynh' (số ít), nên dùng 'has'. Lỗi kinh điển của người học là nhìn thấy 'How many + danh từ số nhiều' rồi chọn nhầm 'have'!",
+      "trans": "Tháng này Quỳnh đã hoàn thành bao nhiêu buổi phỏng vấn kỹ thuật thử với các anh chị cựu sinh viên cố vấn rồi?"
+    },
+    {
+      "id": "pp_mc_0179",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "been_vs_gone",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Our UX designer has been ____ Austin for two weeks onboarding the new engineering squad.",
+      "opts": [
+        "to",
+        "in",
+        "at",
+        "into"
+      ],
+      "a": "B",
+      "exp": "Khi diễn tả 'đang ở lại một thành phố trong bao lâu' (có 'for two weeks'), ta dùng 'has been IN + thành phố', KHÔNG dùng 'been to' (chỉ trải nghiệm từng ghé thăm và đã về).",
+      "trans": "Nhà thiết kế UX của tụi mình đã ở Austin hai tuần rồi để hướng dẫn nhóm kỹ sư mới.",
+      "tip": "Trong tiếng Anh Mỹ tự nhiên, 'been' hầu như luôn đọc ngắn là /bɪn/ (giống 'bin'), KHÔNG đọc kéo dài /biːn/: 'has been in' → /həz bɪn ɪn/."
+    },
+    {
+      "id": "pp_mc_0180",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "how_much",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "How much of your annual home-office stipend ____ you spent on lighting and webcam gear?",
+      "opts": [
+        "has",
+        "did",
+        "are",
+        "have"
+      ],
+      "a": "D",
+      "exp": "Trợ động từ chia theo chủ ngữ 'you' và đi với V3 'spent', nên phải chọn 'have'. Không dùng 'did' vì sau 'did' động từ phải về nguyên mẫu 'spend', cũng không nhìn 'stipend' (số ít) mà chọn nhầm 'has'.",
+      "trans": "Bạn đã chi bao nhiêu trong khoản trợ cấp văn phòng tại nhà hằng năm cho đèn và webcam rồi?"
+    },
+    {
+      "id": "pp_mc_0181",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Your eyes look way less tired after those late design reviews.\nB: Thanks! I've ____ blue-light glasses during evening editing sessions all week.",
+      "opts": [
+        "wear",
+        "wore",
+        "worn",
+        "wearing"
+      ],
+      "a": "C",
+      "exp": "Động từ 'wear' có ba cột bất quy tắc: wear – wore – worn. Sau 'I've' (= I have) bắt buộc dùng V3 'worn', không dùng V2 'wore' hay nguyên mẫu 'wear'.",
+      "trans": "A: Mắt bạn trông đỡ mỏi hơn hẳn sau mấy buổi duyệt thiết kế muộn đó.\nB: Cảm ơn nhé! Cả tuần nay mình đều đeo kính lọc ánh sáng xanh lúc chỉnh sửa buổi tối.",
+      "tip": "Cẩn thận đọc rõ âm /r/ trước /n/ trong 'worn' (/wɔːrn/, 1 âm tiết) để phân biệt rõ với 'one/won' (/wʌn/)."
+    },
+    {
+      "id": "pp_mc_0182",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "since_for",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "To protect my work-life balance, I haven't opened my work laptop on a Sunday ____ over six months.",
+      "opts": [
+        "for",
+        "since",
+        "from",
+        "during"
+      ],
+      "a": "A",
+      "exp": "'Over six months' (hơn sáu tháng) là một khoảng thời gian (duration) nên đi với 'for'. Tránh nhầm sang 'since' vì 'since' chỉ đi trước mốc bắt đầu như 'since January'.",
+      "trans": "Để giữ cân bằng công việc và cuộc sống, mình đã không mở laptop công ty vào Chủ nhật suốt hơn sáu tháng nay rồi."
+    },
+    {
+      "id": "pp_mc_0183",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Everyone on our team chat has ____ so warmly about that documentary on remote workers in Bali.",
+      "opts": [
+        "speak",
+        "spoken",
+        "spoke",
+        "speaking"
+      ],
+      "a": "B",
+      "exp": "Sau 'has' cần V3 của 'speak' là 'spoken' (speak – spoke – spoken). Người học hay nhầm dùng V2 'spoke' trong thì hiện tại hoàn thành.",
+      "trans": "Mọi người trong nhóm chat công ty ai cũng khen nức nở bộ phim tài liệu về dân làm việc từ xa ở Bali.",
+      "tip": "Từ 'warmly' (/ˈwɔːrmli/, 2 âm tiết) có âm /r/ cuộn lưỡi nhẹ trước /m/; khi nói về lời khen, 'speak warmly about' nghe tự nhiên và tinh tế."
+    },
+    {
+      "id": "pp_mc_0184",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "My smart speaker forgot to adjust for daylight saving time, so I've ____ up an hour late twice this week.",
+      "opts": [
+        "wake",
+        "woke",
+        "woken",
+        "waking"
+      ],
+      "a": "C",
+      "exp": "Động từ 'wake' chia bất quy tắc là wake – woke – woken. Sau 'I've' (= I have) trong tiếng Anh Mỹ chuẩn, ta dùng V3 'woken' ('I've woken up').",
+      "trans": "Chiếc loa thông minh của mình quên tự chỉnh giờ mùa hè nên tuần này mình đã dậy trễ một tiếng hai lần rồi."
+    },
+    {
+      "id": "pp_mc_0185",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "been_vs_gone",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Hey, those iced matcha drinks look awesome — where have you ____?\nB: Just across the alley to that quick walk-up window between meetings.",
+      "opts": [
+        "gone",
+        "went",
+        "being",
+        "been"
+      ],
+      "a": "D",
+      "exp": "Người B đã quay trở lại văn phòng với ly nước trên tay, nên hỏi 'Where have you been?' (Bạn vừa đi đâu về thế?), KHÔNG hỏi 'Where have you gone?'.",
+      "trans": "A: Ê, mấy ly matcha đá đó nhìn ngon quá — bạn vừa đi đâu về thế?\nB: Ngay bên kia hẻm, ra quầy mua mang đi giữa hai cuộc họp thôi.",
+      "tip": "Câu hỏi cửa miệng 'Where have you been?' khi nói nhanh thường nối thành /wɛr əv jə bɪn/ với 'been' đọc ngắn là /bɪn/."
+    },
+    {
+      "id": "pp_mc_0186",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Since starting her marketing internship, Hoa has ____ much calmer during live Q&A sessions.",
+      "opts": [
+        "become",
+        "became",
+        "becoming",
+        "becomes"
+      ],
+      "a": "A",
+      "exp": "'Become' có V1 và V3 giống hệt nhau: become – became – become. Rất nhiều bạn nhầm dùng V2 'became' sau 'has' ('has became' là sai!).",
+      "trans": "Từ khi bắt đầu kỳ thực tập marketing, Hoa đã trở nên bình tĩnh hơn nhiều trong các phần hỏi đáp trực tiếp."
+    },
+    {
+      "id": "pp_mc_0187",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "have_has_agree",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Every engineer flying to the Hanoi workshop ____ received a digital airport-lounge pass.",
+      "opts": [
+        "have",
+        "are",
+        "has",
+        "do"
+      ],
+      "a": "C",
+      "exp": "Cụm 'Every + danh từ số ít' ('Every engineer') luôn luôn được xem là chủ ngữ số ít, nên phải chia với 'has' ('has received'), không dùng 'have'.",
+      "trans": "Mỗi kỹ sư bay ra dự hội thảo ở Hà Nội đều đã nhận được thẻ vào phòng chờ sân bay điện tử.",
+      "tip": "Từ 'digital' (/ˈdɪdʒɪɾəl/, 3 âm tiết) trong tiếng Anh Mỹ có âm 't' vỗ lưỡi /ɾ/ và nhấn mạnh vào âm tiết đầu tiên."
+    },
+    {
+      "id": "pp_mc_0188",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Hold off on packing that commuter backpack — the buckle on the shoulder strap has ____ loose again.",
+      "opts": [
+        "came",
+        "coming",
+        "comes",
+        "come"
+      ],
+      "a": "D",
+      "exp": "Động từ 'come' có V3 giống V1: come – came – come. Sau 'has' phải dùng 'come' ('has come loose' = bị lỏng ra), tuyệt đối không viết 'has came'.",
+      "trans": "Khoan hãy xếp đồ vào chiếc ba lô đi làm đó — khóa ở dây đeo vai lại bị lỏng ra rồi."
+    },
+    {
+      "id": "pp_mc_0189",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "unfinished_time",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: How is the company step challenge going for you?\nB: Pretty strong — so far this week, I ____ walked thirty-five thousand steps on lunch breaks.",
+      "opts": [
+        "has",
+        "have",
+        "am",
+        "was"
+      ],
+      "a": "B",
+      "exp": "Cụm 'so far this week' (cho đến lúc này của tuần này) là dấu hiệu rõ nét của thì hiện tại hoàn thành. Chủ ngữ 'I' đi với trợ động từ 'have' trước V3 'walked'.",
+      "trans": "A: Thử thách đếm bước chân của công ty bạn làm tới đâu rồi?\nB: Khá tốt — tính đến lúc này trong tuần mình đã đi bộ được ba mươi lăm nghìn bước vào giờ nghỉ trưa rồi.",
+      "tip": "Trong từ 'walked' (/wɔːkt/, 1 âm tiết), chữ 'l' hoàn toàn câm và đuôi '-ed' đọc thành /t/ sau âm /k/."
+    },
+    {
+      "id": "pp_mc_0190",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "how_many",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "How many screen-free Saturday mornings ____ you and your partner managed to enjoy this quarter?",
+      "opts": [
+        "have",
+        "has",
+        "are",
+        "do"
+      ],
+      "a": "A",
+      "exp": "Chủ ngữ ghép 'you and your partner' là số nhiều nên đi với 'have' + V3 'managed'. Không dùng 'are' hay 'do' trong câu hỏi hiện tại hoàn thành chủ động.",
+      "trans": "Quý này bạn và người yêu đã giữ được bao nhiêu buổi sáng thứ Bảy không màn hình rồi?"
+    },
+    {
+      "id": "pp_mc_0191",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "I can't believe customer support has actually ____ me a brand-new mechanical keyboard under warranty.",
+      "opts": [
+        "give",
+        "gave",
+        "giving",
+        "given"
+      ],
+      "a": "D",
+      "exp": "Động từ 'give' chia bất quy tắc: give – gave – given. Sau 'has actually', ta phải dùng V3 'given', không dùng V2 'gave'.",
+      "trans": "Mình không thể tin bộ phận chăm sóc khách hàng thực sự đã đổi tặng mình một chiếc bàn phím cơ mới tinh theo diện bảo hành.",
+      "tip": "Từ 'warranty' (/ˈwɔːrənti/, 3 âm tiết) có trọng âm rơi vào âm tiết đầu; cụm 'under warranty' nghĩa là 'còn hạn bảo hành'."
+    },
+    {
+      "id": "pp_mc_0192",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "ever_q",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: ____ you ever joined a quick Friday check-in call from a windy ferry deck?\nB: Once on the way to Cat Ba — thank goodness for noise-canceling earbuds!",
+      "opts": [
+        "Has",
+        "Do",
+        "Have",
+        "Were"
+      ],
+      "a": "C",
+      "exp": "Câu hỏi về trải nghiệm với 'ever' và V3 'joined' đi với chủ ngữ 'you' nên dùng 'Have' ở đầu câu. 'Do' và 'Were' đều sai cấu trúc với 'joined' chủ động.",
+      "trans": "A: Bạn đã bao giờ tham gia cuộc gọi cập nhật nhanh ngày thứ Sáu từ boong phà đầy gió chưa?\nB: Một lần trên đường ra Cát Bà — may mà có tai nghe chống ồn!"
+    },
+    {
+      "id": "pp_mc_0193",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "My coworker Gabe has ____ me three sci-fi graphic novels to read on the commuter rail.",
+      "opts": [
+        "lend",
+        "lent",
+        "lending",
+        "lended"
+      ],
+      "a": "B",
+      "exp": "Động từ 'lend' (= cho mượn) là động từ bất quy tắc: lend – lent – lent. Tuyệt đối không thêm '-ed' thành 'lended'!",
+      "trans": "Đồng nghiệp Gabe đã cho mình mượn ba cuốn truyện tranh khoa học viễn tưởng để đọc trên tàu đi làm.",
+      "tip": "Phân biệt 'lend' (/lɛnd/ = cho mượn, V3 'lent' /lɛnt/) với 'borrow' (/ˈbɑːroʊ/ = đi mượn): 'Gabe lent me a book' vs 'I borrowed a book from Gabe'."
+    },
+    {
+      "id": "pp_mc_0194",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "still_neg",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Nearly two weeks after my portfolio pitch, the design agency ____ replied to my project quote.",
+      "opts": [
+        "still hasn't",
+        "hasn't still",
+        "still haven't",
+        "yet hasn't"
+      ],
+      "a": "A",
+      "exp": "Để nhấn mạnh sự sốt ruột ('đến giờ vẫn chưa'), 'still' luôn đứng TRƯỚC 'hasn't/haven't' ('still hasn't replied'). Chủ ngữ 'the design agency' là số ít nên dùng 'hasn't', không đặt 'still' hay 'yet' sai vị trí.",
+      "trans": "Gần hai tuần sau buổi giới thiệu hồ sơ năng lực rồi mà công ty thiết kế vẫn chưa phản hồi báo giá dự án của mình."
+    },
+    {
+      "id": "pp_mc_0195",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "superlative_ever",
+      "context": "family_friends",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: How did the final panel with the Seattle startup go?\nB: Honestly, they're the most thoughtful interviewers I ____ ever met.",
+      "opts": [
+        "had",
+        "am",
+        "have",
+        "was"
+      ],
+      "a": "C",
+      "exp": "Sau cấu trúc so sánh nhất ở hiện tại ('they're the most thoughtful ...'), ta dùng hiện tại hoàn thành kèm 'ever': 'I have ever met'. Không dùng quá khứ hoàn thành 'had' khi mốc đánh giá là hiện tại.",
+      "trans": "A: Buổi phỏng vấn vòng cuối với startup ở Seattle thế nào rồi?\nB: Thật lòng luôn, họ là những người phỏng vấn chu đáo nhất mà mình từng gặp.",
+      "tip": "Từ 'interviewers' (/ˈɪnərˌvjuːərz/, 4 âm tiết) trong tiếng Anh Mỹ thường nuốt nhẹ âm /t/ sau /n/ khi nói nhanh, tương tự 'internet' (/ˈɪnərnɛt/)."
+    },
+    {
+      "id": "pp_mc_0196",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "since_clause",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "We have saved over two hundred dollars a month on office takeout ever since we ____ meal prepping on Sundays.",
+      "opts": [
+        "have started",
+        "start",
+        "are starting",
+        "started"
+      ],
+      "a": "D",
+      "exp": "Trong câu 'S + have/has + V3 ... ever since + S + V2', mệnh đề sau 'since/ever since' chỉ mốc thời điểm bắt đầu trong quá khứ nên phải chia QUÁ KHỨ ĐƠN ('started'), không chia hiện tại hoàn thành cho cả hai vế!",
+      "trans": "Tụi mình đã tiết kiệm hơn hai trăm đô mỗi tháng tiền đặt cơm trưa văn phòng kể từ khi bắt đầu chuẩn bị sẵn đồ ăn vào Chủ nhật."
+    },
+    {
+      "id": "pp_mc_0197",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "first_time",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "This is the very first time our graduate seminar ____ an alumnus working remotely from Zurich.",
+      "opts": [
+        "have invited",
+        "has invited",
+        "is inviting",
+        "will invite"
+      ],
+      "a": "B",
+      "exp": "Sau mẫu câu 'This is the (very) first time ...', tiếng Anh chuẩn dùng thì hiện tại hoàn thành. Chủ ngữ 'our graduate seminar' là số ít nên chia 'has invited', không dùng hiện tại tiếp diễn hay 'have invited'.",
+      "trans": "Đây là lần đầu tiên buổi hội thảo cao học của tụi mình mời một cựu sinh viên đang làm việc từ xa tại Zurich.",
+      "tip": "Từ 'invited' (/ɪnˈvaɪɾɪd/, 3 âm tiết) có âm 't' vỗ lưỡi /ɾ/ giữa nguyên âm đôi /aɪ/ và âm /ɪ/ trong tiếng Anh Mỹ."
+    },
+    {
+      "id": "pp_mc_0198",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "pp_vs_past_time",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Have you ever done a workation in Da Nang?\nB: Yes, I ____ a whole month working from a beachfront coworking hub there last fall.",
+      "opts": [
+        "have spent",
+        "has spent",
+        "spent",
+        "am spending"
+      ],
+      "a": "C",
+      "exp": "Người A hỏi trải nghiệm chung bằng hiện tại hoàn thành, nhưng khi người B kể chi tiết kèm mốc thời gian đã chấm dứt 'last fall' (mùa thu năm ngoái), bắt buộc phải chuyển sang QUÁ KHỨ ĐƠN 'spent'!",
+      "trans": "A: Bạn đã bao giờ đi làm việc kết hợp nghỉ dưỡng ở Đà Nẵng chưa?\nB: Rồi, mùa thu năm ngoái mình đã dành trọn một tháng làm việc tại không gian làm việc chung ven biển ở đó."
+    },
+    {
+      "id": "pp_mc_0199",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "since_clause",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Son's afternoon headaches have faded almost completely since he ____ an anti-glare lamp beside his monitor.",
+      "opts": [
+        "has installed",
+        "have installed",
+        "installs",
+        "installed"
+      ],
+      "a": "D",
+      "exp": "Mệnh đề chính dùng hiện tại hoàn thành ('have faded'), còn mệnh đề sau 'since' nêu sự kiện mốc trong quá khứ nên dùng quá khứ đơn 'installed'. Đừng lặp lại 'has installed' sau 'since'!",
+      "trans": "Những cơn đau đầu buổi chiều của Sơn đã gần như biến mất hẳn từ khi anh ấy lắp đèn chống chói cạnh màn hình.",
+      "tip": "Từ 'monitor' (/ˈmɑːnɪɾər/, 3 âm tiết) có âm /t/ vỗ lưỡi /ɾ/ và đuôi /ər/ cuộn lưỡi rõ trong giọng Mỹ."
+    },
+    {
+      "id": "pp_mc_0200",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "pp_vs_past_time",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "That career-advice podcast has aired over three hundred episodes, and its co-hosts ____ the pilot from a tiny closet in 2018.",
+      "opts": [
+        "recorded",
+        "have recorded",
+        "has recorded",
+        "are recording"
+      ],
+      "a": "A",
+      "exp": "Vế đầu dùng hiện tại hoàn thành ('has aired') để tổng kết thành tích đến nay. Vế sau nêu mốc năm đã kết thúc 'in 2018' nên bắt buộc chia quá khứ đơn 'recorded', không dùng 'have recorded'.",
+      "trans": "Podcast tư vấn nghề nghiệp đó đã phát sóng hơn ba trăm tập, và hai người dẫn đã thu âm tập mở màn trong một chiếc tủ nhỏ năm 2018."
     }
   ]
 }

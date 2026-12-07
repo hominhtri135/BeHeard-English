@@ -2942,6 +2942,981 @@
       "exp": "Trước các cụm thời gian có 'last / next / this / every' (như 'last Friday', 'last month'), KHÔNG dùng giới từ 'on / in / at'. Người Việt hay dịch 'vào thứ Sáu trước' thành '*on last Friday' (sai). 'Since Friday' chỉ dùng với thì hoàn thành.",
       "trans": "Rạp chiếu phim ngoài trời trong khu phố đã chiếu một bộ phim kinh điển được phục chế vào thứ Sáu tuần trước để mừng mở cửa lại sau sửa chữa.",
       "tip": "Nhớ quy tắc vàng: 'on Friday' (có 'on'), nhưng đã thêm 'last' thì BỎ 'on' → chỉ nói 'last Friday'!"
+    },
+    {
+      "id": "pas_mc_0151",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Before joining our morning standup on Zoom yesterday, Caleb ____ his camera angle and tested the mic.",
+      "opts": [
+        "adjust",
+        "adjusts",
+        "adjusted",
+        "adjusting"
+      ],
+      "a": "C",
+      "exp": "Câu có mốc quá khứ đã kết thúc rõ ràng ('yesterday') và đi song song với động từ 'tested', nên cần chia quá khứ đơn. 'Adjust' là động từ có quy tắc, thêm '-ed' thành 'adjusted'. Các dạng nguyên mẫu, thêm '-s' và '-ing' đều sai thì.",
+      "trans": "Trước khi vào buổi họp nhanh buổi sáng trên Zoom hôm qua, Caleb đã chỉnh lại góc camera và kiểm tra micro.",
+      "tip": "'Adjust' kết thúc bằng âm /t/, nên 'adjusted' bật thêm một âm tiết /ɪd/: /əˈdʒʌstɪd/ (3 âm tiết rõ ràng!)."
+    },
+    {
+      "id": "pas_mc_0152",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_invariable",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Why is the living room so warm and cozy tonight?\nB: I ____ our smart thermostat to 72 degrees before leaving the office at 5 PM.",
+      "opts": [
+        "set",
+        "setted",
+        "sets",
+        "setting"
+      ],
+      "a": "A",
+      "exp": "Hành động chỉnh nhiệt độ đã xong trước 5 giờ chiều ('before leaving the office at 5 PM'), nên dùng quá khứ đơn. 'Set' thuộc nhóm bất quy tắc giữ nguyên cả ba cột (set – set – set). Người học hay thêm '-ed' thành '*setted' (không tồn tại).",
+      "trans": "A: Sao tối nay phòng khách ấm áp dễ chịu thế?\nB: Mình đã đặt bộ điều nhiệt thông minh ở 72 độ trước khi rời văn phòng lúc 5 giờ chiều."
+    },
+    {
+      "id": "pas_mc_0153",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_v2",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "During our lunch break on Tuesday, Hanh ____ the new UX intern to a tiny pho spot behind the building.",
+      "opts": [
+        "take",
+        "taked",
+        "taken",
+        "took"
+      ],
+      "a": "D",
+      "exp": "Mốc thời gian 'on Tuesday' cho biết bữa trưa đã xảy ra và kết thúc trong quá khứ, nên dùng V2. Quá khứ bất quy tắc của 'take' là 'took' (take – took – taken); '*taked' sai hoàn toàn và 'taken' là V3 không đứng một mình.",
+      "trans": "Vào giờ nghỉ trưa hôm thứ Ba, Hạnh đã dẫn thực tập sinh UX mới đến một quán phở nhỏ phía sau tòa nhà.",
+      "tip": "Đọc 'took' với nguyên âm ngắn /ʊ/ (/tʊk/, vần với 'book' và 'look'), đừng kéo dài thành /tuːk/!"
+    },
+    {
+      "id": "pas_mc_0154",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Right after signing her remote job offer last Friday, Natalie ____ her parents in Boston with the news.",
+      "opts": [
+        "call",
+        "called",
+        "calling",
+        "calls"
+      ],
+      "a": "B",
+      "exp": "Cụm 'last Friday' đánh dấu thời điểm đã hoàn tất trong quá khứ, nên dùng động từ quá khứ đơn 'called'. Các dạng 'call', 'calls', 'calling' không thể làm vị ngữ cho sự việc đã xảy ra tuần trước.",
+      "trans": "Ngay sau khi ký thư mời nhận việc từ xa vào thứ Sáu tuần trước, Natalie đã gọi điện báo tin cho bố mẹ ở Boston."
+    },
+    {
+      "id": "pas_mc_0155",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "negative",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Did you attend the resume review workshop at the career center yesterday?\nB: No, I ____ time because my lab report took all afternoon.",
+      "opts": [
+        "didn't had",
+        "wasn't have",
+        "didn't have",
+        "don't have"
+      ],
+      "a": "C",
+      "exp": "Phủ định của động từ thường 'have' ở quá khứ đơn là 'didn't + V1' → 'didn't have'. Tuyệt đối không chia kép '*didn't had' và không dùng '*wasn't have' với động từ thường.",
+      "trans": "A: Hôm qua cậu có tham gia buổi sửa hồ sơ xin việc ở trung tâm hướng nghiệp không?\nB: Không, mình không có thời gian vì báo cáo thí nghiệm mất cả buổi chiều.",
+      "tip": "Trong tiếng Anh Mỹ nói nhanh, âm /t/ ở 'didn't' thường chặn nhẹ: /ˈdɪdnt hæv/ (không gằn mạnh chữ 't')."
+    },
+    {
+      "id": "pas_mc_0156",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_ew",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Our freelance photographer ____ from Ho Chi Minh City to Da Nang on Sunday night for a hotel shoot.",
+      "opts": [
+        "fly",
+        "flied",
+        "flown",
+        "flew"
+      ],
+      "a": "D",
+      "exp": "Chuyến bay diễn ra vào 'on Sunday night' (đã kết thúc), nên cần V2 của 'fly'. Nhóm bất quy tắc đổi sang '-ew': fly – flew – flown. Tránh lỗi thêm '-ed' thành '*flied' hoặc dùng V3 'flown'.",
+      "trans": "Nhiếp ảnh gia tự do của chúng tôi đã bay từ TP.HCM ra Đà Nẵng tối Chủ nhật để chụp ảnh cho một khách sạn."
+    },
+    {
+      "id": "pas_mc_0157",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_v2",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Last Saturday, Derek ____ an ergonomic wireless mouse online to make his home desk more comfortable.",
+      "opts": [
+        "bought",
+        "buyed",
+        "buys",
+        "buying"
+      ],
+      "a": "A",
+      "exp": "Với 'Last Saturday', dùng quá khứ đơn. 'Buy' có quá khứ bất quy tắc là 'bought' (buy – bought – bought), không bao giờ thêm '-ed' thành '*buyed'.",
+      "trans": "Thứ Bảy tuần trước, Derek đã mua một con chuột không dây công thái học trên mạng để bàn làm việc ở nhà thoải mái hơn.",
+      "tip": "'Bought' chỉ có 1 âm tiết (/bɔːt/ hoặc /bɑːt/ trong tiếng Anh Mỹ) — cụm 'gh' hoàn toàn câm!"
+    },
+    {
+      "id": "pas_mc_0158",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "yn_question",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: ____ a quick walk outside after logging off at 6 PM yesterday?\nB: Yeah, twenty minutes around the block really cleared my head.",
+      "opts": [
+        "Did you took",
+        "Did you take",
+        "Were you take",
+        "Do you take"
+      ],
+      "a": "B",
+      "exp": "Câu hỏi Yes/No ở quá khứ đơn với động từ thường 'take' có dạng 'Did + chủ ngữ + V1?' → 'Did you take'. Không chia quá khứ lần hai ('*Did you took') và không dùng 'Were' cho động từ thường.",
+      "trans": "A: Hôm qua sau khi thoát máy lúc 6 giờ chiều cậu có đi bộ nhanh ngoài trời không?\nB: Có, đi hai mươi phút quanh khu nhà giúp đầu óc mình thoáng hẳn."
+    },
+    {
+      "id": "pas_mc_0159",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "to_be",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "The Monday morning train commute ____ unusually slow because fog covered the tracks near the river.",
+      "opts": [
+        "were",
+        "did",
+        "was",
+        "is"
+      ],
+      "a": "C",
+      "exp": "Chủ ngữ 'The Monday morning train commute' là danh từ số ít và mệnh đề sau ở quá khứ ('covered'), đứng trước tính từ 'slow' nên dùng động từ to be 'was'. Không dùng 'were' cho số ít và không dùng 'did' trước tính từ.",
+      "trans": "Chuyến tàu đi làm sáng thứ Hai chậm bất thường vì sương mù phủ kín đường ray gần bờ sông.",
+      "tip": "Từ 'covered' kết thúc bằng âm /r/ hữu thanh nên đuôi '-ed' đọc gọn /d/: /ˈkʌvərd/ (2 âm tiết, đừng đọc thành 3!)."
+    },
+    {
+      "id": "pas_mc_0160",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "After closing her work laptop last night, Priya ____ a career podcast while cooking pasta.",
+      "opts": [
+        "play",
+        "plays",
+        "playing",
+        "played"
+      ],
+      "a": "D",
+      "exp": "Mốc thời gian 'last night' yêu cầu thì quá khứ đơn. 'Play' tận cùng là nguyên âm 'a' + 'y', nên giữ nguyên 'y' và thêm '-ed' → 'played' (khác với phụ âm + 'y' đổi thành '-ied').",
+      "trans": "Sau khi gập máy tính làm việc tối qua, Priya đã bật một tập podcast về nghề nghiệp trong lúc nấu mì Ý."
+    },
+    {
+      "id": "pas_mc_0161",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_v2",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Did the freelance copywriter send over the landing page draft?\nB: Yes, she ____ it to our Slack channel right before noon yesterday.",
+      "opts": [
+        "sent",
+        "sended",
+        "send",
+        "sending"
+      ],
+      "a": "A",
+      "exp": "Câu hỏi dùng 'Did... send' và câu trả lời có 'yesterday', nên chia động từ 'send' ở quá khứ đơn bất quy tắc 'sent' (send – sent – sent). Đừng nhầm sang '*sended'.",
+      "trans": "A: Bạn viết nội dung tự do đã gửi bản nháp trang đích chưa?\nB: Rồi, bạn ấy gửi lên kênh Slack của nhóm ngay trước trưa hôm qua.",
+      "tip": "Bộ ba đổi '-d' → '-t' cực hay gặp nơi công sở: send → sent (/sɛnt/), spend → spent (/spɛnt/), lend → lent (/lɛnt/)."
+    },
+    {
+      "id": "pas_mc_0162",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Our robot vacuum ____ the entire apartment floor while I worked from the corner desk yesterday morning.",
+      "opts": [
+        "clean",
+        "cleaning",
+        "cleans",
+        "cleaned"
+      ],
+      "a": "D",
+      "exp": "Cả cụm 'yesterday morning' và động từ 'worked' đều ở quá khứ đơn, nên chọn 'cleaned'. 'Clean' là động từ có quy tắc, chỉ cần thêm '-ed'.",
+      "trans": "Robot hút bụi của chúng tôi đã lau dọn toàn bộ sàn căn hộ trong lúc tôi làm việc ở bàn góc sáng hôm qua."
+    },
+    {
+      "id": "pas_mc_0163",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_iau",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Nolan ____ a tall iced americano during his first coworking session on Thursday morning.",
+      "opts": [
+        "drinked",
+        "drank",
+        "drunk",
+        "drinks"
+      ],
+      "a": "B",
+      "exp": "'Drink' theo mẫu bất quy tắc i → a → u: drink – drank – drunk. Với mốc quá khứ 'on Thursday morning', phải dùng V2 'drank'. 'Drunk' là V3 (hoặc tính từ 'say rượu'), không dùng đứng một mình ở quá khứ đơn.",
+      "trans": "Nolan đã uống một ly americano đá lớn trong buổi làm việc tại không gian chung đầu tiên vào sáng thứ Năm.",
+      "tip": "Phân biệt nguyên âm rõ: 'drink' /drɪŋk/ → 'drank' /dræŋk/ (mở miệng rộng như 'cat') → 'drunk' /drʌŋk/!"
+    },
+    {
+      "id": "pas_mc_0164",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "there_was_were",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: How was your reunion dinner with your old agency coworkers last night?\nB: Awesome! ____ almost a dozen of us sharing stories around one big table.",
+      "opts": [
+        "There was",
+        "There is",
+        "There were",
+        "They were"
+      ],
+      "a": "C",
+      "exp": "Danh từ theo sau 'almost a dozen of us' (gần mười hai người) là số nhiều, và câu đang kể về 'last night', nên dùng 'There were'. Không dùng 'There was' cho số nhiều hay 'There is' ở hiện tại.",
+      "trans": "A: Bữa tối họp mặt với đồng nghiệp cũ ở công ty quảng cáo tối qua thế nào?\nB: Tuyệt lắm! Có gần mười hai người tụi mình ngồi kể chuyện quanh một chiếc bàn lớn."
+    },
+    {
+      "id": "pas_mc_0165",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "After finishing her online SQL course last month, Trang ____ for four entry-level analyst roles.",
+      "opts": [
+        "applied",
+        "applyed",
+        "apply",
+        "applying"
+      ],
+      "a": "A",
+      "exp": "Động từ 'apply' kết thúc bằng phụ âm 'l' + 'y', nên khi chuyển sang quá khứ đơn ('last month') phải đổi 'y' thành 'i' rồi thêm '-ed' → 'applied'. Viết '*applyed' là lỗi chính tả phổ biến.",
+      "trans": "Sau khi hoàn thành khóa học SQL trực tuyến tháng trước, Trang đã nộp đơn vào bốn vị trí chuyên viên phân tích mới ra trường.",
+      "tip": "Đuôi '-ied' trong 'applied' đọc gọn âm /d/: /əˈplaɪd/ (2 âm tiết, nhấn âm hai, không thêm âm tiết /ɪd/)."
+    },
+    {
+      "id": "pas_mc_0166",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "to_be",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "All the charging outlets near Gate C12 ____ busy yesterday, so I used my portable power bank.",
+      "opts": [
+        "was",
+        "were",
+        "did",
+        "are"
+      ],
+      "a": "B",
+      "exp": "Chủ ngữ 'All the charging outlets' là số nhiều, đứng trước tính từ 'busy' và có mốc 'yesterday', nên dùng 'were'. Không dùng 'was' cho chủ ngữ số nhiều hay 'did' trước tính từ.",
+      "trans": "Tất cả ổ cắm sạc gần cổng C12 hôm qua đều kín chỗ nên tôi đã dùng sạc dự phòng cầm tay."
+    },
+    {
+      "id": "pas_mc_0167",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "wh_question",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Your new desk microphone sounds super crisp on calls! Where ____ it?\nB: I ordered it from a local tech shop in District 1 last week.",
+      "opts": [
+        "you got",
+        "did you got",
+        "were you get",
+        "did you get"
+      ],
+      "a": "D",
+      "exp": "Câu hỏi Wh- ở quá khứ đơn với động từ thường 'get' cần đảo trợ động từ 'did' lên trước chủ ngữ và giữ V1: 'Where did you get it?'. Người Việt hay quên 'did' ('*Where you got') hoặc chia kép ('*did you got').",
+      "trans": "A: Micro để bàn mới của cậu nghe trong trẻo hẳn khi họp đấy! Cậu mua ở đâu thế?\nB: Mình đặt từ một cửa hàng công nghệ ở Quận 1 tuần trước.",
+      "tip": "Người Mỹ thường nối 'did you' thành /ˈdɪdʒə/ khi nói tự nhiên: 'Where did you get it?' → /wɛr ˈdɪdʒə ˈɡɛɾɪt/ (có âm flap-T /ɾ/ giữa 'get' và 'it'!)."
+    },
+    {
+      "id": "pas_mc_0168",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "negative",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "To protect his sleep schedule last night, Victor ____ any work messages after 8 PM.",
+      "opts": [
+        "didn't checked",
+        "wasn't check",
+        "didn't check",
+        "doesn't check"
+      ],
+      "a": "C",
+      "exp": "Câu phủ định quá khứ đơn ('last night') dùng 'didn't + V1' → 'didn't check'. Không thêm '-ed' sau 'didn't' ('*didn't checked') và không thay 'didn't' bằng 'wasn't'.",
+      "trans": "Để bảo vệ giờ ngủ tối qua, Victor đã không kiểm tra bất kỳ tin nhắn công việc nào sau 8 giờ tối."
+    },
+    {
+      "id": "pas_mc_0169",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "there_was_were",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "____ a quick internet outage across our block when Saturday's thunderstorm rolled through.",
+      "opts": [
+        "There was",
+        "There were",
+        "It had",
+        "There is"
+      ],
+      "a": "A",
+      "exp": "'A quick internet outage' là danh từ đếm được số ít ở quá khứ ('when Saturday's thunderstorm rolled through'), nên dùng 'There was'. Tránh dịch từng chữ từ tiếng Việt sang '*It had'.",
+      "trans": "Đã có một đợt mất mạng ngắn khắp dãy phố khi cơn giông hôm thứ Bảy quét qua.",
+      "tip": "'Rolled' kết thúc bằng âm /l/ hữu thanh nên thêm '-ed' đọc là /d/: /roʊld/ (1 âm tiết duy nhất)."
+    },
+    {
+      "id": "pas_mc_0170",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_invariable",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Did you pull another late night coding yesterday?\nB: No, I ____ my laptop at 6 PM and watched two episodes of a cooking show.",
+      "opts": [
+        "shutted",
+        "shut",
+        "shuts",
+        "shutting"
+      ],
+      "a": "B",
+      "exp": "'Shut' có cả ba dạng giống hệt nhau (shut – shut – shut). Đi song song với 'watched' trong chuyện xảy ra hôm qua, phải chọn 'shut', không viết '*shutted'.",
+      "trans": "A: Hôm qua cậu lại thức khuya viết code à?\nB: Không, mình đóng laptop lúc 6 giờ chiều và xem hai tập chương trình nấu ăn."
+    },
+    {
+      "id": "pas_mc_0171",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_v2",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "In my job interview on Wednesday, the hiring manager ____ three clear questions about teamwork.",
+      "opts": [
+        "give",
+        "gived",
+        "given",
+        "gave"
+      ],
+      "a": "D",
+      "exp": "Mốc thời gian 'on Wednesday' yêu cầu thì quá khứ đơn. 'Give' là động từ bất quy tắc: give – gave – given → chọn V2 'gave'. Đừng nhầm với V3 'given' hay dạng sai '*gived'.",
+      "trans": "Trong buổi phỏng vấn xin việc hôm thứ Tư, quản lý tuyển dụng đã đưa ra ba câu hỏi rõ ràng về làm việc nhóm.",
+      "tip": "'Gave' dùng nguyên âm đôi /eɪ/: /ɡeɪv/ (khác hẳn 'give' /ɡɪv/ — đọc rõ đuôi /v/ nhẹ cuối từ!)."
+    },
+    {
+      "id": "pas_mc_0172",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Earlier on Monday, the courier ____ a smart doorbell package right outside our front gate.",
+      "opts": [
+        "drop",
+        "droped",
+        "dropped",
+        "dropping"
+      ],
+      "a": "C",
+      "exp": "'Drop' là động từ một âm tiết theo mẫu phụ âm – nguyên âm ngắn – phụ âm (CVC), nên khi thêm '-ed' phải gấp đôi chữ 'p' → 'dropped'. Thiếu một chữ 'p' ('*droped') là lỗi rất hay gặp.",
+      "trans": "Đầu ngày thứ Hai, nhân viên giao hàng đã đặt kiện chuông cửa thông minh ngay trước cổng nhà chúng tôi."
+    },
+    {
+      "id": "pas_mc_0173",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "My coworkers and I ____ our quarterly client deal with Vietnamese iced coffee yesterday afternoon.",
+      "opts": [
+        "celebrated",
+        "celebrate",
+        "celebrates",
+        "celebrating"
+      ],
+      "a": "A",
+      "exp": "Cụm 'yesterday afternoon' cho thấy hành động đã hoàn tất trong quá khứ, nên cần động từ quá khứ đơn 'celebrated' ('celebrate' tận cùng bằng '-e' nên chỉ thêm '-d').",
+      "trans": "Tôi và các đồng nghiệp đã ăn mừng hợp đồng khách hàng quý này bằng cà phê sữa đá Việt Nam chiều hôm qua.",
+      "tip": "'Celebrated' có gốc tận cùng là /t/ nên đọc thêm âm tiết /ɪd/, và người Mỹ thường lướt flap-T /ɾ/: /ˈsɛləbreɪɾɪd/ (4 âm tiết)."
+    },
+    {
+      "id": "pas_mc_0174",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_v2",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: How did your sister hear about that remote product design opening?\nB: Her former college roommate ____ her about it over dinner two weeks ago.",
+      "opts": [
+        "telld",
+        "telled",
+        "says",
+        "told"
+      ],
+      "a": "D",
+      "exp": "Sau 'tell' có tân ngữ trực tiếp là người ('her') và câu có mốc 'two weeks ago', nên dùng V2 bất quy tắc 'told' (tell – told – told). Không viết '*telled' và 'says' sai cả thì lẫn cấu trúc (không đi thẳng 'say her').",
+      "trans": "A: Chị cậu biết tin tuyển vị trí thiết kế sản phẩm từ xa đó bằng cách nào thế?\nB: Bạn cùng phòng đại học cũ kể cho chị ấy nghe trong bữa tối cách đây hai tuần."
+    },
+    {
+      "id": "pas_mc_0175",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_ew",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "During yesterday's mock technical interview, Khoa ____ a clean system flowchart on the whiteboard.",
+      "opts": [
+        "drawed",
+        "drew",
+        "drawn",
+        "draws"
+      ],
+      "a": "B",
+      "exp": "Buổi phỏng vấn thử đã kết thúc ('yesterday's'), nên dùng quá khứ bất quy tắc của 'draw' là 'drew' (draw – drew – drawn). Đừng dùng '*drawed' hay V3 'drawn'.",
+      "trans": "Trong buổi phỏng vấn kỹ thuật thử hôm qua, Khoa đã vẽ một sơ đồ luồng hệ thống gọn gàng trên bảng trắng.",
+      "tip": "Cụm 'draw → drew' đổi nguyên âm rõ rệt: /drɔː/ (hoặc /drɑː/) → /druː/ (tròn môi như 'true')."
+    },
+    {
+      "id": "pas_mc_0176",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "negative",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Although the hotel desk had fast fiber internet, Rosa ____ her work email once during her vacation in Hue.",
+      "opts": [
+        "didn't opened",
+        "wasn't open",
+        "didn't open",
+        "hasn't open"
+      ],
+      "a": "C",
+      "exp": "Kỳ nghỉ ở Huế đã kết thúc ('had', 'during her vacation'), nên dùng phủ định quá khứ đơn 'didn't + V1' → 'didn't open'. Tránh '*didn't opened' (chia kép) và '*wasn't open' (mang nghĩa tính từ 'không mở cửa', sai nghĩa với người).",
+      "trans": "Dù bàn làm việc ở khách sạn có mạng cáp quang nhanh, Rosa không mở email công việc lấy một lần suốt kỳ nghỉ ở Huế."
+    },
+    {
+      "id": "pas_mc_0177",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_invariable",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Nice standing desk converter! Was it expensive?\nB: Not bad at all — it ____ about ninety dollars during last month's office sale.",
+      "opts": [
+        "cost",
+        "costed",
+        "costs",
+        "costing"
+      ],
+      "a": "A",
+      "exp": "'Cost' (có giá bao nhiêu) là động từ bất quy tắc không đổi ở cả ba cột (cost – cost – cost). Với mốc 'last month's office sale', dùng 'cost', tuyệt đối không thêm '-ed' thành '*costed'.",
+      "trans": "A: Giá nâng bàn đứng đẹp thế! Có đắt không?\nB: Không tệ chút nào — nó có giá khoảng chín mươi đô trong đợt giảm giá đồ văn phòng tháng trước.",
+      "tip": "'Cost' đọc /kɔːst/ (hoặc /kɑːst/ ở nhiều vùng Mỹ), giữ nguyên cả hiện tại lẫn quá khứ — bật nhẹ cụm cuối /st/!"
+    },
+    {
+      "id": "pas_mc_0178",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_iau",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "After the ergonomic clinic advised regular breaks last spring, Gabe ____ swimming twice a week before work.",
+      "opts": [
+        "begun",
+        "beginned",
+        "begins",
+        "began"
+      ],
+      "a": "D",
+      "exp": "'Begin' thuộc nhóm i → a → u: begin – began – begun. Vì có mốc quá khứ 'last spring' và mệnh đề 'advised', cần dùng V2 'began', không nhầm với V3 'begun'.",
+      "trans": "Sau khi phòng khám công thái học khuyên nên nghỉ giải lao đều vào mùa xuân năm ngoái, Gabe đã bắt đầu đi bơi hai lần mỗi tuần trước giờ làm."
+    },
+    {
+      "id": "pas_mc_0179",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Because heavy rain flooded the main bridge on Monday morning, half of our team ____ from home.",
+      "opts": [
+        "work",
+        "worked",
+        "working",
+        "works"
+      ],
+      "a": "B",
+      "exp": "Hành động đi sau mệnh đề nguyên nhân quá khứ ('flooded... on Monday morning') nên chia quá khứ đơn 'worked'.",
+      "trans": "Vì mưa lớn làm ngập cây cầu chính sáng thứ Hai, một nửa nhóm chúng tôi đã làm việc tại nhà.",
+      "tip": "'Work' tận cùng bằng âm vô thanh /k/, nên 'worked' đọc đuôi /t/: /wɜːrkt/ (1 âm tiết, KHÔNG đọc 'wơ-kịt'!)."
+    },
+    {
+      "id": "pas_mc_0180",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "yn_question",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: I heard the coworking space threw a retro arcade night on Friday. ____?\nB: Yeah, I actually beat our finance lead at pinball!",
+      "opts": [
+        "Were you go",
+        "Did you went",
+        "Did you go",
+        "Do you went"
+      ],
+      "a": "C",
+      "exp": "Câu hỏi Yes/No ở quá khứ đơn về tối thứ Sáu dùng 'Did + you + V1' → 'Did you go?'. Không dùng 'Were' với động từ thường 'go' và không chia kép '*Did you went?'.",
+      "trans": "A: Mình nghe nói khu làm việc chung tổ chức đêm chơi game thùng cổ điển hôm thứ Sáu. Cậu có đi không?\nB: Có chứ, mình còn thắng trưởng nhóm tài chính ở trò bắn bi sắt nữa!"
+    },
+    {
+      "id": "pas_mc_0181",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "wh_question",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "How many freelance graphic designers ____ before choosing the final logo studio last quarter?",
+      "opts": [
+        "the team interviewed",
+        "did the team interview",
+        "did the team interviewed",
+        "were the team interview"
+      ],
+      "a": "B",
+      "exp": "Ở đây 'How many freelance graphic designers' là TÂN NGỮ (nhóm đã phỏng vấn bao nhiêu người), nên phải đảo trợ động từ 'did' lên trước chủ ngữ 'the team' và giữ động từ nguyên mẫu 'interview'.",
+      "trans": "Nhóm đã phỏng vấn bao nhiêu nhà thiết kế đồ họa tự do trước khi chọn studio làm logo cuối cùng vào quý trước?",
+      "tip": "'Interview' có trọng âm đầu /ˈɪntərvjuː/ — trong tiếng Anh Mỹ hay lướt nhẹ âm /t/ sau /n/: /ˈɪnərvjuː/."
+    },
+    {
+      "id": "pas_mc_0182",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_v2",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Our smart door lock suddenly ____ blinking red at 7 AM yesterday because the AA batteries were dead.",
+      "opts": [
+        "kept",
+        "keeped",
+        "keeps",
+        "keeping"
+      ],
+      "a": "A",
+      "exp": "'Keep + V-ing' diễn tả hành động cứ tiếp diễn liên tục. Ở quá khứ đơn ('at 7 AM yesterday'), 'keep' đổi bất quy tắc thành 'kept' (keep – kept – kept), không thêm '-ed' thành '*keeped'.",
+      "trans": "Khóa cửa thông minh nhà tôi sáng qua lúc 7 giờ bỗng cứ nhấp nháy đèn đỏ vì pin AA đã hết."
+    },
+    {
+      "id": "pas_mc_0183",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "to_be",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: How was the Wi-Fi at that quiet rooftop cafe you worked from yesterday?\nB: Honestly, the coffee was great, though the upload speed ____ fast enough for video calls.",
+      "opts": [
+        "weren't",
+        "didn't",
+        "wasn't",
+        "isn't"
+      ],
+      "a": "C",
+      "exp": "Chủ ngữ 'the upload speed' là danh từ số ít, theo sau là tính từ 'fast', đang kể về hôm qua ('yesterday') nên dùng phủ định to be 'wasn't'. Không dùng 'didn't' trước tính từ và không dùng 'weren't' cho số ít.",
+      "trans": "A: Wi-Fi ở quán cà phê sân thượng yên tĩnh cậu ngồi làm việc hôm qua thế nào?\nB: Thật lòng thì cà phê rất ngon, nhưng tốc độ tải lên không đủ nhanh để gọi video.",
+      "tip": "Trong lời nói tự nhiên, 'wasn't' đọc 2 âm tiết gọn /ˈwʌzənt/ (đừng kéo dài thành 'wo-dừn-tờ')."
+    },
+    {
+      "id": "pas_mc_0184",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "was_born",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "During team small talk on Tuesday, I found out my remote manager ____ in Austin in 1988.",
+      "opts": [
+        "born",
+        "is born",
+        "were born",
+        "was born"
+      ],
+      "a": "D",
+      "exp": "Cụm cố định 'be born' luôn ở dạng bị động quá khứ cho năm sinh đã qua ('in 1988'). Chủ ngữ số ít 'my remote manager' đi với 'was born'. Người Việt hay bỏ 'was' ('*he born') hoặc dùng hiện tại ('*is born').",
+      "trans": "Trong lúc trò chuyện phiếm với nhóm hôm thứ Ba, tôi mới biết quản lý làm việc từ xa của mình sinh ra ở Austin năm 1988."
+    },
+    {
+      "id": "pas_mc_0185",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_v2",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Before submitting her internship portfolio last night, Quynh carefully ____ through every single case study for typos.",
+      "opts": [
+        "readed",
+        "read",
+        "reads",
+        "reading"
+      ],
+      "a": "B",
+      "exp": "'Read' viết giống nhau ở cả ba cột (read – read – read), nhưng đổi cách đọc ở quá khứ đơn ('last night'). Tuyệt đối không thêm '-ed' thành '*readed'.",
+      "trans": "Trước khi nộp hồ sơ năng lực thực tập tối qua, Quỳnh đã đọc kỹ lại từng dự án mẫu để soát lỗi chính tả.",
+      "tip": "Cẩn thận phát âm 'read': hiện tại đọc /riːd/ (giống 'reed'), còn quá khứ đơn đọc /rɛd/ (giống hệt màu đỏ 'red'!)."
+    },
+    {
+      "id": "pas_mc_0186",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "time_expression",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: When did your consulting team wrap up that on-site training in Hanoi?\nB: We wrapped it up ____ and flew straight back to Saigon.",
+      "opts": [
+        "last Thursday",
+        "on last Thursday",
+        "since Thursday",
+        "in Thursday"
+      ],
+      "a": "A",
+      "exp": "Trước 'last / next / this / every' + thời gian (như 'last Thursday'), KHÔNG dùng giới từ 'on / in / at'. 'Since Thursday' chỉ dùng với thì hoàn thành, không dùng với quá khứ đơn 'wrapped up'.",
+      "trans": "A: Nhóm tư vấn của cậu kết thúc đợt đào tạo trực tiếp ở Hà Nội khi nào thế?\nB: Tụi mình xong việc hôm thứ Năm tuần trước rồi bay thẳng về Sài Gòn."
+    },
+    {
+      "id": "pas_mc_0187",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "When the second smart bulb failed to pair with my phone yesterday, the seller quickly ____ my full payment.",
+      "opts": [
+        "refund",
+        "refunds",
+        "refunded",
+        "refunding"
+      ],
+      "a": "C",
+      "exp": "Câu có mốc quá khứ 'yesterday' và động từ 'failed', nên chia 'refund' ở quá khứ đơn có quy tắc 'refunded'.",
+      "trans": "Khi bóng đèn thông minh thứ hai không kết nối được với điện thoại của tôi hôm qua, người bán đã nhanh chóng hoàn đủ tiền.",
+      "tip": "'Refund' kết thúc bằng âm /d/ nên 'refunded' đọc thêm âm tiết /ɪd/: /ˌriːˈfʌndɪd/ (3 âm tiết; danh từ nhấn âm 1 /ˈriːfʌnd/, động từ thường nhấn âm 2)."
+    },
+    {
+      "id": "pas_mc_0188",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_v2",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "After replacing her flat dining chair with a lumbar office chair last month, Holly's back ____ way better.",
+      "opts": [
+        "feeled",
+        "fell",
+        "feels",
+        "felt"
+      ],
+      "a": "D",
+      "exp": "Quá khứ của 'feel' (cảm thấy) là 'felt' (feel – felt – felt). Rất nhiều người học nhầm với 'fell' (quá khứ của 'fall' = ngã/rơi) hoặc tự thêm '-ed' thành '*feeled'.",
+      "trans": "Sau khi thay chiếc ghế ăn phẳng bằng ghế văn phòng có đệm lưng tháng trước, lưng của Holly dễ chịu hơn hẳn."
+    },
+    {
+      "id": "pas_mc_0189",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "negative",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Our weekend retreat stayed completely offline, so we ____ a single slide deck until Monday morning.",
+      "opts": [
+        "didn't touched",
+        "didn't touch",
+        "weren't touch",
+        "don't touch"
+      ],
+      "a": "B",
+      "exp": "Mệnh đề đầu chia quá khứ ('stayed') và mốc 'until Monday morning' đã kết thúc, nên dùng phủ định quá khứ đơn 'didn't + V1' → 'didn't touch'.",
+      "trans": "Chuyến nghỉ dưỡng cuối tuần của chúng tôi hoàn toàn ngắt kết nối, nên tụi tôi không đụng vào một bản slide nào cho đến sáng thứ Hai.",
+      "tip": "Từ 'stayed' kết thúc bằng nguyên âm đôi /eɪ/ nên đuôi '-ed' đọc gọn /d/: /steɪd/ (1 âm tiết)."
+    },
+    {
+      "id": "pas_mc_0190",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "subject_question",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: ____ that hilarious lo-fi study playlist in our team chat yesterday?\nB: Samir did — I listened to it all afternoon while finishing my invoices.",
+      "opts": [
+        "Who shared",
+        "Who did share",
+        "Who was share",
+        "Who sharing"
+      ],
+      "a": "A",
+      "exp": "Đây là câu hỏi chủ ngữ (hỏi AI đã làm hành động 'share'), nên KHÔNG dùng trợ động từ 'did' — chỉ đặt 'Who' + V2 trực tiếp: 'Who shared...?'. Dùng 'Who did share' không tự nhiên trong câu hỏi thông thường.",
+      "trans": "A: Hôm qua ai đã chia sẻ danh sách nhạc lo-fi vui nhộn đó trong nhóm chat vậy?\nB: Samir đấy — mình nghe suốt cả buổi chiều lúc làm xong hóa đơn."
+    },
+    {
+      "id": "pas_mc_0191",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_invariable",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Two freelance video editors ____ our agency's strict 9-to-5 contract last fall to set their own hours.",
+      "opts": [
+        "quitted",
+        "quits",
+        "quit",
+        "quitting"
+      ],
+      "a": "C",
+      "exp": "Trong tiếng Anh Mỹ chuẩn, 'quit' (nghỉ việc/bỏ) giữ nguyên cả ba cột: quit – quit – quit. Với mốc 'last fall', chọn 'quit', tránh dùng '*quitted'.",
+      "trans": "Hai biên tập viên video tự do đã nghỉ hợp đồng 9-to-5 gò bó của công ty vào mùa thu năm ngoái để tự chủ giờ giấc.",
+      "tip": "Trong tiếng Anh Mỹ, cụm '9-to-5' (/ˌnaɪn tə ˈfaɪv/) dùng rất phổ biến để chỉ công việc giờ hành chính cố định."
+    },
+    {
+      "id": "pas_mc_0192",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "time_expression",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Our building switched from plastic keycards to a smart phone-unlock system four months ____.",
+      "opts": [
+        "before",
+        "since",
+        "past",
+        "ago"
+      ],
+      "a": "D",
+      "exp": "Để nói 'cách đây bao lâu' tính ngược từ hiện tại trong thì quá khứ đơn ('switched'), luôn dùng 'khoảng thời gian + ago' ('four months ago'). Người Việt hay nhầm 'trước đây' thành 'before' đứng cuối câu.",
+      "trans": "Tòa nhà chúng tôi đã chuyển từ thẻ từ nhựa sang hệ thống mở khóa thông minh bằng điện thoại cách đây bốn tháng."
+    },
+    {
+      "id": "pas_mc_0193",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "yn_question",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "____ the automatic coffee maker brew on schedule before your 7 AM remote shift yesterday?",
+      "opts": [
+        "Was",
+        "Did",
+        "Does",
+        "Were"
+      ],
+      "a": "B",
+      "exp": "Câu hỏi có động từ thường nguyên mẫu 'brew' (pha cà phê) và mốc quá khứ 'yesterday', nên cần trợ động từ 'Did'. Không dùng 'Was/Were' khi đã có động từ thường nguyên mẫu.",
+      "trans": "Hôm qua máy pha cà phê tự động có pha đúng lịch trước ca làm từ xa lúc 7 giờ sáng của bạn không?",
+      "tip": "'Schedule' theo giọng Anh Mỹ đọc là /ˈskɛdʒuːl/ (bắt đầu bằng âm /sk/, 2 âm tiết), khác giọng Anh Anh /ˈʃɛdjuːl/."
+    },
+    {
+      "id": "pas_mc_0194",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "subject_question",
+      "context": "family_friends",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: I heard someone left a surprise cake outside your home office after you passed probation!\nB: Haha, guess who ____ it! My younger brother drove across town before lunch.",
+      "opts": [
+        "brought",
+        "did bring",
+        "bringed",
+        "brang"
+      ],
+      "a": "A",
+      "exp": "Trong câu hỏi chủ ngữ 'who ____ it', không chèn 'did' mà dùng trực tiếp V2 của 'bring' là 'brought' (bring – brought – brought). Tránh các dạng sai như '*bringed' hay '*brang' (hay nhầm với 'sing – sang').",
+      "trans": "A: Mình nghe nói có ai đó để một chiếc bánh bất ngờ trước phòng làm việc ở nhà sau khi cậu qua thử việc!\nB: Haha, đoán xem ai mang tới! Em trai mình đã lái xe xuyên thành phố trước bữa trưa đấy."
+    },
+    {
+      "id": "pas_mc_0195",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "wh_question",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "How long ____ you to polish that technical presentation before Friday's campus recruiting fair?",
+      "opts": [
+        "it took",
+        "did it took",
+        "was it take",
+        "did it take"
+      ],
+      "a": "D",
+      "exp": "Cấu trúc hỏi mất bao lâu ở quá khứ đơn là 'How long did it take (+ người) + to V?'. Phải đảo 'did' trước chủ ngữ giả 'it' và đưa động từ về nguyên mẫu 'take' (không viết '*did it took' hay '*it took').",
+      "trans": "Bạn đã mất bao lâu để trau chuốt bài thuyết trình kỹ thuật đó trước ngày hội tuyển dụng ở trường hôm thứ Sáu?",
+      "tip": "Nối nhanh 'did it take' trong tiếng Anh Mỹ thành /ˈdɪɾɪt teɪk/ — chữ 'd' thứ hai bật nhẹ như âm flap-T /ɾ/!"
+    },
+    {
+      "id": "pas_mc_0196",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "sequence",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "When his express train stalled outside Newark yesterday, Mateo tethered his laptop, alerted the client, and ____ the presentation from seat 4A.",
+      "opts": [
+        "lead",
+        "leaded",
+        "led",
+        "leading"
+      ],
+      "a": "C",
+      "exp": "Lỗi hay gặp: nhầm quá khứ của 'lead' (dẫn dắt) thành '*leaded' hoặc viết giữ 'a' ('lead' /lɛd/ là danh từ 'chì'). Quá khứ đơn chuẩn là 'led' (lead – led – led), song song với 'tethered' và 'alerted'.",
+      "trans": "Khi chuyến tàu tốc hành dừng đột ngột ngoài Newark hôm qua, Mateo đã chia sẻ mạng cho laptop, báo khách hàng và dẫn dắt buổi thuyết trình ngay từ ghế 4A."
+    },
+    {
+      "id": "pas_mc_0197",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "past_habit",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Back when I commuted downtown five days a week in 2019, I ____ formal dress shirts every few months.",
+      "opts": [
+        "buy",
+        "bought",
+        "buying",
+        "have bought"
+      ],
+      "a": "B",
+      "exp": "Một thói quen lặp lại trong giai đoạn quá khứ đã chấm dứt hoàn toàn ('Back when I commuted... in 2019') chia ở thì quá khứ đơn ('bought'), không dùng hiện tại đơn hay hiện tại hoàn thành.",
+      "trans": "Hồi năm 2019 lúc tôi còn đi làm vào trung tâm năm ngày một tuần, cứ vài tháng tôi lại mua áo sơ mi công sở.",
+      "tip": "'Commuted' có âm /t/ nằm giữa nguyên âm /uː/ và âm tiết không nhấn /ɪd/, nên người Mỹ thường đọc flap-T /ɾ/: /kəˈmjuːɾɪd/ (3 âm tiết)."
+    },
+    {
+      "id": "pas_mc_0198",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "negative",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Wait, why did you turn down that high-paying contract in Chicago last month?\nB: Honestly, the team expected late-night Slack replies, and I ____ to burn out again.",
+      "opts": [
+        "didn't want",
+        "wasn't want",
+        "didn't wanted",
+        "hadn't want"
+      ],
+      "a": "A",
+      "exp": "Dù kể lý do trong quá khứ ('expected', 'last month'), phủ định của động từ thường 'want' vẫn là 'didn't + V1' → 'didn't want'. Tránh chia kép '*didn't wanted' hay ghép nhầm '*wasn't want'.",
+      "trans": "A: Khoan, sao tháng trước cậu lại từ chối hợp đồng lương cao ở Chicago thế?\nB: Thật ra nhóm đó đòi trả lời Slack khuya, mà mình không muốn kiệt sức thêm lần nữa."
+    },
+    {
+      "id": "pas_mc_0199",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_ew",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "After that sunny spring launch in March last year, our weekend coworkers' biking club ____ from six riders to nearly forty.",
+      "opts": [
+        "growed",
+        "grown",
+        "grows",
+        "grew"
+      ],
+      "a": "D",
+      "exp": "Sự việc tăng trưởng sau mốc 'in March last year' là chuyện đã xảy ra trong quá khứ, nên dùng quá khứ đơn 'grew' (grow – grew – grown). Tuyệt đối không viết '*growed' hay dùng V3 'grown'.",
+      "trans": "Sau buổi ra mắt đầy nắng vào tháng Ba năm ngoái, câu lạc bộ đạp xe cuối tuần của các đồng nghiệp đã tăng từ sáu người lên gần bốn mươi người.",
+      "tip": "Bộ bốn '-ow → -ew' siêu hữu ích: grow → grew (/ɡruː/), know → knew (/nuː/), throw → threw (/θruː/), blow → blew (/bluː/)."
+    },
+    {
+      "id": "pas_mc_0200",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_iau",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Right as the movie reached its final twist on Friday night, my smart speaker ____ with a loud reminder about Monday's taxes.",
+      "opts": [
+        "ringed",
+        "rung",
+        "rang",
+        "rings"
+      ],
+      "a": "C",
+      "exp": "'Ring' chia theo quy luật i → a → u: ring – rang – rung. Đi cùng 'reached' và 'on Friday night', phải chọn V2 'rang'. 'Rung' là V3 và '*ringed' là lỗi tự thêm '-ed'.",
+      "trans": "Đúng lúc bộ phim đến nút thắt cuối vào tối thứ Sáu, loa thông minh của tôi đổ chuông nhắc ầm ĩ về việc khai thuế thứ Hai."
     }
   ]
 }

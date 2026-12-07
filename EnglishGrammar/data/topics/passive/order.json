@@ -3712,6 +3712,1204 @@
       "exp": "Bị động với 'get' ('got towed' — bị xe cẩu kéo đi) + mệnh đề lý do 'because we missed the street-sweeping sign'. Đảo mệnh đề 'Because' lên đầu câu nhớ thêm dấu phẩy.",
       "trans": "Chiếc hatchback thuê của tụi mình bị cẩu đi vì tụi mình không để ý biển báo quét đường.",
       "tip": "Ở các thành phố lớn của Mỹ, ngày 'street sweeping' (xe quét đường) mà đỗ sai giờ là bị phạt hoặc 'get towed' (/ɡɑːt toʊd/ — phát âm 'towed' giống hệt 'toad')."
+    },
+    {
+      "id": "pasv_order_0151",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "present_passive",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "Slack",
+        "posted",
+        "agendas",
+        "are",
+        "sprint",
+        "on"
+      ],
+      "a": "Sprint agendas are posted on Slack.",
+      "exp": "Bị động Hiện tại đơn cho thói quen làm việc từ xa: 'Sprint agendas' (số nhiều) + 'are posted' + 'on Slack'.",
+      "trans": "Chương trình họp sprint được đăng trên Slack.",
+      "tip": "'Agenda' có 3 âm tiết /əˈdʒendə/, nhấn âm thứ hai '-gen-'; dạng số nhiều 'agendas' đọc /əˈdʒendəz/."
+    },
+    {
+      "id": "pasv_order_0152",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "present_passive",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "locked",
+        "remotely",
+        "is",
+        "porch",
+        "our",
+        "gate"
+      ],
+      "a": "Our porch gate is locked remotely.",
+      "altAnswers": [
+        "Our porch gate is remotely locked."
+      ],
+      "exp": "Bị động Hiện tại đơn với thiết bị nhà thông minh: 'Our porch gate' (số ít) + 'is locked'. Trạng từ 'remotely' đứng cuối câu tự nhiên nhất, hoặc đặt giữa 'is' và 'locked'.",
+      "trans": "Cổng hiên nhà tụi mình được khóa từ xa."
+    },
+    {
+      "id": "pasv_order_0153",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_passive",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "yesterday",
+        "drafted",
+        "resume",
+        "was",
+        "Linh's",
+        "new"
+      ],
+      "a": "Linh's new resume was drafted yesterday.",
+      "altAnswers": [
+        "Yesterday, Linh's new resume was drafted."
+      ],
+      "exp": "Bị động Quá khứ đơn: 'Linh's new resume' (số ít) + 'was drafted' + 'yesterday'. Khi đảo 'Yesterday' lên đầu câu thì thêm dấu phẩy.",
+      "trans": "Bản CV mới của Linh đã được soạn nháp hôm qua.",
+      "tip": "'Drafted' có 2 âm tiết /ˈdræftɪd/, nguyên âm 'a' đọc bẹt /æ/ kiểu Mỹ thay vì /ɑː/ kiểu Anh."
+    },
+    {
+      "id": "pasv_order_0154",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "present_passive",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "daily",
+        "refilled",
+        "espresso",
+        "are",
+        "office",
+        "beans"
+      ],
+      "a": "Office espresso beans are refilled daily.",
+      "exp": "Bị động Hiện tại đơn với chủ ngữ số nhiều 'Office espresso beans' + 'are refilled' + trạng từ tần suất 'daily' ở cuối câu.",
+      "trans": "Hạt cà phê espresso ở văn phòng được châm thêm hằng ngày."
+    },
+    {
+      "id": "pasv_order_0155",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_passive",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "by",
+        "reviewed",
+        "were",
+        "portfolios",
+        "alumni",
+        "senior"
+      ],
+      "a": "Senior portfolios were reviewed by alumni.",
+      "exp": "Bị động Quá khứ đơn: 'Senior portfolios' (số nhiều) + 'were reviewed' + cụm tác nhân 'by alumni' (bởi cựu sinh viên).",
+      "trans": "Hồ sơ năng lực sinh viên năm cuối đã được cựu sinh viên góp ý.",
+      "tip": "'Alumni' (cựu sinh viên, số nhiều) có 3 âm tiết /əˈlʌmnaɪ/, nhấn âm 2 '-lum-' và kết thúc bằng âm /aɪ/."
+    },
+    {
+      "id": "pasv_order_0156",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "future_passive",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "will",
+        "shuttles",
+        "tonight",
+        "rerouted",
+        "commuter",
+        "be"
+      ],
+      "a": "Commuter shuttles will be rerouted tonight.",
+      "altAnswers": [
+        "Tonight, commuter shuttles will be rerouted."
+      ],
+      "exp": "Bị động Tương lai đơn: 'Commuter shuttles' + 'will be rerouted' + 'tonight'. Có thể đảo 'Tonight,' lên đầu câu để nhấn mạnh thời điểm.",
+      "trans": "Xe trung chuyển đi làm sẽ được đổi tuyến tối nay."
+    },
+    {
+      "id": "pasv_order_0157",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_passive",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "my",
+        "refunded",
+        "webcam",
+        "was",
+        "Friday",
+        "last"
+      ],
+      "a": "My webcam was refunded last Friday.",
+      "altAnswers": [
+        "Last Friday, my webcam was refunded."
+      ],
+      "exp": "Bị động Quá khứ đơn cho đơn hàng công nghệ: 'My webcam' + 'was refunded' + mốc thời gian 'last Friday'.",
+      "trans": "Chiếc webcam của mình đã được hoàn tiền thứ Sáu tuần trước.",
+      "tip": "Động từ 'refund' có 2 âm tiết, nhấn âm 2 /rɪˈfʌnd/ ('refunded' /rɪˈfʌndɪd/), còn danh từ thường nhấn âm 1 /ˈriːfʌnd/."
+    },
+    {
+      "id": "pasv_order_0158",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "modal_passive",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "be",
+        "breaks",
+        "hourly",
+        "taken",
+        "screen",
+        "should"
+      ],
+      "a": "Screen breaks should be taken hourly.",
+      "exp": "Bị động với 'should': 'Screen breaks' + 'should be taken' (V3 của 'take') + trạng từ 'hourly' (mỗi giờ một lần).",
+      "trans": "Nên nghỉ mắt khỏi màn hình mỗi giờ một lần."
+    },
+    {
+      "id": "pasv_order_0159",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "future_passive",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "be",
+        "paused",
+        "will",
+        "sprinklers",
+        "smart",
+        "tomorrow"
+      ],
+      "a": "Smart sprinklers will be paused tomorrow.",
+      "altAnswers": [
+        "Tomorrow, smart sprinklers will be paused."
+      ],
+      "exp": "Bị động Tương lai đơn: 'Smart sprinklers' + 'will be paused' + 'tomorrow'. Có thể đưa 'Tomorrow,' lên đầu câu kèm dấu phẩy.",
+      "trans": "Hệ thống vòi tưới thông minh sẽ được tạm dừng vào ngày mai.",
+      "tip": "'Tomorrow' gồm 3 âm tiết /təˈmɑːroʊ/ trong tiếng Anh Mỹ, nhấn âm 2 và cuộn lưỡi nhẹ ở âm /r/."
+    },
+    {
+      "id": "pasv_order_0160",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_passive",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "in",
+        "Austin",
+        "recorded",
+        "was",
+        "that",
+        "podcast"
+      ],
+      "a": "That podcast was recorded in Austin.",
+      "exp": "Bị động Quá khứ đơn: 'That podcast' (số ít) + 'was recorded' + địa điểm 'in Austin'.",
+      "trans": "Tập podcast đó đã được thu âm ở Austin."
+    },
+    {
+      "id": "pasv_order_0161",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "future_passive",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "paid",
+        "by",
+        "will",
+        "freelancers",
+        "Wednesday",
+        "be"
+      ],
+      "a": "Freelancers will be paid by Wednesday.",
+      "altAnswers": [
+        "By Wednesday, freelancers will be paid."
+      ],
+      "exp": "Bị động Tương lai đơn với V3 bất quy tắc của 'pay' là 'paid': 'Freelancers will be paid by Wednesday.' Có thể đảo 'By Wednesday,' lên đầu câu.",
+      "trans": "Các freelancer sẽ được trả thù lao muộn nhất vào thứ Tư.",
+      "tip": "'Wednesday' chỉ có 2 âm tiết /ˈwenzdeɪ/ — chữ 'd' đầu tiên hoàn toàn câm, đừng đọc 3 âm!"
+    },
+    {
+      "id": "pasv_order_0162",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "negative_passive",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "shared",
+        "isn't",
+        "Wi-Fi",
+        "publicly",
+        "guest",
+        "our"
+      ],
+      "a": "Our guest Wi-Fi isn't shared publicly.",
+      "altAnswers": [
+        "Our guest Wi-Fi isn't publicly shared."
+      ],
+      "exp": "Bị động Hiện tại đơn phủ định: 'Our guest Wi-Fi' (danh từ không đếm được, số ít) + 'isn't shared' + trạng từ 'publicly'.",
+      "trans": "Mạng Wi-Fi cho khách của nhà tụi mình không được chia sẻ công khai."
+    },
+    {
+      "id": "pasv_order_0163",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_passive",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "given",
+        "Minh",
+        "yesterday",
+        "offer",
+        "was",
+        "a",
+        "remote"
+      ],
+      "a": "Minh was given a remote offer yesterday.",
+      "altAnswers": [
+        "Yesterday, Minh was given a remote offer."
+      ],
+      "exp": "Bị động Quá khứ đơn với V3 bất quy tắc của 'give' là 'given': 'Minh was given a remote offer yesterday.' Có thể đảo 'Yesterday,' lên đầu câu kèm dấu phẩy.",
+      "trans": "Minh đã nhận được lời mời làm việc từ xa hôm qua.",
+      "tip": "'Offer' có 2 âm tiết /ˈɔːfər/ (hoặc /ˈɑːfər/), nhấn âm đầu với âm /r/ cuộn lưỡi kiểu Mỹ."
+    },
+    {
+      "id": "pasv_order_0164",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "modal_passive",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "coasters",
+        "mugs",
+        "set",
+        "on",
+        "cork",
+        "hot",
+        "be",
+        "must"
+      ],
+      "a": "Hot mugs must be set on cork coasters.",
+      "exp": "Bị động với 'must' và V3 bất quy tắc của 'set' là 'set' (set - set - set): 'Hot mugs must be set on cork coasters.'",
+      "trans": "Cốc nóng phải được đặt lên đế lót ly bằng gỗ bần."
+    },
+    {
+      "id": "pasv_order_0165",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "yn_passive",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "online",
+        "are",
+        "interviews",
+        "mock",
+        "recorded",
+        "?"
+      ],
+      "a": "Are mock interviews recorded online?",
+      "exp": "Câu hỏi Yes/No bị động Hiện tại đơn đảo 'Are' lên đầu trước chủ ngữ số nhiều 'mock interviews', theo sau là V3 'recorded'.",
+      "trans": "Các buổi phỏng vấn thử có được ghi hình trực tuyến không?",
+      "tip": "'Recorded' có 3 âm tiết /rɪˈkɔːrɾɪd/, nhấn âm 2 '-cor-' và âm /d/ đầu tiên (giữa /r/ và /ɪ/) bật nhẹ dạng flap /ɾ/."
+    },
+    {
+      "id": "pasv_order_0166",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "passive_prep",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "QR",
+        "with",
+        "verified",
+        "badges",
+        "are",
+        "codes"
+      ],
+      "a": "Badges are verified with QR codes.",
+      "exp": "Bị động Hiện tại đơn + giới từ công cụ 'with' ('with QR codes' — bằng mã QR), không dùng 'by'.",
+      "trans": "Thẻ ra vào được xác minh bằng mã QR."
+    },
+    {
+      "id": "pasv_order_0167",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "modal_passive",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "can",
+        "be",
+        "online",
+        "desk",
+        "tracked",
+        "orders",
+        "standing"
+      ],
+      "a": "Standing desk orders can be tracked online.",
+      "exp": "Bị động với 'can': cụm danh từ 'Standing desk orders' + 'can be tracked' + 'online'.",
+      "trans": "Đơn đặt bàn đứng có thể được theo dõi trực tuyến.",
+      "tip": "'Tracked' là từ 1 âm tiết /trækt/; đuôi '-ed' sau âm vô thanh /k/ đọc bật gọn thành /t/."
+    },
+    {
+      "id": "pasv_order_0168",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "negative_passive",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "emails",
+        "aren't",
+        "Sundays",
+        "answered",
+        "on",
+        "work"
+      ],
+      "a": "Work emails aren't answered on Sundays.",
+      "altAnswers": [
+        "On Sundays, work emails aren't answered."
+      ],
+      "exp": "Bị động Hiện tại đơn phủ định về cân bằng công việc - cuộc sống: 'Work emails' + 'aren't answered' + 'on Sundays'.",
+      "trans": "Email công việc không được trả lời vào ngày Chủ nhật."
+    },
+    {
+      "id": "pasv_order_0169",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "yn_passive",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "Saturday",
+        "muted",
+        "were",
+        "alerts",
+        "last",
+        "Slack",
+        "?"
+      ],
+      "a": "Were Slack alerts muted last Saturday?",
+      "exp": "Câu hỏi Yes/No bị động Quá khứ đơn: đảo 'Were' trước chủ ngữ số nhiều 'Slack alerts' + V3 'muted' + 'last Saturday'.",
+      "trans": "Thông báo Slack có được tắt tiếng hôm thứ Bảy tuần trước không?",
+      "tip": "'Saturday' có 3 âm tiết /ˈsæɾərdeɪ/ với âm flap /ɾ/ mềm đặc trưng của tiếng Anh Mỹ thay cho /t/ cứng."
+    },
+    {
+      "id": "pasv_order_0170",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "present_passive",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "picked",
+        "playlists",
+        "are",
+        "coworkers",
+        "by",
+        "focus"
+      ],
+      "a": "Focus playlists are picked by coworkers.",
+      "exp": "Bị động Hiện tại đơn với tác nhân 'by coworkers': 'Focus playlists' (số nhiều) + 'are picked by coworkers'.",
+      "trans": "Các danh sách nhạc tập trung được các đồng nghiệp chọn."
+    },
+    {
+      "id": "pasv_order_0171",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "wh_passive",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "are",
+        "where",
+        "stored",
+        "contracts",
+        "signed",
+        "freelance",
+        "?"
+      ],
+      "a": "Where are signed freelance contracts stored?",
+      "exp": "Câu hỏi Wh- bị động Hiện tại đơn: 'Where' + 'are' + chủ ngữ 'signed freelance contracts' + V3 'stored'.",
+      "trans": "Các hợp đồng freelance đã ký được lưu ở đâu thế?",
+      "tip": "Danh từ 'contracts' nhấn âm 1 /ˈkɑːntrækts/ (2 âm tiết), khác với động từ 'contract' (co lại) nhấn âm 2 /kənˈtrækt/."
+    },
+    {
+      "id": "pasv_order_0172",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "passive_prep",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "aluminum",
+        "made",
+        "is",
+        "stand",
+        "of",
+        "this",
+        "tablet"
+      ],
+      "a": "This tablet stand is made of aluminum.",
+      "exp": "Cấu trúc 'be made of + vật liệu' khi chất liệu giữ nguyên bản chất ('aluminum' — nhôm).",
+      "trans": "Chiếc giá đỡ máy tính bảng này được làm bằng nhôm."
+    },
+    {
+      "id": "pasv_order_0173",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "negative_passive",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "sent",
+        "yet",
+        "wasn't",
+        "gift",
+        "Mom's",
+        "smartwatch"
+      ],
+      "a": "Mom's smartwatch gift wasn't sent yet.",
+      "exp": "Bị động Quá khứ đơn phủ định (tự nhiên trong tiếng Anh Mỹ giao tiếp với 'yet'): 'Mom's smartwatch gift' + 'wasn't sent yet' (V3 của 'send' là 'sent').",
+      "trans": "Món quà đồng hồ thông minh tặng mẹ vẫn chưa được gửi đi.",
+      "tip": "'Smartwatch' có 2 âm tiết /ˈsmɑːrtwɑːtʃ/, giữ rõ âm /r/ cuộn lưỡi kiểu Mỹ ở âm đầu 'smart'."
+    },
+    {
+      "id": "pasv_order_0174",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "pres_cont_passive",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "being",
+        "lounge",
+        "smart",
+        "is",
+        "now",
+        "right",
+        "our",
+        "kettle",
+        "descaled"
+      ],
+      "a": "Our smart lounge kettle is being descaled right now.",
+      "altAnswers": [
+        "Right now, our smart lounge kettle is being descaled.",
+        "Our lounge smart kettle is being descaled right now.",
+        "Right now, our lounge smart kettle is being descaled."
+      ],
+      "exp": "Bị động Hiện tại tiếp diễn: 'is being descaled' + 'right now'. Có thể đảo 'Right now,' lên đầu câu kèm dấu phẩy.",
+      "trans": "Chiếc ấm đun thông minh ở phòng nghỉ của tụi mình đang được tẩy cặn ngay lúc này."
+    },
+    {
+      "id": "pasv_order_0175",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "be_going_to_passive",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "redesigned",
+        "to",
+        "job",
+        "be",
+        "are",
+        "portals",
+        "campus",
+        "going",
+        "quarter",
+        "next"
+      ],
+      "a": "Campus job portals are going to be redesigned next quarter.",
+      "altAnswers": [
+        "Next quarter, campus job portals are going to be redesigned."
+      ],
+      "exp": "Bị động 'be going to be + V3': 'Campus job portals' (số nhiều) + 'are going to be redesigned' + 'next quarter'. Có thể đảo 'Next quarter,' lên đầu câu kèm dấu phẩy.",
+      "trans": "Các cổng việc làm của trường sẽ được thiết kế lại vào quý tới.",
+      "tip": "'Portals' có 2 âm tiết /ˈpɔːrɾəlz/ với âm /r/ cuộn lưỡi và âm flap /ɾ/ nhẹ ở chữ 't'."
+    },
+    {
+      "id": "pasv_order_0176",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "pres_perf_passive",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "been",
+        "hotel",
+        "already",
+        "Wi-Fi",
+        "have",
+        "vouchers",
+        "our",
+        "issued"
+      ],
+      "a": "Our hotel Wi-Fi vouchers have already been issued.",
+      "altAnswers": [
+        "Our hotel Wi-Fi vouchers have been issued already."
+      ],
+      "exp": "Bị động Hiện tại hoàn thành với chủ ngữ số nhiều 'Our hotel Wi-Fi vouchers': 'have already been issued'. Trạng từ 'already' cũng có thể đặt cuối câu.",
+      "trans": "Phiếu Wi-Fi khách sạn của tụi mình đã được cấp sẵn rồi."
+    },
+    {
+      "id": "pasv_order_0177",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "pres_cont_passive",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "being",
+        "monitors",
+        "morning",
+        "are",
+        "refurbished",
+        "tested",
+        "this",
+        "two"
+      ],
+      "a": "Two refurbished monitors are being tested this morning.",
+      "altAnswers": [
+        "This morning, two refurbished monitors are being tested."
+      ],
+      "exp": "Bị động Hiện tại tiếp diễn: 'Two refurbished monitors' (số nhiều) + 'are being tested' + 'this morning'.",
+      "trans": "Hai chiếc màn hình tân trang đang được kiểm tra sáng nay.",
+      "tip": "'Monitor' có 3 âm tiết /ˈmɑːnɪɾər/ trong tiếng Anh Mỹ, nhấn âm 1 và flap /ɾ/ ở chữ 't'."
+    },
+    {
+      "id": "pasv_order_0178",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "pres_perf_passive",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "since",
+        "been",
+        "have",
+        "desk",
+        "stretches",
+        "added",
+        "May",
+        "guided"
+      ],
+      "a": "Guided desk stretches have been added since May.",
+      "altAnswers": [
+        "Since May, guided desk stretches have been added."
+      ],
+      "exp": "Bị động Hiện tại hoàn thành với 'since May': 'Guided desk stretches' (số nhiều) + 'have been added'.",
+      "trans": "Các bài giãn cơ tại bàn có hướng dẫn đã được thêm vào từ tháng Năm."
+    },
+    {
+      "id": "pasv_order_0179",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "be_going_to_passive",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "to",
+        "be",
+        "is",
+        "going",
+        "indoor",
+        "Friday's",
+        "retreat",
+        "hosted",
+        "downtown"
+      ],
+      "a": "Friday's indoor retreat is going to be hosted downtown.",
+      "exp": "Bị động 'be going to be + V3': 'Friday's indoor retreat' (số ít) + 'is going to be hosted' + 'downtown'.",
+      "trans": "Buổi gặp mặt nội bộ trong nhà hôm thứ Sáu sẽ được tổ chức ở khu trung tâm.",
+      "tip": "'Retreat' (kỳ nghỉ/hội thảo gắn kết nhóm) có 2 âm tiết /rɪˈtriːt/, nhấn vào âm thứ hai '-treat'."
+    },
+    {
+      "id": "pasv_order_0180",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "modal_passive",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "be",
+        "shouldn't",
+        "laptops",
+        "on",
+        "downloaded",
+        "games",
+        "company"
+      ],
+      "a": "Games shouldn't be downloaded on company laptops.",
+      "exp": "Bị động phủ định với 'shouldn't': 'Games' + 'shouldn't be downloaded' + 'on company laptops'.",
+      "trans": "Không nên tải trò chơi lên máy tính xách tay của công ty."
+    },
+    {
+      "id": "pasv_order_0181",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "pres_perf_passive",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "written",
+        "been",
+        "handbook",
+        "has",
+        "finally",
+        "remote",
+        "onboarding",
+        "the"
+      ],
+      "a": "The remote onboarding handbook has finally been written.",
+      "altAnswers": [
+        "Finally, the remote onboarding handbook has been written."
+      ],
+      "exp": "Bị động Hiện tại hoàn thành với V3 bất quy tắc 'written' (write - wrote - written): 'has finally been written'. Có thể đưa 'Finally,' lên đầu câu kèm dấu phẩy.",
+      "trans": "Sổ tay hội nhập làm việc từ xa cuối cùng cũng đã được viết xong.",
+      "tip": "'Finally' có 3 âm tiết /ˈfaɪnəli/ (đọc nhanh thành /ˈfaɪnli/), nhấn rõ âm 1."
+    },
+    {
+      "id": "pasv_order_0182",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "pres_cont_passive",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "hallway",
+        "installed",
+        "being",
+        "sensor",
+        "are",
+        "motion",
+        "lights",
+        "today"
+      ],
+      "a": "Hallway motion sensor lights are being installed today.",
+      "altAnswers": [
+        "Today, hallway motion sensor lights are being installed."
+      ],
+      "exp": "Bị động Hiện tại tiếp diễn: cụm danh từ số nhiều 'Hallway motion sensor lights' + 'are being installed' + 'today'.",
+      "trans": "Đèn cảm biến chuyển động ngoài hành lang đang được lắp đặt hôm nay."
+    },
+    {
+      "id": "pasv_order_0183",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_passive",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "drawn",
+        "logo",
+        "by",
+        "sister",
+        "was",
+        "freelance",
+        "older",
+        "my",
+        "this"
+      ],
+      "a": "This freelance logo was drawn by my older sister.",
+      "exp": "Bị động Quá khứ đơn với V3 bất quy tắc 'drawn' (draw - drew - drawn) và tác nhân 'by my older sister'.",
+      "trans": "Logo làm freelance này được vẽ bởi chị gái mình.",
+      "tip": "'Freelance' có 2 âm tiết /ˈfriːlæns/, nhấn âm đầu và đọc 'a' bẹt /æ/ kiểu Mỹ."
+    },
+    {
+      "id": "pasv_order_0184",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "passive_prep",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "with",
+        "cleaned",
+        "is",
+        "grinder",
+        "soft",
+        "the",
+        "brush",
+        "a"
+      ],
+      "a": "The grinder is cleaned with a soft brush.",
+      "exp": "Bị động Hiện tại đơn dùng giới từ 'with' cho dụng cụ vệ sinh ('with a soft brush' — bằng cọ mềm), không dùng 'by'.",
+      "trans": "Máy xay cà phê được vệ sinh bằng một chiếc cọ mềm."
+    },
+    {
+      "id": "pasv_order_0185",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "wh_passive",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "chosen",
+        "how",
+        "interns",
+        "are",
+        "for",
+        "interviews",
+        "paid",
+        "final",
+        "?"
+      ],
+      "a": "How are paid interns chosen for final interviews?",
+      "exp": "Câu hỏi Wh- bị động Hiện tại đơn với V3 bất quy tắc 'chosen': 'How' + 'are' + 'paid interns' + 'chosen' + 'for final interviews?'.",
+      "trans": "Thực tập sinh có lương được chọn vào vòng phỏng vấn cuối như thế nào?",
+      "tip": "'Intern' (thực tập sinh) trong tiếng Anh Mỹ có 2 âm tiết nhấn âm 1 /ˈɪntɜːrn/, giữ rõ âm /r/ cuộn lưỡi ở âm 2."
+    },
+    {
+      "id": "pasv_order_0186",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "negative_passive",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "until",
+        "won't",
+        "receipts",
+        "approved",
+        "commute",
+        "be",
+        "Monday",
+        "your"
+      ],
+      "a": "Your commute receipts won't be approved until Monday.",
+      "exp": "Bị động Tương lai đơn phủ định: 'Your commute receipts' + 'won't be approved' + 'until Monday'.",
+      "trans": "Hóa đơn đi lại của bạn sẽ chưa được duyệt cho đến thứ Hai."
+    },
+    {
+      "id": "pasv_order_0187",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "pres_perf_passive",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "ordered",
+        "already",
+        "two",
+        "been",
+        "chairs",
+        "ergonomic",
+        "have",
+        "mesh"
+      ],
+      "a": "Two ergonomic mesh chairs have already been ordered.",
+      "altAnswers": [
+        "Two ergonomic mesh chairs have been ordered already."
+      ],
+      "exp": "Bị động Hiện tại hoàn thành với trạng từ 'already' đứng giữa 'have' và 'been' (hoặc cuối câu): 'have already been ordered'.",
+      "trans": "Hai chiếc ghế lưới công thái học đã được đặt mua rồi.",
+      "tip": "'Already' có 3 âm tiết /ɔːlˈreɾi/, nhấn âm 2 '-rea-' với âm /d/ lướt nhẹ dạng flap /ɾ/."
+    },
+    {
+      "id": "pasv_order_0188",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "yn_passive",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "be",
+        "can",
+        "PTO",
+        "days",
+        "unused",
+        "carried",
+        "over",
+        "?"
+      ],
+      "a": "Can unused PTO days be carried over?",
+      "exp": "Câu hỏi Yes/No bị động với 'can': đảo 'Can' lên trước chủ ngữ 'unused PTO days', giữ nguyên 'be carried over' (được chuyển sang năm sau).",
+      "trans": "Những ngày nghỉ phép có lương chưa dùng hết có thể được chuyển sang kỳ sau không?"
+    },
+    {
+      "id": "pasv_order_0189",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "negative_passive",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "since",
+        "repaired",
+        "hasn't",
+        "fiber",
+        "line",
+        "Saturday",
+        "our",
+        "been"
+      ],
+      "a": "Our fiber line hasn't been repaired since Saturday.",
+      "altAnswers": [
+        "Since Saturday, our fiber line hasn't been repaired."
+      ],
+      "exp": "Bị động Hiện tại hoàn thành phủ định với 'since Saturday': 'Our fiber line' (số ít) + 'hasn't been repaired'.",
+      "trans": "Đường truyền cáp quang của nhà tụi mình vẫn chưa được sửa kể từ thứ Bảy.",
+      "tip": "'Fiber' có 2 âm tiết /ˈfaɪbər/ (trong tiếng Anh Mỹ viết '-er', không viết 'fibre' kiểu Anh)."
+    },
+    {
+      "id": "pasv_order_0190",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "wh_passive",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "by",
+        "hosted",
+        "who",
+        "was",
+        "night",
+        "trivia",
+        "virtual",
+        "Friday's",
+        "?"
+      ],
+      "a": "Who was Friday's virtual trivia night hosted by?",
+      "exp": "Câu hỏi Wh- bị động Quá khứ đơn với 'by' ở cuối câu: 'Who was + chủ ngữ số ít (Friday's virtual trivia night) + V3 (hosted) + by?'.",
+      "trans": "Đêm đố vui trực tuyến hôm thứ Sáu do ai dẫn chương trình thế?"
+    },
+    {
+      "id": "pasv_order_0191",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "modal_passive",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "before",
+        "encrypted",
+        "be",
+        "must",
+        "files",
+        "client",
+        "uploading",
+        "sensitive"
+      ],
+      "a": "Sensitive client files must be encrypted before uploading.",
+      "altAnswers": [
+        "Before uploading, sensitive client files must be encrypted."
+      ],
+      "exp": "Bị động với 'must': 'Sensitive client files' + 'must be encrypted' + 'before uploading'. Có thể đảo 'Before uploading,' lên đầu câu kèm dấu phẩy.",
+      "trans": "Tài liệu nhạy cảm của khách hàng phải được mã hóa trước khi tải lên.",
+      "tip": "'Sensitive' có 3 âm tiết /ˈsensəɾɪv/, âm /t/ ở giữa đọc nhẹ thành flap /ɾ/."
+    },
+    {
+      "id": "pasv_order_0192",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "yn_passive",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "yet",
+        "been",
+        "has",
+        "paired",
+        "door",
+        "the",
+        "lock",
+        "smart",
+        "?"
+      ],
+      "a": "Has the smart door lock been paired yet?",
+      "exp": "Câu hỏi Yes/No bị động Hiện tại hoàn thành: 'Has' + 'the smart door lock' + 'been paired' + 'yet?'.",
+      "trans": "Khóa cửa thông minh đã được ghép nối chưa?"
+    },
+    {
+      "id": "pasv_order_0193",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_cont_passive",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "called",
+        "was",
+        "wired",
+        "being",
+        "when",
+        "Dad",
+        "router",
+        "our",
+        "new"
+      ],
+      "a": "Our new router was being wired when Dad called.",
+      "altAnswers": [
+        "When Dad called, our new router was being wired."
+      ],
+      "exp": "Bị động Quá khứ tiếp diễn cho hành động đang diễn ra khi một việc khác xen vào: 'was being wired when Dad called'. Đảo mệnh đề 'When' lên đầu nhớ thêm dấu phẩy.",
+      "trans": "Bộ phát Wi-Fi mới của tụi mình đang được đi dây thì bố gọi điện.",
+      "tip": "'Router' (bộ phát Wi-Fi) trong tiếng Anh Mỹ có 2 âm tiết /ˈraʊɾər/ với nguyên âm đôi /aʊ/ và âm flap /ɾ/."
+    },
+    {
+      "id": "pasv_order_0194",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_perf_passive",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "before",
+        "been",
+        "taken",
+        "arrived",
+        "had",
+        "window",
+        "we",
+        "seat",
+        "that",
+        "quiet"
+      ],
+      "a": "That quiet window seat had been taken before we arrived.",
+      "altAnswers": [
+        "Before we arrived, that quiet window seat had been taken."
+      ],
+      "exp": "Bị động Quá khứ hoàn thành: 'had been taken' (take - took - taken) xảy ra trước 'we arrived'. Đảo 'Before we arrived,' lên đầu câu kèm dấu phẩy.",
+      "trans": "Chỗ ngồi yên tĩnh cạnh cửa sổ đó đã có người lấy trước khi tụi mình tới quán."
+    },
+    {
+      "id": "pasv_order_0195",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_cont_passive",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "printed",
+        "badges",
+        "were",
+        "while",
+        "students",
+        "checked",
+        "in",
+        "being",
+        "interview",
+        "name"
+      ],
+      "a": "Interview name badges were being printed while students checked in.",
+      "altAnswers": [
+        "While students checked in, interview name badges were being printed."
+      ],
+      "exp": "Bị động Quá khứ tiếp diễn diễn tả hành động diễn ra song song ('while students checked in'): 'were being printed'.",
+      "trans": "Thẻ tên phỏng vấn đang được in trong lúc sinh viên làm thủ tục điểm danh.",
+      "tip": "'Badges' có 2 âm tiết /ˈbædʒɪz/, âm 'a' bẹt /æ/ và đuôi '-es' sau /dʒ/ đọc thành /ɪz/."
+    },
+    {
+      "id": "pasv_order_0196",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_perf_passive",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "before",
+        "sent",
+        "been",
+        "train",
+        "the",
+        "boarding",
+        "had",
+        "departed",
+        "my",
+        "alert"
+      ],
+      "a": "My boarding alert had been sent before the train departed.",
+      "altAnswers": [
+        "Before the train departed, my boarding alert had been sent.",
+        "The boarding alert had been sent before my train departed.",
+        "Before my train departed, the boarding alert had been sent."
+      ],
+      "exp": "Bị động Quá khứ hoàn thành với V3 bất quy tắc 'sent': 'had been sent' hoàn tất trước khi tàu khởi hành ('before the train departed').",
+      "trans": "Thông báo lên tàu của mình đã được gửi trước khi chuyến tàu khởi hành."
+    },
+    {
+      "id": "pasv_order_0197",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "get_passive",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "got",
+        "because",
+        "missed",
+        "keyboard",
+        "the",
+        "we",
+        "my",
+        "courier",
+        "returned",
+        "custom"
+      ],
+      "a": "My custom keyboard got returned because we missed the courier.",
+      "altAnswers": [
+        "Because we missed the courier, my custom keyboard got returned."
+      ],
+      "exp": "Bị động với 'get' ('got returned' — bị hoàn trả) + mệnh đề lý do 'because we missed the courier'. Đảo 'Because...' lên đầu câu nhớ đặt dấu phẩy.",
+      "trans": "Chiếc bàn phím đặt riêng của mình bị trả về vì tụi mình lỡ mất anh giao hàng.",
+      "tip": "'Courier' (nhân viên giao nhận) có 3 âm tiết /ˈkʊriər/ hoặc /ˈkɜːriər/ trong tiếng Anh Mỹ, nhấn âm đầu."
+    },
+    {
+      "id": "pasv_order_0198",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_perf_passive",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "hours",
+        "been",
+        "had",
+        "my",
+        "a",
+        "specialist",
+        "by",
+        "adjusted",
+        "earlier",
+        "ergonomic",
+        "chair"
+      ],
+      "a": "My ergonomic chair had been adjusted by a specialist hours earlier.",
+      "altAnswers": [
+        "Hours earlier, my ergonomic chair had been adjusted by a specialist.",
+        "My ergonomic chair had been adjusted hours earlier by a specialist."
+      ],
+      "exp": "Bị động Quá khứ hoàn thành ('had been adjusted') kèm tác nhân 'by a specialist' và mốc 'hours earlier'. Có thể đảo 'Hours earlier,' lên đầu câu với dấu phẩy.",
+      "trans": "Chiếc ghế công thái học của mình đã được một chuyên gia điều chỉnh từ vài tiếng trước."
+    },
+    {
+      "id": "pasv_order_0199",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "get_passive",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "rain",
+        "because",
+        "got",
+        "heavy",
+        "commuter",
+        "ferry",
+        "our",
+        "postponed",
+        "of",
+        "Monday's"
+      ],
+      "a": "Our commuter ferry got postponed because of Monday's heavy rain.",
+      "altAnswers": [
+        "Because of Monday's heavy rain, our commuter ferry got postponed."
+      ],
+      "exp": "Bị động với 'get' ('got postponed' — bị hoãn lại) + cụm nguyên nhân 'because of Monday's heavy rain'.",
+      "trans": "Chuyến phà đi làm của tụi mình bị hoãn vì cơn mưa lớn hôm thứ Hai.",
+      "tip": "'Postponed' có 2 âm tiết /poʊstˈpoʊnd/; trong giao tiếp nhanh kiểu Mỹ, âm /t/ ở giữa thường đọc rất nhẹ thành /poʊsˈpoʊnd/."
+    },
+    {
+      "id": "pasv_order_0200",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_cont_passive",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "connected",
+        "was",
+        "smart",
+        "our",
+        "being",
+        "while",
+        "mounted",
+        "soundbar",
+        "Ben",
+        "the",
+        "cables"
+      ],
+      "a": "Our smart soundbar was being mounted while Ben connected the cables.",
+      "altAnswers": [
+        "While Ben connected the cables, our smart soundbar was being mounted.",
+        "The smart soundbar was being mounted while Ben connected our cables.",
+        "While Ben connected our cables, the smart soundbar was being mounted."
+      ],
+      "exp": "Bị động Quá khứ tiếp diễn ('was being mounted') đi kèm hành động song song ('while Ben connected the cables'). Có thể đảo mệnh đề 'While...' lên đầu câu với dấu phẩy.",
+      "trans": "Loa thanh thông minh của tụi mình đang được gắn lên tường trong lúc Ben cắm các dây cáp."
     }
   ]
 }

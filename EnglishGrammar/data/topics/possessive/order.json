@@ -3493,6 +3493,1241 @@
       "exp": "Mệnh đề quan hệ chỉ sở hữu dùng 'whose + danh từ' ('whose band' — người hàng xóm CÓ ban nhạc biểu diễn ở quán cà phê góc phố đó), tuyệt đối không dùng 'who's'.",
       "trans": "Tụi tôi gặp một người hàng xóm có ban nhạc chơi ở quán cà phê góc phố đó.",
       "tip": "Từ 'whose' trong mệnh đề quan hệ nối rất mượt: 'a neighbor whose band plays' — đừng ngắt nghỉ bằng dấu phẩy vì đây là mệnh đề quan hệ xác định."
+    },
+    {
+      "id": "pos_order_0151",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_adj",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "schedule",
+        "remembers",
+        "smart",
+        "our",
+        "its",
+        "thermostat",
+        "morning"
+      ],
+      "a": "Our smart thermostat remembers its morning schedule.",
+      "altAnswers": [
+        "Its smart thermostat remembers our morning schedule."
+      ],
+      "exp": "Tính từ sở hữu 'our' đứng trước chủ ngữ 'smart thermostat', còn 'its' (không có dấu nháy đơn) đứng trước 'morning schedule' để chỉ lịch hoạt động của bộ điều nhiệt.",
+      "trans": "Bộ điều nhiệt thông minh của nhà tụi tôi tự nhớ lịch buổi sáng của nó.",
+      "tip": "Từ 'schedule' trong tiếng Anh Mỹ đọc /ˈskedʒuːl/ (2 âm tiết, mở đầu bằng /sk/, khác với giọng Anh–Anh /ˈʃedjuːl/)."
+    },
+    {
+      "id": "pos_order_0152",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_pronoun",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "shelf",
+        "extra",
+        "mine",
+        "webcam",
+        "the",
+        "is",
+        "on",
+        "that"
+      ],
+      "a": "That extra webcam on the shelf is mine.",
+      "altAnswers": [
+        "The extra webcam on that shelf is mine."
+      ],
+      "exp": "Đại từ sở hữu 'mine' đứng độc lập cuối câu sau động từ 'is', thay cho 'my webcam'. Cụm giới từ 'on the shelf' bổ nghĩa ngay sau 'that extra webcam'.",
+      "trans": "Chiếc webcam dự phòng trên kệ đó là của tôi."
+    },
+    {
+      "id": "pos_order_0153",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "singular_s",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "favorite",
+        "iced",
+        "from",
+        "ordered",
+        "coffee",
+        "we",
+        "bakery",
+        "Kim's"
+      ],
+      "a": "We ordered iced coffee from Kim's favorite bakery.",
+      "exp": "Sở hữu cách tên riêng 'Kim's' đứng ngay trước 'favorite bakery' (tiệm bánh yêu thích của Kim). Lưu ý động từ 'ordered' nối trực tiếp với tân ngữ 'iced coffee'.",
+      "trans": "Tụi tôi đặt cà phê đá từ tiệm bánh yêu thích của Kim.",
+      "tip": "Trong tiếng Mỹ, 'favorite' thường đọc 2 âm tiết nhanh /ˈfeɪvrɪt/ (hoặc 3 âm tiết /ˈfeɪvərɪt/), và luôn bỏ chữ 'u' khi viết."
+    },
+    {
+      "id": "pos_order_0154",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_adj",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "update",
+        "pin",
+        "in",
+        "status",
+        "your",
+        "please",
+        "Slack"
+      ],
+      "a": "Please pin your status update in Slack.",
+      "altAnswers": [
+        "Pin your status update in Slack, please."
+      ],
+      "exp": "Tính từ sở hữu 'your' đứng trước cụm danh từ ghép 'status update' (cập nhật tiến độ). 'Please' có thể đặt đầu câu hoặc cuối câu sau dấu phẩy.",
+      "trans": "Nhờ bạn ghim cập nhật tiến độ của mình trên Slack nhé."
+    },
+    {
+      "id": "pos_order_0155",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "whose_q",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "folder",
+        "near",
+        "whose",
+        "the",
+        "is",
+        "internship",
+        "printer",
+        "?"
+      ],
+      "a": "Whose internship folder is near the printer?",
+      "exp": "Câu hỏi sở hữu đặt 'Whose' kèm ngay cụm danh từ 'internship folder' lên đầu câu, theo sau là động từ 'is' và vị trí 'near the printer'.",
+      "trans": "Tập hồ sơ thực tập của ai đang để gần máy in thế?",
+      "tip": "Từ 'printer' trong tiếng Mỹ nói nhanh thường giảm nhẹ âm /t/ sau /n/: /ˈprɪnər/ hoặc đọc rõ /ˈprɪntər/ (2 âm tiết, nhấn âm đầu)."
+    },
+    {
+      "id": "pos_order_0156",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "singular_s",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "dropped",
+        "Wi-Fi",
+        "tunnel",
+        "the",
+        "near",
+        "train's",
+        "commuter",
+        "the"
+      ],
+      "a": "The commuter train's Wi-Fi dropped near the tunnel.",
+      "altAnswers": [
+        "Near the tunnel, the commuter train's Wi-Fi dropped."
+      ],
+      "exp": "Chủ ngữ 'The commuter train's Wi-Fi' (mạng Wi-Fi của chuyến tàu đi làm) dùng sở hữu cách số ít 'train's'. Cụm chỉ nơi chốn 'near the tunnel' có thể đưa lên đầu câu.",
+      "trans": "Mạng Wi-Fi của chuyến tàu đi làm bị rớt gần đường hầm."
+    },
+    {
+      "id": "pos_order_0157",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_pronoun",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "blue",
+        "is",
+        "yours",
+        "ergonomic",
+        "the",
+        "definitely",
+        "mouse"
+      ],
+      "a": "The blue ergonomic mouse is definitely yours.",
+      "exp": "Đại từ sở hữu 'yours' đứng cuối câu không cần danh từ lặp lại (và không có dấu nháy đơn). Trạng từ 'definitely' đặt ngay sau động từ 'is'.",
+      "trans": "Con chuột công thái học màu xanh dương chắc chắn là của bạn.",
+      "tip": "Từ 'ergonomic' (công thái học — thiết kế đỡ mỏi tay/lưng khi làm việc) đọc /ˌɜːrɡəˈnɑːmɪk/ (4 âm tiết, nhấn âm ba)."
+    },
+    {
+      "id": "pos_order_0158",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_adj",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "smartwatch",
+        "during",
+        "checks",
+        "her",
+        "walks",
+        "Mai",
+        "lunch"
+      ],
+      "a": "Mai checks her smartwatch during lunch walks.",
+      "altAnswers": [
+        "During lunch walks, Mai checks her smartwatch."
+      ],
+      "exp": "Tính từ sở hữu 'her' khớp với chủ ngữ 'Mai' (nữ, số ít) và đứng ngay trước 'smartwatch'. Cụm thời gian 'during lunch walks' có thể đảo lên đầu câu.",
+      "trans": "Mai kiểm tra đồng hồ thông minh của cô ấy trong lúc đi bộ buổi trưa."
+    },
+    {
+      "id": "pos_order_0159",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "homophone_trap",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "paused",
+        "Sunday",
+        "smart",
+        "its",
+        "the",
+        "cycle",
+        "sprinkler"
+      ],
+      "a": "The smart sprinkler paused its Sunday cycle.",
+      "exp": "Chủ ngữ vật số ít 'The smart sprinkler' (vòi tưới tự động thông minh) đi với tính từ sở hữu 'its' trước 'Sunday cycle' — không dùng 'it's'.",
+      "trans": "Hệ thống tưới thông minh đã tạm dừng chu trình Chủ nhật của nó.",
+      "tip": "Đuôi '-ed' của 'paused' đọc là /d/ (/pɔːzd/, 1 âm tiết) vì âm cuối gốc từ là /z/ hữu thanh — tránh tách thành hai âm tiết."
+    },
+    {
+      "id": "pos_order_0160",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_pronoun",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "playlist",
+        "desk",
+        "ours",
+        "lo-fi",
+        "cozy",
+        "is",
+        "that"
+      ],
+      "a": "That cozy lo-fi desk playlist is ours.",
+      "exp": "Đại từ sở hữu 'ours' đứng một mình cuối câu thay cho 'our playlist'. Thứ tự tính từ/danh từ bổ nghĩa tự nhiên: 'cozy' (cảm nhận) → 'lo-fi' (thể loại) → 'desk playlist'.",
+      "trans": "Danh sách nhạc lo-fi ấm cúng để nghe lúc làm việc đó là của tụi mình."
+    },
+    {
+      "id": "pos_order_0161",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "homophone_trap",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "office",
+        "pack",
+        "you",
+        "keycard",
+        "did",
+        "today",
+        "your",
+        "?"
+      ],
+      "a": "Did you pack your office keycard today?",
+      "exp": "Câu hỏi quá khứ đơn dùng 'Did + you + động từ nguyên mẫu (pack)', theo sau là tính từ sở hữu 'your' (không phải 'you're') trước 'office keycard'.",
+      "trans": "Hôm nay bạn có mang theo thẻ ra vào văn phòng không?",
+      "tip": "Trong giao tiếp Mỹ tự nhiên, 'Did you' thường nối thành /ˈdɪdʒə/ hoặc /ˈdɪdʒuː/ khi hỏi nhanh, nhưng viết vẫn đầy đủ hai từ."
+    },
+    {
+      "id": "pos_order_0162",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "singular_s",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "holds",
+        "spare",
+        "monitors",
+        "brother's",
+        "my",
+        "desk",
+        "two"
+      ],
+      "a": "My brother's spare desk holds two monitors.",
+      "altAnswers": [
+        "My brother's desk holds two spare monitors."
+      ],
+      "exp": "Sở hữu cách số ít 'My brother's' bổ nghĩa cho 'spare desk' (chiếc bàn dư của anh/em trai tôi), làm chủ ngữ số ít nên động từ chia 'holds'.",
+      "trans": "Chiếc bàn làm việc dư của anh trai tôi đặt vừa hai màn hình."
+    },
+    {
+      "id": "pos_order_0163",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_pronoun",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "mug",
+        "hers",
+        "ceramic",
+        "brew",
+        "is",
+        "the",
+        "cold"
+      ],
+      "a": "The ceramic cold brew mug is hers.",
+      "exp": "Đại từ sở hữu 'hers' đứng độc lập sau 'is' (thay cho 'her mug') và tuyệt đối không có dấu nháy đơn. 'Cold brew' là cụm danh từ liền nhau bổ nghĩa cho 'mug'.",
+      "trans": "Chiếc cốc gốm đựng cà phê ủ lạnh là của cô ấy.",
+      "tip": "Từ 'ceramic' (bằng gốm/sứ) đọc /səˈræmɪk/ (3 âm tiết, nhấn âm hai, chữ 'c' đầu đọc /s/, chữ 'c' cuối đọc /k/)."
+    },
+    {
+      "id": "pos_order_0164",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "whose_q",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "morning",
+        "froze",
+        "whose",
+        "during",
+        "call",
+        "the",
+        "camera",
+        "?"
+      ],
+      "a": "Whose camera froze during the morning call?",
+      "exp": "Khi 'Whose camera' đóng vai trò chủ ngữ câu hỏi, động từ quá khứ 'froze' đi thẳng phía sau mà không cần trợ động từ 'did'.",
+      "trans": "Camera của ai bị đứng hình trong cuộc gọi sáng thế?"
+    },
+    {
+      "id": "pos_order_0165",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_adj",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "rehearsed",
+        "night",
+        "answers",
+        "Quang",
+        "last",
+        "his",
+        "interview"
+      ],
+      "a": "Quang rehearsed his interview answers last night.",
+      "altAnswers": [
+        "Last night, Quang rehearsed his interview answers."
+      ],
+      "exp": "Tính từ sở hữu 'his' khớp chủ ngữ 'Quang' và đứng trước cụm 'interview answers'. Trạng ngữ thời gian 'last night' có thể đặt ở đầu hoặc cuối câu.",
+      "trans": "Tối qua Quang đã tập dượt các câu trả lời phỏng vấn của cậu ấy.",
+      "tip": "Động từ 'rehearsed' đọc /rɪˈhɜːrst/ (2 âm tiết, nhấn âm hai, đuôi '-ed' đọc /t/ sau âm /s/ vô thanh)."
+    },
+    {
+      "id": "pos_order_0166",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_pronoun",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "trade-show",
+        "are",
+        "those",
+        "theirs",
+        "cases",
+        "checked"
+      ],
+      "a": "Those checked trade-show cases are theirs.",
+      "exp": "Đại từ sở hữu 'theirs' đứng độc lập cuối câu sau động từ số nhiều 'are' (thay cho 'their cases'), không bao giờ viết 'their's'.",
+      "trans": "Mấy thùng đồ triển lãm ký gửi kia là của họ."
+    },
+    {
+      "id": "pos_order_0167",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "singular_s",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "PDF",
+        "saved",
+        "vendor's",
+        "yesterday",
+        "I",
+        "the",
+        "invoice"
+      ],
+      "a": "I saved the vendor's PDF invoice yesterday.",
+      "altAnswers": [
+        "Yesterday, I saved the vendor's PDF invoice."
+      ],
+      "exp": "Sở hữu cách số ít 'the vendor's' (của nhà cung cấp) đứng trước cụm 'PDF invoice'. Trạng từ 'yesterday' có thể đảo lên đầu câu kèm dấu phẩy.",
+      "trans": "Hôm qua tôi đã lưu hóa đơn PDF của nhà cung cấp.",
+      "tip": "Danh từ 'invoice' (hóa đơn thanh toán tự do/công ty) nhấn âm đầu: /ˈɪnvɔɪs/ (2 âm tiết), rất quen thuộc khi làm freelancer."
+    },
+    {
+      "id": "pos_order_0168",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_own",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "own",
+        "water",
+        "commuter",
+        "brings",
+        "their",
+        "every",
+        "bottle"
+      ],
+      "a": "Every commuter brings their own water bottle.",
+      "exp": "Với chủ ngữ trung tính giới 'Every commuter' (động từ số ít 'brings'), tiếng Anh Mỹ hiện đại dùng 'their own + danh từ' rất tự nhiên để chỉ 'của riêng mỗi người'.",
+      "trans": "Mỗi người đi làm đều mang theo bình nước riêng của mình."
+    },
+    {
+      "id": "pos_order_0169",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_adj",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "commute",
+        "heavy",
+        "evening",
+        "delayed",
+        "our",
+        "rain",
+        "bus"
+      ],
+      "a": "Heavy rain delayed our evening bus commute.",
+      "altAnswers": [
+        "Heavy evening rain delayed our bus commute."
+      ],
+      "exp": "Tính từ sở hữu 'our' đứng đầu cụm tân ngữ 'our evening bus commute' (chuyến xe buýt đi làm về buổi tối của tụi tôi).",
+      "trans": "Mưa lớn đã làm trễ chuyến xe buýt tan tầm buổi tối của tụi tôi.",
+      "tip": "Trong tiếng Mỹ, 'evening' thường rút gọn còn 2 âm tiết /ˈiːvnɪŋ/ (không đọc tách thành 3 âm tiết 'i-vơ-ninh')."
+    },
+    {
+      "id": "pos_order_0170",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "whose_q",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "won",
+        "office",
+        "team",
+        "whose",
+        "the",
+        "trivia",
+        "trophy",
+        "?"
+      ],
+      "a": "Whose trivia team won the office trophy?",
+      "altAnswers": [
+        "Whose office team won the trivia trophy?"
+      ],
+      "exp": "'Whose trivia team' (đội đố vui của ai) làm chủ ngữ câu hỏi, nối trực tiếp động từ quá khứ 'won' và tân ngữ 'the office trophy'.",
+      "trans": "Đội đố vui của ai đã giành chiếc cúp văn phòng thế?"
+    },
+    {
+      "id": "pos_order_0171",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_own",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "timers",
+        "smart",
+        "own",
+        "programs",
+        "plug",
+        "her",
+        "Thao"
+      ],
+      "a": "Thao programs her own smart plug timers.",
+      "exp": "Cấu trúc 'her own + cụm danh từ' ('her own smart plug timers' — bộ hẹn giờ ổ cắm thông minh của riêng cô ấy) nhấn mạnh tính tự chủ.",
+      "trans": "Thảo tự lập trình bộ hẹn giờ ổ cắm thông minh của riêng cô ấy.",
+      "tip": "Từ 'timer' trong tiếng Mỹ đọc /ˈtaɪmər/ (2 âm tiết, rõ âm /r/ cuối), còn 'programs' đọc /ˈproʊɡræmz/ (2 âm tiết, đuôi /z/)."
+    },
+    {
+      "id": "pos_order_0172",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "homophone_trap",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "flexible",
+        "their",
+        "now",
+        "they're",
+        "remote",
+        "schedules",
+        "enjoying"
+      ],
+      "a": "They're enjoying their flexible remote schedules now.",
+      "altAnswers": [
+        "Now they're enjoying their flexible remote schedules.",
+        "They're now enjoying their flexible remote schedules."
+      ],
+      "exp": "Câu luyện phân biệt cặp đồng âm: 'They're' (= They are) đứng đầu làm chủ ngữ + trợ động từ, còn 'their' đứng trước cụm danh từ 'flexible remote schedules' chỉ sở hữu.",
+      "trans": "Giờ họ đang tận hưởng lịch làm việc từ xa linh hoạt của mình."
+    },
+    {
+      "id": "pos_order_0173",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "homophone_trap",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "timer",
+        "its",
+        "coffee",
+        "smart",
+        "now",
+        "it's",
+        "resetting"
+      ],
+      "a": "It's resetting its smart coffee timer now.",
+      "altAnswers": [
+        "Now it's resetting its smart coffee timer.",
+        "It's now resetting its smart coffee timer."
+      ],
+      "exp": "Phân biệt rõ 'It's' (= It is) mở đầu thì hiện tại tiếp diễn 'It's resetting', còn 'its' (không dấu nháy) làm tính từ sở hữu trước 'smart coffee timer'.",
+      "trans": "Bây giờ nó đang đặt lại bộ hẹn giờ pha cà phê thông minh của mình.",
+      "tip": "Động từ 'resetting' trong tiếng Mỹ đọc /riːˈseɾɪŋ/ (3 âm tiết, nhấn âm hai, cụm 'tt' bật thành flap /ɾ/ nhanh)."
+    },
+    {
+      "id": "pos_order_0174",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "plural_s_apos",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "links",
+        "checked",
+        "all",
+        "portfolio",
+        "recruiter",
+        "five",
+        "applicants'",
+        "the"
+      ],
+      "a": "The recruiter checked all five applicants' portfolio links.",
+      "exp": "'All five' chỉ số nhiều có quy tắc 'applicants', nên dấu nháy đơn đặt SAU '-s': 'all five applicants' portfolio links' (liên kết hồ sơ của cả năm ứng viên).",
+      "trans": "Nhà tuyển dụng đã kiểm tra liên kết hồ sơ của cả năm ứng viên."
+    },
+    {
+      "id": "pos_order_0175",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "irreg_plural_s",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "fresh",
+        "always",
+        "mentors",
+        "good",
+        "ideas",
+        "young",
+        "people's",
+        "value"
+      ],
+      "a": "Good mentors always value young people's fresh ideas.",
+      "exp": "'People' là số nhiều bất quy tắc nên thêm ''s' thành 'people's' ('young people's fresh ideas' — những ý tưởng mới mẻ của người trẻ). Trạng từ tần suất 'always' đứng trước động từ thường 'value'.",
+      "trans": "Những người hướng dẫn giỏi luôn trân trọng ý tưởng mới mẻ của các bạn trẻ.",
+      "tip": "Từ 'mentor' trong tiếng Mỹ đọc /ˈmentɔːr/ (hoặc /ˈmentər/, 2 âm tiết, nhấn âm đầu, rõ âm /r/ cuối)."
+    },
+    {
+      "id": "pos_order_0176",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "plural_s_apos",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "corner",
+        "both",
+        "upgraded",
+        "suites",
+        "remote",
+        "consultants'",
+        "hotel",
+        "the"
+      ],
+      "a": "The hotel upgraded both remote consultants' corner suites.",
+      "exp": "Cụm 'both remote consultants'' dùng dấu nháy đơn SAU '-s' vì có hai chuyên gia tư vấn (số nhiều có quy tắc), bổ nghĩa cho 'corner suites'.",
+      "trans": "Khách sạn đã nâng hạng phòng góc cho cả hai chuyên gia tư vấn làm việc từ xa."
+    },
+    {
+      "id": "pos_order_0177",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "irreg_plural_s",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "suits",
+        "alters",
+        "days",
+        "two",
+        "women's",
+        "that",
+        "interview",
+        "in",
+        "tailor"
+      ],
+      "a": "That tailor alters women's interview suits in two days.",
+      "exp": "'Women' là số nhiều bất quy tắc nên sở hữu cách viết 'women's' (thêm ''s', không viết 'womens''), đứng ngay trước cụm 'interview suits'.",
+      "trans": "Thợ may đó sửa vest phỏng vấn nữ trong hai ngày.",
+      "tip": "Phân biệt 'suit' (/suːt/ — bộ vest, giống 'boot') với 'suite' (/swiːt/ — phòng hạng sang khách sạn, giống 'sweet')."
+    },
+    {
+      "id": "pos_order_0178",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "plural_s_apos",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "evening",
+        "sponsors",
+        "classes",
+        "freelancers'",
+        "studio",
+        "yoga",
+        "local",
+        "our"
+      ],
+      "a": "Our studio sponsors local freelancers' evening yoga classes.",
+      "altAnswers": [
+        "Our local studio sponsors freelancers' evening yoga classes.",
+        "Our yoga studio sponsors local freelancers' evening classes.",
+        "Our local yoga studio sponsors freelancers' evening classes."
+      ],
+      "exp": "Danh từ số nhiều 'freelancers' tận cùng bằng '-s', nên sở hữu cách chỉ thêm dấu nháy đơn ở cuối: 'local freelancers' evening yoga classes'.",
+      "trans": "Phòng tập của tụi tôi tài trợ các lớp yoga buổi tối cho người làm tự do trong khu vực."
+    },
+    {
+      "id": "pos_order_0179",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "time_duration",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "plans",
+        "storm",
+        "Friday",
+        "changed",
+        "commute",
+        "warning",
+        "tonight's",
+        "our"
+      ],
+      "a": "Tonight's storm warning changed our Friday commute plans.",
+      "exp": "Mốc thời gian dùng sở hữu cách ''s' đứng đầu chủ ngữ: 'Tonight's storm warning' (cảnh báo bão tối nay), còn 'our' bổ nghĩa cho 'Friday commute plans'.",
+      "trans": "Cảnh báo bão tối nay đã làm thay đổi kế hoạch đi làm thứ Sáu của tụi tôi.",
+      "tip": "Từ 'warning' trong tiếng Mỹ đọc /ˈwɔːrnɪŋ/ (2 âm tiết, nhấn âm đầu, cuộn lưỡi rõ âm /r/ giữa từ)."
+    },
+    {
+      "id": "pos_order_0180",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "double_poss",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "review",
+        "mine",
+        "buddy",
+        "tech",
+        "edits",
+        "of",
+        "a",
+        "videos",
+        "freelance"
+      ],
+      "a": "A freelance buddy of mine edits tech review videos.",
+      "exp": "Sở hữu kép 'A freelance buddy of mine' (một người bạn làm tự do của tôi) dùng đại từ sở hữu 'mine' sau 'of', làm chủ ngữ số ít đi với động từ 'edits'.",
+      "trans": "Một người bạn làm tự do của tôi chuyên dựng video đánh giá công nghệ."
+    },
+    {
+      "id": "pos_order_0181",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "ending_s_name",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "doorbell",
+        "app",
+        "smart",
+        "shows",
+        "this",
+        "Wes's",
+        "from",
+        "alerts",
+        "phone"
+      ],
+      "a": "This phone app shows alerts from Wes's smart doorbell.",
+      "exp": "Tên riêng số ít tận cùng bằng '-s' ('Wes') thêm ''s' theo chuẩn Anh–Mỹ: 'Wes's smart doorbell' (chuông cửa thông minh của Wes), đứng sau giới từ 'from'.",
+      "trans": "Ứng dụng điện thoại này hiển thị thông báo từ chuông cửa thông minh của Wes.",
+      "tip": "Tên sở hữu 'Wes's' đọc thành 2 âm tiết rõ ràng /ˈwesɪz/ (thêm đuôi /ɪz/ sau âm /s/), không đọc nuốt thành 'Wes'."
+    },
+    {
+      "id": "pos_order_0182",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "irreg_plural_s",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "school",
+        "mornings",
+        "before",
+        "she",
+        "early",
+        "arrives",
+        "children's",
+        "the",
+        "bus",
+        "works"
+      ],
+      "a": "She works early mornings before the children's school bus arrives.",
+      "altAnswers": [
+        "Before the children's school bus arrives, she works early mornings."
+      ],
+      "exp": "'The children's school bus' dùng sở hữu cách bất quy tắc 'children's' (thêm ''s'). Mệnh đề thời gian mở đầu bằng 'before' có thể đảo lên trước kèm dấu phẩy.",
+      "trans": "Cô ấy làm việc từ sáng sớm trước khi xe buýt đưa đón học sinh của bọn trẻ tới."
+    },
+    {
+      "id": "pos_order_0183",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "double_poss",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "cafe",
+        "opened",
+        "hers",
+        "cozy",
+        "a",
+        "coworker",
+        "Hanoi",
+        "of",
+        "a"
+      ],
+      "a": "A coworker of hers opened a cozy Hanoi cafe.",
+      "altAnswers": [
+        "A Hanoi coworker of hers opened a cozy cafe."
+      ],
+      "exp": "Sở hữu kép 'A coworker of hers' (một đồng nghiệp của cô ấy) dùng đại từ sở hữu 'hers' sau 'of', không dùng 'her'.",
+      "trans": "Một đồng nghiệp của cô ấy vừa mở một quán cà phê ấm cúng ở Hà Nội.",
+      "tip": "Từ 'cafe' trong tiếng Anh Mỹ thường nhấn âm hai /kæˈfeɪ/ (2 âm tiết), và trong văn bản thường ngày ở Mỹ viết không dấu sắc rất phổ biến."
+    },
+    {
+      "id": "pos_order_0184",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "ending_s_name",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "demo",
+        "Zoom",
+        "everyone",
+        "interactive",
+        "loved",
+        "on",
+        "Davis's",
+        "roadmap"
+      ],
+      "a": "Everyone on Zoom loved Davis's interactive roadmap demo.",
+      "altAnswers": [
+        "Everyone loved Davis's interactive roadmap demo on Zoom.",
+        "On Zoom, everyone loved Davis's interactive roadmap demo."
+      ],
+      "exp": "Tên riêng 'Davis' tận cùng bằng '-s' giữ nguyên và thêm ''s' thành 'Davis's', bổ nghĩa cho cụm danh từ 'interactive roadmap demo'.",
+      "trans": "Mọi người trên Zoom đều rất thích bản demo lộ trình tương tác của Davis."
+    },
+    {
+      "id": "pos_order_0185",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "plural_s_apos",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "praised",
+        "fellows'",
+        "four",
+        "capstone",
+        "all",
+        "presentations",
+        "the",
+        "professor"
+      ],
+      "a": "The professor praised all four fellows' capstone presentations.",
+      "exp": "'All four' xác định số nhiều 'fellows' (các nghiên cứu sinh/học viên chương trình học bổng), nên đặt dấu nháy đơn sau '-s': 'fellows''.",
+      "trans": "Giáo sư khen ngợi bài thuyết trình tốt nghiệp của cả bốn học viên.",
+      "tip": "Từ 'professor' trong tiếng Mỹ đọc /prəˈfesər/ (3 âm tiết, nhấn âm hai, rõ âm /r/ cuối)."
+    },
+    {
+      "id": "pos_order_0186",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "inanimate_of",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "frayed",
+        "commuter",
+        "of",
+        "strap",
+        "badly",
+        "my",
+        "padded",
+        "the",
+        "backpack"
+      ],
+      "a": "The padded strap of my commuter backpack frayed badly.",
+      "altAnswers": [
+        "The strap of my padded commuter backpack frayed badly."
+      ],
+      "exp": "Bộ phận của đồ vật vô tri dùng cấu trúc 'the padded strap of my commuter backpack' (quai đeo có đệm của chiếc ba lô đi làm), theo sau là động từ 'frayed badly'.",
+      "trans": "Quai đeo có đệm của chiếc ba lô đi làm của tôi đã bị sờn nặng."
+    },
+    {
+      "id": "pos_order_0187",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "irreg_plural_s",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "leather",
+        "outlet",
+        "discounted",
+        "before",
+        "briefcases",
+        "fall",
+        "the",
+        "men's"
+      ],
+      "a": "The outlet discounted men's leather briefcases before fall.",
+      "altAnswers": [
+        "Before fall, the outlet discounted men's leather briefcases."
+      ],
+      "exp": "'Men's' là sở hữu cách số nhiều bất quy tắc (không viết 'mens''), đứng trước cụm 'leather briefcases'. Cụm thời gian 'before fall' có thể đưa lên đầu câu.",
+      "trans": "Cửa hàng outlet đã giảm giá cặp da công sở nam trước mùa thu.",
+      "tip": "Trong tiếng Mỹ, 'outlet' đọc /ˈaʊtlet/ (2 âm tiết, nhấn âm đầu) và 'discounted' đọc /ˈdɪskaʊntɪd/ (3 âm tiết, nhấn âm đầu)."
+    },
+    {
+      "id": "pos_order_0188",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "standalone_place",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "shift",
+        "by",
+        "morning",
+        "stopped",
+        "I",
+        "chiropractor's",
+        "after",
+        "the",
+        "my"
+      ],
+      "a": "I stopped by the chiropractor's after my morning shift.",
+      "altAnswers": [
+        "After my morning shift, I stopped by the chiropractor's.",
+        "I stopped by my chiropractor's after the morning shift.",
+        "After the morning shift, I stopped by my chiropractor's."
+      ],
+      "exp": "'The chiropractor's' là sở hữu cách chỉ địa điểm đứng độc lập (lược bỏ 'office/clinic' — phòng khám trị liệu cột sống). Cụm 'after my morning shift' có thể đảo lên đầu câu.",
+      "trans": "Tôi ghé phòng khám trị liệu cột sống sau ca làm buổi sáng."
+    },
+    {
+      "id": "pos_order_0189",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "double_poss",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "casual",
+        "in",
+        "ours",
+        "weekend",
+        "Austin",
+        "of",
+        "client",
+        "hosts",
+        "a",
+        "hikes"
+      ],
+      "a": "A client of ours hosts casual weekend hikes in Austin.",
+      "altAnswers": [
+        "In Austin, a client of ours hosts casual weekend hikes.",
+        "A client of ours in Austin hosts casual weekend hikes."
+      ],
+      "exp": "Sở hữu kép 'A client of ours' (một khách hàng của tụi tôi) dùng đại từ sở hữu 'ours', làm chủ ngữ số ít đi với động từ 'hosts'.",
+      "trans": "Một khách hàng của tụi tôi thường tổ chức các buổi đi bộ đường dài nhẹ nhàng cuối tuần ở Austin.",
+      "tip": "Từ 'casual' đọc /ˈkæʒuəl/ (3 âm tiết, âm giữa /ʒ/ mềm như trong 'usually' và 'decision')."
+    },
+    {
+      "id": "pos_order_0190",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "ending_s_name",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "nomads",
+        "documentary",
+        "binged",
+        "digital",
+        "we",
+        "about",
+        "series",
+        "Ellis's"
+      ],
+      "a": "We binged Ellis's documentary series about digital nomads.",
+      "exp": "Tên riêng 'Ellis' kết thúc bằng '-s' thêm ''s' chuẩn Anh–Mỹ thành 'Ellis's', bổ nghĩa cho cụm 'documentary series about digital nomads'.",
+      "trans": "Tụi tôi cày liền mạch loạt phim tài liệu của Ellis về những người làm việc du mục kỹ thuật số."
+    },
+    {
+      "id": "pos_order_0191",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "inanimate_of",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "runs",
+        "purifier",
+        "all",
+        "silent",
+        "fan",
+        "smart",
+        "of",
+        "our",
+        "night",
+        "the"
+      ],
+      "a": "The silent fan of our smart purifier runs all night.",
+      "exp": "Cấu trúc 'the + bộ phận + of + vật' ('the silent fan of our smart purifier') làm chủ ngữ số ít, nên động từ chia 'runs'.",
+      "trans": "Chiếc quạt êm của máy lọc không khí thông minh nhà tụi tôi chạy suốt đêm.",
+      "tip": "Danh từ 'purifier' (máy lọc không khí/nước) đọc /ˈpjʊrəfaɪər/ (4 âm tiết, nhấn âm đầu, giữ rõ hai âm /r/)."
+    },
+    {
+      "id": "pos_order_0192",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "double_poss",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "remote",
+        "theirs",
+        "recommended",
+        "old",
+        "job",
+        "of",
+        "that",
+        "an",
+        "mentor",
+        "marketing"
+      ],
+      "a": "An old mentor of theirs recommended that remote marketing job.",
+      "altAnswers": [
+        "An old marketing mentor of theirs recommended that remote job."
+      ],
+      "exp": "Sở hữu kép 'An old mentor of theirs' dùng mạo từ 'An' (trước nguyên âm 'old') và đại từ sở hữu 'theirs' sau 'of' (không dùng 'them').",
+      "trans": "Một người hướng dẫn cũ của họ đã giới thiệu công việc marketing từ xa đó."
+    },
+    {
+      "id": "pos_order_0193",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "plural_s_apos",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "oat",
+        "memorized",
+        "barista",
+        "orders",
+        "both",
+        "latte",
+        "the",
+        "regulars'"
+      ],
+      "a": "The barista memorized both regulars' oat latte orders.",
+      "exp": "'Both' chỉ hai vị khách quen số nhiều ('regulars'), nên dấu nháy đơn đặt sau '-s': 'both regulars' oat latte orders'.",
+      "trans": "Nhân viên pha chế đã thuộc lòng món latte sữa yến mạch của cả hai vị khách quen.",
+      "tip": "Từ 'regulars'' đọc /ˈreɡjələrz/ (3 âm tiết, nhấn âm đầu, rõ âm /r/ và đuôi /z/) — trong quán cà phê Mỹ, 'a regular' nghĩa là 'khách ruột'."
+    },
+    {
+      "id": "pos_order_0194",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "joint_separate",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "congratulated",
+        "on",
+        "Tuan",
+        "agency",
+        "the",
+        "and",
+        "joint",
+        "everyone",
+        "Sarah's",
+        "contract"
+      ],
+      "a": "Everyone congratulated Tuan and Sarah's joint agency on the contract.",
+      "altAnswers": [
+        "Everyone congratulated Tuan and Sarah's agency on the joint contract."
+      ],
+      "exp": "Sở hữu CHUNG một công ty ('joint agency' số ít): chỉ tên thứ hai mang ''s' → 'Tuan and Sarah's'. (Vì chỉ 'Sarah's' có ''s', nên 'Tuan' bắt buộc đứng trước.)",
+      "trans": "Mọi người chúc mừng công ty chung của Tuấn và Sarah vì ký được hợp đồng."
+    },
+    {
+      "id": "pos_order_0195",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "time_duration",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "after",
+        "dedicated",
+        "three",
+        "offers",
+        "bootcamp",
+        "months'",
+        "our",
+        "graduation",
+        "interview",
+        "coaching"
+      ],
+      "a": "Our bootcamp offers three months' dedicated interview coaching after graduation.",
+      "altAnswers": [
+        "After graduation, our bootcamp offers three months' dedicated interview coaching."
+      ],
+      "exp": "Khoảng thời gian số nhiều 'three months' dùng dấu nháy đơn SAU '-s' trước cụm danh từ 'dedicated interview coaching' (ba tháng huấn luyện phỏng vấn chuyên sâu).",
+      "trans": "Khóa học cấp tốc của tụi tôi cung cấp ba tháng huấn luyện phỏng vấn chuyên sâu sau khi tốt nghiệp.",
+      "tip": "Tính từ 'dedicated' trong tiếng Mỹ đọc /ˈdedəkeɪɾɪd/ (4 âm tiết, nhấn âm đầu, chữ 't' giữa hai nguyên âm bật flap /ɾ/ nhẹ)."
+    },
+    {
+      "id": "pos_order_0196",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "time_duration",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "airport",
+        "drive",
+        "hub",
+        "minutes'",
+        "only",
+        "that",
+        "ten",
+        "from",
+        "is",
+        "the",
+        "coworking"
+      ],
+      "a": "That coworking hub is only ten minutes' drive from the airport.",
+      "altAnswers": [
+        "The airport is only ten minutes' drive from that coworking hub.",
+        "The coworking hub is only ten minutes' drive from that airport.",
+        "That airport is only ten minutes' drive from the coworking hub."
+      ],
+      "exp": "Khoảng cách tính theo thời gian số nhiều dùng sở hữu cách đặt dấu nháy đơn sau '-s': 'ten minutes' drive' (mười phút lái xe).",
+      "trans": "Trung tâm làm việc chung đó chỉ cách sân bay mười phút lái xe."
+    },
+    {
+      "id": "pos_order_0197",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "joint_separate",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "ergonomic",
+        "both",
+        "in",
+        "vendor",
+        "and",
+        "boxes",
+        "Mia's",
+        "shipped",
+        "chairs",
+        "Kevin's",
+        "separate",
+        "the"
+      ],
+      "a": "The vendor shipped both Kevin's and Mia's ergonomic chairs in separate boxes.",
+      "altAnswers": [
+        "The vendor shipped both Mia's and Kevin's ergonomic chairs in separate boxes."
+      ],
+      "exp": "Sở hữu RIÊNG ('both ... chairs in separate boxes'): CẢ HAI tên đều mang ''s' → 'Kevin's and Mia's' (hoặc đảo thành 'Mia's and Kevin's' đều đúng).",
+      "trans": "Nhà cung cấp đã giao riêng ghế công thái học của Kevin và của Mia trong hai thùng khác nhau.",
+      "tip": "Tính từ 'separate' (riêng biệt) đọc 2 âm tiết /ˈseprət/ (hoặc /ˈsepərət/), khác động từ 'separate' (tách ra) đọc /ˈsepəreɪt/ (3 âm tiết)."
+    },
+    {
+      "id": "pos_order_0198",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "compound_poss",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "rushed",
+        "than",
+        "energy",
+        "meeting",
+        "else's",
+        "protecting",
+        "more",
+        "deadline",
+        "your",
+        "somebody",
+        "matters"
+      ],
+      "a": "Protecting your energy matters more than meeting somebody else's rushed deadline.",
+      "exp": "Cụm đại từ ghép có 'else' luôn gắn ''s' vào cuối 'else': 'somebody else's rushed deadline' (hạn chót gấp gáp của người khác). Danh động từ 'Protecting your energy' làm chủ ngữ số ít đi với 'matters'.",
+      "trans": "Bảo vệ năng lượng của bạn quan trọng hơn việc chạy theo hạn chót gấp gáp của người khác."
+    },
+    {
+      "id": "pos_order_0199",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "joint_separate",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "on",
+        "brunch",
+        "heavy",
+        "Sunday",
+        "outdoor",
+        "Omar",
+        "Linh's",
+        "and",
+        "coworking",
+        "canceled",
+        "drizzle"
+      ],
+      "a": "Heavy drizzle canceled Omar and Linh's outdoor coworking brunch on Sunday.",
+      "altAnswers": [
+        "On Sunday, heavy drizzle canceled Omar and Linh's outdoor coworking brunch.",
+        "Heavy drizzle on Sunday canceled Omar and Linh's outdoor coworking brunch."
+      ],
+      "exp": "Sở hữu CHUNG một buổi brunch ngoài trời: chỉ tên thứ hai có ''s' → 'Omar and Linh's'. Trạng ngữ 'on Sunday' có thể đảo lên đầu câu kèm dấu phẩy.",
+      "trans": "Mưa phùn nặng hạt đã khiến buổi brunch làm việc ngoài trời của Omar và Linh vào Chủ nhật bị hủy.",
+      "tip": "Chính tả Anh–Mỹ chuẩn dùng một chữ 'l' trong 'canceled' (/ˈkænsəld/, 2 âm tiết, nhấn âm đầu), khác Anh–Anh 'cancelled'."
+    },
+    {
+      "id": "pos_order_0200",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "homophone_trap",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "stress",
+        "helps",
+        "founder",
+        "we",
+        "podcast",
+        "a",
+        "commuters",
+        "interviewed",
+        "whose",
+        "daily",
+        "beat",
+        "startup"
+      ],
+      "a": "We interviewed a startup founder whose podcast helps commuters beat daily stress.",
+      "altAnswers": [
+        "We interviewed a startup founder whose daily podcast helps commuters beat stress."
+      ],
+      "exp": "Mệnh đề quan hệ chỉ sở hữu dùng 'whose + danh từ' ('whose podcast' — nhà sáng lập CÓ kênh podcast giúp người đi làm giảm căng thẳng hằng ngày), không dùng 'who's'.",
+      "trans": "Tụi tôi đã phỏng vấn một nhà sáng lập startup có kênh podcast giúp người đi làm vượt qua căng thẳng hằng ngày."
     }
   ]
 }

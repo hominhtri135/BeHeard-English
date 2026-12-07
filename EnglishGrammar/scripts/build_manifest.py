@@ -28,7 +28,7 @@ from typing import Any
 # ---------------------------------------------------------------------------
 
 SCHEMA_VERSION = 2
-MANIFEST_VERSION = "2.5.0"
+MANIFEST_VERSION = "2.6.0"
 PHASE1_TARGET_PER_MODE = 50
 TARGET_PER_MODE = 500
 
