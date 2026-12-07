@@ -4892,6 +4892,981 @@
       "a": "B",
       "exp": "'Neither of + danh từ số nhiều' theo ngữ pháp chuẩn đi với động từ số ít 'has' + V3 'reviewed' (chủ động). 'Have been' sai vì biến câu thành bị động không hợp nghĩa.",
       "trans": "Chưa ai trong hai nhà phê bình ẩm thực của chương trình tối đó đánh giá quán phở chay mới khai trương cả."
+    },
+    {
+      "id": "pp_mc_0251",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "just_already",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Should we hustle to Terminal 2 for the Boston gate?\nB: Relax — the screen says they've ____ started boarding Group 1.",
+      "opts": [
+        "just",
+        "yet",
+        "since",
+        "ever"
+      ],
+      "a": "A",
+      "exp": "Dùng trạng từ 'just' (vừa mới) giữa 'have' ('ve) và V3 'started' để báo chuyến bay chỉ mới bắt đầu gọi nhóm 1. 'Yet' dùng trong câu phủ định/nghi vấn; 'since' đi với mốc thời gian; 'ever' dùng trong câu hỏi trải nghiệm.",
+      "trans": "A: Tụi mình có cần vội chạy sang Nhà ga số 2 tới cửa đi Boston không?\nB: Thoải mái đi — màn hình báo họ vừa mới bắt đầu cho Nhóm 1 lên máy bay thôi.",
+      "tip": "Từ 'terminal' (/ˈtɜːrmənəl/, 3 âm tiết) nhấn mạnh âm đầu, cuộn lưỡi ở /ɜːr/ và hạ nhẹ hai âm sau."
+    },
+    {
+      "id": "pp_mc_0252",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "present_result",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "My roommate has ____ twenty dollars onto her transit card so she can ride the light rail all week.",
+      "opts": [
+        "load",
+        "loaded",
+        "loading",
+        "loads"
+      ],
+      "a": "B",
+      "exp": "Sau trợ động từ 'has' ở thì hiện tại hoàn thành phải dùng quá khứ phân từ V3 'loaded' để nêu hành động đã hoàn tất có kết quả ở hiện tại (có sẵn tiền đi tàu điện cả tuần). Các dạng nguyên mẫu, V-ing và thêm '-s' đều sai sau 'has'.",
+      "trans": "Bạn cùng phòng mình đã nạp hai mươi đô vào thẻ tàu xe để đi tàu điện nhẹ suốt cả tuần."
+    },
+    {
+      "id": "pp_mc_0253",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "ever_q",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Have your cousins from Toronto ____ hosted a foreign visitor in their spare bedroom?",
+      "opts": [
+        "since",
+        "for",
+        "ever",
+        "yet"
+      ],
+      "a": "C",
+      "exp": "Trong câu hỏi trải nghiệm 'Have/Has + S + ever + V3...?', trạng từ 'ever' (đã từng) đứng ngay trước V3 'hosted'. 'Yet' thường đứng cuối câu hỏi; 'since' và 'for' chỉ thời gian kéo dài.",
+      "trans": "Mấy anh chị em họ của bạn ở Toronto đã bao giờ đón khách nước ngoài ở lại phòng ngủ phụ chưa?",
+      "tip": "Từ 'visitor' (/ˈvɪzɪɾər/, 3 âm tiết) đọc chữ 't' thành âm vỗ lưỡi /ɾ/ mềm và kết thúc bằng /ər/ cuộn lưỡi."
+    },
+    {
+      "id": "pp_mc_0254",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "never",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Do you want to pull off the highway for warm peach pie and sweet iced tea?\nB: Yes! I've ____ stopped at a roadside diner in Texas before.",
+      "opts": [
+        "already",
+        "ever",
+        "yet",
+        "never"
+      ],
+      "a": "D",
+      "exp": "Vì người B hào hứng muốn ghé thử lần đầu và cuối câu có 'before', dùng 'never' (chưa bao giờ) giữa 'I've' và V3 'stopped'. Tránh thêm 'not' cùng 'never' gây phủ định kép.",
+      "trans": "A: Bạn có muốn rẽ khỏi cao tốc ăn bánh đào nướng nóng với trà đá ngọt không?\nB: Có chứ! Mình chưa bao giờ ghé quán ăn ven đường ở Texas trước đây cả."
+    },
+    {
+      "id": "pp_mc_0255",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "yet_neg",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Noah ____ uploaded his rental-car fuel receipts to the company travel portal yet.",
+      "opts": [
+        "haven't",
+        "isn't",
+        "hasn't",
+        "doesn't"
+      ],
+      "a": "C",
+      "exp": "Chủ ngữ ngôi thứ ba số ít 'Noah' kết hợp V3 'uploaded' và 'yet' (chưa) ở cuối câu đòi hỏi trợ động từ phủ định 'hasn't'. 'Haven't' dùng cho chủ ngữ số nhiều hoặc 'I/you/we/they'.",
+      "trans": "Noah vẫn chưa tải các hóa đơn xăng xe thuê lên cổng du lịch công tác của công ty.",
+      "tip": "Từ 'receipts' (/rɪˈsiːts/, 2 âm tiết) nhấn âm hai và chữ 'p' hoàn toàn CÂM — không đọc /p/!"
+    },
+    {
+      "id": "pp_mc_0256",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "since_for",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Our campus museum has offered free audio guides for exchange students ____ September.",
+      "opts": [
+        "since",
+        "for",
+        "during",
+        "ago"
+      ],
+      "a": "A",
+      "exp": "'September' là một mốc thời gian bắt đầu (tháng Chín), nên dùng 'since + mốc thời gian' với thì hiện tại hoàn thành. 'For' chỉ đi với khoảng thời gian như 'for three months'.",
+      "trans": "Bảo tàng trong khuôn viên trường mình đã cung cấp tai nghe thuyết minh miễn phí cho sinh viên trao đổi từ tháng Chín."
+    },
+    {
+      "id": "pp_mc_0257",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Did you pack a universal plug adapter for our hotel in Tokyo?\nB: Yep, I've already ____ two compact ones from the airport kiosk.",
+      "opts": [
+        "buy",
+        "buying",
+        "buyed",
+        "bought"
+      ],
+      "a": "D",
+      "exp": "Động từ bất quy tắc 'buy' có dạng V3 là 'bought' (buy – bought – bought), tuyệt đối không thêm '-ed' thành 'buyed'. Sau 'I've already' luôn cần V3.",
+      "trans": "A: Bạn đã xếp ổ cắm chuyển đổi đa năng cho khách sạn ở Tokyo chưa?\nB: Rồi, mình đã mua sẵn hai cái nhỏ gọn ở quầy sân bay rồi.",
+      "tip": "Từ 'adapter' (/əˈdæptər/, 3 âm tiết) nhấn âm hai /ˈdæp/ và kết thúc bằng âm /ər/ cuộn lưỡi."
+    },
+    {
+      "id": "pp_mc_0258",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "unfinished_time",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Maya and Carlos have ____ nine miles across downtown Chicago on this sightseeing trip.",
+      "opts": [
+        "walk",
+        "walked",
+        "walking",
+        "walks"
+      ],
+      "a": "B",
+      "exp": "Cụm 'on this sightseeing trip' chỉ chuyến đi chưa kết thúc nên dùng hiện tại hoàn thành 'have + V3' → 'have walked'. Không dùng nguyên mẫu 'walk' hay V-ing 'walking' sau 'have'.",
+      "trans": "Maya và Carlos đã đi bộ chín dặm khắp khu trung tâm Chicago trong chuyến tham quan này."
+    },
+    {
+      "id": "pp_mc_0259",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "since_for",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Thick morning fog has paused the Cat Ba ferry around the harbor ____ almost two hours.",
+      "opts": [
+        "since",
+        "from",
+        "ago",
+        "for"
+      ],
+      "a": "D",
+      "exp": "'Almost two hours' là khoảng thời gian (duration) nên phải dùng 'for'. Người Việt hay dịch 'từ hai tiếng nay' rồi dùng nhầm 'since' hoặc 'from'.",
+      "trans": "Sương mù dày đặc buổi sáng đã làm phà Cát Bà tạm dừng quanh bến cảng gần hai tiếng đồng hồ.",
+      "tip": "Từ 'harbor' (/ˈhɑːrbər/, 2 âm tiết) có cả hai âm /r/ cuộn lưỡi rõ (/ɑːr/ và /ər/) trong tiếng Anh Mỹ."
+    },
+    {
+      "id": "pp_mc_0260",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "yet_q",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: ____ you downloaded the road-trip jazz playlist for offline listening yet?\nB: Almost done — only three tracks left!",
+      "opts": [
+        "Has",
+        "Are",
+        "Have",
+        "Do"
+      ],
+      "a": "C",
+      "exp": "Câu hỏi hiện tại hoàn thành với chủ ngữ 'you' và V3 'downloaded' bắt đầu bằng 'Have'. Không dùng 'Has' cho 'you', và không dùng 'Are' hay 'Do' trước 'downloaded' ở câu chủ động.",
+      "trans": "A: Bạn đã tải danh sách nhạc jazz cho chuyến đi đường bộ để nghe ngoại tuyến chưa?\nB: Gần xong rồi — chỉ còn ba bài nữa thôi!"
+    },
+    {
+      "id": "pp_mc_0261",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "have_has_agree",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Both departure gates on the north concourse ____ posted the new boarding times for Seattle.",
+      "opts": [
+        "has",
+        "have",
+        "is",
+        "was"
+      ],
+      "a": "B",
+      "exp": "Chủ ngữ 'Both departure gates' là số nhiều nên đi với 'have' + V3 'posted'. Đừng bị danh từ số ít 'north concourse' đứng ngay trước chỗ trống đánh lừa mà chọn 'has'.",
+      "trans": "Cả hai cửa khởi hành ở sảnh phía bắc đều đã đăng giờ lên máy bay mới cho chuyến đi Seattle.",
+      "tip": "Từ 'departure' (/dɪˈpɑːrtʃər/, 3 âm tiết) nhấn âm hai /ˈpɑːr/ và âm 't' đọc thành /tʃ/ trước '-ure'."
+    },
+    {
+      "id": "pp_mc_0262",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "I've ____ my passport pouch on the entry shelf so I won't scramble for it at 5 AM tomorrow.",
+      "opts": [
+        "put",
+        "putted",
+        "putting",
+        "puts"
+      ],
+      "a": "A",
+      "exp": "'Put' là động từ bất quy tắc giữ nguyên cả ba cột (put – put – put). Lỗi phổ biến của người học là thêm '-ed' thành 'putted' (không tồn tại).",
+      "trans": "Mình đã đặt túi đựng hộ chiếu sẵn trên kệ cửa ra vào để sáng mai 5 giờ khỏi cuống cuồng đi tìm."
+    },
+    {
+      "id": "pp_mc_0263",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "been_vs_gone",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Can your sister recommend a quiet Airbnb in Santa Barbara?\nB: Definitely! She's ____ there four times for long weekends and just got back last month.",
+      "opts": [
+        "gone",
+        "went",
+        "going",
+        "been"
+      ],
+      "a": "D",
+      "exp": "Vì cô chị đã đi Santa Barbara bốn lần và đã quay về ('four times', 'just got back'), ta dùng 'has been (there)' để nói trải nghiệm đã đi và về. 'Gone' chỉ dùng khi người đó vẫn đang ở đó.",
+      "trans": "A: Chị bạn có gợi ý được căn Airbnb nào yên tĩnh ở Santa Barbara không?\nB: Chắc chắn rồi! Chị ấy đã tới đó bốn lần vào các kỳ nghỉ cuối tuần dài và mới về tháng trước.",
+      "tip": "Trong tiếng Anh Mỹ tự nhiên, 'been' đọc ngắn là /bɪn/ (1 âm tiết, giống 'bin'), hiếm khi kéo dài thành /biːn/."
+    },
+    {
+      "id": "pp_mc_0264",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "just_already",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Our Airbnb host has ____ left a pitcher of cold brew and fresh mangos in the fridge for us.",
+      "opts": [
+        "yet",
+        "since",
+        "already",
+        "ever"
+      ],
+      "a": "C",
+      "exp": "Trong câu khẳng định diễn tả việc đã được chuẩn bị xong trước khi khách đến, dùng 'already' giữa 'has' và V3 'left'. 'Yet' không dùng trong câu khẳng định.",
+      "trans": "Chủ nhà Airbnb của tụi mình đã để sẵn một bình cà phê ủ lạnh và xoài tươi trong tủ lạnh cho tụi mình rồi."
+    },
+    {
+      "id": "pp_mc_0265",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Hannah has ____ the updated Denver conference itinerary to every teammate on Slack.",
+      "opts": [
+        "sent",
+        "send",
+        "sended",
+        "sending"
+      ],
+      "a": "A",
+      "exp": "Quá khứ phân từ V3 của 'send' là 'sent' (send – sent – sent), không thêm '-ed' thành 'sended'. Sau 'has' ở câu chủ động luôn cần V3.",
+      "trans": "Hannah đã gửi lịch trình hội nghị Denver bản cập nhật cho từng đồng đội trên Slack rồi.",
+      "tip": "Từ 'itinerary' (/aɪˈtɪnəˌrɛri/, 5 âm tiết) trong tiếng Anh Mỹ đọc đủ 5 âm tiết với âm đầu /aɪ/ và nhấn âm hai."
+    },
+    {
+      "id": "pp_mc_0266",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "been_vs_gone",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Is Khoa in the dorm lounge? I brought back his travel pillow.\nB: He isn't here — he's ____ to the Amtrak station to pick up his classmate from Boston.",
+      "opts": [
+        "been",
+        "gone",
+        "went",
+        "goes"
+      ],
+      "a": "B",
+      "exp": "Câu có dấu hiệu rõ 'He isn't here' (vẫn đang đi chưa quay lại), nên phải dùng 'has gone to' (đã đi và chưa về), không dùng 'been' (đã đi và về rồi).",
+      "trans": "A: Khoa có ở phòng sinh hoạt ký túc xá không? Mình mang trả gối cổ du lịch cho cậu ấy.\nB: Cậu ấy không ở đây đâu — cậu ấy ra ga Amtrak đón bạn cùng lớp từ Boston rồi."
+    },
+    {
+      "id": "pp_mc_0267",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "present_result",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "That tiny souvenir stall beside Ben Thanh Market has ____ painted magnets for almost ten years.",
+      "opts": [
+        "sell",
+        "selled",
+        "sold",
+        "selling"
+      ],
+      "a": "C",
+      "exp": "'Sell' là động từ bất quy tắc có V3 là 'sold' (sell – sold – sold), dùng với 'has' và 'for almost ten years' để chỉ việc kéo dài tới hiện tại.",
+      "trans": "Quầy quà lưu niệm nhỏ cạnh chợ Bến Thành đó đã bán nam châm vẽ tay gần mười năm rồi.",
+      "tip": "Từ 'souvenir' (/ˌsuːvəˈnɪr/, 3 âm tiết) nhấn âm cuối /ˈnɪr/ và cuộn lưỡi rõ ở âm /r/."
+    },
+    {
+      "id": "pp_mc_0268",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "yet_neg",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "We haven't tried the heated lap pool on the hotel rooftop ____ because our flight arrived late.",
+      "opts": [
+        "already",
+        "just",
+        "since",
+        "yet"
+      ],
+      "a": "D",
+      "exp": "Ở cuối câu phủ định hiện tại hoàn thành ('We haven't tried ...'), dùng 'yet' (chưa). 'Already' và 'just' không đi với dạng phủ định 'haven't ...' kiểu này.",
+      "trans": "Tụi mình vẫn chưa thử hồ bơi nước ấm trên sân thượng khách sạn vì chuyến bay đáp trễ."
+    },
+    {
+      "id": "pp_mc_0269",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Do I need a heavy fleece for our weekend drive up to Da Lat?\nB: Yes! The evening breeze has ____ a lot cooler this week, so grab a warm sweater too.",
+      "opts": [
+        "gotten",
+        "get",
+        "getting",
+        "gets"
+      ],
+      "a": "A",
+      "exp": "Trong tiếng Anh Mỹ, quá khứ phân từ V3 của 'get' khi chỉ sự thay đổi trạng thái là 'gotten' ('has gotten a lot cooler'). Sau 'has' không dùng 'get', 'getting' hay 'gets'.",
+      "trans": "A: Mình có cần áo khoác nỉ dày cho chuyến lái xe cuối tuần lên Đà Lạt không?\nB: Có nhé! Gió tối tuần này đã trở nên lạnh hơn nhiều rồi, nên mang thêm áo len ấm nữa.",
+      "tip": "Từ 'sweater' (/ˈswɛɾər/, 2 âm tiết) đọc 'ea' là /ɛ/ ngắn, âm 't' vỗ lưỡi /ɾ/ và đuôi /ər/ cuộn lưỡi."
+    },
+    {
+      "id": "pp_mc_0270",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "life_experience",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "My parents have ____ the sunset ferry around New York Harbor three times since 2018.",
+      "opts": [
+        "took",
+        "taken",
+        "take",
+        "taking"
+      ],
+      "a": "B",
+      "exp": "Dùng V3 'taken' (take – took – taken) sau 'have' để nói trải nghiệm lặp lại nhiều lần tính đến nay. Lỗi rất hay gặp là dùng nhầm V2 'took' sau 'have'.",
+      "trans": "Bố mẹ mình đã đi phà ngắm hoàng hôn quanh cảng New York ba lần kể từ năm 2018."
+    },
+    {
+      "id": "pp_mc_0271",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Hold on — I think Owen has accidentally ____ the wrong black carry-on off the belt!",
+      "opts": [
+        "chose",
+        "choose",
+        "chosen",
+        "choosing"
+      ],
+      "a": "C",
+      "exp": "Động từ 'choose' có 3 cột choose – chose – chosen. Sau 'has' bắt buộc dùng V3 'chosen', tránh nhầm với V2 'chose'.",
+      "trans": "Khoan đã — mình nghĩ Owen vô tình lấy nhầm chiếc vali xách tay màu đen trên băng chuyền rồi!",
+      "tip": "Từ ghép 'carry-on' (/ˈkæri ɑːn/, 3 âm tiết) nhấn ở âm 'car-' và là từ người Mỹ dùng hằng ngày cho hành lý xách tay."
+    },
+    {
+      "id": "pp_mc_0272",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "how_long",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "____ has that express streetcar line connected downtown Portland to the east side?",
+      "opts": [
+        "How many",
+        "How often",
+        "When",
+        "How long"
+      ],
+      "a": "D",
+      "exp": "Hỏi về khoảng thời gian kéo dài tới hiện tại trong thì hiện tại hoàn thành dùng 'How long'. Không dùng 'When' với thì hiện tại hoàn thành.",
+      "trans": "Tuyến xe điện nhanh đó đã kết nối khu trung tâm Portland với phía đông được bao lâu rồi?"
+    },
+    {
+      "id": "pp_mc_0273",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "yet_q",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Has your uncle parked the rental minivan outside the shuttle drop-off lane ____?\nB: Yeah, he's waving at us with the hazard lights on!",
+      "opts": [
+        "yet",
+        "since",
+        "never",
+        "for"
+      ],
+      "a": "A",
+      "exp": "Câu hỏi xác nhận xem một việc mong đợi đã xong hay chưa dùng 'yet' ở cuối câu ('Has your uncle parked ... yet?').",
+      "trans": "A: Chú bạn đã đỗ chiếc xe minivan thuê ngoài làn trả khách xe trung chuyển chưa?\nB: Rồi, chú đang vẫy tụi mình và bật đèn khẩn cấp kia kìa!",
+      "tip": "Từ 'shuttle' (/ˈʃʌɾəl/, 2 âm tiết) có cụm 'tt' đọc vỗ lưỡi /ɾ/ mềm và kết thúc bằng âm /l/ tối."
+    },
+    {
+      "id": "pp_mc_0274",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "how_many",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "How many egg-coffee cafes in Hanoi's Old Quarter ____ Elena visited during her stay so far?",
+      "opts": [
+        "have",
+        "has",
+        "is",
+        "does"
+      ],
+      "a": "B",
+      "exp": "Dù 'egg-coffee cafes' ở đầu câu là số nhiều, chủ ngữ thực hiện hành động 'visited' là 'Elena' (ngôi thứ ba số ít). Vì vậy phải đảo trợ động từ 'has', không phải 'have'.",
+      "trans": "Tính đến giờ Elena đã ghé bao nhiêu quán cà phê trứng ở Phố Cổ Hà Nội trong chuyến lưu trú của cô ấy rồi?"
+    },
+    {
+      "id": "pp_mc_0275",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "since_for",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Devon has answered client emails from the morning commuter train ____ he moved to New Jersey.",
+      "opts": [
+        "for",
+        "during",
+        "while",
+        "since"
+      ],
+      "a": "D",
+      "exp": "'He moved to New Jersey' là mệnh đề quá khứ đơn nêu mốc bắt đầu, nên liên từ nối với mệnh đề hiện tại hoàn thành là 'since'. 'For' chỉ đi với danh từ chỉ khoảng thời gian.",
+      "trans": "Devon đã trả lời email khách hàng trên chuyến tàu đi làm buổi sáng kể từ khi anh ấy chuyển sang New Jersey.",
+      "tip": "Từ 'commuter' (/kəˈmjuːɾər/, 3 âm tiết) nhấn âm hai /ˈmjuː/, đọc 't' thành âm vỗ lưỡi /ɾ/ và cuộn lưỡi /ər/."
+    },
+    {
+      "id": "pp_mc_0276",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "still_neg",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Are we all set for the weekend architecture trip to Savannah?\nB: Almost, except the hostel ____ replied to our group check-in email.",
+      "opts": [
+        "still hasn't",
+        "hasn't still",
+        "yet hasn't",
+        "still haven't"
+      ],
+      "a": "A",
+      "exp": "Trong câu phủ định nhấn mạnh sự chậm trễ, 'still' luôn đứng TRƯỚC 'hasn't/haven't' ('still hasn't replied'). Chủ ngữ 'the hostel' là số ít nên loại 'still haven't', còn 'hasn't still' sai vị trí.",
+      "trans": "A: Tụi mình chuẩn bị xong hết cho chuyến đi thực tế kiến trúc cuối tuần ở Savannah chưa?\nB: Gần xong rồi, chỉ trừ nhà nghỉ vẫn chưa trả lời email nhận phòng theo nhóm của tụi mình."
+    },
+    {
+      "id": "pp_mc_0277",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "how_much",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "How much space in our shared hard-shell luggage ____ your cousin saved for the gifts?",
+      "opts": [
+        "have",
+        "did",
+        "has",
+        "are"
+      ],
+      "a": "C",
+      "exp": "Chủ ngữ 'your cousin' số ít đi cùng V3 'saved' nên câu hỏi hiện tại hoàn thành phải dùng 'has'. 'Did' sai vì 'did' phải đi với động từ nguyên mẫu 'save'.",
+      "trans": "Anh em họ của bạn đã chừa lại bao nhiêu chỗ trong chiếc vali vỏ cứng dùng chung cho đống quà rồi?",
+      "tip": "Từ 'luggage' (/ˈlʌɡɪdʒ/, 2 âm tiết) là danh từ không đếm được, nhấn âm đầu và kết thúc bằng âm /dʒ/ mềm."
+    },
+    {
+      "id": "pp_mc_0278",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "first_time",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "This is the first time Minh ____ through the night without jet lag after a fourteen-hour flight to San Francisco.",
+      "opts": [
+        "is slept",
+        "has slept",
+        "have slept",
+        "sleeping"
+      ],
+      "a": "B",
+      "exp": "Cấu trúc 'This is the first/second time + S + have/has + V3' diễn tả lần đầu tiên trải nghiệm. 'Minh' là ngôi thứ ba số ít nên chọn 'has slept' (sleep – slept – slept).",
+      "trans": "Đây là lần đầu tiên Minh ngủ trọn đêm không bị lệch múi giờ sau chuyến bay mười bốn tiếng tới San Francisco."
+    },
+    {
+      "id": "pp_mc_0279",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "The coastal forecast looks grim — wind speeds along Quy Nhon beach have ____ sharply since dawn.",
+      "opts": [
+        "rose",
+        "rise",
+        "raising",
+        "risen"
+      ],
+      "a": "D",
+      "exp": "Nội động từ 'rise' (tăng lên) có 3 cột rise – rose – risen. Sau 'have' phải dùng V3 'risen', không dùng V2 'rose'.",
+      "trans": "Dự báo thời tiết ven biển trông khá xấu — tốc độ gió dọc bãi biển Quy Nhơn đã tăng mạnh từ rạng sáng.",
+      "tip": "Từ 'forecast' (/ˈfɔːrkæst/, 2 âm tiết) nhấn âm đầu và giữ âm /ɔːr/ cuộn lưỡi rõ."
+    },
+    {
+      "id": "pp_mc_0280",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "superlative_ever",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Was the sunrise hot-air balloon tour over Cappadocia worth waking up at four?\nB: Totally — it's the most surreal panorama I ____ ever seen in person.",
+      "opts": [
+        "have",
+        "am",
+        "was",
+        "had"
+      ],
+      "a": "A",
+      "exp": "Mệnh đề so sánh nhất ở hiện tại ('it's the most surreal panorama...') luôn kết hợp hiện tại hoàn thành 'I have ever seen' để đánh giá trải nghiệm cả đời tính đến lúc nói.",
+      "trans": "A: Tour khinh khí cầu ngắm bình minh ở Cappadocia có đáng dậy từ bốn giờ sáng không?\nB: Quá đáng luôn — đó là khung cảnh toàn cảnh siêu thực nhất mình từng tận mắt thấy."
+    },
+    {
+      "id": "pp_mc_0281",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "have_has_agree",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Nobody in the TSA PreCheck security line ____ waited longer than six minutes this morning.",
+      "opts": [
+        "have",
+        "are",
+        "has",
+        "were"
+      ],
+      "a": "C",
+      "exp": "Đại từ bất định 'Nobody' luôn chia động từ số ít ('has waited'), dù có ý nghĩa chỉ tất cả mọi người trong hàng kiểm tra an ninh.",
+      "trans": "Sáng nay chưa ai trong hàng kiểm tra an ninh TSA PreCheck phải chờ lâu hơn sáu phút cả.",
+      "tip": "Từ 'security' (/sɪˈkjʊrəɾi/, 4 âm tiết) nhấn âm hai /ˈkjʊr/ và có âm vỗ lưỡi /ɾ/ ở chữ 't'."
+    },
+    {
+      "id": "pp_mc_0282",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "pp_vs_past_time",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Our neighbor Tessa ____ her international driving permit at the AAA office last Tuesday.",
+      "opts": [
+        "has renewed",
+        "renewed",
+        "has renew",
+        "renews"
+      ],
+      "a": "B",
+      "exp": "'Last Tuesday' là mốc thời gian quá khứ đã kết thúc hoàn toàn nên bắt buộc dùng QUÁ KHỨ ĐƠN 'renewed', không dùng hiện tại hoàn thành 'has renewed'.",
+      "trans": "Hàng xóm Tessa của tụi mình đã gia hạn giấy phép lái xe quốc tế ở văn phòng AAA hôm thứ Ba tuần trước."
+    },
+    {
+      "id": "pp_mc_0283",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "been_vs_gone",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Where are your parents taking our Australian visitors this afternoon?\nB: They've already ____ to the Temple of Literature for a guided walk — they won't be back until five.",
+      "opts": [
+        "been",
+        "went",
+        "going",
+        "gone"
+      ],
+      "a": "D",
+      "exp": "Vế 'they won't be back until five' khẳng định họ vẫn đang ở Văn Miếu và chưa quay về, nên dùng 'gone' ('They've already gone to...'), không dùng 'been'.",
+      "trans": "A: Chiều nay bố mẹ bạn đưa mấy vị khách Úc đi đâu thế?\nB: Họ đã tới Văn Miếu đi tour đi bộ có hướng dẫn viên rồi — phải năm giờ mới về.",
+      "tip": "Từ 'guided' (/ˈɡaɪɾɪd/, 2 âm tiết) đọc chữ 'd' ở giữa bằng âm vỗ lưỡi /ɾ/ và đuôi '-ed' là /ɪd/."
+    },
+    {
+      "id": "pp_mc_0284",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "since_for",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "My friend Bao has been ____ New Orleans for five days sampling gumbo and beignets.",
+      "opts": [
+        "in",
+        "to",
+        "into",
+        "from"
+      ],
+      "a": "A",
+      "exp": "Khi diễn tả việc đã ở tại một nơi trong một khoảng thời gian ('for five days'), dùng 'have/has been IN + địa điểm', KHÔNG dùng 'been to' (chỉ số lần từng ghé).",
+      "trans": "Bạn mình là Bảo đã ở New Orleans được năm ngày để nếm thử món gumbo và bánh beignet."
+    },
+    {
+      "id": "pp_mc_0285",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Because the airline canceled our red-eye, they have ____ every passenger a hotel voucher and meal credit.",
+      "opts": [
+        "gave",
+        "give",
+        "given",
+        "giving"
+      ],
+      "a": "C",
+      "exp": "Động từ 'give' có 3 cột give – gave – given. Sau 'have' cần quá khứ phân từ V3 'given', tránh nhầm với V2 'gave'.",
+      "trans": "Vì hãng bay hủy chuyến đêm của tụi mình, họ đã cấp cho mỗi hành khách một phiếu khách sạn và phiếu ăn uống.",
+      "tip": "Từ 'voucher' (/ˈvaʊtʃər/, 2 âm tiết) nhấn âm đầu /ˈvaʊ/ và kết thúc bằng âm /tʃər/ cuộn lưỡi."
+    },
+    {
+      "id": "pp_mc_0286",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "unfinished_time",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Over the past three semesters, our travel photography club ____ twelve historic train depots across California.",
+      "opts": [
+        "has photograph",
+        "has photographed",
+        "have photographed",
+        "photographs"
+      ],
+      "a": "B",
+      "exp": "'Over the past three semesters' là khoảng thời gian kéo dài đến hiện tại nên dùng hiện tại hoàn thành. Trong tiếng Anh Mỹ, danh từ tập hợp 'club' đi với động từ số ít 'has photographed'.",
+      "trans": "Trong ba học kỳ vừa qua, câu lạc bộ nhiếp ảnh du lịch trường mình đã chụp mười hai nhà ga tàu hỏa lịch sử khắp California."
+    },
+    {
+      "id": "pp_mc_0287",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Why are you repacking your backpack before the security checkpoint?\nB: Shoot — my stainless water bottle has ____ open and soaked my spare socks!",
+      "opts": [
+        "broke",
+        "break",
+        "breaking",
+        "broken"
+      ],
+      "a": "D",
+      "exp": "Động từ 'break' có 3 cột break – broke – broken. Sau 'has' bắt buộc dùng V3 'broken' để diễn tả kết quả hiện tại (làm ướt tất dự phòng).",
+      "trans": "A: Sao bạn lại xếp lại ba lô trước cổng kiểm tra an ninh thế?\nB: Chết rồi — bình nước inox của mình bị bật hỏng nắp làm ướt sũng đôi tất dự phòng!",
+      "tip": "Từ 'bottle' (/ˈbɑːɾəl/, 2 âm tiết) trong giọng Mỹ có nguyên âm mở /ɑː/, âm vỗ lưỡi /ɾ/ và /l/ tối."
+    },
+    {
+      "id": "pp_mc_0288",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "how_long",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "How long ____ the waterfront bike-share kiosks stayed open around Hoan Kiem Lake?",
+      "opts": [
+        "has",
+        "are",
+        "have",
+        "were"
+      ],
+      "a": "C",
+      "exp": "Chủ ngữ 'the waterfront bike-share kiosks' là số nhiều nên câu hỏi 'How long' với V3 'stayed' phải dùng trợ động từ 'have'.",
+      "trans": "Các trạm thuê xe đạp công cộng ven hồ quanh hồ Hoàn Kiếm đã hoạt động được bao lâu rồi?"
+    },
+    {
+      "id": "pp_mc_0289",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Not a single snowflake has ____ along the scenic mountain highway since mid-April, so our Lake Tahoe getaway is on.",
+      "opts": [
+        "fallen",
+        "fell",
+        "fall",
+        "falling"
+      ],
+      "a": "A",
+      "exp": "Động từ bất quy tắc 'fall' có ba cột fall – fell – fallen. Sau trợ động từ 'has' bắt buộc dùng V3 'fallen', tránh nhầm với V2 'fell'.",
+      "trans": "Chưa có một bông tuyết nào rơi dọc con đường cao tốc xuyên núi tuyệt đẹp từ giữa tháng Tư, nên chuyến nghỉ cuối tuần ở hồ Tahoe vẫn diễn ra.",
+      "tip": "Từ 'scenic' (/ˈsiːnɪk/, 2 âm tiết) nhấn âm đầu và chữ 'c' đầu tiên hoàn toàn câm (/s/, không đọc /sk/)."
+    },
+    {
+      "id": "pp_mc_0290",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "never",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Even though Mateo grew up near Manhattan, he has ____ taken the Staten Island Ferry at night.",
+      "opts": [
+        "not never",
+        "never",
+        "ever",
+        "yet"
+      ],
+      "a": "B",
+      "exp": "Trạng từ 'never' tự nó đã mang nghĩa phủ định ('chưa bao giờ'), nên đứng trực tiếp sau 'has' ('has never taken'). Tuyệt đối tránh phủ định kép 'not never'.",
+      "trans": "Dù Mateo lớn lên gần Manhattan, anh ấy vẫn chưa bao giờ đi phà Staten Island vào buổi tối."
+    },
+    {
+      "id": "pp_mc_0291",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "wh_question",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Who ____ boarded the overnight sleeper train to Nha Trang ahead of us?\nB: Thao and Derek — they already grabbed the lower bunks in Car 5!",
+      "opts": [
+        "have been",
+        "is",
+        "has",
+        "did"
+      ],
+      "a": "C",
+      "exp": "Khi 'Who' làm chủ ngữ trong câu hỏi hiện tại hoàn thành mà chưa biết số lượng người, ngữ pháp chuẩn chia số ít 'Who has + V3' ('Who has boarded'). 'Did' sai vì đi với V3 'boarded'.",
+      "trans": "A: Ai đã lên chuyến tàu giường nằm qua đêm đi Nha Trang trước tụi mình rồi?\nB: Thảo và Derek — hai người đó đã nhận giường tầng dưới ở toa số 5 rồi!",
+      "tip": "Từ 'boarded' (/ˈbɔːrɾɪd/, 2 âm tiết) cuộn lưỡi ở /ɔːr/, đọc 'd' giữa vỗ lưỡi /ɾ/ và đuôi '-ed' là /ɪd/."
+    },
+    {
+      "id": "pp_mc_0292",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "pp_vs_past_time",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "City planners have expanded three bus lanes downtown, and they ____ the newest contactless fare gates in 2024.",
+      "opts": [
+        "have installed",
+        "has installed",
+        "installing",
+        "installed"
+      ],
+      "a": "D",
+      "exp": "Vế sau có mốc thời gian quá khứ xác định 'in 2024' nên bắt buộc chuyển sang QUÁ KHỨ ĐƠN 'installed', dù vế đầu dùng hiện tại hoàn thành 'have expanded'.",
+      "trans": "Các nhà quy hoạch thành phố đã mở rộng ba làn xe buýt khu trung tâm, và họ đã lắp đặt các cổng soát vé không tiếp xúc mới nhất vào năm 2024."
+    },
+    {
+      "id": "pp_mc_0293",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "first_time",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "That is the third time visiting tourists ____ us for walking directions to the Jade Emperor Pagoda this afternoon.",
+      "opts": [
+        "ask",
+        "have asked",
+        "has asked",
+        "asking"
+      ],
+      "a": "B",
+      "exp": "Cấu trúc 'That is the third time + S + have/has + V3' đi với chủ ngữ số nhiều 'visiting tourists' nên chọn 'have asked'.",
+      "trans": "Đó là lần thứ ba du khách hỏi tụi mình đường đi bộ tới chùa Ngọc Hoàng trong chiều nay rồi.",
+      "tip": "Từ 'tourists' (/ˈtʊrɪsts/, 2 âm tiết) có âm /ʊr/ cuộn lưỡi và cụm phụ âm cuối /sts/ cần đọc đủ âm gió."
+    },
+    {
+      "id": "pp_mc_0294",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "since_clause",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Our road-trip snack stops have felt much fresher ever since our family ____ packing a plug-in cooler in the trunk.",
+      "opts": [
+        "has started",
+        "have started",
+        "started",
+        "starts"
+      ],
+      "a": "C",
+      "exp": "Mệnh đề chính dùng hiện tại hoàn thành ('have felt'), còn mệnh đề sau 'ever since' nêu sự kiện mốc trong quá khứ nên bắt buộc chia QUÁ KHỨ ĐƠN 'started', không lặp lại 'has started'.",
+      "trans": "Những chặng dừng ăn vặt khi đi đường bộ của nhà mình tươi ngon hơn hẳn kể từ khi cả nhà bắt đầu mang theo thùng giữ lạnh cắm điện trong cốp xe."
+    },
+    {
+      "id": "pp_mc_0295",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "pp_vs_past_time",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: We've booked our executive retreat at the same Sedona resort for five straight springs.\nB: Right, and I still remember how fast the concierge ____ our conference suite back in April 2022.",
+      "opts": [
+        "has confirmed",
+        "have confirmed",
+        "confirms",
+        "confirmed"
+      ],
+      "a": "D",
+      "exp": "Cụm 'back in April 2022' là thời điểm cụ thể đã khép lại trong quá khứ (kèm 'I still remember'), nên phải dùng QUÁ KHỨ ĐƠN 'confirmed', không dùng 'has confirmed'.",
+      "trans": "A: Tụi mình đã đặt kỳ nghỉ họp cấp quản lý tại cùng khu nghỉ dưỡng ở Sedona suốt năm mùa xuân liên tiếp.\nB: Đúng rồi, và mình vẫn nhớ nhân viên hỗ trợ đã xác nhận phòng hội nghị nhanh thế nào hồi tháng Tư năm 2022.",
+      "tip": "Từ 'confirmed' (/kənˈfɜːrmd/, 2 âm tiết) nhấn âm hai /ˈfɜːrmd/, giữ âm /ɜːr/ cuộn lưỡi và bật nhẹ đuôi /d/."
+    },
+    {
+      "id": "pp_mc_0296",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "have_has_agree",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Neither of the exchange advisors in the study-abroad office ____ signed off on Kien's homestay transfer yet.",
+      "opts": [
+        "has",
+        "have been",
+        "are",
+        "were"
+      ],
+      "a": "A",
+      "exp": "Trong ngữ pháp chuẩn, 'Neither of + danh từ số nhiều' chia động từ số ít 'has' + V3 'signed' (chủ động). 'Have been' sai vì biến thành bị động 'được ký' không khớp nghĩa.",
+      "trans": "Chưa ai trong hai cố vấn trao đổi ở văn phòng du học ký duyệt đơn đổi nhà bản xứ của Kiên cả."
+    },
+    {
+      "id": "pp_mc_0297",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "since_clause",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "More travelers have asked for printed museum brochures at the gift shop since the city ____ its Wi-Fi pilot downtown.",
+      "opts": [
+        "has paused",
+        "pauses",
+        "paused",
+        "is pausing"
+      ],
+      "a": "C",
+      "exp": "Sau 'since' là mệnh đề nêu thời điểm bắt đầu trong quá khứ ('since the city paused...'), nên bắt buộc chia QUÁ KHỨ ĐƠN 'paused'. Mệnh đề chính mới dùng hiện tại hoàn thành 'have asked'.",
+      "trans": "Nhiều du khách đã hỏi xin tờ rơi bảo tàng bản in ở cửa hàng lưu niệm hơn kể từ khi thành phố tạm dừng thí điểm Wi-Fi ở khu trung tâm.",
+      "tip": "Từ 'brochures' (/broʊˈʃʊrz/, 2 âm tiết) nhấn âm hai, chữ 'ch' đọc là /ʃ/ kiểu gốc Pháp và có /ʊr/ cuộn lưỡi."
+    },
+    {
+      "id": "pp_mc_0298",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Between flights at O'Hare, every runner on our marathon relay team has ____ three full liters of electrolyte water.",
+      "opts": [
+        "drank",
+        "drunk",
+        "drink",
+        "drinking"
+      ],
+      "a": "B",
+      "exp": "Động từ bất quy tắc 'drink' có 3 cột drink – drank – drunk. Sau 'has' bắt buộc dùng V3 'drunk' (đã uống), tránh nhầm với V2 'drank' dù trong khẩu ngữ suồng sã đôi khi hay bị nói lẫn.",
+      "trans": "Giữa hai chặng bay ở sân bay O'Hare, mỗi chân chạy trong đội tiếp sức marathon của tụi mình đã uống đủ ba lít nước điện giải."
+    },
+    {
+      "id": "pp_mc_0299",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "superlative_ever",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Driving the Blue Ridge Parkway in mid-October looked magical in your photos!\nB: It really is the sharpest frost the park rangers ____ ever recorded earlier than Halloween.",
+      "opts": [
+        "had",
+        "are",
+        "did",
+        "have"
+      ],
+      "a": "D",
+      "exp": "Mệnh đề so sánh nhất ở thì hiện tại ('It really is the sharpest frost...') kéo theo mệnh đề quan hệ dùng hiện tại hoàn thành 'the park rangers have ever recorded'.",
+      "trans": "A: Lái xe trên cung đường Blue Ridge Parkway giữa tháng Mười trông huyền ảo quá trong ảnh của bạn!\nB: Đúng là đợt sương giá lạnh gắt nhất mà kiểm lâm công viên từng ghi nhận sớm hơn dịp Halloween.",
+      "tip": "Từ 'earlier' (/ˈɜːrliər/, 3 âm tiết) nhấn âm đầu và có HAI âm /r/ cuộn lưỡi (/ɜːr/ và /ər/)."
+    },
+    {
+      "id": "pp_mc_0300",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "have_has_agree",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "More than one visiting art critic ____ praised the new rooftop sculpture terrace at the Da Nang gallery.",
+      "opts": [
+        "has",
+        "have",
+        "were",
+        "are"
+      ],
+      "a": "A",
+      "exp": "Dù mang nghĩa số nhiều ('hơn một'), cấu trúc đặc biệt 'More than one + danh từ đếm được số ít' luôn chia động từ số ít 'has' + V3 'praised'.",
+      "trans": "Hơn một nhà phê bình nghệ thuật đến thăm đã khen ngợi sân thượng trưng bày điêu khắc mới tại phòng tranh Đà Nẵng."
     }
   ]
 }

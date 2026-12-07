@@ -6644,6 +6644,1452 @@
       ],
       "exp": "'Have' chỉ sự sở hữu ('this glass blender bottle') là động từ trạng thái nên dùng tương lai hoàn thành đơn 'I'll have had' (cụm 'have had' hoàn toàn đúng ngữ pháp: 'have' là trợ động từ, 'had' là phân từ V3).",
       "trans": "Tính đến tháng Tám, mình sẽ dùng chiếc bình lắc thủy tinh này được sáu năm rồi."
+    },
+    {
+      "id": "fpc_order_0251",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "affirmative_by_time",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "luggage",
+        "will",
+        "nine",
+        "by",
+        "been",
+        "passengers",
+        "claiming",
+        "since",
+        "have",
+        "noon"
+      ],
+      "a": "By noon, passengers will have been claiming luggage since nine.",
+      "altAnswers": [
+        "Passengers will have been claiming luggage since nine by noon."
+      ],
+      "exp": "Cụm mốc tương lai 'By noon,' đứng đầu (có dấu phẩy) hoặc cuối câu, đi kèm cấu trúc 'will have been claiming luggage since nine' để nhấn mạnh quá trình nhận hành lý liên tục.",
+      "trans": "Tính đến trưa, hành khách sẽ đứng nhận hành lý từ chín giờ sáng rồi.",
+      "tip": "Cụm 'claiming luggage' (nhận hành lý) dùng 'luggage' là danh từ không đếm được (/ˈlʌɡɪdʒ/), luôn giữ dạng số ít."
+    },
+    {
+      "id": "fpc_order_0252",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "bare_have_after_will",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "subways",
+        "for",
+        "Noah",
+        "have",
+        "riding",
+        "by",
+        "been",
+        "weeks",
+        "will",
+        "Friday"
+      ],
+      "a": "By Friday, Noah will have been riding subways for weeks.",
+      "altAnswers": [
+        "Noah will have been riding subways for weeks by Friday."
+      ],
+      "exp": "Dù chủ ngữ 'Noah' là ngôi thứ ba số ít, sau 'will' luôn phải dùng 'have' nguyên mẫu ('will have been riding'). Trong tiếng Mỹ, tàu điện ngầm gọi là 'subway' (không gọi 'tube' kiểu Anh).",
+      "trans": "Tính đến thứ Sáu, Noah sẽ đi tàu điện ngầm được nhiều tuần rồi."
+    },
+    {
+      "id": "fpc_order_0253",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "missing_been_trap",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "French",
+        "guests",
+        "Sara",
+        "been",
+        "guiding",
+        "by",
+        "days",
+        "for",
+        "will",
+        "Sunday",
+        "have"
+      ],
+      "a": "By Sunday, Sara will have been guiding French guests for days.",
+      "altAnswers": [
+        "Sara will have been guiding French guests for days by Sunday."
+      ],
+      "exp": "Trật tự trợ động từ chuẩn của tương lai hoàn thành tiếp diễn là 'will + have + been + guiding'. Lưu ý không bỏ sót 'been' trước 'V-ing'.",
+      "trans": "Tính đến Chủ nhật, Sara sẽ dẫn mấy vị khách Pháp đi tham quan được nhiều ngày rồi.",
+      "tip": "Từ 'guiding' (hướng dẫn/dẫn đường) đọc 2 âm tiết /ˈɡaɪdɪŋ/; còn 'been' trong 'will have been' đọc ngắn là /bɪn/."
+    },
+    {
+      "id": "fpc_order_0254",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "negative_form",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "long",
+        "waiters",
+        "pouring",
+        "for",
+        "won't",
+        "by",
+        "been",
+        "lattes",
+        "seven",
+        "have"
+      ],
+      "a": "By seven, waiters won't have been pouring lattes for long.",
+      "altAnswers": [
+        "Waiters won't have been pouring lattes for long by seven."
+      ],
+      "exp": "Câu phủ định đặt 'won't' ngay trước 'have been pouring', kết hợp cụm 'for long' ở cuối câu để nói việc rót latte chưa diễn ra lâu tính đến bảy giờ.",
+      "trans": "Tính đến bảy giờ, nhân viên phục vụ chưa rót cà phê latte được lâu đâu."
+    },
+    {
+      "id": "fpc_order_0255",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "for_vs_since",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "itineraries",
+        "since",
+        "Liam",
+        "have",
+        "by",
+        "reviewing",
+        "six",
+        "will",
+        "ten",
+        "been"
+      ],
+      "a": "By ten, Liam will have been reviewing itineraries since six.",
+      "altAnswers": [
+        "Liam will have been reviewing itineraries since six by ten.",
+        "By six, Liam will have been reviewing itineraries since ten.",
+        "Liam will have been reviewing itineraries since ten by six."
+      ],
+      "exp": "'Since six' chỉ mốc bắt đầu (từ sáu giờ), còn 'By ten' chỉ mốc tương lai hoàn tất chặng thời gian (tính đến mười giờ). Sắp đúng 'will have been reviewing itineraries'.",
+      "trans": "Tính đến mười giờ, Liam sẽ rà soát lịch trình chuyến đi từ sáu giờ rồi.",
+      "tip": "Từ 'itineraries' (lịch trình du lịch) trong tiếng Mỹ đọc 5 âm tiết, nhấn âm hai: /aɪˈtɪnəreriz/, giữ rõ âm /er/ ở âm tiết thứ tư."
+    },
+    {
+      "id": "fpc_order_0256",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "yn_question",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "sculptures",
+        "touring",
+        "will",
+        "since",
+        "museum",
+        "sophomores",
+        "been",
+        "eight",
+        "tomorrow",
+        "have",
+        "?"
+      ],
+      "a": "Will sophomores have been touring museum sculptures since eight tomorrow?",
+      "altAnswers": [
+        "Tomorrow, will sophomores have been touring museum sculptures since eight?"
+      ],
+      "exp": "Câu hỏi Yes/No đảo 'Will' lên trước chủ ngữ 'sophomores' (sinh viên năm hai), giữ nguyên cụm 'have been touring' phía sau. Có thể đặt 'Tomorrow,' ở đầu hoặc cuối câu.",
+      "trans": "Ngày mai sinh viên năm hai sẽ tham quan tượng điêu khắc bảo tàng từ tám giờ sáng rồi phải không?"
+    },
+    {
+      "id": "fpc_order_0257",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "wh_question",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "packing",
+        "will",
+        "how",
+        "midnight",
+        "Kate",
+        "been",
+        "souvenirs",
+        "long",
+        "by",
+        "have",
+        "?"
+      ],
+      "a": "How long will Kate have been packing souvenirs by midnight?",
+      "altAnswers": [
+        "By midnight, how long will Kate have been packing souvenirs?"
+      ],
+      "exp": "Câu hỏi 'How long' đảo duy nhất 'will' ra trước chủ ngữ 'Kate': 'How long will Kate have been packing souvenirs?'.",
+      "trans": "Tính đến nửa đêm, Kate sẽ đóng gói quà lưu niệm được bao lâu rồi?",
+      "tip": "Từ 'souvenirs' (quà lưu niệm) đọc 3 âm tiết, nhấn âm cuối /ˌsuːvəˈnɪrz/, giữ rõ âm /r/ kiểu Mỹ trước /-z/."
+    },
+    {
+      "id": "fpc_order_0258",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "affirmative_by_time",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "calves",
+        "dusk",
+        "will",
+        "sore",
+        "hikers",
+        "stretching",
+        "by",
+        "been",
+        "five",
+        "since",
+        "have"
+      ],
+      "a": "By dusk, hikers will have been stretching sore calves since five.",
+      "altAnswers": [
+        "Hikers will have been stretching sore calves since five by dusk."
+      ],
+      "exp": "Tính từ 'sore' (đau mỏi) đứng trước danh từ 'calves' (bắp chân). Động từ chia 'will have been stretching' nối với mốc bắt đầu 'since five'.",
+      "trans": "Tính đến chạng vạng, những người đi bộ đường dài sẽ giãn cơ bắp chân đau mỏi từ năm giờ rồi."
+    },
+    {
+      "id": "fpc_order_0259",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "bare_have_after_will",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "Seattle",
+        "hours",
+        "fog",
+        "will",
+        "blanketing",
+        "by",
+        "for",
+        "dawn",
+        "have",
+        "been"
+      ],
+      "a": "By dawn, fog will have been blanketing Seattle for hours.",
+      "altAnswers": [
+        "Fog will have been blanketing Seattle for hours by dawn."
+      ],
+      "exp": "Dù 'fog' là danh từ không đếm được (số ít), sau 'will' luôn giữ 'have' nguyên mẫu: 'fog will have been blanketing Seattle'.",
+      "trans": "Tính đến lúc bình minh, sương mù sẽ bao phủ Seattle suốt nhiều tiếng rồi.",
+      "tip": "Từ 'Seattle' đọc 3 âm tiết với flap-T /ɾ/ ở giữa trong tiếng Mỹ: /siˈæɾəl/, nhấn âm hai."
+    },
+    {
+      "id": "fpc_order_0260",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "missing_been_trap",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "vlogs",
+        "evening",
+        "Owen",
+        "editing",
+        "all",
+        "by",
+        "will",
+        "trip",
+        "eight",
+        "been",
+        "have"
+      ],
+      "a": "By eight, Owen will have been editing trip vlogs all evening.",
+      "altAnswers": [
+        "Owen will have been editing trip vlogs all evening by eight."
+      ],
+      "exp": "Cần đủ ba trợ động từ 'will have been' trước V-ing 'editing'. Danh từ ghép 'trip vlogs' đặt ngay sau 'editing', và 'all evening' nêu thời lượng.",
+      "trans": "Tính đến tám giờ, Owen sẽ dựng vlog du lịch suốt cả buổi tối rồi."
+    },
+    {
+      "id": "fpc_order_0261",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "negative_form",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "north",
+        "for",
+        "won't",
+        "Mom",
+        "driving",
+        "ten",
+        "by",
+        "long",
+        "been",
+        "have"
+      ],
+      "a": "By ten, Mom won't have been driving north for long.",
+      "altAnswers": [
+        "Mom won't have been driving north for long by ten."
+      ],
+      "exp": "Phủ định dùng 'won't have been driving', theo sau là trạng từ chỉ hướng 'north' và cụm thời lượng phủ định 'for long'.",
+      "trans": "Tính đến mười giờ, mẹ chưa lái xe về hướng bắc được lâu đâu.",
+      "tip": "Trong tiếng Mỹ, 'driving' đọc 2 âm tiết /ˈdraɪvɪŋ/, còn 'north' giữ rõ âm /r/ trước âm /θ/: /nɔːrθ/."
+    },
+    {
+      "id": "fpc_order_0262",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "for_vs_since",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "two",
+        "baggage",
+        "for",
+        "checking",
+        "will",
+        "five",
+        "flyers",
+        "hours",
+        "by",
+        "been",
+        "have"
+      ],
+      "a": "By five, flyers will have been checking baggage for two hours.",
+      "altAnswers": [
+        "Flyers will have been checking baggage for two hours by five.",
+        "By two, flyers will have been checking baggage for five hours.",
+        "Flyers will have been checking baggage for five hours by two."
+      ],
+      "exp": "'For two hours' diễn tả khoảng thời gian (không dùng 'since' với 'two hours'), ghép với mốc tương lai 'By five' (có thể đứng đầu hoặc cuối câu).",
+      "trans": "Tính đến năm giờ, hành khách đi máy bay sẽ làm thủ tục ký gửi hành lý được hai tiếng rồi."
+    },
+    {
+      "id": "fpc_order_0263",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "yn_question",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "passes",
+        "since",
+        "commuters",
+        "tomorrow",
+        "will",
+        "dawn",
+        "scanning",
+        "transit",
+        "have",
+        "been",
+        "?"
+      ],
+      "a": "Will commuters have been scanning transit passes since dawn tomorrow?",
+      "altAnswers": [
+        "Tomorrow, will commuters have been scanning transit passes since dawn?"
+      ],
+      "exp": "Đảo 'Will' lên trước chủ ngữ 'commuters', giữ nguyên 'have been scanning transit passes'. Trạng từ 'tomorrow' xác định rõ mốc tương lai.",
+      "trans": "Ngày mai những người đi làm bằng phương tiện công cộng sẽ quẹt thẻ tàu xe từ lúc bình minh rồi phải không?",
+      "tip": "Từ 'commuters' (người đi làm hằng ngày bằng xe buýt/tàu) đọc 3 âm tiết với flap-T /ɾ/: /kəˈmjuːɾərz/, nhấn âm hai."
+    },
+    {
+      "id": "fpc_order_0264",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "affirmative_by_time",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "Boston",
+        "years",
+        "Minh",
+        "managing",
+        "May",
+        "by",
+        "trips",
+        "for",
+        "will",
+        "been",
+        "have"
+      ],
+      "a": "By May, Minh will have been managing Boston trips for years.",
+      "altAnswers": [
+        "Minh will have been managing Boston trips for years by May."
+      ],
+      "exp": "Mốc tương lai 'By May,' đi với 'will have been managing Boston trips for years'. Danh từ địa danh 'Boston' làm định ngữ đứng ngay trước 'trips'.",
+      "trans": "Tính đến tháng Năm, Minh sẽ điều phối các chuyến công tác Boston được nhiều năm rồi."
+    },
+    {
+      "id": "fpc_order_0265",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "bare_have_after_will",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "pastries",
+        "nine",
+        "airport",
+        "sampling",
+        "Emma",
+        "will",
+        "since",
+        "by",
+        "noon",
+        "have",
+        "been"
+      ],
+      "a": "By noon, Emma will have been sampling airport pastries since nine.",
+      "altAnswers": [
+        "Emma will have been sampling airport pastries since nine by noon."
+      ],
+      "exp": "Sau 'will', luôn giữ 'have' nguyên mẫu ngay cả với chủ ngữ ngôi thứ ba số ít 'Emma' → 'Emma will have been sampling'.",
+      "trans": "Tính đến trưa, Emma sẽ nếm thử bánh ngọt sân bay từ chín giờ sáng rồi.",
+      "tip": "Từ 'pastries' (bánh ngọt nướng) đọc 2 âm tiết /ˈpeɪstriz/, nhấn âm đầu với nguyên âm đôi /eɪ/."
+    },
+    {
+      "id": "fpc_order_0266",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "missing_been_trap",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "afternoon",
+        "postcards",
+        "buying",
+        "sunset",
+        "tourists",
+        "all",
+        "will",
+        "by",
+        "been",
+        "have"
+      ],
+      "a": "By sunset, tourists will have been buying postcards all afternoon.",
+      "altAnswers": [
+        "Tourists will have been buying postcards all afternoon by sunset."
+      ],
+      "exp": "Đủ chuỗi 'will have been buying' trước tân ngữ 'postcards' và thời lượng 'all afternoon'. Đặt 'been' ngay giữa 'have' và 'buying'.",
+      "trans": "Tính đến hoàng hôn, du khách sẽ mua bưu thiếp suốt cả buổi chiều rồi."
+    },
+    {
+      "id": "fpc_order_0267",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "for_vs_since",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "abroad",
+        "October",
+        "Khoa",
+        "studying",
+        "March",
+        "since",
+        "will",
+        "by",
+        "have",
+        "been"
+      ],
+      "a": "By March, Khoa will have been studying abroad since October.",
+      "altAnswers": [
+        "Khoa will have been studying abroad since October by March.",
+        "By October, Khoa will have been studying abroad since March.",
+        "Khoa will have been studying abroad since March by October."
+      ],
+      "exp": "'Since October' chỉ mốc thời gian bắt đầu du học (tháng Mười), kết hợp 'By March' (tính đến tháng Ba). Trạng từ 'abroad' đi thẳng sau 'studying', không thêm 'in'.",
+      "trans": "Tính đến tháng Ba, Khoa sẽ đi du học từ tháng Mười rồi.",
+      "tip": "Từ 'abroad' (ở nước ngoài) đọc 2 âm tiết, nhấn âm hai: /əˈbrɔːd/; trong 'studying abroad', trạng từ 'abroad' đi thẳng sau động từ mà không chèn giới từ."
+    },
+    {
+      "id": "fpc_order_0268",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "wh_question",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "showers",
+        "how",
+        "dodging",
+        "will",
+        "rain",
+        "tomorrow",
+        "we",
+        "long",
+        "been",
+        "have",
+        "?"
+      ],
+      "a": "How long will we have been dodging rain showers tomorrow?",
+      "altAnswers": [
+        "Tomorrow, how long will we have been dodging rain showers?"
+      ],
+      "exp": "Câu hỏi Wh- bắt đầu bằng 'How long', đảo 'will' trước 'we', theo sau là 'have been dodging rain showers'.",
+      "trans": "Ngày mai tụi mình sẽ tránh những cơn mưa rào được bao lâu rồi?"
+    },
+    {
+      "id": "fpc_order_0269",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "bare_have_after_will",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "bridges",
+        "historic",
+        "Leo",
+        "afternoon",
+        "photographing",
+        "all",
+        "by",
+        "will",
+        "five",
+        "have",
+        "been"
+      ],
+      "a": "By five, Leo will have been photographing historic bridges all afternoon.",
+      "altAnswers": [
+        "Leo will have been photographing historic bridges all afternoon by five."
+      ],
+      "exp": "Chủ ngữ 'Leo' số ít nhưng đứng sau 'will' nên luôn đi với 'have' nguyên mẫu: 'Leo will have been photographing'. Tính từ 'historic' đứng trước 'bridges'.",
+      "trans": "Tính đến năm giờ chiều, Leo sẽ chụp ảnh những cây cầu cổ suốt cả buổi chiều rồi.",
+      "tip": "Từ 'photographing' (chụp ảnh) nhấn âm đầu, đọc 4 âm tiết với flap-T /ɾ/: /ˈfoʊɾəɡræfɪŋ/; còn 'historic' nhấn âm hai /hɪˈstɔːrɪk/."
+    },
+    {
+      "id": "fpc_order_0270",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "missing_been_trap",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "paths",
+        "five",
+        "beachfront",
+        "jogging",
+        "runners",
+        "since",
+        "by",
+        "seven",
+        "will",
+        "been",
+        "have"
+      ],
+      "a": "By seven, runners will have been jogging beachfront paths since five.",
+      "altAnswers": [
+        "Runners will have been jogging beachfront paths since five by seven."
+      ],
+      "exp": "Sắp đủ chuỗi 'will have been jogging' trước cụm danh từ 'beachfront paths'. Không bỏ sót 'been' trước 'jogging'.",
+      "trans": "Tính đến bảy giờ, những người chạy bộ sẽ chạy dọc lối đi ven biển từ năm giờ rồi."
+    },
+    {
+      "id": "fpc_order_0271",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "affirmative_by_time",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "umbrellas",
+        "clerks",
+        "morning",
+        "renting",
+        "noon",
+        "all",
+        "will",
+        "by",
+        "been",
+        "have"
+      ],
+      "a": "By noon, clerks will have been renting umbrellas all morning.",
+      "altAnswers": [
+        "Clerks will have been renting umbrellas all morning by noon."
+      ],
+      "exp": "Mốc tương lai 'By noon,' kết hợp 'will have been renting umbrellas all morning' diễn tả hành động cho thuê ô kéo dài liên tục suốt buổi sáng.",
+      "trans": "Tính đến trưa, nhân viên quầy sẽ cho thuê ô suốt cả buổi sáng rồi.",
+      "tip": "Từ 'umbrellas' (những chiếc ô/dù) đọc 3 âm tiết, nhấn âm hai: /ʌmˈbreləz/; còn 'clerks' trong tiếng Mỹ đọc /klɜːrks/ (khác Anh-Anh /klɑːks/)."
+    },
+    {
+      "id": "fpc_order_0272",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "negative_form",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "terminals",
+        "won't",
+        "for",
+        "shuttles",
+        "two",
+        "looping",
+        "long",
+        "by",
+        "been",
+        "have"
+      ],
+      "a": "By two, shuttles won't have been looping terminals for long.",
+      "altAnswers": [
+        "Shuttles won't have been looping terminals for long by two."
+      ],
+      "exp": "Dạng phủ định 'won't have been looping' ghép với 'for long' diễn tả xe trung chuyển sân bay chưa chạy vòng qua các nhà ga lâu tính đến hai giờ.",
+      "trans": "Tính đến hai giờ, các xe trung chuyển chưa chạy vòng quanh các nhà ga được lâu đâu."
+    },
+    {
+      "id": "fpc_order_0273",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "yn_question",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "pancakes",
+        "guests",
+        "tomorrow",
+        "will",
+        "buffet",
+        "morning",
+        "enjoying",
+        "all",
+        "been",
+        "have",
+        "?"
+      ],
+      "a": "Will guests have been enjoying buffet pancakes all morning tomorrow?",
+      "altAnswers": [
+        "Tomorrow, will guests have been enjoying buffet pancakes all morning?"
+      ],
+      "exp": "Đảo 'Will' ra đầu câu trước 'guests', giữ nguyên 'have been enjoying buffet pancakes'. Đặt 'tomorrow' ở cuối hoặc đầu câu (kèm dấu phẩy).",
+      "trans": "Ngày mai khách lưu trú sẽ thưởng thức bánh kếp buffet suốt cả buổi sáng rồi chứ?",
+      "tip": "Từ 'buffet' (tiệc tự chọn) đọc 2 âm tiết, nhấn âm hai với chữ 't' câm: /bəˈfeɪ/."
+    },
+    {
+      "id": "fpc_order_0274",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "affirmative_by_time",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "stories",
+        "hours",
+        "hostel",
+        "trading",
+        "midnight",
+        "travelers",
+        "for",
+        "by",
+        "will",
+        "been",
+        "have"
+      ],
+      "a": "By midnight, travelers will have been trading hostel stories for hours.",
+      "altAnswers": [
+        "Travelers will have been trading hostel stories for hours by midnight."
+      ],
+      "exp": "'Trade stories' là cách nói rất tự nhiên trong tiếng Mỹ (kể nhau nghe chuyện trải nghiệm). Ghép 'will have been trading hostel stories for hours' với mốc 'By midnight'.",
+      "trans": "Tính đến nửa đêm, mấy vị khách du lịch sẽ kể cho nhau nghe chuyện nhà nghỉ suốt nhiều tiếng rồi."
+    },
+    {
+      "id": "fpc_order_0275",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "bare_have_after_will",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "pagodas",
+        "noon",
+        "Hue",
+        "Quang",
+        "exploring",
+        "Uncle",
+        "since",
+        "evening",
+        "by",
+        "will",
+        "been",
+        "have"
+      ],
+      "a": "By evening, Uncle Quang will have been exploring Hue pagodas since noon.",
+      "altAnswers": [
+        "Uncle Quang will have been exploring Hue pagodas since noon by evening."
+      ],
+      "exp": "Danh xưng 'Uncle' viết hoa đi ngay trước tên riêng 'Quang'. Dù là số ít, sau 'will' vẫn giữ 'have' nguyên mẫu: 'will have been exploring Hue pagodas'.",
+      "trans": "Tính đến tối, chú Quang sẽ tham quan các ngôi chùa ở Huế từ trưa rồi.",
+      "tip": "Từ 'pagodas' (những ngôi chùa) đọc 3 âm tiết, nhấn âm hai: /pəˈɡoʊdəz/; còn 'exploring' giữ âm /r/ rõ: /ɪkˈsplɔːrɪŋ/."
+    },
+    {
+      "id": "fpc_order_0276",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "missing_been_trap",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "outfits",
+        "hours",
+        "Hannah",
+        "folding",
+        "travel",
+        "for",
+        "by",
+        "ten",
+        "will",
+        "been",
+        "have"
+      ],
+      "a": "By ten, Hannah will have been folding travel outfits for hours.",
+      "altAnswers": [
+        "Hannah will have been folding travel outfits for hours by ten."
+      ],
+      "exp": "Thì tương lai hoàn thành tiếp diễn đòi hỏi đủ bộ 'will have been folding'. Danh từ 'travel' đứng trước 'outfits' để chỉ quần áo mang đi du lịch.",
+      "trans": "Tính đến mười giờ, Hannah sẽ gấp quần áo đi du lịch suốt nhiều tiếng rồi."
+    },
+    {
+      "id": "fpc_order_0277",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "negative_form",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "flights",
+        "long",
+        "analysts",
+        "booking",
+        "client",
+        "won't",
+        "for",
+        "by",
+        "three",
+        "have",
+        "been"
+      ],
+      "a": "By three, analysts won't have been booking client flights for long.",
+      "altAnswers": [
+        "Analysts won't have been booking client flights for long by three."
+      ],
+      "exp": "Dạng phủ định 'won't have been booking' đặt ngay sau chủ ngữ 'analysts', kèm 'for long' để diễn tả việc đặt vé cho khách chưa diễn ra lâu tính đến ba giờ.",
+      "trans": "Tính đến ba giờ, các chuyên viên phân tích chưa đặt vé máy bay cho khách hàng được lâu đâu.",
+      "tip": "Từ 'analysts' (chuyên viên phân tích) đọc 3 âm tiết, nhấn âm đầu /ˈænəlɪsts/, chú ý cụm phụ âm cuối /-sts/."
+    },
+    {
+      "id": "fpc_order_0278",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "negative_form",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "shuttles",
+        "long",
+        "interns",
+        "riding",
+        "campus",
+        "for",
+        "won't",
+        "Friday",
+        "by",
+        "been",
+        "have"
+      ],
+      "a": "By Friday, interns won't have been riding campus shuttles for long.",
+      "altAnswers": [
+        "Interns won't have been riding campus shuttles for long by Friday."
+      ],
+      "exp": "Đặt 'won't' trước 'have been riding' và 'campus' trước 'shuttles' (xe trung chuyển trong khuôn viên trường). Mốc 'By Friday,' có thể đứng đầu hoặc cuối câu.",
+      "trans": "Tính đến thứ Sáu, các thực tập sinh chưa đi xe trung chuyển trong trường được lâu đâu."
+    },
+    {
+      "id": "fpc_order_0279",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "for_vs_since",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "lag",
+        "Monday",
+        "travelers",
+        "fighting",
+        "jet",
+        "since",
+        "midnight",
+        "by",
+        "will",
+        "have",
+        "been"
+      ],
+      "a": "By midnight, travelers will have been fighting jet lag since Monday.",
+      "altAnswers": [
+        "Travelers will have been fighting jet lag since Monday by midnight."
+      ],
+      "exp": "'Monday' là mốc bắt đầu nên đi với 'since' ('since Monday'). Cụm cố định 'fight jet lag' mang nghĩa chống chọi tình trạng lệch múi giờ sau chuyến bay dài.",
+      "trans": "Tính đến nửa đêm, mấy du khách sẽ vật lộn với chứng lệch múi giờ từ thứ Hai rồi.",
+      "tip": "Cụm 'fighting' có flap-T /ɾ/ trong tiếng Mỹ: /ˈfaɪɾɪŋ/; còn 'jet lag' (lệch múi giờ) đọc /ˈdʒet læɡ/, nhấn mạnh chữ 'jet'."
+    },
+    {
+      "id": "fpc_order_0280",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "for_vs_since",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "water",
+        "days",
+        "ferries",
+        "crossing",
+        "calm",
+        "for",
+        "Saturday",
+        "by",
+        "will",
+        "been",
+        "have"
+      ],
+      "a": "By Saturday, ferries will have been crossing calm water for days.",
+      "altAnswers": [
+        "Ferries will have been crossing calm water for days by Saturday."
+      ],
+      "exp": "'For days' diễn tả khoảng thời gian nhiều ngày (dùng 'for', không dùng 'since'). Sắp đúng 'ferries will have been crossing calm water'.",
+      "trans": "Tính đến thứ Bảy, những chuyến phà sẽ băng qua mặt nước êm ả suốt nhiều ngày rồi."
+    },
+    {
+      "id": "fpc_order_0281",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "yn_question",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "headphones",
+        "out",
+        "attendants",
+        "handing",
+        "takeoff",
+        "since",
+        "tomorrow",
+        "will",
+        "been",
+        "have",
+        "?"
+      ],
+      "a": "Will attendants have been handing out headphones since takeoff tomorrow?",
+      "altAnswers": [
+        "Tomorrow, will attendants have been handing out headphones since takeoff?",
+        "Will attendants have been handing headphones out since takeoff tomorrow?",
+        "Tomorrow, will attendants have been handing headphones out since takeoff?"
+      ],
+      "exp": "Câu hỏi Yes/No đảo 'Will' lên trước 'attendants'. Cụm động từ 'hand out' (phát cho hành khách) đi ngay trước danh từ 'headphones'.",
+      "trans": "Ngày mai tiếp viên sẽ phát tai nghe cho khách từ lúc cất cánh rồi phải không?",
+      "tip": "Từ 'attendants' (tiếp viên/nhân viên phục vụ) đọc 3 âm tiết, nhấn âm hai: /əˈtendənts/; còn 'headphones' nhấn âm đầu /ˈhedfoʊnz/."
+    },
+    {
+      "id": "fpc_order_0282",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "yn_question",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "scarves",
+        "evening",
+        "tourists",
+        "bargaining",
+        "for",
+        "all",
+        "ten",
+        "by",
+        "will",
+        "have",
+        "been",
+        "?"
+      ],
+      "a": "Will tourists have been bargaining for scarves all evening by ten?",
+      "altAnswers": [
+        "By ten, will tourists have been bargaining for scarves all evening?"
+      ],
+      "exp": "Cụm 'bargain for scarves' nghĩa là mặc cả mua khăn quàng. Đảo 'Will' lên trước 'tourists', giữ nguyên 'have been bargaining for scarves'.",
+      "trans": "Tính đến mười giờ, du khách sẽ mặc cả mua khăn quàng suốt cả buổi tối rồi chứ?"
+    },
+    {
+      "id": "fpc_order_0283",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "wh_question",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "espresso",
+        "sunrise",
+        "Dad",
+        "brewing",
+        "cabin",
+        "how",
+        "long",
+        "by",
+        "will",
+        "been",
+        "have",
+        "?"
+      ],
+      "a": "How long will Dad have been brewing cabin espresso by sunrise?",
+      "altAnswers": [
+        "By sunrise, how long will Dad have been brewing cabin espresso?"
+      ],
+      "exp": "Câu hỏi bắt đầu bằng 'How long', đảo duy nhất 'will' ra trước 'Dad' (viết hoa khi dùng như tên gọi riêng), theo sau là 'have been brewing cabin espresso'.",
+      "trans": "Tính đến lúc mặt trời mọc, bố sẽ pha cà phê espresso ở nhà gỗ được bao lâu rồi?",
+      "tip": "Từ 'espresso' đọc 3 âm tiết, nhấn âm hai: /eˈspresoʊ/, giữ đúng âm /s/ ở giữa (không đọc thành /ks/)."
+    },
+    {
+      "id": "fpc_order_0284",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "wh_question",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "playlists",
+        "Tuesday",
+        "Zoe",
+        "curating",
+        "museum",
+        "how",
+        "long",
+        "by",
+        "will",
+        "have",
+        "been",
+        "?"
+      ],
+      "a": "How long will Zoe have been curating museum playlists by Tuesday?",
+      "altAnswers": [
+        "By Tuesday, how long will Zoe have been curating museum playlists?"
+      ],
+      "exp": "Sau 'How long', đảo 'will' lên trước 'Zoe', giữ nguyên 'have been curating museum playlists'. Có thể đưa 'By Tuesday,' lên đầu câu kèm dấu phẩy.",
+      "trans": "Tính đến thứ Ba, Zoe sẽ tuyển chọn danh sách nhạc cho bảo tàng được bao lâu rồi?"
+    },
+    {
+      "id": "fpc_order_0285",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "wh_question",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "rooftops",
+        "midnight",
+        "visitors",
+        "admiring",
+        "Saigon",
+        "how",
+        "long",
+        "by",
+        "will",
+        "been",
+        "have",
+        "?"
+      ],
+      "a": "How long will visitors have been admiring Saigon rooftops by midnight?",
+      "altAnswers": [
+        "By midnight, how long will visitors have been admiring Saigon rooftops?"
+      ],
+      "exp": "Đảo 'will' trước 'visitors' sau cụm hỏi 'How long': 'How long will visitors have been admiring Saigon rooftops by midnight?'.",
+      "trans": "Tính đến nửa đêm, các vị khách sẽ ngắm nhìn những sân thượng ở Sài Gòn được bao lâu rồi?",
+      "tip": "Từ 'admiring' (ngắm nhìn/ngưỡng mộ) đọc 3 âm tiết /ədˈmaɪrɪŋ/, nhấn âm hai; còn 'rooftops' nhấn âm đầu /ˈruːftɑːps/."
+    },
+    {
+      "id": "fpc_order_0286",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "ongoing_cause_effect",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "ruins",
+        "morning",
+        "ankles",
+        "touring",
+        "because",
+        "I'll",
+        "ache",
+        "my",
+        "all",
+        "will",
+        "have",
+        "been"
+      ],
+      "a": "My ankles will ache because I'll have been touring ruins all morning.",
+      "altAnswers": [
+        "Because I'll have been touring ruins all morning, my ankles will ache."
+      ],
+      "exp": "Mệnh đề kết quả tương lai 'My ankles will ache' nối bằng 'because' với nguyên nhân kéo dài 'I'll have been touring ruins all morning'. Khi đảo 'Because...' lên đầu, cần thêm dấu phẩy ngăn cách.",
+      "trans": "Cổ chân mình sẽ nhức mỏi vì mình sẽ tham quan khu di tích suốt cả buổi sáng rồi."
+    },
+    {
+      "id": "fpc_order_0287",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "ongoing_cause_effect",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "sleet",
+        "afternoon",
+        "coats",
+        "dodging",
+        "because",
+        "we'll",
+        "drip",
+        "our",
+        "all",
+        "will",
+        "have",
+        "been"
+      ],
+      "a": "Our coats will drip because we'll have been dodging sleet all afternoon.",
+      "altAnswers": [
+        "Because we'll have been dodging sleet all afternoon, our coats will drip."
+      ],
+      "exp": "Kết quả 'Our coats will drip' (áo khoác nhỏ nước) xuất phát từ hành động liên tục 'we'll have been dodging sleet all afternoon' (tránh mưa tuyết suốt cả chiều).",
+      "trans": "Áo khoác tụi mình sẽ nhỏ giọt ướt sũng vì tụi mình sẽ tránh mưa tuyết suốt cả buổi chiều rồi.",
+      "tip": "Từ 'dodging' (né tránh) đọc 2 âm tiết với nguyên âm mở kiểu Mỹ /ˈdɑːdʒɪŋ/; còn 'sleet' (mưa tuyết/mưa đá nhỏ) đọc gọn 1 âm tiết /sliːt/."
+    },
+    {
+      "id": "fpc_order_0288",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "ongoing_cause_effect",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "maps",
+        "night",
+        "eyes",
+        "studying",
+        "because",
+        "I'll",
+        "sting",
+        "my",
+        "all",
+        "will",
+        "have",
+        "been"
+      ],
+      "a": "My eyes will sting because I'll have been studying maps all night.",
+      "altAnswers": [
+        "Because I'll have been studying maps all night, my eyes will sting."
+      ],
+      "exp": "Dùng 'will have been studying maps all night' sau 'because' để giải thích lý do mắt sẽ cay rát ('My eyes will sting') vào sáng hôm sau.",
+      "trans": "Mắt mình sẽ cay xè vì mình sẽ xem bản đồ suốt cả đêm rồi."
+    },
+    {
+      "id": "fpc_order_0289",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "time_clause_present",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "hotels",
+        "hours",
+        "arrives",
+        "Ryan",
+        "emailing",
+        "when",
+        "train",
+        "our",
+        "for",
+        "will",
+        "been",
+        "have"
+      ],
+      "a": "When our train arrives, Ryan will have been emailing hotels for hours.",
+      "altAnswers": [
+        "Ryan will have been emailing hotels for hours when our train arrives."
+      ],
+      "exp": "Sau 'When' chỉ mốc tương lai, dùng hiện tại đơn 'arrives' (không dùng 'will arrive'). Mệnh đề chính chia 'Ryan will have been emailing hotels for hours'.",
+      "trans": "Khi tàu tụi mình đến nơi, Ryan sẽ gửi email cho các khách sạn suốt nhiều tiếng rồi.",
+      "tip": "Từ 'hotels' (những khách sạn) nhấn âm hai trong tiếng Mỹ: /hoʊˈtelz/, không nhấn âm đầu."
+    },
+    {
+      "id": "fpc_order_0290",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "time_clause_present",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "brochures",
+        "eight",
+        "departs",
+        "scholars",
+        "reading",
+        "before",
+        "tram",
+        "the",
+        "since",
+        "will",
+        "have",
+        "been"
+      ],
+      "a": "Before the tram departs, scholars will have been reading brochures since eight.",
+      "altAnswers": [
+        "Scholars will have been reading brochures since eight before the tram departs."
+      ],
+      "exp": "Mệnh đề 'Before the tram departs' chia hiện tại đơn (không thêm 'will'). Đặt dấu phẩy sau mệnh đề thời gian khi nó đứng ở đầu câu.",
+      "trans": "Trước khi xe điện khởi hành, các học giả sẽ đọc tờ rơi giới thiệu từ tám giờ rồi."
+    },
+    {
+      "id": "fpc_order_0291",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "time_clause_present",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "laptops",
+        "six",
+        "begins",
+        "flyers",
+        "charging",
+        "once",
+        "boarding",
+        "since",
+        "will",
+        "been",
+        "have"
+      ],
+      "a": "Once boarding begins, flyers will have been charging laptops since six.",
+      "altAnswers": [
+        "Flyers will have been charging laptops since six once boarding begins."
+      ],
+      "exp": "Sau liên từ 'Once' (một khi), động từ chia hiện tại đơn 'begins'. Mệnh đề chính nêu quá trình kéo dài trước đó: 'flyers will have been charging laptops since six'.",
+      "trans": "Một khi bắt đầu lên máy bay, hành khách sẽ sạc máy tính xách tay từ sáu giờ rồi.",
+      "tip": "Từ 'boarding' (lên máy bay/tàu) đọc 2 âm tiết /ˈbɔːrdɪŋ/, còn 'laptops' nhấn âm đầu /ˈlæptɑːps/ với nguyên âm mở /ɑː/ kiểu Mỹ."
+    },
+    {
+      "id": "fpc_order_0292",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "stative_verb_trap",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "hosts",
+        "years",
+        "Tokyo",
+        "known",
+        "seven",
+        "by",
+        "we'll",
+        "next",
+        "our",
+        "fall",
+        "for",
+        "have"
+      ],
+      "a": "By next fall, we'll have known our Tokyo hosts for seven years.",
+      "altAnswers": [
+        "We'll have known our Tokyo hosts for seven years by next fall."
+      ],
+      "exp": "'Know' là động từ trạng thái nên không chia tiếp diễn; dùng tương lai hoàn thành đơn 'we'll have known'. Lưu ý tiếng Mỹ dùng 'fall' (mùa thu) thay cho 'autumn'.",
+      "trans": "Tính đến mùa thu năm sau, tụi mình sẽ quen biết gia đình chủ nhà ở Tokyo được bảy năm rồi."
+    },
+    {
+      "id": "fpc_order_0293",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "stative_verb_trap",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "backpack",
+        "years",
+        "red",
+        "owned",
+        "Rachel",
+        "by",
+        "will",
+        "next",
+        "that",
+        "June",
+        "for",
+        "have"
+      ],
+      "a": "By next June, Rachel will have owned that red backpack for years.",
+      "altAnswers": [
+        "Rachel will have owned that red backpack for years by next June."
+      ],
+      "exp": "'Own' (sở hữu) là động từ trạng thái, KHÔNG chia 'will have been owning' mà dùng 'will have owned'. Tính từ chỉ định 'that' đứng trước màu sắc 'red'.",
+      "trans": "Tính đến tháng Sáu năm sau, Rachel sẽ sở hữu chiếc ba lô màu đỏ đó được nhiều năm rồi.",
+      "tip": "Từ 'backpack' (ba lô) nhấn âm đầu /ˈbækpæk/, phát âm rõ cả hai nguyên âm /æ/ kiểu Mỹ."
+    },
+    {
+      "id": "fpc_order_0294",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "ongoing_cause_effect",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "upright",
+        "night",
+        "neck",
+        "sleeping",
+        "because",
+        "he'll",
+        "stiffen",
+        "his",
+        "all",
+        "will",
+        "have",
+        "been"
+      ],
+      "a": "His neck will stiffen because he'll have been sleeping upright all night.",
+      "altAnswers": [
+        "Because he'll have been sleeping upright all night, his neck will stiffen."
+      ],
+      "exp": "Cụm 'sleep upright' mô tả ngủ ngồi thẳng lưng trên máy bay hoặc xe buýt đêm. 'Because he'll have been sleeping upright all night' nêu nguyên nhân kéo dài gây mỏi cứng cổ ở tương lai.",
+      "trans": "Cổ anh ấy sẽ bị cứng đơ vì anh ấy sẽ ngủ ngồi thẳng lưng suốt cả đêm rồi."
+    },
+    {
+      "id": "fpc_order_0295",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "ongoing_cause_effect",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "veranda",
+        "dawn",
+        "damp",
+        "drifting",
+        "because",
+        "showers",
+        "stay",
+        "the",
+        "since",
+        "will",
+        "have",
+        "been",
+        "will"
+      ],
+      "a": "The veranda will stay damp because showers will have been drifting since dawn.",
+      "altAnswers": [
+        "Because showers will have been drifting since dawn, the veranda will stay damp."
+      ],
+      "exp": "Câu dùng hai chữ 'will': 'will stay damp' ở mệnh đề kết quả và 'will have been drifting since dawn' ở mệnh đề nguyên nhân chỉ những cơn mưa lướt qua liên tục từ bình minh.",
+      "trans": "Hàng hiên sẽ vẫn ẩm ướt vì những cơn mưa rào sẽ bay qua từ lúc bình minh rồi.",
+      "tip": "Từ 'veranda' (hàng hiên có mái che) đọc 3 âm tiết, nhấn âm hai: /vəˈrændə/."
+    },
+    {
+      "id": "fpc_order_0296",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "time_clause_present",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "bagels",
+        "five",
+        "wakes",
+        "inn",
+        "toasting",
+        "before",
+        "anyone",
+        "up",
+        "our",
+        "since",
+        "will",
+        "have",
+        "been"
+      ],
+      "a": "Before anyone wakes up, our inn will have been toasting bagels since five.",
+      "altAnswers": [
+        "Our inn will have been toasting bagels since five before anyone wakes up."
+      ],
+      "exp": "Đại từ bất định 'anyone' luôn đi với động từ số ít 'wakes up' trong mệnh đề 'Before' (không dùng 'will wake up'). Mệnh đề chính nhấn mạnh việc nướng bánh mì vòng từ 5 giờ sáng.",
+      "trans": "Trước khi bất kỳ ai thức dậy, nhà trọ của tụi mình sẽ nướng bánh mì vòng từ năm giờ sáng rồi."
+    },
+    {
+      "id": "fpc_order_0297",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "time_clause_present",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "murals",
+        "hours",
+        "rings",
+        "visitors",
+        "viewing",
+        "once",
+        "bell",
+        "the",
+        "two",
+        "for",
+        "will",
+        "have",
+        "been"
+      ],
+      "a": "Once the bell rings, visitors will have been viewing murals for two hours.",
+      "altAnswers": [
+        "Visitors will have been viewing murals for two hours once the bell rings."
+      ],
+      "exp": "Sau 'Once', động từ chia hiện tại đơn số ít 'rings'. Mệnh đề chính diễn tả độ dài hai tiếng xem tranh tường trước khi chuông báo đóng cửa reo.",
+      "trans": "Một khi chuông reo, du khách sẽ ngắm tranh tường được hai tiếng rồi.",
+      "tip": "Từ 'murals' (tranh vẽ tường khổ lớn) đọc 2 âm tiết kiểu Mỹ /ˈmjʊrəlz/, chú ý âm /j/ nhẹ sau /m/."
+    },
+    {
+      "id": "fpc_order_0298",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "stative_verb_trap",
+      "context": "daily_life",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "tag",
+        "years",
+        "luggage",
+        "had",
+        "brass",
+        "by",
+        "I'll",
+        "nine",
+        "this",
+        "November",
+        "for",
+        "have"
+      ],
+      "a": "By November, I'll have had this brass luggage tag for nine years.",
+      "altAnswers": [
+        "I'll have had this brass luggage tag for nine years by November."
+      ],
+      "exp": "'Have' chỉ sự sở hữu ('this brass luggage tag') là động từ trạng thái nên dùng tương lai hoàn thành đơn 'I'll have had' ('have' là trợ động từ, 'had' là phân từ V3).",
+      "trans": "Tính đến tháng Mười Một, mình sẽ giữ chiếc thẻ hành lý bằng đồng này được chín năm rồi."
+    },
+    {
+      "id": "fpc_order_0299",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "stative_verb_trap",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "coordinator",
+        "years",
+        "flight",
+        "regional",
+        "Ben",
+        "by",
+        "will",
+        "six",
+        "our",
+        "December",
+        "for",
+        "have",
+        "been"
+      ],
+      "a": "By December, Ben will have been our regional flight coordinator for six years.",
+      "altAnswers": [
+        "Ben will have been our regional flight coordinator for six years by December."
+      ],
+      "exp": "Động từ 'be' chỉ chức danh nghề nghiệp ('regional flight coordinator') không dùng dạng tiếp diễn 'being'; dùng tương lai hoàn thành đơn 'will have been'.",
+      "trans": "Tính đến tháng Mười Hai, Ben sẽ làm điều phối viên chuyến bay khu vực của tụi mình được sáu năm rồi.",
+      "tip": "Từ 'regional' (thuộc khu vực) đọc 3 âm tiết /ˈriːdʒənəl/; còn 'been' đọc ngắn là /bɪn/ trong 'will have been'."
+    },
+    {
+      "id": "fpc_order_0300",
+      "type": "order",
+      "tag": "future_perf_cont",
+      "subskill": "stative_verb_trap",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "decades",
+        "alumni",
+        "chalet",
+        "belonged",
+        "historic",
+        "by",
+        "will",
+        "to",
+        "that",
+        "August",
+        "for",
+        "have"
+      ],
+      "a": "By August, that historic chalet will have belonged to alumni for decades.",
+      "altAnswers": [
+        "That historic chalet will have belonged to alumni for decades by August."
+      ],
+      "exp": "'Belong to' (thuộc về) là động từ trạng thái chỉ quyền sở hữu nên KHÔNG chia tiếp diễn. Dùng tương lai hoàn thành đơn 'will have belonged to alumni'.",
+      "trans": "Tính đến tháng Tám, căn nhà gỗ cổ kính đó sẽ thuộc về hội cựu sinh viên được nhiều thập kỷ rồi."
     }
   ]
 }

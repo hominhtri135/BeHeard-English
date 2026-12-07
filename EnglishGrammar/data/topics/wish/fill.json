@@ -4045,6 +4045,834 @@
       "a": "hope",
       "exp": "Điểm bẫy B1: dù 'opened' chia quá khứ đơn, người nói VẪN CHƯA BIẾT kết quả ('nobody has replied yet') → bắt buộc dùng 'hope'. Chỉ dùng 'wish it had opened' nếu đã biết chắc tệp bị lỗi.",
       "trans": "Tối qua tôi gửi qua email cho bản tin câu lạc bộ ẩm thực một bản hướng dẫn kèm ảnh cách phi hành tím giòn, mà chưa ai trả lời. Tôi hy vọng tệp độ phân giải cao đó mở ổn trên điện thoại của mọi người!"
+    },
+    {
+      "id": "wsh_fill_0251",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "present_verb",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Do we catch the southbound train on Track 2 or Track 3?\nB: Hard to tell! I wish this platform map ____ express stops in bold print.",
+      "hint": "show",
+      "a": "showed",
+      "exp": "Ước về một điều trái với thực tế ở hiện tại dùng quá khứ đơn sau 'wish' → lùi 'show' thành 'showed'. Tránh giữ nguyên hiện tại đơn 'shows'.",
+      "trans": "A: Tụi mình bắt tàu đi hướng nam ở đường ray số 2 hay số 3 vậy?\nB: Khó nhìn quá! Mình ước bản đồ trên sân ga này in đậm các trạm tàu tốc hành.",
+      "tip": "Danh từ 'platform' (/ˈplæt.fɔːrm/, 2 âm tiết, nhấn âm đầu) chỉ sân ga nơi hành khách đứng chờ lên tàu hỏa hoặc tàu điện ngầm."
+    },
+    {
+      "id": "wsh_fill_0252",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "present_were",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Three families are sharing a beach rental near Monterey this week. We wish the fenced backyard ____ wide enough for a cornhole game.",
+      "hint": "be",
+      "a": "were",
+      "altAnswers": [
+        "was"
+      ],
+      "exp": "Với động từ 'to be' trong câu ước trái với hiện tại, dạng chuẩn là 'were' cho mọi ngôi (kể cả 'the fenced backyard' số ít). Trong văn nói thân mật ở Mỹ, 'was' cũng được chấp nhận.",
+      "trans": "Ba gia đình đang thuê chung một căn nhà gần biển ở Monterey tuần này. Chúng tôi ước sân sau có rào đủ rộng để chơi ném túi đậu."
+    },
+    {
+      "id": "wsh_fill_0253",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "present_negative",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "The noodle stand across from Hanoi Station makes incredible beef broth, yet the pot is empty by nine. Late travelers wish it ____ so fast.",
+      "hint": "not / run out",
+      "a": "didn't run out",
+      "altAnswers": [
+        "did not run out"
+      ],
+      "exp": "Câu ước phủ định ở hiện tại dùng 'wish + S + didn't + V1'. Cụm động từ 'run out' (hết sạch) chia thành 'didn't run out' (hoặc dạng đầy đủ 'did not run out').",
+      "trans": "Quán phở đối diện ga Hà Nội nấu nước dùng bò ngon tuyệt nhưng chín giờ là cạn nồi. Hành khách đến muộn ước quán không hết nhanh như vậy.",
+      "tip": "Danh từ 'broth' (/brɔːθ/, 1 âm tiết) chỉ nước dùng hầm xương cho phở, bún hay súp; nhớ đặt nhẹ đầu lưỡi giữa hai răng cho âm cuối /θ/."
+    },
+    {
+      "id": "wsh_fill_0254",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "present_verb",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Any chance I can borrow your USB-C cord during our layover?\nB: Sorry, my battery is at ten percent too! I wish every lounge chair ____ a working outlet.",
+      "hint": "have",
+      "a": "had",
+      "exp": "Ước về tiện nghi hiện chưa có ở phòng chờ sân bay dùng quá khứ đơn: lùi 'have' thành 'had' sau 'wish'.",
+      "trans": "A: Trong lúc quá cảnh mình mượn dây sạc USB-C của cậu một lát được không?\nB: Xin lỗi, pin mình cũng còn mười phần trăm thôi! Mình ước ghế nào trong phòng chờ cũng có ổ cắm còn hoạt động."
+    },
+    {
+      "id": "wsh_fill_0255",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "ability_could",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Our student transit discount covers local buses, not the regional coach to Providence. Grad students wish they ____ the express line with the same pass.",
+      "hint": "can / ride",
+      "a": "could ride",
+      "exp": "Ước về khả năng hoặc quyền được làm gì ở hiện tại dùng 'wish + S + could + V1' → lùi 'can ride' thành 'could ride'.",
+      "trans": "Thẻ giảm giá đi lại cho sinh viên chỉ áp dụng cho xe buýt nội đô, không gồm xe khách liên vùng đi Providence. Học viên cao học ước họ có thể đi tuyến tốc hành bằng cùng một tấm thẻ.",
+      "tip": "Danh từ 'discount' (/ˈdɪs.kaʊnt/, 2 âm tiết, nhấn âm đầu) chỉ khoản giảm giá ('student discount', 'senior discount'); lưu ý nguyên âm đôi /aʊ/ ở âm hai."
+    },
+    {
+      "id": "wsh_fill_0256",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "present_were",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "My flight schedule includes a tight thirty-five-minute transfer between concourses in Atlanta. I wish my layover ____ so rushed.",
+      "hint": "not / be",
+      "a": "weren't",
+      "altAnswers": [
+        "were not",
+        "wasn't",
+        "was not"
+      ],
+      "exp": "Câu ước phủ định với 'to be' ở hiện tại dùng 'weren't' ('were not') làm dạng chuẩn cho chủ ngữ số ít 'my layover'; văn nói Mỹ thân mật cũng chấp nhận 'wasn't' ('was not').",
+      "trans": "Lịch bay của tôi có chặng nối chuyến gấp rút chỉ ba mươi lăm phút giữa hai khu sảnh ở Atlanta. Tôi ước thời gian quá cảnh không vội vã như thế."
+    },
+    {
+      "id": "wsh_fill_0257",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "wish_vs_hope",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "The courier app shows my memory-foam neck pillow is out for delivery today. I ____ the driver leaves it inside our dry porch box.",
+      "hint": "wish / hope",
+      "a": "hope",
+      "exp": "Sự việc tài xế giao hàng hôm nay hoàn toàn có khả năng xảy ra thật (và vế sau dùng hiện tại đơn 'leaves') → bắt buộc dùng 'hope', không dùng 'wish'.",
+      "trans": "Ứng dụng giao hàng báo chiếc gối cổ cao su non của tôi đang trên đường giao hôm nay. Tôi hy vọng tài xế để nó trong thùng khô ráo ngoài hiên nhà.",
+      "tip": "Danh từ 'delivery' (/dɪˈlɪv.ər.i/, 4 âm tiết, nhấn âm hai) có nghĩa là việc giao hàng ('out for delivery': đang trên đường giao tới)."
+    },
+    {
+      "id": "wsh_fill_0258",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "present_verb",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Did you squeeze in a treadmill run at the hotel gym before breakfast?\nB: Nope, the door stays locked until seven. I wish it ____ at five-thirty for early risers.",
+      "hint": "open",
+      "a": "opened",
+      "exp": "Ước phòng gym mở cửa sớm hơn so với thực tế hiện tại ('stays locked until seven') dùng quá khứ đơn 'opened' sau 'wish'.",
+      "trans": "A: Sáng nay cậu có tranh thủ chạy máy ở phòng gym khách sạn trước bữa sáng không?\nB: Không, cửa khóa tới tận bảy giờ. Mình ước phòng mở lúc năm rưỡi cho người dậy sớm."
+    },
+    {
+      "id": "wsh_fill_0259",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "present_negative",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "We're visiting my aunt in Hoi An during the rainy season. I wish those sudden afternoon downpours ____ the riverside bike paths.",
+      "hint": "not / flood",
+      "a": "didn't flood",
+      "altAnswers": [
+        "did not flood"
+      ],
+      "exp": "Câu ước phủ định về hiện tượng thời tiết ở hiện tại dùng 'wish + S + didn't + V1' → 'didn't flood' (hoặc 'did not flood').",
+      "trans": "Chúng tôi đang thăm cô ở Hội An đúng mùa mưa. Tôi ước những trận mưa rào bất chợt buổi chiều đừng làm ngập mấy lối đạp xe ven sông.",
+      "tip": "Danh từ số nhiều 'downpours' (/ˈdaʊn.pɔːrz/, 2 âm tiết, nhấn âm đầu) chỉ những trận mưa xối xả đổ xuống đột ngột, tự nhiên hơn cách nói 'very heavy rains'."
+    },
+    {
+      "id": "wsh_fill_0260",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "present_were",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Tour guides keep talking about the harbor skyline from that history museum, but renovation closes the terrace. Visitors wish the rooftop garden ____ open this summer.",
+      "hint": "be",
+      "a": "were",
+      "altAnswers": [
+        "was"
+      ],
+      "exp": "Với 'to be' trong câu ước trái thực tế hiện tại ('this summer'), dạng chuẩn cho chủ ngữ số ít 'the rooftop garden' là 'were' (chấp nhận 'was' trong giao tiếp thân mật).",
+      "trans": "Hướng dẫn viên cứ khen đường chân trời bến cảng nhìn từ bảo tàng lịch sử đó, nhưng sân thượng đang đóng cửa tu sửa. Du khách ước khu vườn sân thượng mở cửa mùa hè này."
+    },
+    {
+      "id": "wsh_fill_0261",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "ability_could",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "The older fare gates on my commuter line only accept plastic cards. I wish I ____ my smartwatch whenever my hands are full of grocery bags.",
+      "hint": "can / tap",
+      "a": "could tap",
+      "exp": "Ước về khả năng hiện chưa làm được dùng 'wish + S + could + V1' → 'could tap'.",
+      "trans": "Mấy cổng soát vé cũ trên tuyến tàu đi làm của tôi chỉ nhận thẻ nhựa. Tôi ước mình có thể chạm đồng hồ thông minh mỗi khi hai tay xách đầy túi đồ đi chợ.",
+      "tip": "Danh từ 'commuter' (/kəˈmjuː.ɾər/, 3 âm tiết, nhấn âm hai) có âm vỗ /ɾ/ ở chữ 't' trong tiếng Anh Mỹ, chỉ người đi làm/đi học xa hằng ngày bằng tàu xe ('commuter line')."
+    },
+    {
+      "id": "wsh_fill_0262",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "present_verb",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Are your Canadian cousins excited to explore Da Nang's local markets on their own?\nB: Super excited! They just wish they ____ a few polite Vietnamese phrases for greeting vendors.",
+      "hint": "know",
+      "a": "knew",
+      "exp": "Ước có kiến thức/kỹ năng hiện chưa có dùng quá khứ đơn; bất quy tắc của 'know' là 'knew' ('know – knew – known').",
+      "trans": "A: Mấy người anh em họ từ Canada của cậu có háo hức tự đi khám phá chợ địa phương ở Đà Nẵng không?\nB: Háo hức cực kỳ! Họ chỉ ước mình biết vài câu tiếng Việt lịch sự để chào người bán hàng."
+    },
+    {
+      "id": "wsh_fill_0263",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "wish_vs_hope",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "We're walking our guests from Boston to a hidden Old Quarter cafe for foamy egg coffee after lunch. I ____ they enjoy the rich custard layer on top!",
+      "hint": "wish / hope",
+      "a": "hope",
+      "exp": "Chuyến đi uống cà phê diễn ra sau bữa trưa (tương lai có thật, đi kèm hiện tại đơn 'enjoy') → dùng 'hope', không dùng 'wish'.",
+      "trans": "Sau bữa trưa chúng tôi sẽ dắt mấy vị khách từ Boston đi bộ vào một quán ẩn trong Phố Cổ uống cà phê trứng nhiều bọt. Tôi hy vọng họ thích lớp kem trứng béo ngậy phía trên!",
+      "tip": "Tính từ 'foamy' (/ˈfoʊ.mi/, 2 âm tiết, nhấn âm đầu, từ 'foam') nghĩa là 'nhiều bọt mịn', rất tự nhiên khi mô tả cà phê trứng hay cappuccino."
+    },
+    {
+      "id": "wsh_fill_0264",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "present_negative",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Whenever I need a crisp paper boarding pass before a client trip, the hotel business center slows me down. I wish that old printer ____ every other page.",
+      "hint": "not / jam",
+      "a": "didn't jam",
+      "altAnswers": [
+        "did not jam"
+      ],
+      "exp": "Câu ước phủ định về lỗi lặp lại ở hiện tại dùng 'wish + S + didn't + V1' → 'didn't jam' (hoặc 'did not jam').",
+      "trans": "Mỗi lần tôi cần in thẻ lên máy bay bản giấy rõ nét trước chuyến đi gặp khách là phòng làm việc của khách sạn lại làm chậm trễ. Tôi ước chiếc máy in cũ đó đừng cứ hai trang lại kẹt giấy một lần."
+    },
+    {
+      "id": "wsh_fill_0265",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "present_were",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Ready for the four-hour geology bus trip out to the coast?\nB: Mostly—I just wish the charter buses ____ slightly nicer so our seats could recline.",
+      "hint": "be",
+      "a": "were",
+      "exp": "Chủ ngữ số nhiều 'the charter buses' trong câu ước hiện tại bắt buộc dùng 'were' (tuyệt đối không dùng 'was' cho danh từ số nhiều).",
+      "trans": "A: Sẵn sàng cho chuyến xe buýt địa chất bốn tiếng ra bờ biển chưa?\nB: Gần như rồi—mình chỉ ước mấy chiếc xe thuê tốt hơn chút để ghế ngả ra được.",
+      "tip": "Động từ 'recline' (/rɪˈklaɪn/, 2 âm tiết, nhấn âm hai) nghĩa là 'ngả lưng ghế ra sau' trên máy bay hoặc xe khách ('recline your seat')."
+    },
+    {
+      "id": "wsh_fill_0266",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "wish_vs_hope",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "I mailed my passport renewal three weeks ago, and standard processing takes about a month. I ____ the new booklet shows up before August!",
+      "hint": "wish / hope",
+      "a": "hope",
+      "exp": "Hộ chiếu đang trong thời hạn xử lý bình thường nên việc nhận kịp trước tháng Tám là hy vọng có thật (vế sau chia hiện tại đơn 'shows up') → dùng 'hope'.",
+      "trans": "Tôi đã gửi hồ sơ gia hạn hộ chiếu cách đây ba tuần, mà thời gian xử lý tiêu chuẩn mất khoảng một tháng. Tôi hy vọng cuốn hộ chiếu mới tới kịp trước tháng Tám!"
+    },
+    {
+      "id": "wsh_fill_0267",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "present_verb",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "This tiny terminal newsstand only stocks giant economy bottles of hand lotion. Carry-on flyers wish it ____ mini tubes under three ounces.",
+      "hint": "carry",
+      "a": "carried",
+      "exp": "Ước về thực tế hiện tại dùng quá khứ đơn; 'carry' đổi 'y' thành 'ied' → 'carried' (ở đây 'carry' mang nghĩa tự nhiên trong tiếng Anh Mỹ là 'bày bán, có sẵn hàng').",
+      "trans": "Quầy báo nhỏ ở nhà ga này chỉ bán mấy chai kem dưỡng da tay cỡ đại. Khách đi hành lý xách tay ước quầy có bán tuýp nhỏ dưới ba ounce.",
+      "tip": "Danh từ 'lotion' (/ˈloʊ.ʃən/, 2 âm tiết, nhấn âm đầu) chỉ sữa/kem dưỡng da ('hand lotion', 'sunscreen lotion'); âm đầu là /oʊ/ rõ nét."
+    },
+    {
+      "id": "wsh_fill_0268",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "ability_could",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Flying across twelve time zones always wrecks my sleep schedule for a week. I wish my body ____ to new mornings right away so I could jog around West Lake.",
+      "hint": "can / adjust",
+      "a": "could adjust",
+      "exp": "Ước về khả năng hiện tại bản thân chưa có dùng 'wish + S + could + V1' → 'could adjust'.",
+      "trans": "Bay qua mười hai múi giờ lúc nào cũng phá hỏng giấc ngủ của tôi cả tuần. Tôi ước cơ thể mình có thể thích nghi ngay với buổi sáng mới để đi chạy bộ quanh Hồ Tây."
+    },
+    {
+      "id": "wsh_fill_0269",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "present_were",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Are you signing up for the afternoon kiteboarding lesson in Mui Ne?\nB: Maybe later—I wish the ocean breeze ____ steadier right now.",
+      "hint": "be",
+      "a": "were",
+      "altAnswers": [
+        "was"
+      ],
+      "exp": "Với chủ ngữ số ít 'the ocean breeze' trong câu ước trái thực tế ngay lúc này ('right now'), 'were' là dạng chuẩn và 'was' được chấp nhận trong văn nói thân mật.",
+      "trans": "A: Cậu có đăng ký buổi học lướt ván diều chiều nay ở Mũi Né không?\nB: Chắc để lát nữa—mình ước gió biển lúc này thổi đều hơn.",
+      "tip": "Danh từ 'breeze' (/briːz/, 1 âm tiết) chỉ làn gió nhẹ mát mẻ ('ocean breeze', 'evening breeze'); chú ý nguyên âm dài /iː/ và âm cuối hữu thanh /z/."
+    },
+    {
+      "id": "wsh_fill_0270",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "wish_vs_hope",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "An acoustic trio is booked at the riverfront plaza tonight during our stay in Hue. We ____ the rain clears out so they can play outdoors!",
+      "hint": "wish / hope",
+      "a": "hope",
+      "exp": "Trời có thể tạnh mưa trước buổi diễn tối nay (khả năng thực tế, kèm hiện tại đơn 'clears out') → dùng 'hope'.",
+      "trans": "Một nhóm nhạc ba người chơi acoustic có lịch diễn ở quảng trường ven sông tối nay trong dịp tụi mình ở Huế. Chúng tôi hy vọng trời tạnh mưa để họ có thể chơi ngoài trời!"
+    },
+    {
+      "id": "wsh_fill_0271",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "present_verb",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "My ride-share app constantly drops drivers around the back alley instead of the main curbside pickup spot. I wish the app ____ my pinned entrance.",
+      "hint": "remember",
+      "a": "remembered",
+      "exp": "Ước về tính năng trái thực tế hiện tại dùng quá khứ đơn 'remembered' sau 'wish'.",
+      "trans": "Ứng dụng gọi xe của tôi cứ liên tục dẫn tài xế vòng ra hẻm sau thay vì điểm đón chính ven lề đường. Tôi ước ứng dụng nhớ vị trí cổng tôi đã ghim.",
+      "tip": "Tính từ 'curbside' (/ˈkɜːrb.saɪd/, 2 âm tiết, nhấn âm đầu) chỉ dịch vụ hoặc khu vực ngay sát lề đường trước sảnh sân bay hay tòa nhà ('curbside pickup', 'curbside check-in')."
+    },
+    {
+      "id": "wsh_fill_0272",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "present_negative",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "My uncle loves driving the minivan on family road trips, and he controls the stereo. My sister wishes his classic-rock playlist ____ the same ten songs every hour.",
+      "hint": "not / repeat",
+      "a": "didn't repeat",
+      "altAnswers": [
+        "did not repeat"
+      ],
+      "exp": "Câu ước phủ định ở hiện tại dùng 'wishes + S + didn't + V1' → 'didn't repeat' (hoặc 'did not repeat').",
+      "trans": "Chú tôi thích cầm lái xe minivan mỗi chuyến đi chơi xa của gia đình và nắm luôn dàn loa. Em gái tôi ước danh sách nhạc rock cổ điển của chú đừng phát lặp lại đúng mười bài mỗi tiếng."
+    },
+    {
+      "id": "wsh_fill_0273",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "ability_could",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Tired of overpriced pretzel stands during your Phoenix layover?\nB: Totally! I wish I ____ a steaming bowl of pho somewhere inside Terminal 4.",
+      "hint": "can / find",
+      "a": "could find",
+      "exp": "Ước về khả năng hiện tại không thực hiện được dùng 'wish + S + could + V1' → 'could find'.",
+      "trans": "A: Chán mấy quầy bánh quy xoắn đắt đỏ trong lúc quá cảnh ở Phoenix rồi hả?\nB: Quá chán luôn! Mình ước mình có thể tìm được một tô phở nóng hổi ở đâu đó trong Nhà ga 4.",
+      "tip": "Danh từ 'layover' (/ˈleɪ.oʊ.vər/, 3 âm tiết, nhấn âm đầu) là từ chuẩn tiếng Anh Mỹ chỉ khoảng thời gian dừng chờ nối chuyến tại sân bay trung gian."
+    },
+    {
+      "id": "wsh_fill_0274",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "past_regret",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Why couldn't you finish editing the contract on your flight to Denver?\nB: My power bank was completely dead! I wish I ____ it overnight.",
+      "hint": "charge",
+      "a": "had charged",
+      "altAnswers": [
+        "'d charged"
+      ],
+      "exp": "Tiếc nuối về việc đã không sạc pin dự phòng đêm hôm trước ('was completely dead') dùng quá khứ hoàn thành 'had charged' (trong văn nói Mỹ hay rút gọn sau đại từ 'I' thành ''d charged').",
+      "trans": "A: Sao trên chuyến bay đi Denver cậu không sửa xong hợp đồng được?\nB: Cục sạc dự phòng của mình cạn sạch pin! Mình ước mình đã sạc nó qua đêm."
+    },
+    {
+      "id": "wsh_fill_0275",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "past_negative",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Ha missed the seven o'clock campus train to the science museum this morning. She wishes she ____ after silencing her alarm.",
+      "hint": "not / oversleep",
+      "a": "hadn't overslept",
+      "altAnswers": [
+        "had not overslept"
+      ],
+      "exp": "Hối tiếc phủ định trong quá khứ ('this morning') dùng 'hadn't + V3'. Bất quy tắc 'oversleep – overslept – overslept' → 'hadn't overslept' (hoặc 'had not overslept').",
+      "trans": "Sáng nay Hà lỡ chuyến tàu bảy giờ của trường tới bảo tàng khoa học. Cô ấy ước mình đã không ngủ quên sau khi tắt báo thức.",
+      "tip": "Quá khứ phân từ 'overslept' (/ˌoʊ.vərˈslept/, 3 âm tiết, nhấn âm ba, dạng V3 của động từ 'oversleep') nghĩa là 'ngủ quá giờ, ngủ quên'; nhớ bật rõ âm cuối /pt/."
+    },
+    {
+      "id": "wsh_fill_0276",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "complaint_would",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "The passenger ahead of me slammed his seat straight back onto my open laptop twice. I wish he ____ before reclining all the way.",
+      "hint": "will / ask",
+      "a": "would ask",
+      "altAnswers": [
+        "'d ask"
+      ],
+      "exp": "Diễn tả sự bực mình và mong người KHÁC ('I' ≠ 'he') thay đổi cách cư xử dùng 'wish + S + would + V1' → 'would ask' (rút gọn sau đại từ 'he': ''d ask').",
+      "trans": "Hành khách ngồi trước tôi đã hai lần ngả mạnh ghế thẳng xuống chiếc laptop đang mở của tôi. Tôi ước anh ta hỏi một tiếng trước khi ngả hết cỡ."
+    },
+    {
+      "id": "wsh_fill_0277",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "past_regret",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A storm wiped out two prepaid nights of my coastal trip last fall, and the voucher wasn't refundable. I wish I ____ travel insurance at checkout.",
+      "hint": "get",
+      "a": "had gotten",
+      "altAnswers": [
+        "'d gotten",
+        "had got",
+        "'d got"
+      ],
+      "exp": "Tiếc nuối quá khứ ('last fall') dùng 'had + V3'. Tiếng Anh Mỹ ưu tiên phân từ ba 'gotten' → 'had gotten' (rút gọn ''d gotten'; biến thể 'had got' / ''d got' vẫn được chấp nhận).",
+      "trans": "Mùa thu năm ngoái một cơn bão làm mất trắng hai đêm phòng đã trả trước ở biển mà phiếu đặt không hoàn tiền. Tôi ước lúc thanh toán mình đã mua bảo hiểm du lịch.",
+      "tip": "Danh từ 'insurance' (/ɪnˈʃʊr.əns/, 3 âm tiết, nhấn âm hai) chỉ bảo hiểm ('travel insurance', 'rental car insurance'); đừng nhấn nhầm sang âm đầu."
+    },
+    {
+      "id": "wsh_fill_0278",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "past_negative",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Why are your calves so tight after landing in San Francisco?\nB: I sat curled up for eleven hours straight! I wish I ____ aisle walks during the flight.",
+      "hint": "not / skip",
+      "a": "hadn't skipped",
+      "altAnswers": [
+        "had not skipped"
+      ],
+      "exp": "Hối tiếc về điều đã làm trên chuyến bay vừa đáp dùng quá khứ hoàn thành phủ định 'hadn't + V3'. 'Skip' gấp đôi 'p' thành 'skipped' → 'hadn't skipped' ('had not skipped').",
+      "trans": "A: Sao đáp xuống San Francisco mà bắp chân cậu căng cứng thế?\nB: Mình ngồi co quắp suốt mười một tiếng liền! Mình ước mình đã không bỏ qua mấy lượt đi lại dọc lối đi trên chuyến bay."
+    },
+    {
+      "id": "wsh_fill_0279",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "wish_question",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "The temperature in Sapa plunged below ten degrees last night while we only wore windbreakers. Do you wish we ____ warm fleece jackets from Hanoi?",
+      "hint": "bring",
+      "a": "had brought",
+      "altAnswers": [
+        "'d brought"
+      ],
+      "exp": "Câu hỏi tiếc nuối trong quá khứ ('last night') dùng 'Do you wish + S + had + V3?'. Bất quy tắc 'bring – brought – brought' → 'had brought' (rút gọn ''d brought').",
+      "trans": "Tối qua nhiệt độ ở Sa Pa tụt xuống dưới mười độ trong khi tụi mình chỉ mặc áo gió mỏng. Cậu có ước tụi mình đã mang theo áo khoác nỉ ấm từ Hà Nội không?",
+      "tip": "Danh từ 'fleece' (/fliːs/, 1 âm tiết) chỉ chất liệu vải nỉ lông cừu nhân tạo rất nhẹ và giữ ấm tốt ('fleece jacket'), phát âm dài âm /iː/ và kết thúc bằng /s/."
+    },
+    {
+      "id": "wsh_fill_0280",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "complaint_would",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A noisy tour group is echoing straight across the quiet historic library right now. Visitors wish they ____ while taking photos.",
+      "hint": "will / whisper",
+      "a": "would whisper",
+      "altAnswers": [
+        "'d whisper"
+      ],
+      "exp": "Phàn nàn về hành vi của người khác ('visitors' ≠ 'they' = nhóm du khách ồn ào) dùng 'wish + S + would + V1' → 'would whisper' (rút gọn sau đại từ 'they': ''d whisper').",
+      "trans": "Một đoàn khách du lịch ồn ào đang nói vang khắp thư viện lịch sử yên tĩnh lúc này. Khách tham quan ước họ nói thì thầm khi chụp ảnh."
+    },
+    {
+      "id": "wsh_fill_0281",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "past_regret",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Did your Airbnb host wait up late for your delayed train arrival?\nB: Yeah, she looked super sleepy! She definitely wishes my brother and I ____ her when our departure slipped.",
+      "hint": "text",
+      "a": "had texted",
+      "altAnswers": [
+        "'d texted"
+      ],
+      "exp": "Tiếc nuối việc đã không nhắn tin báo trước trong quá khứ ('when our departure slipped') dùng 'had + V3' → 'had texted' (văn nói cũng có thể rút gọn sau cụm kết bằng đại từ 'I' thành ''d texted').",
+      "trans": "A: Chủ nhà Airbnb có phải thức khuya đợi chuyến tàu đến trễ của hai anh em không?\nB: Có, chị ấy buồn ngủ lắm rồi! Chắc chắn chị ấy ước anh trai mình và mình đã nhắn tin cho chị khi giờ khởi hành bị lùi.",
+      "tip": "Danh từ 'arrival' (/əˈraɪ.vəl/, 3 âm tiết, nhấn âm hai) nghĩa là lúc đến nơi hoặc sảnh khách đến ở sân bay ('Arrivals', khác với 'Departures')."
+    },
+    {
+      "id": "wsh_fill_0282",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "past_negative",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Cell service vanished ten miles before my grandparents' mountain cabin in Vermont yesterday. Derek wishes he ____ the printed road map at the gas station.",
+      "hint": "not / lose",
+      "a": "hadn't lost",
+      "altAnswers": [
+        "had not lost"
+      ],
+      "exp": "Hối tiếc phủ định quá khứ ('yesterday') dùng 'hadn't + V3'. Bất quy tắc 'lose – lost – lost' → 'hadn't lost' ('had not lost').",
+      "trans": "Sóng điện thoại mất hút cách căn nhà gỗ trên núi của ông bà ở Vermont mười dặm hôm qua. Derek ước anh ấy đã không làm mất tấm bản đồ in ở trạm xăng."
+    },
+    {
+      "id": "wsh_fill_0283",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "complaint_would",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "The train-station cafe hands out ice-cold cream cheese bagels straight from the fridge unless you beg. Commuters wish they ____ each bagel briefly on the grill.",
+      "hint": "will / warm",
+      "a": "would warm",
+      "altAnswers": [
+        "'d warm"
+      ],
+      "exp": "Mong nhân viên quán ('they', khác chủ ngữ 'commuters') thay đổi cách phục vụ dùng 'wish + S + would + V1' → 'would warm' (rút gọn sau đại từ 'they': ''d warm').",
+      "trans": "Quán cà phê ở ga tàu cứ đưa bánh vòng phô mai kem lạnh ngắt lấy thẳng từ tủ lạnh trừ khi bạn năn nỉ. Người đi làm bằng tàu ước họ làm ấm sơ mỗi chiếc bánh vòng trên vỉ nướng.",
+      "tip": "Danh từ 'bagel' (/ˈbeɪ.ɡəl/, 2 âm tiết, nhấn âm đầu) chỉ bánh mì vòng đặc ruột kiểu Mỹ rất phổ biến cho bữa sáng ở sân bay và ga tàu."
+    },
+    {
+      "id": "wsh_fill_0284",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "past_regret",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "The onboard portal stayed down for the entire flight from Chicago to Toronto yesterday. Gabe wishes he ____ the quarterly deck for offline editing.",
+      "hint": "download",
+      "a": "had downloaded",
+      "altAnswers": [
+        "'d downloaded"
+      ],
+      "exp": "Tiếc nuối quá khứ ('yesterday') dùng 'had + V3' → 'had downloaded' (rút gọn sau đại từ 'he': ''d downloaded').",
+      "trans": "Cổng mạng trên máy bay hỏng suốt chuyến bay từ Chicago đi Toronto hôm qua. Gabe ước anh ấy đã tải bộ tài liệu quý về để chỉnh sửa ngoại tuyến."
+    },
+    {
+      "id": "wsh_fill_0285",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "wish_question",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Priya's Sunday night Amtrak got back at two in the morning right before her Monday lecture.\nB: Rough! Does she wish she ____ an afternoon seat instead?",
+      "hint": "book",
+      "a": "had booked",
+      "altAnswers": [
+        "'d booked"
+      ],
+      "exp": "Câu hỏi về sự tiếc nuối trong quá khứ dùng 'Does + S + wish + S + had + V3?' → 'had booked' (rút gọn ''d booked').",
+      "trans": "A: Chuyến tàu Amtrak tối Chủ nhật của Priya về tới nơi lúc hai giờ sáng ngay trước buổi giảng thứ Hai.\nB: Mệt thật! Cô ấy có ước mình đã đặt ghế buổi chiều thay vào đó không?",
+      "tip": "Danh từ 'lecture' (/ˈlek.tʃər/, 2 âm tiết, nhấn âm đầu) chỉ buổi giảng lý thuyết trên giảng đường đại học; lưu ý âm /tʃ/ rõ ở âm hai."
+    },
+    {
+      "id": "wsh_fill_0286",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "past_negative",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "TSA officers confiscated my favorite stainless camping knife at Denver's security lane this morning. I wish I ____ it inside my backpack front pocket.",
+      "hint": "not / leave",
+      "a": "hadn't left",
+      "altAnswers": [
+        "had not left"
+      ],
+      "exp": "Tiếc nuối việc đã bỏ quên con dao trong ba lô sáng nay ('this morning') dùng 'hadn't + V3' ('leave – left – left') → 'hadn't left' ('had not left').",
+      "trans": "Nhân viên an ninh TSA đã tịch thu con dao cắm trại inox yêu thích của tôi ở làn kiểm tra Denver sáng nay. Tôi ước mình đã không để quên nó trong ngăn trước ba lô."
+    },
+    {
+      "id": "wsh_fill_0287",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "complaint_would",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Some taxis outside the bus terminal wave travelers away whenever they ask to turn on the meter. Tourists wish those drivers ____ short card rides.",
+      "hint": "will / not / refuse",
+      "a": "wouldn't refuse",
+      "altAnswers": [
+        "would not refuse"
+      ],
+      "exp": "Phàn nàn về hành động khó chịu của người khác ('tourists' ≠ 'those drivers') dùng 'wish + S + wouldn't + V1' → 'wouldn't refuse' ('would not refuse').",
+      "trans": "Một vài taxi trước bến xe cứ xua tay từ chối mỗi khi khách nhờ bật đồng hồ tính cước. Du khách ước mấy tài xế đó đừng từ chối những cuốc ngắn trả bằng thẻ.",
+      "tip": "Danh từ 'meter' (/ˈmiː.ɾər/, 2 âm tiết, nhấn âm đầu) có âm vỗ /ɾ/ ở chữ 't' trong tiếng Anh Mỹ, chỉ đồng hồ tính tiền taxi ('turn on the meter')."
+    },
+    {
+      "id": "wsh_fill_0288",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "past_regret",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Rosa's throat felt parched after breathing dry cabin air all the way to Seoul yesterday. She wishes she ____ a lot more water instead of three sodas.",
+      "hint": "drink",
+      "a": "had drunk",
+      "altAnswers": [
+        "'d drunk"
+      ],
+      "exp": "Tiếc nuối quá khứ ('yesterday') dùng 'had + V3'. Bẫy bất quy tắc hay gặp: 'drink – drank – drunk' (KHÔNG dùng 'had drank') → 'had drunk' (rút gọn ''d drunk').",
+      "trans": "Họng của Rosa khô rát sau khi hít không khí khoang máy bay khô cả chặng tới Seoul hôm qua. Cô ấy ước mình đã uống nhiều nước lọc hơn thay vì ba lon nước ngọt."
+    },
+    {
+      "id": "wsh_fill_0289",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "past_negative",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: How was cruising the Oregon coast in that soft-top convertible last weekend?\nB: It poured nonstop! I wish we ____ a convertible in the middle of November.",
+      "hint": "not / rent",
+      "a": "hadn't rented",
+      "altAnswers": [
+        "had not rented"
+      ],
+      "exp": "Hối tiếc phủ định về quyết định thuê xe cuối tuần trước ('last weekend') dùng quá khứ hoàn thành 'hadn't rented' ('had not rented').",
+      "trans": "A: Cuối tuần trước chạy xe mui trần mui mềm dọc bờ biển Oregon thế nào?\nB: Mưa tầm tã không ngớt! Mình ước tụi mình đã không thuê xe mui trần giữa tháng Mười Một.",
+      "tip": "Danh từ 'convertible' (/kənˈvɜːr.ɾə.bəl/, 4 âm tiết, nhấn âm hai) có âm vỗ /ɾ/ ở chữ 't' trong giọng Mỹ, chỉ ô tô mui trần có thể gập mở mui."
+    },
+    {
+      "id": "wsh_fill_0290",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "wish_question",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "My phone camera always turns lantern alleys and night markets blurry. Do you ever wish you ____ a compact mirrorless camera for evening trips?",
+      "hint": "own",
+      "a": "owned",
+      "exp": "Câu hỏi với 'ever' hỏi về mong muốn nói chung ở hiện tại ('always turns... blurry') → lùi 'own' sang quá khứ đơn 'owned' (không dùng 'had owned' vì không phải một lần tiếc nuối quá khứ).",
+      "trans": "Camera điện thoại của tôi lúc nào cũng làm mờ mấy con hẻm đèn lồng và chợ đêm. Bạn có bao giờ ước mình sở hữu một chiếc máy ảnh không gương lật nhỏ gọn cho các chuyến đi tối không?"
+    },
+    {
+      "id": "wsh_fill_0291",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "past_regret",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "The drop-off agent blamed Claire for a tiny scuff on the rear bumper that was already there Monday. She wishes she ____ every side of the rental car before driving off.",
+      "hint": "photograph",
+      "a": "had photographed",
+      "altAnswers": [
+        "'d photographed"
+      ],
+      "exp": "Tiếc nuối vì đã không chụp ảnh xe trước khi lái đi hôm thứ Hai dùng 'had + V3' → 'had photographed' (rút gọn sau đại từ 'she': ''d photographed').",
+      "trans": "Nhân viên nhận trả xe đổ lỗi cho Claire về vết xước nhỏ ở cản sau vốn đã có từ thứ Hai. Cô ấy ước mình đã chụp ảnh mọi mặt chiếc xe thuê trước khi chạy đi.",
+      "tip": "Danh từ 'bumper' (/ˈbʌm.pər/, 2 âm tiết, nhấn âm đầu) chỉ thanh cản trước/sau ô tô ('front bumper', 'rear bumper'); cụm 'bumper-to-bumper traffic' nghĩa là kẹt xe nối đuôi sát rạt."
+    },
+    {
+      "id": "wsh_fill_0292",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "past_negative",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Driving from Nashville to Chicago and stopping in Indianapolis in one day wiped everyone out!\nB: True! My cousin and I wish we ____ to visit three cities in twenty-four hours.",
+      "hint": "not / promise",
+      "a": "hadn't promised",
+      "altAnswers": [
+        "had not promised"
+      ],
+      "exp": "Hối tiếc phủ định về lời hứa đã qua ('wiped everyone out') dùng quá khứ hoàn thành 'hadn't promised' ('had not promised').",
+      "trans": "A: Lái xe từ Nashville tới Chicago lại còn ghé Indianapolis trong một ngày làm ai nấy rã rời!\nB: Đúng luôn! Anh họ mình và mình ước tụi mình đã không hứa đi thăm ba thành phố trong hai mươi bốn tiếng."
+    },
+    {
+      "id": "wsh_fill_0293",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "complaint_would",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Our hotel waiter keeps grabbing my saucer whenever I stand up for more fruit, even with half an espresso left. I wish he ____ before clearing our table.",
+      "hint": "will / check",
+      "a": "would check",
+      "altAnswers": [
+        "'d check"
+      ],
+      "exp": "Phàn nàn và mong người phục vụ ('he', khác chủ ngữ 'I') thay đổi thói quen dùng 'wish + S + would + V1' → 'would check' (rút gọn sau đại từ 'he': ''d check').",
+      "trans": "Nhân viên phục vụ khách sạn cứ dọn mất đĩa lót tách của tôi mỗi khi tôi đứng dậy lấy thêm trái cây, dù vẫn còn nửa ly espresso. Tôi ước anh ấy kiểm tra trước khi dọn bàn của tụi tôi.",
+      "tip": "Danh từ 'saucer' (/ˈsɔː.sər/, 2 âm tiết, nhấn âm đầu) chỉ chiếc đĩa nhỏ lót dưới tách trà hoặc tách cà phê ('cup and saucer')."
+    },
+    {
+      "id": "wsh_fill_0294",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "if_only",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "I arrived twenty minutes into the keynote presentation yesterday morning. If only the hotel shuttle ____ right outside the convention center ramp!",
+      "hint": "not / break down",
+      "a": "hadn't broken down",
+      "altAnswers": [
+        "had not broken down"
+      ],
+      "exp": "'If only' cho sự việc tiếc nuối trong quá khứ ('yesterday morning') dùng 'hadn't + V3'. Bất quy tắc 'break – broke – broken' → 'hadn't broken down' ('had not broken down').",
+      "trans": "Sáng qua tôi tới trễ hai mươi phút giữa bài phát biểu khai mạc. Giá mà xe trung chuyển khách sạn đã không chết máy ngay trước lối lên trung tâm hội nghị!"
+    },
+    {
+      "id": "wsh_fill_0295",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "present_continuous",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "While his lab partner visits Washington, DC today, Isaac is stuck grading quiz sheets. He wishes he ____ through the dinosaur exhibit instead!",
+      "hint": "be / wander",
+      "a": "were wandering",
+      "altAnswers": [
+        "was wandering"
+      ],
+      "exp": "Ước bản thân ĐANG làm việc khác ngay lúc này ('today', 'is stuck grading') dùng quá khứ tiếp diễn giả định: 'wishes he were wandering' (văn nói Mỹ thân mật chấp nhận 'was wandering').",
+      "trans": "Trong khi bạn cùng nhóm lab đang tham quan Washington, DC hôm nay thì Isaac kẹt chấm bài kiểm tra ngắn. Cậu ấy ước mình đang dạo quanh khu trưng bày khủng long thì hơn!",
+      "tip": "Danh từ 'exhibit' (/ɪɡˈzɪb.ɪt/, 3 âm tiết, nhấn âm hai) có chữ 'h' câm hoàn toàn, chỉ khu trưng bày hoặc hiện vật trong bảo tàng."
+    },
+    {
+      "id": "wsh_fill_0296",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "past_ability_could_have",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: The coastline near Da Nang looked breathtaking from the left side of the plane yesterday!\nB: We checked in too late! I wish my partner and I ____ two window seats together.",
+      "hint": "could / have / grab",
+      "a": "could have grabbed",
+      "altAnswers": [
+        "could've grabbed"
+      ],
+      "exp": "Ước lẽ ra đã có thể làm được điều gì trong quá khứ ('checked in too late') dùng 'wish + S + could have + V3' → 'could have grabbed' (rút gọn nói/viết: 'could've grabbed').",
+      "trans": "A: Hôm qua đường bờ biển gần Đà Nẵng nhìn từ bên trái máy bay đẹp nghẹt thở luôn!\nB: Tụi mình làm thủ tục muộn quá! Mình ước bạn đồng hành và mình đã có thể chọn được hai ghế cửa sổ gần nhau."
+    },
+    {
+      "id": "wsh_fill_0297",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "present_continuous",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Waiting inside a quiet office lobby right now, Mina wishes she ____ for woven tote bags at Dong Ba Market.",
+      "hint": "be / bargain",
+      "a": "were bargaining",
+      "altAnswers": [
+        "was bargaining"
+      ],
+      "exp": "Ước tiếp diễn ngay tại thời điểm nói ('right now') dùng 'wishes + S + were + V-ing' → 'were bargaining' (chấp nhận 'was bargaining' trong văn nói thân mật).",
+      "trans": "Đang ngồi chờ trong sảnh văn phòng lúc này, Mina ước cô ấy đang mặc cả mua túi vải dệt ở chợ Đông Ba.",
+      "tip": "Tính từ 'woven' (/ˈwoʊ.vən/, 2 âm tiết, nhấn âm đầu, phân từ hai của 'weave') nghĩa là 'đan tay, dệt sợi' ('woven tote bag', 'woven basket')."
+    },
+    {
+      "id": "wsh_fill_0298",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "if_only",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "I laced up my running shoes by the beachfront hotel door, yet fierce sideways rain keeps pounding the boardwalk. If only it ____ for thirty minutes so I could run!",
+      "hint": "will / stop",
+      "a": "would stop",
+      "altAnswers": [
+        "'d stop"
+      ],
+      "exp": "Dùng 'If only + S + would + V1' khi mong thời tiết ('it' — khác chủ ngữ người nói 'I') sớm ngừng gây cản trở → 'would stop' (rút gọn sau đại từ 'it': ''d stop').",
+      "trans": "Tôi đã xỏ dây giày chạy ngay cửa khách sạn sát biển, nhưng mưa tạt ngang dữ dội vẫn quất xuống lối đi gỗ. Giá mà trời tạnh ba mươi phút để tôi chạy được!"
+    },
+    {
+      "id": "wsh_fill_0299",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "past_ability_could_have",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Did low visibility hold back the limestone-bay cruise out of Ha Long yesterday?\nB: Yeah, harbor control paused boats at nine! We wish we ____ the seven o'clock sunrise departure.",
+      "hint": "could / have / catch",
+      "a": "could have caught",
+      "altAnswers": [
+        "could've caught"
+      ],
+      "exp": "Tiếc nuối khả năng trong quá khứ ('yesterday') dùng 'wish + S + could have + V3'. Bất quy tắc 'catch – caught – caught' → 'could have caught' ('could've caught').",
+      "trans": "A: Hôm qua tầm nhìn kém có làm hoãn chuyến tàu tham quan vịnh đá vôi ở Hạ Long không?\nB: Có, cảng vụ tạm dừng tàu lúc chín giờ! Tụi mình ước đã có thể kịp chuyến ngắm bình minh bảy giờ.",
+      "tip": "Danh từ 'visibility' (/ˌvɪz.əˈbɪl.ə.ɾi/, 5 âm tiết, nhấn âm ba) có âm vỗ /ɾ/ ở chữ 't' trong giọng Mỹ, nghĩa là 'tầm nhìn xa' trong hàng không và dự báo thời tiết."
+    },
+    {
+      "id": "wsh_fill_0300",
+      "type": "fill",
+      "tag": "wish",
+      "subskill": "wish_vs_hope",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "I lent my dog-eared Tokyo neighborhood guidebook to a coworker who flew out Tuesday, and she hasn't texted since landing. I ____ she found that tucked-away jazz bar!",
+      "hint": "wish / hope",
+      "a": "hope",
+      "exp": "Điểm bẫy B1: dù 'found' chia quá khứ đơn, người nói VẪN CHƯA BIẾT kết quả ('hasn't texted since landing') → bắt buộc dùng 'hope'. Chỉ dùng 'wish she had found' nếu đã biết chắc cô ấy không tìm ra.",
+      "trans": "Tôi cho một đồng nghiệp bay hôm thứ Ba mượn cuốn cẩm nang khu phố Tokyo đã quăn mép của mình, mà từ lúc đáp cô ấy chưa nhắn tin. Tôi hy vọng cô ấy đã tìm thấy quán nhạc jazz ẩn mình đó!"
     }
   ]
 }

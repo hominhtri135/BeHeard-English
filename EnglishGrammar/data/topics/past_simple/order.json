@@ -6121,6 +6121,1284 @@
       ],
       "exp": "Thói quen lặp lại trong quãng thời gian quá khứ đã kết thúc ('during college') chia quá khứ đơn 'watched'. Các cụm thời gian 'during college' và 'every Friday' có thể linh hoạt đặt đầu hoặc cuối câu.",
       "trans": "Thời đại học, thứ Sáu nào chúng tôi cũng cùng nhau xem các chương trình nấu ăn."
+    },
+    {
+      "id": "pas_order_0251",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "printed",
+        "our",
+        "boarding",
+        "kiosk",
+        "passes",
+        "the",
+        "yesterday"
+      ],
+      "a": "The kiosk printed our boarding passes yesterday.",
+      "altAnswers": [
+        "Yesterday, the kiosk printed our boarding passes."
+      ],
+      "exp": "Trật tự câu khẳng định quá khứ đơn: S ('The kiosk') + V2 ('printed') + O ('our boarding passes') + thời gian ('yesterday'). Trạng từ 'yesterday' có thể đặt đầu hoặc cuối câu.",
+      "trans": "Hôm qua máy tự phục vụ đã in thẻ lên máy bay cho chúng tôi.",
+      "tip": "'Printed' có 2 âm tiết nhấn âm đầu /ˈprɪntɪd/ — vì 'print' kết thúc bằng âm /t/, đuôi '-ed' đọc rõ thành âm tiết /ɪd/."
+    },
+    {
+      "id": "pas_order_0252",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "irreg_v2",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "packing",
+        "Maya",
+        "zippered",
+        "cubes",
+        "bought",
+        "six",
+        "yesterday"
+      ],
+      "a": "Maya bought six zippered packing cubes yesterday.",
+      "altAnswers": [
+        "Yesterday, Maya bought six zippered packing cubes."
+      ],
+      "exp": "Cụm danh từ theo thứ tự: số lượng ('six') + tính từ ('zippered') + danh từ ghép ('packing cubes'). Động từ 'buy' chia V2 bất quy tắc là 'bought'.",
+      "trans": "Hôm qua Maya đã mua sáu túi chia đồ du lịch có khóa kéo."
+    },
+    {
+      "id": "pas_order_0253",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "rented",
+        "tandem",
+        "two",
+        "bicycles",
+        "we",
+        "in",
+        "Hue"
+      ],
+      "a": "We rented two tandem bicycles in Hue.",
+      "altAnswers": [
+        "In Hue, we rented two tandem bicycles."
+      ],
+      "exp": "Câu kể hoạt động quá khứ: 'We rented' + cụm danh từ 'two tandem bicycles' (xe đạp đôi) + nơi chốn 'in Hue' (có thể đảo lên đầu câu để nhấn mạnh).",
+      "trans": "Chúng tôi đã thuê hai chiếc xe đạp đôi ở Huế.",
+      "tip": "'Rented' có 2 âm tiết nhấn âm đầu /ˈrentɪd/ — đuôi '-ed' sau âm /t/ tạo thêm âm tiết /ɪd/ rõ ràng."
+    },
+    {
+      "id": "pas_order_0254",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "to_be",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "highway",
+        "coastal",
+        "the",
+        "breezy",
+        "was",
+        "last",
+        "Sunday"
+      ],
+      "a": "The coastal highway was breezy last Sunday.",
+      "altAnswers": [
+        "Last Sunday, the coastal highway was breezy."
+      ],
+      "exp": "Chủ ngữ số ít 'The coastal highway' đi với 'was' + tính từ 'breezy' (lộng gió). Cụm thời gian 'last Sunday' đứng cuối hoặc đầu câu.",
+      "trans": "Chủ nhật tuần trước tuyến đường ven biển rất thoáng gió."
+    },
+    {
+      "id": "pas_order_0255",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "toured",
+        "aviation",
+        "Seattle's",
+        "museum",
+        "Noah",
+        "last",
+        "April"
+      ],
+      "a": "Noah toured Seattle's aviation museum last April.",
+      "altAnswers": [
+        "Last April, Noah toured Seattle's aviation museum."
+      ],
+      "exp": "Câu khẳng định quá khứ đơn: 'Noah' + 'toured' (tham quan) + sở hữu cách 'Seattle's aviation museum' + 'last April'.",
+      "trans": "Tháng Tư năm ngoái Noah đã tham quan bảo tàng hàng không của Seattle.",
+      "tip": "'Toured' chỉ có 1 âm tiết đọc /tʊrd/ — giữ âm /r/ cong lưỡi và khép đuôi '-ed' bằng âm /d/ êm."
+    },
+    {
+      "id": "pas_order_0256",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "negative",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "didn't",
+        "renew",
+        "bus",
+        "his",
+        "pass",
+        "monthly",
+        "Huy"
+      ],
+      "a": "Huy didn't renew his monthly bus pass.",
+      "exp": "Phủ định quá khứ đơn dùng 'didn't + V1 nguyên mẫu' ('didn't renew'). Cụm danh từ đặt tính từ 'monthly' trước 'bus pass'.",
+      "trans": "Huy đã không gia hạn vé xe buýt tháng của cậu ấy."
+    },
+    {
+      "id": "pas_order_0257",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "hosted",
+        "exchange",
+        "my",
+        "aunt",
+        "two",
+        "guests",
+        "Korean"
+      ],
+      "a": "My aunt hosted two Korean exchange guests.",
+      "exp": "Tính từ chỉ quốc tịch 'Korean' đứng trước danh từ bổ nghĩa 'exchange guests' (khách trao đổi). 'Host' chia quá khứ đơn là 'hosted'.",
+      "trans": "Dì tôi đã đón tiếp hai vị khách trao đổi người Hàn Quốc ở lại nhà.",
+      "tip": "'Hosted' có 2 âm tiết nhấn âm đầu /ˈhoʊstɪd/ — đuôi '-ed' sau âm /t/ đọc là /ɪd/."
+    },
+    {
+      "id": "pas_order_0258",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "shared",
+        "bakery",
+        "croissants",
+        "warm",
+        "we",
+        "near",
+        "the",
+        "pier"
+      ],
+      "a": "We shared warm bakery croissants near the pier.",
+      "altAnswers": [
+        "Near the pier, we shared warm bakery croissants."
+      ],
+      "exp": "Cụm danh từ 'warm bakery croissants' đi sau động từ quá khứ đơn 'shared'. Cụm nơi chốn 'near the pier' có thể đặt cuối hoặc đầu câu.",
+      "trans": "Chúng tôi đã ăn chung bánh sừng bò nóng của tiệm bánh gần bến tàu."
+    },
+    {
+      "id": "pas_order_0259",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "to_be",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "outlets",
+        "charging",
+        "our",
+        "train's",
+        "broken",
+        "were",
+        "yesterday"
+      ],
+      "a": "Our train's charging outlets were broken yesterday.",
+      "altAnswers": [
+        "Yesterday, our train's charging outlets were broken."
+      ],
+      "exp": "Sở hữu cách 'Our train's charging outlets' (các ổ sạc trên chuyến tàu của chúng tôi) là chủ ngữ số nhiều nên đi với 'were broken'.",
+      "trans": "Hôm qua các ổ sạc điện trên chuyến tàu của chúng tôi đã bị hỏng.",
+      "tip": "'Broken' có 2 âm tiết nhấn âm đầu /ˈbroʊkən/ — âm cuối rút gọn nhẹ thành /kən/."
+    },
+    {
+      "id": "pas_order_0260",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "yn_question",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "you",
+        "did",
+        "student",
+        "bring",
+        "your",
+        "rail",
+        "card",
+        "?"
+      ],
+      "a": "Did you bring your student rail card?",
+      "exp": "Câu hỏi Yes/No quá khứ đơn: 'Did' + S ('you') + V1 ('bring') + O ('your student rail card') + '?'. Lưu ý không dùng V2 'brought' sau 'Did'.",
+      "trans": "Cậu đã mang theo thẻ tàu sinh viên của mình chưa?"
+    },
+    {
+      "id": "pas_order_0261",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "there_was_were",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "were",
+        "carts",
+        "empty",
+        "luggage",
+        "outside",
+        "there",
+        "four"
+      ],
+      "a": "There were four empty luggage carts outside.",
+      "altAnswers": [
+        "Outside, there were four empty luggage carts."
+      ],
+      "exp": "'There were' đi cùng danh từ đếm được số nhiều 'four empty luggage carts' (xe đẩy hành lý — tiếng Mỹ dùng 'cart', không dùng 'trolley').",
+      "trans": "Bên ngoài có bốn chiếc xe đẩy hành lý trống.",
+      "tip": "'Empty' có 2 âm tiết nhấn âm đầu /ˈempti/ — trong giao tiếp nhanh kiểu Mỹ, âm /p/ ở giữa rất nhẹ."
+    },
+    {
+      "id": "pas_order_0262",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "irreg_invariable",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "neck",
+        "velvet",
+        "pillow",
+        "cost",
+        "that",
+        "fourteen",
+        "dollars"
+      ],
+      "a": "That velvet neck pillow cost fourteen dollars.",
+      "exp": "'Cost' bất biến ở quá khứ đơn (cost – cost – cost), không thêm '-ed' hay '-s'. Cụm danh từ: 'That' + 'velvet' (nhung) + 'neck pillow' (gối cổ).",
+      "trans": "Chiếc gối cổ bọc nhung đó có giá mười bốn đô la."
+    },
+    {
+      "id": "pas_order_0263",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "irreg_iau",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "across",
+        "lagoon",
+        "swam",
+        "calm",
+        "Elena",
+        "the",
+        "yesterday"
+      ],
+      "a": "Elena swam across the calm lagoon yesterday.",
+      "altAnswers": [
+        "Yesterday, Elena swam across the calm lagoon."
+      ],
+      "exp": "'Swim → swam' (nhóm 'i – a – u'). Cụm giới từ 'across the calm lagoon' (băng qua đầm phá êm ả) đứng ngay sau động từ 'swam'.",
+      "trans": "Hôm qua Elena đã bơi ngang qua đầm phá êm ả.",
+      "tip": "'Lagoon' có 2 âm tiết nhấn âm hai /ləˈɡuːn/ — âm đầu đọc lướt nhẹ thành /lə/."
+    },
+    {
+      "id": "pas_order_0264",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "irreg_ew",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "seagulls",
+        "flew",
+        "harbor",
+        "ferry",
+        "above",
+        "our",
+        "hungry"
+      ],
+      "a": "Hungry seagulls flew above our harbor ferry.",
+      "exp": "'Fly → flew' ở quá khứ đơn (mẫu '-ew'). Chủ ngữ 'Hungry seagulls' + động từ 'flew' + cụm giới từ 'above our harbor ferry'.",
+      "trans": "Những con mòng biển đói bụng đã bay lượn phía trên chiếc phà cảng của chúng tôi."
+    },
+    {
+      "id": "pas_order_0265",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "snapped",
+        "San",
+        "foggy",
+        "harbor",
+        "photos",
+        "Francisco",
+        "Liam"
+      ],
+      "a": "Liam snapped foggy San Francisco harbor photos.",
+      "exp": "Động từ 'snap' gấp đôi 'p' thành 'snapped' (chụp nhanh ảnh). Tính từ 'foggy' đứng trước cụm danh từ 'San Francisco harbor photos'.",
+      "trans": "Liam đã chụp nhanh những bức ảnh bến cảng San Francisco trong sương mù.",
+      "tip": "'Snapped' chỉ có 1 âm tiết đọc /snæpt/ — đuôi '-ed' đọc thành /t/ sau âm vô thanh /p/."
+    },
+    {
+      "id": "pas_order_0266",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "time_expression",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "ago",
+        "packed",
+        "we",
+        "backpacks",
+        "our",
+        "hours",
+        "two"
+      ],
+      "a": "We packed our backpacks two hours ago.",
+      "altAnswers": [
+        "Two hours ago, we packed our backpacks."
+      ],
+      "exp": "'Ago' luôn đứng ở cuối cụm thời gian ('two hours ago', không viết '*ago two hours'). Cụm này có thể đứng cuối hoặc đầu câu.",
+      "trans": "Chúng tôi đã xếp gọn ba lô cách đây hai tiếng."
+    },
+    {
+      "id": "pas_order_0267",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "was_born",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "born",
+        "was",
+        "guide",
+        "our",
+        "in",
+        "Da",
+        "Nang"
+      ],
+      "a": "Our guide was born in Da Nang.",
+      "exp": "Cấu trúc 'be born in + địa điểm' luôn chia quá khứ ('was born' với chủ ngữ số ít 'Our guide').",
+      "trans": "Hướng dẫn viên của chúng tôi sinh ra ở Đà Nẵng.",
+      "tip": "'Guide' là 1 âm tiết đọc /ɡaɪd/ — chữ 'u' câm, đừng đọc thành hai âm tiết."
+    },
+    {
+      "id": "pas_order_0268",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "wh_question",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "where",
+        "your",
+        "stop",
+        "for",
+        "did",
+        "van",
+        "pho",
+        "?"
+      ],
+      "a": "Where did your van stop for pho?",
+      "exp": "Câu hỏi Wh- quá khứ đơn: 'Where' + 'did' + S ('your van') + V1 ('stop') + 'for pho' + '?'.",
+      "trans": "Xe van của các bạn đã dừng ăn phở ở đâu vậy?"
+    },
+    {
+      "id": "pas_order_0269",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "submitted",
+        "mileage",
+        "taxi",
+        "receipts",
+        "Chloe",
+        "her",
+        "and"
+      ],
+      "a": "Chloe submitted her taxi and mileage receipts.",
+      "altAnswers": [
+        "Chloe submitted her mileage and taxi receipts."
+      ],
+      "exp": "'Submit' (2 âm tiết nhấn âm hai) gấp đôi 't' khi thêm '-ed': 'submitted'. Cặp 'taxi and mileage' có thể hoán đổi thứ tự với cùng tập từ.",
+      "trans": "Chloe đã nộp các biên lai taxi và số dặm di chuyển của mình.",
+      "tip": "'Submitted' có 3 âm tiết nhấn âm hai /səbˈmɪɾɪd/ — trong giọng Mỹ, cụm 'tt' vỗ nhẹ thành âm /ɾ/ trước đuôi /ɪd/."
+    },
+    {
+      "id": "pas_order_0270",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "negative",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "lock",
+        "didn't",
+        "his",
+        "hostel",
+        "drawer",
+        "Lucas",
+        "yesterday"
+      ],
+      "a": "Lucas didn't lock his hostel drawer yesterday.",
+      "altAnswers": [
+        "Yesterday, Lucas didn't lock his hostel drawer."
+      ],
+      "exp": "Phủ định quá khứ đơn dùng 'didn't + V1 nguyên mẫu' ('didn't lock'). Cụm 'his hostel drawer' (ngăn kéo nhà nghỉ tập thể) đứng ngay sau động từ.",
+      "trans": "Hôm qua Lucas đã không khóa ngăn kéo ở nhà nghỉ tập thể của cậu ấy."
+    },
+    {
+      "id": "pas_order_0271",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "irreg_v2",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "customs",
+        "our",
+        "passport",
+        "saw",
+        "stamps",
+        "officer",
+        "the"
+      ],
+      "a": "The customs officer saw our passport stamps.",
+      "exp": "'See → saw' là dạng quá khứ bất quy tắc. Chủ ngữ 'The customs officer' (nhân viên hải quan) + V2 'saw' + tân ngữ 'our passport stamps'.",
+      "trans": "Nhân viên hải quan đã xem các dấu đóng trên hộ chiếu của chúng tôi.",
+      "tip": "'Customs' có 2 âm tiết nhấn âm đầu /ˈkʌstəmz/ — luôn có '-s' khi mang nghĩa 'hải quan' tại sân bay."
+    },
+    {
+      "id": "pas_order_0272",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "rain",
+        "folded",
+        "Hannah",
+        "two",
+        "ponchos",
+        "yellow",
+        "neatly"
+      ],
+      "a": "Hannah folded two yellow rain ponchos neatly.",
+      "altAnswers": [
+        "Hannah neatly folded two yellow rain ponchos."
+      ],
+      "exp": "'Fold' chia quá khứ đơn là 'folded'. Trạng từ cách thức 'neatly' có thể đặt cuối câu hoặc ngay trước động từ chính 'folded'.",
+      "trans": "Hannah đã gấp gọn gàng hai chiếc áo mưa màu vàng."
+    },
+    {
+      "id": "pas_order_0273",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "to_be",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "sore",
+        "after",
+        "my",
+        "ankles",
+        "were",
+        "sightseeing",
+        "yesterday"
+      ],
+      "a": "My ankles were sore after sightseeing yesterday.",
+      "altAnswers": [
+        "Yesterday, my ankles were sore after sightseeing.",
+        "After sightseeing yesterday, my ankles were sore.",
+        "Yesterday after sightseeing, my ankles were sore.",
+        "After sightseeing, my ankles were sore yesterday."
+      ],
+      "exp": "Chủ ngữ số nhiều 'My ankles' đi cùng 'were' + tính từ 'sore' (đau nhức). Hai cụm 'after sightseeing' và 'yesterday' có thể đảo linh hoạt đầu hoặc cuối câu.",
+      "trans": "Hôm qua hai cổ chân tôi đau nhức sau khi đi tham quan.",
+      "tip": "'Sightseeing' có 3 âm tiết nhấn âm đầu /ˈsaɪtsiːɪŋ/ — nhớ chữ 'gh' hoàn toàn câm ở 'sight'."
+    },
+    {
+      "id": "pas_order_0274",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "negative",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "crosswinds",
+        "delay",
+        "strong",
+        "didn't",
+        "Boston",
+        "takeoff",
+        "our",
+        "Friday",
+        "last"
+      ],
+      "a": "Strong crosswinds didn't delay our Boston takeoff last Friday.",
+      "altAnswers": [
+        "Last Friday, strong crosswinds didn't delay our Boston takeoff."
+      ],
+      "exp": "Phủ định quá khứ đơn 'didn't delay' (không dùng '*didn't delayed'). Chủ ngữ là 'Strong crosswinds' (gió tạt ngang mạnh), tân ngữ là 'our Boston takeoff'.",
+      "trans": "Thứ Sáu tuần trước gió ngang mạnh đã không làm trễ giờ cất cánh ở Boston của chúng tôi."
+    },
+    {
+      "id": "pas_order_0275",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "wh_question",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "which",
+        "gallery",
+        "did",
+        "sculptures",
+        "visit",
+        "you",
+        "ceramic",
+        "for",
+        "?"
+      ],
+      "a": "Which gallery did you visit for ceramic sculptures?",
+      "exp": "Câu hỏi Wh- quá khứ đơn với 'Which gallery' là tân ngữ: 'Which gallery' + 'did' + 'you' + V1 'visit' + 'for ceramic sculptures' + '?'.",
+      "trans": "Cậu đã ghé phòng trưng bày nào để xem các tác phẩm điêu khắc gốm vậy?",
+      "tip": "'Ceramic' có 3 âm tiết nhấn âm hai /səˈræmɪk/ — âm 'c' đầu đọc /s/, âm 'c' cuối đọc /k/."
+    },
+    {
+      "id": "pas_order_0276",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "irreg_invariable",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "shut",
+        "Minh",
+        "trunk",
+        "heavy",
+        "minivan",
+        "the",
+        "leaving",
+        "before",
+        "home"
+      ],
+      "a": "Minh shut the heavy minivan trunk before leaving home.",
+      "altAnswers": [
+        "Before leaving home, Minh shut the heavy minivan trunk."
+      ],
+      "exp": "'Shut' bất biến ở quá khứ đơn (shut – shut – shut), không viết '*shutted'. Trong tiếng Anh Mỹ, cốp sau xe là 'trunk' (không dùng 'boot').",
+      "trans": "Minh đã đóng cốp sau nặng của chiếc minivan trước khi rời nhà."
+    },
+    {
+      "id": "pas_order_0277",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "yn_question",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "did",
+        "cousins",
+        "your",
+        "porch",
+        "find",
+        "lockbox",
+        "the",
+        "easily",
+        "?"
+      ],
+      "a": "Did your cousins find the porch lockbox easily?",
+      "altAnswers": [
+        "Did your cousins easily find the porch lockbox?"
+      ],
+      "exp": "Câu hỏi Yes/No quá khứ đơn: 'Did' + 'your cousins' + V1 'find' + 'the porch lockbox'. Trạng từ 'easily' đặt cuối câu hoặc trước 'find'.",
+      "trans": "Mấy anh chị em họ của cậu có tìm thấy hộp khóa ngoài hiên dễ dàng không?",
+      "tip": "'Easily' có 3 âm tiết nhấn âm đầu /ˈiːzəli/ — chữ 's' đọc hữu thanh /z/, không đọc /s/."
+    },
+    {
+      "id": "pas_order_0278",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "irreg_v2",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "ate",
+        "crispy",
+        "tacos",
+        "fish",
+        "Sofia",
+        "during",
+        "her",
+        "layover",
+        "Dallas"
+      ],
+      "a": "Sofia ate crispy fish tacos during her Dallas layover.",
+      "altAnswers": [
+        "During her Dallas layover, Sofia ate crispy fish tacos."
+      ],
+      "exp": "'Eat → ate' là quá khứ bất quy tắc. Cụm 'during her Dallas layover' (trong thời gian quá cảnh ở Dallas) có thể đặt cuối hoặc đầu câu.",
+      "trans": "Sofia đã ăn bánh taco cá giòn trong lúc quá cảnh ở Dallas."
+    },
+    {
+      "id": "pas_order_0279",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "irreg_v2",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "spoke",
+        "with",
+        "managers",
+        "visiting",
+        "Kevin",
+        "near",
+        "fountain",
+        "the",
+        "hotel"
+      ],
+      "a": "Kevin spoke with visiting managers near the hotel fountain.",
+      "altAnswers": [
+        "Near the hotel fountain, Kevin spoke with visiting managers."
+      ],
+      "exp": "'Speak → spoke' (speak – spoke – spoken). Trong tiếng Anh Mỹ, 'speak with someone' rất tự nhiên cho ngữ cảnh công việc.",
+      "trans": "Kevin đã trò chuyện với các quản lý đến thăm gần đài phun nước của khách sạn.",
+      "tip": "'Fountain' có 2 âm tiết nhấn âm đầu /ˈfaʊntən/ — âm cuối rút gọn nhanh kiểu Mỹ, gần giống /ˈfaʊnʔn/."
+    },
+    {
+      "id": "pas_order_0280",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "subject_question",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "who",
+        "organized",
+        "museum",
+        "our",
+        "trip",
+        "weekend",
+        "Boston",
+        "to",
+        "?"
+      ],
+      "a": "Who organized our weekend museum trip to Boston?",
+      "exp": "'Who' làm chủ ngữ câu hỏi quá khứ đơn nên đi thẳng với V2 'organized' (không dùng 'did'). Lưu ý tiếng Anh Mỹ viết 'organized' với chữ 'z'.",
+      "trans": "Ai đã tổ chức chuyến tham quan bảo tàng cuối tuần đến Boston của chúng ta vậy?"
+    },
+    {
+      "id": "pas_order_0281",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "negative",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "baggage",
+        "checked",
+        "our",
+        "arrive",
+        "didn't",
+        "Miami",
+        "the",
+        "on",
+        "flight"
+      ],
+      "a": "Our checked baggage didn't arrive on the Miami flight.",
+      "exp": "Phủ định quá khứ đơn dùng 'didn't + V1 nguyên mẫu' ('didn't arrive'). 'Checked baggage' là hành lý ký gửi tại sân bay.",
+      "trans": "Hành lý ký gửi của chúng tôi đã không đến cùng chuyến bay Miami.",
+      "tip": "'Checked' là 1 âm tiết đọc /tʃekt/ (đuôi '-ed' là /t/ sau /k/ vô thanh); 'baggage' có 2 âm tiết nhấn âm đầu /ˈbæɡɪdʒ/."
+    },
+    {
+      "id": "pas_order_0282",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "wh_question",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "how",
+        "much",
+        "Rachel",
+        "did",
+        "spend",
+        "souvenirs",
+        "ceramic",
+        "on",
+        "yesterday",
+        "?"
+      ],
+      "a": "How much did Rachel spend on ceramic souvenirs yesterday?",
+      "exp": "Câu hỏi giá tiền quá khứ đơn: 'How much + did + S + spend on + danh từ + thời gian + ?'. Nhớ trả 'spent' về nguyên mẫu 'spend' sau 'did'.",
+      "trans": "Hôm qua Rachel đã chi bao nhiêu tiền cho quà lưu niệm bằng gốm vậy?"
+    },
+    {
+      "id": "pas_order_0283",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "waited",
+        "minutes",
+        "thirty",
+        "Daniel",
+        "at",
+        "kayak",
+        "mountain",
+        "the",
+        "dock"
+      ],
+      "a": "Daniel waited thirty minutes at the mountain kayak dock.",
+      "altAnswers": [
+        "At the mountain kayak dock, Daniel waited thirty minutes."
+      ],
+      "exp": "Động từ 'waited' đi trực tiếp với khoảng thời gian 'thirty minutes' (hoặc có thể kèm 'for', ở đây lược gọn tự nhiên kiểu Mỹ) rồi đến cụm nơi chốn.",
+      "trans": "Daniel đã đợi ba mươi phút ở bến thuyền kayak trên núi.",
+      "tip": "'Waited' có 2 âm tiết nhấn âm đầu /ˈweɪɾɪd/ — trong giọng Mỹ, chữ 't' vỗ nhẹ thành /ɾ/ trước đuôi '-ed' đọc /ɪd/."
+    },
+    {
+      "id": "pas_order_0284",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "there_was_were",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "was",
+        "frost",
+        "light",
+        "there",
+        "on",
+        "windshield",
+        "rental",
+        "our",
+        "yesterday"
+      ],
+      "a": "There was light frost on our rental windshield yesterday.",
+      "altAnswers": [
+        "Yesterday, there was light frost on our rental windshield."
+      ],
+      "exp": "'Frost' (sương giá) là danh từ không đếm được nên đi với 'There was'. Trong tiếng Anh Mỹ, kính chắn gió ô tô gọi là 'windshield' (không dùng 'windscreen').",
+      "trans": "Hôm qua có một lớp sương giá mỏng trên kính chắn gió chiếc xe thuê của chúng tôi."
+    },
+    {
+      "id": "pas_order_0285",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "irreg_iau",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "musicians",
+        "street",
+        "sang",
+        "jazz",
+        "cheerful",
+        "songs",
+        "trolley",
+        "beside",
+        "the"
+      ],
+      "a": "Street musicians sang cheerful jazz songs beside the trolley.",
+      "altAnswers": [
+        "Beside the trolley, street musicians sang cheerful jazz songs."
+      ],
+      "exp": "'Sing → sang' (nhóm 'i – a – u': sing – sang – sung). Cụm 'beside the trolley' (bên cạnh tàu điện du lịch) có thể đặt cuối hoặc đầu câu.",
+      "trans": "Các nhạc công đường phố đã hát những bản jazz vui tươi bên cạnh chiếc xe điện du lịch.",
+      "tip": "'Trolley' có 2 âm tiết nhấn âm đầu /ˈtrɑːli/ — ở Mỹ, 'trolley' chỉ xe điện cổ/xe tham quan du lịch (còn xe đẩy sân bay gọi là 'cart')."
+    },
+    {
+      "id": "pas_order_0286",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "stored",
+        "rolling",
+        "three",
+        "Grace",
+        "suitcases",
+        "guest",
+        "the",
+        "under",
+        "bed"
+      ],
+      "a": "Grace stored three rolling suitcases under the guest bed.",
+      "altAnswers": [
+        "Under the guest bed, Grace stored three rolling suitcases."
+      ],
+      "exp": "'Store' (cất trữ) chia quá khứ đơn là 'stored'. Trật tự cụm danh từ: 'three' + 'rolling' (có bánh xe kéo) + 'suitcases'.",
+      "trans": "Grace đã cất ba chiếc vali kéo dưới gầm giường phòng khách."
+    },
+    {
+      "id": "pas_order_0287",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "to_be",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "bedrooms",
+        "loft",
+        "both",
+        "at",
+        "getaway",
+        "lake",
+        "our",
+        "spotless",
+        "were"
+      ],
+      "a": "Both loft bedrooms at our lake getaway were spotless.",
+      "altAnswers": [
+        "At our lake getaway, both loft bedrooms were spotless."
+      ],
+      "exp": "Chủ ngữ số nhiều 'Both loft bedrooms' đi với 'were' + tính từ 'spotless' (sạch bong). Cụm 'at our lake getaway' đứng sau chủ ngữ hoặc đảo lên đầu câu.",
+      "trans": "Cả hai phòng ngủ gác lửng ở khu nghỉ ven hồ của chúng tôi đều sạch bong.",
+      "tip": "'Getaway' có 3 âm tiết nhấn âm đầu /ˈɡeɾəweɪ/ — chữ 't' vỗ nhẹ thành /ɾ/ kiểu Mỹ, nghĩa là chuyến đi nghỉ ngắn ngày."
+    },
+    {
+      "id": "pas_order_0288",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "irreg_invariable",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "chef",
+        "hotel",
+        "the",
+        "read",
+        "allergy",
+        "peanut",
+        "sister's",
+        "my",
+        "card"
+      ],
+      "a": "The hotel chef read my sister's peanut allergy card.",
+      "exp": "'Read' viết giống nhau ở cả ba cột (read – read – read), nhưng ở quá khứ đơn đọc /red/. Vì không có '-s' sau chủ ngữ số ít 'The hotel chef', ta biết ngay đây là quá khứ đơn.",
+      "trans": "Đầu bếp khách sạn đã đọc tấm thẻ báo dị ứng đậu phộng của em gái tôi."
+    },
+    {
+      "id": "pas_order_0289",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "yn_question",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "did",
+        "Marco",
+        "spare",
+        "pack",
+        "his",
+        "adapter",
+        "travel",
+        "boarding",
+        "before",
+        "?"
+      ],
+      "a": "Did Marco pack his spare travel adapter before boarding?",
+      "exp": "Câu hỏi Yes/No quá khứ đơn: 'Did + Marco + pack (V1) + his spare travel adapter + before boarding + ?'.",
+      "trans": "Marco đã cất ổ cắm chuyển đổi du lịch dự phòng trước khi lên máy bay chưa?",
+      "tip": "'Adapter' có 3 âm tiết nhấn âm hai /əˈdæptər/ — nhớ âm /t/ sau /p/ bật rõ chứ không vỗ thành /ɾ/."
+    },
+    {
+      "id": "pas_order_0290",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "time_expression",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "roommate",
+        "dorm",
+        "our",
+        "from",
+        "arrived",
+        "Toronto",
+        "ago",
+        "nights",
+        "two"
+      ],
+      "a": "Our dorm roommate arrived from Toronto two nights ago.",
+      "altAnswers": [
+        "Two nights ago, our dorm roommate arrived from Toronto."
+      ],
+      "exp": "Trật tự câu: S ('Our dorm roommate') + V2 ('arrived') + 'from Toronto' + mốc thời gian 'two nights ago'. Cụm 'two nights ago' luôn đặt 'ago' ở cuối.",
+      "trans": "Bạn cùng phòng ký túc xá của chúng tôi từ Toronto sang cách đây hai đêm."
+    },
+    {
+      "id": "pas_order_0291",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "irreg_ew",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "agent",
+        "gate",
+        "the",
+        "arrows",
+        "drew",
+        "on",
+        "map",
+        "terminal",
+        "our"
+      ],
+      "a": "The gate agent drew arrows on our terminal map.",
+      "exp": "'Draw → drew' (draw – drew – drawn). Cụm 'The gate agent' là nhân viên tại cửa lên máy bay.",
+      "trans": "Nhân viên cửa lên máy bay đã vẽ mũi tên chỉ đường lên bản đồ nhà ga của chúng tôi.",
+      "tip": "'Terminal' có 3 âm tiết nhấn âm đầu /ˈtɜːrmɪnəl/ — giữ âm /r/ cong lưỡi ở âm tiết đầu tiên."
+    },
+    {
+      "id": "pas_order_0292",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "negative",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "small",
+        "duty-free",
+        "kiosk",
+        "that",
+        "accept",
+        "didn't",
+        "coins",
+        "foreign",
+        "yesterday"
+      ],
+      "a": "That small duty-free kiosk didn't accept foreign coins yesterday.",
+      "altAnswers": [
+        "Yesterday, that small duty-free kiosk didn't accept foreign coins."
+      ],
+      "exp": "Phủ định quá khứ đơn 'didn't accept' (động từ nguyên mẫu sau 'didn't'). Trật tự tính từ: kích cỡ ('small') đứng trước loại hình ('duty-free').",
+      "trans": "Hôm qua quầy miễn thuế nhỏ đó không nhận tiền xu nước ngoài."
+    },
+    {
+      "id": "pas_order_0293",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "irreg_v2",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "stretching",
+        "after",
+        "carefully",
+        "slept",
+        "Claire",
+        "better",
+        "flight",
+        "her",
+        "during"
+      ],
+      "a": "After stretching carefully, Claire slept better during her flight.",
+      "altAnswers": [
+        "After carefully stretching, Claire slept better during her flight.",
+        "Claire slept better during her flight after stretching carefully.",
+        "Claire slept better during her flight after carefully stretching.",
+        "During her flight, Claire slept better after stretching carefully.",
+        "During her flight, Claire slept better after carefully stretching.",
+        "Claire slept better after stretching carefully during her flight.",
+        "Claire slept better after carefully stretching during her flight."
+      ],
+      "exp": "'Sleep → slept' (sleep – slept – slept). Cụm trạng ngữ 'after stretching carefully' và 'during her flight' có thể đảo vị trí mà vẫn giữ nghĩa tự nhiên.",
+      "trans": "Sau khi giãn cơ cẩn thận, Claire ngủ ngon hơn trong suốt chuyến bay.",
+      "tip": "'Better' có 2 âm tiết nhấn âm đầu /ˈbeɾər/ — trong giọng Mỹ, cụm 'tt' vỗ nhẹ thành /ɾ/ và kết thúc bằng âm /r/ cong lưỡi."
+    },
+    {
+      "id": "pas_order_0294",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "sequence",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "flashed",
+        "lightning",
+        "overhead",
+        "poured",
+        "rain",
+        "down",
+        "and",
+        "boarded",
+        "everyone",
+        "ferry",
+        "the"
+      ],
+      "a": "Lightning flashed overhead, rain poured down, and everyone boarded the ferry.",
+      "altAnswers": [
+        "Rain poured down, lightning flashed overhead, and everyone boarded the ferry."
+      ],
+      "exp": "Ba mệnh đề quá khứ đơn nối tiếp nhau ('flashed ... poured ... and boarded') dùng dấu phẩy Oxford trước 'and' theo văn phong chuẩn Mỹ.",
+      "trans": "Sấm chớp lóe trên đầu, mưa trút xuống ào ạt, và mọi người đều bước lên phà."
+    },
+    {
+      "id": "pas_order_0295",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "past_habit",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "rented",
+        "2022",
+        "audio",
+        "we",
+        "in",
+        "guides",
+        "museum",
+        "every",
+        "vacation",
+        "during",
+        "European"
+      ],
+      "a": "In 2022, we rented museum audio guides during every European vacation.",
+      "altAnswers": [
+        "We rented museum audio guides during every European vacation in 2022.",
+        "During every European vacation in 2022, we rented museum audio guides.",
+        "During every European vacation, we rented museum audio guides in 2022."
+      ],
+      "exp": "Thói quen lặp lại trong năm quá khứ đã kết thúc ('In 2022') chia quá khứ đơn 'rented'. Tiếng Mỹ dùng 'vacation' cho kỳ nghỉ du lịch (không dùng 'holiday').",
+      "trans": "Năm 2022, trong mỗi chuyến du lịch châu Âu chúng tôi đều thuê máy thuyết minh âm thanh ở bảo tàng.",
+      "tip": "'European' có 4 âm tiết nhấn âm ba /ˌjʊrəˈpiːən/ — bắt đầu bằng âm phụ âm /j/ nên đi với 'a' ('a European vacation'), không phải 'an'."
+    },
+    {
+      "id": "pas_order_0296",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "sequence",
+      "context": "daily_life",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "locked",
+        "Phong",
+        "balcony",
+        "the",
+        "door",
+        "unplugged",
+        "his",
+        "fan",
+        "and",
+        "called",
+        "a",
+        "taxi",
+        "Grab"
+      ],
+      "a": "Phong locked the balcony door, unplugged his fan, and called a Grab taxi.",
+      "altAnswers": [
+        "Phong unplugged his fan, locked the balcony door, and called a Grab taxi.",
+        "Phong locked his balcony door, unplugged the fan, and called a Grab taxi.",
+        "Phong unplugged the fan, locked his balcony door, and called a Grab taxi."
+      ],
+      "exp": "Chuỗi ba động từ quá khứ đơn song song ('locked ... unplugged ... and called'). Hai bước chuẩn bị 'locked the balcony door' và 'unplugged his fan' có thể đổi chỗ trước khi gọi xe.",
+      "trans": "Phong khóa cửa ban công, rút phích cắm quạt rồi gọi một chiếc taxi Grab."
+    },
+    {
+      "id": "pas_order_0297",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "wh_question",
+      "context": "family_friends",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "checked",
+        "did",
+        "how",
+        "Uncle",
+        "bags",
+        "many",
+        "load",
+        "Henry",
+        "the",
+        "SUV",
+        "into",
+        "rental",
+        "?"
+      ],
+      "a": "How many checked bags did Uncle Henry load into the rental SUV?",
+      "exp": "Câu hỏi số lượng quá khứ đơn: 'How many + danh từ số nhiều' ('checked bags') + 'did' + chủ ngữ ('Uncle Henry') + V1 ('load') + 'into the rental SUV?'.",
+      "trans": "Chú Henry đã chất bao nhiêu kiện hành lý ký gửi vào chiếc SUV thuê vậy?",
+      "tip": "'Rental' có 2 âm tiết nhấn âm đầu /ˈrentəl/ — trong tiếng Mỹ, 'rental car' / 'rental SUV' là xe thuê tự lái (không dùng 'hire car')."
+    },
+    {
+      "id": "pas_order_0298",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "sequence",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "when",
+        "coastal",
+        "our",
+        "reached",
+        "train",
+        "Hue",
+        "bought",
+        "passengers",
+        "sesame",
+        "warm",
+        "candies"
+      ],
+      "a": "When our coastal train reached Hue, passengers bought warm sesame candies.",
+      "altAnswers": [
+        "Passengers bought warm sesame candies when our coastal train reached Hue."
+      ],
+      "exp": "Mệnh đề 'When' đứng đầu cần dấu phẩy ngăn cách; khi chuyển ra sau thì bỏ dấu phẩy. Cả hai động từ đều chia quá khứ đơn ('reached', 'bought').",
+      "trans": "Khi chuyến tàu ven biển của chúng tôi tới Huế, hành khách đã mua kẹo mè xửng ấm."
+    },
+    {
+      "id": "pas_order_0299",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "irreg_ew",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "director",
+        "overseas",
+        "our",
+        "knew",
+        "road",
+        "toll",
+        "every",
+        "between",
+        "Austin",
+        "Dallas",
+        "and"
+      ],
+      "a": "Our overseas director knew every toll road between Austin and Dallas.",
+      "altAnswers": [
+        "Our overseas director knew every toll road between Dallas and Austin."
+      ],
+      "exp": "'Know → knew' (mẫu '-ow → -ew'). Cặp địa danh 'Austin and Dallas' sau 'between' có thể đảo thứ tự.",
+      "trans": "Giám đốc từ nước ngoài sang của chúng tôi rành mọi tuyến đường thu phí giữa Austin và Dallas.",
+      "tip": "'Director' có 3 âm tiết nhấn âm hai /dəˈrektər/ (hoặc /daɪˈrektər/); 'knew' chỉ 1 âm tiết /nuː/ với chữ 'k' câm."
+    },
+    {
+      "id": "pas_order_0300",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "past_habit",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "studied",
+        "downtown",
+        "I",
+        "Chicago",
+        "when",
+        "in",
+        "trains",
+        "took",
+        "I",
+        "every",
+        "elevated",
+        "morning"
+      ],
+      "a": "When I studied in Chicago, I took elevated trains downtown every morning.",
+      "altAnswers": [
+        "I took elevated trains downtown every morning when I studied in Chicago.",
+        "Every morning when I studied in Chicago, I took elevated trains downtown.",
+        "When I studied in Chicago, every morning I took elevated trains downtown.",
+        "Every morning, I took elevated trains downtown when I studied in Chicago.",
+        "When I studied in Chicago, I took downtown elevated trains every morning.",
+        "I took downtown elevated trains every morning when I studied in Chicago.",
+        "Every morning when I studied in Chicago, I took downtown elevated trains.",
+        "When I studied in Chicago, every morning I took downtown elevated trains.",
+        "Every morning, I took downtown elevated trains when I studied in Chicago.",
+        "When I studied in downtown Chicago, I took elevated trains every morning.",
+        "I took elevated trains every morning when I studied in downtown Chicago.",
+        "Every morning when I studied in downtown Chicago, I took elevated trains.",
+        "When I studied in downtown Chicago, every morning I took elevated trains.",
+        "Every morning, I took elevated trains when I studied in downtown Chicago."
+      ],
+      "exp": "Thói quen lặp lại trong quãng thời gian học tập đã qua ('When I studied in Chicago') chia quá khứ đơn ('took'). 'Elevated trains' chỉ hệ thống tàu điện trên cao đặc trưng của Chicago.",
+      "trans": "Hồi tôi học ở Chicago, sáng nào tôi cũng đi tàu điện trên cao vào khu trung tâm."
     }
   ]
 }

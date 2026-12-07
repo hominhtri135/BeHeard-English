@@ -4892,6 +4892,981 @@
       "a": "B",
       "exp": "Thói quen lặp đi lặp lại trong một giai đoạn quá khứ đã chấm dứt ('When I lived ... in 2021') chia quá khứ đơn 'shared'. Đừng thấy 'every show' mà chia hiện tại đơn 'share'.",
       "trans": "Hồi năm 2021 khi tôi sống gần rạp chiếu phim trung tâm, nhóm bạn và tôi hay ăn chung đĩa nacho đầy ắp topping ở quán ăn đêm sau mỗi suất chiếu."
+    },
+    {
+      "id": "pas_mc_0251",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Yesterday morning, I ____ my transit card at the Ben Thanh metro turnstile and hurried down to the platform.",
+      "opts": [
+        "tapped",
+        "taped",
+        "tap",
+        "tapping"
+      ],
+      "a": "A",
+      "exp": "Mốc thời gian quá khứ 'Yesterday morning' và vế sau 'hurried' đòi hỏi quá khứ đơn. 'Tap' (1 âm tiết, kết thúc phụ âm-nguyên âm-phụ âm) phải gấp đôi 'p' thành 'tapped'; đừng nhầm với 'taped' (quá khứ của 'tape' - dán băng dính).",
+      "trans": "Sáng hôm qua, tôi quẹt thẻ tàu ở cổng soát vé ga metro Bến Thành rồi vội chạy xuống sân ga.",
+      "tip": "'Tapped' chỉ có 1 âm tiết đọc /tæpt/ — sau âm vô thanh /p/, đuôi '-ed' phát âm là /t/, khác hẳn với 'taped' /teɪpt/."
+    },
+    {
+      "id": "pas_mc_0252",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_v2",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Did your Australian friend enjoy visiting Saigon last week?\nB: She loved it! My brother ____ her from Tan Son Nhat Airport straight to our dinner table.",
+      "opts": [
+        "drived",
+        "drove",
+        "driven",
+        "drives"
+      ],
+      "a": "B",
+      "exp": "Cuộc trò chuyện kể lại chuyến thăm tuần trước ('last week', 'loved'), nên dùng V2 bất quy tắc của 'drive' là 'drove' (drive – drove – driven). Người học hay thêm '-ed' thành '*drived' hoặc dùng nhầm V3 'driven' đứng một mình.",
+      "trans": "A: Người bạn Úc của cậu có thích chuyến thăm Sài Gòn tuần trước không?\nB: Cô ấy mê lắm! Anh trai tôi chở thẳng cô ấy từ sân bay Tân Sơn Nhất về mâm cơm nhà luôn."
+    },
+    {
+      "id": "pas_mc_0253",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Halfway through our road trip to Santa Barbara last Sunday, we ____ at a roadside diner for pancakes and black coffee.",
+      "opts": [
+        "stop",
+        "stoped",
+        "stopped",
+        "stopping"
+      ],
+      "a": "C",
+      "exp": "Với mốc quá khứ đã kết thúc 'last Sunday', chia động từ 'stop' sang quá khứ đơn bằng cách gấp đôi 'p' rồi thêm '-ed': 'stopped'. Lỗi chính tả rất phổ biến là quên gấp đôi phụ âm cuối thành '*stoped'.",
+      "trans": "Giữa chuyến lái xe đường dài đi Santa Barbara Chủ nhật trước, tụi tôi ghé một quán ăn ven đường ăn bánh pancake và uống cà phê đen.",
+      "tip": "'Stopped' là 1 âm tiết /stɑːpt/ (đuôi '-ed' đọc /t/ sau âm /p/ vô thanh), tuyệt đối không tách thành 2 âm tiết."
+    },
+    {
+      "id": "pas_mc_0254",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "to_be",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "The hotel desk chair in Dallas ____ surprisingly comfortable during my three-hour Zoom workshop last Tuesday.",
+      "opts": [
+        "were",
+        "is",
+        "be",
+        "was"
+      ],
+      "a": "D",
+      "exp": "Chủ ngữ số ít 'The hotel desk chair' đi cùng mốc quá khứ 'last Tuesday' dùng 'was'. Không dùng 'were' cho danh từ số ít và không dùng 'is' cho sự việc đã kết thúc.",
+      "trans": "Chiếc ghế làm việc trong phòng khách sạn ở Dallas hôm thứ Ba tuần trước êm bất ngờ suốt buổi hội thảo Zoom ba tiếng của tôi."
+    },
+    {
+      "id": "pas_mc_0255",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "yn_question",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: ____ you book the sleeper bus to Da Lat for our class trip yesterday?\nB: Yes, I reserved six lower bunks online right after lecture.",
+      "opts": [
+        "Did",
+        "Were",
+        "Do",
+        "Are"
+      ],
+      "a": "A",
+      "exp": "Câu hỏi Yes/No quá khứ đơn với động từ thường 'book' và mốc 'yesterday' dùng trợ động từ 'Did' ở đầu câu. Không dùng 'Were' trước động từ nguyên mẫu 'book'.",
+      "trans": "A: Hôm qua cậu đã đặt xe giường nằm đi Đà Lạt cho chuyến đi của lớp chưa?\nB: Rồi, mình đặt sáu giường tầng dưới trên mạng ngay sau buổi học.",
+      "tip": "'Reserved' có 2 âm tiết nhấn âm hai /rɪˈzɜːrvd/ — giữ âm /r/ cong lưỡi kiểu Mỹ và khép đuôi '-ed' bằng /d/ nhẹ sau /v/."
+    },
+    {
+      "id": "pas_mc_0256",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Our flight from Noi Bai to Da Nang finally ____ right after the ground crew cleared the runway last night.",
+      "opts": [
+        "board",
+        "boarded",
+        "boarding",
+        "boards"
+      ],
+      "a": "B",
+      "exp": "Có mốc thời gian 'last night' và mệnh đề quá khứ 'cleared', nên chia quá khứ đơn có quy tắc 'boarded' (lên máy bay). Đừng để nguyên mẫu 'board' hay V-ing thiếu trợ động từ.",
+      "trans": "Tối qua chuyến bay từ Nội Bài đi Đà Nẵng của chúng tôi cuối cùng cũng cho hành khách lên máy bay ngay sau khi đội mặt đất dọn xong đường băng."
+    },
+    {
+      "id": "pas_mc_0257",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_v2",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Huy ____ a bright orange luggage strap at the department store two days ago so he could spot his bag fast.",
+      "opts": [
+        "buyed",
+        "buys",
+        "bought",
+        "buying"
+      ],
+      "a": "C",
+      "exp": "Cụm 'two days ago' luôn đi với thì quá khứ đơn. Dạng V2 bất quy tắc của 'buy' là 'bought' (buy – bought – bought), tuyệt đối không viết '*buyed'.",
+      "trans": "Hai ngày trước Huy đã mua một dây đai vali màu cam chói ở trung tâm thương mại để dễ nhận ra túi của mình nhanh hơn.",
+      "tip": "'Luggage' có 2 âm tiết nhấn âm đầu /ˈlʌɡɪdʒ/ (không đếm được trong tiếng Anh — nói 'a piece of luggage', không thêm '-s' thành '*luggages')."
+    },
+    {
+      "id": "pas_mc_0258",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "negative",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: How did your legs feel after landing in New York last Friday morning?\nB: Pretty stiff! I ____ on the red-eye flight from Seattle at all.",
+      "opts": [
+        "didn't slept",
+        "wasn't sleep",
+        "don't sleep",
+        "didn't sleep"
+      ],
+      "a": "D",
+      "exp": "Câu phủ định quá khứ đơn với động từ thường dùng 'didn't + V1 nguyên mẫu': 'didn't sleep'. Hai lỗi rất hay gặp là chia quá khứ hai lần ('*didn't slept') hoặc mượn nhầm 'wasn't' ('*wasn't sleep').",
+      "trans": "A: Sáng thứ Sáu tuần trước đáp xuống New York chân cậu thấy sao?\nB: Cứng đơ luôn! Mình chẳng ngủ được chút nào trên chuyến bay đêm từ Seattle."
+    },
+    {
+      "id": "pas_mc_0259",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "to_be",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Both ferry docks in Seattle ____ hidden behind thick morning fog last Saturday.",
+      "opts": [
+        "was",
+        "are",
+        "were",
+        "did"
+      ],
+      "a": "C",
+      "exp": "Chủ ngữ số nhiều 'Both ferry docks' kết hợp mốc quá khứ 'last Saturday' cần 'were'. Không dùng 'was' cho chủ ngữ số nhiều và không dùng 'did' trước tính từ/phân từ 'hidden'.",
+      "trans": "Thứ Bảy tuần trước cả hai bến phà ở Seattle đều khuất sau lớp sương mù sáng dày đặc.",
+      "tip": "'Ferry' có 2 âm tiết nhấn âm đầu /ˈferi/, phát âm mượt với âm /e/ ngắn và chữ 'r' cong lưỡi kiểu Mỹ."
+    },
+    {
+      "id": "pas_mc_0260",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "We ____ along the Lantern Street riverbank in Hoi An after dinner last Thursday and listened to folk singers.",
+      "opts": [
+        "stroll",
+        "strolling",
+        "strolls",
+        "strolled"
+      ],
+      "a": "D",
+      "exp": "Mốc quá khứ 'last Thursday' song song với động từ 'listened' yêu cầu quá khứ đơn 'strolled' (đi dạo thong thả).",
+      "trans": "Tối thứ Năm tuần trước sau bữa ăn, chúng tôi tản bộ dọc bờ sông phố đèn lồng ở Hội An và nghe hát dân ca."
+    },
+    {
+      "id": "pas_mc_0261",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "negative",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Where is the gray umbrella you took to Hue last weekend?\nB: Probably still in my duffel bag — I ____ my luggage yesterday evening.",
+      "opts": [
+        "didn't unpacked",
+        "didn't unpack",
+        "wasn't unpack",
+        "don't unpack"
+      ],
+      "a": "B",
+      "exp": "Phủ định quá khứ đơn với 'yesterday evening' dùng 'didn't + V1': 'didn't unpack'. Sau 'didn't', luôn bỏ đuôi '-ed' của động từ chính.",
+      "trans": "A: Cây dù màu xám cậu mang đi Huế cuối tuần trước đâu rồi?\nB: Chắc vẫn trong túi trống — tối qua mình chưa dỡ hành lý ra.",
+      "tip": "'Unpack' có 2 âm tiết nhấn âm hai /ʌnˈpæk/; khi sang quá khứ 'unpacked' /ʌnˈpækt/ vẫn giữ nguyên 2 âm tiết với đuôi /t/."
+    },
+    {
+      "id": "pas_mc_0262",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "was_born",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Our Airbnb host in Chicago ____ in a quiet coastal town in Maine back in 1979.",
+      "opts": [
+        "born",
+        "is born",
+        "was born",
+        "were born"
+      ],
+      "a": "C",
+      "exp": "Nói ai đó sinh ra ở đâu/năm nào trong quá khứ luôn dùng cấu trúc bị động quá khứ 'was/were born'. Chủ ngữ số ít 'Our Airbnb host' đi với 'was born', không dùng 'is born' hay thiếu 'was'.",
+      "trans": "Chủ nhà Airbnb của chúng tôi ở Chicago sinh ra tại một thị trấn ven biển yên bình ở bang Maine vào năm 1979."
+    },
+    {
+      "id": "pas_mc_0263",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_iau",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "While waiting for the coastal train at Da Nang Station yesterday morning, Ben ____ a hot cup of salted coffee.",
+      "opts": [
+        "drink",
+        "drunk",
+        "drinked",
+        "drank"
+      ],
+      "a": "D",
+      "exp": "'Drink' theo nhóm biến đổi nguyên âm 'i – a – u' (drink – drank – drunk). Với mốc 'yesterday morning', dùng V2 'drank', không dùng V3 'drunk' hay '*drinked'.",
+      "trans": "Sáng hôm qua trong lúc chờ chuyến tàu ven biển ở ga Đà Nẵng, Ben đã uống một ly cà phê muối nóng.",
+      "tip": "'Salted' có 2 âm tiết nhấn âm đầu /ˈsɔːltɪd/ — vì 'salt' kết thúc bằng âm /t/, đuôi '-ed' đọc rõ thành một âm tiết /ɪd/."
+    },
+    {
+      "id": "pas_mc_0264",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "wh_question",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: When ____ your visiting client from Tokyo at the hotel lobby yesterday?\nB: Right at 4 PM, and we walked straight over to the office.",
+      "opts": [
+        "did you meet",
+        "did you met",
+        "you met",
+        "were you meet"
+      ],
+      "a": "A",
+      "exp": "Câu hỏi Wh- về thời gian trong quá khứ đơn có cấu trúc: Wh- + did + S + V1 ('When did you meet'). Tránh lỗi quên đảo 'did' ('*you met') hoặc giữ V2 sau 'did' ('*did you met').",
+      "trans": "A: Hôm qua cậu gặp vị khách từ Tokyo đến thăm ở sảnh khách sạn lúc mấy giờ?\nB: Đúng 4 giờ chiều, rồi tụi mình đi bộ thẳng sang văn phòng."
+    },
+    {
+      "id": "pas_mc_0265",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Our architecture class ____ the historic train depot downtown last Friday to sketch its arched glass roof.",
+      "opts": [
+        "visit",
+        "visiting",
+        "visited",
+        "visits"
+      ],
+      "a": "C",
+      "exp": "Cụm thời gian 'last Friday' chỉ chuyến đi thực tế đã kết thúc, nên dùng quá khứ đơn có quy tắc 'visited'.",
+      "trans": "Thứ Sáu tuần trước lớp kiến trúc của chúng tôi đã đến thăm nhà ga tàu cổ ở trung tâm để ký họa mái kính hình vòm.",
+      "tip": "'Visited' có 3 âm tiết nhấn âm đầu /ˈvɪzɪɾɪd/ — trong giọng Mỹ tự nhiên, chữ 't' vỗ nhẹ thành âm /ɾ/ và đuôi '-ed' thêm âm tiết /ɪd/."
+    },
+    {
+      "id": "pas_mc_0266",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "there_was_were",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "____ an extra security lane open for families with strollers at O'Hare Airport yesterday afternoon.",
+      "opts": [
+        "There were",
+        "There is",
+        "There have",
+        "There was"
+      ],
+      "a": "D",
+      "exp": "Danh từ theo sau là số ít ('an extra security lane') và có mốc quá khứ 'yesterday afternoon', nên dùng 'There was'. Không dùng 'There were' cho danh từ số ít.",
+      "trans": "Chiều hôm qua ở sân bay O'Hare có mở thêm một làn kiểm tra an ninh cho các gia đình mang xe đẩy em bé."
+    },
+    {
+      "id": "pas_mc_0267",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_v2",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Do you still need the car rental receipt from last Sunday's road trip?\nB: Yes, please! I ____ only thirty dollars for that compact sedan.",
+      "opts": [
+        "paid",
+        "payed",
+        "pay",
+        "paying"
+      ],
+      "a": "A",
+      "exp": "Dạng quá khứ đơn bất quy tắc của 'pay' là 'paid' (pay – paid – paid), không viết '*payed'. Chuyến thuê xe 'last Sunday' đã kết thúc nên chia quá khứ đơn.",
+      "trans": "A: Cậu còn cần biên lai thuê xe từ chuyến đi đường dài Chủ nhật trước không?\nB: Có chứ! Mình chỉ trả có ba mươi đô cho chiếc sedan cỡ nhỏ đó thôi.",
+      "tip": "'Receipt' có 2 âm tiết nhấn âm hai /rɪˈsiːt/ — chữ 'p' hoàn toàn câm, đừng đọc là /rɪˈsiːpt/."
+    },
+    {
+      "id": "pas_mc_0268",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_v2",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "During our weekend stay in Nha Trang last month, Mai ____ fifteen laps in the rooftop pool before breakfast.",
+      "opts": [
+        "swimmed",
+        "swam",
+        "swum",
+        "swims"
+      ],
+      "a": "B",
+      "exp": "Với mốc quá khứ 'last month', động từ bất quy tắc 'swim' chia V2 là 'swam' (swim – swam – swum). Tránh thêm '-ed' ('*swimmed') hoặc dùng nhầm V3 'swum'.",
+      "trans": "Trong chuyến nghỉ cuối tuần ở Nha Trang tháng trước, Mai đã bơi mười lăm vòng hồ bơi sân thượng trước bữa sáng."
+    },
+    {
+      "id": "pas_mc_0269",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Heavy afternoon rain ____ our sunset harbor cruise in San Diego by forty minutes last Saturday.",
+      "opts": [
+        "delayed",
+        "delay",
+        "delaying",
+        "delaid"
+      ],
+      "a": "A",
+      "exp": "Động từ 'delay' kết thúc bằng nguyên âm 'a' + 'y', nên khi thêm '-ed' giữ nguyên 'y' thành 'delayed' (không đổi sang 'i'). Mốc 'last Saturday' yêu cầu quá khứ đơn.",
+      "trans": "Cơn mưa lớn buổi chiều thứ Bảy tuần trước đã làm chuyến du thuyền ngắm hoàng hôn trên vịnh ở San Diego bị trễ bốn mươi phút.",
+      "tip": "'Delayed' có 2 âm tiết nhấn âm hai /dɪˈleɪd/ — sau nguyên âm đôi /eɪ/, đuôi '-ed' khép bằng âm /d/ êm, không thêm âm tiết."
+    },
+    {
+      "id": "pas_mc_0270",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_ew",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Did your exchange buddy enjoy the kite festival on Vung Tau beach last weekend?\nB: Totally! He ____ a giant handmade dragon kite for almost an hour.",
+      "opts": [
+        "flied",
+        "flown",
+        "fly",
+        "flew"
+      ],
+      "a": "D",
+      "exp": "'Fly' đổi sang quá khứ đơn bất quy tắc là 'flew' (fly – flew – flown). Không dùng '*flied' (lỗi quy tắc hóa) hay V3 'flown' đứng một mình.",
+      "trans": "A: Người bạn trao đổi của cậu có thích lễ hội thả diều ở bãi biển Vũng Tàu cuối tuần trước không?\nB: Quá thích luôn! Cậu ấy thả con diều rồng làm thủ công khổng lồ suốt gần một tiếng."
+    },
+    {
+      "id": "pas_mc_0271",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "time_expression",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "My roommate renewed his expired passport at the city office three weeks ____.",
+      "opts": [
+        "before",
+        "since",
+        "ago",
+        "last"
+      ],
+      "a": "C",
+      "exp": "Cụm '[khoảng thời gian] + ago' ('three weeks ago') dùng với quá khứ đơn để tính lùi từ hiện tại. Không dùng 'since' sau khoảng thời gian hay 'last' ở cuối cụm.",
+      "trans": "Bạn cùng phòng tôi đã gia hạn hộ chiếu hết hạn tại cơ quan thành phố cách đây ba tuần.",
+      "tip": "'Renewed' có 2 âm tiết nhấn âm hai /rɪˈnuːd/ — giọng Mỹ đọc thẳng /nuːd/ (không cần chèn /j/ như giọng Anh)."
+    },
+    {
+      "id": "pas_mc_0272",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "My parents ____ our Canadian uncle's two heavy suitcases up the narrow townhouse stairs last night.",
+      "opts": [
+        "carryed",
+        "carry",
+        "carrying",
+        "carried"
+      ],
+      "a": "D",
+      "exp": "'Carry' kết thúc bằng phụ âm 'r' + 'y', nên phải đổi 'y → i' rồi thêm '-ed': 'carried'. Không giữ nguyên 'y' thành '*carryed'.",
+      "trans": "Tối hôm qua ba mẹ tôi đã khiêng hai chiếc vali nặng của chú tôi từ Canada lên cầu thang nhà phố hẹp."
+    },
+    {
+      "id": "pas_mc_0273",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "to_be",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "The waiter at our boutique hotel bistro ____ super helpful when we asked for directions last night.",
+      "opts": [
+        "was",
+        "were",
+        "did",
+        "is"
+      ],
+      "a": "A",
+      "exp": "Chủ ngữ số ít 'The waiter' đi với tính từ 'super helpful' trong ngữ cảnh quá khứ ('asked', 'last night') dùng 'was'.",
+      "trans": "Anh phục vụ ở quán ăn trong khách sạn nhỏ của chúng tôi tối qua rất nhiệt tình khi tụi tôi hỏi đường.",
+      "tip": "'Waiter' có 2 âm tiết nhấn âm đầu /ˈweɪɾər/ — trong giọng Mỹ, chữ 't' giữa hai nguyên âm vỗ nhẹ thành /ɾ/."
+    },
+    {
+      "id": "pas_mc_0274",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "negative",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Did the hotel receptionist print your itemized tax invoice this morning?\nB: No, she ____ it because the lobby printer ran out of toner right before checkout.",
+      "opts": [
+        "didn't printed",
+        "didn't print",
+        "wasn't print",
+        "doesn't print"
+      ],
+      "a": "B",
+      "exp": "Mệnh đề quá khứ 'ran out of toner' và câu hỏi 'Did ... print ... this morning?' xác nhận thời điểm đã qua. Phủ định quá khứ đơn dùng 'didn't + V1' ('didn't print'), tuyệt đối không giữ '-ed'.",
+      "trans": "A: Sáng nay lễ tân khách sạn có in hóa đơn thuế chi tiết cho cậu không?\nB: Không, chị ấy không in được vì máy in ở sảnh hết mực ngay trước lúc trả phòng."
+    },
+    {
+      "id": "pas_mc_0275",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_v2",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Before joining our campus walking tour last Monday, each incoming exchange student ____ a paper map inside their tote bag.",
+      "opts": [
+        "finded",
+        "finds",
+        "finding",
+        "found"
+      ],
+      "a": "D",
+      "exp": "Dạng quá khứ đơn bất quy tắc của 'find' là 'found' (find – found – found), không viết '*finded'. Cụm 'last Monday' chốt rõ thời điểm quá khứ đã hoàn tất.",
+      "trans": "Trước khi tham gia tour đi bộ quanh khuôn viên trường thứ Hai tuần trước, mỗi sinh viên trao đổi mới đều thấy một tấm bản đồ giấy trong túi vải của mình.",
+      "tip": "'Walking' có 2 âm tiết nhấn âm đầu /ˈwɔːkɪŋ/ — chữ 'l' hoàn toàn câm, đừng đọc là /wɔːlkɪŋ/."
+    },
+    {
+      "id": "pas_mc_0276",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "wh_question",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Which baggage carousel ____ after your nonstop flight from Denver landed last night?",
+      "opts": [
+        "did the airline use",
+        "did the airline used",
+        "used the airline",
+        "was the airline use"
+      ],
+      "a": "A",
+      "exp": "'Which baggage carousel' là tân ngữ của 'use', nên câu hỏi quá khứ đơn bắt buộc dùng cấu trúc 'Wh- + did + S + V1': 'did the airline use'. Không giữ '-d' trong 'used' sau 'did'.",
+      "trans": "Tối qua sau khi chuyến bay thẳng từ Denver hạ cánh, hãng hàng không đã dùng băng chuyền hành lý số mấy?"
+    },
+    {
+      "id": "pas_mc_0277",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_invariable",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: That merino wool sweater looks perfect for your trip to Sapa! Was it expensive?\nB: Not at all — it only ____ twenty-eight dollars at the outlet mall yesterday.",
+      "opts": [
+        "costed",
+        "cost",
+        "costs",
+        "costing"
+      ],
+      "a": "B",
+      "exp": "'Cost' thuộc nhóm động từ bất quy tắc giữ nguyên cả ba cột (cost – cost – cost). Đi với 'yesterday', vẫn viết 'cost', tuyệt đối không thêm '-ed' thành '*costed' hay '-s' của hiện tại đơn.",
+      "trans": "A: Chiếc áo len lông cừu đó trông quá hợp cho chuyến đi Sa Pa của cậu! Có đắt không?\nB: Chẳng đắt chút nào — hôm qua ở khu outlet nó chỉ tốn hai mươi tám đô thôi.",
+      "tip": "'Sweater' có 2 âm tiết nhấn âm đầu /ˈsweɾər/ — nguyên âm đầu là /e/ (không đọc /iː/ như 'sweet') và chữ 't' vỗ nhẹ thành /ɾ/ kiểu Mỹ."
+    },
+    {
+      "id": "pas_mc_0278",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_iau",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Our guided sunrise hike up Marble Mountains in Da Nang ____ at 5:45 AM last Wednesday.",
+      "opts": [
+        "begun",
+        "beginned",
+        "began",
+        "begins"
+      ],
+      "a": "C",
+      "exp": "'Begin' biến đổi theo mẫu 'i – a – u': begin – began – begun. Mốc quá khứ 'last Wednesday' bắt buộc dùng V2 'began', không dùng V3 'begun' đứng một mình.",
+      "trans": "Chuyến leo núi Ngũ Hành Sơn ngắm bình minh có hướng dẫn viên ở Đà Nẵng thứ Tư tuần trước bắt đầu lúc 5 giờ 45 sáng."
+    },
+    {
+      "id": "pas_mc_0279",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_ew",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "When the ocean breeze picked up last Sunday afternoon, cool salt spray ____ across the wooden boardwalk.",
+      "opts": [
+        "blowed",
+        "blew",
+        "blown",
+        "blows"
+      ],
+      "a": "B",
+      "exp": "'Blow' đổi '-ow → -ew' ở quá khứ đơn: blow – blew – blown. Với 'picked up' và 'last Sunday afternoon', chọn V2 'blew'.",
+      "trans": "Chiều Chủ nhật tuần trước khi gió biển nổi lên mạnh hơn, làn bụi nước mặn mát lạnh thổi lướt qua lối đi lát gỗ ven biển.",
+      "tip": "'Boardwalk' có 2 âm tiết nhấn âm đầu /ˈbɔːrdwɔːk/ — nhớ giữ âm /r/ cong lưỡi ở 'board' và chữ 'l' câm ở 'walk'."
+    },
+    {
+      "id": "pas_mc_0280",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "yn_question",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: ____ the free audio guide headset at the Chicago art museum yesterday?\nB: Yes, the narrator shared so many cool stories behind the paintings!",
+      "opts": [
+        "Did you borrow",
+        "Did you borrowed",
+        "Were you borrow",
+        "Borrowed you"
+      ],
+      "a": "A",
+      "exp": "Câu hỏi Yes/No quá khứ đơn với động từ thường 'borrow' phải dùng 'Did + S + V1': 'Did you borrow'. Không dùng 'Were' và không giữ '-ed' sau 'Did'.",
+      "trans": "A: Hôm qua ở bảo tàng nghệ thuật Chicago cậu có mượn tai nghe thuyết minh miễn phí không?\nB: Có chứ, người thuyết minh kể bao nhiêu câu chuyện thú vị phía sau các bức tranh!"
+    },
+    {
+      "id": "pas_mc_0281",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_invariable",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Right before locking the apartment yesterday morning, Linh ____ the spare keycard inside the porch lockbox for her guests.",
+      "opts": [
+        "putted",
+        "puts",
+        "putting",
+        "put"
+      ],
+      "a": "D",
+      "exp": "'Put' là động từ bất quy tắc bất biến (put – put – put). Dù có mốc quá khứ 'yesterday morning' và chủ ngữ 'Linh', vẫn dùng 'put', không viết '*putted' hay 'puts'.",
+      "trans": "Ngay trước khi khóa cửa căn hộ sáng hôm qua, Linh đã cất thẻ khóa dự phòng vào hộp khóa ngoài hiên cho khách đến ở.",
+      "tip": "'Locking' có 2 âm tiết nhấn âm đầu /ˈlɑːkɪŋ/; trong quá khứ 'locked' là 1 âm tiết /lɑːkt/ với đuôi /t/ sau âm vô thanh /k/."
+    },
+    {
+      "id": "pas_mc_0282",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "sequence",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Last Saturday morning, Grandpa packed the cooler, checked the tire pressure, and ____ our rental minivan onto the highway.",
+      "opts": [
+        "steered",
+        "steering",
+        "steers",
+        "steer"
+      ],
+      "a": "A",
+      "exp": "Chuỗi hành động nối tiếp trong quá khứ ('packed ... checked ... and ____') phải chia song song ở thì quá khứ đơn: 'steered'.",
+      "trans": "Sáng thứ Bảy tuần trước, ông nội xếp thùng đá, kiểm tra áp suất lốp rồi lái chiếc minivan thuê ra đường cao tốc."
+    },
+    {
+      "id": "pas_mc_0283",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "negative",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Did you get anything from the snack cart on the Amtrak train to Boston yesterday?\nB: No, I ____ hungry because I ate a big breakfast burrito before boarding.",
+      "opts": [
+        "didn't be",
+        "wasn't",
+        "weren't",
+        "am not"
+      ],
+      "a": "B",
+      "exp": "Với tính từ 'hungry' ở quá khứ đơn và chủ ngữ 'I', dùng phủ định của 'be' là 'wasn't'. Tuyệt đối không dùng '*didn't be' hay 'weren't'.",
+      "trans": "A: Hôm qua trên chuyến tàu Amtrak đi Boston cậu có mua gì từ xe đẩy đồ ăn vặt không?\nB: Không, mình không đói vì trước khi lên tàu đã ăn một cuộn burrito bữa sáng to lắm rồi.",
+      "tip": "'Burrito' có 3 âm tiết nhấn âm hai /bəˈriːɾoʊ/ — trong giọng Mỹ, chữ 't' giữa hai nguyên âm vỗ nhẹ thành âm /ɾ/."
+    },
+    {
+      "id": "pas_mc_0284",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "to_be",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Neither the hotel rooftop lounge nor the hallway booths ____ quiet enough for my client interview last Thursday.",
+      "opts": [
+        "was",
+        "is",
+        "were",
+        "be"
+      ],
+      "a": "C",
+      "exp": "Với cấu trúc 'Neither A nor B', động từ chia theo danh từ gần nhất ('the hallway booths' — số nhiều). Kết hợp mốc quá khứ 'last Thursday', chọn 'were'.",
+      "trans": "Thứ Năm tuần trước cả phòng chờ sân thượng khách sạn lẫn mấy buồng ngồi ngoài hành lang đều không đủ yên tĩnh cho buổi phỏng vấn khách hàng của tôi."
+    },
+    {
+      "id": "pas_mc_0285",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "subject_question",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Who ____ our visiting professors from Seoul around the War Remnants Museum last Friday?",
+      "opts": [
+        "did show",
+        "showed",
+        "was show",
+        "showing"
+      ],
+      "a": "B",
+      "exp": "Khi 'Who' làm chủ ngữ trong câu hỏi quá khứ đơn, chia thẳng động từ ở V2 ('showed'), không chèn trợ động từ 'did' ('*Who did show').",
+      "trans": "Thứ Sáu tuần trước ai đã dẫn các giáo sư từ Seoul sang thăm đi tham quan Bảo tàng Chứng tích Chiến tranh vậy?",
+      "tip": "'Museum' có 3 âm tiết nhấn âm hai /mjuˈziːəm/ — đừng nhấn sai sang âm đầu hay bỏ mất âm tiết /ə/ cuối."
+    },
+    {
+      "id": "pas_mc_0286",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_v2",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: You made it back from Phu Quoc so quickly! How was the check-in line yesterday?\nB: Super smooth, though I almost ____ my sunglasses at the security tray.",
+      "opts": [
+        "leaved",
+        "leave",
+        "left",
+        "leaving"
+      ],
+      "a": "C",
+      "exp": "Dạng quá khứ đơn bất quy tắc của 'leave' (bỏ quên/rời đi) là 'left' (leave – left – left). Không thêm '-ed' thành '*leaved'.",
+      "trans": "A: Cậu từ Phú Quốc về nhanh thế! Hôm qua hàng làm thủ tục sao rồi?\nB: Mượt lắm, chỉ có điều mình suýt bỏ quên kính râm ở khay soi chiếu an ninh."
+    },
+    {
+      "id": "pas_mc_0287",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "time_expression",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "We picked up two ceramic coffee mugs at the museum gift shop ____ October during our trip to Portland.",
+      "opts": [
+        "on",
+        "at",
+        "ago",
+        "in"
+      ],
+      "a": "D",
+      "exp": "Trước tên tháng đứng một mình ('October') dùng giới từ 'in' ('in October'). 'On' dùng cho ngày cụ thể, còn 'at' dùng cho giờ.",
+      "trans": "Tháng Mười trong chuyến đi Portland, tụi tôi đã mua hai chiếc cốc cà phê gốm ở cửa hàng quà lưu niệm của bảo tàng.",
+      "tip": "'Picked' là 1 âm tiết /pɪkt/ (đuôi '-ed' đọc /t/ sau /k/ vô thanh); khi nối với 'up', người Mỹ đọc liền mạch 'picked up' /pɪktʌp/."
+    },
+    {
+      "id": "pas_mc_0288",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "After sitting in a cramped middle seat for five hours yesterday, Nora ____ her shoulders beside Gate B4.",
+      "opts": [
+        "stretched",
+        "stretch",
+        "stretching",
+        "stretchs"
+      ],
+      "a": "A",
+      "exp": "Mốc quá khứ 'yesterday' đòi hỏi chia 'stretch' thành quá khứ đơn có quy tắc 'stretched' (giãn cơ).",
+      "trans": "Sau khi ngồi năm tiếng ở chiếc ghế giữa chật chội hôm qua, Nora đứng giãn vai ngay cạnh cửa B4."
+    },
+    {
+      "id": "pas_mc_0289",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "there_was_were",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Did your mountain cabin get snowed in during last weekend's storm?\nB: Almost! ____ fallen pine branches all over the driveway on Sunday morning.",
+      "opts": [
+        "There was",
+        "It had",
+        "There are",
+        "There were"
+      ],
+      "a": "D",
+      "exp": "Danh từ số nhiều 'fallen pine branches' kết hợp thời gian quá khứ ('last weekend's storm') dùng 'There were'. Người Việt hay dịch từng chữ 'có' thành '*It had', nhưng tiếng Anh phải dùng 'There was/were'.",
+      "trans": "A: Căn nhà gỗ trên núi của cậu có bị tuyết chắn kín trong trận bão cuối tuần trước không?\nB: Suýt nữa thì có! Sáng Chủ nhật cành thông gãy rụng khắp lối xe vào nhà.",
+      "tip": "'Cabin' có 2 âm tiết nhấn âm đầu /ˈkæbɪn/; còn 'storm' là 1 âm tiết /stɔːrm/ với âm /r/ cong lưỡi rõ kiểu Mỹ."
+    },
+    {
+      "id": "pas_mc_0290",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_v2",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "While riding the sightseeing trolley through Old Town San Diego last spring, we ____ dozens of bright murals.",
+      "opts": [
+        "seed",
+        "seen",
+        "saw",
+        "seeing"
+      ],
+      "a": "C",
+      "exp": "'See' có V2 bất quy tắc là 'saw' (see – saw – seen). Không dùng V3 'seen' đứng một mình làm động từ chính hay '*seed'.",
+      "trans": "Mùa xuân năm ngoái khi đi xe tham quan qua khu Phố Cổ San Diego, chúng tôi đã thấy hàng chục bức tranh tường rực rỡ."
+    },
+    {
+      "id": "pas_mc_0291",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "yn_question",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "____ your neighbor water the porch plants while you were traveling in Japan last month?",
+      "opts": [
+        "Was",
+        "Does",
+        "Did",
+        "Were"
+      ],
+      "a": "C",
+      "exp": "'Water' ở đây là động từ thường (tưới cây), có mốc quá khứ 'last month', nên câu hỏi Yes/No dùng trợ động từ 'Did'. Đừng nhầm 'water' là danh từ rồi chọn 'Was'.",
+      "trans": "Tháng trước khi cậu đi du lịch Nhật Bản, hàng xóm có tưới giúp mấy chậu cây ngoài hiên không?",
+      "tip": "'Water' có 2 âm tiết nhấn âm đầu /ˈwɔːɾər/ (hoặc /ˈwɑːɾər/) — trong giọng Mỹ, chữ 't' vỗ nhẹ thành âm /ɾ/."
+    },
+    {
+      "id": "pas_mc_0292",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "negative",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Did the twins like the small motel room outside Yosemite last July?\nB: They loved the bunk beds, even though the thin pillows ____ very comfy.",
+      "opts": [
+        "wasn't",
+        "weren't",
+        "didn't be",
+        "aren't"
+      ],
+      "a": "B",
+      "exp": "Chủ ngữ số nhiều 'the thin pillows' đứng trước tính từ 'comfy' trong câu chuyện 'last July' cần 'weren't'. Không dùng 'wasn't' cho danh từ số nhiều.",
+      "trans": "A: Cặp song sinh có thích phòng nhà nghỉ nhỏ bên ngoài công viên Yosemite tháng Bảy năm ngoái không?\nB: Hai đứa mê giường tầng lắm, dù mấy chiếc gối mỏng không êm cho lắm."
+    },
+    {
+      "id": "pas_mc_0293",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_iau",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "When the harbor tour bell ____ at noon yesterday, we quickly finished our iced lattes and ran to Pier 7.",
+      "opts": [
+        "rung",
+        "ringed",
+        "rings",
+        "rang"
+      ],
+      "a": "D",
+      "exp": "'Ring' chia theo nhóm 'i – a – u': ring – rang – rung. Với 'yesterday' và 'finished', chọn V2 'rang', tránh dùng V3 'rung' hoặc '*ringed'.",
+      "trans": "Trưa hôm qua khi chuông gọi khách tour vịnh reo lên, tụi tôi vội uống hết ly latte đá rồi chạy ra bến số 7.",
+      "tip": "'Finished' có 2 âm tiết nhấn âm đầu /ˈfɪnɪʃt/ — sau âm vô thanh /ʃ/, đuôi '-ed' đọc thành /t/ gọn, không tách thêm âm tiết."
+    },
+    {
+      "id": "pas_mc_0294",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "sequence",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "At the rental counter in Phoenix yesterday, Carla showed her driver's license, signed the waiver, and ____ the SUV keys in her blazer pocket.",
+      "opts": [
+        "slid",
+        "slided",
+        "slide",
+        "sliding"
+      ],
+      "a": "A",
+      "exp": "Chuỗi ba hành động quá khứ nối tiếp ('showed ... signed ... and ____') yêu cầu V2 bất quy tắc của 'slide' là 'slid' (slide – slid – slid), không viết '*slided'.",
+      "trans": "Hôm qua tại quầy thuê xe ở Phoenix, Carla xuất trình bằng lái, ký giấy xác nhận rồi đút chùm chìa khóa chiếc SUV vào túi áo blazer."
+    },
+    {
+      "id": "pas_mc_0295",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "wh_question",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "How much extra luggage weight ____ before their study-abroad flight departed Hanoi last August?",
+      "opts": [
+        "paid the students for",
+        "the students paid for",
+        "did the students pay for",
+        "did the students paid for"
+      ],
+      "a": "C",
+      "exp": "Câu hỏi Wh- về tân ngữ của giới từ ('How much extra luggage weight ... for') ở quá khứ đơn bắt buộc đảo 'did' trước chủ ngữ và trả động từ về nguyên mẫu: 'did the students pay for'.",
+      "trans": "Tháng Tám năm ngoái các sinh viên đã phải trả thêm tiền cho bao nhiêu ký hành lý quá cước trước khi chuyến bay du học rời Hà Nội?",
+      "tip": "'Departed' có 3 âm tiết nhấn âm hai /dɪˈpɑːrɾɪd/ — giữ âm /r/ cong lưỡi và vỗ nhẹ chữ 't' thành /ɾ/ trước đuôi /ɪd/."
+    },
+    {
+      "id": "pas_mc_0296",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "past_habit",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Do you still buy paper train passes whenever you visit Tokyo?\nB: No, I use my phone now. Back in 2018, I always ____ exact coins at the ticket machine.",
+      "opts": [
+        "carry",
+        "carried",
+        "carrying",
+        "carries"
+      ],
+      "a": "B",
+      "exp": "Dù có trạng từ 'always', cụm 'Back in 2018' neo thói quen này trong quá khứ đã chấm dứt (nay đã đổi sang dùng điện thoại), nên phải chia quá khứ đơn 'carried', không chia hiện tại đơn 'carry'.",
+      "trans": "A: Cậu vẫn mua vé tàu giấy mỗi lần sang Tokyo à?\nB: Không, giờ mình dùng điện thoại rồi. Hồi năm 2018 mình lúc nào cũng mang sẵn tiền xu lẻ để trả ở máy bán vé."
+    },
+    {
+      "id": "pas_mc_0297",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_v2",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "At the crowded airport duty-free aisle last Friday, Tuan accidentally bumped a display rack and ____ a tiny snow globe before it hit the floor.",
+      "opts": [
+        "caught",
+        "catched",
+        "catch",
+        "catching"
+      ],
+      "a": "A",
+      "exp": "Song song với 'bumped' trong tình huống 'last Friday', dùng V2 bất quy tắc của 'catch' là 'caught' (catch – caught – caught), không viết '*catched'.",
+      "trans": "Thứ Sáu tuần trước ở lối đi cửa hàng miễn thuế đông đúc tại sân bay, Tuấn vô tình quệt trúng kệ trưng bày và kịp chụp lấy một quả cầu tuyết nhỏ trước khi nó rơi xuống sàn.",
+      "tip": "'Aisle' chỉ có 1 âm tiết đọc /aɪl/ (chữ 's' hoàn toàn câm), đồng âm với 'I'll' — hay dùng cho 'aisle seat' (ghế lối đi) hoặc lối đi trong cửa hàng."
+    },
+    {
+      "id": "pas_mc_0298",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "sequence",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "After the overnight ferry rocked heavily last month, Diego stepped onto the dock, drank cold ginger ale, and finally ____ steady again.",
+      "opts": [
+        "feeled",
+        "feel",
+        "falls",
+        "felt"
+      ],
+      "a": "D",
+      "exp": "Ba hành động liên tiếp ở quá khứ ('stepped ... drank ... and felt') dùng V2 bất quy tắc của 'feel' là 'felt' (feel – felt – felt). Tránh lỗi '*feeled' hoặc nhầm nghĩa với 'fall'.",
+      "trans": "Tháng trước sau khi chiếc phà đêm chao đảo mạnh, Diego bước lên cầu tàu, uống nước gừng lạnh và cuối cùng cũng thấy vững người trở lại."
+    },
+    {
+      "id": "pas_mc_0299",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_ew",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Before crossing to Cat Ba Island last November, our boat captain checked the radar and ____ a squall would pass quickly.",
+      "opts": [
+        "knowed",
+        "knew",
+        "known",
+        "knows"
+      ],
+      "a": "B",
+      "exp": "'Know' theo mẫu '-ow → -ew' ở quá khứ đơn: know – knew – known. Kết hợp 'checked' và 'last November', chọn V2 'knew'.",
+      "trans": "Tháng Mười Một năm ngoái trước khi chạy sang đảo Cát Bà, thuyền trưởng xem ra-đa và biết ngay cơn giông nhỏ sẽ tan nhanh.",
+      "tip": "'Island' có 2 âm tiết nhấn âm đầu /ˈaɪlənd/ — chữ 's' hoàn toàn câm; còn 'knew' /nuː/ có chữ 'k' câm và đồng âm với 'new' trong tiếng Anh Mỹ."
+    },
+    {
+      "id": "pas_mc_0300",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "past_habit",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Every summer during my childhood in the 2000s, my family ____ postcards from highway rest stops and taped them inside our hallway.",
+      "opts": [
+        "buy",
+        "buying",
+        "collected",
+        "collects"
+      ],
+      "a": "C",
+      "exp": "Thói quen lặp đi lặp lại trong giai đoạn quá khứ đã khép lại ('during my childhood in the 2000s') và song song với 'taped' phải chia quá khứ đơn 'collected'. Đừng thấy 'Every summer' mà chọn hiện tại đơn.",
+      "trans": "Mỗi mùa hè thời thơ ấu những năm 2000, nhà tôi đều sưu tầm bưu thiếp từ các trạm dừng cao tốc rồi dán đầy dọc hành lang."
     }
   ]
 }
