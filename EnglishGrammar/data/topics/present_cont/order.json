@@ -4959,6 +4959,1275 @@
       "exp": "Chủ ngữ số ít 'Our neighborhood courier' đi với 'is constantly arriving' (bỏ '-e' ở 'arrive'), kết hợp 'right during Saturday afternoon downpours!' tạo sắc thái than phiền tự nhiên.",
       "trans": "Anh giao hàng khu mình cứ liên tục tới đúng lúc trời đổ mưa rào chiều thứ Bảy!",
       "tip": "Từ 'Saturday' (/ˈsæɾərdeɪ/, 3 âm tiết) trong tiếng Mỹ bật flap-T /ɾ/ nhẹ và uốn lưỡi rõ âm /r/ ở giữa; còn 'courier' đọc là /ˈkʊriər/ (3 âm tiết)."
+    },
+    {
+      "id": "pc_order_0201",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "now_cue",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "rinsing",
+        "now",
+        "spinach",
+        "fresh",
+        "I'm",
+        "right",
+        "baby"
+      ],
+      "a": "I'm rinsing fresh baby spinach right now.",
+      "altAnswers": [
+        "Right now, I'm rinsing fresh baby spinach."
+      ],
+      "exp": "Câu khẳng định hiện tại tiếp diễn: S + am + V-ing + cụm danh từ ('fresh baby spinach') + 'right now'. Lưu ý bỏ '-e' câm ở 'rinse' → 'rinsing'; cụm 'Right now,' có thể đảo lên đầu câu.",
+      "trans": "Mình đang rửa rau chân vịt non tươi ngay lúc này.",
+      "tip": "Từ 'spinach' (/ˈspɪnɪtʃ/, 2 âm tiết) kết thúc bằng âm /tʃ/ (như 'ch'), không đọc là 'spi-nách' với âm /k/."
+    },
+    {
+      "id": "pc_order_0202",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "now_cue",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "topping",
+        "cinnamon",
+        "is",
+        "cold",
+        "barista",
+        "our",
+        "brew",
+        "foam",
+        "with"
+      ],
+      "a": "Our barista is topping cold brew with cinnamon foam.",
+      "exp": "Chủ ngữ số ít 'Our barista' đi với 'is topping' (gấp đôi 'p' ở 'top' theo quy tắc CVC) theo mẫu 'top A with B' (phủ lớp kem bọt quế lên cà phê ủ lạnh).",
+      "trans": "Nhân viên pha chế của tụi mình đang phủ lớp bọt quế lên ly cà phê ủ lạnh.",
+      "tip": "Từ 'cinnamon' (/ˈsɪnəmən/, 3 âm tiết) nhấn âm đầu tiên, hai âm sau lướt nhẹ thành /ə/."
+    },
+    {
+      "id": "pc_order_0203",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "now_cue",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "water",
+        "chilling",
+        "after",
+        "coconut",
+        "soccer",
+        "Hannah",
+        "is",
+        "practice"
+      ],
+      "a": "Hannah is chilling coconut water after soccer practice.",
+      "altAnswers": [
+        "After soccer practice, Hannah is chilling coconut water."
+      ],
+      "exp": "Trật tự chuẩn: 'Hannah' + 'is chilling' + 'coconut water' + 'after soccer practice'. Có thể đảo cụm 'After soccer practice,' lên đầu câu kèm dấu phẩy.",
+      "trans": "Hannah đang ướp lạnh nước dừa sau buổi tập bóng đá.",
+      "tip": "Từ 'water' (/ˈwɔːɾər/, 2 âm tiết) trong tiếng Mỹ bật flap-T /ɾ/ nhẹ như âm 'đ' lướt và uốn lưỡi rõ âm /r/ cuối."
+    },
+    {
+      "id": "pc_order_0204",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "now_cue",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "labels",
+        "checking",
+        "nutrition",
+        "they're",
+        "oatmeal",
+        "now",
+        "on",
+        "right",
+        "jars"
+      ],
+      "a": "They're checking nutrition labels on oatmeal jars right now.",
+      "altAnswers": [
+        "Right now, they're checking nutrition labels on oatmeal jars."
+      ],
+      "exp": "Cụm 'They're checking' + tân ngữ 'nutrition labels on oatmeal jars' + 'right now'. Danh từ ghép 'nutrition labels' đặt 'nutrition' trước 'labels'.",
+      "trans": "Họ đang kiểm tra nhãn dinh dưỡng trên mấy hũ yến mạch ngay lúc này.",
+      "tip": "Từ 'nutrition' (/nuːˈtrɪʃən/, 3 âm tiết) trong tiếng Mỹ thường đọc âm đầu /nuː/ gọn gàng và nhấn âm hai '-TRI-'."
+    },
+    {
+      "id": "pc_order_0205",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "now_cue",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "broth",
+        "boiling",
+        "pot",
+        "inside",
+        "hot",
+        "spicy",
+        "is",
+        "tonight"
+      ],
+      "a": "Spicy hot pot broth is boiling inside tonight.",
+      "altAnswers": [
+        "Tonight, spicy hot pot broth is boiling inside.",
+        "Inside, spicy hot pot broth is boiling tonight."
+      ],
+      "exp": "Chủ ngữ không đếm được 'Spicy hot pot broth' đi với 'is boiling', theo sau là trạng từ nơi chốn 'inside' rồi mới đến thời gian 'tonight'.",
+      "trans": "Nước dùng lẩu cay đang sôi ở bên trong tối nay."
+    },
+    {
+      "id": "pc_order_0206",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "ing_spelling",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "dicing",
+        "avocados",
+        "for",
+        "lunch",
+        "is",
+        "ripe",
+        "Luke",
+        "now"
+      ],
+      "a": "Luke is dicing ripe avocados for lunch now.",
+      "altAnswers": [
+        "Now, Luke is dicing ripe avocados for lunch.",
+        "Luke is now dicing ripe avocados for lunch."
+      ],
+      "exp": "'Dice' bỏ '-e' câm → 'dicing' (cắt hạt lựu). Trật tự: S + 'is dicing' + 'ripe avocados' + 'for lunch' + 'now'.",
+      "trans": "Bây giờ Luke đang cắt hạt lựu những quả bơ chín cho bữa trưa.",
+      "tip": "Từ 'avocados' (/ˌævəˈkɑːdoʊz/, 4 âm tiết) nhấn âm ba '-CA-' và kết thúc bằng âm /z/."
+    },
+    {
+      "id": "pc_order_0207",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "ing_spelling",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "sipping",
+        "green",
+        "jasmine",
+        "tea",
+        "between",
+        "we're",
+        "Zoom",
+        "calls"
+      ],
+      "a": "We're sipping green jasmine tea between Zoom calls.",
+      "altAnswers": [
+        "Between Zoom calls, we're sipping green jasmine tea.",
+        "We're sipping jasmine green tea between Zoom calls.",
+        "Between Zoom calls, we're sipping jasmine green tea."
+      ],
+      "exp": "'Sip' (CVC: s-i-p) gấp đôi 'p' → 'sipping'. Cả 'green jasmine tea' và 'jasmine green tea' đều tự nhiên; cụm 'Between Zoom calls,' có thể đưa lên đầu câu.",
+      "trans": "Tụi mình đang nhâm nhi trà xanh hoa nhài giữa các cuộc gọi Zoom."
+    },
+    {
+      "id": "pc_order_0208",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "ing_spelling",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "stirring",
+        "cheese",
+        "dip",
+        "warm",
+        "is",
+        "Nora",
+        "nachos",
+        "for"
+      ],
+      "a": "Nora is stirring warm cheese dip for nachos.",
+      "exp": "Động từ 'stir' (CVC: t-i-r) gấp đôi chữ 'r' trước '-ing' → 'stirring'. Cụm 'warm cheese dip for nachos' làm tân ngữ trực tiếp.",
+      "trans": "Nora đang khuấy sốt phô mai ấm để chấm bánh nachos.",
+      "tip": "Từ 'stirring' (/ˈstɜːrɪŋ/, 2 âm tiết) giữ âm /r/ uốn lưỡi tròn, nhấn mạnh âm đầu tiên."
+    },
+    {
+      "id": "pc_order_0209",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "ing_spelling",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "grating",
+        "vendor",
+        "papaya",
+        "the",
+        "green",
+        "Da",
+        "Nang",
+        "is",
+        "in"
+      ],
+      "a": "The vendor is grating green papaya in Da Nang.",
+      "altAnswers": [
+        "In Da Nang, the vendor is grating green papaya.",
+        "The vendor in Da Nang is grating green papaya."
+      ],
+      "exp": "'Grate' bỏ '-e' câm → 'grating' (bào sợi). Cụm địa điểm 'in Da Nang' có thể đặt ở cuối câu, đầu câu hoặc ngay sau 'the vendor'.",
+      "trans": "Cô bán hàng đang bào đu đủ xanh ở Đà Nẵng.",
+      "tip": "Từ 'grating' (/ˈɡreɪɾɪŋ/, 2 âm tiết) trong tiếng Mỹ bật flap-T /ɾ/ nhẹ như âm 'đ' lướt trước '-ing'."
+    },
+    {
+      "id": "pc_order_0210",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "ing_spelling",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "whipping",
+        "cream",
+        "Dad",
+        "cold",
+        "peach",
+        "heavy",
+        "is",
+        "for",
+        "pie"
+      ],
+      "a": "Dad is whipping heavy cream for cold peach pie.",
+      "altAnswers": [
+        "Dad is whipping cold heavy cream for peach pie."
+      ],
+      "exp": "'Whip' (CVC: h-i-p) gấp đôi 'p' → 'whipping' (đánh bông). Tính từ 'cold' có thể bổ nghĩa cho 'peach pie' hoặc cho 'heavy cream' (đánh kem lạnh cho bánh đào).",
+      "trans": "Bố đang đánh bông kem béo cho món bánh đào lạnh."
+    },
+    {
+      "id": "pc_order_0211",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "ing_spelling",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "transferring",
+        "chef",
+        "trays",
+        "glazed",
+        "the",
+        "is",
+        "donuts",
+        "cooling",
+        "to"
+      ],
+      "a": "The chef is transferring glazed donuts to cooling trays.",
+      "exp": "Động từ 'transfer' nhấn âm cuối ('trans-FER', CVC f-e-r) nên gấp đôi chữ 'r' → 'transferring'. Theo sau là 'glazed donuts to cooling trays'.",
+      "trans": "Đầu bếp đang chuyển những chiếc bánh donut phủ đường sang khay làm nguội.",
+      "tip": "Động từ 'transferring' (/trænsˈfɜːrɪŋ/, 3 âm tiết) nhấn âm hai '-FER-' với /r/ uốn lưỡi rõ—đây cũng là lý do phải gấp đôi chữ 'r'."
+    },
+    {
+      "id": "pc_order_0212",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "negative",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "packing",
+        "leaky",
+        "aren't",
+        "sauce",
+        "bottles",
+        "we",
+        "today",
+        "fish"
+      ],
+      "a": "We aren't packing leaky fish sauce bottles today.",
+      "altAnswers": [
+        "Today, we aren't packing leaky fish sauce bottles."
+      ],
+      "exp": "Phủ định hiện tại tiếp diễn: 'We aren't packing' + cụm danh từ 'leaky fish sauce bottles' + 'today'. Lưu ý danh từ ghép 'fish sauce bottles'.",
+      "trans": "Hôm nay tụi mình không đóng gói mấy chai nước mắm dễ rò rỉ đâu.",
+      "tip": "Từ 'bottles' (/ˈbɑːɾəlz/, 2 âm tiết) trong tiếng Mỹ bật flap-T /ɾ/ nhẹ và kết thúc bằng âm /z/."
+    },
+    {
+      "id": "pc_order_0213",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "negative",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "reheating",
+        "leftover",
+        "I'm",
+        "curry",
+        "not",
+        "tonight",
+        "coconut"
+      ],
+      "a": "I'm not reheating leftover coconut curry tonight.",
+      "altAnswers": [
+        "Tonight, I'm not reheating leftover coconut curry."
+      ],
+      "exp": "Với 'I', phủ định rút gọn là 'I'm not + V-ing' ('I'm not reheating'). Không dùng 'amn't'.",
+      "trans": "Tối nay mình không hâm lại cà ri dừa thừa đâu.",
+      "tip": "Từ 'curry' (/ˈkɜːri/, 2 âm tiết) trong tiếng Mỹ giữ nguyên âm uốn lưỡi /ɜːr/ ở âm đầu, không đọc thành 'ca-ri'."
+    },
+    {
+      "id": "pc_order_0214",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "negative",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "serving",
+        "aren't",
+        "tonight",
+        "fried",
+        "calamari",
+        "they",
+        "downtown"
+      ],
+      "a": "They aren't serving fried calamari downtown tonight.",
+      "altAnswers": [
+        "Tonight, they aren't serving fried calamari downtown.",
+        "Downtown, they aren't serving fried calamari tonight."
+      ],
+      "exp": "Trật tự chuẩn đặt nơi chốn ('downtown') trước thời gian ('tonight') sau tân ngữ 'fried calamari'.",
+      "trans": "Tối nay ở khu trung tâm họ không phục vụ món mực chiên giòn."
+    },
+    {
+      "id": "pc_order_0215",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "negative",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "cash",
+        "kiosk",
+        "isn't",
+        "today",
+        "smoothie",
+        "accepting",
+        "that"
+      ],
+      "a": "That smoothie kiosk isn't accepting cash today.",
+      "altAnswers": [
+        "Today, that smoothie kiosk isn't accepting cash."
+      ],
+      "exp": "Chủ ngữ số ít 'That smoothie kiosk' đi với 'isn't accepting' + 'cash' + 'today' diễn tả tình huống tạm thời trong ngày.",
+      "trans": "Quầy sinh tố đó hôm nay không nhận tiền mặt.",
+      "tip": "Từ 'kiosk' (/ˈkiːɑːsk/, 2 âm tiết) nhấn âm đầu và kết thúc rõ cụm phụ âm /-sk/."
+    },
+    {
+      "id": "pc_order_0216",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "negative",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "during",
+        "we",
+        "firing",
+        "aren't",
+        "this",
+        "grill",
+        "the",
+        "up",
+        "thunderstorm"
+      ],
+      "a": "We aren't firing up the grill during this thunderstorm.",
+      "altAnswers": [
+        "During this thunderstorm, we aren't firing up the grill.",
+        "We aren't firing the grill up during this thunderstorm.",
+        "During this thunderstorm, we aren't firing the grill up.",
+        "We aren't firing up this grill during the thunderstorm.",
+        "During the thunderstorm, we aren't firing up this grill.",
+        "We aren't firing this grill up during the thunderstorm.",
+        "During the thunderstorm, we aren't firing this grill up."
+      ],
+      "exp": "Cụm động từ tách được 'fire up' (nhóm bếp/bật bếp nướng) có thể viết 'firing up the grill' hoặc 'firing the grill up'. 'During this thunderstorm,' đảo lên đầu câu được, và 'the'/'this' có thể đổi chỗ cho nhau.",
+      "trans": "Tụi mình không nhóm bếp nướng trong cơn giông này đâu."
+    },
+    {
+      "id": "pc_order_0217",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "yn_question",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "packing",
+        "are",
+        "you",
+        "bento",
+        "today",
+        "homemade",
+        "lunches",
+        "?"
+      ],
+      "a": "Are you packing homemade bento lunches today?",
+      "exp": "Câu hỏi Yes/No thì hiện tại tiếp diễn đảo 'Are' lên trước 'you': 'Are you packing + cụm danh từ + today?'.",
+      "trans": "Hôm nay cậu có mang cơm hộp bento tự làm không?"
+    },
+    {
+      "id": "pc_order_0218",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "yn_question",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "splitting",
+        "garlic",
+        "check",
+        "everyone",
+        "is",
+        "the",
+        "knot",
+        "?"
+      ],
+      "a": "Is everyone splitting the garlic knot check?",
+      "exp": "Đại từ bất định 'everyone' luôn chia số ít với 'Is'. 'split the check' là cách nói chuẩn Mỹ cho 'chia tiền hóa đơn quán ăn'.",
+      "trans": "Mọi người đang chia tiền hóa đơn bánh mì cuộn tỏi à?",
+      "tip": "Trong tiếng Mỹ, dùng 'check' (/tʃek/, 1 âm tiết) cho hóa đơn ở nhà hàng; chữ 'k' trong 'knot' (/nɑːt/, 1 âm tiết) hoàn toàn câm."
+    },
+    {
+      "id": "pc_order_0219",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "yn_question",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "steaming",
+        "is",
+        "pork",
+        "buns",
+        "Grandma",
+        "now",
+        "right",
+        "?"
+      ],
+      "a": "Is Grandma steaming pork buns right now?",
+      "exp": "Đảo 'Is' lên trước chủ ngữ số ít 'Grandma', theo sau là V-ing 'steaming' + 'pork buns' + 'right now?'.",
+      "trans": "Bà đang hấp bánh bao nhân thịt ngay lúc này à?"
+    },
+    {
+      "id": "pc_order_0220",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "yn_question",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "tracking",
+        "daily",
+        "this",
+        "are",
+        "protein",
+        "they",
+        "week",
+        "?"
+      ],
+      "a": "Are they tracking daily protein this week?",
+      "exp": "Câu hỏi Yes/No với chủ ngữ 'they' đảo 'Are' lên đầu câu: 'Are they tracking daily protein this week?'.",
+      "trans": "Tuần này họ có đang theo dõi lượng đạm hằng ngày không?",
+      "tip": "Từ 'protein' (/ˈproʊtiːn/, 2 âm tiết) nhấn âm đầu và đọc gọn 2 âm tiết trong tiếng Mỹ, không kéo dài thành 'pờ-rô-tê-in'."
+    },
+    {
+      "id": "pc_order_0221",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "yn_question",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "marinating",
+        "and",
+        "beef",
+        "Phuc",
+        "ribs",
+        "are",
+        "tomorrow",
+        "Nhi",
+        "for",
+        "?"
+      ],
+      "a": "Are Phuc and Nhi marinating beef ribs for tomorrow?",
+      "altAnswers": [
+        "Are Nhi and Phuc marinating beef ribs for tomorrow?"
+      ],
+      "exp": "Chủ ngữ ghép 'Phuc and Nhi' (hoặc đảo 'Nhi and Phuc') là số nhiều nên dùng 'Are'. 'Marinate' bỏ '-e' → 'marinating' (ướp gia vị).",
+      "trans": "Phúc và Nhi đang ướp sườn bò cho ngày mai à?",
+      "tip": "Từ 'marinating' (/ˈmerəneɪɾɪŋ/, 4 âm tiết) nhấn âm đầu và bật flap-T /ɾ/ nhẹ trước đuôi '-ing'."
+    },
+    {
+      "id": "pc_order_0222",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "wh_question",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "roasting",
+        "in",
+        "what",
+        "oven",
+        "is",
+        "the",
+        "Leo",
+        "?"
+      ],
+      "a": "What is Leo roasting in the oven?",
+      "exp": "Câu hỏi Wh- hiện tại tiếp diễn: 'What' + 'is' + chủ ngữ 'Leo' + 'roasting' + 'in the oven?'. Đừng quên đảo 'is' trước 'Leo'.",
+      "trans": "Leo đang nướng món gì trong lò thế?"
+    },
+    {
+      "id": "pc_order_0223",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "wh_question",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "grabbing",
+        "where",
+        "matcha",
+        "are",
+        "classmates",
+        "your",
+        "lattes",
+        "?"
+      ],
+      "a": "Where are your classmates grabbing matcha lattes?",
+      "exp": "Sau 'Where', đảo 'are' trước chủ ngữ số nhiều 'your classmates', tiếp theo là 'grabbing' (gấp đôi 'b' theo quy tắc CVC: r-a-b) + 'matcha lattes?'.",
+      "trans": "Các bạn cùng lớp của cậu đang ghé mua matcha latte ở đâu thế?",
+      "tip": "Từ 'lattes' (/ˈlɑːteɪz/, 2 âm tiết) nhấn âm đầu, âm cuối đọc /teɪz/ chứ không đọc là 'lát-tê-xờ'."
+    },
+    {
+      "id": "pc_order_0224",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "wh_question",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "is",
+        "toasting",
+        "who",
+        "bagels",
+        "sesame",
+        "now",
+        "right",
+        "?"
+      ],
+      "a": "Who is toasting sesame bagels right now?",
+      "exp": "'Who' làm chủ ngữ luôn đi với động từ số ít 'is + V-ing' ('Who is toasting...'), theo sau là 'sesame bagels right now?'.",
+      "trans": "Ai đang nướng bánh mì vòng mè ngay lúc này thế?",
+      "tip": "Từ 'sesame' (/ˈsesəmi/, 3 âm tiết) đọc đủ 3 âm tiết rõ ràng—đừng nuốt mất âm /i/ cuối."
+    },
+    {
+      "id": "pc_order_0225",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "wh_question",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "adding",
+        "why",
+        "you",
+        "ginger",
+        "are",
+        "fresh",
+        "juice",
+        "to",
+        "carrot",
+        "?"
+      ],
+      "a": "Why are you adding fresh ginger to carrot juice?",
+      "altAnswers": [
+        "Why are you adding ginger to fresh carrot juice?"
+      ],
+      "exp": "Cấu trúc 'Why are you adding A to B?'. Tính từ 'fresh' có thể đứng trước 'ginger' (gừng tươi) hoặc trước 'carrot juice' (nước ép cà rốt tươi).",
+      "trans": "Sao cậu lại cho thêm gừng tươi vào nước ép cà rốt vậy?"
+    },
+    {
+      "id": "pc_order_0226",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "wh_prep",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "stall",
+        "lining",
+        "which",
+        "for",
+        "people",
+        "up",
+        "are",
+        "bakery",
+        "?"
+      ],
+      "a": "Which bakery stall are people lining up for?",
+      "exp": "Cụm động từ 'line up for' (xếp hàng chờ mua ở...) giữ giới từ 'for' ở cuối câu hỏi Wh-. Lưu ý 'line' bỏ '-e' → 'lining' (tiếng Mỹ ưu tiên 'line up' thay cho 'queue up').",
+      "trans": "Mọi người đang xếp hàng trước quầy bánh mì nào thế?",
+      "tip": "Từ 'bakery' (/ˈbeɪkəri/, 3 âm tiết) trong tiếng Mỹ giữ âm /r/ uốn lưỡi rõ và nhấn âm đầu."
+    },
+    {
+      "id": "pc_order_0227",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "wh_prep",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "looking",
+        "what",
+        "kiosk",
+        "near",
+        "you",
+        "gate",
+        "for",
+        "are",
+        "five",
+        "?"
+      ],
+      "a": "What kiosk are you looking for near gate five?",
+      "altAnswers": [
+        "What kiosk near gate five are you looking for?"
+      ],
+      "exp": "Câu hỏi với cụm 'look for' (tìm kiếm) đặt giới từ 'for' sau 'looking'. Cụm 'near gate five' có thể đặt ở cuối câu hoặc ngay sau 'What kiosk'.",
+      "trans": "Cậu đang tìm quầy đồ ăn nào gần cổng số năm thế?"
+    },
+    {
+      "id": "pc_order_0228",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "wh_prep",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "baking",
+        "who",
+        "banana",
+        "bread",
+        "is",
+        "for",
+        "Rosa",
+        "today",
+        "?"
+      ],
+      "a": "Who is Rosa baking banana bread for today?",
+      "altAnswers": [
+        "Who is baking banana bread for Rosa today?"
+      ],
+      "exp": "Cấu trúc 'bake something for someone' (nướng bánh cho ai) giữ giới từ 'for' ở cuối mệnh đề động từ khi 'Who' làm tân ngữ (hoặc 'Who is baking ... for Rosa today?' khi 'Who' làm chủ ngữ).",
+      "trans": "Hôm nay Rosa đang nướng bánh mì chuối cho ai thế?"
+    },
+    {
+      "id": "pc_order_0229",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "wh_prep",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "about",
+        "what",
+        "chef",
+        "talking",
+        "on",
+        "is",
+        "TV",
+        "that",
+        "?"
+      ],
+      "a": "What is that chef talking about on TV?",
+      "exp": "Động từ 'talk about' (nói về) giữ giới từ 'about' sau 'talking', rồi mới đến cụm 'on TV?'.",
+      "trans": "Vị đầu bếp đó đang nói về điều gì trên TV vậy?",
+      "tip": "Từ 'talking' (/ˈtɔːkɪŋ/, 2 âm tiết) hoàn toàn CÂM chữ 'l'—đọc âm /ɔː/ (hoặc /ɑː/ ở nhiều vùng Mỹ)."
+    },
+    {
+      "id": "pc_order_0230",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "temporary",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "bringing",
+        "caterer",
+        "salads",
+        "this",
+        "a",
+        "new",
+        "is",
+        "week",
+        "office"
+      ],
+      "a": "A new caterer is bringing office salads this week.",
+      "altAnswers": [
+        "This week, a new caterer is bringing office salads."
+      ],
+      "exp": "Tình huống tạm thời trong 'this week' dùng 'is bringing'. Cụm 'This week,' có thể đảo lên đầu câu kèm dấu phẩy.",
+      "trans": "Tuần này một đơn vị đặt tiệc mới đang giao salad cho văn phòng.",
+      "tip": "Từ 'caterer' (/ˈkeɪɾərər/, 3 âm tiết) bật flap-T /ɾ/ nhẹ và có hai âm /r/ uốn lưỡi liên tiếp ở cuối."
+    },
+    {
+      "id": "pc_order_0231",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "temporary",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "hosting",
+        "month",
+        "our",
+        "diner",
+        "trivia",
+        "taco",
+        "nights",
+        "is",
+        "this"
+      ],
+      "a": "Our diner is hosting taco trivia nights this month.",
+      "altAnswers": [
+        "This month, our diner is hosting taco trivia nights."
+      ],
+      "exp": "Chương trình tạm thời trong 'this month' dùng hiện tại tiếp diễn 'is hosting' với chủ ngữ số ít 'Our diner'.",
+      "trans": "Tháng này quán ăn khu mình đang tổ chức các đêm đố vui kèm taco.",
+      "tip": "Từ 'diner' (/ˈdaɪnər/, 2 âm tiết, quán ăn bình dân kiểu Mỹ) đọc nguyên âm đôi /aɪ/, khác với 'dinner' (/ˈdɪnər/, bữa tối) đọc âm /ɪ/ ngắn."
+    },
+    {
+      "id": "pc_order_0232",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "temporary",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "testing",
+        "this",
+        "menus",
+        "campus",
+        "vegan",
+        "cafes",
+        "are",
+        "semester"
+      ],
+      "a": "Campus cafes are testing vegan menus this semester.",
+      "altAnswers": [
+        "This semester, campus cafes are testing vegan menus."
+      ],
+      "exp": "Chủ ngữ số nhiều 'Campus cafes' đi với 'are testing' diễn tả hoạt động thử nghiệm tạm thời trong 'this semester'.",
+      "trans": "Học kỳ này các quán cà phê trong trường đang thử nghiệm thực đơn thuần chay.",
+      "tip": "Từ 'vegan' (/ˈviːɡən/, 2 âm tiết) kéo dài nguyên âm /iː/ ở âm đầu, không đọc thành /ˈveɡən/."
+    },
+    {
+      "id": "pc_order_0233",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "temporary",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "sharing",
+        "one",
+        "month",
+        "blender",
+        "roommates",
+        "my",
+        "small",
+        "are",
+        "this"
+      ],
+      "a": "My roommates are sharing one small blender this month.",
+      "altAnswers": [
+        "This month, my roommates are sharing one small blender."
+      ],
+      "exp": "Hoạt động tạm thời 'this month' dùng 'are sharing' ('share' bỏ '-e' câm). Trật tự cụm tân ngữ: 'one small blender'.",
+      "trans": "Tháng này các bạn cùng phòng của mình đang dùng chung một chiếc máy xay nhỏ."
+    },
+    {
+      "id": "pc_order_0234",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "temporary",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "baking",
+        "pumpkin",
+        "muffins",
+        "fall",
+        "she's",
+        "only",
+        "this",
+        "spiced"
+      ],
+      "a": "She's only baking spiced pumpkin muffins this fall.",
+      "altAnswers": [
+        "This fall, she's only baking spiced pumpkin muffins.",
+        "This fall, she's baking only spiced pumpkin muffins.",
+        "She's baking spiced pumpkin muffins only this fall.",
+        "She's baking only spiced pumpkin muffins this fall."
+      ],
+      "exp": "Sự việc theo mùa 'this fall' dùng 'She's ... baking' ('bake' bỏ '-e'). Trạng từ 'only' có thể đứng trước 'baking', 'spiced pumpkin muffins', hoặc 'this fall' tùy trọng tâm nhấn mạnh.",
+      "trans": "Mùa thu này cô ấy chỉ nướng bánh muffin bí đỏ gia vị thôi."
+    },
+    {
+      "id": "pc_order_0235",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "future_arrangement",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "trying",
+        "noodle",
+        "bar",
+        "tonight",
+        "new",
+        "we're",
+        "Hanoi",
+        "a"
+      ],
+      "a": "We're trying a new Hanoi noodle bar tonight.",
+      "altAnswers": [
+        "Tonight, we're trying a new Hanoi noodle bar."
+      ],
+      "exp": "Kế hoạch ăn tối đã chốt ('tonight') dùng hiện tại tiếp diễn 'We're trying'. Tính từ 'new' đứng trước danh từ riêng bổ nghĩa 'Hanoi noodle bar'.",
+      "trans": "Tối nay tụi mình sẽ thử một quán phở/mì Hà Nội mới.",
+      "tip": "Từ 'noodle' (/ˈnuːdəl/, 2 âm tiết) kéo dài nguyên âm /uː/ và kết thúc bằng âm /l/ tối (dark L)."
+    },
+    {
+      "id": "pc_order_0236",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "future_arrangement",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "cooking",
+        "salmon",
+        "bowls",
+        "Sunday",
+        "I'm",
+        "seven",
+        "on",
+        "afternoon"
+      ],
+      "a": "I'm cooking seven salmon bowls on Sunday afternoon.",
+      "altAnswers": [
+        "On Sunday afternoon, I'm cooking seven salmon bowls."
+      ],
+      "exp": "Lịch chuẩn bị bữa ăn (meal prep) đã lên sẵn vào 'on Sunday afternoon' dùng hiện tại tiếp diễn 'I'm cooking'.",
+      "trans": "Chiều Chủ nhật mình sẽ nấu sẵn bảy phần cơm tô cá hồi.",
+      "tip": "Từ 'salmon' (/ˈsæmən/, 2 âm tiết) trong tiếng Mỹ CÂM chữ 'l'—đừng đọc thành 'san-mần'."
+    },
+    {
+      "id": "pc_order_0237",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "future_arrangement",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "picking",
+        "up",
+        "tomorrow",
+        "eggs",
+        "farm",
+        "Quynh",
+        "is",
+        "fresh"
+      ],
+      "a": "Quynh is picking up fresh farm eggs tomorrow.",
+      "altAnswers": [
+        "Tomorrow, Quynh is picking up fresh farm eggs.",
+        "Quynh is picking fresh farm eggs up tomorrow.",
+        "Tomorrow, Quynh is picking fresh farm eggs up."
+      ],
+      "exp": "Cụm động từ 'pick up' có thể đứng liền ('picking up fresh farm eggs') hoặc tách ra. 'Tomorrow,' có thể đảo lên đầu câu.",
+      "trans": "Ngày mai Quỳnh sẽ ghé lấy trứng tươi từ nông trại."
+    },
+    {
+      "id": "pc_order_0238",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "future_arrangement",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "returning",
+        "Friday",
+        "kettle",
+        "cracked",
+        "I'm",
+        "tea",
+        "on",
+        "that"
+      ],
+      "a": "I'm returning that cracked tea kettle on Friday.",
+      "altAnswers": [
+        "On Friday, I'm returning that cracked tea kettle."
+      ],
+      "exp": "Kế hoạch đã định vào 'on Friday' dùng 'I'm returning' + 'that cracked tea kettle'.",
+      "trans": "Thứ Sáu mình sẽ mang trả chiếc ấm trà bị nứt đó.",
+      "tip": "Từ 'kettle' (/ˈkeɾəl/, 2 âm tiết) trong tiếng Mỹ bật flap-T /ɾ/ nhẹ ở giữa và khép bằng âm /l/ tối."
+    },
+    {
+      "id": "pc_order_0239",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "future_arrangement",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "bringing",
+        "bagels",
+        "Thursday",
+        "to",
+        "Elena",
+        "is",
+        "breakfast",
+        "meeting",
+        "our"
+      ],
+      "a": "Elena is bringing bagels to our Thursday breakfast meeting.",
+      "exp": "Lịch cụ thể 'to our Thursday breakfast meeting' dùng hiện tại tiếp diễn 'is bringing'. Trật tự danh từ ghép: 'our Thursday breakfast meeting'.",
+      "trans": "Elena sẽ mang bánh mì vòng đến buổi họp ăn sáng thứ Năm của tụi mình.",
+      "tip": "Từ 'breakfast' (/ˈbrekfəst/, 2 âm tiết) đọc âm /e/ ngắn ở âm đầu, KHÔNG đọc là 'brâyk-phát'."
+    },
+    {
+      "id": "pc_order_0240",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "gradual_change",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "improving",
+        "food",
+        "steadily",
+        "airport",
+        "quality",
+        "is",
+        "year",
+        "this"
+      ],
+      "a": "Airport food quality is steadily improving this year.",
+      "altAnswers": [
+        "Airport food quality is improving steadily this year.",
+        "This year, airport food quality is steadily improving.",
+        "This year, airport food quality is improving steadily."
+      ],
+      "exp": "Xu hướng cải thiện dần dùng hiện tại tiếp diễn với 'steadily' (có thể đặt trước hoặc sau 'improving'). 'This year,' cũng có thể đảo lên đầu câu.",
+      "trans": "Chất lượng đồ ăn sân bay năm nay đang cải thiện đều đặn."
+    },
+    {
+      "id": "pc_order_0241",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "gradual_change",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "getting",
+        "local",
+        "busier",
+        "night",
+        "are",
+        "lately",
+        "markets"
+      ],
+      "a": "Local night markets are getting busier lately.",
+      "altAnswers": [
+        "Lately, local night markets are getting busier."
+      ],
+      "exp": "'Get + tính từ so sánh hơn' ở hiện tại tiếp diễn ('are getting busier') mô tả sự thay đổi đang tăng dần 'lately'.",
+      "trans": "Dạo gần đây các khu chợ đêm địa phương đang ngày càng đông hơn."
+    },
+    {
+      "id": "pc_order_0242",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "gradual_change",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "climbing",
+        "average",
+        "downtown",
+        "lunch",
+        "costs",
+        "are",
+        "fast"
+      ],
+      "a": "Average downtown lunch costs are climbing fast.",
+      "exp": "Chủ ngữ số nhiều 'Average downtown lunch costs' đi với 'are climbing fast' để diễn tả xu hướng giá tăng nhanh. Nhớ chữ 'b' trong 'climbing' bị câm.",
+      "trans": "Chi phí bữa trưa trung bình ở khu trung tâm đang leo thang nhanh chóng.",
+      "tip": "Từ 'climbing' (/ˈklaɪmɪŋ/, 2 âm tiết) hoàn toàn CÂM chữ 'b'—chuyển thẳng từ /m/ sang /ɪŋ/."
+    },
+    {
+      "id": "pc_order_0243",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "dynamic_stative",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "smelling",
+        "cantaloupes",
+        "ripe",
+        "is",
+        "carefully",
+        "Mom",
+        "two"
+      ],
+      "a": "Mom is carefully smelling two ripe cantaloupes.",
+      "altAnswers": [
+        "Mom is smelling two ripe cantaloupes carefully.",
+        "Carefully, Mom is smelling two ripe cantaloupes."
+      ],
+      "exp": "'Smell' ở đây là hành động chủ động (ngửi thử chọn dưa) nên dùng hiện tại tiếp diễn 'is smelling'. Trạng từ 'carefully' có thể đặt giữa 'is' và 'smelling', ở cuối câu, hoặc đầu câu kèm dấu phẩy.",
+      "trans": "Mẹ đang cẩn thận ngửi thử hai quả dưa lưới chín.",
+      "tip": "Từ 'cantaloupes' (/ˈkæntəloʊps/, 3 âm tiết) trong tiếng Mỹ thường lướt nhẹ âm /t/ sau /n/ và kết thúc rõ bằng /-loʊps/."
+    },
+    {
+      "id": "pc_order_0244",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "dynamic_stative",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "weighing",
+        "roasted",
+        "almonds",
+        "now",
+        "is",
+        "Ethan",
+        "right"
+      ],
+      "a": "Ethan is weighing roasted almonds right now.",
+      "altAnswers": [
+        "Right now, Ethan is weighing roasted almonds."
+      ],
+      "exp": "'Weigh' mang nghĩa động (đang cân khẩu phần hạt) nên chia hiện tại tiếp diễn 'is weighing' với 'right now'.",
+      "trans": "Ethan đang cân hạnh nhân rang ngay lúc này."
+    },
+    {
+      "id": "pc_order_0245",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "dynamic_stative",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "tasting",
+        "apple",
+        "cider",
+        "spiced",
+        "guests",
+        "are",
+        "warm",
+        "outside"
+      ],
+      "a": "Guests are tasting warm spiced apple cider outside.",
+      "altAnswers": [
+        "Outside, guests are tasting warm spiced apple cider."
+      ],
+      "exp": "'Taste' mang nghĩa động (nếm thử rượu/nước táo ép) nên dùng được 'are tasting'. Trật tự tính từ: 'warm spiced apple cider'.",
+      "trans": "Khách đang nếm thử nước táo ép gia vị ấm ở ngoài trời.",
+      "tip": "Từ 'cider' (/ˈsaɪɾər/, 2 âm tiết) trong tiếng Mỹ bật flap /ɾ/ rất nhẹ ở chữ 'd' giữa hai nguyên âm và giữ /r/ cuối."
+    },
+    {
+      "id": "pc_order_0246",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "dynamic_stative",
+      "context": "daily_life",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "feels",
+        "sourdough",
+        "loaf",
+        "crusty",
+        "still",
+        "warm",
+        "this",
+        "and"
+      ],
+      "a": "This sourdough loaf still feels warm and crusty.",
+      "altAnswers": [
+        "This sourdough loaf still feels crusty and warm."
+      ],
+      "exp": "Bẫy động từ trạng thái (stative)! Khi nói ổ bánh cho cảm giác ấm và giòn khi chạm vào, 'feel' mô tả trạng thái → dùng hiện tại đơn 'feels', KHÔNG dùng 'is feeling'.",
+      "trans": "Ổ bánh mì men tự nhiên này vẫn cho cảm giác ấm nóng và giòn vỏ."
+    },
+    {
+      "id": "pc_order_0247",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "dynamic_stative",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "thinking",
+        "entering",
+        "pie",
+        "about",
+        "Sofia",
+        "is",
+        "a",
+        "contest"
+      ],
+      "a": "Sofia is thinking about entering a pie contest.",
+      "exp": "'Think about + V-ing' diễn tả quá trình đang cân nhắc một ý tưởng (nghĩa động) → dùng hiện tại tiếp diễn 'is thinking about entering'.",
+      "trans": "Sofia đang cân nhắc đăng ký một cuộc thi nướng bánh pie.",
+      "tip": "Từ 'entering' (/ˈentərɪŋ/, 3 âm tiết) trong tiếng Mỹ thường lướt nhẹ /t/ sau /n/ và giữ âm /r/ uốn lưỡi rõ."
+    },
+    {
+      "id": "pc_order_0248",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "always_complaint",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "burning",
+        "toaster",
+        "my",
+        "always",
+        "cheap",
+        "bread",
+        "is",
+        "rye",
+        "!"
+      ],
+      "a": "My cheap toaster is always burning rye bread!",
+      "altAnswers": [
+        "My toaster is always burning cheap rye bread!"
+      ],
+      "exp": "Cấu trúc than phiền 'is always burning' diễn tả máy móc cứ lặp đi lặp lại lỗi khó chịu. Tính từ 'cheap' có thể bổ nghĩa cho 'toaster' hoặc 'rye bread'.",
+      "trans": "Cái máy nướng bánh rẻ tiền của mình lúc nào cũng làm cháy bánh mì lúa mạch đen!"
+    },
+    {
+      "id": "pc_order_0249",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "always_complaint",
+      "context": "family_friends",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "constantly",
+        "leaving",
+        "crumbs",
+        "counter",
+        "Nam",
+        "cookie",
+        "the",
+        "is",
+        "on",
+        "!"
+      ],
+      "a": "Nam is constantly leaving cookie crumbs on the counter!",
+      "exp": "Mẫu câu than phiền 'is constantly leaving' ('leave' bỏ '-e' câm) nhấn mạnh thói quen hay bày bừa gây phiền toái.",
+      "trans": "Nam lúc nào cũng để vụn bánh quy rơi vãi trên mặt bếp!",
+      "tip": "Từ 'crumbs' (/krʌmz/, 1 âm tiết) hoàn toàn CÂM chữ 'b'—kết thúc bằng cụm /-mz/."
+    },
+    {
+      "id": "pc_order_0250",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "always_complaint",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "borrowing",
+        "always",
+        "my",
+        "favorite",
+        "is",
+        "mug",
+        "roommate",
+        "coffee",
+        "our",
+        "!"
+      ],
+      "a": "Our roommate is always borrowing my favorite coffee mug!",
+      "altAnswers": [
+        "My roommate is always borrowing our favorite coffee mug!"
+      ],
+      "exp": "Mẫu than phiền 'is always borrowing' dùng với chủ ngữ số ít 'Our roommate'. Lưu ý hai từ hạn định 'our' và 'my' có thể đổi vị trí cho nhau mà vẫn đúng ngữ pháp.",
+      "trans": "Bạn cùng phòng của tụi mình lúc nào cũng mượn chiếc cốc cà phê yêu thích của mình!",
+      "tip": "Từ 'favorite' (/ˈfeɪvrɪt/, 2 âm tiết) viết KHÔNG có chữ 'u' theo chuẩn tiếng Anh Mỹ."
     }
   ]
 }

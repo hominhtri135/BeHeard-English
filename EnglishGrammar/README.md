@@ -4,7 +4,7 @@
 
 ## ✨ Tính năng nổi bật
 
-- **Ngân hàng 12.000 câu biên soạn thủ công** (20 chủ đề × 4 thể loại × 150 câu — **30%** mục tiêu mở rộng **500 câu / thể loại / chủ đề = 40.000 câu**).
+- **Ngân hàng 20.000 câu biên soạn thủ công** (20 chủ đề × 4 thể loại × 250 câu — **50%** mục tiêu mở rộng **500 câu / thể loại / chủ đề = 40.000 câu**).
 - **4 dạng bài tập tương tác**:
   - 📝 **Trắc nghiệm (`mc`)** — chọn đáp án đúng A/B/C/D (có hội thoại ngắn `A:/B:` và gợi ý từ loại cho `word_type`).
   - 🧩 **Sắp xếp câu (`order`)** — chạm từ tạo câu, hỗ trợ Hoàn tác / Xóa hết và nhiều đáp án tương đương (`altAnswers`).
@@ -40,10 +40,10 @@ EnglishGrammar/
 │   ├── curated/                # Dữ liệu chuẩn hóa ban đầu (nguồn tham khảo)
 │   └── topics/
 │       └── <topic_id>/
-│           ├── mc.json         # Trắc nghiệm (150 -> 500 câu)
-│           ├── order.json      # Sắp xếp câu (150 -> 500 câu)
-│           ├── fill.json       # Điền từ (150 -> 500 câu)
-│           └── error.json      # Tìm lỗi sai (150 -> 500 câu)
+│           ├── mc.json         # Trắc nghiệm (250 -> 500 câu)
+│           ├── order.json      # Sắp xếp câu (250 -> 500 câu)
+│           ├── fill.json       # Điền từ (250 -> 500 câu)
+│           └── error.json      # Tìm lỗi sai (250 -> 500 câu)
 ├── scripts/
 │   ├── validate_db.py          # Kiểm tra schema, trùng lặp, chéo mode, thống kê tiến độ
 │   └── build_manifest.py       # Tạo lại data/manifest.json sau khi thêm/sửa câu hỏi
@@ -103,7 +103,7 @@ Mọi đường dẫn trong ứng dụng đều dùng đường dẫn tương đ
 
 Chọn chủ đề và thể loại tại `data/topics/<topic_id>/<mode>.json` (ví dụ `data/topics/present_simple/mc.json`) và thêm phần tử mới vào cuối mảng `"items"`.
 
-- Đặt `"id"` tăng dần theo tiền tố chủ đề: `<prefix>_<mode>_0151`, `0152`, ..., `0500`.
+- Đặt `"id"` tăng dần theo tiền tố chủ đề: `<prefix>_<mode>_0251`, `0252`, ..., `0500`.
 - Đặt `"source": "manual"` (hoặc `"authored"`).
 - Dùng 1 trong 10 `"context"` hợp lệ (`daily_life`, `family_friends`, `food_cafe`, `work_online`, `study_campus`, `travel_airport`, `shopping`, `health_sports`, `weather_weekend`, `entertainment`).
 - Dùng `"difficulty"`: `"easy"` (A1), `"medium"` (A2), hoặc `"hard"` (B1).

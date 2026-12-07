@@ -3915,6 +3915,981 @@
       "a": "B",
       "exp": "Điểm bẫy B1: dù hành động 'enjoyed' ở quá khứ đơn, người nói VẪN CHƯA BIẾT kết quả ('she hasn't reacted on Slack yet') → bắt buộc dùng 'hope'. Chỉ dùng 'wish she had enjoyed' khi đã biết chắc cô ấy không thích.",
       "trans": "Tôi gửi cho sếp một tập podcast hay về kỹ năng lãnh đạo trước khi chị ấy lên chuyến tàu năm giờ rưỡi, mà chị ấy chưa thả biểu cảm trên Slack. Tôi hy vọng chị ấy đã thích nó trên đường về nhà!"
+    },
+    {
+      "id": "wsh_mc_0201",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_were",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Making scrambled eggs in that heavy cast-iron skillet again?\nB: Yeah, it cooks evenly, though I wish it ____ a little lighter when I wash it.",
+      "opts": [
+        "were",
+        "is",
+        "will be",
+        "has been"
+      ],
+      "a": "A",
+      "exp": "Ước về một đặc điểm ở hiện tại trái với thực tế (cái chảo gang thực tế khá nặng) dùng 'wish + S + were' với động từ 'be' → 'were'. Không dùng thì hiện tại đơn 'is' hay tương lai 'will be' sau 'wish'.",
+      "trans": "A: Lại làm trứng bác bằng cái chảo gang nặng đó à?\nB: Ừ, nó chín đều lắm, nhưng mình ước nó nhẹ hơn một chút lúc rửa.",
+      "tip": "Danh từ 'skillet' (/ˈskɪl.ɪt/, 2 âm tiết, nhấn âm đầu) là cách gọi rất quen thuộc ở Mỹ cho chảo rán tay cầm dài, đặc biệt là 'cast-iron skillet' (chảo gang)."
+    },
+    {
+      "id": "wsh_mc_0202",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_verb",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "My grandma never uses measuring spoons for her bun bo broth, and I wish I ____ her exact spice ratio.",
+      "opts": [
+        "know",
+        "knew",
+        "will know",
+        "am knowing"
+      ],
+      "a": "B",
+      "exp": "Ước một điều trái ngược với hiện tại (hiện giờ không biết chính xác tỷ lệ gia vị) dùng 'wish + S + quá khứ đơn' → 'knew'. Động từ trạng thái 'know' cũng không chia tiếp diễn 'am knowing'.",
+      "trans": "Bà ngoại tôi chẳng bao giờ dùng muỗng đong khi nấu nước dùng bún bò, và tôi ước mình biết chính xác tỷ lệ gia vị của bà."
+    },
+    {
+      "id": "wsh_mc_0203",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "ability_could",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "The chef behind the counter wraps fresh spring rolls so tightly! I wish I ____ rice paper without tearing it.",
+      "opts": [
+        "can roll",
+        "will roll",
+        "could roll",
+        "rolled to"
+      ],
+      "a": "C",
+      "exp": "Ước về một khả năng mình chưa có ở hiện tại (cuốn bánh tráng không bị rách) dùng 'wish + S + could + V nguyên mẫu' → 'could roll'. Không dùng 'can' hay 'will' sau 'wish'.",
+      "trans": "Người đầu bếp sau quầy cuốn gỏi cuốn chặt tay ghê! Tôi ước mình có thể cuốn bánh tráng mà không làm rách.",
+      "tip": "Danh từ 'counter' (/ˈkaʊn.tər/ hoặc lướt /ˈkaʊn.ər/ trong văn nói Mỹ nhanh, 2 âm tiết) chỉ quầy chế biến hoặc quầy gọi món trong quán ăn."
+    },
+    {
+      "id": "wsh_mc_0204",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_negative",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Between afternoon spreadsheets, I just want hot oolong tea, so I wish our office kettle ____ six minutes to boil.",
+      "opts": [
+        "doesn't take",
+        "won't take",
+        "isn't taking",
+        "didn't take"
+      ],
+      "a": "D",
+      "exp": "Ước phủ định về thực tế hiện tại (ấm đun ở văn phòng mất tận sáu phút) dùng 'wish + S + didn't + V nguyên mẫu' → 'didn't take'. Người Việt hay dịch theo nghĩa hiện tại nên dễ chọn nhầm 'doesn't take'.",
+      "trans": "Giữa mấy bảng tính buổi chiều tôi chỉ thèm một ly trà ô long nóng, nên tôi ước ấm đun ở văn phòng không mất tận sáu phút mới sôi."
+    },
+    {
+      "id": "wsh_mc_0205",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_were",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Ready to head to the campus dining hall before our sociology seminar?\nB: Sure, I just wish the tomato soup ____ warmer than yesterday.",
+      "opts": [
+        "is",
+        "were",
+        "would being",
+        "has been"
+      ],
+      "a": "B",
+      "exp": "Ước về trạng thái ở hiện tại với động từ 'be' dùng 'were' (trái với thực tế món súp thường hơi nguội). Trong câu nói thân mật ở Mỹ có thể nghe 'was', nhưng 'were' là dạng chuẩn và không bao giờ dùng 'is' hay 'has been'.",
+      "trans": "A: Sẵn sàng sang nhà ăn trong trường trước buổi hội thảo xã hội học chưa?\nB: Đi thôi, mình chỉ ước súp cà chua ấm hơn hôm qua.",
+      "tip": "Danh từ 'tomato' trong tiếng Anh Mỹ đọc là /təˈmeɪ.ɾoʊ/ (3 âm tiết, nhấn âm hai) với nguyên âm /eɪ/ và âm vỗ /ɾ/ ở chữ 't' thứ hai, khác với giọng Anh /təˈmɑː.təʊ/."
+    },
+    {
+      "id": "wsh_mc_0206",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_verb",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Boarding starts before sunrise, and weary flyers wish the terminal bakery ____ savory breakfast sandwiches too.",
+      "opts": [
+        "carries",
+        "is carrying",
+        "carried",
+        "will carry"
+      ],
+      "a": "C",
+      "exp": "Ước hiện tại trái thực tế (tiệm bánh ở nhà ga không bán bánh kẹp mặn) lùi một thì về quá khứ đơn → 'carried'. Lưu ý đổi 'y' thành 'i' rồi thêm '-ed' sau phụ âm 'r'.",
+      "trans": "Lên máy bay từ trước bình minh, nên hành khách mệt mỏi ước tiệm bánh ở nhà ga có bán thêm bánh mì kẹp ăn sáng vị mặn."
+    },
+    {
+      "id": "wsh_mc_0207",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_negative",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "The produce section here always looks crisp, though Linh wishes the store ____ single cucumbers in plastic wrap.",
+      "opts": [
+        "doesn't seal",
+        "won't seal",
+        "hasn't sealed",
+        "didn't seal"
+      ],
+      "a": "D",
+      "exp": "Ước phủ định cho thói quen/tình trạng hiện tại dùng 'wish + S + didn't + V nguyên mẫu' → 'didn't seal'. Tránh chọn 'doesn't seal' hay 'hasn't sealed' vì sau 'wish' phải lùi thì.",
+      "trans": "Quầy rau củ ở đây lúc nào trông cũng tươi giòn, nhưng Linh ước cửa hàng không bọc từng trái dưa leo bằng màng bọc thực phẩm.",
+      "tip": "Danh từ 'produce' (rau củ quả tươi ở siêu thị) đọc nhấn âm đầu /ˈproʊ.duːs/ (2 âm tiết), khác với động từ 'produce' (sản xuất) nhấn âm hai /prəˈduːs/."
+    },
+    {
+      "id": "wsh_mc_0208",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "ability_could",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Devon eats plain boiled chicken after every swim workout and wishes he ____ five tasty lunches on Sunday nights.",
+      "opts": [
+        "could prep",
+        "can prep",
+        "will prep",
+        "preps"
+      ],
+      "a": "A",
+      "exp": "Ước có khả năng làm việc gì ở hiện tại dùng 'wish + S + could + V nguyên mẫu' → 'could prep'. Không dùng 'can' hoặc hiện tại đơn 'preps' trong mệnh đề sau 'wish'.",
+      "trans": "Devon ăn ức gà luộc nhạt sau mỗi buổi bơi và ước mình có thể chuẩn bị sẵn năm bữa trưa ngon miệng vào tối Chủ nhật."
+    },
+    {
+      "id": "wsh_mc_0209",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "wish_vs_hope",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: The forecast says the drizzle should clear by eight tomorrow morning.\nB: Awesome! I ____ the farmers' market still sets up the peach stand on time.",
+      "opts": [
+        "wish",
+        "wished",
+        "hope",
+        "am wishing"
+      ],
+      "a": "C",
+      "exp": "Mưa phùn dự báo sẽ tạnh nên việc gian hàng đào mở đúng giờ hoàn toàn CÓ THỂ XẢY RA ở tương lai gần ('sets up' ở hiện tại đơn) → dùng 'hope'. Chỉ dùng 'wish' cho điều trái thực tế hoặc khó xảy ra.",
+      "trans": "A: Dự báo nói mưa phùn sẽ tạnh trước tám giờ sáng mai.\nB: Tuyệt quá! Mình hy vọng chợ nông sản vẫn dựng quầy đào đúng giờ.",
+      "tip": "Cụm động từ 'sets up' (nguyên mẫu 'set up' /set ʌp/, 2 âm tiết, nối âm vỗ thành /seɾ ʌp/ trong tiếng Anh Mỹ) rất hay dùng để nói dựng quầy hàng, bàn tiệc hay thiết bị."
+    },
+    {
+      "id": "wsh_mc_0210",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_were",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Going to an indie movie is fun, though Maya wishes a medium tub of buttered popcorn ____ less than nine dollars.",
+      "opts": [
+        "is",
+        "will be",
+        "has been",
+        "were"
+      ],
+      "a": "D",
+      "exp": "Ước về giá cả hiện tại trái thực tế (hộp bắp rang bơ đắt hơn chín đô) với động từ 'be' dùng 'were'. Lưu ý cụm chủ ngữ 'a medium tub of buttered popcorn' đi với 'were' chuẩn giả định sau 'wish'.",
+      "trans": "Đi xem phim độc lập thì vui, nhưng Maya ước một hộp bắp rang bơ cỡ vừa có giá dưới chín đô la."
+    },
+    {
+      "id": "wsh_mc_0211",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_verb",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Fresh herbs wilt fast on my top shelf, so I wish my apartment fridge ____ a wider crisper drawer.",
+      "opts": [
+        "had",
+        "has",
+        "will have",
+        "is having"
+      ],
+      "a": "A",
+      "exp": "Ước sở hữu một thứ ở hiện tại (tủ lạnh hiện không có ngăn rau rộng hơn) dùng quá khứ đơn của 'have' → 'had'. Không dùng 'has' hay 'will have' sau 'wish'.",
+      "trans": "Rau thơm nhanh héo trên ngăn trên cùng, nên tôi ước tủ lạnh căn hộ mình có ngăn đựng rau củ rộng hơn.",
+      "tip": "Danh từ 'herb' trong tiếng Anh Mỹ có chữ 'h' câm, đọc là /ɜːrb/ (1 âm tiết, số nhiều 'herbs' /ɜːrbz/), khác với giọng Anh đọc rõ âm /h/ (/hɜːb/)."
+    },
+    {
+      "id": "wsh_mc_0212",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "ability_could",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Your uncle makes such thin, golden banh xeo crepes every Sunday!\nB: Right? I wish I ____ sizzling batter in one smooth motion like he does.",
+      "opts": [
+        "can swirl",
+        "could swirl",
+        "will swirl",
+        "am swirling"
+      ],
+      "a": "B",
+      "exp": "Ước có kỹ năng làm việc gì ở hiện tại (tráng bột bánh xèo một vòng mượt mà) dùng 'wish + S + could + V nguyên mẫu' → 'could swirl'.",
+      "trans": "A: Chú bạn đổ bánh xèo mỏng vàng giòn mỗi Chủ nhật ngon thật!\nB: Đúng không? Mình ước mình có thể tráng lớp bột đang xèo xèo trong một động tác mượt như chú ấy."
+    },
+    {
+      "id": "wsh_mc_0213",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_negative",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Our neighborhood diner makes crispy hash browns, and late risers wish the kitchen ____ serving breakfast at eleven.",
+      "opts": [
+        "doesn't stop",
+        "won't stop",
+        "isn't stopping",
+        "didn't stop"
+      ],
+      "a": "D",
+      "exp": "Ước phủ định về quy định hiện tại (bếp dừng phục vụ bữa sáng lúc 11 giờ) dùng 'wish + S + didn't + V nguyên mẫu' → 'didn't stop'.",
+      "trans": "Quán ăn nhỏ khu chúng tôi làm khoai tây bào chiên giòn rụm, và những người dậy muộn ước bếp không ngừng phục vụ bữa sáng lúc mười một giờ.",
+      "tip": "Danh từ 'diner' (/ˈdaɪ.nər/, 2 âm tiết, nhấn âm đầu) chỉ quán ăn bình dân kiểu Mỹ phục vụ đồ ăn sáng, burger, cà phê rót thêm, khác với 'dinner' (/ˈdɪn.ər/, bữa tối)."
+    },
+    {
+      "id": "wsh_mc_0214",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "wish_question",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Do you ever wish our company ____ warm grain bowls instead of cold boxed sandwiches during quarterly reviews?",
+      "opts": [
+        "catered",
+        "caters",
+        "will cater",
+        "is catering"
+      ],
+      "a": "A",
+      "exp": "Trong câu hỏi ước cho hiện tại ('Do you ever wish + S + V2/ed...?'), động từ mệnh đề sau vẫn lùi về quá khứ đơn → 'catered'.",
+      "trans": "Bạn có bao giờ ước công ty mình đặt tiệc tô ngũ cốc ấm thay vì bánh mì kẹp hộp nguội trong các buổi tổng kết quý không?"
+    },
+    {
+      "id": "wsh_mc_0215",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_verb",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Cooking instant ramen in a tiny mug gets old fast, so dorm freshmen wish each hallway lounge ____ a real stovetop.",
+      "opts": [
+        "includes",
+        "included",
+        "will include",
+        "is including"
+      ],
+      "a": "B",
+      "exp": "Ước hiện tại trái với thực tế (phòng sinh hoạt chung ký túc xá không có bếp nấu thật) dùng quá khứ đơn → 'included'. Không dùng hiện tại đơn 'includes' sau 'wish'.",
+      "trans": "Nấu mì gói trong cái cốc nhỏ mãi cũng chán nhanh, nên sinh viên năm nhất ở ký túc xá ước mỗi phòng sinh hoạt hành lang có một cái bếp nấu thật.",
+      "tip": "Cụm 'gets old fast' (nhanh chán) là thành ngữ giao tiếp rất tự nhiên ở Mỹ; danh từ 'stovetop' (/ˈstoʊv.tɑːp/, 2 âm tiết) chỉ mặt bếp nấu có các vòng bếp."
+    },
+    {
+      "id": "wsh_mc_0216",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_were",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Ready to catch a taxi back to those grilled squid stalls near My Khe Beach?\nB: Yes! I wish they ____ within walking distance of our hotel.",
+      "opts": [
+        "are",
+        "will be",
+        "were",
+        "have been"
+      ],
+      "a": "C",
+      "exp": "Ước về vị trí ở hiện tại trái thực tế (các quầy mực nướng hiện khá xa khách sạn, phải đi taxi) dùng 'wish + S + were' → 'were'.",
+      "trans": "A: Sẵn sàng bắt taxi quay lại mấy quầy mực nướng gần biển Mỹ Khê chưa?\nB: Rồi! Mình ước mấy quầy đó nằm trong khoảng cách đi bộ từ khách sạn tụi mình."
+    },
+    {
+      "id": "wsh_mc_0217",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "ability_could",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "I always tap melons like everyone else at the market, yet I wish I ____ which one is actually sweet inside.",
+      "opts": [
+        "could tell",
+        "can tell",
+        "will tell",
+        "tell"
+      ],
+      "a": "A",
+      "exp": "Ước có khả năng phân biệt ở hiện tại dùng 'wish + S + could + V nguyên mẫu' → 'could tell'. Động từ 'tell' ở đây mang nghĩa 'nhận ra, phân biệt'.",
+      "trans": "Tôi lúc nào cũng gõ dưa như mọi người ngoài chợ, nhưng tôi ước mình có thể phân biệt được trái nào bên trong thật sự ngọt.",
+      "tip": "Động từ 'tell' (/tel/, 1 âm tiết) khi đứng sau 'can/could' thường mang nghĩa 'nhận ra, đoán biết' (I can't tell which one is ripe), không phải 'kể chuyện'."
+    },
+    {
+      "id": "wsh_mc_0218",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_negative",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "That crunchy honey granola pairs nicely with plain yogurt, though I wish each serving ____ twelve grams of added sugar.",
+      "opts": [
+        "doesn't hold",
+        "won't hold",
+        "didn't hold",
+        "hasn't held"
+      ],
+      "a": "C",
+      "exp": "Ước phủ định trái với sự thật hiện tại (mỗi khẩu phần có tận 12 gam đường bổ sung) dùng 'wish + S + didn't + V nguyên mẫu' → 'didn't hold'.",
+      "trans": "Món ngũ cốc granola mật ong giòn đó ăn hợp với sữa chua không đường, nhưng tôi ước mỗi khẩu phần không chứa mười hai gam đường thêm vào."
+    },
+    {
+      "id": "wsh_mc_0219",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_were",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "We packed iced hibiscus tea and turkey clubs for the park, and I wish one shaded picnic bench ____ empty right now.",
+      "opts": [
+        "is",
+        "were",
+        "will be",
+        "has been"
+      ],
+      "a": "B",
+      "exp": "Ước về trạng thái ngay hiện tại ('right now') trái thực tế (tất cả ghế râm đều đã có người ngồi) dùng 'wish + S + were' → 'were'.",
+      "trans": "Chúng tôi mang trà hoa bụp giấm đá và bánh mì kẹp gà tây ra công viên, và tôi ước lúc này có một chiếc bàn ghế dã ngoại râm mát nào đó còn trống.",
+      "tip": "Danh từ 'bench' (/bentʃ/, 1 âm tiết) chỉ ghế băng dài ở công viên; chú ý đọc rõ âm cuối /tʃ/, còn 'hibiscus' (/haɪˈbɪs.kəs/, 3 âm tiết) là hoa bụp giấm/atiso đỏ."
+    },
+    {
+      "id": "wsh_mc_0220",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "wish_vs_hope",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: The amateur pastry chef from Portland competes in the finale tonight!\nB: I love her mango tarts! I really ____ she wins the trophy.",
+      "opts": [
+        "wish",
+        "wished",
+        "would wish",
+        "hope"
+      ],
+      "a": "D",
+      "exp": "Chung kết diễn ra tối nay và cơ hội thắng hoàn toàn có thật ('wins' ở hiện tại đơn) → dùng 'hope', không dùng 'wish'.",
+      "trans": "A: Đầu bếp bánh ngọt nghiệp dư đến từ Portland tranh tài ở chung kết tối nay đấy!\nB: Mình mê món bánh tart xoài của cô ấy lắm! Mình thật sự hy vọng cô ấy giành được cúp."
+    },
+    {
+      "id": "wsh_mc_0221",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_verb",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Even with freshly ground beans, Tuan wishes his morning pour-over coffee ____ as bright as the roastery's cup.",
+      "opts": [
+        "tastes",
+        "tasted",
+        "will taste",
+        "is tasting"
+      ],
+      "a": "B",
+      "exp": "Ước hiện tại trái thực tế (cà phê tự pha sáng nay không có vị thanh sáng bằng ngoài quán rang xay) dùng quá khứ đơn → 'tasted'.",
+      "trans": "Ngay cả khi dùng hạt cà phê mới xay, Tuấn vẫn ước ly cà phê pha rót buổi sáng của mình có vị thanh sáng như ở tiệm rang xay.",
+      "tip": "Tính từ 'bright' (/braɪt/, 1 âm tiết) trong văn hóa cà phê Mỹ không chỉ là 'sáng' mà còn mô tả vị chua thanh, tươi mát của hạt cà phê rang nhẹ."
+    },
+    {
+      "id": "wsh_mc_0222",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "wish_question",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Do your neighbors ever wish the block's monthly potluck ____ at five instead of seven so young kids can eat earlier?",
+      "opts": [
+        "starts",
+        "will start",
+        "is starting",
+        "started"
+      ],
+      "a": "D",
+      "exp": "Câu hỏi ước cho lịch trình hiện tại ('Do ... wish + S + V2/ed...?') bắt buộc lùi động từ về quá khứ đơn → 'started'.",
+      "trans": "Hàng xóm nhà bạn có bao giờ ước buổi tiệc góp món hằng tháng của cả dãy phố bắt đầu lúc năm giờ thay vì bảy giờ để tụi nhỏ ăn sớm hơn không?"
+    },
+    {
+      "id": "wsh_mc_0223",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_regret",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Aw, the warm cinnamon rolls are completely sold out already?\nB: Every single tray! I wish we ____ here twenty minutes earlier.",
+      "opts": [
+        "had gotten",
+        "got",
+        "would get",
+        "have gotten"
+      ],
+      "a": "A",
+      "exp": "Tiếc nuối một việc đã không xảy ra trong quá khứ (lúc nãy không tới sớm hơn 20 phút) dùng quá khứ hoàn thành 'wish + S + had + V3' → 'had gotten' (chuẩn tiếng Anh Mỹ cho 'get – got – gotten').",
+      "trans": "A: Ôi, bánh cuộn quế ấm đã bán sạch hết rồi sao?\nB: Hết sạch từng khay luôn! Mình ước tụi mình đã tới đây sớm hơn hai mươi phút.",
+      "tip": "Danh từ 'cinnamon' (/ˈsɪn.ə.mən/, 3 âm tiết, nhấn âm đầu) nghĩa là quế; nhớ phân từ quá khứ của 'get' trong tiếng Anh Mỹ là 'gotten' (/ˈɡɑː.tən/ hoặc âm tắc thanh hầu)."
+    },
+    {
+      "id": "wsh_mc_0224",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_negative",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Now my whole jacket smells like garlic right before the client visit. I wish I ____ that sizzling kimchi fried rice for lunch.",
+      "opts": [
+        "didn't order",
+        "wouldn't order",
+        "hadn't ordered",
+        "haven't ordered"
+      ],
+      "a": "C",
+      "exp": "Hối tiếc vì ĐÃ làm một việc trong quá khứ (bữa trưa đã gọi cơm chiên kim chi đầy tỏi) dùng 'wish + S + hadn't + V3' → 'hadn't ordered'. Lỗi rất hay gặp là chỉ dùng 'didn't order'.",
+      "trans": "Giờ cả cái áo khoác của tôi toàn mùi tỏi ngay trước lúc khách hàng ghé thăm. Tôi ước bữa trưa mình đã không gọi món cơm chiên kim chi chảo nóng đó."
+    },
+    {
+      "id": "wsh_mc_0225",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "complaint_would",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "My roommate leaves his sticky teriyaki saucepan soaking for three days straight. I wish he ____ it right after dinner.",
+      "opts": [
+        "scrubs",
+        "will scrub",
+        "would scrub",
+        "scrubbing"
+      ],
+      "a": "C",
+      "exp": "Phàn nàn về thói quen gây khó chịu của NGƯỜI KHÁC ('I' ≠ 'he') và muốn họ thay đổi dùng 'wish + S2 + would + V nguyên mẫu' → 'would scrub'.",
+      "trans": "Bạn cùng phòng của tôi cứ ngâm cái nồi sốt teriyaki dính đầy đường suốt ba ngày liền. Tôi ước cậu ấy chịu cọ rửa nó ngay sau bữa tối.",
+      "tip": "Động từ 'scrub' (/skrʌb/, 1 âm tiết) nghĩa là chà, cọ mạnh tay cho sạch vết bám cứng đầu (scrub a pan), cụ thể và tự nhiên hơn 'wash'."
+    },
+    {
+      "id": "wsh_mc_0226",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_regret",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "We rushed past a historic pastry shop in New Orleans yesterday, and Tessa wishes she ____ for hot powdered beignets.",
+      "opts": [
+        "had stopped",
+        "stopped",
+        "would stop",
+        "has stopped"
+      ],
+      "a": "A",
+      "exp": "Có mốc thời gian quá khứ 'yesterday' nên sự tiếc nuối về việc đã không ghé tiệm bánh dùng quá khứ hoàn thành 'had + V3' → 'had stopped' (gấp đôi chữ 'p' với âm tiết ngắn CVC).",
+      "trans": "Hôm qua chúng tôi đi vội qua một tiệm bánh lâu đời ở New Orleans, và Tessa ước cô ấy đã dừng lại mua bánh rán beignet nóng rắc đường bột."
+    },
+    {
+      "id": "wsh_mc_0227",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_negative",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Every single avocado in that mesh bag is mushy inside!\nB: Ugh, I know. I wish I ____ the pre-packed bag without checking first.",
+      "opts": [
+        "didn't grab",
+        "haven't grabbed",
+        "wouldn't grab",
+        "hadn't grabbed"
+      ],
+      "a": "D",
+      "exp": "Hối tiếc hành động đã làm khi đi chợ ('grab' túi bơ đóng sẵn mà không kiểm tra) dùng 'wish + S + hadn't + V3' → 'hadn't grabbed'.",
+      "trans": "A: Trái bơ nào trong cái túi lưới đó bên trong cũng bị nhũn hết rồi!\nB: Ừ chán ghê. Mình ước mình đã không vơ đại túi đóng sẵn mà không kiểm tra trước.",
+      "tip": "Danh từ 'avocado' (/ˌæv.əˈkɑː.doʊ/, 4 âm tiết, nhấn âm ba) chỉ quả bơ, còn tính từ 'mushy' (/ˈmʌʃ.i/, 2 âm tiết) mô tả trái cây hoặc cơm bị nhũn nát."
+    },
+    {
+      "id": "wsh_mc_0228",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "complaint_would",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Gavin weighs out his post-workout salmon bowls carefully, so he wishes his brother ____ borrowing them for midnight snacks.",
+      "opts": [
+        "will stop",
+        "would stop",
+        "stops",
+        "has stopped"
+      ],
+      "a": "B",
+      "exp": "Diễn tả sự bực bội và mong muốn người khác ('his brother' ≠ 'he') ngừng làm hành động khó chịu dùng 'wish + S2 + would + V nguyên mẫu' → 'would stop'.",
+      "trans": "Gavin cân đo kỹ mấy hộp cơm cá hồi sau buổi tập, nên anh ấy ước em trai mình thôi lấy ăn khuya nữa."
+    },
+    {
+      "id": "wsh_mc_0229",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_regret",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "The grilled pork ribs tasted a bit bland at Sunday's backyard cookout. Carlos wishes he ____ them in lemongrass overnight.",
+      "opts": [
+        "marinated",
+        "would marinate",
+        "has marinated",
+        "had marinated"
+      ],
+      "a": "D",
+      "exp": "Hối tiếc việc đã không ướp sườn qua đêm trước buổi tiệc nướng Chủ nhật dùng 'wish + S + had + V3' → 'had marinated'. Không dùng quá khứ đơn 'marinated' cho điều tiếc trong quá khứ.",
+      "trans": "Món sườn heo nướng ở buổi tiệc sân sau hôm Chủ nhật vị hơi nhạt. Carlos ước anh ấy đã ướp sườn với sả qua đêm.",
+      "tip": "Động từ 'marinate' (/ˈmer.ə.neɪt/, 3 âm tiết, nhấn âm đầu) nghĩa là ướp thịt/cá với gia vị; còn tính từ 'bland' (/blænd/, 1 âm tiết) nghĩa là nhạt nhẽo, thiếu vị."
+    },
+    {
+      "id": "wsh_mc_0230",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_negative",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Why were you craving crispy dumplings at one in the morning?\nB: Because of that Saigon street-food vlog! I wish I ____ it right before bed.",
+      "opts": [
+        "didn't watch",
+        "hadn't watched",
+        "wouldn't watch",
+        "haven't watched"
+      ],
+      "a": "B",
+      "exp": "Tiếc nuối vì tối qua đã xem vlog ẩm thực đường phố trước khi ngủ → 'wish + S + hadn't + V3' ('hadn't watched'). Lưu ý 'I wish I wouldn't' là sai khi trùng chủ ngữ 'I'.",
+      "trans": "A: Sao một giờ sáng bạn lại lên cơn thèm há cảo chiên giòn vậy?\nB: Tại cái vlog ẩm thực đường phố Sài Gòn đó! Mình ước mình đã không xem nó ngay trước lúc đi ngủ."
+    },
+    {
+      "id": "wsh_mc_0231",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "complaint_would",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Some delivery couriers tilt hot noodle bags sideways in the lobby. Customers wish they ____ the soup containers upright.",
+      "opts": [
+        "will keep",
+        "are keeping",
+        "would keep",
+        "keeping"
+      ],
+      "a": "C",
+      "exp": "Khách hàng ('Customers') muốn người giao hàng ('they' — chủ ngữ khác) thay đổi hành vi gây khó chịu → dùng 'wish + S2 + would + V nguyên mẫu' ('would keep').",
+      "trans": "Một số người giao đồ ăn hay để nghiêng túi bún nóng ở sảnh. Khách hàng ước họ giữ thẳng đứng các hộp nước dùng.",
+      "tip": "Tính từ 'upright' (/ˈʌp.raɪt/, 2 âm tiết, nhấn âm đầu) ở đây làm bổ ngữ cho tân ngữ, nghĩa là thẳng đứng, không nghiêng đổ (cũng có thể làm trạng từ trong cấu trúc như 'sit upright')."
+    },
+    {
+      "id": "wsh_mc_0232",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_regret",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Did your aunt's tamarind crab sauce turn out the way you remembered?\nB: Not quite. I wish I ____ down every step when she cooked it at Tet.",
+      "opts": [
+        "had written",
+        "wrote",
+        "have written",
+        "would write"
+      ],
+      "a": "A",
+      "exp": "Tiếc nuối việc đã không ghi chép lại vào dịp Tết vừa rồi (quá khứ) dùng 'wish + S + had + V3' → 'had written' (write – wrote – written).",
+      "trans": "A: Món cua sốt me của cô bạn làm ra có đúng vị bạn nhớ không?\nB: Chưa hẳn. Mình ước hồi Tết cô nấu mình đã ghi chép lại từng bước."
+    },
+    {
+      "id": "wsh_mc_0233",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "complaint_would",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "The espresso machine roars during the morning rush, so waiting customers wish the staff ____ pickup names a bit louder.",
+      "opts": [
+        "would call",
+        "will call",
+        "calls",
+        "have called"
+      ],
+      "a": "A",
+      "exp": "Mong muốn người khác ('the staff' ≠ 'waiting customers') hành động khác đi trong tình huống gây bất tiện dùng 'wish + S2 + would + V nguyên mẫu' → 'would call'.",
+      "trans": "Máy pha espresso kêu ầm ĩ vào giờ cao điểm sáng, nên khách đứng chờ ước nhân viên gọi tên lấy đồ to hơn một chút.",
+      "tip": "Cụm 'morning rush' (/ˈmɔːr.nɪŋ rʌʃ/) chỉ khung giờ cao điểm đông khách buổi sáng ở quán cà phê hay tiệm bánh; 'pickup' (/ˈpɪk.ʌp/) là phần đặt trước rồi ghé lấy."
+    },
+    {
+      "id": "wsh_mc_0234",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_negative",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "My stomach growled through the entire four o'clock demo because of a bug fix. I wish I ____ the team's catered Thai lunch.",
+      "opts": [
+        "didn't skip",
+        "wouldn't skip",
+        "haven't skipped",
+        "hadn't skipped"
+      ],
+      "a": "D",
+      "exp": "Hối tiếc vì đã bỏ lỡ bữa trưa đồ Thái (sự việc quá khứ, dẫn đến bụng đói lúc 4 giờ) dùng 'wish + S + hadn't + V3' → 'hadn't skipped' (gấp đôi 'p').",
+      "trans": "Bụng tôi sôi suốt buổi thuyết trình lúc bốn giờ vì mải sửa lỗi. Tôi ước mình đã không bỏ bữa trưa món Thái đặt sẵn của nhóm."
+    },
+    {
+      "id": "wsh_mc_0235",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_regret",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "The vending machine outside the biology lab only had flat soda yesterday. Quynh wishes she ____ her insulated thermos of jasmine tea.",
+      "opts": [
+        "brought",
+        "had brought",
+        "would bring",
+        "has brought"
+      ],
+      "a": "B",
+      "exp": "Mốc 'yesterday' báo hiệu hối tiếc trong quá khứ → dùng 'wish + S + had + V3' ('had brought'; bring – brought – brought).",
+      "trans": "Hôm qua máy bán hàng tự động ngoài phòng thí nghiệm sinh học chỉ còn nước ngọt mất ga. Quỳnh ước cô ấy đã mang theo bình giữ nhiệt đựng trà lài.",
+      "tip": "Danh từ 'thermos' (/ˈθɜːr.məs/, 2 âm tiết, nhấn âm đầu) chỉ bình giữ nhiệt, còn tính từ 'flat' (/flæt/) khi nói về nước ngọt có ga nghĩa là 'bị hả/mất ga'."
+    },
+    {
+      "id": "wsh_mc_0236",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "wish_question",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Our flight out of Da Nang left too early to revisit Hoi An's central market.\nB: Do you wish you ____ a bowl of chewy cao lau noodles before flying home?",
+      "opts": [
+        "sampled",
+        "have sampled",
+        "had sampled",
+        "would sample"
+      ],
+      "a": "C",
+      "exp": "Hỏi về sự tiếc nuối trong quá khứ ('before flying home' đã kết thúc) dùng 'Do you wish + S + had + V3?' → 'had sampled'.",
+      "trans": "A: Chuyến bay rời Đà Nẵng cất cánh sớm quá nên tụi mình không kịp quay lại chợ trung tâm Hội An.\nB: Bạn có ước mình đã nếm thử một tô cao lầu sợi dai trước khi bay về không?"
+    },
+    {
+      "id": "wsh_mc_0237",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "complaint_would",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Paper handles rip whenever heavy salsa jars sit on top of berries. Shoppers wish the baggers ____ fragile fruit separately.",
+      "opts": [
+        "will pack",
+        "would pack",
+        "pack",
+        "have packed"
+      ],
+      "a": "B",
+      "exp": "Phàn nàn hành vi của người đóng túi ('the baggers' ≠ 'Shoppers') và mong họ thay đổi dùng 'wish + S2 + would + V nguyên mẫu' → 'would pack'.",
+      "trans": "Quai túi giấy hay rách mỗi khi hũ sốt salsa nặng đặt đè lên quả mọng. Khách mua hàng ước nhân viên đóng túi xếp trái cây dễ dập riêng ra.",
+      "tip": "Tính từ 'fragile' trong tiếng Anh Mỹ đọc là /ˈfrædʒ.əl/ (2 âm tiết, nhấn âm đầu, âm cuối nhẹ /əl/), khác với giọng Anh /ˈfrædʒ.aɪl/."
+    },
+    {
+      "id": "wsh_mc_0238",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_negative",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Right after her five-kilometer run, Naomi got an awful brain freeze. She wishes she ____ that icy mango smoothie so fast.",
+      "opts": [
+        "didn't gulp",
+        "wouldn't gulp",
+        "hadn't gulped",
+        "hasn't gulped"
+      ],
+      "a": "C",
+      "exp": "Tiếc nuối hành động đã xảy ra ('got an awful brain freeze') dùng 'wish + S + hadn't + V3' → 'hadn't gulped'.",
+      "trans": "Ngay sau buổi chạy năm cây số, Naomi bị buốt óc kinh khủng. Cô ấy ước mình đã không tu ly sinh tố xoài lạnh buốt đó nhanh như vậy."
+    },
+    {
+      "id": "wsh_mc_0239",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "wish_vs_hope",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: The skies look calm right now, and the food-truck rally starts in an hour.\nB: Fingers crossed! We ____ the taco and churro trucks stay open past sunset.",
+      "opts": [
+        "hope",
+        "wish",
+        "wished",
+        "would wish"
+      ],
+      "a": "A",
+      "exp": "Sự kiện sắp diễn ra và thời tiết đang êm nên điều mong đợi hoàn toàn có khả năng thành sự thật ('stay open' ở hiện tại đơn) → dùng 'hope'.",
+      "trans": "A: Bầu trời lúc này trông êm rồi, mà lễ hội xe đồ ăn bắt đầu trong một tiếng nữa.\nB: Cầu mong vậy! Tụi mình hy vọng mấy xe taco và bánh churro mở cửa qua hoàng hôn.",
+      "tip": "Thành ngữ 'Fingers crossed!' (/ˈfɪŋ.ɡərz krɔːst/) là cách người Mỹ nói ngắn gọn 'Cầu may / Hy vọng mọi chuyện suôn sẻ!', thường đi kèm câu có 'hope'."
+    },
+    {
+      "id": "wsh_mc_0240",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_regret",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "The wristband line at Saturday's dumpling festival stretched around three blocks. We wish we ____ tasting passes online last week.",
+      "opts": [
+        "reserved",
+        "have reserved",
+        "would reserve",
+        "had reserved"
+      ],
+      "a": "D",
+      "exp": "Mốc quá khứ 'last week' cho thấy hối tiếc một việc đã không làm → 'wish + S + had + V3' ('had reserved').",
+      "trans": "Hàng người chờ lấy vòng tay ở lễ hội bánh bao hôm thứ Bảy kéo dài quanh ba dãy phố. Chúng tôi ước tuần trước mình đã đặt vé ăn thử trên mạng."
+    },
+    {
+      "id": "wsh_mc_0241",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_negative",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Those salmon fillets are still frozen solid at six-thirty! Hoa wishes she ____ to move them into the fridge last night.",
+      "opts": [
+        "didn't forget",
+        "hasn't forgotten",
+        "hadn't forgotten",
+        "wouldn't forget"
+      ],
+      "a": "C",
+      "exp": "Hối tiếc về việc đã quên tối qua ('last night') dùng quá khứ hoàn thành phủ định 'hadn't + V3' → 'hadn't forgotten' (forget – forgot – forgotten).",
+      "trans": "Sáu rưỡi tối rồi mà mấy miếng phi-lê cá hồi vẫn đông cứng như đá! Hoa ước tối qua cô ấy đã không quên chuyển chúng xuống ngăn mát tủ lạnh.",
+      "tip": "Danh từ 'salmon' (/ˈsæm.ən/, 2 âm tiết, nhấn âm đầu) có chữ 'l' hoàn toàn câm trong tiếng Anh Mỹ; đừng đọc là 'san-mơn'."
+    },
+    {
+      "id": "wsh_mc_0242",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "complaint_would",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Did Owen just taste the simmering curry and put the exact same spoon back in?\nB: Ugh, yes! I wish he ____ his used spoon into the shared pot.",
+      "opts": [
+        "wouldn't dip",
+        "won't dip",
+        "doesn't dip",
+        "hasn't dipped"
+      ],
+      "a": "A",
+      "exp": "Phàn nàn thói quen khó chịu của người khác ('he' ≠ 'I') ở dạng phủ định dùng 'wish + S2 + wouldn't + V nguyên mẫu' → 'wouldn't dip'.",
+      "trans": "A: Owen vừa nếm nồi cà ri đang liu riu rồi nhúng đúng cái muỗng đó vào lại à?\nB: Ừ, ghét ghê! Mình ước cậu ấy đừng nhúng muỗng đã dùng vào nồi chung nữa."
+    },
+    {
+      "id": "wsh_mc_0243",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "if_only",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "I biked across town solely for their seasonal spiced latte. If only the cafe ____ out of cardamom syrup an hour ago!",
+      "opts": [
+        "didn't run",
+        "hasn't run",
+        "wouldn't run",
+        "hadn't run"
+      ],
+      "a": "D",
+      "exp": "'If only' mang sắc thái tiếc nuối mạnh hơn 'I wish' và lùi thì giống hệt 'wish'. Có mốc 'an hour ago' (quá khứ) → dùng quá khứ hoàn thành 'hadn't run' (run – ran – run).",
+      "trans": "Tôi đạp xe xuyên thành phố chỉ để uống món latte gia vị theo mùa của quán. Giá mà một tiếng trước quán đã không hết si-rô bạch đậu khấu!",
+      "tip": "Danh từ 'syrup' trong tiếng Anh Mỹ thường đọc là /ˈsɪr.əp/ hoặc /ˈsɜːr.əp/ (2 âm tiết, nhấn âm đầu); 'run out of' nghĩa là bán hết hoặc dùng cạn."
+    },
+    {
+      "id": "wsh_mc_0244",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_continuous",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Everyone else from my design squad is celebrating at a Chinatown tea house right now. I wish I ____ hot shrimp dumplings with them instead of fixing tax forms.",
+      "opts": [
+        "am sharing",
+        "were sharing",
+        "would share",
+        "have shared"
+      ],
+      "a": "B",
+      "exp": "Ước đang thực hiện một hành động khác ngay tại thời điểm nói ('right now') dùng quá khứ tiếp diễn giả định 'wish + S + were + V-ing' → 'were sharing'. Cấm dùng 'I wish I would' khi trùng chủ ngữ 'I'.",
+      "trans": "Mọi người khác trong nhóm thiết kế của tôi lúc này đang ăn mừng ở một quán trà khu phố Hoa. Tôi ước mình đang chia sẻ mấy xửng há cảo tôm nóng với họ thay vì sửa biểu mẫu thuế."
+    },
+    {
+      "id": "wsh_mc_0245",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_ability_could_have",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: The culinary club hosted a hands-on sourdough baking workshop last Friday!\nB: My chemistry exam conflicted with it. I wish I ____ that session.",
+      "opts": [
+        "can attend",
+        "could attend",
+        "would have attended",
+        "could have attended"
+      ],
+      "a": "D",
+      "exp": "Tiếc nuối vì đã KHÔNG THỂ làm một việc trong quá khứ ('last Friday') do vướng lịch thi dùng 'wish + S + could have + V3' → 'could have attended'. Không dùng 'could attend' (cho hiện tại) hay 'I wish I would have'.",
+      "trans": "A: Câu lạc bộ ẩm thực tổ chức buổi thực hành nướng bánh mì men tự nhiên hôm thứ Sáu tuần trước đấy!\nB: Mình bị trùng lịch thi hóa. Mình ước mình đã có thể tham gia buổi đó.",
+      "tip": "Danh từ 'sourdough' (/ˈsaʊ.ər.doʊ/, 3 âm tiết, nhấn âm đầu) là bánh mì ủ men tự nhiên có vị chua nhẹ; 'dough' có cụm 'gh' câm, vần với 'go'."
+    },
+    {
+      "id": "wsh_mc_0246",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "wish_vs_hope",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "I tucked a tin of homemade sesame brittle into my sister's carry-on before her flight to Denver, and she hasn't unpacked yet. I ____ the pieces stayed intact!",
+      "opts": [
+        "wish",
+        "hope",
+        "wished",
+        "am wishing"
+      ],
+      "a": "B",
+      "exp": "Điểm bẫy B1: dù 'stayed' ở quá khứ đơn, người nói VẪN CHƯA BIẾT kết quả ('she hasn't unpacked yet') → bắt buộc dùng 'hope'. Chỉ dùng 'wish they had stayed' khi đã mở vali ra và thấy kẹo vỡ vụn.",
+      "trans": "Tôi nhét một hộp kẹo mè giòn tự làm vào hành lý xách tay của em gái trước chuyến bay tới Denver, và em ấy vẫn chưa mở đồ. Tôi hy vọng mấy miếng kẹo vẫn còn nguyên vẹn!"
+    },
+    {
+      "id": "wsh_mc_0247",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "if_only",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Our neighborhood cheesemonger always slices cheddar thick for sandwiches. If only he ____ a few paper-thin wedges before Saturday's rush!",
+      "opts": [
+        "would cut",
+        "will cut",
+        "cuts",
+        "is cutting"
+      ],
+      "a": "A",
+      "exp": "Dùng 'If only + S2 + would + V nguyên mẫu' để bày tỏ mong ước mạnh mẽ rằng người khác ('he') sẽ làm một hành động cụ thể ('would cut'). Không dùng 'will cut' sau 'If only'.",
+      "trans": "Chủ tiệm phô mai khu chúng tôi lúc nào cũng cắt phô mai cheddar thật dày cho bánh kẹp. Giá mà chú ấy cắt sẵn vài miếng mỏng tang trước giờ đông khách thứ Bảy!",
+      "tip": "Danh từ 'wedges' (/ˈwedʒ.ɪz/, 2 âm tiết; số ít 'wedge' /wedʒ/, 1 âm tiết) chỉ miếng cắt hình tam giác/múi cau (phô mai, chanh, dưa hấu, khoai tây múi cau 'potato wedges')."
+    },
+    {
+      "id": "wsh_mc_0248",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_continuous",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "While I'm stuck in the pharmacy checkout line after work, my cycling group is at the juice bar. I wish I ____ fresh coconut water with them right now.",
+      "opts": [
+        "am sipping",
+        "will be sipping",
+        "were sipping",
+        "would sip"
+      ],
+      "a": "C",
+      "exp": "Ước đang làm một hành động trái với hiện tại ngay lúc nói ('right now') dùng 'wish + S + were + V-ing' → 'were sipping' (động từ ngắn 'sip' gấp đôi chữ 'p').",
+      "trans": "Trong khi tôi đang kẹt ở hàng thanh toán hiệu thuốc sau giờ làm, nhóm đạp xe của tôi lại đang ở quầy nước ép. Tôi ước ngay lúc này mình đang nhâm nhi nước dừa tươi cùng họ."
+    },
+    {
+      "id": "wsh_mc_0249",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_ability_could_have",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Did you catch the fall orchard tour before yesterday's sudden hailstorm?\nB: Barely missed it! I wish we ____ those warm apple cider donuts straight from the fryer.",
+      "opts": [
+        "could have tasted",
+        "could taste",
+        "can have tasted",
+        "would taste"
+      ],
+      "a": "A",
+      "exp": "Tiếc nuối vì không có cơ hội/khả năng làm một việc trong quá khứ ('yesterday's sudden hailstorm') dùng 'wish + S + could have + V3' → 'could have tasted'.",
+      "trans": "A: Bạn có kịp đi tour vườn táo mùa thu trước trận mưa đá bất chợt hôm qua không?\nB: Vừa hụt sát nút! Mình ước tụi mình đã có thể nếm thử mấy chiếc bánh donut nước táo ép ấm vừa vớt khỏi chảo chiên.",
+      "tip": "Danh từ 'orchard' (/ˈɔːr.tʃərd/, 2 âm tiết, nhấn âm đầu) chỉ vườn cây ăn quả (táo, đào, cam); ở Mỹ mùa thu rất nổi tiếng với 'apple cider donuts' (/ˈsaɪ.ɾər/ có âm vỗ /ɾ/)."
+    },
+    {
+      "id": "wsh_mc_0250",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "wish_vs_hope",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "We mailed a handwritten phin coffee guide to our favorite cooking-podcast host last Tuesday, and he hasn't recorded a mailbag episode yet. We ____ it reached his studio safely!",
+      "opts": [
+        "wish",
+        "hope",
+        "wished",
+        "are wishing"
+      ],
+      "a": "B",
+      "exp": "Điểm bẫy B1: tuy 'reached' chia quá khứ đơn, người nói VẪN CHƯA BIẾT bưu kiện có tới nơi chưa ('hasn't recorded a mailbag episode yet') → bắt buộc dùng 'hope'. Chỉ dùng 'wish it had reached' nếu biết chắc đã thất lạc.",
+      "trans": "Thứ Ba tuần trước chúng tôi gửi qua bưu điện một cuốn hướng dẫn pha cà phê phin viết tay cho người dẫn podcast nấu ăn yêu thích, mà anh ấy chưa thu tập mở thư khán giả. Chúng tôi hy vọng nó đã tới phòng thu an toàn!"
     }
   ]
 }

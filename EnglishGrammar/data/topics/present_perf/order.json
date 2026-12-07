@@ -4838,6 +4838,1217 @@
       ],
       "exp": "Mẫu câu so sánh nhất + hiện tại hoàn thành với 'ever': 'This noise-canceling headset is the smartest tech upgrade I've ever bought.' (hoặc đảo vế 'The smartest tech upgrade I've ever bought is ...'). Lưu ý trong tiếng Anh Mỹ viết 'canceling' với một chữ 'l'.",
       "trans": "Chiếc tai nghe chống ồn này là món nâng cấp công nghệ thông minh nhất mà mình từng mua."
+    },
+    {
+      "id": "pp_order_0201",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "present_result",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "packed",
+        "I've",
+        "nuts",
+        "roasted",
+        "study",
+        "for",
+        "group"
+      ],
+      "a": "I've packed roasted nuts for study group.",
+      "altAnswers": [
+        "For study group, I've packed roasted nuts."
+      ],
+      "exp": "Cấu trúc hiện tại hoàn thành với dạng rút gọn 'I've' + V3 'packed' diễn tả sự chuẩn bị sẵn sàng cho buổi học nhóm. Cụm 'for study group' cũng có thể đảo lên đầu câu để nhấn mạnh mục đích.",
+      "trans": "Mình đã gói sẵn hạt rang cho buổi học nhóm rồi."
+    },
+    {
+      "id": "pp_order_0202",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "just_already",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "has",
+        "pumpkin",
+        "just",
+        "Maya",
+        "baked",
+        "muffins"
+      ],
+      "a": "Maya has just baked pumpkin muffins.",
+      "exp": "Trạng từ 'just' (vừa mới) đứng giữa trợ động từ 'has' và V3 'baked': 'Maya has just baked pumpkin muffins.' Danh từ ghép 'pumpkin muffins' đặt 'pumpkin' trước 'muffins'.",
+      "trans": "Maya vừa mới nướng bánh muffin bí đỏ xong.",
+      "tip": "Từ 'baked' (/beɪkt/, 1 âm tiết) có đuôi '-ed' đọc là /t/ vì đứng sau âm vô thanh /k/."
+    },
+    {
+      "id": "pp_order_0203",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "never",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "never",
+        "tasted",
+        "I've",
+        "coffee",
+        "Vietnamese",
+        "drip"
+      ],
+      "a": "I've never tasted Vietnamese drip coffee.",
+      "exp": "Trạng từ 'never' đặt giữa 'I've' ('I have') và V3 'tasted'. Tính từ nguồn gốc 'Vietnamese' đứng trước cụm danh từ 'drip coffee' (cà phê phin).",
+      "trans": "Mình chưa bao giờ nếm thử cà phê phin Việt Nam."
+    },
+    {
+      "id": "pp_order_0204",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "yet_q",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "unloaded",
+        "Chloe",
+        "dishwasher",
+        "yet",
+        "has",
+        "our",
+        "?"
+      ],
+      "a": "Has Chloe unloaded our dishwasher yet?",
+      "exp": "Câu hỏi Yes/No hiện tại hoàn thành với 'yet' và chủ ngữ số ít 'Chloe': 'Has + S + V3 + O + yet?'. Lưu ý 'yet' luôn đứng cuối câu hỏi.",
+      "trans": "Chloe đã lấy bát đĩa ra khỏi máy rửa chén nhà mình chưa?",
+      "tip": "Từ 'dishwasher' (/ˈdɪʃwɑːʃər/, 3 âm tiết) nhấn âm đầu và kết thúc bằng âm /ər/ cuộn lưỡi rõ trong giọng Mỹ."
+    },
+    {
+      "id": "pp_order_0205",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "ever_q",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "made",
+        "Grandma",
+        "has",
+        "ever",
+        "dumplings",
+        "steamed",
+        "?"
+      ],
+      "a": "Has Grandma ever made steamed dumplings?",
+      "exp": "Câu hỏi trải nghiệm với chủ ngữ số ít 'Grandma' dùng 'Has Grandma ever + V3': 'Has Grandma ever made steamed dumplings?'.",
+      "trans": "Bà ngoại đã bao giờ làm há cảo hấp chưa?"
+    },
+    {
+      "id": "pp_order_0206",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "bought",
+        "honey",
+        "raw",
+        "Mom",
+        "has",
+        "local"
+      ],
+      "a": "Mom has bought local raw honey.",
+      "altAnswers": [
+        "Mom has bought raw local honey."
+      ],
+      "exp": "Quá khứ phân từ V3 của 'buy' là 'bought'. Cả 'local raw honey' và 'raw local honey' đều tự nhiên khi mô tả mật ong nguyên chất địa phương.",
+      "trans": "Mẹ đã mua mật ong nguyên chất địa phương rồi.",
+      "tip": "Từ 'bought' (/bɔːt/, 1 âm tiết) có 'gh' câm và giữ âm cuối /t/ nhẹ khi nói rõ."
+    },
+    {
+      "id": "pp_order_0207",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "since_for",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "avoided",
+        "soda",
+        "has",
+        "Ben",
+        "March",
+        "since"
+      ],
+      "a": "Ben has avoided soda since March.",
+      "altAnswers": [
+        "Since March, Ben has avoided soda."
+      ],
+      "exp": "'Since March' (từ tháng Ba) đi với hiện tại hoàn thành 'has avoided'. Có thể đưa 'Since March,' lên đầu câu kèm dấu phẩy.",
+      "trans": "Ben đã kiêng nước ngọt có ga từ tháng Ba."
+    },
+    {
+      "id": "pp_order_0208",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "yet_neg",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "arrived",
+        "catering",
+        "hasn't",
+        "lunch",
+        "yet",
+        "our"
+      ],
+      "a": "Our lunch catering hasn't arrived yet.",
+      "exp": "Câu phủ định hiện tại hoàn thành: 'S + hasn't + V3 + yet'. 'Our lunch catering' là cụm danh từ không đếm được nên chia số ít 'hasn't'.",
+      "trans": "Suất ăn trưa đặt cho văn phòng vẫn chưa giao tới.",
+      "tip": "Từ 'catering' (/ˈkeɪɾərɪŋ/, 3 âm tiết) có âm /t/ vỗ lưỡi /ɾ/ và âm /ər/ cuộn lưỡi ở âm giữa."
+    },
+    {
+      "id": "pp_order_0209",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "ever_q",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "tried",
+        "Hue",
+        "ever",
+        "in",
+        "have",
+        "you",
+        "clams",
+        "?"
+      ],
+      "a": "Have you ever tried clams in Hue?",
+      "exp": "Mẫu câu hỏi trải nghiệm ẩm thực khi du lịch: 'Have you ever tried + món ăn + in + địa điểm?'.",
+      "trans": "Bạn đã bao giờ thử món hến ở Huế chưa?"
+    },
+    {
+      "id": "pp_order_0210",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "unfinished_time",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "three",
+        "episodes",
+        "watched",
+        "cooking",
+        "we've",
+        "today"
+      ],
+      "a": "We've watched three cooking episodes today.",
+      "altAnswers": [
+        "Today we've watched three cooking episodes."
+      ],
+      "exp": "'Today' là khoảng thời gian chưa kết thúc nên dùng 'We've watched' (rút gọn của 'We have watched'). 'Today' có thể đứng cuối câu hoặc đầu câu.",
+      "trans": "Hôm nay tụi mình đã xem ba tập chương trình nấu ăn rồi.",
+      "tip": "Từ 'watched' (/wɑːtʃt/, 1 âm tiết) kết thúc bằng cụm phụ âm vô thanh /tʃt/, không đọc thêm âm tiết thừa."
+    },
+    {
+      "id": "pp_order_0211",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "yet_neg",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "opened",
+        "our",
+        "yet",
+        "kiosk",
+        "campus",
+        "waffle",
+        "hasn't"
+      ],
+      "a": "Our campus waffle kiosk hasn't opened yet.",
+      "exp": "Chủ ngữ số ít 'Our campus waffle kiosk' đi với 'hasn't opened' và 'yet' đặt ở cuối câu phủ định.",
+      "trans": "Quầy bánh waffle trong khuôn viên trường mình vẫn chưa mở cửa."
+    },
+    {
+      "id": "pp_order_0212",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "present_result",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "grilled",
+        "corn",
+        "fresh",
+        "Dad",
+        "sweet",
+        "has"
+      ],
+      "a": "Dad has grilled fresh sweet corn.",
+      "exp": "Cấu trúc 'Dad has grilled...' diễn tả món ăn vừa nướng xong còn nóng. Thứ tự tính từ tự nhiên là 'fresh sweet corn' ('sweet corn' là cụm cố định chỉ bắp ngọt).",
+      "trans": "Bố đã nướng bắp ngọt tươi rồi đấy.",
+      "tip": "Từ 'corn' (/kɔːrn/, 1 âm tiết) cần uốn lưỡi rõ âm /r/ trước /n/ theo giọng Anh-Mỹ."
+    },
+    {
+      "id": "pp_order_0213",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "just_already",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "paid",
+        "already",
+        "Linh",
+        "the",
+        "check",
+        "has"
+      ],
+      "a": "Linh has already paid the check.",
+      "altAnswers": [
+        "Linh has paid the check already."
+      ],
+      "exp": "'Already' thường đứng giữa 'has' và V3 'paid', hoặc đặt ở cuối câu để nhấn mạnh. Lưu ý người Mỹ gọi hóa đơn nhà hàng là 'the check'.",
+      "trans": "Linh đã thanh toán hóa đơn rồi."
+    },
+    {
+      "id": "pp_order_0214",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "broken",
+        "our",
+        "blender",
+        "glass",
+        "has",
+        "again"
+      ],
+      "a": "Our glass blender has broken again.",
+      "exp": "Động từ 'break' có dạng V3 là 'broken' (dùng như nội động từ nghĩa là bị hỏng). Trạng từ 'again' đặt ở cuối câu.",
+      "trans": "Chiếc máy xay sinh tố thủy tinh nhà mình lại hỏng nữa rồi.",
+      "tip": "Từ 'blender' (/ˈblɛndər/, 2 âm tiết) nhấn âm đầu và khép bằng âm /ər/ cuộn lưỡi."
+    },
+    {
+      "id": "pp_order_0215",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "since_for",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "years",
+        "for",
+        "hosted",
+        "Sunday",
+        "we've",
+        "brunch",
+        "five"
+      ],
+      "a": "We've hosted Sunday brunch for five years.",
+      "altAnswers": [
+        "For five years, we've hosted Sunday brunch."
+      ],
+      "exp": "'For five years' nêu khoảng thời gian duy trì truyền thống ăn brunch Chủ nhật đến hiện tại, có thể đứng cuối hoặc đầu câu.",
+      "trans": "Tụi mình đã tổ chức bữa brunch Chủ nhật suốt năm năm nay."
+    },
+    {
+      "id": "pp_order_0216",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "just_already",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "avocados",
+        "ripe",
+        "I've",
+        "picked",
+        "already",
+        "four"
+      ],
+      "a": "I've already picked four ripe avocados.",
+      "altAnswers": [
+        "I've picked four ripe avocados already."
+      ],
+      "exp": "'Already' đứng giữa 'I've' và 'picked' (hoặc ở cuối câu). Thứ tự cụm danh từ là số từ + tính từ + danh từ: 'four ripe avocados'.",
+      "trans": "Mình đã chọn sẵn bốn quả bơ chín rồi.",
+      "tip": "Từ 'avocados' (/ˌævəˈkɑːdoʊz/, 4 âm tiết) nhấn âm ba /kɑː/ và mở đầu bằng âm /æ/ rõ trong tiếng Anh Mỹ."
+    },
+    {
+      "id": "pp_order_0217",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "drunk",
+        "green",
+        "two",
+        "tea",
+        "mugs",
+        "of",
+        "I've"
+      ],
+      "a": "I've drunk two mugs of green tea.",
+      "exp": "Sau 'I've' dùng V3 'drunk' (drink – drank – drunk). Cụm định lượng 'two mugs of green tea' đặt đúng trật tự số lượng + vật chứa + 'of' + thức uống.",
+      "trans": "Mình đã uống hai cốc trà xanh rồi."
+    },
+    {
+      "id": "pp_order_0218",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "brought",
+        "donuts",
+        "glazed",
+        "has",
+        "Leo",
+        "everyone",
+        "for"
+      ],
+      "a": "Leo has brought glazed donuts for everyone.",
+      "altAnswers": [
+        "For everyone, Leo has brought glazed donuts."
+      ],
+      "exp": "'Bring – brought – brought' đi với cấu trúc 'bring something for someone'. Lưu ý trong tiếng Anh Mỹ viết gọn 'donuts' rất thông dụng.",
+      "trans": "Leo đã mang bánh donut phủ đường cho mọi người.",
+      "tip": "Từ 'everyone' (/ˈɛvriwʌn/, 3 âm tiết) thường nối mượt thành /ˈɛvriˌwʌn/ khi nói nhanh, nhấn âm đầu."
+    },
+    {
+      "id": "pp_order_0219",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "life_experience",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "visited",
+        "Seattle",
+        "three",
+        "roasteries",
+        "we've",
+        "in"
+      ],
+      "a": "We've visited three roasteries in Seattle.",
+      "altAnswers": [
+        "In Seattle, we've visited three roasteries."
+      ],
+      "exp": "Kể số lượng địa điểm đã ghé qua dùng hiện tại hoàn thành 'We've visited'. Cụm 'in Seattle' có thể đứng sau danh từ hoặc đầu câu.",
+      "trans": "Tụi mình đã ghé ba xưởng rang cà phê ở Seattle."
+    },
+    {
+      "id": "pp_order_0220",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "never",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "Nora",
+        "missed",
+        "finale",
+        "never",
+        "a",
+        "baking",
+        "has"
+      ],
+      "a": "Nora has never missed a baking finale.",
+      "exp": "'Has never + V3' diễn tả điều chưa từng xảy ra tính đến nay. Tránh thêm 'not' cùng 'never'.",
+      "trans": "Nora chưa bao giờ bỏ lỡ tập chung kết thi làm bánh nào.",
+      "tip": "Từ 'missed' (/mɪst/, 1 âm tiết) đọc đuôi '-ed' là /t/ sau âm vô thanh /s/; 'finale' (/fɪˈnæli/, 3 âm tiết) nhấn âm hai."
+    },
+    {
+      "id": "pp_order_0221",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "just_already",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "shared",
+        "soup",
+        "just",
+        "Khoa",
+        "recipe",
+        "has",
+        "his"
+      ],
+      "a": "Khoa has just shared his soup recipe.",
+      "exp": "Trạng từ 'just' đứng giữa 'has' và V3 'shared': 'Khoa has just shared his soup recipe.' ('soup recipe' là công thức nấu súp).",
+      "trans": "Khoa vừa mới chia sẻ công thức nấu súp của cậu ấy."
+    },
+    {
+      "id": "pp_order_0222",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "yet_q",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "washed",
+        "the",
+        "yet",
+        "strawberries",
+        "picnic",
+        "has",
+        "Sam",
+        "?"
+      ],
+      "a": "Has Sam washed the picnic strawberries yet?",
+      "exp": "Câu hỏi hiện tại hoàn thành với chủ ngữ số ít 'Sam': 'Has Sam washed the picnic strawberries yet?'.",
+      "trans": "Sam đã rửa dâu tây mang đi dã ngoại chưa?",
+      "tip": "Từ 'strawberries' (/ˈstrɔːbɛriz/, 3 âm tiết) nhấn âm đầu và có âm /r/ cuộn lưỡi rõ ở cả âm đầu và âm cuối."
+    },
+    {
+      "id": "pp_order_0223",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "how_many",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "cups",
+        "how",
+        "many",
+        "matcha",
+        "of",
+        "you",
+        "ordered",
+        "have",
+        "?"
+      ],
+      "a": "How many cups of matcha have you ordered?",
+      "exp": "Câu hỏi số lượng với thì hiện tại hoàn thành: 'How many + danh từ đếm được số nhiều + have/has + S + V3?'.",
+      "trans": "Bạn đã gọi bao nhiêu ly matcha rồi?"
+    },
+    {
+      "id": "pp_order_0224",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "since_for",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "rainy",
+        "cooked",
+        "since",
+        "we've",
+        "hot",
+        "the",
+        "pot",
+        "season",
+        "started"
+      ],
+      "a": "We've cooked hot pot since the rainy season started.",
+      "altAnswers": [
+        "Since the rainy season started, we've cooked hot pot."
+      ],
+      "exp": "Mệnh đề chính dùng 'We've cooked', theo sau là 'since' + mệnh đề quá khứ đơn 'the rainy season started'. Có thể đảo mệnh đề 'since' lên đầu câu.",
+      "trans": "Tụi mình đã nấu lẩu từ khi mùa mưa bắt đầu.",
+      "tip": "Từ 'started' (/ˈstɑːrɾɪd/, 2 âm tiết) có âm /ɑːr/ cuộn lưỡi và âm /t/ thứ hai vỗ lưỡi /ɾ/ trong giọng Mỹ."
+    },
+    {
+      "id": "pp_order_0225",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "how_long",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "how",
+        "that",
+        "noodle",
+        "long",
+        "served",
+        "has",
+        "stall",
+        "ramen",
+        "?"
+      ],
+      "a": "How long has that noodle stall served ramen?",
+      "exp": "Mẫu câu hỏi khoảng thời gian: 'How long + has + chủ ngữ số ít (that noodle stall) + V3 (served) + O?'.",
+      "trans": "Quầy mì đó đã bán ramen được bao lâu rồi?"
+    },
+    {
+      "id": "pp_order_0226",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "present_result",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "gotten",
+        "our",
+        "so",
+        "pantry",
+        "organized",
+        "has",
+        "much",
+        "more",
+        "lately"
+      ],
+      "a": "Our pantry has gotten so much more organized lately.",
+      "altAnswers": [
+        "Lately our pantry has gotten so much more organized."
+      ],
+      "exp": "Tiếng Anh Mỹ dùng 'has gotten' (không dùng 'got') với cụm so sánh nhấn mạnh 'so much more organized'. Trạng từ 'lately' có thể đứng đầu hoặc cuối câu.",
+      "trans": "Dạo này tủ đựng thực phẩm nhà mình gọn gàng hơn hẳn.",
+      "tip": "Từ 'lately' (/ˈleɪtli/, 2 âm tiết) thường được người Mỹ đọc với âm /t/ tắc thanh hầu nhẹ trước /l/."
+    },
+    {
+      "id": "pp_order_0227",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "been_vs_gone",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "gone",
+        "buy",
+        "to",
+        "to",
+        "bakery",
+        "has",
+        "Huy",
+        "the",
+        "tarts"
+      ],
+      "a": "Huy has gone to the bakery to buy tarts.",
+      "exp": "'Has gone to the bakery' diễn tả Huy đã đi tới tiệm bánh (vẫn đang đi), kèm 'to buy tarts' chỉ mục đích.",
+      "trans": "Huy đã sang tiệm bánh để mua bánh tart rồi."
+    },
+    {
+      "id": "pp_order_0228",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "how_much",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "spent",
+        "how",
+        "much",
+        "on",
+        "groceries",
+        "have",
+        "we",
+        "already",
+        "?"
+      ],
+      "a": "How much have we already spent on groceries?",
+      "altAnswers": [
+        "How much have we spent on groceries already?"
+      ],
+      "exp": "Cấu trúc 'spend (money) on something' trong câu hỏi hiện tại hoàn thành với 'already'. Trạng từ 'already' có thể đứng giữa 'we' và 'spent' hoặc ở cuối câu hỏi.",
+      "trans": "Tụi mình đã tiêu hết bao nhiêu tiền đi chợ rồi thế?",
+      "tip": "Từ 'groceries' (/ˈɡroʊsəriz/, 3 âm tiết; khi nói nhanh thường rút thành /ˈɡroʊʃriz/, 2 âm tiết) giữ âm /r/ cuộn lưỡi rõ."
+    },
+    {
+      "id": "pp_order_0229",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "chosen",
+        "Claire",
+        "has",
+        "oatmeal",
+        "pastries",
+        "over",
+        "flaky",
+        "all",
+        "week"
+      ],
+      "a": "Claire has chosen oatmeal over flaky pastries all week.",
+      "altAnswers": [
+        "All week, Claire has chosen oatmeal over flaky pastries."
+      ],
+      "exp": "'Choose – chose – chosen' với cụm 'choose X over Y' (chọn X thay vì Y). 'All week' có thể đứng cuối hoặc đầu câu.",
+      "trans": "Cả tuần nay Claire đều chọn yến mạch thay vì bánh ngàn lớp."
+    },
+    {
+      "id": "pp_order_0230",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "wh_question",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "who",
+        "left",
+        "has",
+        "miso",
+        "in",
+        "soup",
+        "fridge",
+        "the",
+        "?"
+      ],
+      "a": "Who has left miso soup in the fridge?",
+      "exp": "Khi 'Who' làm chủ ngữ câu hỏi, KHÔNG đảo ngữ với chủ ngữ khác mà chia trực tiếp 'Who has + V3': 'Who has left miso soup in the fridge?'.",
+      "trans": "Ai đã để súp miso trong tủ lạnh thế?",
+      "tip": "Từ 'fridge' (/frɪdʒ/, 1 âm tiết) là cách gọi ngắn rất tự nhiên của 'refrigerator' trong hội thoại tiếng Anh Mỹ."
+    },
+    {
+      "id": "pp_order_0231",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "been_vs_gone",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "been",
+        "twice",
+        "Tokyo",
+        "has",
+        "to",
+        "ramen",
+        "for",
+        "Rachel"
+      ],
+      "a": "Rachel has been to Tokyo twice for ramen.",
+      "altAnswers": [
+        "Rachel has been to Tokyo for ramen twice.",
+        "For ramen, Rachel has been to Tokyo twice."
+      ],
+      "exp": "'Has been to Tokyo twice' diễn tả trải nghiệm đã từng đến Tokyo hai lần (và đã quay về). Cụm tần suất 'twice' có thể đứng trước hoặc sau 'for ramen'.",
+      "trans": "Rachel đã sang Tokyo hai lần để ăn ramen."
+    },
+    {
+      "id": "pp_order_0232",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "unfinished_time",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "reviewed",
+        "twelve",
+        "taco",
+        "that",
+        "trucks",
+        "blogger",
+        "has",
+        "this",
+        "year"
+      ],
+      "a": "That blogger has reviewed twelve taco trucks this year.",
+      "altAnswers": [
+        "This year, that blogger has reviewed twelve taco trucks."
+      ],
+      "exp": "'This year' là khoảng thời gian chưa kết thúc nên dùng hiện tại hoàn thành 'has reviewed'. Có thể đảo 'This year,' lên đầu câu.",
+      "trans": "Năm nay blogger đó đã đánh giá mười hai xe bán taco rồi.",
+      "tip": "Từ 'blogger' (/ˈblɑːɡər/, 2 âm tiết) nhấn âm đầu và giữ âm /ər/ cuộn lưỡi rõ ở cuối từ."
+    },
+    {
+      "id": "pp_order_0233",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "ever_q",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "you",
+        "cooked",
+        "ever",
+        "curry",
+        "for",
+        "dorm",
+        "have",
+        "friends",
+        "?"
+      ],
+      "a": "Have you ever cooked curry for dorm friends?",
+      "exp": "Câu hỏi trải nghiệm dùng 'Have you ever + V3': 'Have you ever cooked curry for dorm friends?'.",
+      "trans": "Bạn đã bao giờ nấu cà ri cho các bạn ký túc xá chưa?"
+    },
+    {
+      "id": "pp_order_0234",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "present_result",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "packed",
+        "we've",
+        "sandwiches",
+        "thermoses",
+        "and",
+        "picnic",
+        "for",
+        "Saturday's"
+      ],
+      "a": "We've packed sandwiches and thermoses for Saturday's picnic.",
+      "altAnswers": [
+        "We've packed thermoses and sandwiches for Saturday's picnic.",
+        "For Saturday's picnic, we've packed sandwiches and thermoses.",
+        "For Saturday's picnic, we've packed thermoses and sandwiches."
+      ],
+      "exp": "Cặp danh từ đẳng lập 'sandwiches and thermoses' có thể hoán đổi vị trí cho nhau, và cụm 'for Saturday's picnic' cũng có thể đảo lên đầu câu.",
+      "trans": "Tụi mình đã chuẩn bị sẵn bánh mì kẹp và bình giữ nhiệt cho buổi dã ngoại thứ Bảy rồi.",
+      "tip": "Từ 'Saturday' (/ˈsæɾərdeɪ/, 3 âm tiết) trong tiếng Anh Mỹ có âm /t/ vỗ lưỡi /ɾ/ và âm /ər/ cuộn lưỡi ở giữa."
+    },
+    {
+      "id": "pp_order_0235",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "since_for",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "served",
+        "diner",
+        "that",
+        "has",
+        "pancakes",
+        "buttermilk",
+        "since",
+        "1988"
+      ],
+      "a": "That diner has served buttermilk pancakes since 1988.",
+      "altAnswers": [
+        "Since 1988, that diner has served buttermilk pancakes."
+      ],
+      "exp": "'Since 1988' nêu mốc thời gian bắt đầu và vẫn tiếp tục đến nay, đi với 'has served'. Có thể đưa 'Since 1988,' lên đầu câu.",
+      "trans": "Quán ăn đó đã phục vụ bánh kếp bơ sữa từ năm 1988."
+    },
+    {
+      "id": "pp_order_0236",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "yet_neg",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "defrosted",
+        "I",
+        "haven't",
+        "salmon",
+        "fillets",
+        "the",
+        "for",
+        "dinner",
+        "yet"
+      ],
+      "a": "I haven't defrosted the salmon fillets for dinner yet.",
+      "exp": "Câu phủ định với 'haven't + V3 (defrosted)' và 'yet' đặt ở cuối câu để nói việc rã đông cá hồi vẫn chưa làm.",
+      "trans": "Mình vẫn chưa rã đông phi lê cá hồi cho bữa tối.",
+      "tip": "Từ 'salmon' (/ˈsæmən/, 2 âm tiết) có chữ 'l' CÂM hoàn toàn — đừng đọc là /ˈsælmən/!"
+    },
+    {
+      "id": "pp_order_0237",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "how_many",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "many",
+        "spring",
+        "rolls",
+        "how",
+        "folded",
+        "has",
+        "Trang",
+        "so",
+        "far",
+        "?"
+      ],
+      "a": "How many spring rolls has Trang folded so far?",
+      "altAnswers": [
+        "So far, how many spring rolls has Trang folded?"
+      ],
+      "exp": "Dù 'spring rolls' là số nhiều, chủ ngữ là 'Trang' (số ít) nên dùng 'has Trang folded'. Cụm 'so far' (tính đến lúc này) có thể đứng cuối hoặc đầu câu hỏi.",
+      "trans": "Tính đến giờ Trang đã cuốn được bao nhiêu cái gỏi cuốn rồi?"
+    },
+    {
+      "id": "pp_order_0238",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "found",
+        "jasmine",
+        "has",
+        "organic",
+        "Diego",
+        "rice",
+        "on",
+        "sale"
+      ],
+      "a": "Diego has found organic jasmine rice on sale.",
+      "exp": "'Find – found – found' với cụm 'on sale' (đang giảm giá) đứng sau 'organic jasmine rice'. Lưu ý không dùng 'founded' (thành lập).",
+      "trans": "Diego đã tìm được gạo lài hữu cơ đang giảm giá.",
+      "tip": "Từ 'organic' (/ɔːrˈɡænɪk/, 3 âm tiết) nhấn âm hai /ɡæn/ và giữ âm /r/ cuộn lưỡi ở âm đầu."
+    },
+    {
+      "id": "pp_order_0239",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "how_much",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "protein",
+        "much",
+        "how",
+        "eaten",
+        "has",
+        "David",
+        "since",
+        "breakfast",
+        "?"
+      ],
+      "a": "How much protein has David eaten since breakfast?",
+      "exp": "'Protein' là danh từ không đếm được nên dùng 'How much protein', kết hợp với 'has David eaten' (V3 của 'eat') và 'since breakfast'.",
+      "trans": "Từ bữa sáng đến giờ David đã ăn bao nhiêu chất đạm rồi?"
+    },
+    {
+      "id": "pp_order_0240",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "just_already",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "booked",
+        "already",
+        "a",
+        "table",
+        "has",
+        "Hannah",
+        "for",
+        "tonight's",
+        "dinner"
+      ],
+      "a": "Hannah has already booked a table for tonight's dinner.",
+      "altAnswers": [
+        "Hannah has booked a table for tonight's dinner already."
+      ],
+      "exp": "Trạng từ 'already' có thể đứng giữa 'has' và V3 'booked' hoặc ở cuối câu. Lưu ý 'book a table' là đặt bàn nhà hàng.",
+      "trans": "Hannah đã đặt sẵn bàn cho bữa tối nay rồi.",
+      "tip": "Từ 'dinner' (/ˈdɪnər/, 2 âm tiết) nhấn âm đầu ngắn /ɪ/ và kết thúc bằng âm /ər/ cuộn lưỡi."
+    },
+    {
+      "id": "pp_order_0241",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "never",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "eaten",
+        "airport",
+        "never",
+        "fresh",
+        "have",
+        "sushi",
+        "I",
+        "such"
+      ],
+      "a": "I have never eaten such fresh airport sushi.",
+      "exp": "Cấu trúc 'such + tính từ + danh từ không đếm được': 'such fresh airport sushi' kết hợp với 'I have never eaten' nhấn mạnh sự bất ngờ.",
+      "trans": "Mình chưa bao giờ ăn sushi sân bay nào tươi đến thế."
+    },
+    {
+      "id": "pp_order_0242",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "how_long",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "long",
+        "Elena",
+        "how",
+        "cooking",
+        "hosted",
+        "has",
+        "podcast",
+        "her",
+        "?"
+      ],
+      "a": "How long has Elena hosted her cooking podcast?",
+      "exp": "Câu hỏi 'How long' với thì hiện tại hoàn thành: 'How long + has + Elena + hosted + her cooking podcast?'.",
+      "trans": "Elena đã dẫn chương trình podcast nấu ăn của cô ấy được bao lâu rồi?",
+      "tip": "Từ 'hosted' (/ˈhoʊstɪd/, 2 âm tiết) đọc đuôi '-ed' là /ɪd/ vì động từ gốc kết thúc bằng âm /t/."
+    },
+    {
+      "id": "pp_order_0243",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "superlative_ever",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "pie",
+        "ever",
+        "is",
+        "blueberry",
+        "the",
+        "tasted",
+        "this",
+        "flakiest",
+        "I've",
+        "dessert"
+      ],
+      "a": "This blueberry pie is the flakiest dessert I've ever tasted.",
+      "altAnswers": [
+        "The flakiest dessert I've ever tasted is this blueberry pie.",
+        "This dessert is the flakiest blueberry pie I've ever tasted.",
+        "The flakiest blueberry pie I've ever tasted is this dessert."
+      ],
+      "exp": "Mẫu câu so sánh nhất + hiện tại hoàn thành với 'ever': 'This blueberry pie is the flakiest dessert I've ever tasted.' Hai vế danh từ nối bằng 'is' có thể đảo cho nhau.",
+      "trans": "Chiếc bánh việt quất này là món tráng miệng có vỏ giòn xốp nhất mà mình từng nếm."
+    },
+    {
+      "id": "pp_order_0244",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "since_clause",
+      "context": "daily_life",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "wasted",
+        "far",
+        "we've",
+        "less",
+        "since",
+        "produce",
+        "started",
+        "we",
+        "meal",
+        "planning"
+      ],
+      "a": "We've wasted far less produce since we started meal planning.",
+      "altAnswers": [
+        "Since we started meal planning, we've wasted far less produce."
+      ],
+      "exp": "Mệnh đề chính dùng hiện tại hoàn thành ('We've wasted far less produce'), còn sau 'since' chia quá khứ đơn ('we started meal planning'). Mệnh đề 'since' có thể đảo lên đầu câu.",
+      "trans": "Tụi mình đã lãng phí ít rau củ hơn hẳn từ khi bắt đầu lên thực đơn trước.",
+      "tip": "Danh từ 'produce' (nông sản/rau củ tươi) nhấn âm ĐẦU (/ˈproʊduːs/, 2 âm tiết), khác động từ 'produce' (/prəˈduːs/, sản xuất)."
+    },
+    {
+      "id": "pp_order_0245",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "first_time",
+      "context": "family_friends",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "first",
+        "it's",
+        "made",
+        "the",
+        "time",
+        "Phuc",
+        "has",
+        "pho",
+        "broth",
+        "from",
+        "scratch"
+      ],
+      "a": "It's the first time Phuc has made pho broth from scratch.",
+      "exp": "Cấu trúc 'It's the first time + S + have/has + V3' luôn dùng thì hiện tại hoàn thành. Thành ngữ 'from scratch' nghĩa là tự nấu hoàn toàn từ nguyên liệu gốc.",
+      "trans": "Đây là lần đầu tiên Phúc tự ninh nước dùng phở từ đầu."
+    },
+    {
+      "id": "pp_order_0246",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "still_neg",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "still",
+        "hasn't",
+        "market",
+        "restocked",
+        "that",
+        "toasted",
+        "spice",
+        "sesame",
+        "oil",
+        "organic"
+      ],
+      "a": "That spice market still hasn't restocked organic toasted sesame oil.",
+      "altAnswers": [
+        "That spice market still hasn't restocked toasted organic sesame oil.",
+        "That organic spice market still hasn't restocked toasted sesame oil."
+      ],
+      "exp": "'Still' đặt TRƯỚC 'hasn't' để nhấn mạnh sự chờ đợi ('vẫn chưa'). Cả 'organic toasted sesame oil' và 'toasted organic sesame oil' đều tự nhiên.",
+      "trans": "Chợ gia vị đó vẫn chưa nhập lại dầu mè rang hữu cơ.",
+      "tip": "Từ 'market' (/ˈmɑːrkɪt/, 2 âm tiết) có âm /ɑːr/ cuộn lưỡi rõ ở âm đầu và nhấn mạnh âm tiết thứ nhất."
+    },
+    {
+      "id": "pp_order_0247",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "since_clause",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "steady",
+        "since",
+        "stayed",
+        "my",
+        "has",
+        "energy",
+        "cut",
+        "I",
+        "added",
+        "sugar"
+      ],
+      "a": "My energy has stayed steady since I cut added sugar.",
+      "altAnswers": [
+        "Since I cut added sugar, my energy has stayed steady."
+      ],
+      "exp": "Hiện tại hoàn thành 'has stayed steady' nối với mốc quá khứ đơn 'since I cut added sugar' ('cut' giữ nguyên ở V2). Có thể đảo mệnh đề 'since' lên đầu câu.",
+      "trans": "Năng lượng của mình giữ ổn định hẳn từ khi cắt giảm đường bổ sung."
+    },
+    {
+      "id": "pp_order_0248",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "still_neg",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "still",
+        "haven't",
+        "replied",
+        "about",
+        "coworkers",
+        "three",
+        "Friday's",
+        "potluck",
+        "menu"
+      ],
+      "a": "Three coworkers still haven't replied about Friday's potluck menu.",
+      "exp": "'Still' đứng TRƯỚC 'haven't' trong câu phủ định hiện tại hoàn thành: 'Three coworkers still haven't replied about Friday's potluck menu.'",
+      "trans": "Ba đồng nghiệp vẫn chưa phản hồi về thực đơn tiệc góp món thứ Sáu.",
+      "tip": "Từ 'coworkers' (/ˈkoʊwɜːrkərz/, 3 âm tiết) có hai âm /r/ cuộn lưỡi liên tiếp ở hai âm sau."
+    },
+    {
+      "id": "pp_order_0249",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "superlative_ever",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "visited",
+        "Da",
+        "Nang's",
+        "market",
+        "is",
+        "ever",
+        "night",
+        "liveliest",
+        "food",
+        "spot",
+        "I've",
+        "the"
+      ],
+      "a": "Da Nang's night market is the liveliest food spot I've ever visited.",
+      "altAnswers": [
+        "The liveliest food spot I've ever visited is Da Nang's night market."
+      ],
+      "exp": "So sánh nhất kết hợp 'I've ever visited' diễn tả trải nghiệm du lịch ẩm thực ấn tượng nhất. Hai vế danh từ nối bằng 'is' có thể đảo cho nhau.",
+      "trans": "Chợ đêm Đà Nẵng là địa điểm ẩm thực sôi động nhất mình từng ghé."
+    },
+    {
+      "id": "pp_order_0250",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "since_clause",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "tried",
+        "recipes",
+        "six",
+        "we've",
+        "watched",
+        "since",
+        "documentary",
+        "that",
+        "Italian",
+        "we"
+      ],
+      "a": "We've tried six Italian recipes since we watched that documentary.",
+      "altAnswers": [
+        "Since we watched that documentary, we've tried six Italian recipes.",
+        "We've tried six recipes since we watched that Italian documentary.",
+        "Since we watched that Italian documentary, we've tried six recipes."
+      ],
+      "exp": "Tính từ 'Italian' có thể bổ nghĩa cho 'recipes' hoặc 'documentary', và mệnh đề 'since we watched...' có thể đứng sau hoặc đảo lên đầu câu!",
+      "trans": "Tụi mình đã thử sáu công thức món Ý từ khi xem bộ phim tài liệu đó.",
+      "tip": "Từ 'recipes' (/ˈrɛsəpiz/, 3 âm tiết) đọc đủ 3 âm tiết, nhấn âm đầu — tránh đọc nhầm thành 2 âm như 'receipts'!"
     }
   ]
 }

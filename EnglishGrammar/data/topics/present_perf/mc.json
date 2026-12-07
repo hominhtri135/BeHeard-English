@@ -3917,6 +3917,981 @@
       "a": "A",
       "exp": "Vế đầu dùng hiện tại hoàn thành ('has aired') để tổng kết thành tích đến nay. Vế sau nêu mốc năm đã kết thúc 'in 2018' nên bắt buộc chia quá khứ đơn 'recorded', không dùng 'have recorded'.",
       "trans": "Podcast tư vấn nghề nghiệp đó đã phát sóng hơn ba trăm tập, và hai người dẫn đã thu âm tập mở màn trong một chiếc tủ nhỏ năm 2018."
+    },
+    {
+      "id": "pp_mc_0201",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "just_already",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Can I start slicing the garlic on the counter?\nB: Give me a second — I've ____ wiped the cutting board with soap.",
+      "opts": [
+        "just",
+        "yet",
+        "since",
+        "ever"
+      ],
+      "a": "A",
+      "exp": "Người nói vừa mới lau thớt xong ngay trước lúc nói nên dùng trạng từ 'just' (vừa mới) giữa 'have' và V3 'wiped'. 'Yet' chỉ dùng trong câu phủ định/nghi vấn; 'since' đi với mốc thời gian; 'ever' thường dùng trong câu hỏi trải nghiệm.",
+      "trans": "A: Mình bắt đầu thái tỏi trên quầy bếp được chưa?\nB: Chờ mình một giây nhé — mình vừa mới rửa thớt bằng xà phòng xong.",
+      "tip": "Cụm 'cutting board' có 'cutting' (/ˈkʌɾɪŋ/, 2 âm tiết) với âm vỗ lưỡi /ɾ/ và 'board' (/bɔːrd/, 1 âm tiết) giữ âm /r/ cuộn lưỡi."
+    },
+    {
+      "id": "pp_mc_0202",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "since_for",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "That neighborhood farmers' market has set up stalls in the park every Sunday ____ 2019.",
+      "opts": [
+        "for",
+        "during",
+        "since",
+        "from"
+      ],
+      "a": "C",
+      "exp": "'2019' là mốc thời gian bắt đầu trong quá khứ kéo dài đến hiện tại nên đi với 'since'. Người học Việt dễ nhầm dùng 'from' theo thói quen dịch 'từ năm 2019', còn 'for' chỉ đi với khoảng thời gian.",
+      "trans": "Phiên chợ nông sản khu mình đã dựng gian hàng trong công viên mỗi Chủ nhật từ năm 2019."
+    },
+    {
+      "id": "pp_mc_0203",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "The pastry chef at our corner diner has ____ the cinnamon rolls out of the oven to cool.",
+      "opts": [
+        "took",
+        "taken",
+        "taking",
+        "take"
+      ],
+      "a": "B",
+      "exp": "Sau trợ động từ 'has' ở thì hiện tại hoàn thành phải dùng quá khứ phân từ V3 'taken' (take – took – taken). Tránh dùng nhầm dạng quá khứ đơn 'took' sau 'has'.",
+      "trans": "Đầu bếp làm bánh ở quán ăn góc phố vừa lấy khay bánh cuộn quế ra khỏi lò để nguội.",
+      "tip": "Từ 'diner' (/ˈdaɪnər/, 2 âm tiết) kết thúc bằng âm /ər/ cuộn lưỡi; đừng nhầm với 'dinner' (/ˈdɪnər/, bữa tối)!"
+    },
+    {
+      "id": "pp_mc_0204",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "yet_neg",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Should we bring out the birthday mango cake now?\nB: Wait — Grandma hasn't finished her crab soup ____.",
+      "opts": [
+        "already",
+        "just",
+        "never",
+        "yet"
+      ],
+      "a": "D",
+      "exp": "Câu phủ định 'hasn't finished' với ý 'vẫn chưa ăn xong cho đến lúc này' dùng 'yet' ở cuối câu. 'Already' và 'just' dùng trong câu khẳng định, còn 'never' không đi cùng 'hasn't' (tránh phủ định kép).",
+      "trans": "A: Tụi mình mang bánh xoài sinh nhật ra bây giờ nhé?\nB: Khoan đã — bà ngoại vẫn chưa ăn xong chén súp cua đâu."
+    },
+    {
+      "id": "pp_mc_0205",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "have_has_agree",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Our office coordinator ____ ordered twelve bento boxes for the Friday lunch-and-learn.",
+      "opts": [
+        "has",
+        "have",
+        "is",
+        "was"
+      ],
+      "a": "A",
+      "exp": "Chủ ngữ 'Our office coordinator' là danh từ số ít (ngôi thứ ba) và phía sau là V3 'ordered' mang nghĩa chủ động, nên dùng trợ động từ 'has'. 'Have' chỉ đi với số nhiều hoặc I/you.",
+      "trans": "Điều phối viên văn phòng mình đã đặt mười hai hộp cơm bento cho buổi ăn trưa chia sẻ thứ Sáu.",
+      "tip": "Từ 'ordered' (/ˈɔːrdərd/, 2 âm tiết) có hai âm /r/ cuộn lưỡi liên tiếp và đuôi '-ed' đọc là /d/, không đọc thành 3 âm tiết."
+    },
+    {
+      "id": "pp_mc_0206",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "ever_q",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "____ your classmates ever tried cooking sticky rice in a dorm rice cooker?",
+      "opts": [
+        "Has",
+        "Have",
+        "Are",
+        "Do"
+      ],
+      "a": "B",
+      "exp": "Câu hỏi trải nghiệm với 'ever' + V3 'tried' dùng thì hiện tại hoàn thành. Chủ ngữ 'your classmates' là số nhiều nên dùng 'Have' ở đầu câu, không dùng 'Has' hay 'Do/Are'.",
+      "trans": "Các bạn cùng lớp của bạn đã bao giờ thử nấu xôi bằng nồi cơm điện ký túc xá chưa?"
+    },
+    {
+      "id": "pp_mc_0207",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "never",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Ethan has ____ tasted bun bo Hue before, so he wants a mild bowl on his first night in central Vietnam.",
+      "opts": [
+        "yet",
+        "ever",
+        "already",
+        "never"
+      ],
+      "a": "D",
+      "exp": "Vế sau cho thấy đây là đêm đầu tiên và Ethan muốn thử tô ít cay, nên vế trước mang nghĩa 'chưa bao giờ nếm thử': 'has never tasted'. Với câu khẳng định có 'has', dùng 'never' thay vì 'ever' hay 'yet'.",
+      "trans": "Ethan chưa bao giờ nếm bún bò Huế trước đây, nên anh ấy muốn ăn một tô ít cay trong đêm đầu tiên ở miền Trung Việt Nam.",
+      "tip": "Từ 'central' (/ˈsɛntrəl/, 2 âm tiết) nhấn âm đầu và giữ âm /r/ cuộn lưỡi nhẹ giữa từ."
+    },
+    {
+      "id": "pp_mc_0208",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "present_result",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: These roasted sweet potatoes look awesome in your gym bag!\nB: Thanks! I've ____ prepping all my post-workout snacks on Sundays.",
+      "opts": [
+        "start",
+        "starts",
+        "started",
+        "starting"
+      ],
+      "a": "C",
+      "exp": "Cấu trúc rút gọn 'I've' là 'I have', nên theo sau phải là quá khứ phân từ V3 'started' để diễn tả thói quen mới bắt đầu và còn ảnh hưởng hiện tại. Không dùng 'starting' sau 'have' nếu thiếu 'been'.",
+      "trans": "A: Mấy củ khoai lang nướng trong túi tập gym của bạn nhìn ngon quá!\nB: Cảm ơn nhé! Mình đã bắt đầu chuẩn bị sẵn toàn bộ đồ ăn nhẹ sau buổi tập vào Chủ nhật."
+    },
+    {
+      "id": "pp_mc_0209",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "since_for",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "The beef stew has simmered in the slow cooker ____ four hours during this chilly Saturday rain.",
+      "opts": [
+        "for",
+        "since",
+        "at",
+        "by"
+      ],
+      "a": "A",
+      "exp": "'Four hours' là một khoảng thời gian (duration) nên bắt buộc dùng 'for', không dùng 'since'. 'Since' chỉ đi với mốc thời gian cụ thể như 'since noon'.",
+      "trans": "Nồi bò hầm đã liu riu trong nồi nấu chậm bốn tiếng đồng hồ suốt cơn mưa thứ Bảy se lạnh này.",
+      "tip": "Từ 'simmered' (/ˈsɪmərd/, 2 âm tiết) có âm /ər/ cuộn lưỡi và đuôi '-ed' đọc là /d/; nghĩa là ninh/hầm nhỏ lửa rất hay dùng khi nói về nấu ăn."
+    },
+    {
+      "id": "pp_mc_0210",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "unfinished_time",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Lily has watched six street-food vlogs about Saigon night markets ____.",
+      "opts": [
+        "yesterday",
+        "this week",
+        "last Tuesday",
+        "two nights ago"
+      ],
+      "a": "B",
+      "exp": "'This week' là khoảng thời gian chưa kết thúc nên phù hợp với thì hiện tại hoàn thành 'has watched'. Các cụm 'yesterday', 'last Tuesday' và 'two nights ago' đều là mốc quá khứ đã khép lại, chỉ đi với quá khứ đơn.",
+      "trans": "Tuần này Lily đã xem sáu vlog ẩm thực đường phố về các khu chợ đêm ở Sài Gòn."
+    },
+    {
+      "id": "pp_mc_0211",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Uh-oh — the spinach in the crisper drawer has ____ soggy because I forgot to dry the leaves.",
+      "opts": [
+        "get",
+        "gets",
+        "getting",
+        "gotten"
+      ],
+      "a": "D",
+      "exp": "Trong tiếng Anh Mỹ tự nhiên, quá khứ phân từ V3 của 'get' (mang nghĩa trở nên/biến thành) là 'gotten' (get – got – gotten): 'has gotten soggy'.",
+      "trans": "Ôi không — rau bina trong ngăn đựng rau đã bị úng mềm vì mình quên thấm khô lá.",
+      "tip": "Trong giọng Mỹ, 'gotten' (/ˈɡɑːtən/, 2 âm tiết) thường đọc nhẹ âm /t/ với âm tắc thanh hầu và rất phổ biến trong cấu trúc 'has gotten + adj'."
+    },
+    {
+      "id": "pp_mc_0212",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "yet_q",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: ____ the local bakery restocked its sesame baguettes yet?\nB: Yes, a fresh tray just came out two minutes ago.",
+      "opts": [
+        "Have",
+        "Does",
+        "Has",
+        "Is"
+      ],
+      "a": "C",
+      "exp": "Câu hỏi hiện tại hoàn thành với 'yet' và V3 'restocked' cần trợ động từ 'Has' vì chủ ngữ 'the local bakery' là số ít. Không dùng 'Does' hay 'Is' trước V3 chủ động.",
+      "trans": "A: Tiệm bánh gần nhà đã châm thêm bánh mì mè chưa?\nB: Rồi, một khay nóng hổi vừa ra lò hai phút trước."
+    },
+    {
+      "id": "pp_mc_0213",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Minh has already ____ two plates of sizzling banh xeo, and he's eyeing the spring rolls next.",
+      "opts": [
+        "eaten",
+        "ate",
+        "eat",
+        "eating"
+      ],
+      "a": "A",
+      "exp": "Sau 'has already' cần dùng quá khứ phân từ V3 'eaten' (eat – ate – eaten). Đừng nhầm lẫn với dạng quá khứ đơn 'ate'.",
+      "trans": "Minh đã ăn hai đĩa bánh xèo giòn rụm rồi mà vẫn đang để mắt sang món gỏi cuốn tiếp theo.",
+      "tip": "Từ 'eaten' (/ˈiːtən/, 2 âm tiết) giữ nguyên âm dài /iː/ ở âm đầu; tránh đọc nhanh thành 'it' (/ɪt/)."
+    },
+    {
+      "id": "pp_mc_0214",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "present_result",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "My aunt has ____ her handwritten caramel flan recipe down for my younger sister.",
+      "opts": [
+        "wrote",
+        "written",
+        "write",
+        "writing"
+      ],
+      "a": "B",
+      "exp": "Sau 'has' phải dùng quá khứ phân từ V3 'written' (write – wrote – written) trong cụm động từ 'write something down' (ghi chép lại). 'Wrote' là quá khứ đơn nên sai.",
+      "trans": "Cô mình đã chép lại công thức bánh flan caramel viết tay cho em gái mình."
+    },
+    {
+      "id": "pp_mc_0215",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "been_vs_gone",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Owen isn't in the breakroom right now — he's ____ downstairs to grab creamer for the team's pour-over coffee.",
+      "opts": [
+        "been",
+        "went",
+        "go",
+        "gone"
+      ],
+      "a": "D",
+      "exp": "Cụm 'isn't in the breakroom right now' cho thấy Owen đã đi và CHƯA quay lại, nên dùng 'has gone (to/downstairs)'. 'Has been' dùng khi đã đi và quay về rồi.",
+      "trans": "Owen hiện không có trong phòng nghỉ — anh ấy đã xuống tầng dưới lấy kem béo cho bình cà phê pha thủ công của nhóm.",
+      "tip": "Từ 'creamer' (/ˈkriːmər/, 2 âm tiết) có nguyên âm /iː/ rõ và đuôi /ər/ cuộn lưỡi; người Mỹ gọi sữa/kem pha cà phê là 'creamer'."
+    },
+    {
+      "id": "pp_mc_0216",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "life_experience",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Do you like the waffle station in the campus dining hall?\nB: I love it! I've ____ there twice this month with my lab partner.",
+      "opts": [
+        "gone",
+        "went",
+        "been",
+        "being"
+      ],
+      "a": "C",
+      "exp": "Nói về trải nghiệm đã ghé quán hai lần và hiện đang kể lại (đã quay về) phải dùng 'have been' + 'there', không dùng 'gone' (đi chưa về) hay 'went' (quá khứ đơn).",
+      "trans": "A: Bạn có thích quầy bánh waffle ở nhà ăn ký túc xá không?\nB: Thích lắm! Tháng này mình đã ghé đó hai lần với bạn cùng phòng thí nghiệm rồi."
+    },
+    {
+      "id": "pp_mc_0217",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "We've ____ three bags of whole-bean Dalat coffee in our checked suitcase for our cousins in Seattle.",
+      "opts": [
+        "put",
+        "putted",
+        "putting",
+        "puts"
+      ],
+      "a": "A",
+      "exp": "'Put' là động từ bất quy tắc giữ nguyên cả ba cột (put – put – put). Không bao giờ thêm '-ed' thành 'putted'!",
+      "trans": "Tụi mình đã bỏ ba túi cà phê hạt Đà Lạt vào vali ký gửi cho anh chị em họ ở Seattle.",
+      "tip": "Từ 'suitcase' (/ˈsuːtkeɪs/, 2 âm tiết) nhấn mạnh âm đầu /suːt/; giữ âm /t/ gọn trước /k/."
+    },
+    {
+      "id": "pp_mc_0218",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "After morning laps, Chloe has already ____ a tall glass of tart cherry juice for muscle recovery.",
+      "opts": [
+        "drank",
+        "drunk",
+        "drink",
+        "drinking"
+      ],
+      "a": "B",
+      "exp": "Sau 'has already' bắt buộc dùng V3 'drunk' (drink – drank – drunk). Đây là lỗi cực kỳ phổ biến khi người học dùng nhầm V2 'drank' trong thì hiện tại hoàn thành.",
+      "trans": "Sau khi bơi buổi sáng, Chloe đã uống một ly lớn nước ép anh đào chua để phục hồi cơ bắp."
+    },
+    {
+      "id": "pp_mc_0219",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "have_has_agree",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "The neighbors on our block ____ set up a folding table of warm apple cider near the driveway.",
+      "opts": [
+        "has",
+        "was",
+        "have",
+        "is"
+      ],
+      "a": "C",
+      "exp": "Chủ ngữ chính là 'The neighbors' (số nhiều), cụm 'on our block' chỉ bổ nghĩa, nên đi với trợ động từ số nhiều 'have' + V3 'set' (set – set – set).",
+      "trans": "Hàng xóm trong dãy phố mình đã dựng một chiếc bàn xếp bày nước táo nóng gần lối xe vào nhà.",
+      "tip": "Từ 'cider' (/ˈsaɪɾər/, 2 âm tiết) trong giọng Mỹ có âm /d/ vỗ lưỡi nhẹ /ɾ/ và đuôi /ər/ cuộn lưỡi."
+    },
+    {
+      "id": "pp_mc_0220",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "just_already",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Wait for me before you hit play on the baking finale!\nB: No rush — I've ____ popped the buttered popcorn.",
+      "opts": [
+        "ever",
+        "yet",
+        "for",
+        "already"
+      ],
+      "a": "D",
+      "exp": "Người B báo đã làm xong bỏng ngô sớm hơn dự kiến nên dùng 'already' (đã... rồi) giữa 'have' và V3 'popped'. 'Yet' không dùng trong câu khẳng định.",
+      "trans": "A: Đợi mình rồi hãy bấm phát tập chung kết thi làm bánh nhé!\nB: Cứ từ từ — mình đã nổ xong bắp rang bơ rồi."
+    },
+    {
+      "id": "pp_mc_0221",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Dad has ____ two trays of homemade herb butter in the freezer for busy weeknight pasta.",
+      "opts": [
+        "frozen",
+        "froze",
+        "freeze",
+        "freezing"
+      ],
+      "a": "A",
+      "exp": "Động từ 'freeze' chia bất quy tắc 'freeze – froze – frozen'. Sau 'has' phải dùng V3 'frozen', không dùng V2 'froze'.",
+      "trans": "Bố đã cấp đông hai khay bơ thảo mộc tự làm trong ngăn đá để dành nấu mì Ý những tối trong tuần bận rộn.",
+      "tip": "Từ 'butter' (/ˈbʌɾər/, 2 âm tiết) là ví dụ điển hình của âm vỗ lưỡi /ɾ/ và đuôi /ər/ cuộn lưỡi trong tiếng Anh Mỹ."
+    },
+    {
+      "id": "pp_mc_0222",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "since_for",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "That Asian grocery store on Maple Street has carried fresh lemongrass and pandan leaves ____ eight years.",
+      "opts": [
+        "since",
+        "for",
+        "ago",
+        "from"
+      ],
+      "a": "B",
+      "exp": "'Eight years' là khoảng thời gian kéo dài đến hiện tại nên dùng 'for'. Không dùng 'since' với số lượng năm, và không dùng 'ago' với thì hiện tại hoàn thành.",
+      "trans": "Cửa hàng tạp hóa châu Á trên đường Maple đã bán sả tươi và lá dứa suốt tám năm rồi."
+    },
+    {
+      "id": "pp_mc_0223",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "how_long",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Your cast-iron skillet sears food like magic! ____ have you owned it?\nB: Almost twelve years — I inherited it from my older brother.",
+      "opts": [
+        "How often",
+        "When",
+        "How long",
+        "How many"
+      ],
+      "a": "C",
+      "exp": "Câu trả lời nêu khoảng thời gian 'Almost twelve years' đi với thì hiện tại hoàn thành 'have you owned', nên câu hỏi phải dùng 'How long' (bao lâu). 'When' không dùng với hiện tại hoàn thành.",
+      "trans": "A: Chiếc chảo gang của bạn áp chảo ngon như có phép vậy! Bạn sở hữu nó bao lâu rồi?\nB: Gần mười hai năm — mình được anh trai để lại cho.",
+      "tip": "Từ 'skillet' (/ˈskɪlɪt/, 2 âm tiết) là từ tiếng Anh Mỹ phổ biến chỉ chảo rán (đặc biệt là 'cast-iron skillet' — chảo gang)."
+    },
+    {
+      "id": "pp_mc_0224",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "how_many",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "How many reusable produce bags ____ Trang packed into the trunk for our Costco run?",
+      "opts": [
+        "have",
+        "did",
+        "does",
+        "has"
+      ],
+      "a": "D",
+      "exp": "Dù danh từ đầu câu 'reusable produce bags' là số nhiều, chủ ngữ thực hiện hành động 'packed' là 'Trang' (số ít)! Vì vậy trợ động từ phải là 'has', không phải 'have'.",
+      "trans": "Trang đã xếp bao nhiêu túi vải đựng rau củ vào cốp xe cho chuyến đi Costco của tụi mình rồi?"
+    },
+    {
+      "id": "pp_mc_0225",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "That tiny roastery has ____ locally grown Arabica beans to six neighborhood cafes this quarter.",
+      "opts": [
+        "sold",
+        "sell",
+        "selling",
+        "sells"
+      ],
+      "a": "A",
+      "exp": "Cụm 'this quarter' là mốc thời gian chưa khép lại, kết hợp với 'has' nên cần quá khứ phân từ V3 'sold' (sell – sold – sold).",
+      "trans": "Xưởng rang nhỏ đó đã bán hạt Arabica trồng tại địa phương cho sáu quán cà phê quanh khu trong quý này.",
+      "tip": "Từ 'quarter' (/ˈkwɔːrɾər/, 2 âm tiết) có cả hai âm /r/ cuộn lưỡi và âm /t/ vỗ lưỡi /ɾ/ ở giữa."
+    },
+    {
+      "id": "pp_mc_0226",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Every guest at our Sunday potluck has ____ a homemade dish that reminds them of home.",
+      "opts": [
+        "bring",
+        "brought",
+        "brang",
+        "bringing"
+      ],
+      "a": "B",
+      "exp": "'Bring' là động từ bất quy tắc: 'bring – brought – brought'. Lưu ý không tồn tại dạng chuẩn 'brang', và sau 'has' (đi với 'Every guest' số ít) phải dùng V3 'brought'.",
+      "trans": "Mỗi vị khách đến bữa tiệc góp món Chủ nhật của tụi mình đều đã mang theo một món tự nấu gợi nhớ quê nhà."
+    },
+    {
+      "id": "pp_mc_0227",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "been_vs_gone",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Hey, welcome back! That iced jasmine tea looks refreshing — where have you ____?\nB: Just down the block to the new Taiwanese tea bar.",
+      "opts": [
+        "gone",
+        "went",
+        "been",
+        "going"
+      ],
+      "a": "C",
+      "exp": "Lời chào 'welcome back!' xác nhận người B đã quay trở về, nên phải hỏi 'Where have you been?' (Bạn vừa đi đâu về thế?), không dùng 'gone' (dành cho người còn đang đi vắng).",
+      "trans": "A: Ồ, về rồi à! Ly trà lài đá đó trông mát quá — bạn vừa đi đâu về thế?\nB: Xuống cuối dãy phố ghé quán trà Đài Loan mới mở thôi.",
+      "tip": "Trong tiếng Anh Mỹ, 'been' đọc ngắn là /bɪn/ (1 âm tiết, giống 'bin'), không kéo dài /biːn/ như giọng Anh-Anh."
+    },
+    {
+      "id": "pp_mc_0228",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "how_much",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "How much dark cocoa powder ____ our culinary club members used for the charity bake sale so far?",
+      "opts": [
+        "has",
+        "is",
+        "do",
+        "have"
+      ],
+      "a": "D",
+      "exp": "Chú ý bẫy hòa hợp chủ-vị: 'dark cocoa powder' không đếm được đứng đầu câu, nhưng chủ ngữ thực hiện 'used' là 'our culinary club members' (số nhiều), nên phải chọn 'have'.",
+      "trans": "Cho đến lúc này các thành viên câu lạc bộ ẩm thực đã dùng hết bao nhiêu bột ca cao đắng cho buổi bán bánh gây quỹ rồi?"
+    },
+    {
+      "id": "pp_mc_0229",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "since_for",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Because our connecting flight is delayed, we've been in the terminal noodle lounge ____ noon.",
+      "opts": [
+        "since",
+        "for",
+        "during",
+        "until"
+      ],
+      "a": "A",
+      "exp": "'Noon' (12 giờ trưa) là một mốc thời gian cụ thể nên đi với 'since'. Ngoài ra lưu ý 'have been in' diễn tả việc ở lại một nơi suốt từ mốc đó đến nay.",
+      "trans": "Vì chuyến bay nối chuyến bị hoãn, tụi mình đã ngồi trong quán mì ở nhà ga từ trưa đến giờ.",
+      "tip": "Từ 'terminal' (/ˈtɜːrmɪnəl/, 3 âm tiết) nhấn âm đầu với nguyên âm rhotic /ɜːr/ cuộn lưỡi rõ."
+    },
+    {
+      "id": "pp_mc_0230",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "unfinished_time",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Are you feeling less bloated after swapping soda for kombucha?\nB: Definitely! I haven't touched a single sugary drink ____ this year.",
+      "opts": [
+        "last month",
+        "so far",
+        "already",
+        "yesterday"
+      ],
+      "a": "B",
+      "exp": "'So far this year' (từ đầu năm đến nay) là cụm tín hiệu chuẩn của thì hiện tại hoàn thành cho khoảng thời gian chưa kết thúc. 'Already' không hợp câu phủ định, còn 'last month' và 'yesterday' thuộc quá khứ đã chấm dứt.",
+      "trans": "A: Đổi từ nước ngọt có ga sang trà kombucha bạn thấy đỡ đầy bụng hơn không?\nB: Chắc chắn rồi! Từ đầu năm đến nay mình chưa đụng vào một ly đồ uống nhiều đường nào."
+    },
+    {
+      "id": "pp_mc_0231",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "With the warm May sunshine, the cherry tomatoes on our balcony have ____ faster than we expected.",
+      "opts": [
+        "grew",
+        "grow",
+        "growing",
+        "grown"
+      ],
+      "a": "D",
+      "exp": "'Grow' chia bất quy tắc 'grow – grew – grown'. Sau trợ động từ 'have' phải dùng V3 'grown', không dùng V2 'grew'.",
+      "trans": "Nhờ nắng ấm tháng Năm, mấy cây cà chua bi ngoài ban công nhà mình lớn nhanh hơn cả mong đợi.",
+      "tip": "Trong tiếng Anh Mỹ, 'tomatoes' đọc là /təˈmeɪɾoʊz/ (3 âm tiết, nguyên âm /eɪ/ và âm vỗ lưỡi /ɾ/), khác hẳn /təˈmɑːtəʊz/ của giọng Anh."
+    },
+    {
+      "id": "pp_mc_0232",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "still_neg",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "The host of my favorite cooking podcast ____ hasn't released the audio recipe book she promised in March.",
+      "opts": [
+        "yet",
+        "already",
+        "still",
+        "ever"
+      ],
+      "a": "C",
+      "exp": "Trạng từ 'still' đứng TRƯỚC 'haven't/hasn't' để nhấn mạnh sự sốt ruột ('vẫn chưa'): 'still hasn't released'. 'Yet' phải đặt ở cuối câu, không đặt trước 'hasn't'.",
+      "trans": "Người dẫn podcast nấu ăn mình thích vẫn chưa phát hành cuốn sách công thức bản âm thanh mà cô ấy hứa hồi tháng Ba."
+    },
+    {
+      "id": "pp_mc_0233",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Wait a few more minutes before glazing the dough — it has finally ____ to the rim of the ceramic bowl.",
+      "opts": [
+        "risen",
+        "rose",
+        "rise",
+        "rised"
+      ],
+      "a": "A",
+      "exp": "Động từ 'rise' (nở lên — dùng cho bột bánh mì) chia bất quy tắc 'rise – rose – risen'. Sau 'has finally' phải dùng V3 'risen', không dùng 'rose' hay 'rised'.",
+      "trans": "Đợi thêm vài phút trước khi phết mặt bột nhé — khối bột cuối cùng đã nở đầy tới miệng tô gốm rồi.",
+      "tip": "Từ 'ceramic' (/səˈræmɪk/, 3 âm tiết) nhấn âm hai /ræm/; 'dough' (/doʊ/, 1 âm tiết) có đuôi 'gh' câm hoàn toàn."
+    },
+    {
+      "id": "pp_mc_0234",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "been_vs_gone",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Could I speak with your roommate Long about splitting the grocery receipt?\nB: He's not home right now — he's ____ to the butcher shop across town and won't be back until six.",
+      "opts": [
+        "been",
+        "gone",
+        "went",
+        "stays"
+      ],
+      "a": "B",
+      "exp": "Thông tin 'not home right now' và 'won't be back until six' khẳng định Long vẫn đang đi vắng, nên dùng 'has gone to'. 'Has been to' mang nghĩa đã đi và quay về rồi.",
+      "trans": "A: Mình nói chuyện với Long bạn cùng phòng bạn về việc chia hóa đơn đi chợ được không?\nB: Cậu ấy không có ở nhà lúc này — cậu ấy sang tiệm thịt bên kia thành phố rồi và tới sáu giờ mới về."
+    },
+    {
+      "id": "pp_mc_0235",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "ever_q",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Have you ____ a salt-cream iced coffee at that alleyway cafe in District 3?",
+      "opts": [
+        "never ordered",
+        "already order",
+        "ever ordered",
+        "ever order"
+      ],
+      "a": "C",
+      "exp": "Câu hỏi trải nghiệm dùng cấu trúc 'Have + S + ever + V3?': 'Have you ever ordered'. 'Ever order' thiếu dạng phân từ V3, còn 'never ordered' không dùng trong câu hỏi thăm dò trải nghiệm thông thường.",
+      "trans": "Bạn đã bao giờ gọi cà phê muối đá ở quán nhỏ trong hẻm Quận 3 đó chưa?",
+      "tip": "Từ 'alleyway' (/ˈæliweɪ/, 3 âm tiết) nhấn âm đầu, mô tả rất tự nhiên những con hẻm nhỏ có quán cà phê ẩn mình."
+    },
+    {
+      "id": "pp_mc_0236",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Hannah has ____ out twenty bright linen napkins on the porch table before our cousins arrive for brunch.",
+      "opts": [
+        "lay",
+        "lied",
+        "laying",
+        "laid"
+      ],
+      "a": "D",
+      "exp": "'Lay' (đặt/trải vật gì ra — ngoại động từ có tân ngữ 'twenty bright linen napkins') chia là 'lay – laid – laid'. Sau 'has' dùng 'laid', tránh nhầm với 'lied' (nói dối).",
+      "trans": "Hannah đã trải sẵn hai mươi chiếc khăn ăn vải lanh tươi sáng lên bàn hiên trước khi các anh chị em họ tới ăn brunch."
+    },
+    {
+      "id": "pp_mc_0237",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "how_many",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "So far this afternoon, how many coworkers ____ signed up for the homemade chili cook-off?",
+      "opts": [
+        "have",
+        "has",
+        "are",
+        "did"
+      ],
+      "a": "A",
+      "exp": "Cụm 'So far this afternoon' (từ đầu chiều đến giờ) đi với thì hiện tại hoàn thành. Chủ ngữ 'how many coworkers' là số nhiều nên dùng 'have' + V3 'signed up'.",
+      "trans": "Từ đầu chiều đến giờ có bao nhiêu đồng nghiệp đã đăng ký cuộc thi nấu món sốt ớt đậu tự làm rồi?",
+      "tip": "Từ 'chili' (/ˈtʃɪli/, 2 âm tiết) trong tiếng Anh Mỹ viết một chữ 'l' (khác 'chilli' ở Anh) và chỉ món thịt hầm đậu cay rất phổ biến."
+    },
+    {
+      "id": "pp_mc_0238",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "yet_neg",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Are the vegan wraps available at the student union counter today?\nB: Not yet — the catering truck ____ delivered the cold trays.",
+      "opts": [
+        "haven't",
+        "hasn't",
+        "isn't",
+        "doesn't"
+      ],
+      "a": "B",
+      "exp": "Chủ ngữ 'the catering truck' là số ít và động từ phía sau là V3 'delivered' (nghĩa chủ động), nên cần trợ động từ phủ định 'hasn't'. Đừng dùng 'haven't' (số nhiều) hay 'isn't/doesn't'.",
+      "trans": "A: Hôm nay quầy hội sinh viên đã có bánh cuộn thuần chay chưa?\nB: Chưa đâu — xe giao suất ăn vẫn chưa chở các khay đồ lạnh tới."
+    },
+    {
+      "id": "pp_mc_0239",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "During our food walk through Portland, we've ____ the warmest sourdough pretzel stand hidden behind a bookstore.",
+      "opts": [
+        "find",
+        "founded",
+        "found",
+        "finding"
+      ],
+      "a": "C",
+      "exp": "Quá khứ phân từ V3 của 'find' (tìm thấy) là 'found' (find – found – found). Cẩn thận bẫy 'founded' — đó là V2/V3 của động từ 'found' (thành lập công ty/tổ chức)!",
+      "trans": "Trong chuyến dạo phố ẩm thực ở Portland, tụi mình đã phát hiện ra quầy bánh pretzel bột chua ấm nóng giấu sau một tiệm sách.",
+      "tip": "Từ 'pretzel' (/ˈprɛtsəl/, 2 âm tiết) có cụm âm /ts/ rõ ở giữa và nhấn âm đầu."
+    },
+    {
+      "id": "pp_mc_0240",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "how_long",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "How long ____ your older brother followed a high-protein Mediterranean meal plan?",
+      "opts": [
+        "did",
+        "have",
+        "does",
+        "has"
+      ],
+      "a": "D",
+      "exp": "'How long' hỏi về khoảng thời gian kéo dài đến hiện tại cùng V3 'followed', và chủ ngữ 'your older brother' là số ít, nên dùng 'has'.",
+      "trans": "Anh trai bạn đã theo thực đơn Địa Trung Hải giàu đạm được bao lâu rồi?"
+    },
+    {
+      "id": "pp_mc_0241",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Should we still grill corn on the patio tonight?\nB: Better wait — the chilly gust has ____ out the charcoal embers twice.",
+      "opts": [
+        "blown",
+        "blew",
+        "blow",
+        "blowed"
+      ],
+      "a": "A",
+      "exp": "Động từ 'blow' chia bất quy tắc 'blow – blew – blown'. Sau 'has' bắt buộc dùng V3 'blown', không dùng V2 'blew' hay 'blowed'.",
+      "trans": "A: Tối nay tụi mình vẫn nướng bắp ngoài hiên chứ?\nB: Đợi chút thì hơn — cơn gió lạnh đã thổi tắt than hồng hai lần rồi.",
+      "tip": "Từ 'patio' (/ˈpæɾioʊ/, 3 âm tiết) trong giọng Mỹ đọc âm /t/ thành âm vỗ lưỡi /ɾ/ và nhấn âm đầu."
+    },
+    {
+      "id": "pp_mc_0242",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "life_experience",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "That Michelin-trained baker has ____ three bestselling cookbooks for busy home cooks.",
+      "opts": [
+        "wrote",
+        "written",
+        "writing",
+        "writes"
+      ],
+      "a": "B",
+      "exp": "Tổng kết thành tựu nghề nghiệp tính đến hiện tại dùng hiện tại hoàn thành 'has written' (write – wrote – written). Tránh dùng V2 'wrote' sau 'has'.",
+      "trans": "Thợ làm bánh từng được đào tạo tại nhà hàng Michelin đó đã viết ba cuốn sách dạy nấu ăn bán chạy cho người nội trợ bận rộn."
+    },
+    {
+      "id": "pp_mc_0243",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "superlative_ever",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: What do you think of the smoky duck noodle soup here?\nB: Honestly, it's the most flavorful broth I ____ ever had in Chicago.",
+      "opts": [
+        "had",
+        "has",
+        "have",
+        "am"
+      ],
+      "a": "C",
+      "exp": "Mẫu câu so sánh nhất nhấn mạnh trải nghiệm đến hiện tại: 'It's the + superlative + noun + S + have/has + ever + V3'. Chủ ngữ 'I' đi với 'have' (tạo thành 'have ever had'), không dùng 'had' hay 'has'.",
+      "trans": "A: Bạn thấy món mì vịt hầm khói ở đây thế nào?\nB: Thật lòng luôn, đây là nước dùng đậm đà nhất mình từng ăn ở Chicago.",
+      "tip": "Từ 'flavorful' (/ˈfleɪvərfəl/, 3 âm tiết) viết theo chuẩn Mỹ không có chữ 'u' và giữ âm /ər/ cuộn lưỡi rõ."
+    },
+    {
+      "id": "pp_mc_0244",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "since_clause",
+      "context": "family_friends",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Our Sunday dinners have felt much livelier ever since Grandma ____ us her secret fish-sauce dipping ratio.",
+      "opts": [
+        "has taught",
+        "teaches",
+        "is teaching",
+        "taught"
+      ],
+      "a": "D",
+      "exp": "Mệnh đề chính dùng hiện tại hoàn thành ('have felt'), còn mệnh đề sau 'ever since' nêu sự kiện mốc trong quá khứ nên bắt buộc chia QUÁ KHỨ ĐƠN 'taught' (teach – taught – taught). Không lặp lại 'has taught' sau 'since'!",
+      "trans": "Những bữa tối Chủ nhật nhà mình vui hẳn lên kể từ khi bà ngoại truyền cho tụi mình tỉ lệ pha nước mắm chấm bí truyền."
+    },
+    {
+      "id": "pp_mc_0245",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "pp_vs_past_time",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Our catering partner has delivered hot lunches to forty startups this year, and they ____ their first food truck back in 2017.",
+      "opts": [
+        "launched",
+        "have launched",
+        "has launched",
+        "are launching"
+      ],
+      "a": "A",
+      "exp": "Vế đầu dùng hiện tại hoàn thành ('has delivered') cho mốc chưa kết thúc 'this year'. Vế sau có mốc thời gian đã chấm dứt 'back in 2017' nên phải chia quá khứ đơn 'launched', không dùng 'have launched'.",
+      "trans": "Đối tác cung cấp suất ăn của tụi mình đã giao bữa trưa nóng cho bốn mươi công ty khởi nghiệp năm nay, và họ đã khai trương chiếc xe đồ ăn đầu tiên từ năm 2017.",
+      "tip": "Từ 'partner' (/ˈpɑːrtnər/, 2 âm tiết) có âm /ɑːr/ cuộn lưỡi ở âm đầu và đuôi /ər/ cuộn lưỡi nhẹ ở âm cuối."
+    },
+    {
+      "id": "pp_mc_0246",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "first_time",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Why are you taking so many photos of that sourdough loaf?\nB: It's the first time I ____ baked crusty bread from scratch without any help!",
+      "opts": [
+        "am",
+        "have",
+        "did",
+        "was"
+      ],
+      "a": "B",
+      "exp": "Cấu trúc 'It's the first/second time + S + have/has + V3' luôn đi với thì hiện tại hoàn thành. Chủ ngữ 'I' đi với 'have' (tránh lỗi dịch từ tiếng Việt dùng 'am' hoặc 'did').",
+      "trans": "A: Sao bạn chụp nhiều ảnh ổ bánh mì bột chua đó thế?\nB: Đây là lần đầu tiên mình tự nướng bánh mì vỏ giòn từ đầu mà không cần ai giúp!"
+    },
+    {
+      "id": "pp_mc_0247",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "since_clause",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Travelers have lined up early at Terminal B ever since that local taco stand ____ a breakfast-burrito window there.",
+      "opts": [
+        "has opened",
+        "opens",
+        "have opened",
+        "opened"
+      ],
+      "a": "D",
+      "exp": "Sau 'ever since' là một mệnh đề chỉ mốc thời điểm quá khứ nên động từ phải chia quá khứ đơn 'opened', KHÔNG chia 'has opened'. Mệnh đề chính mới dùng hiện tại hoàn thành ('have lined up').",
+      "trans": "Hành khách đã xếp hàng từ sớm ở Nhà ga B kể từ khi quầy taco địa phương đó mở thêm ô bán burrito ăn sáng tại đây.",
+      "tip": "Cụm 'breakfast burrito' có 'burrito' (/bəˈriːɾoʊ/, 3 âm tiết) đọc âm /t/ thành âm vỗ lưỡi /ɾ/ trong tiếng Anh Mỹ."
+    },
+    {
+      "id": "pp_mc_0248",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "still_neg",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Even though our nutrition coach emailed the sample grocery list last Friday, two runners ____ tried cooking quinoa once.",
+      "opts": [
+        "haven't still",
+        "still didn't",
+        "still haven't",
+        "yet haven't"
+      ],
+      "a": "C",
+      "exp": "Để nhấn mạnh 'từ đó đến nay vẫn chưa', đặt 'still' TRƯỚC 'haven't': 'still haven't tried'. Sai trật tự nếu viết 'haven't still' hoặc 'yet haven't'.",
+      "trans": "Dù huấn luyện viên dinh dưỡng đã gửi email danh sách đi chợ mẫu thứ Sáu trước, hai bạn chạy bộ vẫn chưa thử nấu hạt diêm mạch lấy một lần."
+    },
+    {
+      "id": "pp_mc_0249",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "pp_vs_past_time",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: We've hosted four cozy hot-pot nights since the chilly weather rolled in!\nB: True, and the spicy mushroom broth we ____ on Halloween was unforgettable.",
+      "opts": [
+        "made",
+        "have made",
+        "has made",
+        "make"
+      ],
+      "a": "A",
+      "exp": "Cụm 'on Halloween' là một ngày lễ cụ thể đã qua (kèm 'was unforgettable'), nên phải dùng quá khứ đơn 'made', không dùng 'have made'.",
+      "trans": "A: Tụi mình đã tổ chức bốn bữa lẩu ấm cúng từ khi trời chuyển lạnh rồi đấy!\nB: Đúng thật, và nồi nước lẩu nấm cay mình nấu dịp Halloween thì khó quên luôn.",
+      "tip": "Từ 'weather' (/ˈwɛðər/, 2 âm tiết) có âm 'th' hữu thanh /ð/ (đặt nhẹ đầu lưỡi giữa hai răng) và đuôi /ər/ cuộn lưỡi."
+    },
+    {
+      "id": "pp_mc_0250",
+      "type": "mc",
+      "tag": "present_perf",
+      "subskill": "have_has_agree",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Neither of the food critics on that evening panel ____ reviewed the newly opened vegan pho bar yet.",
+      "opts": [
+        "have been",
+        "has",
+        "are",
+        "were"
+      ],
+      "a": "B",
+      "exp": "'Neither of + danh từ số nhiều' theo ngữ pháp chuẩn đi với động từ số ít 'has' + V3 'reviewed' (chủ động). 'Have been' sai vì biến câu thành bị động không hợp nghĩa.",
+      "trans": "Chưa ai trong hai nhà phê bình ẩm thực của chương trình tối đó đánh giá quán phở chay mới khai trương cả."
     }
   ]
 }

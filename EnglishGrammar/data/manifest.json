@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "version": "2.6.0",
+  "version": "2.7.0",
   "updatedAt": "2026-12-07",
   "phase1Target": 50,
   "targetPerMode": 500,
-  "totalQuestions": 16000,
+  "totalQuestions": 20000,
   "modes": [
     {
       "id": "mc",
@@ -118,25 +118,25 @@
       "category": "tenses",
       "level": "A1",
       "prefix": "ps",
-      "count": 800,
+      "count": 1000,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
-        "easy": 360,
-        "medium": 320,
-        "hard": 120
+        "easy": 448,
+        "medium": 400,
+        "hard": 152
       },
       "contexts": {
-        "daily_life": 80,
-        "family_friends": 80,
-        "food_cafe": 80,
-        "work_online": 80,
-        "study_campus": 80,
-        "travel_airport": 80,
-        "shopping": 80,
-        "health_sports": 80,
-        "weather_weekend": 80,
-        "entertainment": 80
+        "daily_life": 100,
+        "family_friends": 100,
+        "food_cafe": 100,
+        "work_online": 100,
+        "study_campus": 100,
+        "travel_airport": 100,
+        "shopping": 100,
+        "health_sports": 100,
+        "weather_weekend": 100,
+        "entertainment": 100
       },
       "subskills": [
         "affirm_habit",
@@ -157,34 +157,34 @@
       ],
       "sources": {
         "curated": 20,
-        "authored": 780,
+        "authored": 980,
         "manual": 0
       },
-      "miniDialogues": 120,
-      "tips": 377,
+      "miniDialogues": 150,
+      "tips": 477,
       "modes": {
         "mc": {
           "file": "data/topics/present_simple/mc.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "affirm_habit",
@@ -205,34 +205,34 @@
           ],
           "sources": {
             "curated": 10,
-            "authored": 190,
+            "authored": 240,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 98
+          "miniDialogues": 75,
+          "tips": 123
         },
         "order": {
           "file": "data/topics/present_simple/order.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "affirm_habit",
@@ -253,34 +253,34 @@
           ],
           "sources": {
             "curated": 10,
-            "authored": 190,
+            "authored": 240,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 94
+          "tips": 119
         },
         "fill": {
           "file": "data/topics/present_simple/fill.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "affirm_habit",
@@ -301,34 +301,34 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 92
+          "miniDialogues": 75,
+          "tips": 117
         },
         "error": {
           "file": "data/topics/present_simple/error.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "affirm_habit",
@@ -349,11 +349,11 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 93
+          "tips": 118
         }
       }
     },
@@ -364,25 +364,25 @@
       "category": "tenses",
       "level": "A1",
       "prefix": "pas",
-      "count": 800,
+      "count": 1000,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
-        "easy": 360,
-        "medium": 320,
-        "hard": 120
+        "easy": 448,
+        "medium": 400,
+        "hard": 152
       },
       "contexts": {
-        "daily_life": 80,
-        "family_friends": 80,
-        "food_cafe": 80,
-        "work_online": 80,
-        "study_campus": 80,
-        "travel_airport": 80,
-        "shopping": 80,
-        "health_sports": 80,
-        "weather_weekend": 80,
-        "entertainment": 80
+        "daily_life": 100,
+        "family_friends": 100,
+        "food_cafe": 100,
+        "work_online": 100,
+        "study_campus": 100,
+        "travel_airport": 100,
+        "shopping": 100,
+        "health_sports": 100,
+        "weather_weekend": 100,
+        "entertainment": 100
       },
       "subskills": [
         "irreg_ew",
@@ -403,34 +403,34 @@
       ],
       "sources": {
         "curated": 20,
-        "authored": 780,
+        "authored": 980,
         "manual": 0
       },
-      "miniDialogues": 120,
-      "tips": 370,
+      "miniDialogues": 150,
+      "tips": 470,
       "modes": {
         "mc": {
           "file": "data/topics/past_simple/mc.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "irreg_ew",
@@ -451,34 +451,34 @@
           ],
           "sources": {
             "curated": 10,
-            "authored": 190,
+            "authored": 240,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 95
+          "miniDialogues": 75,
+          "tips": 120
         },
         "order": {
           "file": "data/topics/past_simple/order.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "irreg_ew",
@@ -499,34 +499,34 @@
           ],
           "sources": {
             "curated": 10,
-            "authored": 190,
+            "authored": 240,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 93
+          "tips": 118
         },
         "fill": {
           "file": "data/topics/past_simple/fill.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "irreg_ew",
@@ -547,34 +547,34 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 93
+          "miniDialogues": 75,
+          "tips": 118
         },
         "error": {
           "file": "data/topics/past_simple/error.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "irreg_ew",
@@ -582,6 +582,7 @@
             "irreg_invariable",
             "irreg_v2",
             "negative",
+            "past_habit",
             "reg_ed",
             "sequence",
             "subject_question",
@@ -594,11 +595,11 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 89
+          "tips": 114
         }
       }
     },
@@ -609,25 +610,25 @@
       "category": "tenses",
       "level": "A1-A2",
       "prefix": "fs",
-      "count": 800,
+      "count": 1000,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
-        "easy": 360,
-        "medium": 320,
-        "hard": 120
+        "easy": 448,
+        "medium": 400,
+        "hard": 152
       },
       "contexts": {
-        "daily_life": 80,
-        "family_friends": 80,
-        "food_cafe": 80,
-        "work_online": 80,
-        "study_campus": 80,
-        "travel_airport": 80,
-        "shopping": 80,
-        "health_sports": 80,
-        "weather_weekend": 80,
-        "entertainment": 80
+        "daily_life": 100,
+        "family_friends": 100,
+        "food_cafe": 100,
+        "work_online": 100,
+        "study_campus": 100,
+        "travel_airport": 100,
+        "shopping": 100,
+        "health_sports": 100,
+        "weather_weekend": 100,
+        "entertainment": 100
       },
       "subskills": [
         "adverb_pos",
@@ -647,34 +648,34 @@
       ],
       "sources": {
         "curated": 20,
-        "authored": 780,
+        "authored": 980,
         "manual": 0
       },
-      "miniDialogues": 120,
-      "tips": 383,
+      "miniDialogues": 150,
+      "tips": 484,
       "modes": {
         "mc": {
           "file": "data/topics/future_simple/mc.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "adverb_pos",
@@ -694,34 +695,34 @@
           ],
           "sources": {
             "curated": 10,
-            "authored": 190,
+            "authored": 240,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 98
+          "miniDialogues": 75,
+          "tips": 124
         },
         "order": {
           "file": "data/topics/future_simple/order.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "adverb_pos",
@@ -741,34 +742,34 @@
           ],
           "sources": {
             "curated": 10,
-            "authored": 190,
+            "authored": 240,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 94
+          "tips": 119
         },
         "fill": {
           "file": "data/topics/future_simple/fill.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "adverb_pos",
@@ -788,34 +789,34 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 96
+          "miniDialogues": 75,
+          "tips": 121
         },
         "error": {
           "file": "data/topics/future_simple/error.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "adverb_pos",
@@ -835,11 +836,11 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 95
+          "tips": 120
         }
       }
     },
@@ -850,25 +851,25 @@
       "category": "tenses",
       "level": "A1",
       "prefix": "pc",
-      "count": 800,
+      "count": 1000,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
-        "easy": 360,
-        "medium": 320,
-        "hard": 120
+        "easy": 448,
+        "medium": 400,
+        "hard": 152
       },
       "contexts": {
-        "daily_life": 81,
-        "family_friends": 80,
-        "food_cafe": 82,
-        "work_online": 81,
-        "study_campus": 79,
-        "travel_airport": 80,
-        "shopping": 80,
-        "health_sports": 79,
-        "weather_weekend": 78,
-        "entertainment": 80
+        "daily_life": 101,
+        "family_friends": 100,
+        "food_cafe": 102,
+        "work_online": 101,
+        "study_campus": 99,
+        "travel_airport": 100,
+        "shopping": 100,
+        "health_sports": 99,
+        "weather_weekend": 98,
+        "entertainment": 100
       },
       "subskills": [
         "always_complaint",
@@ -885,34 +886,34 @@
       ],
       "sources": {
         "curated": 20,
-        "authored": 780,
+        "authored": 980,
         "manual": 0
       },
-      "miniDialogues": 120,
-      "tips": 382,
+      "miniDialogues": 150,
+      "tips": 503,
       "modes": {
         "mc": {
           "file": "data/topics/present_cont/mc.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 21,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 19,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 26,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 24,
+            "entertainment": 25
           },
           "subskills": [
             "always_complaint",
@@ -929,34 +930,34 @@
           ],
           "sources": {
             "curated": 10,
-            "authored": 190,
+            "authored": 240,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 100
+          "miniDialogues": 75,
+          "tips": 130
         },
         "order": {
           "file": "data/topics/present_cont/order.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 21,
-            "work_online": 21,
-            "study_campus": 19,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 19,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 26,
+            "work_online": 26,
+            "study_campus": 24,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 24,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "always_complaint",
@@ -973,34 +974,34 @@
           ],
           "sources": {
             "curated": 10,
-            "authored": 190,
+            "authored": 240,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 93
+          "tips": 124
         },
         "fill": {
           "file": "data/topics/present_cont/fill.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 21,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 19,
-            "entertainment": 20
+            "daily_life": 26,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 24,
+            "entertainment": 25
           },
           "subskills": [
             "always_complaint",
@@ -1017,34 +1018,34 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 94
+          "miniDialogues": 75,
+          "tips": 123
         },
         "error": {
           "file": "data/topics/present_cont/error.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "always_complaint",
@@ -1061,11 +1062,11 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 95
+          "tips": 126
         }
       }
     },
@@ -1076,25 +1077,25 @@
       "category": "tenses",
       "level": "A2",
       "prefix": "pac",
-      "count": 800,
+      "count": 1000,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
-        "easy": 360,
-        "medium": 320,
-        "hard": 120
+        "easy": 448,
+        "medium": 400,
+        "hard": 152
       },
       "contexts": {
-        "daily_life": 80,
-        "family_friends": 80,
-        "food_cafe": 80,
-        "work_online": 80,
-        "study_campus": 80,
-        "travel_airport": 80,
-        "shopping": 80,
-        "health_sports": 80,
-        "weather_weekend": 80,
-        "entertainment": 80
+        "daily_life": 100,
+        "family_friends": 100,
+        "food_cafe": 100,
+        "work_online": 100,
+        "study_campus": 100,
+        "travel_airport": 100,
+        "shopping": 100,
+        "health_sports": 100,
+        "weather_weekend": 100,
+        "entertainment": 100
       },
       "subskills": [
         "annoying_habit_always",
@@ -1113,34 +1114,34 @@
       ],
       "sources": {
         "curated": 0,
-        "authored": 800,
+        "authored": 1000,
         "manual": 0
       },
-      "miniDialogues": 120,
-      "tips": 400,
+      "miniDialogues": 150,
+      "tips": 500,
       "modes": {
         "mc": {
           "file": "data/topics/past_cont/mc.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "annoying_habit_always",
@@ -1157,34 +1158,34 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 100
+          "miniDialogues": 75,
+          "tips": 125
         },
         "order": {
           "file": "data/topics/past_cont/order.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "annoying_habit_always",
@@ -1201,34 +1202,34 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 100
+          "tips": 125
         },
         "fill": {
           "file": "data/topics/past_cont/fill.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "annoying_habit_always",
@@ -1246,34 +1247,34 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 100
+          "miniDialogues": 75,
+          "tips": 125
         },
         "error": {
           "file": "data/topics/past_cont/error.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "annoying_habit_always",
@@ -1291,11 +1292,11 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 100
+          "tips": 125
         }
       }
     },
@@ -1306,25 +1307,25 @@
       "category": "tenses",
       "level": "B1",
       "prefix": "fc",
-      "count": 800,
+      "count": 1000,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
-        "easy": 360,
-        "medium": 320,
-        "hard": 120
+        "easy": 448,
+        "medium": 400,
+        "hard": 152
       },
       "contexts": {
-        "daily_life": 80,
-        "family_friends": 80,
-        "food_cafe": 80,
-        "work_online": 80,
-        "study_campus": 80,
-        "travel_airport": 80,
-        "shopping": 80,
-        "health_sports": 80,
-        "weather_weekend": 80,
-        "entertainment": 80
+        "daily_life": 100,
+        "family_friends": 100,
+        "food_cafe": 100,
+        "work_online": 100,
+        "study_campus": 100,
+        "travel_airport": 100,
+        "shopping": 100,
+        "health_sports": 100,
+        "weather_weekend": 100,
+        "entertainment": 100
       },
       "subskills": [
         "adverb_placement",
@@ -1341,34 +1342,34 @@
       ],
       "sources": {
         "curated": 0,
-        "authored": 800,
+        "authored": 1000,
         "manual": 0
       },
-      "miniDialogues": 120,
-      "tips": 417,
+      "miniDialogues": 150,
+      "tips": 521,
       "modes": {
         "mc": {
           "file": "data/topics/future_cont/mc.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "adverb_placement",
@@ -1384,34 +1385,34 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 105
+          "miniDialogues": 75,
+          "tips": 131
         },
         "order": {
           "file": "data/topics/future_cont/order.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "adverb_placement",
@@ -1427,34 +1428,34 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 103
+          "tips": 129
         },
         "fill": {
           "file": "data/topics/future_cont/fill.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "adverb_placement",
@@ -1471,37 +1472,38 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 105
+          "miniDialogues": 75,
+          "tips": 131
         },
         "error": {
           "file": "data/topics/future_cont/error.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "adverb_placement",
+            "expected_routine",
             "negative_form",
             "point_in_time",
             "polite_inquiry",
@@ -1514,11 +1516,11 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 104
+          "tips": 130
         }
       }
     },
@@ -1529,25 +1531,25 @@
       "category": "tenses",
       "level": "A2",
       "prefix": "pp",
-      "count": 800,
+      "count": 1000,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
-        "easy": 360,
-        "medium": 320,
-        "hard": 120
+        "easy": 448,
+        "medium": 400,
+        "hard": 152
       },
       "contexts": {
-        "daily_life": 80,
-        "family_friends": 80,
-        "food_cafe": 80,
-        "work_online": 80,
-        "study_campus": 80,
-        "travel_airport": 80,
-        "shopping": 80,
-        "health_sports": 80,
-        "weather_weekend": 80,
-        "entertainment": 80
+        "daily_life": 100,
+        "family_friends": 100,
+        "food_cafe": 100,
+        "work_online": 100,
+        "study_campus": 100,
+        "travel_airport": 100,
+        "shopping": 100,
+        "health_sports": 100,
+        "weather_weekend": 100,
+        "entertainment": 100
       },
       "subskills": [
         "been_vs_gone",
@@ -1574,34 +1576,34 @@
       ],
       "sources": {
         "curated": 20,
-        "authored": 780,
+        "authored": 980,
         "manual": 0
       },
-      "miniDialogues": 120,
-      "tips": 371,
+      "miniDialogues": 150,
+      "tips": 471,
       "modes": {
         "mc": {
           "file": "data/topics/present_perf/mc.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "been_vs_gone",
@@ -1627,34 +1629,34 @@
           ],
           "sources": {
             "curated": 10,
-            "authored": 190,
+            "authored": 240,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 95
+          "miniDialogues": 75,
+          "tips": 120
         },
         "order": {
           "file": "data/topics/present_perf/order.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "been_vs_gone",
@@ -1679,87 +1681,34 @@
           ],
           "sources": {
             "curated": 10,
-            "authored": 190,
+            "authored": 240,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 92
+          "tips": 117
         },
         "fill": {
           "file": "data/topics/present_perf/fill.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
-          },
-          "subskills": [
-            "been_vs_gone",
-            "ever_q",
-            "first_time",
-            "have_has_agree",
-            "how_long",
-            "how_many",
-            "how_much",
-            "irregular_v3",
-            "just_already",
-            "life_experience",
-            "never",
-            "pp_vs_past_time",
-            "present_result",
-            "since_clause",
-            "since_for",
-            "still_neg",
-            "superlative_ever",
-            "unfinished_time",
-            "yet_neg",
-            "yet_q"
-          ],
-          "sources": {
-            "curated": 0,
-            "authored": 200,
-            "manual": 0
-          },
-          "miniDialogues": 60,
-          "tips": 92
-        },
-        "error": {
-          "file": "data/topics/present_perf/error.json",
-          "available": true,
-          "count": 200,
-          "phase1Target": 50,
-          "targetCount": 500,
-          "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
-          },
-          "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "been_vs_gone",
@@ -1786,11 +1735,65 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
+            "manual": 0
+          },
+          "miniDialogues": 75,
+          "tips": 117
+        },
+        "error": {
+          "file": "data/topics/present_perf/error.json",
+          "available": true,
+          "count": 250,
+          "phase1Target": 50,
+          "targetCount": 500,
+          "difficulties": {
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
+          },
+          "contexts": {
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
+          },
+          "subskills": [
+            "been_vs_gone",
+            "ever_q",
+            "first_time",
+            "have_has_agree",
+            "how_long",
+            "how_many",
+            "how_much",
+            "irregular_v3",
+            "just_already",
+            "life_experience",
+            "never",
+            "pp_vs_past_time",
+            "present_result",
+            "since_clause",
+            "since_for",
+            "still_neg",
+            "superlative_ever",
+            "unfinished_time",
+            "wh_question",
+            "yet_neg",
+            "yet_q"
+          ],
+          "sources": {
+            "curated": 0,
+            "authored": 250,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 92
+          "tips": 117
         }
       }
     },
@@ -1801,25 +1804,25 @@
       "category": "tenses",
       "level": "B1",
       "prefix": "pap",
-      "count": 800,
+      "count": 1000,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
-        "easy": 360,
-        "medium": 320,
-        "hard": 120
+        "easy": 448,
+        "medium": 400,
+        "hard": 152
       },
       "contexts": {
-        "daily_life": 80,
-        "family_friends": 80,
-        "food_cafe": 80,
-        "work_online": 80,
-        "study_campus": 80,
-        "travel_airport": 80,
-        "shopping": 80,
-        "health_sports": 80,
-        "weather_weekend": 80,
-        "entertainment": 80
+        "daily_life": 100,
+        "family_friends": 100,
+        "food_cafe": 100,
+        "work_online": 100,
+        "study_campus": 100,
+        "travel_airport": 100,
+        "shopping": 100,
+        "health_sports": 100,
+        "weather_weekend": 100,
+        "entertainment": 100
       },
       "subskills": [
         "affirmative",
@@ -1844,34 +1847,34 @@
       ],
       "sources": {
         "curated": 20,
-        "authored": 780,
+        "authored": 980,
         "manual": 0
       },
-      "miniDialogues": 120,
-      "tips": 362,
+      "miniDialogues": 150,
+      "tips": 462,
       "modes": {
         "mc": {
           "file": "data/topics/past_perf/mc.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "after_clause",
@@ -1895,34 +1898,34 @@
           ],
           "sources": {
             "curated": 10,
-            "authored": 190,
+            "authored": 240,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 92
+          "miniDialogues": 75,
+          "tips": 117
         },
         "order": {
           "file": "data/topics/past_perf/order.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "affirmative",
@@ -1947,34 +1950,34 @@
           ],
           "sources": {
             "curated": 10,
-            "authored": 190,
+            "authored": 240,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 89
+          "tips": 114
         },
         "fill": {
           "file": "data/topics/past_perf/fill.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "after_clause",
@@ -1998,34 +2001,34 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 90
+          "miniDialogues": 75,
+          "tips": 115
         },
         "error": {
           "file": "data/topics/past_perf/error.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "after_clause",
@@ -2049,11 +2052,11 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 91
+          "tips": 116
         }
       }
     },
@@ -2064,25 +2067,25 @@
       "category": "tenses",
       "level": "B1",
       "prefix": "fp",
-      "count": 800,
+      "count": 1000,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
-        "easy": 360,
-        "medium": 320,
-        "hard": 120
+        "easy": 448,
+        "medium": 400,
+        "hard": 152
       },
       "contexts": {
-        "daily_life": 80,
-        "family_friends": 80,
-        "food_cafe": 80,
-        "work_online": 80,
-        "study_campus": 80,
-        "travel_airport": 80,
-        "shopping": 80,
-        "health_sports": 80,
-        "weather_weekend": 80,
-        "entertainment": 80
+        "daily_life": 100,
+        "family_friends": 100,
+        "food_cafe": 100,
+        "work_online": 100,
+        "study_campus": 100,
+        "travel_airport": 100,
+        "shopping": 100,
+        "health_sports": 100,
+        "weather_weekend": 100,
+        "entertainment": 100
       },
       "subskills": [
         "affirmative_by_deadline",
@@ -2107,34 +2110,34 @@
       ],
       "sources": {
         "curated": 0,
-        "authored": 800,
+        "authored": 1000,
         "manual": 0
       },
-      "miniDialogues": 120,
-      "tips": 478,
+      "miniDialogues": 150,
+      "tips": 614,
       "modes": {
         "mc": {
           "file": "data/topics/future_perf/mc.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "affirmative_by_deadline",
@@ -2150,34 +2153,34 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 121
+          "miniDialogues": 75,
+          "tips": 154
         },
         "order": {
           "file": "data/topics/future_perf/order.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "affirmative_by_deadline",
@@ -2193,34 +2196,34 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 123
+          "tips": 158
         },
         "fill": {
           "file": "data/topics/future_perf/fill.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "affirmative_by_deadline",
@@ -2236,34 +2239,34 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 117
+          "miniDialogues": 75,
+          "tips": 154
         },
         "error": {
           "file": "data/topics/future_perf/error.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "already_yet_usage",
@@ -2280,11 +2283,11 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 117
+          "tips": 148
         }
       }
     },
@@ -2295,25 +2298,25 @@
       "category": "tenses",
       "level": "B1",
       "prefix": "ppc",
-      "count": 800,
+      "count": 1000,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
-        "easy": 360,
-        "medium": 320,
-        "hard": 120
+        "easy": 448,
+        "medium": 400,
+        "hard": 152
       },
       "contexts": {
-        "daily_life": 80,
-        "family_friends": 80,
-        "food_cafe": 80,
-        "work_online": 80,
-        "study_campus": 80,
-        "travel_airport": 80,
-        "shopping": 80,
-        "health_sports": 80,
-        "weather_weekend": 80,
-        "entertainment": 80
+        "daily_life": 100,
+        "family_friends": 100,
+        "food_cafe": 100,
+        "work_online": 100,
+        "study_campus": 100,
+        "travel_airport": 100,
+        "shopping": 100,
+        "health_sports": 100,
+        "weather_weekend": 100,
+        "entertainment": 100
       },
       "subskills": [
         "all_day_duration",
@@ -2333,34 +2336,34 @@
       ],
       "sources": {
         "curated": 0,
-        "authored": 800,
+        "authored": 1000,
         "manual": 0
       },
-      "miniDialogues": 120,
-      "tips": 400,
+      "miniDialogues": 150,
+      "tips": 500,
       "modes": {
         "mc": {
           "file": "data/topics/present_perf_cont/mc.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "all_day_duration",
@@ -2379,34 +2382,34 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 100
+          "miniDialogues": 75,
+          "tips": 125
         },
         "order": {
           "file": "data/topics/present_perf_cont/order.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "all_day_duration",
@@ -2424,34 +2427,34 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 100
+          "tips": 125
         },
         "fill": {
           "file": "data/topics/present_perf_cont/fill.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "all_day_duration",
@@ -2470,34 +2473,34 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 100
+          "miniDialogues": 75,
+          "tips": 125
         },
         "error": {
           "file": "data/topics/present_perf_cont/error.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "for_vs_since",
@@ -2514,11 +2517,11 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 100
+          "tips": 125
         }
       }
     },
@@ -2529,25 +2532,25 @@
       "category": "tenses",
       "level": "B1",
       "prefix": "papc",
-      "count": 800,
+      "count": 1000,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
-        "easy": 360,
-        "medium": 320,
-        "hard": 120
+        "easy": 448,
+        "medium": 400,
+        "hard": 152
       },
       "contexts": {
-        "daily_life": 80,
-        "family_friends": 80,
-        "food_cafe": 80,
-        "work_online": 80,
-        "study_campus": 80,
-        "travel_airport": 80,
-        "shopping": 80,
-        "health_sports": 80,
-        "weather_weekend": 80,
-        "entertainment": 80
+        "daily_life": 100,
+        "family_friends": 100,
+        "food_cafe": 100,
+        "work_online": 100,
+        "study_campus": 100,
+        "travel_airport": 100,
+        "shopping": 100,
+        "health_sports": 100,
+        "weather_weekend": 100,
+        "entertainment": 100
       },
       "subskills": [
         "all_time_duration",
@@ -2569,34 +2572,34 @@
       ],
       "sources": {
         "curated": 0,
-        "authored": 800,
+        "authored": 1000,
         "manual": 0
       },
-      "miniDialogues": 120,
-      "tips": 460,
+      "miniDialogues": 150,
+      "tips": 574,
       "modes": {
         "mc": {
           "file": "data/topics/past_perf_cont/mc.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "all_time_duration",
@@ -2613,34 +2616,34 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 124
+          "miniDialogues": 75,
+          "tips": 153
         },
         "order": {
           "file": "data/topics/past_perf_cont/order.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "all_time_duration",
@@ -2655,34 +2658,34 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 120
+          "tips": 149
         },
         "fill": {
           "file": "data/topics/past_perf_cont/fill.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "all_time_duration",
@@ -2700,34 +2703,34 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 111
+          "miniDialogues": 75,
+          "tips": 138
         },
         "error": {
           "file": "data/topics/past_perf_cont/error.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "missing_been_trap",
@@ -2745,11 +2748,11 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 105
+          "tips": 134
         }
       }
     },
@@ -2760,25 +2763,25 @@
       "category": "tenses",
       "level": "B1",
       "prefix": "fpc",
-      "count": 800,
+      "count": 1000,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
-        "easy": 360,
-        "medium": 320,
-        "hard": 120
+        "easy": 448,
+        "medium": 400,
+        "hard": 152
       },
       "contexts": {
-        "daily_life": 80,
-        "family_friends": 80,
-        "food_cafe": 80,
-        "work_online": 80,
-        "study_campus": 80,
-        "travel_airport": 80,
-        "shopping": 80,
-        "health_sports": 80,
-        "weather_weekend": 80,
-        "entertainment": 80
+        "daily_life": 100,
+        "family_friends": 100,
+        "food_cafe": 100,
+        "work_online": 100,
+        "study_campus": 100,
+        "travel_airport": 100,
+        "shopping": 100,
+        "health_sports": 100,
+        "weather_weekend": 100,
+        "entertainment": 100
       },
       "subskills": [
         "affirmative_by_time",
@@ -2794,34 +2797,34 @@
       ],
       "sources": {
         "curated": 0,
-        "authored": 800,
+        "authored": 1000,
         "manual": 0
       },
-      "miniDialogues": 120,
-      "tips": 400,
+      "miniDialogues": 150,
+      "tips": 500,
       "modes": {
         "mc": {
           "file": "data/topics/future_perf_cont/mc.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "affirmative_by_time",
@@ -2837,34 +2840,34 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 100
+          "miniDialogues": 75,
+          "tips": 125
         },
         "order": {
           "file": "data/topics/future_perf_cont/order.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "affirmative_by_time",
@@ -2880,34 +2883,34 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 100
+          "tips": 125
         },
         "fill": {
           "file": "data/topics/future_perf_cont/fill.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "affirmative_by_time",
@@ -2923,34 +2926,34 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 100
+          "miniDialogues": 75,
+          "tips": 125
         },
         "error": {
           "file": "data/topics/future_perf_cont/error.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "affirmative_by_time",
@@ -2966,11 +2969,11 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 100
+          "tips": 125
         }
       }
     },
@@ -2981,25 +2984,25 @@
       "category": "clauses",
       "level": "B1",
       "prefix": "c3",
-      "count": 800,
+      "count": 1000,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
-        "easy": 360,
-        "medium": 320,
-        "hard": 120
+        "easy": 448,
+        "medium": 400,
+        "hard": 152
       },
       "contexts": {
-        "daily_life": 80,
-        "family_friends": 80,
-        "food_cafe": 80,
-        "work_online": 80,
-        "study_campus": 80,
-        "travel_airport": 80,
-        "shopping": 80,
-        "health_sports": 80,
-        "weather_weekend": 80,
-        "entertainment": 80
+        "daily_life": 100,
+        "family_friends": 100,
+        "food_cafe": 100,
+        "work_online": 100,
+        "study_campus": 100,
+        "travel_airport": 100,
+        "shopping": 100,
+        "health_sports": 100,
+        "weather_weekend": 100,
+        "entertainment": 100
       },
       "subskills": [
         "could_have",
@@ -3020,34 +3023,34 @@
       ],
       "sources": {
         "curated": 20,
-        "authored": 780,
+        "authored": 980,
         "manual": 0
       },
-      "miniDialogues": 120,
-      "tips": 367,
+      "miniDialogues": 150,
+      "tips": 467,
       "modes": {
         "mc": {
           "file": "data/topics/cond_3/mc.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "could_have",
@@ -3065,34 +3068,34 @@
           ],
           "sources": {
             "curated": 10,
-            "authored": 190,
+            "authored": 240,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 93
+          "miniDialogues": 75,
+          "tips": 118
         },
         "order": {
           "file": "data/topics/cond_3/order.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "could_have",
@@ -3110,34 +3113,34 @@
           ],
           "sources": {
             "curated": 10,
-            "authored": 190,
+            "authored": 240,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 93
+          "tips": 118
         },
         "fill": {
           "file": "data/topics/cond_3/fill.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "could_have",
@@ -3155,34 +3158,34 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 91
+          "miniDialogues": 75,
+          "tips": 116
         },
         "error": {
           "file": "data/topics/cond_3/error.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "could_have",
@@ -3200,11 +3203,11 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 90
+          "tips": 115
         }
       }
     },
@@ -3215,25 +3218,25 @@
       "category": "clauses",
       "level": "A2-B1",
       "prefix": "wsh",
-      "count": 800,
+      "count": 1000,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
-        "easy": 360,
-        "medium": 320,
-        "hard": 120
+        "easy": 448,
+        "medium": 400,
+        "hard": 152
       },
       "contexts": {
-        "daily_life": 80,
-        "family_friends": 80,
-        "food_cafe": 80,
-        "work_online": 80,
-        "study_campus": 80,
-        "travel_airport": 80,
-        "shopping": 80,
-        "health_sports": 80,
-        "weather_weekend": 80,
-        "entertainment": 80
+        "daily_life": 100,
+        "family_friends": 100,
+        "food_cafe": 100,
+        "work_online": 100,
+        "study_campus": 100,
+        "travel_airport": 100,
+        "shopping": 100,
+        "health_sports": 100,
+        "weather_weekend": 100,
+        "entertainment": 100
       },
       "subskills": [
         "ability_could",
@@ -3251,34 +3254,34 @@
       ],
       "sources": {
         "curated": 20,
-        "authored": 780,
+        "authored": 980,
         "manual": 0
       },
-      "miniDialogues": 120,
-      "tips": 365,
+      "miniDialogues": 150,
+      "tips": 465,
       "modes": {
         "mc": {
           "file": "data/topics/wish/mc.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "ability_could",
@@ -3296,34 +3299,34 @@
           ],
           "sources": {
             "curated": 10,
-            "authored": 190,
+            "authored": 240,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 93
+          "miniDialogues": 75,
+          "tips": 118
         },
         "order": {
           "file": "data/topics/wish/order.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "ability_could",
@@ -3341,34 +3344,34 @@
           ],
           "sources": {
             "curated": 10,
-            "authored": 190,
+            "authored": 240,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 93
+          "tips": 118
         },
         "fill": {
           "file": "data/topics/wish/fill.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "ability_could",
@@ -3386,34 +3389,34 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 89
+          "miniDialogues": 75,
+          "tips": 114
         },
         "error": {
           "file": "data/topics/wish/error.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "ability_could",
@@ -3431,11 +3434,11 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 90
+          "tips": 115
         }
       }
     },
@@ -3446,25 +3449,25 @@
       "category": "structures",
       "level": "A2-B1",
       "prefix": "pasv",
-      "count": 800,
+      "count": 1000,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
-        "easy": 360,
-        "medium": 320,
-        "hard": 120
+        "easy": 448,
+        "medium": 400,
+        "hard": 152
       },
       "contexts": {
-        "daily_life": 80,
-        "family_friends": 80,
-        "food_cafe": 80,
-        "work_online": 80,
-        "study_campus": 80,
-        "travel_airport": 80,
-        "shopping": 80,
-        "health_sports": 80,
-        "weather_weekend": 80,
-        "entertainment": 80
+        "daily_life": 100,
+        "family_friends": 100,
+        "food_cafe": 100,
+        "work_online": 100,
+        "study_campus": 100,
+        "travel_airport": 100,
+        "shopping": 100,
+        "health_sports": 100,
+        "weather_weekend": 100,
+        "entertainment": 100
       },
       "subskills": [
         "be_going_to_passive",
@@ -3485,34 +3488,34 @@
       ],
       "sources": {
         "curated": 20,
-        "authored": 780,
+        "authored": 980,
         "manual": 0
       },
-      "miniDialogues": 120,
-      "tips": 363,
+      "miniDialogues": 150,
+      "tips": 463,
       "modes": {
         "mc": {
           "file": "data/topics/passive/mc.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "be_going_to_passive",
@@ -3533,34 +3536,34 @@
           ],
           "sources": {
             "curated": 10,
-            "authored": 190,
+            "authored": 240,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 96
+          "miniDialogues": 75,
+          "tips": 121
         },
         "order": {
           "file": "data/topics/passive/order.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "be_going_to_passive",
@@ -3580,34 +3583,34 @@
           ],
           "sources": {
             "curated": 10,
-            "authored": 190,
+            "authored": 240,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 89
+          "tips": 114
         },
         "fill": {
           "file": "data/topics/passive/fill.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "be_going_to_passive",
@@ -3628,34 +3631,34 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 89
+          "miniDialogues": 75,
+          "tips": 114
         },
         "error": {
           "file": "data/topics/passive/error.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "be_going_to_passive",
@@ -3676,11 +3679,11 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 89
+          "tips": 114
         }
       }
     },
@@ -3691,25 +3694,25 @@
       "category": "structures",
       "level": "A1-A2",
       "prefix": "mod",
-      "count": 800,
+      "count": 1000,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
-        "easy": 360,
-        "medium": 320,
-        "hard": 120
+        "easy": 448,
+        "medium": 400,
+        "hard": 152
       },
       "contexts": {
-        "daily_life": 80,
-        "family_friends": 80,
-        "food_cafe": 80,
-        "work_online": 80,
-        "study_campus": 80,
-        "travel_airport": 80,
-        "shopping": 80,
-        "health_sports": 80,
-        "weather_weekend": 80,
-        "entertainment": 80
+        "daily_life": 100,
+        "family_friends": 100,
+        "food_cafe": 100,
+        "work_online": 100,
+        "study_campus": 100,
+        "travel_airport": 100,
+        "shopping": 100,
+        "health_sports": 100,
+        "weather_weekend": 100,
+        "entertainment": 100
       },
       "subskills": [
         "ability_can",
@@ -3738,34 +3741,34 @@
       ],
       "sources": {
         "curated": 20,
-        "authored": 780,
+        "authored": 980,
         "manual": 0
       },
-      "miniDialogues": 120,
-      "tips": 378,
+      "miniDialogues": 150,
+      "tips": 478,
       "modes": {
         "mc": {
           "file": "data/topics/modal_verbs/mc.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "ability_can",
@@ -3790,34 +3793,34 @@
           ],
           "sources": {
             "curated": 10,
-            "authored": 190,
+            "authored": 240,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 94
+          "miniDialogues": 75,
+          "tips": 119
         },
         "order": {
           "file": "data/topics/modal_verbs/order.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "ability_can",
@@ -3845,34 +3848,34 @@
           ],
           "sources": {
             "curated": 10,
-            "authored": 190,
+            "authored": 240,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 95
+          "tips": 120
         },
         "fill": {
           "file": "data/topics/modal_verbs/fill.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "ability_can",
@@ -3897,34 +3900,34 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 95
+          "miniDialogues": 75,
+          "tips": 120
         },
         "error": {
           "file": "data/topics/modal_verbs/error.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "ability_can",
@@ -3949,11 +3952,11 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 94
+          "tips": 119
         }
       }
     },
@@ -3964,25 +3967,25 @@
       "category": "modifiers",
       "level": "A1-A2",
       "prefix": "cmp",
-      "count": 800,
+      "count": 1000,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
-        "easy": 360,
-        "medium": 320,
-        "hard": 120
+        "easy": 448,
+        "medium": 400,
+        "hard": 152
       },
       "contexts": {
-        "daily_life": 80,
-        "family_friends": 80,
-        "food_cafe": 80,
-        "work_online": 80,
-        "study_campus": 80,
-        "travel_airport": 80,
-        "shopping": 80,
-        "health_sports": 80,
-        "weather_weekend": 80,
-        "entertainment": 80
+        "daily_life": 100,
+        "family_friends": 100,
+        "food_cafe": 100,
+        "work_online": 100,
+        "study_campus": 100,
+        "travel_airport": 100,
+        "shopping": 100,
+        "health_sports": 100,
+        "weather_weekend": 100,
+        "entertainment": 100
       },
       "subskills": [
         "as_as",
@@ -4000,34 +4003,34 @@
       ],
       "sources": {
         "curated": 20,
-        "authored": 780,
+        "authored": 980,
         "manual": 0
       },
-      "miniDialogues": 120,
-      "tips": 361,
+      "miniDialogues": 150,
+      "tips": 461,
       "modes": {
         "mc": {
           "file": "data/topics/comp_adj/mc.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "as_as",
@@ -4044,34 +4047,34 @@
           ],
           "sources": {
             "curated": 10,
-            "authored": 190,
+            "authored": 240,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 91
+          "miniDialogues": 75,
+          "tips": 116
         },
         "order": {
           "file": "data/topics/comp_adj/order.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "as_as",
@@ -4088,34 +4091,34 @@
           ],
           "sources": {
             "curated": 10,
-            "authored": 190,
+            "authored": 240,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 89
+          "tips": 114
         },
         "fill": {
           "file": "data/topics/comp_adj/fill.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "as_as",
@@ -4132,34 +4135,34 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 91
+          "miniDialogues": 75,
+          "tips": 116
         },
         "error": {
           "file": "data/topics/comp_adj/error.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "as_as",
@@ -4177,11 +4180,11 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 90
+          "tips": 115
         }
       }
     },
@@ -4192,25 +4195,25 @@
       "category": "modifiers",
       "level": "A1-A2",
       "prefix": "sup",
-      "count": 800,
+      "count": 1000,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
-        "easy": 360,
-        "medium": 320,
-        "hard": 120
+        "easy": 448,
+        "medium": 400,
+        "hard": 152
       },
       "contexts": {
-        "daily_life": 80,
-        "family_friends": 80,
-        "food_cafe": 80,
-        "work_online": 80,
-        "study_campus": 80,
-        "travel_airport": 80,
-        "shopping": 80,
-        "health_sports": 80,
-        "weather_weekend": 80,
-        "entertainment": 80
+        "daily_life": 100,
+        "family_friends": 100,
+        "food_cafe": 100,
+        "work_online": 100,
+        "study_campus": 100,
+        "travel_airport": 100,
+        "shopping": 100,
+        "health_sports": 100,
+        "weather_weekend": 100,
+        "entertainment": 100
       },
       "subskills": [
         "cvc_double",
@@ -4230,34 +4233,34 @@
       ],
       "sources": {
         "curated": 20,
-        "authored": 780,
+        "authored": 980,
         "manual": 0
       },
-      "miniDialogues": 120,
-      "tips": 371,
+      "miniDialogues": 150,
+      "tips": 471,
       "modes": {
         "mc": {
           "file": "data/topics/sup_adj/mc.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "cvc_double",
@@ -4277,34 +4280,34 @@
           ],
           "sources": {
             "curated": 10,
-            "authored": 190,
+            "authored": 240,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 96
+          "miniDialogues": 75,
+          "tips": 121
         },
         "order": {
           "file": "data/topics/sup_adj/order.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "cvc_double",
@@ -4324,34 +4327,34 @@
           ],
           "sources": {
             "curated": 10,
-            "authored": 190,
+            "authored": 240,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 93
+          "tips": 118
         },
         "fill": {
           "file": "data/topics/sup_adj/fill.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "cvc_double",
@@ -4371,34 +4374,34 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 91
+          "miniDialogues": 75,
+          "tips": 116
         },
         "error": {
           "file": "data/topics/sup_adj/error.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "cvc_double",
@@ -4418,11 +4421,11 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 91
+          "tips": 116
         }
       }
     },
@@ -4433,25 +4436,25 @@
       "category": "modifiers",
       "level": "A1",
       "prefix": "pos",
-      "count": 800,
+      "count": 1000,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
-        "easy": 360,
-        "medium": 320,
-        "hard": 120
+        "easy": 448,
+        "medium": 400,
+        "hard": 152
       },
       "contexts": {
-        "daily_life": 80,
-        "family_friends": 80,
-        "food_cafe": 80,
-        "work_online": 80,
-        "study_campus": 80,
-        "travel_airport": 80,
-        "shopping": 80,
-        "health_sports": 80,
-        "weather_weekend": 80,
-        "entertainment": 80
+        "daily_life": 100,
+        "family_friends": 100,
+        "food_cafe": 100,
+        "work_online": 100,
+        "study_campus": 100,
+        "travel_airport": 100,
+        "shopping": 100,
+        "health_sports": 100,
+        "weather_weekend": 100,
+        "entertainment": 100
       },
       "subskills": [
         "compound_poss",
@@ -4472,34 +4475,34 @@
       ],
       "sources": {
         "curated": 20,
-        "authored": 780,
+        "authored": 980,
         "manual": 0
       },
-      "miniDialogues": 120,
-      "tips": 373,
+      "miniDialogues": 150,
+      "tips": 474,
       "modes": {
         "mc": {
           "file": "data/topics/possessive/mc.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "compound_poss",
@@ -4520,34 +4523,34 @@
           ],
           "sources": {
             "curated": 10,
-            "authored": 190,
+            "authored": 240,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 96
+          "miniDialogues": 75,
+          "tips": 122
         },
         "order": {
           "file": "data/topics/possessive/order.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "compound_poss",
@@ -4568,34 +4571,34 @@
           ],
           "sources": {
             "curated": 10,
-            "authored": 190,
+            "authored": 240,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 92
+          "tips": 117
         },
         "fill": {
           "file": "data/topics/possessive/fill.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "compound_poss",
@@ -4616,34 +4619,34 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 91
+          "miniDialogues": 75,
+          "tips": 116
         },
         "error": {
           "file": "data/topics/possessive/error.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "compound_poss",
@@ -4664,11 +4667,11 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 94
+          "tips": 119
         }
       }
     },
@@ -4679,25 +4682,25 @@
       "category": "vocabulary",
       "level": "A2-B1",
       "prefix": "wt",
-      "count": 800,
+      "count": 1000,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
-        "easy": 360,
-        "medium": 320,
-        "hard": 120
+        "easy": 448,
+        "medium": 400,
+        "hard": 152
       },
       "contexts": {
-        "daily_life": 80,
-        "family_friends": 80,
-        "food_cafe": 80,
-        "work_online": 80,
-        "study_campus": 80,
-        "travel_airport": 80,
-        "shopping": 80,
-        "health_sports": 80,
-        "weather_weekend": 80,
-        "entertainment": 80
+        "daily_life": 100,
+        "family_friends": 100,
+        "food_cafe": 100,
+        "work_online": 100,
+        "study_campus": 100,
+        "travel_airport": 100,
+        "shopping": 100,
+        "health_sports": 100,
+        "weather_weekend": 100,
+        "entertainment": 100
       },
       "subskills": [
         "adj_adv_combo",
@@ -4720,34 +4723,34 @@
       ],
       "sources": {
         "curated": 20,
-        "authored": 780,
+        "authored": 980,
         "manual": 0
       },
-      "miniDialogues": 120,
-      "tips": 370,
+      "miniDialogues": 150,
+      "tips": 470,
       "modes": {
         "mc": {
           "file": "data/topics/word_type/mc.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "adj_after_linking_verb",
@@ -4768,34 +4771,34 @@
           ],
           "sources": {
             "curated": 10,
-            "authored": 190,
+            "authored": 240,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 98
+          "miniDialogues": 75,
+          "tips": 123
         },
         "order": {
           "file": "data/topics/word_type/order.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "adj_adv_combo",
@@ -4817,34 +4820,34 @@
           ],
           "sources": {
             "curated": 10,
-            "authored": 190,
+            "authored": 240,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 89
+          "tips": 114
         },
         "fill": {
           "file": "data/topics/word_type/fill.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "adj_after_linking_verb",
@@ -4863,34 +4866,34 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
-          "miniDialogues": 60,
-          "tips": 91
+          "miniDialogues": 75,
+          "tips": 116
         },
         "error": {
           "file": "data/topics/word_type/error.json",
           "available": true,
-          "count": 200,
+          "count": 250,
           "phase1Target": 50,
           "targetCount": 500,
           "difficulties": {
-            "easy": 90,
-            "medium": 80,
-            "hard": 30
+            "easy": 112,
+            "medium": 100,
+            "hard": 38
           },
           "contexts": {
-            "daily_life": 20,
-            "family_friends": 20,
-            "food_cafe": 20,
-            "work_online": 20,
-            "study_campus": 20,
-            "travel_airport": 20,
-            "shopping": 20,
-            "health_sports": 20,
-            "weather_weekend": 20,
-            "entertainment": 20
+            "daily_life": 25,
+            "family_friends": 25,
+            "food_cafe": 25,
+            "work_online": 25,
+            "study_campus": 25,
+            "travel_airport": 25,
+            "shopping": 25,
+            "health_sports": 25,
+            "weather_weekend": 25,
+            "entertainment": 25
           },
           "subskills": [
             "adj_after_linking_verb",
@@ -4910,11 +4913,11 @@
           ],
           "sources": {
             "curated": 0,
-            "authored": 200,
+            "authored": 250,
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 92
+          "tips": 117
         }
       }
     }

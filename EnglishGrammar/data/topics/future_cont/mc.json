@@ -3907,6 +3907,982 @@
       "a": "B",
       "exp": "'Know' (biết / thấu hiểu) là động từ trạng thái nhận thức kinh điển, KHÔNG BAO GIỜ chia tiếp diễn ('will still be knowing' sai ngữ pháp). Đặt 'still' giữa 'will' và 'know': 'will still know'.",
       "trans": "Ngay cả năm năm sau khi chuyển sang mô hình làm việc hoàn toàn từ xa, nhóm thiết kế của tụi mình vẫn sẽ hiểu vì sao những bản phác thảo lộn xộn trên bảng trắng đó lại ý nghĩa với tụi mình đến thế."
+    },
+    {
+      "id": "fc_mc_0201",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "point_in_time",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "At 6:45 AM tomorrow, I ____ warm oatmeal with sliced bananas before walking the dog.",
+      "opts": [
+        "will stirring",
+        "will be stirring",
+        "was stirring",
+        "will be stir"
+      ],
+      "a": "B",
+      "exp": "Diễn tả hành động đang diễn ra tại một thời điểm cụ thể trong tương lai ('At 6:45 AM tomorrow'), ta dùng thì tương lai tiếp diễn: 'will be + V-ing' ('will be stirring'). Các dạng thiếu 'be', giữ động từ nguyên mẫu sau 'be' hoặc lùi về quá khứ đều sai ngữ cảnh.",
+      "trans": "Lúc 6 giờ 45 sáng mai, mình sẽ đang khuấy nồi yến mạch ấm với chuối thái lát trước khi dắt chó đi dạo.",
+      "tip": "Từ 'oatmeal' (cháo yến mạch) gồm 2 âm tiết, nhấn âm đầu: /ˈoʊtmiːl/ (giữ nguyên âm đôi /oʊ/ ở âm đầu, không đọc thành /ɔt/)."
+    },
+    {
+      "id": "fc_mc_0202",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "yn_question",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: ____ your cousins be helping you fold spring rolls around 4 PM Sunday?\nB: Yeah, they promised to bring extra rice paper too.",
+      "opts": [
+        "Do",
+        "Are",
+        "Were",
+        "Will"
+      ],
+      "a": "D",
+      "exp": "Câu hỏi Yes/No ở thì tương lai tiếp diễn đảo trợ động từ 'Will' lên trước chủ ngữ: 'Will + S + be + V-ing?' ('Will your cousins be helping...?'). 'Do', 'Are' và 'Were' không đi cùng 'be helping' ở mốc tương lai 'around 4 PM Sunday'.",
+      "trans": "A: Các anh chị em họ của bạn sẽ đang phụ bạn cuốn gỏi cuốn vào khoảng 4 giờ chiều Chủ nhật chứ?\nB: Ừ, họ còn hứa mang thêm bánh tráng nữa."
+    },
+    {
+      "id": "fc_mc_0203",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "negative_form",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "The head barista ____ seasonal brown-sugar lattes tomorrow morning because the syrup shipment is late.",
+      "opts": [
+        "won't be making",
+        "won't making",
+        "won't be make",
+        "isn't be making"
+      ],
+      "a": "A",
+      "exp": "Dạng phủ định của thì tương lai tiếp diễn là 'won't be + V-ing' ('won't be making'). Lỗi phổ biến là quên 'be' ('won't making'), để động từ nguyên mẫu ('won't be make') hoặc ghép sai 'isn't be'.",
+      "trans": "Pha chế trưởng sẽ không làm món latte đường nâu theo mùa vào sáng mai vì lô si-rô giao trễ.",
+      "tip": "Từ 'barista' (nhân viên pha chế cà phê) gồm 3 âm tiết, nhấn âm hai: /bəˈriːstə/ (âm /iː/ kéo dài, âm /r/ uốn lưỡi nhẹ)."
+    },
+    {
+      "id": "fc_mc_0204",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "polite_inquiry",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "____ stopping by the sandwich deli before our noon budget review? I'd love a turkey club.",
+      "opts": [
+        "Will be you",
+        "Are you will be",
+        "Will you be",
+        "Do you be"
+      ],
+      "a": "C",
+      "exp": "Khi hỏi thăm kế hoạch một cách lịch sự để nhờ vả nhẹ nhàng, người Mỹ rất hay dùng 'Will you be + V-ing?' ('Will you be stopping by...?'). Nhớ đặt chủ ngữ 'you' giữa 'Will' và 'be', không đảo cả 'Will be' ra trước.",
+      "trans": "Bạn có tiện ghé tiệm bánh mì kẹp trước buổi rà soát ngân sách lúc trưa không? Mình rất muốn một phần bánh kẹp gà tây."
+    },
+    {
+      "id": "fc_mc_0205",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "point_in_time",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Can I borrow your electric kettle at 10 PM tonight?\nB: Give me ten minutes—right at ten, I ____ noodles for my study group.",
+      "opts": [
+        "will be heating",
+        "will heating",
+        "was heating",
+        "am be heating"
+      ],
+      "a": "A",
+      "exp": "Hành động đang diễn ra đúng lúc 10 giờ tối nay ('right at ten') dùng tương lai tiếp diễn 'will be + V-ing' ('will be heating'). Thiếu 'be', ghép 'am be' hoặc chia quá khứ tiếp diễn 'was heating' đều sai.",
+      "trans": "A: Tối nay lúc 10 giờ mình mượn ấm siêu tốc của bạn được không?\nB: Chờ mình mười phút nhé — đúng mười giờ mình sẽ đang nấu mì cho nhóm học chung.",
+      "tip": "Từ 'kettle' (ấm đun nước) gồm 2 âm tiết, nhấn âm đầu: /ˈkɛɾəl/ (âm 'tt' đọc thành flap-T /ɾ/ rất nhẹ trong tiếng Anh Mỹ)."
+    },
+    {
+      "id": "fc_mc_0206",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "point_in_time",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "This time next Thursday, Chloe and Minh ____ grilled seafood skewers at a lively night market in Da Nang.",
+      "opts": [
+        "were sampling",
+        "will sampling",
+        "will be sampling",
+        "will be sample"
+      ],
+      "a": "C",
+      "exp": "Cụm 'This time next Thursday' (giờ này thứ Năm tuần sau) là dấu hiệu kinh điển của thì tương lai tiếp diễn: 'will be + V-ing' ('will be sampling', bỏ 'e' câm ở 'sample').",
+      "trans": "Giờ này thứ Năm tuần sau, Chloe và Minh sẽ đang thưởng thức hải sản nướng xiên ở một khu chợ đêm nhộn nhịp tại Đà Nẵng."
+    },
+    {
+      "id": "fc_mc_0207",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "negative_form",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "The neighborhood butcher ____ fresh pork ribs after 5 PM tonight because the display case needs a rinse.",
+      "opts": [
+        "won't slicing",
+        "won't be slicing",
+        "wasn't slicing",
+        "won't be slice"
+      ],
+      "a": "B",
+      "exp": "Dạng phủ định tương lai tiếp diễn là 'won't be + V-ing' ('won't be slicing', bỏ 'e' câm ở 'slice'). Tránh bỏ sót 'be' hoặc giữ nguyên mẫu 'slice' sau 'won't be'.",
+      "trans": "Tiệm thịt trong xóm sẽ không cắt sườn heo tươi sau 5 giờ chiều nay vì tủ trưng bày cần rửa vệ sinh.",
+      "tip": "Từ 'butcher' (người bán thịt / tiệm thịt) gồm 2 âm tiết, nhấn âm đầu: /ˈbʊtʃər/ (dùng nguyên âm ngắn /ʊ/ như 'book', giữ âm /ər/ uốn lưỡi cuối)."
+    },
+    {
+      "id": "fc_mc_0208",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "wh_question",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: What post-workout snack ____ for the track team tomorrow morning?\nB: Frozen berry smoothies with Greek yogurt and honey.",
+      "opts": [
+        "you will be blending",
+        "will be you blending",
+        "will you blending",
+        "will you be blending"
+      ],
+      "a": "D",
+      "exp": "Câu hỏi Wh- ở thì tương lai tiếp diễn có trật tự: 'Wh- + will + S + be + V-ing?' ('will you be blending'). Không giữ trật tự câu kể 'you will be', không đảo cả 'will be' trước 'you', và không thiếu 'be'.",
+      "trans": "A: Sáng mai bạn sẽ pha món ăn nhẹ nào sau buổi tập cho đội điền kinh vậy?\nB: Sinh tố quả mọng đông lạnh với sữa chua Hy Lạp và mật ong."
+    },
+    {
+      "id": "fc_mc_0209",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "expected_routine",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If it turns chilly Saturday evening, our neighbors ____ spiced apple cider beside their backyard fire pit as usual.",
+      "opts": [
+        "will be pouring",
+        "will pouring",
+        "will be pour",
+        "are be pouring"
+      ],
+      "a": "A",
+      "exp": "Dùng tương lai tiếp diễn 'will be pouring' để nói về một thói quen/kế hoạch thường lệ dự kiến sẽ diễn ra vào tối thứ Bảy ('as usual'). Các lựa chọn còn lại đều sai cấu trúc 'will be + V-ing'.",
+      "trans": "Nếu tối thứ Bảy trời trở se lạnh, hàng xóm của tụi mình sẽ lại rót nước táo ép nóng tẩm gia vị bên bếp lửa sân sau như thường lệ.",
+      "tip": "Từ 'cider' (nước táo ép tươi không cồn kiểu Mỹ) gồm 2 âm tiết, nhấn âm đầu: /ˈsaɪɾər/ (âm 'd' đọc thành flap-D /ɾ/ giữa /aɪ/ và âm cuối /ər/ uốn lưỡi)."
+    },
+    {
+      "id": "fc_mc_0210",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "point_in_time",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Right at 8 PM Friday, Hannah and Gabe ____ homemade caramel popcorn for the baking-show finale.",
+      "opts": [
+        "will tossing",
+        "will be tossing",
+        "were tossing",
+        "will be toss"
+      ],
+      "a": "B",
+      "exp": "Mốc thời gian cụ thể 'Right at 8 PM Friday' (đúng 8 giờ tối thứ Sáu) đòi hỏi thì tương lai tiếp diễn 'will be + V-ing' ('will be tossing'). Các phương án thiếu 'be', dùng quá khứ hay nguyên mẫu sau 'be' đều sai.",
+      "trans": "Đúng 8 giờ tối thứ Sáu, Hannah và Gabe sẽ đang trộn bắp rang bơ caramen tự làm cho tập chung kết chương trình làm bánh."
+    },
+    {
+      "id": "fc_mc_0211",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "polite_inquiry",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: ____ picking up salted butter on your walk home from the subway?\nB: Sure thing—do you need one stick or a whole box?",
+      "opts": [
+        "Will be you",
+        "Are you will",
+        "Were you be",
+        "Will you be"
+      ],
+      "a": "D",
+      "exp": "Mẫu câu hỏi lịch sự về lịch trình sắp tới: 'Will you be + V-ing?' ('Will you be picking up...?'). Chủ ngữ 'you' phải nằm giữa 'Will' và 'be'.",
+      "trans": "A: Trên đường đi bộ từ ga tàu điện ngầm về nhà, bạn có ghé mua bơ mặn không?\nB: Được luôn — bạn cần một thanh hay cả hộp?",
+      "tip": "Từ 'butter' (bơ) gồm 2 âm tiết, nhấn âm đầu: /ˈbʌɾər/ (âm 'tt' chuyển thành flap-T /ɾ/ trong tiếng Anh Mỹ, kết thúc bằng /ər/ uốn lưỡi)."
+    },
+    {
+      "id": "fc_mc_0212",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "negative_form",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "My grandma ____ braised fish this weekend because she's visiting my aunt in Hue.",
+      "opts": [
+        "won't cooking",
+        "doesn't will cook",
+        "won't be cooking",
+        "won't be cook"
+      ],
+      "a": "C",
+      "exp": "Phủ định của tương lai tiếp diễn dùng 'won't be + V-ing' ('won't be cooking') để diễn tả việc sẽ không diễn ra theo lệ thường cuối tuần này. Không dùng 'doesn't will' và không bỏ 'be'.",
+      "trans": "Bà ngoại mình sẽ không nấu cá kho cuối tuần này vì bà đang ra Huế thăm dì mình."
+    },
+    {
+      "id": "fc_mc_0213",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "expected_routine",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Every Sunday morning next month, that corner pastry shop ____ flaky almond croissants fresh from the oven at seven.",
+      "opts": [
+        "will be pulling",
+        "will pulling",
+        "is be pulling",
+        "will be pull"
+      ],
+      "a": "A",
+      "exp": "Lịch trình đều đặn dự kiến trong tương lai ('Every Sunday morning next month ... at seven') dùng thì tương lai tiếp diễn 'will be pulling'. Các lựa chọn khác đều thiếu 'be', sai trợ động từ hoặc thiếu đuôi '-ing'.",
+      "trans": "Mỗi sáng Chủ nhật tháng tới, tiệm bánh ngọt góc phố đó sẽ ra lò những chiếc bánh sừng bò hạnh nhân giòn rụm đúng bảy giờ.",
+      "tip": "Từ 'croissants' (bánh sừng bò) trong tiếng Mỹ gồm 2 âm tiết, nhấn âm hai: /krəˈsɑːnts/ (mượn từ tiếng Pháp, không đọc là 'croi-săng')."
+    },
+    {
+      "id": "fc_mc_0214",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "wh_question",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Where ____ the visiting clients for lunch tomorrow afternoon?\nB: At that quiet Vietnamese bistro two blocks past the bank.",
+      "opts": [
+        "you will be taking",
+        "will you be taking",
+        "will you taking",
+        "will be you taking"
+      ],
+      "a": "B",
+      "exp": "Trật tự chuẩn của câu hỏi Wh- ở thì tương lai tiếp diễn là 'Where + will + chủ ngữ + be + V-ing?' ('Where will you be taking...?'). Tránh thiếu 'be' hoặc đặt 'you' sai vị trí.",
+      "trans": "A: Trưa mai bạn sẽ đưa mấy khách hàng ghé thăm đi ăn ở đâu vậy?\nB: Ở quán ăn Việt yên tĩnh cách ngân hàng hai dãy nhà."
+    },
+    {
+      "id": "fc_mc_0215",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "negative_form",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "The campus cafeteria ____ fried tofu bowls between 2 PM and 4 PM tomorrow while staff clean the fryers.",
+      "opts": [
+        "won't be serve",
+        "wasn't serving",
+        "won't serving",
+        "won't be serving"
+      ],
+      "a": "D",
+      "exp": "Trong khoảng thời gian cụ thể ngày mai ('between 2 PM and 4 PM tomorrow'), hành động không diễn ra chia phủ định tương lai tiếp diễn: 'won't be serving' (bỏ 'e' câm ở 'serve').",
+      "trans": "Căng-tin trường sẽ không phục vụ cơm đậu hũ chiên từ 2 đến 4 giờ chiều mai trong lúc nhân viên vệ sinh bếp chiên.",
+      "tip": "Từ 'cafeteria' (căng-tin / nhà ăn tự phục vụ) gồm 5 âm tiết, nhấn âm ba: /ˌkæfəˈtɪriə/ (đọc rõ âm /ɪr/ uốn lưỡi ở giữa)."
+    },
+    {
+      "id": "fc_mc_0216",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "yn_question",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "____ the hotel kitchen still be serving hot pho if our flight gets in at 9:30 AM?",
+      "opts": [
+        "Will",
+        "Is",
+        "Does",
+        "Has"
+      ],
+      "a": "A",
+      "exp": "Câu hỏi Yes/No ở thì tương lai tiếp diễn dùng 'Will' đứng đầu câu: 'Will + the hotel kitchen + still + be + serving...?'. Ba trợ động từ còn lại không đi với 'be serving' cho tình huống tương lai.",
+      "trans": "Bếp khách sạn sẽ vẫn còn phục vụ phở nóng chứ nếu chuyến bay của tụi mình hạ cánh lúc 9 giờ 30 sáng?"
+    },
+    {
+      "id": "fc_mc_0217",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "polite_inquiry",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: ____ going past the farmers' market on Oak Street tomorrow morning?\nB: Yep! Want me to grab a basket of cherry tomatoes for you?",
+      "opts": [
+        "Do you be",
+        "Will be you",
+        "Will you be",
+        "Are you will"
+      ],
+      "a": "C",
+      "exp": "Hỏi lịch sự xem ai đó có tiện đường ghé chợ nông sản không dùng 'Will you be + V-ing?' ('Will you be going past...?'). 'Will' đứng trước chủ ngữ 'you', còn 'be' đứng ngay trước V-ing.",
+      "trans": "A: Sáng mai bạn có đi ngang qua chợ nông sản trên đường Oak không?\nB: Có chứ! Bạn muốn mình mua giúp một giỏ cà chua bi không?",
+      "tip": "Từ 'tomatoes' (cà chua) trong tiếng Mỹ gồm 3 âm tiết, nhấn âm hai: /təˈmeɪɾoʊz/ (âm 't' thứ hai đọc là flap-T /ɾ/, khác hẳn kiểu Anh /təˈmɑːtəʊz/)."
+    },
+    {
+      "id": "fc_mc_0218",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "expected_routine",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Starting this Sunday, Linh ____ five grilled-chicken lunchboxes every Sunday afternoon so she skips fast food during the week.",
+      "opts": [
+        "will prepping",
+        "will be prepping",
+        "will be prep",
+        "was prepping"
+      ],
+      "a": "B",
+      "exp": "Diễn tả kế hoạch/thói quen chuẩn bị bữa ăn (meal prep) bắt đầu từ Chủ nhật này, ta dùng tương lai tiếp diễn 'will be prepping' (nhớ gấp đôi 'p' ở 'prep' → 'prepping').",
+      "trans": "Bắt đầu từ Chủ nhật này, Linh sẽ chuẩn bị sẵn năm hộp cơm trưa ức gà nướng mỗi chiều Chủ nhật để tránh ăn đồ ăn nhanh trong tuần."
+    },
+    {
+      "id": "fc_mc_0219",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "point_in_time",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "At 1 PM Saturday, Mateo and his brother ____ corn and sweet peppers on the park barbecue grill.",
+      "opts": [
+        "will be roasting",
+        "will roasting",
+        "will be roast",
+        "were roasting"
+      ],
+      "a": "A",
+      "exp": "Với mốc giờ rõ ràng trong tương lai ('At 1 PM Saturday'), ta chia thì tương lai tiếp diễn 'will be + V-ing' ('will be roasting'). Nhớ không bao giờ bỏ sót 'be' hoặc đuôi '-ing'.",
+      "trans": "Lúc 1 giờ trưa thứ Bảy, Mateo và anh trai sẽ đang nướng bắp và ớt chuông trên bếp nướng ngoài công viên.",
+      "tip": "Từ 'barbecue' (tiệc/bếp nướng ngoài trời) gồm 3 âm tiết, nhấn âm đầu: /ˈbɑːrbɪkjuː/ (uốn lưỡi rõ ở âm /ɑːr/ đầu tiên)."
+    },
+    {
+      "id": "fc_mc_0220",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "wh_question",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Who ____ the pizza boxes to our board-game night at seven?\nB: Devon offered—he lives right next door to the pizzeria.",
+      "opts": [
+        "will bringing",
+        "will be bring",
+        "does be bringing",
+        "will be bringing"
+      ],
+      "a": "D",
+      "exp": "Khi 'Who' làm chủ ngữ trong câu hỏi tương lai tiếp diễn, ta chia trực tiếp 'Who + will be + V-ing?' ('Who will be bringing...?'), không cần đảo ngữ.",
+      "trans": "A: Ai sẽ mang mấy hộp pizza tới buổi chơi cờ bàn lúc bảy giờ vậy?\nB: Devon xung phong rồi — cậu ấy ở ngay sát vách tiệm pizza luôn."
+    },
+    {
+      "id": "fc_mc_0221",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "negative_form",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "I ____ cinnamon rolls tomorrow morning because our toaster oven cord needs replacing.",
+      "opts": [
+        "won't warming",
+        "won't be warm",
+        "won't be warming",
+        "am not be warming"
+      ],
+      "a": "C",
+      "exp": "Phủ định tương lai tiếp diễn dùng 'won't be + V-ing' ('won't be warming'). Lỗi hay gặp của người học là viết thiếu 'be', dùng nguyên mẫu 'warm', hoặc trộn 'am not' với 'be'.",
+      "trans": "Sáng mai mình sẽ không hâm nóng bánh cuộn quế đâu vì dây điện lò nướng mini nhà mình cần phải thay.",
+      "tip": "Từ 'cinnamon' (quế) gồm 3 âm tiết, nhấn âm đầu: /ˈsɪnəmən/ (hai âm sau đều giảm nhẹ thành âm /ə/)."
+    },
+    {
+      "id": "fc_mc_0222",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "yn_question",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "____ your parents be hosting our reunion hotpot dinner on their patio this Friday night?",
+      "opts": [
+        "Will",
+        "Are",
+        "Do",
+        "Did"
+      ],
+      "a": "A",
+      "exp": "Câu hỏi Yes/No thì tương lai tiếp diễn bắt đầu bằng 'Will': 'Will + your parents + be + hosting...?'. Không thể dùng 'Are/Do/Did' đi cùng 'be hosting'.",
+      "trans": "Bố mẹ bạn sẽ tổ chức bữa lẩu sum họp ngoài sân hiên tối thứ Sáu này chứ?"
+    },
+    {
+      "id": "fc_mc_0223",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "when_clause",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "When our friends ____ at the dim sum spot at 11:30 AM, I'll already be ordering a crispy appetizer platter.",
+      "opts": [
+        "will arrive",
+        "will be arriving",
+        "arrived",
+        "arrive"
+      ],
+      "a": "D",
+      "exp": "Quy tắc vàng: KHÔNG dùng 'will' trong mệnh đề thời gian bắt đầu bằng 'when' dù nói về tương lai! Chủ ngữ số nhiều 'our friends' chia hiện tại đơn 'arrive'.",
+      "trans": "Khi mấy đứa bạn tới quán dim sum lúc 11 giờ 30 trưa, mình sẽ đang gọi sẵn một đĩa khai vị chiên giòn rồi.",
+      "tip": "Từ 'appetizer' (món khai vị — tiếng Mỹ dùng thay cho 'starter') gồm 4 âm tiết, nhấn âm đầu: /ˈæpətaɪzər/ (kết thúc bằng /ər/ uốn lưỡi)."
+    },
+    {
+      "id": "fc_mc_0224",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "while_parallel",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: How will we finish setting up the lunch buffet before the regional director walks in?\nB: Easy—while Priya sets out the napkins, I ____ iced jasmine tea into glass pitchers.",
+      "opts": [
+        "will pouring",
+        "will be pouring",
+        "was pouring",
+        "am be pouring"
+      ],
+      "a": "B",
+      "exp": "Diễn tả hai hành động diễn ra song song trong tương lai: mệnh đề 'while' chia hiện tại đơn ('sets out'), còn mệnh đề chính chia tương lai tiếp diễn 'will be pouring'.",
+      "trans": "A: Làm sao tụi mình dọn xong tiệc trưa tự chọn trước khi giám đốc khu vực bước vào?\nB: Dễ ợt — trong lúc Priya bày khăn giấy, mình sẽ đang rót trà nhài đá vào mấy bình thủy tinh."
+    },
+    {
+      "id": "fc_mc_0225",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "polite_inquiry",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Excuse me, ____ using the dorm microwave for long? I just want to reheat a small bowl of soup.",
+      "opts": [
+        "are you will be",
+        "will be you",
+        "will you be",
+        "will you being"
+      ],
+      "a": "C",
+      "exp": "Câu hỏi lịch sự khi chờ dùng chung đồ trong ký túc xá dùng tương lai tiếp diễn: 'will you be using...?'. Cách hỏi này nghe mềm mỏng và ít gây áp lực hơn so với hỏi trực diện. Lưu ý không dùng 'will you being' hay đảo 'will be' lên trước 'you'.",
+      "trans": "Xin lỗi, bạn sẽ dùng lò vi sóng ký túc xá lâu nữa không? Mình chỉ muốn hâm lại một bát súp nhỏ thôi.",
+      "tip": "Từ 'microwave' (lò vi sóng) gồm 3 âm tiết, nhấn âm đầu: /ˈmaɪkrəweɪv/ (đọc nhẹ âm giữa /ə/, nối mượt sang /weɪv/)."
+    },
+    {
+      "id": "fc_mc_0226",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "when_clause",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "The moment our shuttle ____ at the coastal resort tomorrow morning, staff will already be refilling the breakfast buffet.",
+      "opts": [
+        "will pull up",
+        "pulls up",
+        "will be pulling up",
+        "pulled up"
+      ],
+      "a": "B",
+      "exp": "Cụm liên từ thời gian 'The moment' (= ngay khoảnh khắc khi) tuân theo quy tắc giống 'when': KHÔNG dùng 'will' trong mệnh đề thời gian tương lai. Chủ ngữ số ít 'our shuttle' chia hiện tại đơn 'pulls up' (= dừng xe tới nơi).",
+      "trans": "Ngay khoảnh khắc xe trung chuyển của tụi mình dừng trước khu nghỉ dưỡng ven biển sáng mai, nhân viên sẽ đang châm thêm đồ ăn cho quầy buffet sáng rồi.",
+      "tip": "Từ 'buffet' (tiệc tự chọn) gồm 2 âm tiết, nhấn âm hai: /bəˈfeɪ/ (chữ 't' cuối hoàn toàn câm, đọc như 'bơ-phây')."
+    },
+    {
+      "id": "fc_mc_0227",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "yn_question",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: ____ the organic produce stall be selling fresh figs again this Saturday?\nB: Yeah, the grower told me this batch is even sweeter than last week's.",
+      "opts": [
+        "Will",
+        "Does",
+        "Is",
+        "Was"
+      ],
+      "a": "A",
+      "exp": "Câu hỏi Yes/No thì tương lai tiếp diễn dùng 'Will + S + be + V-ing?' ('Will the organic produce stall be selling...?'). Các trợ động từ 'Does/Is/Was' không thể kết hợp với 'be selling'.",
+      "trans": "A: Gian rau củ hữu cơ thứ Bảy này có bán lại sung tươi không?\nB: Có đấy, bác nhà vườn bảo lứa này còn ngọt hơn tuần trước nữa."
+    },
+    {
+      "id": "fc_mc_0228",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "expected_routine",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Throughout race week, the nutrition coach ____ low-sugar yogurt parfaits with chia seeds for every distance runner at 7 AM.",
+      "opts": [
+        "will packing",
+        "is be packing",
+        "will be pack",
+        "will be packing"
+      ],
+      "a": "D",
+      "exp": "Nói về chuỗi lịch trình thường lệ sẽ diễn ra suốt tuần thi đấu ('Throughout race week ... at 7 AM'), ta dùng tương lai tiếp diễn 'will be packing'. Ba phương án sai đều lỗi cấu trúc thiếu 'be', sai trợ động từ hoặc thiếu '-ing'.",
+      "trans": "Suốt tuần lễ thi chạy, huấn luyện viên dinh dưỡng sẽ đóng gói sẵn các ly sữa chua ít đường kèm hạt chia cho từng vận động viên chạy đường dài lúc 7 giờ sáng.",
+      "tip": "Từ 'yogurt' (sữa chua — tiếng Mỹ viết không có 'h') gồm 2 âm tiết, nhấn âm đầu: /ˈjoʊɡərt/ (uốn lưỡi nhẹ ở âm cuối /ərt/)."
+    },
+    {
+      "id": "fc_mc_0229",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "while_parallel",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "While cool fall wind shakes the porch lanterns Sunday night, Dat ____ ginger-lemongrass tea in a clay pot inside.",
+      "opts": [
+        "will steeping",
+        "will be steeping",
+        "was steeping",
+        "will be steep"
+      ],
+      "a": "B",
+      "exp": "Hai hành động xảy ra song song vào tối Chủ nhật: mệnh đề 'While' dùng hiện tại đơn 'shakes', mệnh đề chính chia tương lai tiếp diễn 'will be steeping' (= hãm trà). Nhớ giữ đủ 'will + be + V-ing'.",
+      "trans": "Trong lúc gió thu mát lạnh lay mấy chiếc đèn lồng ngoài hiên tối Chủ nhật, Đạt sẽ đang hãm trà gừng sả trong ấm đất ở bên trong."
+    },
+    {
+      "id": "fc_mc_0230",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "wh_question",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Which nacho toppings ____ before the playoff kickoff at 6 PM?\nB: Sharp cheddar, pickled jalapenos, black beans, and fresh guacamole.",
+      "opts": [
+        "you will be layering",
+        "will be you layering",
+        "will you be layering",
+        "will you layering"
+      ],
+      "a": "C",
+      "exp": "Câu hỏi Wh- có cụm danh từ 'Which nacho toppings' vẫn giữ đúng trật tự đảo 'will' lên trước chủ ngữ: 'will you be layering' (= xếp từng lớp). Không quên 'be' và không đặt 'you' sau 'be'.",
+      "trans": "A: Bạn sẽ xếp những loại topping nacho nào trước giờ khai cuộc vòng play-off lúc 6 giờ chiều?\nB: Phô mai cheddar đậm vị, ớt jalapeno ngâm chua, đậu đen và sốt bơ guacamole tươi.",
+      "tip": "Từ 'cheddar' (phô mai cheddar) gồm 2 âm tiết, nhấn âm đầu: /ˈtʃɛɾər/ (âm 'dd' đọc thành flap-D /ɾ/ giữa /ɛ/ và âm cuối /ər/ uốn lưỡi)."
+    },
+    {
+      "id": "fc_mc_0231",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "point_in_time",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Don't call my housemate between 6:30 and 7:15 PM—she ____ a loud spice grinder for her curry paste.",
+      "opts": [
+        "will be running",
+        "will running",
+        "will be run",
+        "is be running"
+      ],
+      "a": "A",
+      "exp": "Khoảng thời gian cụ thể sắp tới ('between 6:30 and 7:15 PM') là bối cảnh chuẩn cho tương lai tiếp diễn: 'will be running' (gấp đôi 'n' ở 'run' → 'running'). Các lựa chọn khác sai dạng động từ.",
+      "trans": "Đừng gọi cho bạn cùng nhà mình từ 6 giờ 30 đến 7 giờ 15 tối nhé — lúc đó cô ấy sẽ đang bật máy xay gia vị ầm ĩ để làm sốt cà ri."
+    },
+    {
+      "id": "fc_mc_0232",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "while_parallel",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "While my sister ____ fresh cilantro and Thai basil for the bun cha platter, Mom will be whisking the dipping sauce.",
+      "opts": [
+        "will rinse",
+        "will be rinsing",
+        "rinses",
+        "rinsed"
+      ],
+      "a": "C",
+      "exp": "Trong mệnh đề 'While' nói về hành động song song ở tương lai, KHÔNG dùng 'will' hay 'will be'. Chủ ngữ số ít 'my sister' chia hiện tại đơn 'rinses' (= rửa sạch rau).",
+      "trans": "Trong lúc em gái mình rửa ngò rí và húng quế tươi cho mẹt bún chả, mẹ sẽ đang khuấy nước chấm.",
+      "tip": "Từ 'cilantro' (rau mùi / ngò rí — tiếng Mỹ dùng thay cho 'coriander') gồm 3 âm tiết, nhấn âm hai: /sɪˈlɑːntroʊ/."
+    },
+    {
+      "id": "fc_mc_0233",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "polite_inquiry",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: ____ staying long enough for the pastry cart after dinner tonight?\nB: Probably not—we have an early train, so we'll just split one tiramisu right away.",
+      "opts": [
+        "Will be you",
+        "Will you be",
+        "Are you will",
+        "Were you be"
+      ],
+      "a": "B",
+      "exp": "Hỏi dự định một cách nhã nhặn tại nhà hàng dùng 'Will you be + V-ing?' ('Will you be staying...?'). Đảo 'Will' lên trước 'you', giữ 'be' đứng ngay trước 'staying'.",
+      "trans": "A: Tối nay anh chị có ngồi đủ lâu để chờ xe đẩy bánh ngọt sau bữa tối không ạ?\nB: Chắc là không — tụi mình đi tàu sớm nên sẽ chia nhau một phần tiramisu luôn."
+    },
+    {
+      "id": "fc_mc_0234",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "expected_routine",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Every Friday at 11:50 AM this quarter, a local catering van ____ warm rice boxes at our side loading dock.",
+      "opts": [
+        "will dropping off",
+        "will be drop off",
+        "was dropping off",
+        "will be dropping off"
+      ],
+      "a": "D",
+      "exp": "Lịch giao đồ ăn định kỳ dự kiến trong quý này ('Every Friday at 11:50 AM this quarter') chia tương lai tiếp diễn: 'will be dropping off' (nhớ gấp đôi 'p' ở 'drop' → 'dropping').",
+      "trans": "Mỗi thứ Sáu lúc 11 giờ 50 trưa trong quý này, một xe giao tiệc địa phương sẽ ghé giao hộp cơm nóng ở khu vực bốc dỡ bên hông tòa nhà.",
+      "tip": "Từ 'catering' (dịch vụ nấu và giao tiệc) gồm 3 âm tiết, nhấn âm đầu: /ˈkeɪɾərɪŋ/ (âm 't' đọc thành flap-T /ɾ/, giữ âm /ər/ uốn lưỡi)."
+    },
+    {
+      "id": "fc_mc_0235",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "when_clause",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "As soon as the evening baking club ____ the oven doors at 7:30, the whole hallway will already be filling with garlic aroma.",
+      "opts": [
+        "opens",
+        "will open",
+        "will be opening",
+        "opened"
+      ],
+      "a": "A",
+      "exp": "Sau cụm liên từ thời gian 'As soon as' (= ngay khi), KHÔNG chia 'will' dù sự việc xảy ra lúc 7:30 tối tới. Danh từ tập hợp số ít 'the evening baking club' đi với hiện tại đơn 'opens'.",
+      "trans": "Ngay khi câu lạc bộ làm bánh buổi tối mở cửa lò lúc 7 giờ 30, cả hành lang sẽ ngập tràn hương tỏi thơm lừng."
+    },
+    {
+      "id": "fc_mc_0236",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "yn_question",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "____ that ramen counter near Terminal 2 still be taking last orders when we clear customs at 10:15 PM?",
+      "opts": [
+        "Does",
+        "Is",
+        "Has",
+        "Will"
+      ],
+      "a": "D",
+      "exp": "Câu hỏi Yes/No ở tương lai tiếp diễn dùng 'Will' đầu câu: 'Will + that ramen counter ... + still + be + taking...?'. Lưu ý mệnh đề 'when we clear customs' đã chia hiện tại đơn đúng chuẩn.",
+      "trans": "Quầy mì ramen gần Nhà ga số 2 có còn nhận đơn cuối lúc tụi mình làm xong thủ tục hải quan lúc 10 giờ 15 tối không?",
+      "tip": "Từ 'terminal' (nhà ga sân bay) gồm 3 âm tiết, nhấn âm đầu: /ˈtɜːrmənəl/ (giữ âm /ɜːr/ uốn lưỡi dài, hai âm sau đọc lướt nhẹ)."
+    },
+    {
+      "id": "fc_mc_0237",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "negative_form",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Should we swing by the seafood stall around 4 PM for live clams?\nB: No luck—they ____ shellfish that late on a weekday.",
+      "opts": [
+        "won't selling",
+        "won't be selling",
+        "won't be sell",
+        "aren't be selling"
+      ],
+      "a": "B",
+      "exp": "Diễn tả việc gian hàng sẽ không còn diễn ra hoạt động bán vào mốc 4 giờ chiều, ta dùng phủ định tương lai tiếp diễn 'won't be selling'. Các lựa chọn khác thiếu 'be', thiếu '-ing' hoặc ghép sai 'aren't be'.",
+      "trans": "A: Tụi mình có nên tạt qua quầy hải sản tầm 4 giờ chiều mua nghêu sống không?\nB: Khó đấy — ngày thường muộn vậy họ sẽ không bán động vật có vỏ nữa đâu."
+    },
+    {
+      "id": "fc_mc_0238",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "adverb_placement",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Around noon tomorrow, Ethan ____ his plant-based protein lunch right outside the campus gym.",
+      "opts": [
+        "will eating probably be",
+        "probably will eating",
+        "will probably be eating",
+        "will be eating probably"
+      ],
+      "a": "C",
+      "exp": "Trạng từ mức độ chắc chắn 'probably' đứng giữa 'will' và 'be': 'will probably be eating'. (Đừng bỏ sót 'be' hoặc đẩy 'probably' ra tận cuối câu trong văn nói tự nhiên.)",
+      "trans": "Khoảng trưa mai, chắc là Ethan sẽ đang ăn bữa trưa giàu đạm thực vật ngay bên ngoài phòng tập của trường.",
+      "tip": "Từ 'protein' (chất đạm) gồm 2 âm tiết, nhấn âm đầu: /ˈproʊtiːn/ (không tách thành 3 âm 'prô-tê-in' như cách đọc mượn tiếng Việt)."
+    },
+    {
+      "id": "fc_mc_0239",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "while_parallel",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "While dark storm clouds gather over the harbor at dusk, our family ____ hot sweet-potato soup indoors.",
+      "opts": [
+        "will be ladling",
+        "will ladling",
+        "will be ladle",
+        "were ladling"
+      ],
+      "a": "A",
+      "exp": "Mệnh đề 'While' dùng hiện tại đơn 'gather' cho cảnh nền tương lai, còn mệnh đề chính chia tương lai tiếp diễn 'will be ladling' (= múc bằng muôi/vá; bỏ 'e' câm ở 'ladle').",
+      "trans": "Trong khi mây giông đen kịt kéo tới trên bến cảng lúc hoàng hôn, cả nhà mình sẽ đang múc súp khoai lang nóng ở trong nhà."
+    },
+    {
+      "id": "fc_mc_0240",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "adverb_placement",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "At 9:30 PM Saturday, our cookbook club ____ that spicy Sichuan dumpling recipe in Noah's tiny kitchen.",
+      "opts": [
+        "will still testing",
+        "will still be testing",
+        "still will testing",
+        "will be testing still"
+      ],
+      "a": "B",
+      "exp": "Trạng từ 'still' (vẫn còn) chen ngay giữa 'will' và 'be' trong câu khẳng định tương lai tiếp diễn: 'will still be testing'. Tránh bỏ sót 'be' hoặc đặt 'still' ở cuối câu.",
+      "trans": "Lúc 9 giờ 30 tối thứ Bảy, câu lạc bộ sách nấu ăn của tụi mình sẽ vẫn đang thử nghiệm công thức há cảo Tứ Xuyên cay đó trong căn bếp nhỏ xíu của Noah.",
+      "tip": "Từ 'recipe' (công thức nấu ăn) gồm 3 âm tiết, nhấn âm đầu: /ˈrɛsəpi/ (đọc rõ âm cuối /pi/, tránh đọc nhầm thành 2 âm 're-síp')."
+    },
+    {
+      "id": "fc_mc_0241",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "wh_question",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: How many loaves of banana bread ____ tonight for the neighbor swap?\nB: Just three—one with walnuts, one with chocolate chips, and one plain.",
+      "opts": [
+        "you will be slicing",
+        "will you slicing",
+        "will be you slicing",
+        "will you be slicing"
+      ],
+      "a": "D",
+      "exp": "Sau cụm nghi vấn 'How many loaves of banana bread', ta vẫn đảo trợ động từ 'will' trước chủ ngữ 'you': 'will you be slicing'. Giữ nguyên 'be' ngay trước V-ing.",
+      "trans": "A: Tối nay bạn sẽ cắt mấy ổ bánh mì chuối cho buổi đổi đồ ăn với hàng xóm vậy?\nB: Chỉ ba ổ thôi — một ổ óc chó, một ổ sô-cô-la chip và một ổ truyền thống."
+    },
+    {
+      "id": "fc_mc_0242",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "when_clause",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "By the time Uncle Binh ____ off his motorbike at noon, Grandma will already be setting platters of roast duck on the porch table.",
+      "opts": [
+        "will hop",
+        "will be hopping",
+        "hops",
+        "hopped"
+      ],
+      "a": "C",
+      "exp": "Cụm 'By the time' mở đầu mệnh đề thời gian tương lai nên KHÔNG dùng 'will'. Chủ ngữ số ít 'Uncle Binh' chia hiện tại đơn 'hops' (= nhảy xuống xe), phối hợp với 'will already be setting' ở mệnh đề chính.",
+      "trans": "Tới lúc chú Bình bước xuống xe máy vào buổi trưa, bà ngoại sẽ đang bày sẵn mấy đĩa vịt quay lên bàn ngoài hiên rồi.",
+      "tip": "Từ 'platters' (đĩa bầu dục lớn đựng đồ ăn) gồm 2 âm tiết, nhấn âm đầu: /ˈplæɾərz/ (âm 'tt' đọc thành flap-T /ɾ/, giữ /ər/ uốn lưỡi)."
+    },
+    {
+      "id": "fc_mc_0243",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "adverb_placement",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Even though it's a quiet Tuesday morning, that tiny Hanoi egg-coffee alley ____ its first batch of tourists right at 8 AM.",
+      "opts": [
+        "will serving already be",
+        "will already be serving",
+        "already will serving",
+        "will be already serve"
+      ],
+      "a": "B",
+      "exp": "Trong cấu trúc tương lai tiếp diễn, trạng từ 'already' (đã... rồi) đứng giữa 'will' và 'be': 'will already be serving'. Các lựa chọn khác sai vị trí trạng từ, thiếu 'be' hoặc thiếu đuôi '-ing'.",
+      "trans": "Dù chỉ là một sáng thứ Ba yên ắng, con ngõ cà phê trứng nhỏ xíu ở Hà Nội đó chắc chắn sẽ đang phục vụ sẵn tốp du khách đầu tiên ngay lúc 8 giờ sáng."
+    },
+    {
+      "id": "fc_mc_0244",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "while_parallel",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "While the operations manager breaks down next quarter's food-truck permits inside, our barista ____ double shots of espresso for the Q&A crowd.",
+      "opts": [
+        "will be pulling",
+        "will pulling",
+        "will being pulling",
+        "will be pull"
+      ],
+      "a": "A",
+      "exp": "Trong tiếng Anh Mỹ ngành cà phê, 'pull a shot of espresso' nghĩa là chiết xuất một ly espresso. Phối hợp với mệnh đề 'While' (hiện tại đơn 'breaks down'), mệnh đề chính dùng tương lai tiếp diễn 'will be pulling' (KHÔNG dùng 'will being').",
+      "trans": "Trong lúc quản lý vận hành phân tích giấy phép xe bán đồ ăn quý tới ở bên trong, nhân viên pha chế của tụi mình sẽ đang chiết xuất các ly espresso đôi cho mọi người dự phần hỏi đáp.",
+      "tip": "Từ 'espresso' gồm 3 âm tiết, nhấn âm hai: /ɛˈsprɛsoʊ/ (viết và đọc với âm /s/ ở 'es-', KHÔNG đọc nhầm thành 'ex-presso'!)."
+    },
+    {
+      "id": "fc_mc_0245",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "stative_verb_trap",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Do you think hosting a shared ramen-tasting night will help the exchange students bond?\nB: Totally—even after graduation, they ____ sitting on those mismatched dorm crates with steaming bowls.",
+      "opts": [
+        "will still be remembering",
+        "will still remembering",
+        "are still be remembering",
+        "will still remember"
+      ],
+      "a": "D",
+      "exp": "'Remember' (nhớ lại / lưu giữ ký ức) là động từ trạng thái nhận thức, KHÔNG chia ở dạng tiếp diễn ('will still be remembering' sai ngữ pháp). Dùng tương lai đơn kèm 'still': 'will still remember'.",
+      "trans": "A: Bạn có nghĩ tổ chức một tối thử mì ramen chung sẽ giúp các bạn sinh viên trao đổi gắn kết hơn không?\nB: Quá luôn ấy chứ — ngay cả sau khi tốt nghiệp, họ vẫn sẽ nhớ cảnh ngồi trên mấy chiếc thùng ký túc xá cọc cạch với bát mì nghi ngút khói."
+    },
+    {
+      "id": "fc_mc_0246",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "when_clause",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "The second the boarding desk ____ a thirty-minute delay, seasoned travelers will already be lining up at the baguette kiosk across the gate.",
+      "opts": [
+        "will announce",
+        "will be announcing",
+        "announces",
+        "announced"
+      ],
+      "a": "C",
+      "exp": "'The second' (= ngay giây phút mà) là liên từ chỉ thời gian tương lai, tuyệt đối KHÔNG theo sau bởi 'will'. Chủ ngữ số ít 'the boarding desk' chia hiện tại đơn 'announces'.",
+      "trans": "Ngay giây phút quầy lên máy bay thông báo trễ ba mươi phút, những hành khách dày dạn kinh nghiệm sẽ đang xếp hàng sẵn ở quầy bánh mì baguette đối diện cửa ra tàu bay rồi.",
+      "tip": "Từ 'baguette' (bánh mì dài kiểu Pháp) gồm 2 âm tiết, nhấn âm hai: /bæˈɡɛt/ (chữ 'u' sau 'g' giữ âm /ɡ/ cứng, không đọc thành /gw/)."
+    },
+    {
+      "id": "fc_mc_0247",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "stative_verb_trap",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Once you switch to buying whole black peppercorns at the spice stall next month, you ____ store-bought pre-ground jars anymore.",
+      "opts": [
+        "won't want",
+        "won't be wanting",
+        "won't wanting",
+        "don't will want"
+      ],
+      "a": "A",
+      "exp": "'Want' (muốn) là động từ trạng thái chỉ mong muốn, không dùng dạng tiếp diễn ('won't be wanting' không tự nhiên/sai quy tắc bẫy động từ trạng thái). Dùng tương lai đơn phủ định 'won't want'.",
+      "trans": "Một khi tháng tới bạn chuyển sang mua tiêu đen nguyên hạt ở sạp gia vị, bạn sẽ không còn muốn dùng mấy hũ tiêu xay sẵn ngoài siêu thị nữa đâu."
+    },
+    {
+      "id": "fc_mc_0248",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "stative_verb_trap",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Is cutting sugary iced tea for thirty days going to feel impossible at first?\nB: Only for week one—once your nutrition routine settles next month, you ____ plain green tea.",
+      "opts": [
+        "will be preferring",
+        "will preferring",
+        "are be preferring",
+        "will prefer"
+      ],
+      "a": "D",
+      "exp": "Cẩn thận: 'prefer' (thích hơn) là động từ trạng thái chỉ sở thích, KHÔNG chia tiếp diễn ('will be preferring' sai ngữ pháp)! Với ngữ cảnh tương lai 'next month', ta dùng tương lai đơn 'will prefer'.",
+      "trans": "A: Cắt trà đá nhiều đường trong ba mươi ngày ban đầu có khó lắm không?\nB: Chỉ tuần đầu thôi — một khi thói quen dinh dưỡng của bạn ổn định vào tháng tới, bạn sẽ thích trà xanh không đường hơn.",
+      "tip": "Từ 'nutrition' (dinh dưỡng) gồm 3 âm tiết, nhấn âm hai: /nuːˈtrɪʃən/ (tiếng Anh Mỹ đọc âm đầu /nuː/, không thêm âm /j/ như kiểu Anh)."
+    },
+    {
+      "id": "fc_mc_0249",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "adverb_placement",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Even if sticky humidity lingers past sunset Saturday, night-market vendors along the canal ____ sizzling rice-paper snacks right on schedule.",
+      "opts": [
+        "will definitely flipping",
+        "will definitely be flipping",
+        "definitely will flipping",
+        "will be flipping definitely"
+      ],
+      "a": "B",
+      "exp": "Trạng từ nhấn mạnh 'definitely' (chắc chắn) đặt giữa 'will' và 'be' trong câu tương lai tiếp diễn: 'will definitely be flipping' (gấp đôi 'p' ở 'flip' → 'flipping').",
+      "trans": "Ngay cả khi độ ẩm oi bức kéo dài qua lúc hoàng hôn thứ Bảy, các gánh hàng chợ đêm dọc con kênh chắc chắn sẽ đang trở bánh tráng nướng xèo xèo đúng giờ."
+    },
+    {
+      "id": "fc_mc_0250",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "stative_verb_trap",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Ten minutes into tomorrow's street-food documentary, viewers across the theater ____ why that humble grandmother's flavorful broth drew lines around the block.",
+      "opts": [
+        "will be understanding",
+        "will understanding",
+        "will understand",
+        "will been understanding"
+      ],
+      "a": "C",
+      "exp": "'Understand' (hiểu rõ) là động từ trạng thái nhận thức, KHÔNG chia tiếp diễn ('will be understanding' sai). Dùng tương lai đơn 'will understand' cho khoảnh khắc nhận ra điều đó trong tương lai.",
+      "trans": "Chỉ mười phút sau khi bộ phim tài liệu ẩm thực đường phố ngày mai bắt đầu, khán giả khắp rạp sẽ hiểu vì sao nồi nước dùng đậm đà của cụ bà giản dị ấy lại khiến người ta xếp hàng vòng quanh cả khu phố.",
+      "tip": "Từ 'flavorful' (đậm đà hương vị — tiếng Mỹ viết 'flavor' không có 'u') gồm 3 âm tiết, nhấn âm đầu: /ˈfleɪvərfəl/ (giữ âm /ər/ uốn lưỡi giữa từ)."
     }
   ]
 }

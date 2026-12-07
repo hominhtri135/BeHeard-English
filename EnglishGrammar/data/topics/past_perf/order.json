@@ -5124,6 +5124,1251 @@
       ],
       "exp": "Mốc thời gian 'Last Friday' làm chủ ngữ đi với 'was the first time + S + had + V3' ('had worked from home'). Có thể đảo mệnh đề 'The first time...' lên đầu câu làm chủ ngữ.",
       "trans": "Thứ Sáu tuần trước là lần đầu tiên bố làm việc tại nhà."
+    },
+    {
+      "id": "pap_order_0201",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "by_time",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "toasted",
+        "sesame",
+        "by",
+        "had",
+        "two",
+        "Leo",
+        "bagels",
+        "seven"
+      ],
+      "a": "Leo had toasted two sesame bagels by seven.",
+      "altAnswers": [
+        "By seven, Leo had toasted two sesame bagels."
+      ],
+      "exp": "Mốc 'by seven' đi với quá khứ hoàn thành 'had toasted' để chỉ việc nướng xong hai chiếc bánh mì vòng mè trước bảy giờ. Cụm trạng ngữ 'By seven' có thể đứng đầu câu (có dấu phẩy) hoặc cuối câu.",
+      "trans": "Đến bảy giờ, Leo đã nướng xong hai chiếc bánh mì vòng rắc mè.",
+      "tip": "Từ 'toasted' gồm 2 âm tiết nhấn âm đầu: /ˈtoʊstɪd/ (sau /s/, chữ 't' không đọc flap-T). Từ 'bagels' gồm 2 âm tiết nhấn âm đầu: /ˈbeɪɡəlz/."
+    },
+    {
+      "id": "pap_order_0202",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "negative_hadnt",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "yet",
+        "sliced",
+        "hadn't",
+        "Grandma",
+        "watermelon",
+        "the"
+      ],
+      "a": "Grandma hadn't sliced the watermelon yet.",
+      "exp": "Câu phủ định quá khứ hoàn thành: 'S + hadn't + V3 + O + yet'. 'Yet' đứng cuối câu để nhấn mạnh lúc đó bà vẫn chưa bổ dưa hấu.",
+      "trans": "Lúc đó bà vẫn chưa bổ quả dưa hấu."
+    },
+    {
+      "id": "pap_order_0203",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "just_already",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "already",
+        "pandan",
+        "made",
+        "had",
+        "waffles",
+        "she",
+        "crispy"
+      ],
+      "a": "She had already made crispy pandan waffles.",
+      "altAnswers": [
+        "She had made crispy pandan waffles already."
+      ],
+      "exp": "Trạng từ 'already' thường đứng giữa trợ động từ 'had' và phân từ 'made' ('had already made'), hoặc đặt cuối câu để nhấn mạnh trong văn nói Mỹ. Tính từ 'crispy' đứng trước danh từ ghép 'pandan waffles'.",
+      "trans": "Cô ấy đã làm sẵn bánh quế lá dứa giòn rồi.",
+      "tip": "Từ 'waffles' trong tiếng Anh-Mỹ gồm 2 âm tiết nhấn âm đầu: /ˈwɑːfəlz/. Trạng từ 'already' gồm 3 âm tiết nhấn âm hai: /ɔːlˈredi/."
+    },
+    {
+      "id": "pap_order_0204",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "yn_question",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "brought",
+        "donuts",
+        "had",
+        "glazed",
+        "Claire",
+        "?"
+      ],
+      "a": "Had Claire brought glazed donuts?",
+      "exp": "Câu hỏi Yes/No ở quá khứ hoàn thành đảo 'Had' lên đầu trước chủ ngữ 'Claire', theo sau là phân từ hai 'brought' và cụm danh từ 'glazed donuts' (bánh rán phủ đường bóng).",
+      "trans": "Claire đã mang bánh donut phủ đường đến chưa?"
+    },
+    {
+      "id": "pap_order_0205",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "never_before",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "never",
+        "had",
+        "tried",
+        "kimchi",
+        "Evan",
+        "spicy"
+      ],
+      "a": "Evan had never tried spicy kimchi.",
+      "exp": "Để diễn tả trải nghiệm chưa từng có trước một thời điểm quá khứ, đặt 'never' giữa 'had' và phân từ 'tried': 'S + had never + V3'.",
+      "trans": "Evan trước đó chưa từng thử kim chi cay.",
+      "tip": "Từ 'kimchi' trong tiếng Anh-Mỹ gồm 2 âm tiết nhấn âm đầu: /ˈkɪmtʃi/. Từ 'spicy' gồm 2 âm tiết nhấn âm đầu: /ˈspaɪsi/."
+    },
+    {
+      "id": "pap_order_0206",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "wh_question",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "what",
+        "had",
+        "packed",
+        "snacks",
+        "they",
+        "?"
+      ],
+      "a": "What snacks had they packed?",
+      "exp": "Câu hỏi với 'What + danh từ' ở quá khứ hoàn thành theo trật tự 'What snacks + had + S + V3?' ('What snacks had they packed?').",
+      "trans": "Họ đã gói theo những món ăn nhẹ nào thế?"
+    },
+    {
+      "id": "pap_order_0207",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "before_clause",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "yellow",
+        "before",
+        "bought",
+        "had",
+        "I",
+        "bananas",
+        "noon"
+      ],
+      "a": "I had bought yellow bananas before noon.",
+      "altAnswers": [
+        "Before noon, I had bought yellow bananas."
+      ],
+      "exp": "Trật tự chuẩn 'I had bought yellow bananas before noon' (buy - bought - bought). Cụm thời gian 'Before noon' có thể đưa lên đầu câu kèm dấu phẩy.",
+      "trans": "Tôi đã mua chuối chín vàng trước buổi trưa.",
+      "tip": "Từ 'bananas' trong tiếng Anh-Mỹ gồm 3 âm tiết nhấn âm hai: /bəˈnænəz/ (âm đầu và âm cuối đều nhẹ về /ə/)."
+    },
+    {
+      "id": "pap_order_0208",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "after_clause",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "she",
+        "blended",
+        "berries",
+        "after",
+        "had",
+        "Maya",
+        "ran"
+      ],
+      "a": "After Maya had blended berries, she ran.",
+      "altAnswers": [
+        "Maya ran after she had blended berries.",
+        "After she had blended berries, Maya ran.",
+        "She ran after Maya had blended berries."
+      ],
+      "exp": "Mệnh đề 'After + S + had + V3' nêu việc xay quả mọng xong trước, rồi đến 'she ran' (chạy bộ). Khi đưa mệnh đề 'after' ra sau, có thể đặt danh từ riêng 'Maya' ở mệnh đề đầu.",
+      "trans": "Sau khi xay xong sinh tố quả mọng, Maya đi chạy bộ."
+    },
+    {
+      "id": "pap_order_0209",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "when_clause",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "had",
+        "started",
+        "beef",
+        "rain",
+        "when",
+        "thickened",
+        "the",
+        "chili"
+      ],
+      "a": "When rain started, the beef chili had thickened.",
+      "altAnswers": [
+        "The beef chili had thickened when rain started.",
+        "When the rain started, beef chili had thickened.",
+        "Beef chili had thickened when the rain started."
+      ],
+      "exp": "Cả hai thứ tự mệnh đề 'When ... started, ...' và '... when ... started' đều đúng; hành động nồi ớt hầm thịt bò sánh lại ('had thickened') hoàn tất trước khi mưa bắt đầu ('started').",
+      "trans": "Khi trời bắt đầu mưa, nồi ớt hầm thịt bò đã sánh lại rồi.",
+      "tip": "Từ 'started' gồm 2 âm tiết nhấn âm đầu với flap-T /ɾ/ cho chữ 't' thứ hai sau /r/: /ˈstɑːrɾɪd/. Từ 'chili' gồm 2 âm tiết nhấn âm đầu: /ˈtʃɪli/."
+    },
+    {
+      "id": "pap_order_0210",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "cause_effect",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "burned",
+        "smelled",
+        "popcorn",
+        "the",
+        "because",
+        "it",
+        "had",
+        "smoky"
+      ],
+      "a": "The popcorn smelled smoky because it had burned.",
+      "altAnswers": [
+        "Because the popcorn had burned, it smelled smoky.",
+        "Because it had burned, the popcorn smelled smoky.",
+        "It smelled smoky because the popcorn had burned."
+      ],
+      "exp": "Nguyên nhân cháy khét ('had burned') xảy ra trước kết quả có mùi khói ('smelled smoky'). Mệnh đề 'Because' có thể đứng đầu câu hoặc đứng sau.",
+      "trans": "Bỏng ngô có mùi khói vì nó đã bị cháy."
+    },
+    {
+      "id": "pap_order_0211",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "just_already",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "electric",
+        "boiled",
+        "already",
+        "had",
+        "kettle",
+        "the",
+        "dry"
+      ],
+      "a": "The electric kettle had already boiled dry.",
+      "altAnswers": [
+        "The electric kettle had boiled dry already."
+      ],
+      "exp": "Cụm động từ 'boil dry' nghĩa là đun cạn sạch nước. 'Already' đặt giữa 'had' và 'boiled' (hoặc cuối câu 'had boiled dry already').",
+      "trans": "Chiếc ấm siêu tốc đã sôi cạn sạch nước rồi.",
+      "tip": "Từ 'kettle' (ấm đun nước) trong tiếng Anh-Mỹ gồm 2 âm tiết, nhấn âm đầu với flap-T /ɾ/: /ˈkeɾəl/. Từ 'boiled' gồm 1 âm tiết: /bɔɪld/."
+    },
+    {
+      "id": "pap_order_0212",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "realized_that",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "had",
+        "forgotten",
+        "we",
+        "we",
+        "realized",
+        "soy",
+        "sauce"
+      ],
+      "a": "We realized we had forgotten soy sauce.",
+      "exp": "Sau 'realized' (lược 'that') dùng quá khứ hoàn thành 'had forgotten' (forget - forgot - forgotten) để chỉ việc quên nước tương xảy ra trước khi nhận ra.",
+      "trans": "Chúng tôi nhận ra mình đã quên nước tương."
+    },
+    {
+      "id": "pap_order_0213",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "reported_speech",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "the",
+        "said",
+        "out",
+        "waiter",
+        "had",
+        "chowder",
+        "sold",
+        "the"
+      ],
+      "a": "The waiter said the chowder had sold out.",
+      "exp": "Câu tường thuật quá khứ lược 'that': 'The waiter said + S + had + V3' với cụm động từ 'sell out' (bán hết — sell - sold - sold).",
+      "trans": "Nhân viên phục vụ nói rằng món súp ngao đã bán hết rồi.",
+      "tip": "Từ 'waiter' trong tiếng Anh-Mỹ gồm 2 âm tiết, nhấn âm đầu với flap-T /ɾ/: /ˈweɪɾər/. Còn 'chowder' cũng 2 âm tiết nhấn âm đầu nhưng dùng flap-D /ɾ/: /ˈtʃaʊɾər/."
+    },
+    {
+      "id": "pap_order_0214",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "negative_hadnt",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "delivered",
+        "yet",
+        "lunch",
+        "hadn't",
+        "boxes",
+        "they"
+      ],
+      "a": "They hadn't delivered lunch boxes yet.",
+      "exp": "Phủ định quá khứ hoàn thành 'They hadn't delivered lunch boxes yet' với 'yet' đặt cuối câu.",
+      "trans": "Lúc đó họ vẫn chưa giao các hộp cơm trưa."
+    },
+    {
+      "id": "pap_order_0215",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "had_been",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "hungry",
+        "since",
+        "been",
+        "had",
+        "dawn",
+        "Diego"
+      ],
+      "a": "Diego had been hungry since dawn.",
+      "altAnswers": [
+        "Since dawn, Diego had been hungry."
+      ],
+      "exp": "Quá khứ hoàn thành của 'be' là 'had been' đi với tính từ 'hungry' và mốc 'since dawn'. Có thể đưa 'Since dawn' lên đầu câu để nhấn mạnh.",
+      "trans": "Diego đã thấy đói từ lúc rạng sáng.",
+      "tip": "Trong tiếng Anh-Mỹ, 'been' đọc ngắn là /bɪn/ (1 âm tiết), và 'hungry' gồm 2 âm tiết nhấn âm đầu: /ˈhʌŋɡri/."
+    },
+    {
+      "id": "pap_order_0216",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "had_had",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "we",
+        "pho",
+        "had",
+        "before",
+        "boarding",
+        "had",
+        "hot"
+      ],
+      "a": "We had had hot pho before boarding.",
+      "altAnswers": [
+        "Before boarding, we had had hot pho."
+      ],
+      "exp": "Quá khứ hoàn thành của 'have' (ăn) là 'had had'. Cụm 'Before boarding' có thể đứng đầu câu (có dấu phẩy) hoặc cuối câu.",
+      "trans": "Chúng tôi đã ăn phở nóng trước khi lên máy bay."
+    },
+    {
+      "id": "pap_order_0217",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "duration_for_since",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "owned",
+        "that",
+        "for",
+        "decades",
+        "had",
+        "Hoa",
+        "bakery"
+      ],
+      "a": "Hoa had owned that bakery for decades.",
+      "altAnswers": [
+        "For decades, Hoa had owned that bakery."
+      ],
+      "exp": "Động từ trạng thái 'own' dùng ở quá khứ hoàn thành 'had owned' với khoảng thời gian 'for decades'. 'For decades' có thể đặt đầu hoặc cuối câu.",
+      "trans": "Hoa đã sở hữu tiệm bánh đó suốt nhiều thập kỷ.",
+      "tip": "Từ 'bakery' chuẩn gồm 3 âm tiết nhấn âm đầu /ˈbeɪkəri/, nhưng trong văn nói Mỹ nhanh thường rút gọn thành 2 âm tiết /ˈbeɪkri/. Từ 'owned' chỉ 1 âm tiết: /oʊnd/."
+    },
+    {
+      "id": "pap_order_0218",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "yn_question",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "drunk",
+        "enough",
+        "had",
+        "you",
+        "water",
+        "?"
+      ],
+      "a": "Had you drunk enough water?",
+      "exp": "Câu hỏi Yes/No ở quá khứ hoàn thành: 'Had + you + drunk (V3 của drink) + enough water?'. Chú ý 'enough' đứng trước danh từ 'water'.",
+      "trans": "Trước đó cậu đã uống đủ nước chưa?"
+    },
+    {
+      "id": "pap_order_0219",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "just_already",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "cocoa",
+        "heated",
+        "just",
+        "Dad",
+        "spiced",
+        "had"
+      ],
+      "a": "Dad had just heated spiced cocoa.",
+      "exp": "Trạng từ 'just' đứng ngay giữa 'had' và phân từ 'heated' ('had just heated') để diễn tả việc vừa mới hâm nóng ca cao thơm gia vị xong.",
+      "trans": "Bố vừa mới hâm nóng ca cao gia vị xong.",
+      "tip": "Từ 'heated' gồm 2 âm tiết nhấn âm đầu với flap-T /ɾ/ cho chữ 't': /ˈhiːɾɪd/. Từ 'cocoa' gồm 2 âm tiết nhấn âm đầu: /ˈkoʊkoʊ/."
+    },
+    {
+      "id": "pap_order_0220",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "wh_question",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "who",
+        "baked",
+        "had",
+        "brownies",
+        "those",
+        "fudge",
+        "?"
+      ],
+      "a": "Who had baked those fudge brownies?",
+      "exp": "Khi 'Who' là chủ ngữ, giữ trật tự thẳng 'Who + had + baked + those fudge brownies?' mà không đảo trợ động từ.",
+      "trans": "Ai đã nướng mấy miếng bánh brownie sô-cô-la dẻo đó thế?"
+    },
+    {
+      "id": "pap_order_0221",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "by_time",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "packed",
+        "by",
+        "she",
+        "freezer",
+        "had",
+        "the",
+        "Sunday"
+      ],
+      "a": "She had packed the freezer by Sunday.",
+      "altAnswers": [
+        "By Sunday, she had packed the freezer."
+      ],
+      "exp": "Cụm thời gian 'by Sunday' đi với quá khứ hoàn thành 'had packed' (xếp đầy ngăn đá) và có thể đặt đầu câu kèm dấu phẩy.",
+      "trans": "Tính đến Chủ nhật, cô ấy đã xếp đầy ngăn đá rồi.",
+      "tip": "Từ 'freezer' gồm 2 âm tiết nhấn âm đầu: /ˈfriːzər/. Động từ 'packed' gồm 1 âm tiết với đuôi '-ed' đọc là /t/ sau /k/: /pækt/."
+    },
+    {
+      "id": "pap_order_0222",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "just_already",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "had",
+        "Mom",
+        "roasted",
+        "a",
+        "duck",
+        "whole",
+        "already"
+      ],
+      "a": "Mom had already roasted a whole duck.",
+      "altAnswers": [
+        "Mom had roasted a whole duck already."
+      ],
+      "exp": "Trạng từ 'already' đứng giữa 'had' và 'roasted' hoặc đặt ở cuối câu. Mạo từ 'a' đi cùng tính từ 'whole' trước danh từ 'duck' (một con vịt nguyên con).",
+      "trans": "Mẹ đã quay sẵn cả một con vịt nguyên con rồi."
+    },
+    {
+      "id": "pap_order_0223",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "never_before",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "never",
+        "tasted",
+        "before",
+        "iced",
+        "matcha",
+        "had",
+        "Nga",
+        "latte"
+      ],
+      "a": "Nga had never tasted iced matcha latte before.",
+      "exp": "Cấu trúc 'S + had never + V3 + O + before' diễn tả trải nghiệm chưa từng có trước một mốc quá khứ. 'Before' đứng cuối câu.",
+      "trans": "Trước đó Nga chưa từng nếm thử matcha latte đá.",
+      "tip": "Từ 'matcha' gồm 2 âm tiết nhấn âm đầu: /ˈmɑːtʃə/. Động từ 'tasted' gồm 2 âm tiết nhấn âm đầu: /ˈteɪstɪd/ (không flap sau /s/)."
+    },
+    {
+      "id": "pap_order_0224",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "after_clause",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "after",
+        "cleared",
+        "we",
+        "had",
+        "pizza",
+        "boxes",
+        "we",
+        "resumed",
+        "work"
+      ],
+      "a": "After we had cleared pizza boxes, we resumed work.",
+      "altAnswers": [
+        "We resumed work after we had cleared pizza boxes.",
+        "After we had resumed work, we cleared pizza boxes.",
+        "We cleared pizza boxes after we had resumed work."
+      ],
+      "exp": "Mệnh đề 'After we had cleared pizza boxes' diễn tả việc dọn xong hộp pizza trước khi quay lại làm việc ('we resumed work'). Có thể đảo hai mệnh đề cho nhau.",
+      "trans": "Sau khi dọn xong mấy hộp pizza, chúng tôi quay lại làm việc."
+    },
+    {
+      "id": "pap_order_0225",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "before_clause",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "Greek",
+        "before",
+        "had",
+        "class",
+        "yogurt",
+        "eaten",
+        "morning",
+        "Noah"
+      ],
+      "a": "Noah had eaten Greek yogurt before morning class.",
+      "altAnswers": [
+        "Before morning class, Noah had eaten Greek yogurt."
+      ],
+      "exp": "Hành động ăn sữa chua Hy Lạp ('had eaten Greek yogurt') diễn ra trước giờ học sáng ('before morning class'). Cụm giới từ thời gian có thể đảo lên đầu câu kèm dấu phẩy.",
+      "trans": "Noah đã ăn sữa chua Hy Lạp trước giờ học buổi sáng.",
+      "tip": "Từ 'yogurt' (chính tả Mỹ không có chữ 'h' như 'yoghurt') gồm 2 âm tiết nhấn âm đầu, rõ âm 'r': /ˈjoʊɡərt/."
+    },
+    {
+      "id": "pap_order_0226",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "until_clause",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "waited",
+        "until",
+        "we",
+        "had",
+        "cooled",
+        "the",
+        "broth",
+        "down"
+      ],
+      "a": "We waited until the broth had cooled down.",
+      "altAnswers": [
+        "Until the broth had cooled down, we waited."
+      ],
+      "exp": "Cấu trúc 'S + waited until + S + had + V3' diễn tả việc chờ nước dùng nguội bớt rồi mới ăn. Cụm động từ 'cool down' mang nghĩa nguội dần.",
+      "trans": "Chúng tôi đợi cho đến khi nước dùng nguội bớt."
+    },
+    {
+      "id": "pap_order_0227",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "when_clause",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "when",
+        "apples",
+        "had",
+        "paid",
+        "the",
+        "clerk",
+        "five",
+        "weighed",
+        "I"
+      ],
+      "a": "When I paid, the clerk had weighed five apples.",
+      "altAnswers": [
+        "The clerk had weighed five apples when I paid."
+      ],
+      "exp": "Khi tôi trả tiền ('paid'), nhân viên quầy đã cân xong năm quả táo trước đó ('had weighed five apples'). Hai mệnh đề có thể hoán đổi vị trí.",
+      "trans": "Khi tôi trả tiền, nhân viên đã cân xong năm quả táo rồi.",
+      "tip": "Động từ 'weighed' (đã cân) gồm 1 âm tiết với 'gh' hoàn toàn câm, phát âm giống 'wade': /weɪd/. Từ 'apples' gồm 2 âm tiết nhấn âm đầu: /ˈæpəlz/."
+    },
+    {
+      "id": "pap_order_0228",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "negative_hadnt",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "hadn't",
+        "salted",
+        "steamed",
+        "broccoli",
+        "her",
+        "Rachel",
+        "yet"
+      ],
+      "a": "Rachel hadn't salted her steamed broccoli yet.",
+      "exp": "Phủ định quá khứ hoàn thành 'hadn't salted' (chưa rắc muối). Cụm tân ngữ đúng trật tự: tính từ sở hữu 'her' + phân từ tính từ 'steamed' + danh từ 'broccoli', kết thúc bằng 'yet'.",
+      "trans": "Rachel lúc đó vẫn chưa rắc muối lên đĩa bông cải xanh hấp của mình."
+    },
+    {
+      "id": "pap_order_0229",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "cause_effect",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "muffins",
+        "cooled",
+        "frosted",
+        "because",
+        "had",
+        "those",
+        "I",
+        "they"
+      ],
+      "a": "I frosted those muffins because they had cooled.",
+      "altAnswers": [
+        "Because they had cooled, I frosted those muffins."
+      ],
+      "exp": "Nguyên nhân bánh muffin đã nguội ('had cooled') xảy ra trước lúc phết kem ('frosted'). Mệnh đề 'Because' có thể đứng đầu câu (có dấu phẩy) hoặc đứng sau.",
+      "trans": "Tôi phết kem lên mấy chiếc bánh muffin đó vì chúng đã nguội rồi.",
+      "tip": "Từ 'muffins' gồm 2 âm tiết nhấn âm đầu: /ˈmʌfɪnz/. Động từ 'cooled' gồm 1 âm tiết với đuôi '-ed' đọc là /d/: /kuːld/."
+    },
+    {
+      "id": "pap_order_0230",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "affirmative",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "the",
+        "red",
+        "chef",
+        "caramelized",
+        "had",
+        "sweet",
+        "onions",
+        "already"
+      ],
+      "a": "The chef had already caramelized sweet red onions.",
+      "altAnswers": [
+        "The chef had caramelized sweet red onions already."
+      ],
+      "exp": "Quá khứ hoàn thành khẳng định 'had already caramelized' (xào hành tây tím ngọt vàng thơm — chính tả Mỹ dùng '-ize'). Trạng từ 'already' có thể đặt giữa 'had ... caramelized' hoặc cuối câu.",
+      "trans": "Đầu bếp đã xào caramen hành tây tím ngọt sẵn rồi."
+    },
+    {
+      "id": "pap_order_0231",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "by_the_time",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "the",
+        "by",
+        "time",
+        "returned",
+        "I",
+        "butter",
+        "the",
+        "melted",
+        "had"
+      ],
+      "a": "By the time I returned, the butter had melted.",
+      "altAnswers": [
+        "The butter had melted by the time I returned."
+      ],
+      "exp": "Cấu trúc 'By the time + S + V2, S + had + V3' ('By the time I returned, the butter had melted'). Có thể đặt mệnh đề chính lên trước mà không cần dấu phẩy.",
+      "trans": "Đến lúc tôi quay lại, bơ đã tan chảy rồi.",
+      "tip": "Từ 'butter' trong tiếng Anh-Mỹ gồm 2 âm tiết, nhấn âm đầu với flap-T /ɾ/: /ˈbʌɾər/. Từ 'melted' gồm 2 âm tiết nhấn âm đầu: /ˈmeltɪd/."
+    },
+    {
+      "id": "pap_order_0232",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "realized_that",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "noticed",
+        "we",
+        "had",
+        "taken",
+        "Bao",
+        "leftover",
+        "pie",
+        "the"
+      ],
+      "a": "We noticed Bao had taken the leftover pie.",
+      "altAnswers": [
+        "Bao noticed we had taken the leftover pie."
+      ],
+      "exp": "Sau 'noticed' là mệnh đề quá khứ hoàn thành lược 'that'. Vì cả 'We' và 'Bao' đều làm chủ ngữ hợp nghĩa được, cả hai trật tự đều được chấp nhận.",
+      "trans": "Chúng tôi nhận ra Bảo đã lấy miếng bánh nướng còn thừa."
+    },
+    {
+      "id": "pap_order_0233",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "wh_question",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "how",
+        "many",
+        "shrimp",
+        "had",
+        "tacos",
+        "ordered",
+        "Carlos",
+        "?"
+      ],
+      "a": "How many shrimp tacos had Carlos ordered?",
+      "exp": "Câu hỏi số lượng ở quá khứ hoàn thành: 'How many + danh từ đếm được số nhiều + had + S + V3?' ('How many shrimp tacos had Carlos ordered?').",
+      "trans": "Carlos đã gọi bao nhiêu chiếc taco tôm thế?",
+      "tip": "Từ 'tacos' gồm 2 âm tiết nhấn âm đầu: /ˈtɑːkoʊz/. Động từ 'ordered' gồm 2 âm tiết nhấn âm đầu với đuôi '-ed' đọc là /d/: /ˈɔːrdərd/."
+    },
+    {
+      "id": "pap_order_0234",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "yn_question",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "booked",
+        "had",
+        "that",
+        "catering",
+        "before",
+        "van",
+        "Friday",
+        "Sean",
+        "?"
+      ],
+      "a": "Had Sean booked that catering van before Friday?",
+      "exp": "Câu hỏi Yes/No ở quá khứ hoàn thành đảo 'Had' lên đầu: 'Had Sean booked that catering van before Friday?'.",
+      "trans": "Sean đã đặt xe cung cấp tiệc đó trước thứ Sáu chưa?"
+    },
+    {
+      "id": "pap_order_0235",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "reported_speech",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "garlic",
+        "cooked",
+        "said",
+        "had",
+        "roommate",
+        "noodles",
+        "my",
+        "she"
+      ],
+      "a": "My roommate said she had cooked garlic noodles.",
+      "altAnswers": [
+        "She said my roommate had cooked garlic noodles."
+      ],
+      "exp": "Câu tường thuật quá khứ: 'My roommate said (that) she had cooked garlic noodles' — việc nấu mì tỏi đã hoàn tất trước lúc kể lại.",
+      "trans": "Bạn cùng phòng của tôi nói cô ấy đã nấu mì tỏi rồi.",
+      "tip": "Động từ 'cooked' gồm 1 âm tiết với nguyên âm ngắn /ʊ/ và đuôi '-ed' đọc là /t/ sau /k/: /kʊkt/. Từ 'noodles' gồm 2 âm tiết: /ˈnuːdəlz/."
+    },
+    {
+      "id": "pap_order_0236",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "just_already",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "just",
+        "closed",
+        "hotel",
+        "breakfast",
+        "had",
+        "buffet",
+        "the"
+      ],
+      "a": "The hotel breakfast buffet had just closed.",
+      "exp": "Danh từ ghép 'the hotel breakfast buffet' (tiệc buffet sáng khách sạn) làm chủ ngữ, đi với 'had just closed' (vừa mới đóng cửa).",
+      "trans": "Quầy buffet sáng của khách sạn vừa mới đóng cửa."
+    },
+    {
+      "id": "pap_order_0237",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "had_been",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "the",
+        "closed",
+        "been",
+        "night",
+        "had",
+        "market",
+        "since",
+        "Monday"
+      ],
+      "a": "The night market had been closed since Monday.",
+      "altAnswers": [
+        "Since Monday, the night market had been closed."
+      ],
+      "exp": "Trạng thái 'đã đóng cửa từ thứ Hai' trước một mốc quá khứ dùng 'had been closed since Monday'. Có thể đảo 'Since Monday' lên đầu câu kèm dấu phẩy.",
+      "trans": "Chợ đêm đã đóng cửa từ hôm thứ Hai rồi.",
+      "tip": "Từ 'market' gồm 2 âm tiết nhấn âm đầu, rõ âm 'r' Mỹ: /ˈmɑːrkɪt/. Từ 'closed' chỉ 1 âm tiết: /kloʊzd/."
+    },
+    {
+      "id": "pap_order_0238",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "by_time",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "by",
+        "eight",
+        "had",
+        "roasted",
+        "sweet",
+        "Dylan",
+        "potatoes",
+        "PM"
+      ],
+      "a": "Dylan had roasted sweet potatoes by eight PM.",
+      "altAnswers": [
+        "By eight PM, Dylan had roasted sweet potatoes."
+      ],
+      "exp": "Mốc 'by eight PM' đi với quá khứ hoàn thành 'had roasted sweet potatoes' (nướng xong khoai lang) và có thể đảo lên đầu câu kèm dấu phẩy.",
+      "trans": "Đến tám giờ tối, Dylan đã nướng xong khoai lang rồi."
+    },
+    {
+      "id": "pap_order_0239",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "had_had",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "had",
+        "already",
+        "had",
+        "a",
+        "cucumber",
+        "I",
+        "fresh",
+        "salad"
+      ],
+      "a": "I had already had a fresh cucumber salad.",
+      "altAnswers": [
+        "I had had a fresh cucumber salad already."
+      ],
+      "exp": "Cấu trúc 'had already had' chèn 'already' giữa trợ động từ 'had' và phân từ 'had' (hoặc đưa 'already' ra cuối câu 'had had ... already').",
+      "trans": "Tôi đã ăn một đĩa salad dưa chuột tươi rồi.",
+      "tip": "Từ 'salad' gồm 2 âm tiết nhấn âm đầu: /ˈsæləd/. Cụm 'had had' khi nói nhanh đọc nhẹ 'had' đầu: /həd ˈhæd/."
+    },
+    {
+      "id": "pap_order_0240",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "duration_for_since",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "hosted",
+        "five",
+        "Molly",
+        "had",
+        "for",
+        "that",
+        "podcast",
+        "baking",
+        "years"
+      ],
+      "a": "Molly had hosted that baking podcast for five years.",
+      "altAnswers": [
+        "For five years, Molly had hosted that baking podcast."
+      ],
+      "exp": "Khoảng thời gian 'for five years' đi với quá khứ hoàn thành 'had hosted' (dẫn chương trình podcast làm bánh). Cụm 'For five years' có thể đứng đầu hoặc cuối câu.",
+      "trans": "Molly đã dẫn chương trình podcast làm bánh đó suốt năm năm."
+    },
+    {
+      "id": "pap_order_0241",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "never_before",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "before",
+        "never",
+        "kneaded",
+        "rye",
+        "bread",
+        "dough",
+        "had",
+        "Cole"
+      ],
+      "a": "Cole had never kneaded rye bread dough before.",
+      "exp": "Mẫu câu 'S + had never + V3 + O + before' với cụm danh từ 'rye bread dough' (bột bánh mì lúa mạch đen) và động từ 'kneaded' (nhào bột).",
+      "trans": "Trước đó Cole chưa từng nhào bột bánh mì lúa mạch đen.",
+      "tip": "Từ 'kneaded' (nhào bột) gồm 2 âm tiết nhấn âm đầu, chữ 'k' hoàn toàn câm và có flap-D /ɾ/ cho chữ 'd' đầu: /ˈniːɾɪd/. Từ 'bread' gồm 1 âm tiết: /bred/."
+    },
+    {
+      "id": "pap_order_0242",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "after_clause",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "after",
+        "poured",
+        "jasmine",
+        "we",
+        "shared",
+        "tea",
+        "had",
+        "Aunt",
+        "Mai",
+        "mooncakes"
+      ],
+      "a": "After Aunt Mai had poured jasmine tea, we shared mooncakes.",
+      "altAnswers": [
+        "We shared mooncakes after Aunt Mai had poured jasmine tea.",
+        "After we had poured jasmine tea, Aunt Mai shared mooncakes.",
+        "Aunt Mai shared mooncakes after we had poured jasmine tea.",
+        "After we had shared mooncakes, Aunt Mai poured jasmine tea.",
+        "Aunt Mai poured jasmine tea after we had shared mooncakes.",
+        "After Aunt Mai had shared mooncakes, we poured jasmine tea.",
+        "We poured jasmine tea after Aunt Mai had shared mooncakes."
+      ],
+      "exp": "Hành động rót trà hoa nhài ('had poured jasmine tea') xong trước khi cả nhà cùng ăn bánh trung thu ('shared mooncakes'). Có thể đảo mệnh đề 'After' ra sau mà không cần dấu phẩy.",
+      "trans": "Sau khi cô Mai rót trà hoa nhài, chúng tôi cùng nhau ăn bánh trung thu."
+    },
+    {
+      "id": "pap_order_0243",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "before_clause",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "before",
+        "updated",
+        "the",
+        "reopened",
+        "diner",
+        "had",
+        "seasonal",
+        "menu",
+        "the",
+        "owners",
+        "its"
+      ],
+      "a": "Before the diner reopened, the owners had updated its seasonal menu.",
+      "altAnswers": [
+        "The owners had updated its seasonal menu before the diner reopened."
+      ],
+      "exp": "Hành động cập nhật thực đơn theo mùa ('had updated its seasonal menu') xảy ra trước khi quán ăn mở cửa lại ('Before the diner reopened').",
+      "trans": "Trước khi quán ăn mở cửa lại, các chủ quán đã cập nhật thực đơn theo mùa của quán.",
+      "tip": "Từ 'updated' trong tiếng Anh-Mỹ gồm 3 âm tiết, nhấn chính âm hai với flap-T /ɾ/ cho chữ 't': /ˌʌpˈdeɪɾɪd/. Từ 'menu' gồm 2 âm tiết nhấn âm đầu: /ˈmenjuː/."
+    },
+    {
+      "id": "pap_order_0244",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "when_clause",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "when",
+        "caterers",
+        "unloaded",
+        "already",
+        "started",
+        "warm",
+        "sandwiches",
+        "had",
+        "the",
+        "meeting"
+      ],
+      "a": "When the meeting started, caterers had already unloaded warm sandwiches.",
+      "altAnswers": [
+        "Caterers had already unloaded warm sandwiches when the meeting started.",
+        "When the meeting started, caterers had unloaded warm sandwiches already.",
+        "Caterers had unloaded warm sandwiches already when the meeting started."
+      ],
+      "exp": "Khi cuộc họp bắt đầu ('started'), bên cung cấp tiệc đã dỡ xong bánh mì kẹp nóng ('had already unloaded'). Mệnh đề 'When' có thể đặt đầu hoặc cuối câu, và 'already' có thể đứng giữa 'had ... unloaded' hoặc sau tân ngữ.",
+      "trans": "Khi cuộc họp bắt đầu, bên đặt tiệc đã dỡ xong bánh mì kẹp nóng rồi."
+    },
+    {
+      "id": "pap_order_0245",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "cause_effect",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "smiled",
+        "because",
+        "Hannah",
+        "baked",
+        "oatmeal",
+        "her",
+        "had",
+        "cookies",
+        "advisor",
+        "warm"
+      ],
+      "a": "Hannah smiled because her advisor had baked warm oatmeal cookies.",
+      "altAnswers": [
+        "Because her advisor had baked warm oatmeal cookies, Hannah smiled.",
+        "Her advisor smiled because Hannah had baked warm oatmeal cookies.",
+        "Because Hannah had baked warm oatmeal cookies, her advisor smiled."
+      ],
+      "exp": "Nguyên nhân nướng bánh quy yến mạch nóng ('had baked') xảy ra trước kết quả mỉm cười ('smiled'). Cả hai cách đổi mệnh đề 'Because' và đổi chủ ngữ 'Hannah' / 'her advisor' đều đúng ngữ pháp.",
+      "trans": "Hannah mỉm cười vì thầy/cô cố vấn đã nướng bánh quy yến mạch nóng hổi.",
+      "tip": "Từ 'cookies' gồm 2 âm tiết nhấn âm đầu với nguyên âm ngắn /ʊ/: /ˈkʊkiz/ (không kéo dài thành /uː/)."
+    },
+    {
+      "id": "pap_order_0246",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "by_the_time",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "landed",
+        "by",
+        "time",
+        "the",
+        "plane",
+        "our",
+        "had",
+        "closed",
+        "noodle",
+        "stalls",
+        "all"
+      ],
+      "a": "By the time our plane landed, all noodle stalls had closed.",
+      "altAnswers": [
+        "All noodle stalls had closed by the time our plane landed."
+      ],
+      "exp": "Cấu trúc 'By the time + S + V2, S + had + V3': đến lúc máy bay chúng tôi hạ cánh, tất cả các quầy mì đã đóng cửa. Có thể đặt mệnh đề chính lên trước.",
+      "trans": "Đến lúc máy bay của chúng tôi hạ cánh, tất cả các quầy mì đã đóng cửa hết rồi."
+    },
+    {
+      "id": "pap_order_0247",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "realized_that",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "realized",
+        "had",
+        "cashier",
+        "that",
+        "given",
+        "the",
+        "Mateo",
+        "extra",
+        "him",
+        "change"
+      ],
+      "a": "Mateo realized that the cashier had given him extra change.",
+      "altAnswers": [
+        "The cashier realized that Mateo had given him extra change."
+      ],
+      "exp": "Sau 'realized that' dùng quá khứ hoàn thành với cấu trúc hai tân ngữ 'give + someone + something': 'had given him extra change' (give - gave - given).",
+      "trans": "Mateo nhận ra rằng nhân viên thu ngân đã thối dư tiền thừa cho anh ấy.",
+      "tip": "Từ 'cashier' (nhân viên thu ngân) trong tiếng Anh-Mỹ gồm 2 âm tiết, nhấn âm hai, rõ âm 'r' cuối: /kæˈʃɪr/."
+    },
+    {
+      "id": "pap_order_0248",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "reported_speech",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "had",
+        "coach",
+        "that",
+        "sugary",
+        "our",
+        "cut",
+        "sodas",
+        "out",
+        "mentioned",
+        "she"
+      ],
+      "a": "Our coach mentioned that she had cut out sugary sodas.",
+      "altAnswers": [
+        "Our coach mentioned that she had cut sugary sodas out.",
+        "She mentioned that our coach had cut out sugary sodas.",
+        "She mentioned that our coach had cut sugary sodas out."
+      ],
+      "exp": "Cụm động từ tách được 'cut out' (cắt bỏ khỏi chế độ ăn) cho phép đặt 'sugary sodas' sau 'out' hoặc xen giữa 'cut ... out'. Động từ bất quy tắc 'cut' giữ nguyên 3 cột (cut - cut - cut).",
+      "trans": "Huấn luyện viên của chúng tôi nhắc rằng cô ấy đã cắt bỏ hoàn toàn nước ngọt có đường."
+    },
+    {
+      "id": "pap_order_0249",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "first_time",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "was",
+        "the",
+        "Thanksgiving",
+        "first",
+        "time",
+        "warm",
+        "baked",
+        "peach",
+        "had",
+        "Elena",
+        "cobbler"
+      ],
+      "a": "Thanksgiving was the first time Elena had baked warm peach cobbler.",
+      "altAnswers": [
+        "The first time Elena had baked warm peach cobbler was Thanksgiving."
+      ],
+      "exp": "Mẫu câu chuẩn 'Thanksgiving was the first time + S + had + V3' ('Elena had baked warm peach cobbler' — bánh nướng đào phủ bột kiểu Mỹ). Có thể đảo mệnh đề 'The first time...' lên đầu câu làm chủ ngữ.",
+      "trans": "Lễ Tạ ơn là lần đầu tiên Elena nướng bánh đào cobbler ấm nóng.",
+      "tip": "Từ 'cobbler' (bánh trái cây nướng phủ bột giòn đặc trưng miền Nam Mỹ) gồm 2 âm tiết nhấn âm đầu: /ˈkɑːblər/."
+    },
+    {
+      "id": "pap_order_0250",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "until_clause",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "nobody",
+        "until",
+        "touched",
+        "had",
+        "filmed",
+        "the",
+        "feast",
+        "Minh",
+        "his",
+        "intro"
+      ],
+      "a": "Nobody touched the feast until Minh had filmed his intro.",
+      "altAnswers": [
+        "Until Minh had filmed his intro, nobody touched the feast."
+      ],
+      "exp": "Cấu trúc 'Nobody touched ... until + S + had + V3' diễn tả việc mọi người đợi Minh quay xong đoạn mở đầu vlog rồi mới đụng đũa. Có thể đưa mệnh đề 'Until' lên đầu câu kèm dấu phẩy.",
+      "trans": "Không ai đụng vào bàn tiệc cho đến khi Minh quay xong đoạn mở đầu."
     }
   ]
 }

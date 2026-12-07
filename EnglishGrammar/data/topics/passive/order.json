@@ -4910,6 +4910,1215 @@
       ],
       "exp": "Bị động Quá khứ tiếp diễn ('was being mounted') đi kèm hành động song song ('while Ben connected the cables'). Có thể đảo mệnh đề 'While...' lên đầu câu với dấu phẩy.",
       "trans": "Loa thanh thông minh của tụi mình đang được gắn lên tường trong lúc Ben cắm các dây cáp."
+    },
+    {
+      "id": "pasv_order_0201",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "present_passive",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "wiped",
+        "are",
+        "nightly",
+        "kitchen",
+        "our",
+        "counters"
+      ],
+      "a": "Our kitchen counters are wiped nightly.",
+      "exp": "Bị động Hiện tại đơn với chủ ngữ số nhiều 'our kitchen counters' + 'are wiped' và trạng từ tần suất 'nightly' ở cuối câu.",
+      "trans": "Mặt bàn bếp của tụi mình được lau sạch mỗi tối.",
+      "tip": "'Kitchen' có 2 âm tiết /ˈkɪtʃən/, nhấn âm 1; âm 't' trước 'ch' hợp thành âm /tʃ/ gọn."
+    },
+    {
+      "id": "pasv_order_0202",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_passive",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "by",
+        "peeled",
+        "papaya",
+        "was",
+        "Uncle",
+        "Minh",
+        "that"
+      ],
+      "a": "That papaya was peeled by Uncle Minh.",
+      "exp": "Bị động Quá khứ đơn với chủ ngữ số ít 'that papaya' + 'was peeled' và tác nhân 'by Uncle Minh'.",
+      "trans": "Quả đu đủ đó được chú Minh gọt vỏ."
+    },
+    {
+      "id": "pasv_order_0203",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "present_passive",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "is",
+        "fresh",
+        "daily",
+        "cilantro",
+        "chopped",
+        "here"
+      ],
+      "a": "Fresh cilantro is chopped here daily.",
+      "altAnswers": [
+        "Fresh cilantro is chopped daily here."
+      ],
+      "exp": "Bị động Hiện tại đơn với danh từ không đếm được 'fresh cilantro' → 'is chopped'. Có thể đặt 'here' trước hoặc sau 'daily' (thông thường nơi chốn đứng trước thời gian).",
+      "trans": "Rau mùi tươi được băm nhỏ tại đây mỗi ngày.",
+      "tip": "'Cilantro' (rau mùi/ngò rí trong tiếng Anh Mỹ) có 3 âm tiết /sɪˈlɑːntroʊ/, nhấn âm 2; người Anh gọi là 'coriander'."
+    },
+    {
+      "id": "pasv_order_0204",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "future_passive",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "snacks",
+        "be",
+        "will",
+        "delivered",
+        "office",
+        "tomorrow"
+      ],
+      "a": "Office snacks will be delivered tomorrow.",
+      "altAnswers": [
+        "Tomorrow, office snacks will be delivered."
+      ],
+      "exp": "Bị động Tương lai đơn: 'office snacks' + 'will be delivered' + 'tomorrow'. Có thể đảo 'Tomorrow,' lên đầu câu với dấu phẩy.",
+      "trans": "Đồ ăn vặt văn phòng sẽ được giao vào ngày mai."
+    },
+    {
+      "id": "pasv_order_0205",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "modal_passive",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "be",
+        "rinsed",
+        "lettuce",
+        "must",
+        "well",
+        "crisp"
+      ],
+      "a": "Crisp lettuce must be rinsed well.",
+      "altAnswers": [
+        "Crisp lettuce must be well rinsed."
+      ],
+      "exp": "Bị động với động từ khuyết thiếu 'must': 'Crisp lettuce' + 'must be rinsed' + trạng từ 'well'.",
+      "trans": "Xà lách giòn phải được rửa thật kỹ.",
+      "tip": "'Lettuce' có 2 âm tiết /ˈleɾəs/, nhấn âm 1 với âm flap /ɾ/ mềm ở 'tt' và âm cuối /s/ (không đọc /uːs/)."
+    },
+    {
+      "id": "pasv_order_0206",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_passive",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "served",
+        "were",
+        "hot",
+        "onboard",
+        "meals",
+        "late"
+      ],
+      "a": "Hot meals were served late onboard.",
+      "altAnswers": [
+        "Hot meals were served onboard late."
+      ],
+      "exp": "Bị động Quá khứ đơn với chủ ngữ số nhiều 'hot meals' + 'were served'. Cả hai vị trí 'late onboard' và 'onboard late' đều tự nhiên.",
+      "trans": "Các suất ăn nóng đã được phục vụ muộn trên máy bay."
+    },
+    {
+      "id": "pasv_order_0207",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "present_passive",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "bell",
+        "peppers",
+        "in",
+        "are",
+        "weighed",
+        "bags",
+        "red"
+      ],
+      "a": "Red bell peppers are weighed in bags.",
+      "altAnswers": [
+        "Bell peppers are weighed in red bags."
+      ],
+      "exp": "Bị động Hiện tại đơn với chủ ngữ số nhiều 'red bell peppers' (ớt chuông đỏ) + 'are weighed in bags'.",
+      "trans": "Ớt chuông đỏ được cân theo từng túi.",
+      "tip": "'Peppers' có 2 âm tiết /ˈpepərz/, nhấn âm 1 với âm /r/ cuộn lưỡi và /z/ ở cuối."
+    },
+    {
+      "id": "pasv_order_0208",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "modal_passive",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "protein",
+        "should",
+        "cold",
+        "shakes",
+        "be",
+        "kept"
+      ],
+      "a": "Protein shakes should be kept cold.",
+      "exp": "Bị động với 'should': 'Protein shakes' + 'should be kept' (keep - kept - kept) + tính từ 'cold'.",
+      "trans": "Sinh tố đạm nên được giữ lạnh."
+    },
+    {
+      "id": "pasv_order_0209",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "future_passive",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "will",
+        "lemonade",
+        "be",
+        "cold",
+        "poured",
+        "outside"
+      ],
+      "a": "Cold lemonade will be poured outside.",
+      "exp": "Bị động Tương lai đơn: 'Cold lemonade' + 'will be poured' + trạng từ chỉ nơi chốn 'outside'.",
+      "trans": "Nước chanh lạnh sẽ được rót phục vụ ở ngoài trời.",
+      "tip": "'Lemonade' có 3 âm tiết /ˌleməˈneɪd/, nhấn chính vào âm tiết cuối '-nade'."
+    },
+    {
+      "id": "pasv_order_0210",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_passive",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "in",
+        "filmed",
+        "Hanoi",
+        "food",
+        "that",
+        "was",
+        "show"
+      ],
+      "a": "That food show was filmed in Hanoi.",
+      "exp": "Bị động Quá khứ đơn: 'That food show' + 'was filmed' + cụm nơi chốn 'in Hanoi'.",
+      "trans": "Chương trình ẩm thực đó được quay tại Hà Nội."
+    },
+    {
+      "id": "pasv_order_0211",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "present_passive",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "in",
+        "peels",
+        "are",
+        "compost",
+        "collected",
+        "fruit",
+        "bins"
+      ],
+      "a": "Fruit peels are collected in compost bins.",
+      "exp": "Bị động Hiện tại đơn với chủ ngữ số nhiều 'fruit peels' (vỏ trái cây) + 'are collected in compost bins'.",
+      "trans": "Vỏ trái cây được gom vào các thùng ủ phân hữu cơ.",
+      "tip": "'Compost' (danh từ) có 2 âm tiết /ˈkɑːmpoʊst/, nhấn âm 1 với nguyên âm /ɑː/ kiểu Mỹ."
+    },
+    {
+      "id": "pasv_order_0212",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "negative_passive",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "finished",
+        "pie",
+        "wasn't",
+        "Mom's",
+        "apple",
+        "yesterday"
+      ],
+      "a": "Mom's apple pie wasn't finished yesterday.",
+      "altAnswers": [
+        "Yesterday, Mom's apple pie wasn't finished."
+      ],
+      "exp": "Bị động Quá khứ đơn phủ định: 'Mom's apple pie' + 'wasn't finished' + 'yesterday'. Có thể đảo 'Yesterday,' lên đầu câu.",
+      "trans": "Bánh táo của mẹ hôm qua vẫn chưa ăn hết."
+    },
+    {
+      "id": "pasv_order_0213",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "modal_passive",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "be",
+        "syrup",
+        "tightly",
+        "bottles",
+        "must",
+        "capped"
+      ],
+      "a": "Syrup bottles must be capped tightly.",
+      "altAnswers": [
+        "Syrup bottles must be tightly capped."
+      ],
+      "exp": "Bị động với 'must': 'Syrup bottles must be capped tightly' (có thể đặt trạng từ 'tightly' trước V3 'capped').",
+      "trans": "Các chai si-rô phải được đậy nắp thật chặt.",
+      "tip": "'Bottles' có 2 âm tiết /ˈbɑːɾəlz/, có âm flap /ɾ/ mềm ở 'tt' và âm cuối /z/."
+    },
+    {
+      "id": "pasv_order_0214",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_passive",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "check",
+        "split",
+        "by",
+        "lunch",
+        "our",
+        "was",
+        "everyone"
+      ],
+      "a": "Our lunch check was split by everyone.",
+      "exp": "Bị động Quá khứ đơn với V3 bất quy tắc 'split' (split - split - split) + tác nhân 'by everyone'.",
+      "trans": "Hóa đơn bữa trưa của tụi mình được mọi người chia đều."
+    },
+    {
+      "id": "pasv_order_0215",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "negative_passive",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "milk",
+        "used",
+        "isn't",
+        "almond",
+        "in",
+        "this",
+        "cake"
+      ],
+      "a": "Almond milk isn't used in this cake.",
+      "exp": "Bị động Hiện tại đơn phủ định với danh từ không đếm được 'almond milk' → 'isn't used'.",
+      "trans": "Sữa hạnh nhân không được dùng trong chiếc bánh này.",
+      "tip": "'Almond' có 2 âm tiết /ˈɑːmənd/; trong tiếng Anh Mỹ chuẩn, chữ 'l' thường đọc câm!"
+    },
+    {
+      "id": "pasv_order_0216",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "future_passive",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "be",
+        "tea",
+        "packed",
+        "will",
+        "those",
+        "tins",
+        "carefully"
+      ],
+      "a": "Those tea tins will be packed carefully.",
+      "altAnswers": [
+        "Those tea tins will be carefully packed."
+      ],
+      "exp": "Bị động Tương lai đơn: 'Those tea tins will be packed carefully'. Trạng từ 'carefully' có thể đứng trước hoặc sau V3 'packed'.",
+      "trans": "Những hộp trà đó sẽ được đóng gói cẩn thận."
+    },
+    {
+      "id": "pasv_order_0217",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "yn_passive",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "refunded",
+        "bruised",
+        "pears",
+        "were",
+        "the",
+        "?"
+      ],
+      "a": "Were the bruised pears refunded?",
+      "exp": "Câu hỏi Yes/No bị động Quá khứ đơn: đảo 'Were' lên trước chủ ngữ số nhiều 'the bruised pears', theo sau là V3 'refunded'.",
+      "trans": "Mấy quả lê bị dập đã được hoàn tiền chưa?",
+      "tip": "'Refunded' (động từ V3) có 3 âm tiết /rɪˈfʌndɪd/, nhấn âm 2 (khác danh từ 'refund' /ˈriːfʌnd/ nhấn âm 1)."
+    },
+    {
+      "id": "pasv_order_0218",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "present_passive",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "are",
+        "oats",
+        "into",
+        "blended",
+        "our",
+        "smoothies",
+        "rolled"
+      ],
+      "a": "Rolled oats are blended into our smoothies.",
+      "exp": "Bị động Hiện tại đơn với chủ ngữ số nhiều 'rolled oats' (yến mạch cán dẹt) + 'are blended into our smoothies'.",
+      "trans": "Yến mạch cán dẹt được xay chung vào các ly sinh tố của tụi mình."
+    },
+    {
+      "id": "pasv_order_0219",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "modal_passive",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "sandwiches",
+        "can",
+        "cooler",
+        "be",
+        "in",
+        "this",
+        "stored"
+      ],
+      "a": "Sandwiches can be stored in this cooler.",
+      "exp": "Bị động với 'can': 'Sandwiches can be stored' + cụm nơi chốn 'in this cooler'.",
+      "trans": "Bánh mì kẹp có thể được bảo quản trong thùng giữ lạnh này.",
+      "tip": "'Cooler' có 2 âm tiết /ˈkuːlər/, nhấn âm 1 với nguyên âm /uː/ dài và /r/ cuộn lưỡi cuối."
+    },
+    {
+      "id": "pasv_order_0220",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_passive",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "were",
+        "by",
+        "judges",
+        "three",
+        "tacos",
+        "scored",
+        "all"
+      ],
+      "a": "All tacos were scored by three judges.",
+      "altAnswers": [
+        "Three tacos were scored by all judges."
+      ],
+      "exp": "Bị động Quá khứ đơn: 'were scored by ...'. Tùy định từ đi với danh từ nào, cả 'All tacos ... by three judges' và 'Three tacos ... by all judges' đều đúng ngữ pháp.",
+      "trans": "Tất cả các món taco đã được chấm điểm bởi ba giám khảo."
+    },
+    {
+      "id": "pasv_order_0221",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "wh_passive",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "dried",
+        "kept",
+        "are",
+        "spices",
+        "where",
+        "your",
+        "?"
+      ],
+      "a": "Where are your dried spices kept?",
+      "exp": "Câu hỏi Wh- bị động Hiện tại đơn: 'Where' + 'are' + chủ ngữ số nhiều 'your dried spices' + V3 'kept'?",
+      "trans": "Các loại gia vị khô của bạn được cất ở đâu?",
+      "tip": "'Spices' có 2 âm tiết /ˈspaɪsɪz/, nhấn âm 1; đuôi '-es' sau /s/ tách thành âm tiết /ɪz/."
+    },
+    {
+      "id": "pasv_order_0222",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "negative_passive",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "extra",
+        "added",
+        "salt",
+        "to",
+        "wasn't",
+        "broth",
+        "this"
+      ],
+      "a": "Extra salt wasn't added to this broth.",
+      "exp": "Bị động Quá khứ đơn phủ định với danh từ không đếm được 'extra salt' → 'wasn't added to this broth'.",
+      "trans": "Nồi nước dùng này đã không bị thêm muối."
+    },
+    {
+      "id": "pasv_order_0223",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "pres_cont_passive",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "whisked",
+        "green",
+        "right",
+        "now",
+        "matcha",
+        "is",
+        "being",
+        "your"
+      ],
+      "a": "Your green matcha is being whisked right now.",
+      "altAnswers": [
+        "Right now, your green matcha is being whisked."
+      ],
+      "exp": "Bị động Hiện tại tiếp diễn: 'Your green matcha' + 'is being whisked' + 'right now'. Có thể đảo 'Right now,' lên đầu câu.",
+      "trans": "Ly matcha xanh của bạn đang được đánh tan ngay lúc này.",
+      "tip": "'Whisked' chỉ có 1 âm tiết /wɪskt/; đuôi '-ed' sau cụm vô thanh /sk/ đọc gọn thành /t/."
+    },
+    {
+      "id": "pasv_order_0224",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "passive_prep",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "is",
+        "with",
+        "our",
+        "tea",
+        "stocked",
+        "pantry",
+        "herbal",
+        "bags"
+      ],
+      "a": "Our pantry is stocked with herbal tea bags.",
+      "exp": "Cụm bị động cố định 'be stocked with + thứ dự trữ' (được chất đầy/dự trữ sẵn túi trà thảo mộc).",
+      "trans": "Tủ bếp văn phòng tụi mình luôn có sẵn các túi trà thảo mộc."
+    },
+    {
+      "id": "pasv_order_0225",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "future_passive",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "free",
+        "will",
+        "handed",
+        "be",
+        "bananas",
+        "out",
+        "before",
+        "class"
+      ],
+      "a": "Free bananas will be handed out before class.",
+      "altAnswers": [
+        "Before class, free bananas will be handed out."
+      ],
+      "exp": "Bị động Tương lai đơn với cụm động từ 'hand out' (phát ra): 'will be handed out'. Có thể đảo 'Before class,' lên đầu câu.",
+      "trans": "Chuối miễn phí sẽ được phát ra trước giờ học.",
+      "tip": "'Bananas' có 3 âm tiết /bəˈnænəz/, nhấn âm 2 với nguyên âm /æ/ kiểu Mỹ (khác /bəˈnɑːnəz/ kiểu Anh)."
+    },
+    {
+      "id": "pasv_order_0226",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "yn_passive",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "all",
+        "been",
+        "inspected",
+        "trays",
+        "have",
+        "the",
+        "meal",
+        "?"
+      ],
+      "a": "Have all the meal trays been inspected?",
+      "exp": "Câu hỏi Yes/No bị động Hiện tại hoàn thành: 'Have' + 'all the meal trays' + 'been inspected'?",
+      "trans": "Tất cả các khay suất ăn đã được kiểm tra chưa?"
+    },
+    {
+      "id": "pasv_order_0227",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "pres_perf_passive",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "blocks",
+        "have",
+        "already",
+        "sharp",
+        "been",
+        "cheddar",
+        "two",
+        "wrapped"
+      ],
+      "a": "Two sharp cheddar blocks have already been wrapped.",
+      "altAnswers": [
+        "Two sharp cheddar blocks have been wrapped already."
+      ],
+      "exp": "Bị động Hiện tại hoàn thành với 'already' nằm giữa 'have' và 'been': 'Two sharp cheddar blocks have already been wrapped.'",
+      "trans": "Hai khối phô mai cheddar đậm vị đã được gói sẵn rồi.",
+      "tip": "'Cheddar' có 2 âm tiết /ˈtʃeɾər/, nhấn âm 1 với âm flap /ɾ/ mềm ở cụm 'dd' và /r/ cuộn lưỡi cuối."
+    },
+    {
+      "id": "pasv_order_0228",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "modal_passive",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "shouldn't",
+        "left",
+        "in",
+        "be",
+        "fish",
+        "raw",
+        "warm",
+        "bags"
+      ],
+      "a": "Raw fish shouldn't be left in warm bags.",
+      "exp": "Bị động phủ định với 'shouldn't': 'Raw fish' + 'shouldn't be left' (leave - left - left) + 'in warm bags'.",
+      "trans": "Cá sống không nên bị để trong túi ấm."
+    },
+    {
+      "id": "pasv_order_0229",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "wh_passive",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "barbecue",
+        "when",
+        "be",
+        "ribs",
+        "will",
+        "glazed",
+        "those",
+        "?"
+      ],
+      "a": "When will those barbecue ribs be glazed?",
+      "exp": "Câu hỏi Wh- bị động Tương lai đơn: 'When' + 'will' + chủ ngữ số nhiều 'those barbecue ribs' + 'be glazed'?",
+      "trans": "Khi nào những dẻ sườn nướng BBQ đó sẽ được phết sốt bóng?",
+      "tip": "'Barbecue' có 3 âm tiết /ˈbɑːrbɪkjuː/, nhấn âm 1 với /r/ cuộn lưỡi."
+    },
+    {
+      "id": "pasv_order_0230",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "passive_prep",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "drizzled",
+        "is",
+        "with",
+        "honey",
+        "that",
+        "spicy",
+        "pizza",
+        "warm"
+      ],
+      "a": "That spicy pizza is drizzled with warm honey.",
+      "altAnswers": [
+        "That warm pizza is drizzled with spicy honey."
+      ],
+      "exp": "Cụm bị động cố định 'be drizzled with + sốt/mật ong' (được rưới lên). Cả 'spicy pizza ... warm honey' và 'warm pizza ... spicy honey' đều rất tự nhiên trong tiếng Anh Mỹ.",
+      "trans": "Chiếc pizza cay đó được rưới mật ong ấm lên trên."
+    },
+    {
+      "id": "pasv_order_0231",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "pres_cont_passive",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "are",
+        "peeled",
+        "baby",
+        "for",
+        "tonight's",
+        "being",
+        "soup",
+        "carrots"
+      ],
+      "a": "Baby carrots are being peeled for tonight's soup.",
+      "exp": "Bị động Hiện tại tiếp diễn: 'Baby carrots' + 'are being peeled' + cụm mục đích 'for tonight's soup'.",
+      "trans": "Cà rốt non đang được gọt vỏ để nấu món súp tối nay.",
+      "tip": "'Carrots' có 2 âm tiết /ˈkærəts/, nhấn âm 1 với nguyên âm /æ/ mở (không đọc như 'ca-rốt' nặng âm 2)."
+    },
+    {
+      "id": "pasv_order_0232",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "negative_passive",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "been",
+        "potluck",
+        "since",
+        "our",
+        "bowls",
+        "haven't",
+        "returned",
+        "Sunday"
+      ],
+      "a": "Our potluck bowls haven't been returned since Sunday.",
+      "altAnswers": [
+        "Since Sunday, our potluck bowls haven't been returned."
+      ],
+      "exp": "Bị động Hiện tại hoàn thành phủ định: 'Our potluck bowls' + 'haven't been returned' + 'since Sunday'.",
+      "trans": "Mấy chiếc tô mang đi tiệc góp món của tụi mình vẫn chưa được trả lại từ Chủ nhật."
+    },
+    {
+      "id": "pasv_order_0233",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "pres_perf_passive",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "rice",
+        "have",
+        "into",
+        "noodles",
+        "been",
+        "portioned",
+        "four",
+        "bowls"
+      ],
+      "a": "Rice noodles have been portioned into four bowls.",
+      "exp": "Bị động Hiện tại hoàn thành: 'Rice noodles' + 'have been portioned' (đã được chia khẩu phần) + 'into four bowls'.",
+      "trans": "Bánh phở đã được chia sẵn vào bốn chiếc tô.",
+      "tip": "'Noodles' có 2 âm tiết /ˈnuːdəlz/, nhấn âm 1 với nguyên âm /uː/ dài và âm /z/ cuối."
+    },
+    {
+      "id": "pasv_order_0234",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "yn_passive",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "can",
+        "Friday's",
+        "be",
+        "lunch",
+        "order",
+        "client",
+        "canceled",
+        "?"
+      ],
+      "a": "Can Friday's client lunch order be canceled?",
+      "exp": "Câu hỏi Yes/No bị động với 'can': 'Can' + 'Friday's client lunch order' + 'be canceled'?",
+      "trans": "Đơn đặt cơm trưa với khách hàng hôm thứ Sáu có hủy được không?"
+    },
+    {
+      "id": "pasv_order_0235",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "passive_prep",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "topped",
+        "sesame",
+        "are",
+        "toasted",
+        "with",
+        "dumplings",
+        "seeds",
+        "these"
+      ],
+      "a": "These dumplings are topped with toasted sesame seeds.",
+      "exp": "Cụm bị động 'be topped with + lớp phủ/rắc lên trên' (được rắc hạt mè rang lên trên).",
+      "trans": "Những chiếc há cảo này được rắc hạt mè rang lên trên.",
+      "tip": "'Sesame' có ĐỦ 3 âm tiết /ˈsesəmi/, nhấn âm 1 — đừng nuốt âm '-me' /mi/ ở cuối!"
+    },
+    {
+      "id": "pasv_order_0236",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "be_going_to_passive",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "is",
+        "going",
+        "to",
+        "that",
+        "be",
+        "pastry",
+        "hotel",
+        "tray",
+        "restocked",
+        "tonight"
+      ],
+      "a": "That hotel pastry tray is going to be restocked tonight.",
+      "altAnswers": [
+        "Tonight, that hotel pastry tray is going to be restocked."
+      ],
+      "exp": "Bị động với 'be going to': 'That hotel pastry tray' + 'is going to be restocked' + 'tonight'. Có thể đảo 'Tonight,' lên đầu câu với dấu phẩy.",
+      "trans": "Khay bánh ngọt của khách sạn đó sắp được bổ sung lại tối nay."
+    },
+    {
+      "id": "pasv_order_0237",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "pres_cont_passive",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "weighed",
+        "wild",
+        "being",
+        "is",
+        "shrimp",
+        "for",
+        "us",
+        "fresh",
+        "now"
+      ],
+      "a": "Fresh wild shrimp is being weighed for us now.",
+      "altAnswers": [
+        "Fresh wild shrimp is now being weighed for us.",
+        "Now, fresh wild shrimp is being weighed for us."
+      ],
+      "exp": "Bị động Hiện tại tiếp diễn với danh từ 'shrimp' (chia số ít không đếm được ở quầy hải sản) → 'is being weighed'.",
+      "trans": "Tôm đánh bắt tự nhiên tươi đang được cân cho tụi mình ngay bây giờ.",
+      "tip": "'Shrimp' có 1 âm tiết /ʃrɪmp/; trong tiếng Anh Mỹ dùng 'shrimp' phổ biến hơn nhiều so với 'prawns' kiểu Anh."
+    },
+    {
+      "id": "pasv_order_0238",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "negative_passive",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "won't",
+        "sugary",
+        "be",
+        "at",
+        "sodas",
+        "served",
+        "camp",
+        "running",
+        "our"
+      ],
+      "a": "Sugary sodas won't be served at our running camp.",
+      "altAnswers": [
+        "At our running camp, sugary sodas won't be served."
+      ],
+      "exp": "Bị động Tương lai đơn phủ định: 'Sugary sodas won't be served' + cụm nơi chốn 'at our running camp'.",
+      "trans": "Nước ngọt có đường sẽ không được phục vụ tại trại chạy bộ của tụi mình."
+    },
+    {
+      "id": "pasv_order_0239",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "wh_passive",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "those",
+        "who",
+        "were",
+        "blueberry",
+        "by",
+        "muffins",
+        "brought",
+        "?"
+      ],
+      "a": "Who were those blueberry muffins brought by?",
+      "exp": "Câu hỏi Wh- bị động Quá khứ đơn hỏi tác nhân trong tiếng Anh Mỹ giao tiếp: 'Who were ... brought by?' (đặt 'by' ở cuối câu rất tự nhiên).",
+      "trans": "Mấy chiếc bánh muffin việt quất đó là do ai mang đến vậy?",
+      "tip": "'Muffins' có 2 âm tiết /ˈmʌfɪnz/, nhấn âm 1 với nguyên âm /ʌ/ ngắn như trong 'cup'."
+    },
+    {
+      "id": "pasv_order_0240",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "yn_passive",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "be",
+        "photos",
+        "cookbook",
+        "will",
+        "printed",
+        "in",
+        "the",
+        "color",
+        "?"
+      ],
+      "a": "Will the cookbook photos be printed in color?",
+      "exp": "Câu hỏi Yes/No bị động Tương lai đơn: 'Will' + 'the cookbook photos' + 'be printed in color?' (chú ý chính tả Mỹ 'color', không viết 'colour').",
+      "trans": "Ảnh trong cuốn sách dạy nấu ăn sẽ được in màu chứ?"
+    },
+    {
+      "id": "pasv_order_0241",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "pres_perf_passive",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "olive",
+        "bottle",
+        "refilled",
+        "our",
+        "has",
+        "oil",
+        "been",
+        "finally"
+      ],
+      "a": "Our olive oil bottle has finally been refilled.",
+      "altAnswers": [
+        "Finally, our olive oil bottle has been refilled."
+      ],
+      "exp": "Bị động Hiện tại hoàn thành với 'finally' đặt giữa 'has' và 'been': 'has finally been refilled'.",
+      "trans": "Chai dầu ô liu của tụi mình cuối cùng cũng đã được rót đầy lại rồi.",
+      "tip": "'Olive' có 2 âm tiết /ˈɑːlɪv/, nhấn âm 1 với nguyên âm /ɑː/ mở kiểu Mỹ và âm cuối /v/ rung nhẹ."
+    },
+    {
+      "id": "pasv_order_0242",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "be_going_to_passive",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "are",
+        "going",
+        "extra",
+        "to",
+        "set",
+        "be",
+        "plates",
+        "for",
+        "Linh"
+      ],
+      "a": "Extra plates are going to be set for Linh.",
+      "exp": "Bị động với 'be going to' cho chủ ngữ số nhiều 'extra plates': 'are going to be set' (set - set - set).",
+      "trans": "Đĩa thêm sắp được dọn sẵn ra cho Linh."
+    },
+    {
+      "id": "pasv_order_0243",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_cont_passive",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "the",
+        "poured",
+        "when",
+        "being",
+        "waffle",
+        "rang",
+        "timer",
+        "was",
+        "our",
+        "batter"
+      ],
+      "a": "Our waffle batter was being poured when the timer rang.",
+      "altAnswers": [
+        "When the timer rang, our waffle batter was being poured.",
+        "The waffle batter was being poured when our timer rang.",
+        "When our timer rang, the waffle batter was being poured."
+      ],
+      "exp": "Bị động Quá khứ tiếp diễn ('was being poured') bị cắt ngang bởi hành động ngắn ('when the timer rang'). Có thể đảo mệnh đề 'When...' lên đầu câu với dấu phẩy.",
+      "trans": "Bột bánh waffle của tụi mình đang được rót vào khuôn thì chuông hẹn giờ reo lên.",
+      "tip": "'Batter' (bột lỏng làm bánh) có 2 âm tiết /ˈbæɾər/, có âm flap /ɾ/ mềm ở 'tt' và /r/ cuộn lưỡi cuối."
+    },
+    {
+      "id": "pasv_order_0244",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_perf_passive",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "had",
+        "already",
+        "before",
+        "the",
+        "been",
+        "boxed",
+        "noon",
+        "lunches",
+        "distributed",
+        "team"
+      ],
+      "a": "The boxed team lunches had already been distributed before noon.",
+      "altAnswers": [
+        "Before noon, the boxed team lunches had already been distributed.",
+        "The team boxed lunches had already been distributed before noon.",
+        "Before noon, the team boxed lunches had already been distributed."
+      ],
+      "exp": "Bị động Quá khứ hoàn thành: 'had already been distributed' diễn tả hành động phát xong trước mốc trưa trong quá khứ ('before noon').",
+      "trans": "Các phần cơm trưa đóng hộp của cả nhóm đã được phát xong từ trước trưa."
+    },
+    {
+      "id": "pasv_order_0245",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "get_passive",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "got",
+        "during",
+        "apron",
+        "soup",
+        "splashed",
+        "with",
+        "lab",
+        "my",
+        "hot",
+        "cooking"
+      ],
+      "a": "My apron got splashed with hot soup during cooking lab.",
+      "altAnswers": [
+        "During cooking lab, my apron got splashed with hot soup."
+      ],
+      "exp": "Bị động với 'get' ('got splashed with + chất lỏng') kể sự cố ngoài ý muốn trong buổi thực hành nấu ăn. Có thể đảo 'During cooking lab,' lên đầu câu.",
+      "trans": "Tạp dề của mình bị bắn súp nóng trong buổi thực hành nấu ăn.",
+      "tip": "'Splashed' chỉ có 1 âm tiết /splæʃt/; đuôi '-ed' sau âm vô thanh /ʃ/ đọc gọn thành /t/."
+    },
+    {
+      "id": "pasv_order_0246",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_perf_passive",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "before",
+        "been",
+        "had",
+        "sealed",
+        "jars",
+        "all",
+        "sauce",
+        "our",
+        "boarding",
+        "tightly"
+      ],
+      "a": "All our sauce jars had been sealed tightly before boarding.",
+      "altAnswers": [
+        "All our sauce jars had been tightly sealed before boarding.",
+        "Before boarding, all our sauce jars had been sealed tightly.",
+        "Before boarding, all our sauce jars had been tightly sealed."
+      ],
+      "exp": "Bị động Quá khứ hoàn thành: 'had been sealed tightly' (hoặc 'had been tightly sealed') xảy ra trước lúc lên máy bay ('before boarding').",
+      "trans": "Toàn bộ các hũ nước sốt của tụi mình đã được niêm phong chặt trước khi lên máy bay."
+    },
+    {
+      "id": "pasv_order_0247",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_cont_passive",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "while",
+        "organic",
+        "Maya",
+        "produce",
+        "being",
+        "was",
+        "scanned",
+        "packed",
+        "the",
+        "bags",
+        "tote"
+      ],
+      "a": "Organic produce was being scanned while Maya packed the tote bags.",
+      "altAnswers": [
+        "While Maya packed the tote bags, organic produce was being scanned.",
+        "The organic produce was being scanned while Maya packed tote bags.",
+        "While Maya packed tote bags, the organic produce was being scanned."
+      ],
+      "exp": "Bị động Quá khứ tiếp diễn ('was being scanned') diễn tả việc quét mã nông sản song song với hành động 'while Maya packed the tote bags'.",
+      "trans": "Nông sản hữu cơ đang được quét mã trong lúc Maya xếp vào các túi vải.",
+      "tip": "'Produce' (danh từ: nông sản tươi) có 2 âm tiết /ˈproʊduːs/, nhấn âm 1 — khác động từ 'produce' /prəˈduːs/ nhấn âm 2!"
+    },
+    {
+      "id": "pasv_order_0248",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_perf_passive",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "before",
+        "been",
+        "each",
+        "had",
+        "by",
+        "menu",
+        "reviewed",
+        "Monday",
+        "a",
+        "dietitian"
+      ],
+      "a": "Each menu had been reviewed by a dietitian before Monday.",
+      "altAnswers": [
+        "Before Monday, each menu had been reviewed by a dietitian.",
+        "A menu had been reviewed by each dietitian before Monday.",
+        "Before Monday, a menu had been reviewed by each dietitian."
+      ],
+      "exp": "Bị động Quá khứ hoàn thành với chủ ngữ số ít 'each menu' + 'had been reviewed by a dietitian' trước mốc 'before Monday'.",
+      "trans": "Mỗi thực đơn đã được chuyên gia dinh dưỡng rà soát từ trước thứ Hai."
+    },
+    {
+      "id": "pasv_order_0249",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_perf_passive",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "grated",
+        "had",
+        "been",
+        "ginger",
+        "fresh",
+        "arrived",
+        "before",
+        "the",
+        "guests",
+        "all"
+      ],
+      "a": "Fresh ginger had been grated before all the guests arrived.",
+      "altAnswers": [
+        "Before all the guests arrived, fresh ginger had been grated.",
+        "All the fresh ginger had been grated before guests arrived.",
+        "Before guests arrived, all the fresh ginger had been grated.",
+        "The fresh ginger had been grated before all guests arrived.",
+        "Before all guests arrived, the fresh ginger had been grated."
+      ],
+      "exp": "Bị động Quá khứ hoàn thành: 'Fresh ginger had been grated' hoàn tất trước khi toàn bộ khách đến ('before all the guests arrived').",
+      "trans": "Gừng tươi đã được bào sẵn trước khi tất cả khách đến.",
+      "tip": "'Grated' có 2 âm tiết /ˈɡreɪɾɪd/, có âm flap /ɾ/ mềm ở chữ 't' và đuôi '-ed' đọc thành /ɪd/."
+    },
+    {
+      "id": "pasv_order_0250",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "get_passive",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "because",
+        "got",
+        "our",
+        "tasting",
+        "canceled",
+        "rained",
+        "it",
+        "event",
+        "street-food",
+        "heavily"
+      ],
+      "a": "Our street-food tasting event got canceled because it rained heavily.",
+      "altAnswers": [
+        "Because it rained heavily, our street-food tasting event got canceled."
+      ],
+      "exp": "Bị động với 'get' ('got canceled') kể sự cố hủy sự kiện vì trời mưa to ('because it rained heavily'). Trong tiếng Anh Mỹ, 'canceled' viết một chữ 'l'.",
+      "trans": "Sự kiện thưởng thức ẩm thực đường phố của tụi mình bị hủy vì trời mưa to."
     }
   ]
 }

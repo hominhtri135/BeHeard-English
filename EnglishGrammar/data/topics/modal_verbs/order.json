@@ -4739,6 +4739,1255 @@
       "exp": "Suy luận phủ định chắc chắn đang diễn ra: 'That buzzing sound + can't be + coming (V-ing) + from the silent desktop fan'. Không dùng 'mustn't be' để suy luận phủ định!",
       "trans": "Tiếng rè đó không thể nào đang phát ra từ chiếc quạt máy tính để bàn siêu êm được.",
       "tip": "Từ 'silent' (/ˈsaɪlənt/, 2 âm tiết) nhấn âm đầu 'si-', còn 'desktop' (/ˈdesktɑːp/, 2 âm tiết) đọc nguyên âm /ɑː/ mở rõ kiểu Mỹ ở âm tiết thứ hai."
+    },
+    {
+      "id": "mod_order_0201",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "ability_can",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "beans",
+        "can",
+        "fresh",
+        "Owen",
+        "coffee",
+        "grind"
+      ],
+      "a": "Owen can grind fresh coffee beans.",
+      "exp": "Trật tự câu khẳng định với 'can': Chủ ngữ ('Owen') + 'can' + V nguyên mẫu ('grind') + cụm tân ngữ ('fresh coffee beans'). Tính từ 'fresh' đứng trước danh từ ghép 'coffee beans'.",
+      "trans": "Owen có thể tự xay hạt cà phê tươi."
+    },
+    {
+      "id": "mod_order_0202",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "polite_request",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "pass",
+        "butter",
+        "you",
+        "warm",
+        "would",
+        "dish",
+        "the",
+        "?"
+      ],
+      "a": "Would you pass the warm butter dish?",
+      "exp": "Câu nhờ lịch sự trên bàn ăn: 'Would + you + V nguyên mẫu (pass) + tân ngữ (the warm butter dish)?'. Không thêm 'to' trước 'pass'.",
+      "trans": "Bạn chuyền giúp mình đĩa bơ ấm được không?",
+      "tip": "Từ 'butter' (/ˈbʌɾər/, 2 âm tiết) đọc 'tt' thành âm vỗ /ɾ/ mềm kiểu Mỹ; cụm 'Would you' khi nói nhanh hay nối âm thành /ˈwʊdʒu/."
+    },
+    {
+      "id": "mod_order_0203",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "permission_may",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "mango",
+        "taste",
+        "spicy",
+        "I",
+        "may",
+        "sauce",
+        "that",
+        "?"
+      ],
+      "a": "May I taste that spicy mango sauce?",
+      "exp": "Câu xin phép lịch sự: 'May + I + V nguyên mẫu (taste) + that spicy mango sauce?'. Đại từ 'I' luôn viết hoa ở mọi vị trí trong câu.",
+      "trans": "Tôi có thể nếm thử loại sốt xoài cay đó không?"
+    },
+    {
+      "id": "mod_order_0204",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "promise_will",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "bagels",
+        "before",
+        "will",
+        "noon",
+        "I",
+        "toasted",
+        "bring"
+      ],
+      "a": "I will bring toasted bagels before noon.",
+      "altAnswers": [
+        "Before noon, I will bring toasted bagels."
+      ],
+      "exp": "Lời hứa/tự nguyện: 'I + will + V nguyên mẫu (bring) + toasted bagels + before noon'. Cụm thời gian 'before noon' có thể đặt ở đầu câu kèm dấu phẩy.",
+      "trans": "Mình sẽ mang bánh mì vòng nướng giòn tới trước buổi trưa.",
+      "tip": "Từ 'bagels' (/ˈbeɪɡəlz/, 2 âm tiết) nhấn âm đầu với nguyên âm đôi /eɪ/ và đuôi /z/; 'toasted' (/ˈtoʊstɪd/, 2 âm tiết) đọc đuôi '-ed' là /ɪd/ sau âm /t/."
+    },
+    {
+      "id": "mod_order_0205",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "advice_should",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "dorm",
+        "after",
+        "should",
+        "wash",
+        "class",
+        "freshmen",
+        "mugs"
+      ],
+      "a": "Freshmen should wash dorm mugs after class.",
+      "altAnswers": [
+        "After class, freshmen should wash dorm mugs."
+      ],
+      "exp": "Lời khuyên: Chủ ngữ ('Freshmen') + 'should' + V nguyên mẫu ('wash') + 'dorm mugs' + 'after class'. Cụm 'after class' có thể đảo lên đầu câu kèm dấu phẩy.",
+      "trans": "Sinh viên năm nhất nên rửa cốc ký túc xá sau giờ học."
+    },
+    {
+      "id": "mod_order_0206",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "obligation_must",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "smoked",
+        "declare",
+        "arrival",
+        "must",
+        "passengers",
+        "upon",
+        "cheese"
+      ],
+      "a": "Passengers must declare smoked cheese upon arrival.",
+      "altAnswers": [
+        "Upon arrival, passengers must declare smoked cheese."
+      ],
+      "exp": "Quy định hải quan bắt buộc: 'Passengers + must + V nguyên mẫu (declare) + smoked cheese + upon arrival'. Có thể đặt 'Upon arrival,' ở đầu câu để nhấn thời điểm.",
+      "trans": "Hành khách phải khai báo phô mai hun khói ngay khi nhập cảnh.",
+      "tip": "Từ 'declare' (/dɪˈkler/, 2 âm tiết) nhấn âm hai '-clare' với âm /r/ cong lưỡi rõ; 'arrival' (/əˈraɪvəl/, 3 âm tiết) nhấn âm giữa '-ri-'."
+    },
+    {
+      "id": "mod_order_0207",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "request_can",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "bell",
+        "weigh",
+        "yellow",
+        "you",
+        "can",
+        "peppers",
+        "these",
+        "?"
+      ],
+      "a": "Can you weigh these yellow bell peppers?",
+      "exp": "Câu nhờ thân thiện khi đi chợ: 'Can + you + V nguyên mẫu (weigh) + these yellow bell peppers?'. Cụm 'bell peppers' (= ớt chuông) luôn đi liền nhau.",
+      "trans": "Bạn cân giúp mình mấy quả ớt chuông vàng này được không?"
+    },
+    {
+      "id": "mod_order_0208",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "advice_shouldnt",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "soda",
+        "before",
+        "shouldn't",
+        "practice",
+        "sugary",
+        "athletes",
+        "drink"
+      ],
+      "a": "Athletes shouldn't drink sugary soda before practice.",
+      "altAnswers": [
+        "Before practice, athletes shouldn't drink sugary soda."
+      ],
+      "exp": "Lời khuyên phủ định: 'Athletes + shouldn't + V nguyên mẫu (drink) + sugary soda + before practice'. Có thể đảo 'Before practice,' lên đầu câu.",
+      "trans": "Vận động viên không nên uống nước ngọt nhiều đường trước buổi tập.",
+      "tip": "Từ 'sugary' (/ˈʃʊɡəri/, 3 âm tiết) bắt đầu bằng âm /ʃ/ ('sh', KHÔNG đọc /s/!) giống từ 'sugar'; 'soda' (/ˈsoʊdə/, 2 âm tiết) là từ tiếng Mỹ chuẩn cho nước ngọt có ga."
+    },
+    {
+      "id": "mod_order_0209",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "possibility_may",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "market",
+        "open",
+        "seafood",
+        "the",
+        "late",
+        "harbor",
+        "may"
+      ],
+      "a": "The harbor seafood market may open late.",
+      "exp": "Khả năng chưa chắc chắn: 'The harbor seafood market + may + V nguyên mẫu (open) + trạng từ (late)'. Không chia '-s' sau 'may'.",
+      "trans": "Chợ hải sản bến cảng có thể sẽ mở cửa muộn."
+    },
+    {
+      "id": "mod_order_0210",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "inability_cant",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "eating",
+        "kettle",
+        "can't",
+        "Sam",
+        "corn",
+        "stop",
+        "sweet"
+      ],
+      "a": "Sam can't stop eating sweet kettle corn.",
+      "exp": "Mẫu câu 'can't stop + V-ing' (= không thể ngừng làm gì): 'Sam + can't + stop + eating + sweet kettle corn'.",
+      "trans": "Sam không thể ngừng ăn bắp rang đường muối ngọt giòn được.",
+      "tip": "Từ 'kettle' (/ˈkeɾəl/, 2 âm tiết) và 'eating' (/ˈiːɾɪŋ/, 2 âm tiết) đều có âm vỗ /ɾ/ mềm kiểu Mỹ thay cho âm /t/ bật mạnh."
+    },
+    {
+      "id": "mod_order_0211",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "thaw",
+        "before",
+        "to",
+        "chicken",
+        "I",
+        "five",
+        "have"
+      ],
+      "a": "I have to thaw chicken before five.",
+      "altAnswers": [
+        "Before five, I have to thaw chicken."
+      ],
+      "exp": "Bắt buộc/việc cần làm ở hiện tại: 'I + have to + V nguyên mẫu (thaw = rã đông) + chicken + before five'. Cụm 'Before five,' có thể đặt đầu câu.",
+      "trans": "Mình phải rã đông thịt gà trước năm giờ."
+    },
+    {
+      "id": "mod_order_0212",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "ability_can",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "twenty",
+        "fold",
+        "fast",
+        "can",
+        "Nora",
+        "dumplings",
+        "pork"
+      ],
+      "a": "Nora can fold twenty pork dumplings fast.",
+      "exp": "Khả năng hiện tại: 'Nora + can + V nguyên mẫu (fold = gói/gấp) + twenty pork dumplings + trạng từ (fast)'. Lưu ý 'fast' đứng cuối câu, không thêm '-ly'.",
+      "trans": "Nora có thể gói hai mươi cái sủi cảo thịt heo rất nhanh.",
+      "tip": "Từ 'dumplings' (/ˈdʌmplɪŋz/, 2 âm tiết) nhấn âm đầu 'dump-' với nguyên âm ngắn /ʌ/; 'twenty' (/ˈtwenti/, 2 âm tiết) người Mỹ hay nói lướt gần như /ˈtweni/."
+    },
+    {
+      "id": "mod_order_0213",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "polite_request",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "oil",
+        "pack",
+        "limes",
+        "you",
+        "chili",
+        "could",
+        "and",
+        "?"
+      ],
+      "a": "Could you pack chili oil and limes?",
+      "altAnswers": [
+        "Could you pack limes and chili oil?"
+      ],
+      "exp": "Nhờ lịch sự khi gọi đồ mang về: 'Could + you + V nguyên mẫu (pack) + chili oil and limes?'. Hai danh từ nối bằng 'and' có thể đổi chỗ tự nhiên.",
+      "trans": "Bạn gói kèm sa tế ớt và chanh giúp mình được không?"
+    },
+    {
+      "id": "mod_order_0214",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "prohibition_mustnt",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "open",
+        "near",
+        "mustn't",
+        "files",
+        "staff",
+        "soup",
+        "leave"
+      ],
+      "a": "Staff mustn't leave open soup near files.",
+      "exp": "Quy định cấm trong văn phòng: 'Staff + mustn't + V nguyên mẫu (leave) + open soup + near files'. Không dùng 'to' sau 'mustn't'.",
+      "trans": "Nhân viên không được để tô súp mở nắp gần hồ sơ.",
+      "tip": "Từ 'mustn't' (/ˈmʌsənt/, 2 âm tiết) có chữ 't' đầu tiên HOÀN TOÀN CÂM—đọc là 'mớt-sừnt'; 'soup' (/suːp/, 1 âm tiết) giữ âm /uː/ tròn môi rõ."
+    },
+    {
+      "id": "mod_order_0215",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "wh_question",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "reusable",
+        "refill",
+        "students",
+        "where",
+        "bottles",
+        "can",
+        "water",
+        "?"
+      ],
+      "a": "Where can students refill reusable water bottles?",
+      "exp": "Câu hỏi Wh- với 'can': 'Where + can + chủ ngữ (students) + V nguyên mẫu (refill) + reusable water bottles?'. Đảo 'can' lên trước chủ ngữ.",
+      "trans": "Sinh viên có thể châm thêm nước vào bình nước tái sử dụng ở đâu?"
+    },
+    {
+      "id": "mod_order_0216",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "possibility_may",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "hot",
+        "lounge",
+        "might",
+        "pho",
+        "our",
+        "serve",
+        "hotel"
+      ],
+      "a": "Our hotel lounge might serve hot pho.",
+      "exp": "Dự đoán khả năng: 'Our hotel lounge + might + V nguyên mẫu (serve) + hot pho'. Tính từ 'hot' đứng ngay trước danh từ 'pho'.",
+      "trans": "Phòng chờ khách sạn của tụi mình có thể sẽ phục vụ phở nóng.",
+      "tip": "Từ 'hotel' (/hoʊˈtel/, 2 âm tiết) nhấn âm HAI '-tel' (người Việt rất hay nhấn nhầm âm đầu!); 'lounge' (/laʊndʒ/, 1 âm tiết) kết thúc bằng âm /dʒ/."
+    },
+    {
+      "id": "mod_order_0217",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "inability_cant",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "store",
+        "accept",
+        "small",
+        "can't",
+        "checks",
+        "grocery",
+        "this"
+      ],
+      "a": "This small grocery store can't accept checks.",
+      "exp": "Phủ định với 'can't': 'This small grocery store + can't + V nguyên mẫu (accept) + checks'. Trong tiếng Anh Mỹ viết 'checks' (khác Anh-Anh 'cheques').",
+      "trans": "Cửa hàng tạp hóa nhỏ này không thể nhận thanh toán bằng séc."
+    },
+    {
+      "id": "mod_order_0218",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "advice_should",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "carrots",
+        "pack",
+        "celery",
+        "should",
+        "sliced",
+        "you",
+        "and"
+      ],
+      "a": "You should pack sliced carrots and celery.",
+      "altAnswers": [
+        "You should pack celery and sliced carrots.",
+        "You should pack sliced celery and carrots."
+      ],
+      "exp": "Lời khuyên: 'You + should + V nguyên mẫu (pack) + sliced carrots and celery'. Hai loại rau nối bởi 'and' có thể hoán đổi vị trí tự nhiên.",
+      "trans": "Bạn nên mang theo cà rốt và cần tây cắt lát.",
+      "tip": "Từ 'celery' (/ˈseləri/, 3 âm tiết, cần tây) nhấn âm đầu 'ce-'; 'carrots' (/ˈkærəts/, 2 âm tiết) đọc nguyên âm /æ/ mở rõ kiểu Mỹ."
+    },
+    {
+      "id": "mod_order_0219",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "promise_will",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "if",
+        "grill",
+        "it",
+        "up",
+        "salmon",
+        "will",
+        "clears",
+        "we"
+      ],
+      "a": "We will grill salmon if it clears up.",
+      "altAnswers": [
+        "If it clears up, we will grill salmon."
+      ],
+      "exp": "Dự định kèm điều kiện thời tiết (dùng chủ ngữ giả 'it'): 'We will grill salmon + if it clears up'. Đảo mệnh đề 'If' lên đầu thì nhớ thêm dấu phẩy.",
+      "trans": "Tụi mình sẽ nướng cá hồi nếu trời quang đãng lại."
+    },
+    {
+      "id": "mod_order_0220",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "polite_request",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "share",
+        "fries",
+        "you",
+        "to",
+        "like",
+        "would",
+        "garlic",
+        "?"
+      ],
+      "a": "Would you like to share garlic fries?",
+      "exp": "Lời mời lịch sự với động từ: 'Would you like + to + V nguyên mẫu (share) + garlic fries?'. Đừng quên giới từ 'to' giữa 'like' và 'share'!",
+      "trans": "Bạn có muốn ăn chung phần khoai tây chiên tỏi không?",
+      "tip": "Từ 'garlic' (/ˈɡɑːrlɪk/, 2 âm tiết) đọc rõ âm /r/ cong lưỡi; 'would' (/wʊd/, 1 âm tiết) có chữ 'l' hoàn toàn câm."
+    },
+    {
+      "id": "mod_order_0221",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "prohibition_mustnt",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "skillets",
+        "with",
+        "mustn't",
+        "soap",
+        "cast-iron",
+        "you",
+        "scrub"
+      ],
+      "a": "You mustn't scrub cast-iron skillets with soap.",
+      "exp": "Cảnh báo không được làm: 'You + mustn't + V nguyên mẫu (scrub = chà) + cast-iron skillets + with soap'. Từ 'skillet' là từ tiếng Mỹ phổ biến chỉ chảo rán.",
+      "trans": "Bạn không được chà chảo gang bằng xà phòng mạnh đâu."
+    },
+    {
+      "id": "mod_order_0222",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "wh_question",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "lemon",
+        "chill",
+        "this",
+        "we",
+        "when",
+        "should",
+        "custard",
+        "?"
+      ],
+      "a": "When should we chill this lemon custard?",
+      "exp": "Câu hỏi Wh- xin lời khuyên: 'When + should + chủ ngữ (we) + V nguyên mẫu (chill = làm lạnh) + this lemon custard?'.",
+      "trans": "Khi nào tụi mình nên cho món kem trứng chanh này vào làm lạnh?",
+      "tip": "Từ 'custard' (/ˈkʌstərd/, 2 âm tiết) nhấn âm đầu 'cus-' và giữ âm /r/ cong lưỡi nhẹ ở cuối; 'lemon' (/ˈlemən/, 2 âm tiết) kết thúc bằng âm lướt /ən/."
+    },
+    {
+      "id": "mod_order_0223",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "bar",
+        "have",
+        "before",
+        "guests",
+        "to",
+        "six",
+        "don't",
+        "book",
+        "seats"
+      ],
+      "a": "Guests don't have to book bar seats before six.",
+      "altAnswers": [
+        "Before six, guests don't have to book bar seats."
+      ],
+      "exp": "Không bắt buộc phải làm gì: 'Guests + don't have to + V nguyên mẫu (book) + bar seats + before six'. Có thể đảo 'Before six,' lên đầu câu kèm dấu phẩy.",
+      "trans": "Khách không cần đặt trước chỗ ngồi quầy bar trước sáu giờ."
+    },
+    {
+      "id": "mod_order_0224",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "past_ability_could",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "velvety",
+        "winter",
+        "steam",
+        "could",
+        "last",
+        "foam",
+        "Leo",
+        "milk",
+        "oat"
+      ],
+      "a": "Last winter, Leo could steam velvety oat milk foam.",
+      "altAnswers": [
+        "Leo could steam velvety oat milk foam last winter."
+      ],
+      "exp": "Khả năng trong quá khứ: 'Leo + could + V nguyên mẫu (steam = đánh bọt hơi) + velvety oat milk foam + last winter'. Cụm 'last winter' đứng đầu (kèm phẩy) hoặc cuối câu đều tự nhiên.",
+      "trans": "Mùa đông năm ngoái, Leo đã có thể đánh lớp bọt sữa yến mạch mịn như nhung.",
+      "tip": "Từ 'velvety' (/ˈvelvəɾi/, 3 âm tiết, mịn như nhung) đọc chữ 't' thành âm vỗ /ɾ/ kiểu Mỹ; 'winter' (/ˈwɪntər/, 2 âm tiết) nhấn âm đầu 'win-'."
+    },
+    {
+      "id": "mod_order_0225",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "dorm",
+        "to",
+        "Binh",
+        "label",
+        "does",
+        "his",
+        "lunchbox",
+        "have",
+        "?"
+      ],
+      "a": "Does Binh have to label his dorm lunchbox?",
+      "exp": "Câu hỏi Yes/No với 'have to' cho ngôi thứ ba số ít: 'Does + Binh + have to (nguyên mẫu, KHÔNG dùng has!) + label + his dorm lunchbox?'.",
+      "trans": "Bình có phải dán tên lên hộp cơm ký túc xá của mình không?"
+    },
+    {
+      "id": "mod_order_0226",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "buy",
+        "downtown",
+        "to",
+        "soup",
+        "had",
+        "in",
+        "Seattle",
+        "we",
+        "overpriced"
+      ],
+      "a": "We had to buy overpriced soup in downtown Seattle.",
+      "altAnswers": [
+        "In downtown Seattle, we had to buy overpriced soup."
+      ],
+      "exp": "Bắt buộc trong quá khứ: 'We + had to + V nguyên mẫu (buy) + overpriced soup + in downtown Seattle'. Cụm địa điểm có thể đưa lên đầu câu kèm dấu phẩy.",
+      "trans": "Tụi mình đã phải mua bát súp đắt đỏ ở trung tâm Seattle.",
+      "tip": "Từ 'Seattle' (/siˈæɾəl/, 3 âm tiết) nhấn âm giữa '-at-' và đọc 'tt' thành âm vỗ /ɾ/ mềm kiểu Mỹ; 'overpriced' (/ˌoʊvərˈpraɪst/, 3 âm tiết) kết thúc bằng âm /t/."
+    },
+    {
+      "id": "mod_order_0227",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "bags",
+        "to",
+        "didn't",
+        "brown",
+        "for",
+        "shoppers",
+        "pay",
+        "have",
+        "paper"
+      ],
+      "a": "Shoppers didn't have to pay for brown paper bags.",
+      "exp": "Không cần phải làm gì trong quá khứ: 'Shoppers + didn't have to + V nguyên mẫu (pay) + for + brown paper bags'. Tính từ màu sắc 'brown' đứng trước chất liệu 'paper'.",
+      "trans": "Khách mua sắm không phải trả tiền cho túi giấy nâu."
+    },
+    {
+      "id": "mod_order_0228",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "polite_request",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "dressing",
+        "mind",
+        "on",
+        "would",
+        "side",
+        "putting",
+        "you",
+        "the",
+        "salad",
+        "?"
+      ],
+      "a": "Would you mind putting salad dressing on the side?",
+      "exp": "Câu yêu cầu rất lịch sự khi gọi món ở Mỹ: 'Would you mind + V-ing (putting) + salad dressing + on the side?' (= để nước sốt riêng bên cạnh).",
+      "trans": "Bạn có phiền để nước sốt salad riêng bên cạnh giúp mình không?",
+      "tip": "Từ 'putting' (/ˈpʊɾɪŋ/, 2 âm tiết) có âm vỗ /ɾ/ kiểu Mỹ và nguyên âm ngắn /ʊ/; cụm 'on the side' cực kỳ hữu ích khi gọi đồ ăn kiêng tại nhà hàng Mỹ."
+    },
+    {
+      "id": "mod_order_0229",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "heavy",
+        "after",
+        "to",
+        "water",
+        "rain",
+        "had",
+        "that",
+        "nobody",
+        "herbs"
+      ],
+      "a": "Nobody had to water herbs after that heavy rain.",
+      "altAnswers": [
+        "After that heavy rain, nobody had to water herbs."
+      ],
+      "exp": "Chủ ngữ phủ định 'Nobody' đi với động từ khẳng định 'had to water' (KHÔNG thêm 'didn't' kẻo phủ định kép!). Có thể đảo 'After that heavy rain,' lên đầu câu.",
+      "trans": "Không ai phải tưới rau thơm sau trận mưa lớn đó."
+    },
+    {
+      "id": "mod_order_0230",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "past_ability_could",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "tent",
+        "couldn't",
+        "chef",
+        "crowded",
+        "inside",
+        "I",
+        "the",
+        "hear",
+        "that"
+      ],
+      "a": "I couldn't hear the chef inside that crowded tent.",
+      "altAnswers": [
+        "I couldn't hear that chef inside the crowded tent.",
+        "Inside that crowded tent, I couldn't hear the chef.",
+        "Inside the crowded tent, I couldn't hear that chef."
+      ],
+      "exp": "Không thể làm gì trong quá khứ: 'I + couldn't + V nguyên mẫu (hear) + the chef + inside that crowded tent'. Mạo từ 'the'/'that' và cụm vị trí đầu/cuối câu đều đổi được hợp ngữ pháp.",
+      "trans": "Mình không thể nghe rõ đầu bếp nói gì bên trong chiếc lều đông đúc đó.",
+      "tip": "Từ 'chef' (/ʃef/, 1 âm tiết) đọc 'ch' là /ʃ/ nhẹ (giống 'she', KHÔNG đọc /tʃ/ như 'chair'!); 'inside' (/ˌɪnˈsaɪd/, 2 âm tiết) nhấn rõ âm hai khi làm giới từ/trạng từ."
+    },
+    {
+      "id": "mod_order_0231",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "beef",
+        "has",
+        "every",
+        "roommate",
+        "ground",
+        "to",
+        "Tuesday",
+        "defrost",
+        "my"
+      ],
+      "a": "My roommate has to defrost ground beef every Tuesday.",
+      "altAnswers": [
+        "Every Tuesday, my roommate has to defrost ground beef."
+      ],
+      "exp": "Chủ ngữ số ít 'My roommate' + 'has to + V nguyên mẫu (defrost = rã đông)' + 'ground beef' (= thịt bò xay, chuẩn tiếng Mỹ) + 'every Tuesday'.",
+      "trans": "Bạn cùng phòng của mình phải rã đông thịt bò xay mỗi thứ Ba."
+    },
+    {
+      "id": "mod_order_0232",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "ginger",
+        "tea",
+        "have",
+        "Lan",
+        "for",
+        "to",
+        "slice",
+        "doesn't",
+        "fresh"
+      ],
+      "a": "Lan doesn't have to slice fresh ginger for tea.",
+      "exp": "Phủ định của 'has to' cho ngôi thứ ba số ít 'Lan': 'doesn't have to + V nguyên mẫu (slice)' — nhớ trả 'has' về 'have' sau 'doesn't'!",
+      "trans": "Lan không cần phải thái gừng tươi để pha trà đâu.",
+      "tip": "Từ 'ginger' (/ˈdʒɪndʒər/, 2 âm tiết) đọc cả hai chữ 'g' là âm /dʒ/ mềm và giữ âm /r/ cong lưỡi cuối; 'slice' (/slaɪs/, 1 âm tiết) giữ rõ âm /s/ cuối."
+    },
+    {
+      "id": "mod_order_0233",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "polite_request",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "buns",
+        "mind",
+        "two",
+        "up",
+        "would",
+        "pork",
+        "warming",
+        "you",
+        "these",
+        "?"
+      ],
+      "a": "Would you mind warming up these two pork buns?",
+      "altAnswers": [
+        "Would you mind warming these two pork buns up?"
+      ],
+      "exp": "Nhờ lịch sự với cụm động từ tách được 'warm up' (= hâm nóng): 'Would you mind warming up these two pork buns?' hoặc tách 'up' ra cuối câu đều chuẩn.",
+      "trans": "Bạn có phiền hâm nóng giúp mình hai cái bánh bao nhân thịt heo này không?"
+    },
+    {
+      "id": "mod_order_0234",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "prohibition_mustnt",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "fridge",
+        "eat",
+        "mustn't",
+        "our",
+        "lunches",
+        "coworkers",
+        "from",
+        "breakroom",
+        "labeled"
+      ],
+      "a": "Coworkers mustn't eat labeled lunches from our breakroom fridge.",
+      "exp": "Nội quy cấm nơi công sở: 'Coworkers + mustn't + V nguyên mẫu (eat) + labeled lunches + from our breakroom fridge'.",
+      "trans": "Đồng nghiệp không được ăn các hộp cơm đã dán tên trong tủ lạnh phòng nghỉ.",
+      "tip": "Từ 'labeled' (/ˈleɪbəld/, 2 âm tiết) trong tiếng Anh Mỹ chỉ viết MỘT chữ 'l' (khác Anh-Anh 'labelled'); 'fridge' (/frɪdʒ/, 1 âm tiết) là cách nói ngắn cực tự nhiên cho 'refrigerator'."
+    },
+    {
+      "id": "mod_order_0235",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "kitchen",
+        "early",
+        "have",
+        "did",
+        "counter",
+        "Emma",
+        "to",
+        "our",
+        "reserve",
+        "?"
+      ],
+      "a": "Did Emma have to reserve our kitchen counter early?",
+      "exp": "Câu hỏi quá khứ đơn với 'have to': 'Did + chủ ngữ (Emma) + have to (nguyên mẫu) + reserve + our kitchen counter + early?'.",
+      "trans": "Emma có phải đặt trước quầy bếp của tụi mình sớm không?"
+    },
+    {
+      "id": "mod_order_0236",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "be_able_to",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "pho",
+        "able",
+        "before",
+        "will",
+        "boarding",
+        "be",
+        "to",
+        "Tuan",
+        "try",
+        "?"
+      ],
+      "a": "Will Tuan be able to try pho before boarding?",
+      "exp": "Câu hỏi khả năng tương lai: 'Will + chủ ngữ (Tuan) + be able to + V nguyên mẫu (try) + pho + before boarding?'. Không bao giờ dùng 'Will Tuan can...'.",
+      "trans": "Tuấn có kịp ăn thử phở trước khi lên máy bay không?",
+      "tip": "Từ 'boarding' (/ˈbɔːrdɪŋ/, 2 âm tiết) nhấn âm đầu 'board-' với nguyên âm /ɔːr/ cong lưỡi; 'before' (/bɪˈfɔːr/, 2 âm tiết) nhấn âm hai."
+    },
+    {
+      "id": "mod_order_0237",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "would_rather",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "pears",
+        "buy",
+        "would",
+        "Costco",
+        "apples",
+        "Maya",
+        "than",
+        "at",
+        "rather"
+      ],
+      "a": "Maya would rather buy apples than pears at Costco.",
+      "altAnswers": [
+        "Maya would rather buy pears than apples at Costco.",
+        "At Costco, Maya would rather buy apples than pears.",
+        "At Costco, Maya would rather buy pears than apples."
+      ],
+      "exp": "Diễn tả thích hơn: 'Maya + would rather + V nguyên mẫu (buy) + apples + than + pears + at Costco'. Hai lựa chọn hai bên 'than' và cụm 'At Costco,' đều có thể hoán đổi hợp lệ.",
+      "trans": "Maya thích mua táo hơn mua lê ở Costco."
+    },
+    {
+      "id": "mod_order_0238",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "be_able_to",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "melon",
+        "will",
+        "able",
+        "soon",
+        "bitter",
+        "be",
+        "Khoa",
+        "to",
+        "enjoy"
+      ],
+      "a": "Soon Khoa will be able to enjoy bitter melon.",
+      "altAnswers": [
+        "Khoa will soon be able to enjoy bitter melon.",
+        "Khoa will be able to enjoy bitter melon soon."
+      ],
+      "exp": "Khả năng trong tương lai: 'Khoa + will be able to + V nguyên mẫu (enjoy) + bitter melon' (= khổ qua/mướp đắng). Trạng từ 'soon' có thể đứng đầu, sau 'will', hoặc cuối câu.",
+      "trans": "Chẳng mấy chốc Khoa sẽ có thể thưởng thức được món khổ qua.",
+      "tip": "Từ 'bitter' (/ˈbɪɾər/, 2 âm tiết, đắng) đọc 'tt' thành âm vỗ /ɾ/ mềm kiểu Mỹ; 'melon' (/ˈmelən/, 2 âm tiết) nhấn âm đầu 'me-'."
+    },
+    {
+      "id": "mod_order_0239",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "past_ability_could",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "grill",
+        "it",
+        "because",
+        "couldn't",
+        "charcoal",
+        "light",
+        "we",
+        "the",
+        "poured"
+      ],
+      "a": "We couldn't light the charcoal grill because it poured.",
+      "altAnswers": [
+        "Because it poured, we couldn't light the charcoal grill."
+      ],
+      "exp": "Kết hợp 'couldn't + V nguyên mẫu (light)' với mệnh đề nguyên nhân thời tiết dùng chủ ngữ giả 'it' ('because it poured'). Đảo 'Because...' lên đầu thì thêm dấu phẩy.",
+      "trans": "Tụi mình không thể nhóm bếp than nướng vì trời mưa như trút."
+    },
+    {
+      "id": "mod_order_0240",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "would_rather",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "tacos",
+        "rather",
+        "order",
+        "ramen",
+        "tonight",
+        "Chloe",
+        "than",
+        "would"
+      ],
+      "a": "Chloe would rather order ramen than tacos tonight.",
+      "altAnswers": [
+        "Chloe would rather order tacos than ramen tonight.",
+        "Tonight, Chloe would rather order ramen than tacos.",
+        "Tonight, Chloe would rather order tacos than ramen."
+      ],
+      "exp": "Mẫu câu 'would rather + V nguyên mẫu + X + than + Y': không thêm 'to' sau 'would rather'. Cả hai món ăn ('ramen'/'tacos') và trạng từ 'tonight' đều có thể đảo vị trí tự nhiên.",
+      "trans": "Tối nay Chloe thích gọi mì ramen hơn là bánh taco.",
+      "tip": "Từ 'ramen' (/ˈrɑːmən/, 2 âm tiết) và 'tacos' (/ˈtɑːkoʊz/, 2 âm tiết) trong tiếng Mỹ đều dùng nguyên âm /ɑː/ mở rộng miệng ở âm đầu."
+    },
+    {
+      "id": "mod_order_0241",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "polite_request",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "strawberries",
+        "please",
+        "now",
+        "could",
+        "muddy",
+        "rinse",
+        "you",
+        "right",
+        "those",
+        "?"
+      ],
+      "a": "Could you please rinse those muddy strawberries right now?",
+      "altAnswers": [
+        "Could you rinse those muddy strawberries right now, please?"
+      ],
+      "exp": "Câu nhờ lịch sự: 'Could you please + V nguyên mẫu (rinse) + those muddy strawberries + right now?'. Từ 'please' đứng sau 'you' hoặc đặt cuối câu sau dấu phẩy đều tự nhiên.",
+      "trans": "Bạn vui lòng rửa mấy quả dâu tây dính đất đó ngay bây giờ được không?"
+    },
+    {
+      "id": "mod_order_0242",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "possibility_may",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "pie",
+        "for",
+        "might",
+        "potluck",
+        "bake",
+        "Ben",
+        "our",
+        "pumpkin",
+        "Uncle"
+      ],
+      "a": "Uncle Ben might bake pumpkin pie for our potluck.",
+      "altAnswers": [
+        "For our potluck, Uncle Ben might bake pumpkin pie."
+      ],
+      "exp": "Dự đoán khả năng: 'Uncle Ben + might + V nguyên mẫu (bake) + pumpkin pie + for our potluck' (= buổi tiệc mỗi người góp một món).",
+      "trans": "Chú Ben có thể sẽ nướng bánh bí đỏ cho buổi tiệc góp món của nhà mình.",
+      "tip": "Từ 'potluck' (/ˈpɑːtlʌk/, 2 âm tiết) chỉ buổi tiệc ai cũng mang một món tới ăn chung; 'pumpkin' (/ˈpʌmpkɪn/, 2 âm tiết) giữ âm bật /p/ nhẹ trước /k/."
+    },
+    {
+      "id": "mod_order_0243",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "had_better",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "order",
+        "spring",
+        "better",
+        "before",
+        "crispy",
+        "had",
+        "rolls",
+        "eight",
+        "we"
+      ],
+      "a": "We had better order crispy spring rolls before eight.",
+      "altAnswers": [
+        "Before eight, we had better order crispy spring rolls."
+      ],
+      "exp": "Lời khuyên mạnh/khẩn trương: 'We + had better + V nguyên mẫu (order) + crispy spring rolls + before eight'. Nhớ không chèn 'to' trước 'order'!",
+      "trans": "Tốt hơn hết tụi mình nên gọi chả giò chiên giòn trước tám giờ."
+    },
+    {
+      "id": "mod_order_0244",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "should_have",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "napkins",
+        "ordered",
+        "have",
+        "client",
+        "should",
+        "extra",
+        "our",
+        "I",
+        "for",
+        "luncheon"
+      ],
+      "a": "I should have ordered extra napkins for our client luncheon.",
+      "altAnswers": [
+        "For our client luncheon, I should have ordered extra napkins."
+      ],
+      "exp": "Tiếc nuối quá khứ: 'I + should have + V3/ed (ordered) + extra napkins + for our client luncheon'. Cụm mục đích có thể đặt đầu câu kèm dấu phẩy.",
+      "trans": "Đáng lẽ mình nên đặt thêm khăn giấy cho bữa trưa tiếp khách hàng.",
+      "tip": "Từ 'ordered' (/ˈɔːrdərd/, 2 âm tiết) kết thúc bằng âm /d/ nối mượt (không đọc 3 âm tiết!); 'luncheon' (/ˈlʌntʃən/, 2 âm tiết) dùng cho bữa trưa trang trọng với khách."
+    },
+    {
+      "id": "mod_order_0245",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "deduction_must_cant",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "fresh",
+        "so",
+        "stretches",
+        "must",
+        "outside",
+        "line",
+        "their",
+        "be",
+        "that",
+        "bread",
+        "bakery"
+      ],
+      "a": "That bakery line stretches outside, so their bread must be fresh.",
+      "altAnswers": [
+        "Their bakery line stretches outside, so that bread must be fresh."
+      ],
+      "exp": "Suy luận logic chắc chắn dựa vào bằng chứng ở vế trước: 'That bakery line stretches outside, so + their bread + must be + fresh'.",
+      "trans": "Hàng người ở tiệm bánh đó kéo dài ra tận ngoài trời, nên bánh mì của họ chắc hẳn rất tươi mới."
+    },
+    {
+      "id": "mod_order_0246",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "be_able_to",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "Chicago",
+        "able",
+        "espresso",
+        "before",
+        "won't",
+        "our",
+        "be",
+        "flight",
+        "to",
+        "we",
+        "grab"
+      ],
+      "a": "We won't be able to grab espresso before our Chicago flight.",
+      "altAnswers": [
+        "Before our Chicago flight, we won't be able to grab espresso."
+      ],
+      "exp": "Phủ định khả năng trong tương lai: 'We + won't be able to + V nguyên mẫu (grab) + espresso + before our Chicago flight'. Không dùng 'won't can'!",
+      "trans": "Tụi mình sẽ không kịp mua espresso trước chuyến bay đi Chicago đâu.",
+      "tip": "Từ 'espresso' (/eˈspresoʊ/, 3 âm tiết) viết bằng chữ 's' (KHÔNG phải chữ 'x', tránh đọc nhầm thành 'ex-presso'!); 'Chicago' (/ʃəˈkɑːɡoʊ/, 3 âm tiết) mở đầu bằng âm /ʃ/."
+    },
+    {
+      "id": "mod_order_0247",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "had_better",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "avocados",
+        "not",
+        "better",
+        "party",
+        "bruised",
+        "for",
+        "buy",
+        "had",
+        "our",
+        "you",
+        "dinner"
+      ],
+      "a": "You had better not buy bruised avocados for our dinner party.",
+      "altAnswers": [
+        "For our dinner party, you had better not buy bruised avocados."
+      ],
+      "exp": "Phủ định của 'had better': 'You + had better not + V nguyên mẫu (buy) + bruised avocados + for our dinner party'. Luôn đặt 'not' SAU 'better'!",
+      "trans": "Tốt hơn hết bạn đừng mua mấy quả bơ bị dập cho bữa tiệc tối của tụi mình."
+    },
+    {
+      "id": "mod_order_0248",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "should_have",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "coffee",
+        "right",
+        "have",
+        "iced",
+        "bedtime",
+        "drunk",
+        "shouldn't",
+        "before",
+        "Minh",
+        "strong"
+      ],
+      "a": "Minh shouldn't have drunk strong iced coffee right before bedtime.",
+      "altAnswers": [
+        "Right before bedtime, Minh shouldn't have drunk strong iced coffee."
+      ],
+      "exp": "Hối tiếc vì đã lỡ làm trong quá khứ: 'Minh + shouldn't have + V3 (drunk — KHÔNG dùng drank!) + strong iced coffee + right before bedtime'.",
+      "trans": "Đáng lẽ Minh không nên uống cà phê đá đậm ngay trước giờ đi ngủ.",
+      "tip": "Từ 'bedtime' (/ˈbedtaɪm/, 2 âm tiết) nhấn âm đầu 'bed-'; khi nói nhanh, cụm 'shouldn't have' rút gọn mượt thành /ˈʃʊdəntəv/ trong tiếng Anh Mỹ."
+    },
+    {
+      "id": "mod_order_0249",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "would_rather",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "market",
+        "rather",
+        "visit",
+        "bread",
+        "wet",
+        "than",
+        "bake",
+        "my",
+        "the",
+        "would",
+        "friends"
+      ],
+      "a": "My friends would rather bake bread than visit the wet market.",
+      "altAnswers": [
+        "My friends would rather visit the wet market than bake bread."
+      ],
+      "exp": "So sánh hai hành động với 'would rather': 'My friends + would rather + V1 (bake bread) + than + V1 (visit the wet market)'. Hai vế so sánh đổi chỗ đều đúng ngữ pháp.",
+      "trans": "Bạn bè mình thà nướng bánh mì còn hơn đi chợ ướt."
+    },
+    {
+      "id": "mod_order_0250",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "deduction_must_cant",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "closed",
+        "shop",
+        "sign",
+        "is",
+        "can't",
+        "neon",
+        "the",
+        "noodle",
+        "that",
+        "mean",
+        "bright"
+      ],
+      "a": "That bright neon sign can't mean the noodle shop is closed.",
+      "altAnswers": [
+        "The bright neon sign can't mean that noodle shop is closed."
+      ],
+      "exp": "Suy luận phủ định chắc chắn ở hiện tại: 'That bright neon sign + can't + V nguyên mẫu (mean) + the noodle shop is closed'. Dùng 'can't' chứ KHÔNG dùng 'mustn't' để suy luận!",
+      "trans": "Tấm biển đèn neon sáng rực đó không thể có nghĩa là quán mì đã đóng cửa được.",
+      "tip": "Từ 'neon' (/ˈniːɑːn/, 2 âm tiết) đọc nguyên âm /ɑː/ mở rõ kiểu Mỹ ở âm hai; 'noodle' (/ˈnuːdəl/, 2 âm tiết) nhấn âm đầu 'noo-'."
     }
   ]
 }

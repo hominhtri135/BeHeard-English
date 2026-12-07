@@ -6,17 +6,17 @@ Tài liệu này hướng dẫn sửa câu hỏi, mở rộng ngân hàng cuốn
 
 ---
 
-## 1. Hiện Trạng Kho Dữ Liệu (v2.5.0 — 20 Chủ Đề × 150/Mode)
+## 1. Hiện Trạng Kho Dữ Liệu (v2.7.0 — 20 Chủ Đề × 250/Mode — Mốc 50%)
 
-Số liệu thực tế từ `data/manifest.json` (`schemaVersion: 2`, `version: "2.5.0"`, cập nhật `2026-12-07`):
+Số liệu thực tế từ `data/manifest.json` (`schemaVersion: 2`, `version: "2.7.0"`, cập nhật `2026-12-07`):
 
-- **Tổng số câu:** **`12.000`** câu (`300%` Phase 1 `4.000` · **`30.0%`** mục tiêu dài hạn **`40.000`** câu).
-- **Tệp dữ liệu:** **`80 / 80`** file (`20` chủ đề × `4` mode × `150` câu/file = `3.000` `mc` + `3.000` `order` + `3.000` `fill` + `3.000` `error`).
-- **Nguồn gốc (`sources`):** `280` `curated` (10 `mc` + 10 `order` / 14 chủ đề gốc, bảo tồn từ `data/curated/`) + `11.720` `authored` + `0` `manual`.
-- **Phân bổ độ khó:** `easy: 5.360 (44.7%)` · `medium: 4.800 (40.0%)` · `hard: 1.840 (15.3%)`.
-- **Hội thoại ngắn A/B (`miniDialogues`):** `1.800` (`900` `mc` + `900` `fill` = `30.0%` trên `6.000` câu `mc` + `fill`; `0` ở `order` & `error`).
-- **Mẹo nói kiểu Mỹ (`tips`):** `5.675` (`47.3%` tổng số câu).
-- **Trạng thái kiểm định:** `0` error, `0` warning (`validate_db.py --all --strict --min-count 150`), `30/30` unit test (`test_engine.mjs`).
+- **Tổng số câu:** **`20.000`** câu (`500%` Phase 1 `4.000` · **`50.0%`** mục tiêu dài hạn **`40.000`** câu).
+- **Tệp dữ liệu:** **`80 / 80`** file (`20` chủ đề × `4` mode × `250` câu/file = `5.000` `mc` + `5.000` `order` + `5.000` `fill` + `5.000` `error`).
+- **Nguồn gốc (`sources`):** `280` `curated` (10 `mc` + 10 `order` / 14 chủ đề gốc, bảo tồn từ `data/curated/`) + `19.720` `authored` + `0` `manual`.
+- **Phân bổ độ khó:** `easy: 8.960 (44.8%)` · `medium: 8.000 (40.0%)` · `hard: 3.040 (15.2%)` (đồng đều `112E / 100M / 38H` trên cả `80/80` file).
+- **Hội thoại ngắn A/B (`miniDialogues`):** `3.000` (`1.500` `mc` + `1.500` `fill` = `30.0%` trên `10.000` câu `mc` + `fill`; `0` ở `order` & `error`).
+- **Mẹo nói kiểu Mỹ (`tips`):** `9.825` (`49.1%` tổng số câu).
+- **Trạng thái kiểm định:** `0` error, `0` warning (`validate_db.py --all --strict --min-count 250`), `30/30` unit test (`test_engine.mjs`).
 
 ---
 
@@ -46,24 +46,24 @@ Số liệu thực tế từ `data/manifest.json` (`schemaVersion: 2`, `version:
    - Với `mc` & `error`, chủ động cân bằng 4 đáp án `A / B / C / D` ngay từ khi lập dàn ý (tránh dồn lỗi `error` vào slot `B`).
 3. **Ngưỡng tỷ lệ trong `validate_db.py` tự động co giãn theo `N`:**
 
-| Tiêu chí | Công thức chấp nhận (`validate_db.py`) | Khi `N = 50` | Khi `N = 100` | Khi `N = 150` | Khi `N = 500` |
+| Tiêu chí | Công thức chấp nhận (`validate_db.py`) | Khi `N = 50` | Khi `N = 100` | Khi `N = 250` | Khi `N = 500` |
 | --- | --- | :-: | :-: | :-: | :-: |
 | `curated` (`mc`, `order`, 14 topic gốc) | `>= 10` (khi `N >= 50`) | `>= 10` | `>= 10` | `>= 10` | `>= 10` |
-| `difficulty`: `easy` | `[0.38, 0.52] × N` | `19–26` | `38–52` | `57–78` | `190–260` |
-| `difficulty`: `medium` | `[0.34, 0.46] × N` | `17–23` | `34–46` | `51–69` | `170–230` |
-| `difficulty`: `hard` | `[0.10, 0.22] × N` | `5–11` | `10–22` | `15–33` | `50–110` |
-| `miniDialogues` (`mc`, `fill`) | `[0.22, 0.40] × N` | `11–20` | `22–40` | `33–60` | `110–200` |
+| `difficulty`: `easy` | `[0.38, 0.52] × N` | `19–26` | `38–52` | `95–130` | `190–260` |
+| `difficulty`: `medium` | `[0.34, 0.46] × N` | `17–23` | `34–46` | `85–115` | `170–230` |
+| `difficulty`: `hard` | `[0.10, 0.22] × N` | `5–11` | `10–22` | `25–55` | `50–110` |
+| `miniDialogues` (`mc`, `fill`) | `[0.22, 0.40] × N` | `11–20` | `22–40` | `55–100` | `110–200` |
 | `miniDialogues` (`order`, `error`) | `== 0` | `0` | `0` | `0` | `0` |
-| Số `context` khác nhau / tối đa mỗi loại | `>= 7` / `<= 0.24 × N` | `>= 7` / `<= 12` | `>= 7` / `<= 24` | `>= 7` / `<= 36` | `>= 7` / `<= 120` |
-| Số `subskill` khác nhau / tối đa mỗi loại | `>= 5` / `<= 0.30 × N` | `>= 5` / `<= 15` | `>= 5` / `<= 30` | `>= 5` / `<= 45` | `>= 5` / `<= 150` |
-| Cân bằng `A/B/C/D` (`mc`, `error`) | `[round(0.20*N), round(0.30*N)]` | `10–15` | `20–30` | `30–45` | `100–150` |
-| Độ phủ `tip` | `>= 0.30 × N` | `>= 15` | `>= 30` | `>= 45` | `>= 150` |
+| Số `context` khác nhau / tối đa mỗi loại | `>= 7` / `<= 0.24 × N` | `>= 7` / `<= 12` | `>= 7` / `<= 24` | `>= 7` / `<= 60` | `>= 7` / `<= 120` |
+| Số `subskill` khác nhau / tối đa mỗi loại | `>= 5` / `<= 0.30 × N` | `>= 5` / `<= 15` | `>= 5` / `<= 30` | `>= 5` / `<= 75` | `>= 5` / `<= 150` |
+| Cân bằng `A/B/C/D` (`mc`, `error`) | `[round(0.20*N), round(0.30*N)]` | `10–15` | `20–30` | `50–75` | `100–150` |
+| Độ phủ `tip` | `>= 0.30 × N` | `>= 15` | `>= 30` | `>= 75` | `>= 150` |
 | Trùng câu hoàn chỉnh chéo 4 mode | `<= 3` / chủ đề | `<= 3` | `<= 3` | `<= 3` | `<= 3` |
 
-4. **Kiểm tra đạt mốc mới** (VD khi nâng lên 150 câu/mode):
+4. **Kiểm tra đạt mốc mới** (VD khi nâng lên 250 câu/mode):
    ```bash
-   python3 scripts/validate_db.py --all --strict --min-count 150 --report
-   python3 scripts/validate_db.py --progress --min-count 150 --target-count 500
+   python3 scripts/validate_db.py --all --strict --min-count 250 --report
+   python3 scripts/validate_db.py --progress --min-count 250 --target-count 500
    python3 scripts/build_manifest.py --require-all
    node scripts/test_engine.mjs
    ```
@@ -72,7 +72,7 @@ Số liệu thực tế từ `data/manifest.json` (`schemaVersion: 2`, `version:
 
 ## 4. 6 Thì Tiếng Anh Mở Rộng (Đã Hoàn Tất — 12/12 Thì)
 
-Cả 6 thì bổ sung (`category: "tenses"`) đã được tích hợp đủ và đồng bộ `150` câu/mode (tổng `20` chủ đề):
+Cả 6 thì bổ sung (`category: "tenses"`) đã được tích hợp đủ và đồng bộ `250` câu/mode (tổng `20` chủ đề):
 
 | # | `topic.id` | Prefix gợi ý | Tên tiếng Anh | Tên tiếng Việt | Level gợi ý |
 | :-: | --- | :-: | --- | --- | :-: |
@@ -137,7 +137,7 @@ python3 scripts/build_manifest.py --require-all
 
 ### `scripts/test_engine.mjs` (Node.js Unit & Full-Bank Tests)
 
-Không dùng cờ CLI — chạy trực tiếp `30` bài test (`db-loader`, `quiz-engine`, `grader`, `storage`) kèm tự chấm 100% kho câu hỏi thật (`12.000` đáp án chính + `4.301` `altAnswers` + `3.000/3.000` `order` token multisets):
+Không dùng cờ CLI — chạy trực tiếp `30` bài test (`db-loader`, `quiz-engine`, `grader`, `storage`) kèm tự chấm 100% kho câu hỏi thật (`20.000` đáp án chính + `6.846` `altAnswers` + `5.000/5.000` `order` token multisets):
 
 ```bash
 node scripts/test_engine.mjs

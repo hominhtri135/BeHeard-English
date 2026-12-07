@@ -4728,6 +4728,1230 @@
       ],
       "exp": "Mệnh đề quan hệ chỉ sở hữu dùng 'whose + danh từ' ('whose podcast' — nhà sáng lập CÓ kênh podcast giúp người đi làm giảm căng thẳng hằng ngày), không dùng 'who's'.",
       "trans": "Tụi tôi đã phỏng vấn một nhà sáng lập startup có kênh podcast giúp người đi làm vượt qua căng thẳng hằng ngày."
+    },
+    {
+      "id": "pos_order_0201",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_adj",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "morning",
+        "water",
+        "boils",
+        "quickly",
+        "my",
+        "every",
+        "kettle"
+      ],
+      "a": "My kettle boils water quickly every morning.",
+      "altAnswers": [
+        "Every morning, my kettle boils water quickly.",
+        "My kettle quickly boils water every morning.",
+        "Every morning, my kettle quickly boils water."
+      ],
+      "exp": "Tính từ sở hữu 'my' đứng trước danh từ 'kettle' làm chủ ngữ ('My kettle'). Trạng từ 'quickly' có thể đứng sau tân ngữ 'water' hoặc ngay trước động từ 'boils', còn 'every morning' có thể đặt đầu hoặc cuối câu.",
+      "trans": "Ấm đun của tôi đun sôi nước rất nhanh mỗi buổi sáng.",
+      "tip": "Từ 'water' trong tiếng Anh Mỹ đọc /ˈwɔːɾər/ (2 âm tiết, 't' bật flap /ɾ/ mềm và giữ rõ âm /r/ cuối)."
+    },
+    {
+      "id": "pos_order_0202",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_pronoun",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "sink",
+        "yellow",
+        "hers",
+        "by",
+        "this",
+        "is",
+        "the",
+        "apron"
+      ],
+      "a": "This yellow apron by the sink is hers.",
+      "altAnswers": [
+        "The yellow apron by this sink is hers.",
+        "This apron by the yellow sink is hers.",
+        "The apron by this yellow sink is hers."
+      ],
+      "exp": "Đại từ sở hữu 'hers' đứng độc lập cuối câu sau động từ 'is' (không có dấu nháy đơn và không kèm danh từ). Cụm giới từ 'by the sink' bổ nghĩa cho 'apron'.",
+      "trans": "Chiếc tạp dề màu vàng cạnh bồn rửa này là của chị ấy."
+    },
+    {
+      "id": "pos_order_0203",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "singular_s",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "espresso",
+        "loved",
+        "iced",
+        "we",
+        "creamy",
+        "Rosa's"
+      ],
+      "a": "We loved Rosa's creamy iced espresso.",
+      "exp": "Sở hữu cách tên riêng 'Rosa's' đứng đầu cụm danh từ trước hai tính từ 'creamy iced espresso' (cà phê espresso đá béo mịn của Rosa). Người Việt hay quên ''s' khi dịch cụm 'của Rosa'.",
+      "trans": "Tụi mình rất mê ly espresso đá béo mịn của Rosa.",
+      "tip": "Từ 'espresso' đọc /eˈspresoʊ/ (3 âm tiết, nhấn âm hai — lưu ý là âm /s/, KHÔNG đọc thành 'ek-spresso')."
+    },
+    {
+      "id": "pos_order_0204",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_adj",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "salads",
+        "work",
+        "their",
+        "bring",
+        "to",
+        "they",
+        "homemade"
+      ],
+      "a": "They bring their homemade salads to work.",
+      "exp": "Tính từ sở hữu 'their' khớp với chủ ngữ 'They' và đứng trước cụm danh từ 'homemade salads'. Cụm 'to work' (không có 'the') mang nghĩa 'đi làm / tới chỗ làm'.",
+      "trans": "Họ mang salad tự làm ở nhà của mình tới chỗ làm."
+    },
+    {
+      "id": "pos_order_0205",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "whose_q",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "fridge",
+        "yogurt",
+        "is",
+        "strawberry",
+        "whose",
+        "this",
+        "inside",
+        "?"
+      ],
+      "a": "Whose strawberry yogurt is inside this fridge?",
+      "altAnswers": [
+        "Whose fridge is this strawberry yogurt inside?"
+      ],
+      "exp": "Câu hỏi sở hữu mở đầu bằng 'Whose + danh từ' ('Whose strawberry yogurt') làm chủ ngữ, theo sau trực tiếp là động từ 'is' và cụm nơi chốn 'inside this fridge'.",
+      "trans": "Hũ sữa chua dâu của ai ở trong chiếc tủ lạnh này thế?",
+      "tip": "Từ 'yogurt' trong tiếng Mỹ đọc /ˈjoʊɡərt/ (2 âm tiết, nhấn âm đầu, giữ rõ âm /r/ trước /t/)."
+    },
+    {
+      "id": "pos_order_0206",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "singular_s",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "in",
+        "crispy",
+        "mi",
+        "try",
+        "Hanoi",
+        "banh",
+        "Phong's"
+      ],
+      "a": "Try Phong's crispy banh mi in Hanoi.",
+      "altAnswers": [
+        "In Hanoi, try Phong's crispy banh mi."
+      ],
+      "exp": "Câu mệnh lệnh gợi ý mở đầu bằng động từ nguyên mẫu 'Try', theo sau là sở hữu cách 'Phong's + crispy banh mi' (bánh mì giòn của Phong). Cụm địa điểm 'in Hanoi' có thể đặt đầu hoặc cuối câu.",
+      "trans": "Hãy thử món bánh mì giòn của Phong ở Hà Nội nhé."
+    },
+    {
+      "id": "pos_order_0207",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_pronoun",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "receipt",
+        "crumpled",
+        "is",
+        "grocery",
+        "that",
+        "yours",
+        "?"
+      ],
+      "a": "Is that crumpled grocery receipt yours?",
+      "exp": "Câu hỏi Yes/No đảo 'Is' lên đầu, chủ ngữ là 'that crumpled grocery receipt', còn đại từ sở hữu 'yours' (không có dấu nháy đơn) đứng cuối câu thay cho 'your receipt'.",
+      "trans": "Tờ hóa đơn đi chợ bị vò nhàu kia có phải của bạn không?",
+      "tip": "Từ 'receipt' (hóa đơn) đọc /rɪˈsiːt/ (2 âm tiết, nhấn âm hai, chữ 'p' hoàn toàn CÂM)."
+    },
+    {
+      "id": "pos_order_0208",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_adj",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "for",
+        "mangoes",
+        "freezes",
+        "her",
+        "smoothies",
+        "she",
+        "sliced"
+      ],
+      "a": "She freezes her sliced mangoes for smoothies.",
+      "altAnswers": [
+        "She freezes sliced mangoes for her smoothies."
+      ],
+      "exp": "Tính từ sở hữu 'her' khớp với chủ ngữ 'She' và đứng ngay trước 'sliced mangoes' (xoài cắt lát của cô ấy). 'For smoothies' chỉ mục đích ở cuối câu.",
+      "trans": "Cô ấy cấp đông xoài cắt lát của mình để xay sinh tố."
+    },
+    {
+      "id": "pos_order_0209",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "homophone_trap",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "aroma",
+        "fast",
+        "hot",
+        "its",
+        "loses",
+        "pho",
+        "rich"
+      ],
+      "a": "Hot pho loses its rich aroma fast.",
+      "exp": "Tính từ sở hữu 'its' (không có dấu nháy đơn, khác với 'it's' = 'it is') đứng trước 'rich aroma' để chỉ mùi thơm đậm đà của bát phở nóng.",
+      "trans": "Phở nóng mất mùi thơm đậm đà rất nhanh.",
+      "tip": "Từ 'aroma' (hương thơm) đọc /əˈroʊmə/ (3 âm tiết, nhấn âm hai, hai âm còn lại giảm nhẹ thành /ə/)."
+    },
+    {
+      "id": "pos_order_0210",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_pronoun",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "ours",
+        "pretzel",
+        "warm",
+        "are",
+        "both",
+        "baskets"
+      ],
+      "a": "Both warm pretzel baskets are ours.",
+      "exp": "Chủ ngữ số nhiều 'Both warm pretzel baskets' đi với 'are', và đại từ sở hữu 'ours' đứng một mình cuối câu (không thêm dấu nháy đơn, không lặp lại danh từ 'baskets').",
+      "trans": "Cả hai giỏ bánh quy xoắn ấm đều là của tụi mình."
+    },
+    {
+      "id": "pos_order_0211",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "homophone_trap",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "toast",
+        "butter",
+        "wipe",
+        "making",
+        "before",
+        "your",
+        "knife"
+      ],
+      "a": "Wipe your butter knife before making toast.",
+      "altAnswers": [
+        "Before making toast, wipe your butter knife."
+      ],
+      "exp": "Tính từ sở hữu 'your' (đừng nhầm với 'you're') đứng trước danh từ ghép 'butter knife' (dao phết bơ). Cụm thời gian 'before making toast' có thể đặt đầu hoặc cuối câu.",
+      "trans": "Hãy lau sạch dao phết bơ của bạn trước khi làm bánh mì nướng.",
+      "tip": "Từ 'butter' trong tiếng Anh Mỹ đọc /ˈbʌɾər/ (2 âm tiết, 'tt' bật flap /ɾ/ nhẹ như 'd' nhanh, rõ âm /r/ cuối)."
+    },
+    {
+      "id": "pos_order_0212",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "singular_s",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "bread",
+        "roasted",
+        "enjoyed",
+        "garlic",
+        "everyone",
+        "Grandpa's"
+      ],
+      "a": "Everyone enjoyed Grandpa's roasted garlic bread.",
+      "exp": "Sở hữu cách số ít 'Grandpa's' đứng trước cụm danh từ 'roasted garlic bread' (bánh mì bơ tỏi nướng của ông). 'Roasted' bổ nghĩa trước 'garlic bread'.",
+      "trans": "Mọi người đều rất thích món bánh mì tỏi nướng của ông."
+    },
+    {
+      "id": "pos_order_0213",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_pronoun",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "mine",
+        "tea",
+        "without",
+        "is",
+        "green",
+        "the",
+        "sugar",
+        "hot"
+      ],
+      "a": "The hot green tea without sugar is mine.",
+      "exp": "Cụm chủ ngữ 'The hot green tea without sugar' dùng động từ số ít 'is', còn đại từ sở hữu 'mine' đứng độc lập cuối câu thay cho 'my tea'.",
+      "trans": "Ly trà xanh nóng không đường là của tôi.",
+      "tip": "Từ 'sugar' đọc /ˈʃʊɡər/ (2 âm tiết, nhấn âm đầu, mở đầu bằng âm /ʃ/ như 'sh', KHÔNG đọc /s/)."
+    },
+    {
+      "id": "pos_order_0214",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "whose_q",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "good",
+        "cup",
+        "spicy",
+        "whose",
+        "so",
+        "smells",
+        "noodle",
+        "?"
+      ],
+      "a": "Whose spicy noodle cup smells so good?",
+      "exp": "Từ để hỏi sở hữu 'Whose' đi liền với cụm danh từ 'spicy noodle cup' làm chủ ngữ câu hỏi, theo sau là động từ liên kết 'smells' + tính từ 'so good' (không dùng 'well').",
+      "trans": "Ly mì cay của ai mà thơm nức thế?"
+    },
+    {
+      "id": "pos_order_0215",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_adj",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "cookies",
+        "his",
+        "raisin",
+        "baked",
+        "oatmeal",
+        "he",
+        "signature"
+      ],
+      "a": "He baked his signature oatmeal raisin cookies.",
+      "exp": "Tính từ sở hữu 'his' khớp với chủ ngữ 'He' và đứng đầu cụm tân ngữ trước 'signature oatmeal raisin cookies' (bánh quy yến mạch nho khô tủ của cậu ấy).",
+      "trans": "Cậu ấy đã nướng món bánh quy yến mạch nho khô tủ của mình.",
+      "tip": "Từ 'raisin' (nho khô) đọc /ˈreɪzən/ (2 âm tiết, nhấn âm đầu, 's' đọc hữu thanh /z/)."
+    },
+    {
+      "id": "pos_order_0216",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "plural_s_apos",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "waffles",
+        "vendors'",
+        "loved",
+        "fresh",
+        "both",
+        "we",
+        "coconut"
+      ],
+      "a": "We loved both vendors' fresh coconut waffles.",
+      "exp": "'Both' đi với danh từ số nhiều sở hữu cách 'vendors'' (dấu nháy đơn sau '-s'), đứng ngay trước cụm 'fresh coconut waffles' (bánh kẹp dừa tươi của cả hai người bán).",
+      "trans": "Tụi mình thích bánh kẹp dừa tươi của cả hai cô bán hàng."
+    },
+    {
+      "id": "pos_order_0217",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "singular_s",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "tomatoes",
+        "organic",
+        "farmer's",
+        "Dad",
+        "cherry",
+        "trusts",
+        "that"
+      ],
+      "a": "Dad trusts that farmer's organic cherry tomatoes.",
+      "altAnswers": [
+        "Dad trusts that organic farmer's cherry tomatoes."
+      ],
+      "exp": "Cụm 'that farmer's' là sở hữu cách số ít đứng trước 'organic cherry tomatoes' (cà chua bi hữu cơ của bác nông dân đó).",
+      "trans": "Bố tin tưởng món cà chua bi hữu cơ của bác nông dân đó.",
+      "tip": "Từ 'tomatoes' trong tiếng Mỹ đọc /təˈmeɪɾoʊz/ (3 âm tiết, nguyên âm đôi /eɪ/ và chữ 't' thứ hai bật flap /ɾ/)."
+    },
+    {
+      "id": "pos_order_0218",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_pronoun",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "juice",
+        "are",
+        "chilled",
+        "theirs",
+        "bottles",
+        "those",
+        "cucumber"
+      ],
+      "a": "Those chilled cucumber juice bottles are theirs.",
+      "exp": "Đại từ sở hữu 'theirs' đứng độc lập cuối câu sau 'are' để thay cho 'their bottles', khớp với chủ ngữ số nhiều 'Those chilled cucumber juice bottles'.",
+      "trans": "Mấy chai nước ép dưa leo ướp lạnh kia là của họ."
+    },
+    {
+      "id": "pos_order_0219",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_adj",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "outside",
+        "wicker",
+        "basket",
+        "rain",
+        "our",
+        "soaked",
+        "picnic"
+      ],
+      "a": "Rain soaked our wicker picnic basket outside.",
+      "altAnswers": [
+        "Outside, rain soaked our wicker picnic basket."
+      ],
+      "exp": "Tính từ sở hữu 'our' đứng trước 'wicker picnic basket' (giỏ mây dã ngoại của tụi mình). Trạng từ nơi chốn 'outside' có thể đặt cuối câu hoặc đầu câu sau dấu phẩy.",
+      "trans": "Mưa làm ướt sũng giỏ mây dã ngoại của tụi mình ngoài trời.",
+      "tip": "Từ 'wicker' (đan bằng mây/liễu gai) đọc /ˈwɪkər/ (2 âm tiết, nhấn âm đầu, giữ rõ âm /r/ cuối)."
+    },
+    {
+      "id": "pos_order_0220",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "whose_q",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "online",
+        "viral",
+        "nacho",
+        "whose",
+        "went",
+        "cheesy",
+        "recipe",
+        "?"
+      ],
+      "a": "Whose cheesy nacho recipe went viral online?",
+      "exp": "'Whose cheesy nacho recipe' (công thức nacho phô mai của ai) làm chủ ngữ câu hỏi, theo sau là cụm động từ cố định 'went viral' (lan truyền rầm rộ) và 'online'.",
+      "trans": "Công thức nacho phô mai của ai đã gây sốt trên mạng thế?"
+    },
+    {
+      "id": "pos_order_0221",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "whose_q",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "stove",
+        "wooden",
+        "fell",
+        "whose",
+        "behind",
+        "the",
+        "spatula",
+        "?"
+      ],
+      "a": "Whose wooden spatula fell behind the stove?",
+      "exp": "Câu hỏi chủ ngữ với 'Whose + danh từ' ('Whose wooden spatula') không cần trợ động từ 'did', mà đi thẳng với động từ quá khứ 'fell'.",
+      "trans": "Cái xẻng lật bằng gỗ của ai rơi ra sau bếp thế?",
+      "tip": "Từ 'spatula' (xẻng/phới lật thức ăn) đọc /ˈspætʃələ/ (3 âm tiết, nhấn âm đầu, 'tu' đọc thành /tʃə/)."
+    },
+    {
+      "id": "pos_order_0222",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "plural_s_apos",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "boxes",
+        "girls'",
+        "sorted",
+        "Mom",
+        "metal",
+        "both",
+        "lunch"
+      ],
+      "a": "Mom sorted both girls' metal lunch boxes.",
+      "exp": "'Both' xác định số nhiều nên dùng sở hữu cách 'girls'' (nháy đơn sau '-s') đứng trước 'metal lunch boxes' (hộp cơm trưa kim loại của cả hai cô con gái).",
+      "trans": "Mẹ đã sắp xếp gọn hộp cơm trưa kim loại của cả hai bé gái."
+    },
+    {
+      "id": "pos_order_0223",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "plural_s_apos",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "tonight",
+        "service",
+        "cheerful",
+        "guests",
+        "both",
+        "praised",
+        "waiters'",
+        "table"
+      ],
+      "a": "Guests praised both waiters' cheerful table service tonight.",
+      "altAnswers": [
+        "Tonight, guests praised both waiters' cheerful table service."
+      ],
+      "exp": "'Both waiters'' (sở hữu cách số nhiều, dấu nháy đơn đặt sau '-s') bổ nghĩa cho 'cheerful table service'. Trạng từ thời gian 'tonight' đứng cuối câu hoặc đầu câu đều tự nhiên.",
+      "trans": "Thực khách tối nay khen ngợi phong cách phục vụ bàn niềm nở của cả hai bạn phục vụ.",
+      "tip": "Từ 'waiters'' trong tiếng Mỹ đọc /ˈweɪɾərz/ (2 âm tiết, chữ 't' bật flap /ɾ/ nhẹ, rõ âm /rz/ cuối)."
+    },
+    {
+      "id": "pos_order_0224",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "ending_s_name",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "lunch",
+        "before",
+        "bowl",
+        "James's",
+        "touched",
+        "grilled",
+        "nobody",
+        "salmon"
+      ],
+      "a": "Nobody touched James's grilled salmon bowl before lunch.",
+      "altAnswers": [
+        "Before lunch, nobody touched James's grilled salmon bowl."
+      ],
+      "exp": "Tên riêng số ít kết thúc bằng '-s' ('James') thêm ''s' thành 'James's' (đọc /ˈdʒeɪmzɪz/) đứng trước 'grilled salmon bowl'. Cụm 'before lunch' có thể đặt đầu hoặc cuối câu.",
+      "trans": "Không ai đụng vào tô cá hồi nướng của James trước giờ ăn trưa cả."
+    },
+    {
+      "id": "pos_order_0225",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "irreg_plural_s",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "choices",
+        "tracks",
+        "salad",
+        "the",
+        "daily",
+        "campus",
+        "people's",
+        "cafeteria"
+      ],
+      "a": "The campus cafeteria tracks people's daily salad choices.",
+      "altAnswers": [
+        "The campus cafeteria tracks people's salad choices daily.",
+        "Daily, the campus cafeteria tracks people's salad choices."
+      ],
+      "exp": "Danh từ số nhiều bất quy tắc 'people' thêm ''s' ('people's', không phải 'peoples'') đứng trước 'salad choices'. Chủ ngữ số ít 'The campus cafeteria' đi với động từ 'tracks'; 'daily' có thể làm tính từ ('daily salad choices') hoặc trạng từ cuối/đầu câu.",
+      "trans": "Căn-tin trong khuôn viên trường theo dõi lựa chọn salad hằng ngày của mọi người.",
+      "tip": "Từ 'cafeteria' trong tiếng Mỹ đọc /ˌkæfəˈtɪriə/ (5 âm tiết, nhấn mạnh âm ba /ˈtɪr/, rõ âm /r/)."
+    },
+    {
+      "id": "pos_order_0226",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "time_duration",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "mix",
+        "worth",
+        "days'",
+        "packed",
+        "two",
+        "of",
+        "we",
+        "trail"
+      ],
+      "a": "We packed two days' worth of trail mix.",
+      "exp": "Cụm chỉ lượng thời gian số nhiều đi với 'worth' dùng dấu nháy đơn sau '-s': 'two days' worth of trail mix' (đủ hạt trộn ăn vặt cho hai ngày). Không dùng 'two day's'.",
+      "trans": "Tụi mình đã đóng gói đủ hạt trộn ăn vặt cho hai ngày."
+    },
+    {
+      "id": "pos_order_0227",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "standalone_place",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "morning",
+        "at",
+        "smoked",
+        "the",
+        "I",
+        "butcher's",
+        "bought",
+        "sausage",
+        "this"
+      ],
+      "a": "I bought smoked sausage at the butcher's this morning.",
+      "altAnswers": [
+        "This morning, I bought smoked sausage at the butcher's.",
+        "I bought smoked sausage this morning at the butcher's."
+      ],
+      "exp": "Sở hữu cách độc lập 'at the butcher's' mang nghĩa 'tại tiệm thịt' (lược bỏ 'shop'). Cụm thời gian 'this morning' có thể đặt ở cuối câu hoặc đầu câu kèm dấu phẩy.",
+      "trans": "Sáng nay tôi đã mua xúc xích hun khói ở tiệm thịt.",
+      "tip": "Từ 'sausage' (xúc xích) trong tiếng Mỹ đọc /ˈsɔːsɪdʒ/ (2 âm tiết, nhấn âm đầu, kết thúc bằng âm /dʒ/)."
+    },
+    {
+      "id": "pos_order_0228",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_own",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "workouts",
+        "own",
+        "after",
+        "brown",
+        "measures",
+        "his",
+        "rice",
+        "he"
+      ],
+      "a": "He measures his own brown rice after workouts.",
+      "altAnswers": [
+        "After workouts, he measures his own brown rice."
+      ],
+      "exp": "Cụm 'his own brown rice' (tính từ sở hữu + own + danh từ) nhấn mạnh anh ấy tự cân đo phần cơm gạo lứt của riêng mình. Cụm 'after workouts' đặt đầu hoặc cuối câu đều đúng.",
+      "trans": "Anh ấy tự cân phần gạo lứt của riêng mình sau các buổi tập."
+    },
+    {
+      "id": "pos_order_0229",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "homophone_trap",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "indoors",
+        "carts",
+        "dark",
+        "catering",
+        "moving",
+        "they're",
+        "before",
+        "their"
+      ],
+      "a": "They're moving their catering carts indoors before dark.",
+      "altAnswers": [
+        "Before dark, they're moving their catering carts indoors."
+      ],
+      "exp": "Phân biệt hai từ đồng âm: 'They're' (= They are) làm chủ ngữ + trợ động từ cho 'moving', còn 'their' là tính từ sở hữu đứng trước 'catering carts'.",
+      "trans": "Họ đang đẩy mấy xe phục vụ tiệc của mình vào trong nhà trước khi trời tối.",
+      "tip": "Từ 'catering' (dịch vụ nấu tiệc) trong tiếng Mỹ đọc /ˈkeɪɾərɪŋ/ (3 âm tiết, nhấn âm đầu, 't' bật flap /ɾ/)."
+    },
+    {
+      "id": "pos_order_0230",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "double_poss",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "food",
+        "documentaries",
+        "of",
+        "films",
+        "a",
+        "mine",
+        "street",
+        "cousin"
+      ],
+      "a": "A cousin of mine films street food documentaries.",
+      "exp": "Cấu trúc sở hữu kép 'A cousin of mine' (một người anh/chị/em họ của tôi) dùng đại từ sở hữu 'mine' sau 'of'. Lưu ý động từ 'films' (quay phim) chia ngôi thứ ba số ít.",
+      "trans": "Một người anh họ của tôi quay phim tài liệu về ẩm thực đường phố."
+    },
+    {
+      "id": "pos_order_0231",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_own",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "window",
+        "basil",
+        "own",
+        "trim",
+        "the",
+        "my",
+        "I",
+        "plants",
+        "beside"
+      ],
+      "a": "I trim my own basil plants beside the window.",
+      "altAnswers": [
+        "Beside the window, I trim my own basil plants.",
+        "I trim the basil plants beside my own window.",
+        "Beside my own window, I trim the basil plants."
+      ],
+      "exp": "'My own basil plants' dùng cấu trúc 'tính từ sở hữu + own + danh từ' để nhấn mạnh cây húng quế tự trồng. Cụm vị trí 'beside the window' có thể đứng đầu hoặc cuối câu.",
+      "trans": "Tôi tự tỉa mấy chậu húng quế của riêng mình bên cửa sổ.",
+      "tip": "Từ 'basil' (húng quế) trong tiếng Mỹ đọc /ˈbeɪzəl/ (2 âm tiết, nguyên âm đôi /eɪ/, khác giọng Anh–Anh /ˈbæzəl/)."
+    },
+    {
+      "id": "pos_order_0232",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "irreg_plural_s",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "menu",
+        "offer",
+        "pancake",
+        "diners",
+        "do",
+        "children's",
+        "most",
+        "a",
+        "?"
+      ],
+      "a": "Do most diners offer a children's pancake menu?",
+      "exp": "Câu hỏi hiện tại đơn với chủ ngữ số nhiều 'most diners' dùng 'Do + most diners + offer (nguyên mẫu)'. Danh từ số nhiều bất quy tắc 'children' thêm ''s' thành 'children's' đứng trước 'pancake menu'.",
+      "trans": "Hầu hết các quán ăn bình dân có thực đơn bánh pancake cho trẻ em không?"
+    },
+    {
+      "id": "pos_order_0233",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "ending_s_name",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "pie",
+        "spinach",
+        "split",
+        "during",
+        "Lucas's",
+        "we",
+        "flaky",
+        "lunch"
+      ],
+      "a": "We split Lucas's flaky spinach pie during lunch.",
+      "altAnswers": [
+        "During lunch, we split Lucas's flaky spinach pie."
+      ],
+      "exp": "Tên riêng tận cùng bằng '-s' ('Lucas') thêm ''s' thành 'Lucas's' trước cụm 'flaky spinach pie' (bánh nướng rau chân vịt vỏ giòn xốp của Lucas).",
+      "trans": "Tụi mình đã chia nhau chiếc bánh nướng rau chân vịt giòn xốp của Lucas trong bữa trưa.",
+      "tip": "Tên sở hữu 'Lucas's' đọc thêm một âm tiết thành /ˈluːkəsɪz/ (3 âm tiết, nhấn âm đầu)."
+    },
+    {
+      "id": "pos_order_0234",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "double_poss",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "everyone",
+        "recipe",
+        "hers",
+        "delighted",
+        "that",
+        "of",
+        "cookie",
+        "ginger"
+      ],
+      "a": "That ginger cookie recipe of hers delighted everyone.",
+      "exp": "Cụm sở hữu kép 'That ginger cookie recipe of hers' (công thức bánh quy gừng đó của cô ấy) dùng đại từ sở hữu 'hers' sau 'of' và làm chủ ngữ cho động từ 'delighted'.",
+      "trans": "Công thức bánh quy gừng đó của cô ấy khiến ai cũng thích mê."
+    },
+    {
+      "id": "pos_order_0235",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "plural_s_apos",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "garlic",
+        "faintly",
+        "all",
+        "of",
+        "smelled",
+        "six",
+        "aprons",
+        "students'",
+        "roasted"
+      ],
+      "a": "All six students' aprons smelled faintly of roasted garlic.",
+      "altAnswers": [
+        "All six students' aprons faintly smelled of roasted garlic."
+      ],
+      "exp": "'All six' chỉ số nhiều nên 'students'' đặt dấu nháy đơn sau '-s'. Cụm động từ 'smell of + danh từ' diễn tả 'có mùi của thứ gì' ('smelled faintly of roasted garlic').",
+      "trans": "Tạp dề của cả sáu sinh viên đều thoang thoảng mùi tỏi nướng.",
+      "tip": "Từ 'aprons' (tạp dề) đọc /ˈeɪprənz/ (2 âm tiết, nhấn âm đầu với nguyên âm đôi /eɪ/, kết thúc bằng /z/)."
+    },
+    {
+      "id": "pos_order_0236",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "standalone_place",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "soup",
+        "by",
+        "steaming",
+        "stopped",
+        "for",
+        "pumpkin",
+        "we",
+        "Grandma's"
+      ],
+      "a": "We stopped by Grandma's for steaming pumpkin soup.",
+      "exp": "'Grandma's' là sở hữu cách độc lập chỉ 'nhà của bà' (lược bỏ 'house') sau cụm động từ 'stopped by' (ghé ngang qua).",
+      "trans": "Tụi mình ghé qua nhà bà ăn súp bí đỏ nóng hổi."
+    },
+    {
+      "id": "pos_order_0237",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "time_duration",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "beans",
+        "supply",
+        "month's",
+        "ordered",
+        "roasted",
+        "of",
+        "they",
+        "espresso",
+        "a"
+      ],
+      "a": "They ordered a month's supply of roasted espresso beans.",
+      "exp": "Cụm thời gian số ít 'a month' thêm ''s' trước 'supply of' ('a month's supply of roasted espresso beans' = lượng hạt espresso rang đủ dùng một tháng).",
+      "trans": "Họ đã đặt mua lượng hạt cà phê espresso rang đủ dùng cho một tháng.",
+      "tip": "Từ 'supply' (nguồn cung/lượng dự trữ) đọc /səˈplaɪ/ (2 âm tiết, nhấn âm hai, nguyên âm đôi /aɪ/)."
+    },
+    {
+      "id": "pos_order_0238",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "irreg_plural_s",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "guide",
+        "follows",
+        "nutrition",
+        "our",
+        "women's",
+        "that",
+        "club",
+        "rowing"
+      ],
+      "a": "Our club follows that women's rowing nutrition guide.",
+      "altAnswers": [
+        "That club follows our women's rowing nutrition guide.",
+        "Our rowing club follows that women's nutrition guide.",
+        "That rowing club follows our women's nutrition guide.",
+        "Our women's rowing club follows that nutrition guide.",
+        "That women's rowing club follows our nutrition guide.",
+        "Our women's club follows that rowing nutrition guide.",
+        "That women's club follows our rowing nutrition guide."
+      ],
+      "exp": "Danh từ số nhiều bất quy tắc 'women' thêm ''s' thành 'women's' (không phải 'womens'') trước 'rowing nutrition guide'. Hai từ hạn định 'our' và 'that' có thể đổi chỗ đúng ngữ pháp.",
+      "trans": "Câu lạc bộ của tụi mình làm theo cẩm nang dinh dưỡng chèo thuyền nữ đó."
+    },
+    {
+      "id": "pos_order_0239",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "joint_separate",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "noon",
+        "around",
+        "starts",
+        "barbecue",
+        "and",
+        "Lily's",
+        "Sam",
+        "backyard"
+      ],
+      "a": "Sam and Lily's backyard barbecue starts around noon.",
+      "exp": "Sở hữu CHUNG một buổi tiệc nướng chỉ thêm ''s' vào tên người thứ hai: 'Sam and Lily's backyard barbecue' (đi với động từ số ít 'starts').",
+      "trans": "Tiệc nướng sân sau của Sam và Lily bắt đầu khoảng buổi trưa.",
+      "tip": "Từ 'barbecue' đọc /ˈbɑːrbɪkjuː/ (3 âm tiết, nhấn âm đầu, giữ rõ âm /r/ kiểu Mỹ)."
+    },
+    {
+      "id": "pos_order_0240",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "homophone_trap",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "Austin",
+        "battle",
+        "live",
+        "noodle",
+        "who's",
+        "in",
+        "tomorrow's",
+        "filming",
+        "?"
+      ],
+      "a": "Who's filming tomorrow's live noodle battle in Austin?",
+      "exp": "Câu hỏi mở đầu bằng 'Who's' (= Who is) đi với V-ing 'filming' (không dùng 'Whose'), còn 'tomorrow's' là sở hữu cách thời gian đứng trước 'live noodle battle'.",
+      "trans": "Ai sẽ quay cuộc thi nấu mì trực tiếp ngày mai ở Austin thế?"
+    },
+    {
+      "id": "pos_order_0241",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_own",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "Sunday",
+        "and",
+        "every",
+        "celery",
+        "own",
+        "her",
+        "chops",
+        "carrots",
+        "she"
+      ],
+      "a": "She chops her own carrots and celery every Sunday.",
+      "altAnswers": [
+        "She chops her own celery and carrots every Sunday.",
+        "Every Sunday, she chops her own carrots and celery.",
+        "Every Sunday, she chops her own celery and carrots."
+      ],
+      "exp": "'Her own' nhấn mạnh cô ấy tự cắt rau củ riêng ('carrots and celery' có thể đảo thứ tự). Cụm tần suất 'every Sunday' đặt cuối câu hoặc đầu câu đều tự nhiên.",
+      "trans": "Chủ nhật nào cô ấy cũng tự cắt cà rốt và cần tây của riêng mình.",
+      "tip": "Từ 'celery' (cần tây) trong tiếng Mỹ đọc /ˈseləri/ (3 âm tiết, nhấn âm đầu, rõ âm /r/ cuối)."
+    },
+    {
+      "id": "pos_order_0242",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "ending_s_name",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "recipe",
+        "mango",
+        "asked",
+        "Carlos's",
+        "salsa",
+        "for",
+        "everyone",
+        "tangy"
+      ],
+      "a": "Everyone asked for Carlos's tangy mango salsa recipe.",
+      "exp": "Tên riêng tận cùng bằng '-s' ('Carlos') thêm ''s' thành 'Carlos's' (giữ nguyên chữ 's' gốc). Cụm động từ 'ask for' nghĩa là 'xin / hỏi xin'.",
+      "trans": "Mọi người đều xin công thức sốt salsa xoài chua thanh của Carlos."
+    },
+    {
+      "id": "pos_order_0243",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "inanimate_of",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "towel",
+        "teapot",
+        "a",
+        "of",
+        "the",
+        "porcelain",
+        "with",
+        "wipe",
+        "top",
+        "the"
+      ],
+      "a": "Wipe the top of the porcelain teapot with a towel.",
+      "altAnswers": [
+        "Wipe the top of a porcelain teapot with the towel."
+      ],
+      "exp": "Với vị trí của đồ vật vô tri ('phía trên của ấm trà sứ'), dùng cấu trúc 'the top of the porcelain teapot'. Cụm 'with a towel' chỉ dụng cụ đứng cuối câu.",
+      "trans": "Hãy lau mặt trên của ấm trà sứ bằng khăn.",
+      "tip": "Từ 'porcelain' (sứ) đọc /ˈpɔːrsəlɪn/ (3 âm tiết, nhấn âm đầu, chữ 'c' đọc mềm thành /s/)."
+    },
+    {
+      "id": "pos_order_0244",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "compound_poss",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "asking",
+        "else's",
+        "takeout",
+        "should",
+        "without",
+        "nobody",
+        "bag",
+        "someone",
+        "labeled",
+        "open"
+      ],
+      "a": "Nobody should open someone else's labeled takeout bag without asking.",
+      "altAnswers": [
+        "Without asking, nobody should open someone else's labeled takeout bag."
+      ],
+      "exp": "Trong cụm đại từ bất định 'someone else', dấu ''s' đặt ở từ cuối cùng: 'someone else's'. Lưu ý 'should + open' (nguyên mẫu) và 'without + V-ing' ('without asking').",
+      "trans": "Không ai nên mở túi đồ ăn mang về đã dán tên của người khác mà không hỏi trước."
+    },
+    {
+      "id": "pos_order_0245",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "double_poss",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "class",
+        "kimchi",
+        "a",
+        "recipe",
+        "David's",
+        "tested",
+        "after",
+        "of",
+        "we",
+        "fermented"
+      ],
+      "a": "We tested a fermented kimchi recipe of David's after class.",
+      "altAnswers": [
+        "After class, we tested a fermented kimchi recipe of David's."
+      ],
+      "exp": "Cấu trúc sở hữu kép 'a + danh từ + of + tên riêng có 's' ('a fermented kimchi recipe of David's' = một công thức kim chi lên men của David). Cụm 'after class' đặt đầu hoặc cuối câu đều đúng.",
+      "trans": "Tụi mình đã thử một công thức kim chi lên men của David sau giờ học.",
+      "tip": "Từ 'fermented' (lên men) trong tiếng Mỹ đọc /fərˈmentɪd/ (3 âm tiết, nhấn âm hai, giữ rõ âm /r/ ở âm đầu)."
+    },
+    {
+      "id": "pos_order_0246",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "joint_separate",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "tea",
+        "tins",
+        "Kate's",
+        "and",
+        "weighed",
+        "lotus",
+        "separate",
+        "of",
+        "Ryan's",
+        "customs"
+      ],
+      "a": "Customs weighed Kate's and Ryan's separate tins of lotus tea.",
+      "altAnswers": [
+        "Customs weighed Ryan's and Kate's separate tins of lotus tea."
+      ],
+      "exp": "Sở hữu RIÊNG ('separate tins') yêu cầu thêm ''s' ở cả hai tên ('Kate's and Ryan's' hoặc đảo thành 'Ryan's and Kate's'). 'Customs' (hải quan) ở đây làm chủ ngữ không cần 'the'.",
+      "trans": "Hải quan đã cân các hộp trà sen riêng của Kate và Ryan."
+    },
+    {
+      "id": "pos_order_0247",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "inanimate_of",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "carton",
+        "expiration",
+        "the",
+        "on",
+        "of",
+        "date",
+        "check",
+        "printed",
+        "the",
+        "bottom",
+        "the"
+      ],
+      "a": "Check the expiration date printed on the bottom of the carton.",
+      "exp": "Với vị trí đáy hộp (đồ vật vô tri), dùng cấu trúc 'the bottom of the carton'. Phân từ quá khứ 'printed' rút gọn mệnh đề quan hệ bị động ('that is printed').",
+      "trans": "Hãy kiểm tra hạn sử dụng được in ở đáy hộp.",
+      "tip": "Từ 'bottom' trong tiếng Anh Mỹ đọc /ˈbɑːɾəm/ (2 âm tiết, nhấn âm đầu, 'tt' bật flap /ɾ/ mềm như 'd' nhanh)."
+    },
+    {
+      "id": "pos_order_0248",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "compound_poss",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "hikes",
+        "oat",
+        "my",
+        "during",
+        "brother-in-law's",
+        "keep",
+        "full",
+        "bars",
+        "long",
+        "us",
+        "homemade"
+      ],
+      "a": "My brother-in-law's homemade oat bars keep us full during long hikes.",
+      "altAnswers": [
+        "During long hikes, my brother-in-law's homemade oat bars keep us full."
+      ],
+      "exp": "Danh từ ghép 'brother-in-law' đặt ''s' ở cuối cụm: 'brother-in-law's'. Chủ ngữ số nhiều 'homemade oat bars' đi với động từ 'keep' + 'us full' (giữ cho chúng tôi no).",
+      "trans": "Mấy thanh yến mạch tự làm của anh rể tôi giúp tụi mình no lâu trong những chuyến leo núi dài."
+    },
+    {
+      "id": "pos_order_0249",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "double_poss",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "theirs",
+        "visited",
+        "diner",
+        "before",
+        "we",
+        "home",
+        "of",
+        "a",
+        "cozy",
+        "heading",
+        "waterfront"
+      ],
+      "a": "Before heading home, we visited a cozy waterfront diner of theirs.",
+      "altAnswers": [
+        "We visited a cozy waterfront diner of theirs before heading home."
+      ],
+      "exp": "Cấu trúc sở hữu kép 'a cozy waterfront diner of theirs' dùng đại từ sở hữu 'theirs' sau 'of'. Mệnh đề rút gọn 'Before heading home' đứng đầu câu cần dấu phẩy ngăn cách.",
+      "trans": "Trước khi về nhà, tụi mình ghé một quán ăn ven bờ ấm cúng quen thuộc của họ.",
+      "tip": "Từ 'waterfront' (ven bờ sông/biển) đọc /ˈwɔːɾərfrʌnt/ (3 âm tiết, nhấn âm đầu, chữ 't' đầu bật flap /ɾ/)."
+    },
+    {
+      "id": "pos_order_0250",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "homophone_trap",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "berries",
+        "feature",
+        "Portland",
+        "we",
+        "whose",
+        "watching",
+        "baker",
+        "pies",
+        "a",
+        "love",
+        "seasonal"
+      ],
+      "a": "We love watching a Portland baker whose pies feature seasonal berries.",
+      "exp": "Mệnh đề quan hệ sở hữu dùng 'whose + danh từ' ('whose pies' — người thợ làm bánh CÓ những chiếc bánh nướng dùng quả mọng theo mùa), không dùng 'who's'.",
+      "trans": "Tụi mình rất thích xem một thợ làm bánh ở Portland có những chiếc bánh pie làm từ quả mọng theo mùa."
     }
   ]
 }

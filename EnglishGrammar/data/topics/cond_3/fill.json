@@ -3307,6 +3307,853 @@
       "exp": "Đảo ngữ phủ định điều kiện loại 3 đặt 'not' NGAY SAU chủ ngữ trước V3: 'Had + S + not + V3' → 'not switched' (= If our smart-home hub hadn't switched...). Thực tế là bộ điều khiển nhà thông minh đã tự chuyển sang chế độ tiết kiệm điện nên cảm biến vẫn hoạt động.",
       "trans": "Nếu bộ điều khiển nhà thông minh nhà mình không chuyển sang chế độ tiết kiệm điện trong lúc sụt áp ngắn hôm Chủ nhật thì cảm biến an ninh hành lang đã mất kết nối.",
       "tip": "Từ 'brownout' (/ˈbraʊnaʊt/, 2 âm tiết) chỉ tình trạng sụt áp hoặc mất điện nhẹ cục bộ ở Mỹ, nhẹ hơn 'blackout' (/ˈblækaʊt/, mất điện hoàn toàn)."
+    },
+    {
+      "id": "c3_fill_0201",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "if_pos",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If she ____ the oat milk to a slightly lower temperature, the foam on my cappuccino wouldn't have collapsed so quickly.",
+      "hint": "steam",
+      "a": "had steamed",
+      "altAnswers": [
+        "'d steamed"
+      ],
+      "exp": "Mệnh đề 'If' của câu điều kiện loại 3 chia quá khứ hoàn thành 'had + V3' → 'had steamed' (hoặc rút gọn ''d steamed' sau đại từ 'she'). Thực tế là nhân viên đánh sữa yến mạch hơi quá nóng nên lớp bọt ly cappuccino xẹp rất nhanh. Không dùng 'would have steamed' trong vế 'If'.",
+      "trans": "Nếu cô ấy đánh nóng sữa yến mạch ở nhiệt độ thấp hơn một chút thì lớp bọt trên ly cappuccino của mình đã không xẹp nhanh thế.",
+      "tip": "Từ 'cappuccino' (/ˌkæpəˈtʃiːnoʊ/, 4 âm tiết) nhấn chính ở âm thứ ba '-chi-' (/ˈtʃiː/), kết thúc bằng nguyên âm đôi /oʊ/ tròn môi."
+    },
+    {
+      "id": "c3_fill_0202",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "if_pos",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Why did the bottoms of our homemade flatbreads turn out pale and chewy?\nB: My bad! If I ____ the baking sheet inside the oven first, the crusts would have crisped right up.",
+      "hint": "preheat",
+      "a": "had preheated",
+      "altAnswers": [
+        "'d preheated"
+      ],
+      "exp": "Vế kết quả có 'would have crisped', nên vế 'If' chia quá khứ hoàn thành 'had + V3' → 'had preheated' (rút gọn: ''d preheated'). Thực tế là người nói chưa làm nóng khay nướng sẵn trong lò nên đế bánh mì dẹt bị nhạt màu và dai.",
+      "trans": "A: Sao mặt dưới mấy chiếc bánh mì dẹt nhà làm lại nhạt màu và dai thế?\nB: Lỗi của mình! Nếu mình làm nóng trước khay nướng trong lò thì vỏ bánh đã giòn rụm ngay rồi."
+    },
+    {
+      "id": "c3_fill_0203",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "if_pos",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Sam and I ____ the pita rounds in foil before guests arrived, the falafel wraps would have folded without tearing.",
+      "hint": "warm",
+      "a": "had warmed",
+      "altAnswers": [
+        "'d warmed"
+      ],
+      "exp": "Điều kiện loại 3 dùng 'had + V3' ở mệnh đề 'If' cho mọi chủ ngữ → 'had warmed' (có thể rút gọn ''d warmed' sau 'Sam and I'). Thực tế là Sam và tôi chưa hâm ấm bánh pita trong giấy bạc trước khi khách đến nên lúc cuộn bánh bị rách.",
+      "trans": "Nếu Sam và mình hâm ấm bánh pita trong giấy bạc trước khi khách tới thì mấy cuộn falafel đã gói gọn mà không bị rách.",
+      "tip": "Từ 'pita' trong tiếng Anh Mỹ đọc là /ˈpiːɾə/ (2 âm tiết): nguyên âm dài /iː/ ở âm đầu và chữ 't' lướt thành âm vỗ /ɾ/."
+    },
+    {
+      "id": "c3_fill_0204",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "if_pos",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If our team lead ____ the private dining room by Monday, we wouldn't have squeezed around two tiny cafe tables with the client.",
+      "hint": "reserve",
+      "a": "had reserved",
+      "exp": "Với vế kết quả 'wouldn't have squeezed', mệnh đề 'If' phải chia quá khứ hoàn thành 'had + V3' → 'had reserved'. Thực tế là trưởng nhóm chưa đặt phòng ăn riêng trước thứ Hai nên cả đội phải ngồi chen quanh hai chiếc bàn nhỏ cùng khách hàng.",
+      "trans": "Nếu trưởng nhóm đặt trước phòng ăn riêng chậm nhất vào thứ Hai thì tụi mình đã không phải ngồi chen chúc quanh hai cái bàn quán cà phê nhỏ xíu cùng khách hàng."
+    },
+    {
+      "id": "c3_fill_0205",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "if_pos",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Ugh, why does my cold water taste faintly like peppermint during lecture?\nB: If you ____ your thermos right after yesterday's herbal tea, the flavor wouldn't have lingered.",
+      "hint": "rinse",
+      "a": "had rinsed",
+      "altAnswers": [
+        "'d rinsed"
+      ],
+      "exp": "Mệnh đề 'If' loại 3 chia 'had + V3' → 'had rinsed' (hoặc ''d rinsed' sau 'you'). Thực tế là hôm qua người nghe không tráng bình giữ nhiệt ngay sau khi uống trà thảo mộc nên hôm nay nước lọc vẫn còn thoang thoảng mùi bạc hà.",
+      "trans": "A: Trời ơi, sao nước lạnh của mình trong giờ giảng lại hơi có vị bạc hà thế này?\nB: Nếu cậu tráng bình giữ nhiệt ngay sau ly trà thảo mộc hôm qua thì mùi vị đã không bám lại đâu.",
+      "tip": "Từ 'thermos' (/ˈθɜːrməs/, 2 âm tiết) bắt đầu bằng âm /θ/ đặt đầu lưỡi nhẹ giữa hai răng và giữ âm /r/ cong lưỡi ở âm đầu."
+    },
+    {
+      "id": "c3_fill_0206",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "if_neg",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If we ____ overpriced airport sushi near Gate 14, we would have saved our appetite for fresh clam chowder in Seattle.",
+      "hint": "not / buy",
+      "a": "hadn't bought",
+      "altAnswers": [
+        "had not bought"
+      ],
+      "exp": "Phủ định mệnh đề 'If' loại 3 là 'hadn't + V3' (đầy đủ 'had not + V3'). V3 của 'buy' là 'bought' (buy – bought – bought) → 'hadn't bought'. Thực tế là chúng tôi đã mua sushi đắt đỏ gần cổng 14 nên tới Seattle không còn bụng ăn súp ngao tươi.",
+      "trans": "Nếu tụi mình không mua sushi sân bay đắt cắt cổ gần cổng 14 thì tụi mình đã để dành bụng cho món súp ngao tươi ở Seattle."
+    },
+    {
+      "id": "c3_fill_0207",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "if_neg",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Diego ____ that glass olive-oil bottle in aisle six, our quick grocery run would have taken under ten minutes.",
+      "hint": "not / drop",
+      "a": "hadn't dropped",
+      "altAnswers": [
+        "had not dropped"
+      ],
+      "exp": "Vế 'If' phủ định loại 3 dùng 'hadn't + V3' ('had not + V3'). Gấp đôi phụ âm 'p' của 'drop' → 'dropped'. Thực tế là Diego lỡ làm rơi chai dầu ô-liu thủy tinh ở lối đi số 6 nên chuyến đi siêu thị mất hơn mười phút.",
+      "trans": "Nếu Diego không làm rơi chai dầu ô-liu thủy tinh đó ở lối đi số sáu thì chuyến đi siêu thị nhanh của tụi mình đã tốn chưa đầy mười phút.",
+      "tip": "Từ 'bottle' (/ˈbɑːɾəl/, 2 âm tiết) trong tiếng Anh Mỹ có '-tt-' đọc thành âm vỗ nhanh /ɾ/, không bật /t/ mạnh như tiếng Anh Anh."
+    },
+    {
+      "id": "c3_fill_0208",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "if_neg",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: You looked pale getting off your bike after swim practice!\nB: Yeah, rookie mistake. If I ____ my post-swim brown-rice bowl, I wouldn't have felt dizzy.",
+      "hint": "not / skip",
+      "a": "hadn't skipped",
+      "altAnswers": [
+        "had not skipped"
+      ],
+      "exp": "Cấu trúc phủ định loại 3 sau 'If': 'hadn't + V3' (gấp đôi 'p' trong 'skip' → 'skipped'). Thực tế là người nói đã bỏ qua bữa cơm gạo lứt sau buổi bơi nên lúc đạp xe về bị chóng mặt.",
+      "trans": "A: Lúc bạn xuống xe đạp sau buổi tập bơi trông bạn xanh xao quá!\nB: Ừ, lỗi sơ đẳng luôn. Nếu mình không bỏ tô cơm gạo lứt sau khi bơi thì mình đã không thấy chóng mặt."
+    },
+    {
+      "id": "c3_fill_0209",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "if_neg",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Saturday's night market ____ its outdoor stalls during those gusty winds, we would have sipped hot ginger tea by the lake.",
+      "hint": "not / cancel",
+      "a": "hadn't canceled",
+      "altAnswers": [
+        "had not canceled"
+      ],
+      "exp": "Mệnh đề 'If' phủ định chia 'hadn't + V3' → 'hadn't canceled' (tiếng Anh Mỹ dùng một chữ 'l': 'canceled'). Thực tế là chợ đêm thứ Bảy đã hủy các gian hàng ngoài trời vì gió giật mạnh nên chúng tôi không ngồi ven hồ nhâm nhi trà gừng nóng được.",
+      "trans": "Nếu chợ đêm thứ Bảy không hủy các gian hàng ngoài trời trong đợt gió giật đó thì tụi mình đã nhâm nhi trà gừng nóng bên hồ rồi.",
+      "tip": "Từ 'ginger' (/ˈdʒɪndʒər/, 2 âm tiết) có cả hai chữ 'g' đều đọc là /dʒ/ (không đọc /ɡ/) và kết thúc bằng âm /r/ cong lưỡi."
+    },
+    {
+      "id": "c3_fill_0210",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "if_neg",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If that contestant ____ to switch on the oven timer, his peach tart wouldn't have charred during the semi-final.",
+      "hint": "not / forget",
+      "a": "hadn't forgotten",
+      "altAnswers": [
+        "had not forgotten"
+      ],
+      "exp": "Sau 'hadn't' phải dùng V3 của 'forget' là 'forgotten' (forget – forgot – forgotten), KHÔNG dùng 'forgot'. Thực tế là thí sinh chương trình nấu ăn đã quên bật hẹn giờ lò nướng nên bánh tart đào bị cháy xém trong vòng bán kết.",
+      "trans": "Nếu thí sinh đó không quên bật hẹn giờ lò nướng thì chiếc bánh tart đào của anh ấy đã không bị cháy xém trong vòng bán kết."
+    },
+    {
+      "id": "c3_fill_0211",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "result_pos",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If we had bought a fine-mesh strainer last month, we ____ so much effort rinsing quinoa every evening.",
+      "hint": "save",
+      "a": "would have saved",
+      "altAnswers": [
+        "would've saved",
+        "'d have saved"
+      ],
+      "exp": "Mệnh đề 'If' ở quá khứ hoàn thành ('had bought'), nên vế kết quả loại 3 chia 'would have + V3' → 'would have saved' (rút gọn tự nhiên: 'would've saved' hoặc ''d have saved' sau 'we'). Thực tế là tháng trước chúng tôi chưa mua rây lọc mắt nhỏ nên tối nào đãi hạt diêm mạch cũng vất vả.",
+      "trans": "Nếu tháng trước tụi mình mua cái rây lọc mắt nhỏ thì tụi mình đã đỡ tốn bao nhiêu công sức rửa hạt diêm mạch mỗi tối.",
+      "tip": "Từ 'strainer' (/ˈstreɪnər/, 2 âm tiết) nhấn âm đầu; chú ý bật gọn cụm ba phụ âm đầu /str-/ và giữ âm /r/ cong lưỡi ở cuối."
+    },
+    {
+      "id": "c3_fill_0212",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "result_pos",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Was the Saigon iced milk coffee too sweet for your friend?\nB: A bit! If he had asked for less condensed milk, he ____ the bold roast flavor much more.",
+      "hint": "enjoy",
+      "a": "would have enjoyed",
+      "altAnswers": [
+        "would've enjoyed",
+        "'d have enjoyed"
+      ],
+      "exp": "Vế kết quả điều kiện loại 3 dùng 'would have + V3' → 'would have enjoyed' (rút gọn: 'would've enjoyed' / ''d have enjoyed'). Thực tế là anh bạn đã không dặn ít sữa đặc nên ly cà phê sữa đá hơi ngọt so với khẩu vị.",
+      "trans": "A: Ly cà phê sữa đá Sài Gòn có hơi ngọt quá với bạn cậu không?\nB: Hơi ngọt một chút! Nếu anh ấy dặn ít sữa đặc hơn thì anh ấy đã thích hương cà phê rang đậm hơn nhiều."
+    },
+    {
+      "id": "c3_fill_0213",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "result_pos",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Hannah had swung by the seafood counter at seven, she ____ 25 percent off fresh red snapper.",
+      "hint": "get",
+      "a": "would have gotten",
+      "altAnswers": [
+        "would've gotten",
+        "'d have gotten"
+      ],
+      "exp": "Trong tiếng Anh Mỹ chuẩn, V3 của 'get' là 'gotten' (get – got – gotten) → 'would have gotten' (hoặc 'would've gotten' / ''d have gotten'). Thực tế là Hannah không ghé quầy hải sản lúc bảy giờ nên lỡ đợt giảm giá 25% cá hồng tươi.",
+      "trans": "Nếu Hannah ghé qua quầy hải sản lúc bảy giờ thì cô ấy đã mua được cá hồng tươi giảm 25% giá rồi.",
+      "tip": "Từ 'percent' (/pərˈsɛnt/, 2 âm tiết) nhấn ở âm tiết thứ hai '-cent' (/ˈsɛnt/) và giữ rõ âm /r/ cong lưỡi nhẹ ở âm đầu; tiếng Anh Mỹ viết liền một từ 'percent'."
+    },
+    {
+      "id": "c3_fill_0214",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "result_pos",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Sunday afternoon had stayed dry instead of misting, Linh and I ____ sweet corn over charcoal on the rooftop.",
+      "hint": "roast",
+      "a": "would have roasted",
+      "altAnswers": [
+        "would've roasted",
+        "'d have roasted"
+      ],
+      "exp": "Vế kết quả khẳng định loại 3 có công thức 'would have + V3' → 'would have roasted' (rút gọn: 'would've roasted' hoặc ''d have roasted' sau 'Linh and I'). Thực tế là chiều Chủ nhật có mưa bụi nên Linh và tôi không nướng bắp ngọt trên sân thượng được.",
+      "trans": "Nếu chiều Chủ nhật trời vẫn khô ráo thay vì mưa bụi thì Linh và mình đã nướng bắp ngọt trên bếp than ở sân thượng rồi."
+    },
+    {
+      "id": "c3_fill_0215",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "result_pos",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Uncle Hai had remembered the pure vanilla extract, Aunt Kathy ____ up fresh cream for the berry shortcake.",
+      "hint": "whip",
+      "a": "would have whipped",
+      "altAnswers": [
+        "would've whipped"
+      ],
+      "exp": "Dùng 'would have + V3' ở vế kết quả loại 3; gấp đôi phụ âm 'p' của 'whip' → 'would have whipped' ('whip up' nghĩa là đánh/làm nhanh một món ăn). Thực tế là chú Hải quên mua tinh chất vani nguyên chất nên cô Kathy không đánh kem tươi cho bánh dâu.",
+      "trans": "Nếu chú Hải nhớ mua tinh chất vani nguyên chất thì cô Kathy đã đánh nhanh mẻ kem tươi cho bánh kem dâu rồi.",
+      "tip": "Từ 'vanilla' (/vəˈnɪlə/, 3 âm tiết) nhấn ở âm tiết giữa '-ni-' (/ˈnɪ/), khác cách phát âm 'va-ni' tiếng Việt."
+    },
+    {
+      "id": "c3_fill_0216",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "result_neg",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Whoa, the whole coworking kitchen smells strongly of fish curry!\nB: Sorry, my lunch! If I had snapped a vented cover onto the bowl, the microwave ____ up the floor.",
+      "hint": "not / stink",
+      "a": "wouldn't have stunk",
+      "altAnswers": [
+        "would not have stunk"
+      ],
+      "exp": "Vế kết quả phủ định loại 3 chia 'wouldn't have + V3' (hoặc 'would not have + V3'). Động từ bất quy tắc 'stink' có V3 là 'stunk' (stink – stank – stunk) → 'wouldn't have stunk'. Thực tế là người nói không đậy nắp thoát hơi lúc quay cà ri cá nên mùi lan khắp tầng.",
+      "trans": "A: Ôi chao, cả bếp khu làm việc chung nồng nặc mùi cà ri cá luôn!\nB: Xin lỗi, bữa trưa của mình đó! Nếu mình đậy nắp có lỗ thoát hơi lên tô thì lò vi sóng đã không làm ám mùi cả tầng rồi."
+    },
+    {
+      "id": "c3_fill_0217",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "result_neg",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If my dorm suitemate had tightened the honey jar lid inside the pantry, ants ____ all over the top shelf.",
+      "hint": "not / get",
+      "a": "wouldn't have gotten",
+      "altAnswers": [
+        "would not have gotten"
+      ],
+      "exp": "Phủ định ở vế kết quả loại 3: 'wouldn't have + V3', dùng V3 chuẩn Mỹ 'gotten' → 'wouldn't have gotten' (đầy đủ 'would not have gotten'). Thực tế là bạn cùng dãy phòng ký túc xá vặn nắp hũ mật ong lỏng nên kiến bu đầy kệ trên.",
+      "trans": "Nếu bạn cùng phòng ký túc xá vặn chặt nắp hũ mật ong trong tủ đồ khô thì kiến đã không bò đầy kệ trên rồi.",
+      "tip": "Từ 'pantry' (/ˈpæntri/, 2 âm tiết) chỉ tủ hoặc kho nhỏ đựng đồ khô/gia vị trong bếp; nhấn âm đầu với nguyên âm /æ/ mở miệng rộng."
+    },
+    {
+      "id": "c3_fill_0218",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "result_neg",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If the Hoi An vendor had pointed out the crushed peanuts first, Paul ____ a bite of that noodle bowl.",
+      "hint": "not / take",
+      "a": "wouldn't have taken",
+      "altAnswers": [
+        "would not have taken"
+      ],
+      "exp": "Sau 'wouldn't have' cần V3 của 'take' là 'taken' (take – took – taken), không dùng V2 'took'. Thực tế là người bán hàng ở Hội An chưa kịp báo có đậu phộng giã nên Paul đã cắn thử một miếng.",
+      "trans": "Nếu cô bán hàng ở Hội An chỉ cho biết có đậu phộng giã trước thì Paul đã không ăn thử tô mì đó."
+    },
+    {
+      "id": "c3_fill_0219",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "result_neg",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Two cans of cream soda right after our tennis match?\nB: I was desperate! If I had brought chilled cucumber water from home, I ____ a single can.",
+      "hint": "not / drink",
+      "a": "wouldn't have drunk",
+      "altAnswers": [
+        "would not have drunk"
+      ],
+      "exp": "Vế kết quả phủ định loại 3 dùng V3 của 'drink' là 'drunk' (drink – drank – drunk), tránh nhầm sang V2 'drank'. Thực tế là người nói không mang theo nước dưa leo ướp lạnh nên đã uống hai lon nước ngọt sau trận quần vợt.",
+      "trans": "A: Uống tận hai lon nước ngọt kem soda ngay sau trận tennis luôn hả?\nB: Mình khát quá chịu không nổi! Nếu mình mang nước dưa leo ướp lạnh từ nhà thì mình đã chẳng uống lấy một lon nào.",
+      "tip": "Trong tiếng Anh Mỹ, 'soda' (/ˈsoʊɾə/, 2 âm tiết, 'd' đọc thành âm vỗ /ɾ/) là từ phổ biến nhất để gọi nước ngọt có ga (một số bang Trung Tây gọi là 'pop')."
+    },
+    {
+      "id": "c3_fill_0220",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "result_neg",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If the food podcast host had verified the baker's new street address, fans ____ across town to the shuttered storefront.",
+      "hint": "not / drive",
+      "a": "wouldn't have driven",
+      "altAnswers": [
+        "would not have driven"
+      ],
+      "exp": "Vế kết quả phủ định loại 3 dùng V3 của 'drive' là 'driven' (drive – drove – driven) → 'wouldn't have driven'. Thực tế là người dẫn podcast ẩm thực không kiểm tra lại địa chỉ mới của tiệm bánh nên người hâm mộ lái xe sang tận cửa tiệm cũ đã đóng cửa.",
+      "trans": "Nếu người dẫn podcast ẩm thực kiểm chứng lại địa chỉ mới của tiệm bánh thì người hâm mộ đã không lái xe sang bên kia thành phố tới mặt bằng đã đóng cửa."
+    },
+    {
+      "id": "c3_fill_0221",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "flipped_clause",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "I would have baked braided buns this morning if I ____ ground cardamom at the corner spice shop.",
+      "hint": "find",
+      "a": "had found",
+      "altAnswers": [
+        "'d found"
+      ],
+      "exp": "Dù mệnh đề 'if' nằm ở vế sau (không dấu phẩy), động từ vẫn chia quá khứ hoàn thành 'had + V3'. V3 của 'find' là 'found' (find – found – found) → 'had found' (hoặc ''d found'). Thực tế là tôi không tìm thấy bột bạch đậu khấu ở tiệm gia vị góc phố nên sáng nay không nướng bánh.",
+      "trans": "Mình đã nướng bánh mì bện sáng nay nếu mình tìm mua được bột bạch đậu khấu ở tiệm gia vị góc phố.",
+      "tip": "Từ 'cardamom' (/ˈkɑːrdəməm/, 3 âm tiết) nhấn ở âm đầu tiên với âm /r/ cong lưỡi rõ; hai âm sau rút gọn nhẹ thành /ə/."
+    },
+    {
+      "id": "c3_fill_0222",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "flipped_clause",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Aw, the server already cleared away the rest of our pineapple fried rice!\nB: He would have boxed it up to go if we ____ up a second earlier.",
+      "hint": "speak",
+      "a": "had spoken",
+      "altAnswers": [
+        "'d spoken"
+      ],
+      "exp": "Mệnh đề 'if' sau 'would have boxed' chia 'had + V3'. V3 của 'speak' là 'spoken' (speak – spoke – spoken) → 'had spoken' (rút gọn ''d spoken'). Thực tế là họ không lên tiếng kịp trước khi phục vụ dọn đĩa cơm chiên dứa còn thừa.",
+      "trans": "A: Ôi, anh phục vụ dọn mất phần cơm chiên dứa còn lại của tụi mình rồi!\nB: Anh ấy đã đóng hộp cho mang về nếu tụi mình lên tiếng sớm hơn một giây."
+    },
+    {
+      "id": "c3_fill_0223",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "flipped_clause",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Mom's catfish sour soup would have tasted far brighter if Dad ____ up fresh tamarind paste at the morning stall.",
+      "hint": "pick",
+      "a": "had picked",
+      "exp": "Cụm 'pick up' (ghé mua) trong vế 'if' đứng sau chia quá khứ hoàn thành 'had picked'. Thực tế là bố chưa ghé mua me tươi ở sạp chợ sáng nên nồi canh chua cá tra của mẹ chưa thật dậy vị chua thanh.",
+      "trans": "Nồi canh chua cá của mẹ đã thanh đậm hơn nhiều nếu bố ghé mua cốt me tươi ở sạp chợ sáng.",
+      "tip": "Từ 'tamarind' (/ˈtæmərɪnd/, 3 âm tiết, quả me) nhấn âm đầu tiên /ˈtæm/ và phát âm rõ cụm /-nd/ ở cuối."
+    },
+    {
+      "id": "c3_fill_0224",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "flipped_clause",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "My legs wouldn't have felt heavy during that steep morning hike if I ____ steel-cut oats instead of two glazed donuts.",
+      "hint": "eat",
+      "a": "had eaten",
+      "altAnswers": [
+        "'d eaten"
+      ],
+      "exp": "Sau 'if' ở điều kiện loại 3 là 'had + V3' của 'eat' → 'had eaten' (hoặc ''d eaten' sau 'I'), không dùng 'ate'. Thực tế là sáng đó tôi đã ăn hai chiếc bánh donut phủ đường thay vì yến mạch cắt nhỏ nên leo dốc thấy nặng chân.",
+      "trans": "Chân mình đã không nặng trĩu suốt chặng leo núi dốc sáng đó nếu mình ăn yến mạch cắt nhỏ thay vì hai chiếc bánh donut phủ đường."
+    },
+    {
+      "id": "c3_fill_0225",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "flipped_clause",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Oh no, there's a deep scratch down the middle of our brand-new nonstick frying pan!\nB: You wouldn't have scratched the coating if you ____ the silicone spatula instead of a metal fork.",
+      "hint": "use",
+      "a": "had used",
+      "altAnswers": [
+        "'d used"
+      ],
+      "exp": "Mệnh đề 'if' đặt sau vế kết quả phủ định 'wouldn't have scratched' dùng 'had + V3' → 'had used' (hoặc ''d used' sau 'you'). Thực tế là người nghe đã dùng nĩa kim loại thay vì phới silicon nên làm xước lớp chống dính của chảo mới.",
+      "trans": "A: Ôi không, có một vết xước sâu ngay giữa cái chảo chống dính mới tinh của nhà mình!\nB: Bạn đã không làm xước lớp phủ nếu bạn dùng xẻng silicon thay vì cái nĩa kim loại.",
+      "tip": "Từ 'spatula' (/ˈspætʃələ/, 3 âm tiết) chỉ phới/xẻng lật thức ăn; cụm '-tu-' đọc thành /tʃə/ và nhấn mạnh âm đầu /ˈspæ/."
+    },
+    {
+      "id": "c3_fill_0226",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "had_been",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If it ____ a little chillier on Saturday evening, we would have set up a bubbling mushroom hot pot on the balcony.",
+      "hint": "be",
+      "a": "had been",
+      "altAnswers": [
+        "'d been"
+      ],
+      "exp": "Động từ 'be' trong mệnh đề 'If' loại 3 luôn chia 'had been' (rút gọn ''d been' sau 'it') cho mọi chủ ngữ. Thực tế là tối thứ Bảy trời không đủ se lạnh nên chúng tôi không dọn lẩu nấm ra ban công. Không dùng 'was' hay 'were' khi vế kết quả là 'would have set up'.",
+      "trans": "Nếu tối thứ Bảy trời se lạnh hơn một chút thì tụi mình đã dọn nồi lẩu nấm sôi sùng sục ra ban công rồi."
+    },
+    {
+      "id": "c3_fill_0227",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "had_been",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If that famous turmeric fish-noodle spot in Hanoi ____ still open past nine, our train group would have gone straight there.",
+      "hint": "be",
+      "a": "had been",
+      "exp": "Giả định trạng thái trái với quá khứ (quán đã đóng cửa) dùng 'If + S + had been'. Thực tế là quán chả cá/bún cá nghệ nổi tiếng ở Hà Nội đóng trước 9 giờ tối nên nhóm đi tàu không ghé thẳng qua được.",
+      "trans": "Nếu quán bún cá nghệ nổi tiếng đó ở Hà Nội vẫn mở cửa sau chín giờ thì nhóm đi tàu của tụi mình đã ghé thẳng tới đó rồi.",
+      "tip": "Từ 'turmeric' (/ˈtɜːrmərɪk/, 3 âm tiết, củ/bột nghệ) nhấn âm đầu tiên và giữ âm /r/ cong lưỡi ở cả '-tur-' lẫn '-mer-'."
+    },
+    {
+      "id": "c3_fill_0228",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "had_been",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If the visiting client's dietary note ____ buried in our spam folder, the office manager would have ordered gluten-free wraps right away.",
+      "hint": "not / be",
+      "a": "hadn't been",
+      "altAnswers": [
+        "had not been"
+      ],
+      "exp": "Phủ định của 'be' trong vế 'If' điều kiện loại 3 là 'hadn't been' (đầy đủ 'had not been'). Thực tế là ghi chú chế độ ăn của khách hàng đã bị chôn trong thư mục spam nên quản lý văn phòng không đặt bánh cuốn không gluten ngay từ đầu.",
+      "trans": "Nếu ghi chú về chế độ ăn của khách hàng không bị lạc vào hộp thư rác thì quản lý văn phòng đã đặt ngay bánh cuộn không gluten rồi."
+    },
+    {
+      "id": "c3_fill_0229",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "had_been",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Just plain toast for lunch from the dining hall?\nB: Yeah! If the salad bar ____ almost picked clean by 1:30, I would have piled on extra cucumber and chickpeas.",
+      "hint": "not / be",
+      "a": "hadn't been",
+      "altAnswers": [
+        "had not been"
+      ],
+      "exp": "Vế 'If' phủ định với 'be' ở điều kiện loại 3 chia 'hadn't been' ('had not been'). Cụm 'picked clean' nghĩa là bị lấy gần sạch đồ ăn. Thực tế là đến 1:30 chiều quầy salad ở nhà ăn trường gần như hết sạch.",
+      "trans": "A: Bữa trưa ở nhà ăn trường chỉ có mỗi bánh mì nướng không thôi hả?\nB: Ừ! Nếu quầy salad không bị lấy gần sạch lúc 1:30 thì mình đã gắp thêm thật nhiều dưa leo và đậu gà rồi.",
+      "tip": "Từ 'cucumber' (/ˈkjuːkʌmbər/, 3 âm tiết) bắt đầu bằng âm /kjuː/ (không đọc /kuː/) và kết thúc bằng âm /r/ cong lưỡi."
+    },
+    {
+      "id": "c3_fill_0230",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "had_been",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If they ____ honest about the extreme spice level on that street-food vlog, viewers wouldn't have teared up on their first spoonful.",
+      "hint": "be",
+      "a": "had been",
+      "altAnswers": [
+        "'d been"
+      ],
+      "exp": "Sau đại từ 'they' trong mệnh đề 'If' loại 3, động từ 'be' chia 'had been' (có thể rút gọn ''d been'). Thực tế là nhóm làm vlog ẩm thực đường phố không nói thật về độ cay cực gắt nên người xem đi ăn thử đã chảy nước mắt ngay muỗng đầu tiên.",
+      "trans": "Nếu họ nói thật về độ cay khủng khiếp trên vlog ẩm thực đường phố đó thì người xem đã không rơi nước mắt ngay từ muỗng đầu tiên."
+    },
+    {
+      "id": "c3_fill_0231",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "could_have",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If the brunch kitchen hadn't run out of goat cheese by ten, we ____ the warm mushroom frittata to share.",
+      "hint": "could / order",
+      "a": "could have ordered",
+      "altAnswers": [
+        "could've ordered"
+      ],
+      "exp": "Diễn tả khả năng đã có thể thực hiện trong quá khứ: 'could have + V3' → 'could have ordered' (rút gọn 'could've ordered'). Thực tế là bếp bữa sáng muộn đã hết phô mai dê trước 10 giờ nên chúng tôi không gọi được món trứng nướng frittata nấm.",
+      "trans": "Nếu bếp bữa brunch không hết phô mai dê trước mười giờ thì tụi mình đã có thể gọi món trứng nướng frittata nấm ăn chung rồi.",
+      "tip": "Từ 'frittata' (/frɪˈtɑːɾə/, 3 âm tiết) nhấn ở âm giữa '-ta-' (/ˈtɑː/), và chữ 't' thứ hai lướt nhẹ thành âm vỗ /ɾ/ trong tiếng Anh Mỹ."
+    },
+    {
+      "id": "c3_fill_0232",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "could_have",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Smells like you skipped homemade pastries today!\nB: Sadly, yes. If I had thawed the puff pastry overnight, I ____ warm apple turnovers before everyone woke up.",
+      "hint": "could / bake",
+      "a": "could have baked",
+      "altAnswers": [
+        "could've baked"
+      ],
+      "exp": "Vế kết quả chỉ khả năng ở điều kiện loại 3 dùng 'could have + V3' → 'could have baked' (rút gọn 'could've baked'). Thực tế là người nói chưa rã đông bột ngàn lớp qua đêm nên sáng nay không nướng được bánh táo nóng.",
+      "trans": "A: Nghe mùi là biết hôm nay bạn bỏ qua món bánh ngọt nhà làm rồi!\nB: Tiếc thật, đúng vậy. Nếu mình rã đông bột ngàn lớp qua đêm thì mình đã có thể nướng bánh táo nóng hổi trước khi mọi người thức dậy."
+    },
+    {
+      "id": "c3_fill_0233",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "could_have",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If we had stopped by the wholesale produce stall before seven, we ____ a whole crate of fresh artichoke hearts for half price.",
+      "hint": "could / grab",
+      "a": "could have grabbed",
+      "altAnswers": [
+        "could've grabbed"
+      ],
+      "exp": "Cấu trúc 'could have + V3' với động từ 'grab' gấp đôi phụ âm 'b' → 'could have grabbed' ('could've grabbed'). Thực tế là chúng tôi đến sạp rau củ giá sỉ sau 7 giờ nên không mua được thùng tim atisô tươi nửa giá.",
+      "trans": "Nếu tụi mình ghé sạp rau củ sỉ trước bảy giờ thì tụi mình đã có thể mua cả thùng tim atisô tươi với giá một nửa.",
+      "tip": "Từ 'artichoke' (/ˈɑːrɾɪtʃoʊk/, 3 âm tiết, bông atisô) nhấn âm đầu; giữ rõ âm /r/ trước âm vỗ /ɾ/ ở '-ti-'."
+    },
+    {
+      "id": "c3_fill_0234",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "could_have",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If my brother and I had set up a second folding table on the porch, all sixteen relatives ____ together for the Tet feast.",
+      "hint": "could / sit",
+      "a": "could have sat",
+      "altAnswers": [
+        "could've sat"
+      ],
+      "exp": "Dùng 'could have + V3' với động từ bất quy tắc 'sit' (sit – sat – sat) → 'could have sat' (hoặc 'could've sat'). Thực tế là hai anh em không kê thêm chiếc bàn xếp thứ hai ngoài hiên nên 16 người họ hàng không ngồi chung một bàn bữa cỗ Tết được.",
+      "trans": "Nếu anh trai và mình kê thêm một chiếc bàn xếp thứ hai ngoài hiên thì cả mười sáu người họ hàng đã có thể ngồi chung mâm cỗ Tết."
+    },
+    {
+      "id": "c3_fill_0235",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "might_have",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If Nora had glanced at the bakery's allergy chart before taking a free sample, she ____ the walnut flour listed inside.",
+      "hint": "might / notice",
+      "a": "might have noticed",
+      "altAnswers": [
+        "might've noticed"
+      ],
+      "exp": "Dùng 'might have + V3' cho khả năng có thể đã xảy ra nhưng không chắc chắn 100% → 'might have noticed' (rút gọn 'might've noticed'). Thực tế là Nora không xem bảng thành phần gây dị ứng của tiệm bánh trước khi ăn thử.",
+      "trans": "Nếu Nora liếc qua bảng thành phần dị ứng của tiệm bánh trước khi lấy mẫu ăn thử thì cô ấy có lẽ đã để ý thấy bột hạt óc chó ghi bên trong.",
+      "tip": "Từ 'allergy' (/ˈælərdʒi/, 3 âm tiết) nhấn ở âm đầu /ˈæ/, giữa có âm /r/ cong lưỡi và chữ 'g' đọc là /dʒ/."
+    },
+    {
+      "id": "c3_fill_0236",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "might_have",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Did you end up checking out that new harbor taco stand on Saturday?\nB: No luck! If the gusty storm hadn't chased us indoors, we ____ over there around sunset.",
+      "hint": "might / stroll",
+      "a": "might have strolled",
+      "altAnswers": [
+        "might've strolled"
+      ],
+      "exp": "Vế kết quả loại 3 với sắc thái 'có lẽ đã' dùng 'might have + V3' → 'might have strolled' ('might've strolled'). Thực tế là cơn giông gió giật hôm thứ Bảy buộc họ phải vào trong nhà nên không tản bộ ra quầy taco bên cảng lúc hoàng hôn.",
+      "trans": "A: Hôm thứ Bảy cuối cùng bạn có ghé thử quầy taco mới bên bến cảng không?\nB: Không may rồi! Nếu cơn giông gió giật không lùa tụi mình vào nhà thì tụi mình có lẽ đã tản bộ qua đó tầm hoàng hôn."
+    },
+    {
+      "id": "c3_fill_0237",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "might_have",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If our connection in New York hadn't been cut down to forty minutes, we ____ a classic hot pastrami sandwich near the station.",
+      "hint": "might / try",
+      "a": "might have tried",
+      "altAnswers": [
+        "might've tried"
+      ],
+      "exp": "Sau 'might have' chia V3 của 'try' (đổi 'y' thành 'i' + '-ed') → 'might have tried' (hoặc 'might've tried'). Thực tế là thời gian nối chuyến ở New York bị rút ngắn còn bốn mươi phút nên chúng tôi chưa kịp thử món bánh mì thịt bò pastrami nóng.",
+      "trans": "Nếu thời gian nối chuyến ở New York không bị rút xuống còn bốn mươi phút thì tụi mình có lẽ đã thử một ổ bánh mì pastrami nóng kinh điển gần ga.",
+      "tip": "Từ 'pastrami' (/pəˈstrɑːmi/, 3 âm tiết) nhấn ở âm giữa '-stra-' với nguyên âm mở /ɑː/, chỉ món thịt bò ướp gia vị hun khói nổi tiếng ở các tiệm deli New York."
+    },
+    {
+      "id": "c3_fill_0238",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "might_have",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If Brian had stepped away from his desk during lunch, he ____ hot miso soup near his laptop keyboard.",
+      "hint": "might / not / spill",
+      "a": "might not have spilled",
+      "exp": "Dạng phủ định của 'might have' đặt 'not' giữa 'might' và 'have': 'might not have + V3' → 'might not have spilled' (tiếng Anh Mỹ ưu tiên 'spilled' hơn 'spilt'). Thực tế là Brian vừa ăn trưa vừa ngồi trước bàn máy tính nên lỡ làm đổ súp miso nóng gần bàn phím.",
+      "trans": "Nếu Brian rời khỏi bàn làm việc trong giờ ăn trưa thì anh ấy có lẽ đã không làm đổ súp miso nóng gần bàn phím laptop."
+    },
+    {
+      "id": "c3_fill_0239",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "question_cond3",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "How ____ those fresh zucchini slices if your dorm hall hadn't let students use the shared electric skillet?",
+      "hint": "would / you / cook",
+      "a": "would you have cooked",
+      "exp": "Câu hỏi Wh- ở điều kiện loại 3 đảo 'would' trước chủ ngữ 'you' rồi mới tới 'have + V3' → 'would you have cooked'. Thực tế là ký túc xá vẫn cho sinh viên dùng chung chảo điện nên bạn đã nấu được bí ngòi tươi.",
+      "trans": "Cậu sẽ nấu mấy lát bí ngòi tươi đó bằng cách nào nếu ký túc xá không cho sinh viên dùng chảo điện chung?",
+      "tip": "Từ 'zucchini' (/zuːˈkiːni/, 3 âm tiết, nhấn âm giữa) có cụm 'cch' đọc là /k/ — là từ tiếng Anh Mỹ chuẩn thay cho 'courgette' bên Anh."
+    },
+    {
+      "id": "c3_fill_0240",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "question_cond3",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: The chili cook-off at the block party drew over two hundred tasters!\nB: Wild! ____ the contest if your sister had loaned you her big Dutch oven?",
+      "hint": "would / you / enter",
+      "a": "Would you have entered",
+      "exp": "Câu hỏi Yes/No loại 3 đứng đầu câu đảo 'Would' lên trước chủ ngữ: 'Would + S + have + V3?' → 'Would you have entered'. Thực tế là chị gái không cho mượn nồi gang lớn nên người A đã không đăng ký thi nấu món ớt hầm.",
+      "trans": "A: Cuộc thi nấu món ớt hầm ở lễ hội khu phố thu hút hơn hai trăm người nếm thử luôn!\nB: Đỉnh thật! Bạn có đăng ký thi nếu chị bạn cho mượn chiếc nồi gang lớn không?"
+    },
+    {
+      "id": "c3_fill_0241",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "question_cond3",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Where ____ the fresh mozzarella ball if your hungry cousins had raided the fridge before pizza night?",
+      "hint": "would / you / hide",
+      "a": "would you have hidden",
+      "exp": "Câu hỏi điều kiện loại 3 đảo 'would' lên trước 'you', theo sau là 'have' + V3 của 'hide' là 'hidden' (hide – hid – hidden) → 'would you have hidden'. Thực tế là mấy đứa em họ chưa lục tủ lạnh trước bữa tối pizza nên không cần giấu phô mai.",
+      "trans": "Bạn sẽ giấu viên phô mai mozzarella tươi ở đâu nếu mấy đứa em họ đói bụng lục tủ lạnh trước đêm làm pizza?",
+      "tip": "Từ 'mozzarella' (/ˌmɑːtsəˈrɛlə/, 4 âm tiết) nhấn chính ở âm thứ ba '-re-', và cặp 'zz' đọc là /ts/ (không đọc /z/)."
+    },
+    {
+      "id": "c3_fill_0242",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "question_cond3",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Derek ordered his steak medium-well, yet it arrived practically rare at 9:55 PM.\nB: Really? ____ it back to the kitchen if the diner hadn't been about to close?",
+      "hint": "would / he / send",
+      "a": "Would he have sent",
+      "exp": "Đảo ngữ câu hỏi Yes/No loại 3 với động từ bất quy tắc 'send' (send – sent – sent) → 'Would he have sent'. Thực tế là quán ăn sắp đóng cửa lúc 10 giờ nên Derek không gửi đĩa bít-tết trả lại bếp.",
+      "trans": "A: Derek gọi bít-tết chín vừa tới, vậy mà lúc 9:55 tối nó lại mang ra gần như tái sống.\nB: Thật á? Anh ấy có trả lại bếp nếu quán ăn không sắp đóng cửa không?"
+    },
+    {
+      "id": "c3_fill_0243",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "had_had",
+      "context": "daily_life",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "If ____ a fine citrus grater in the drawer tonight, I would have finished the lemon pasta with bright fresh zest.",
+      "hint": "I / have",
+      "a": "I'd had",
+      "altAnswers": [
+        "I had had"
+      ],
+      "exp": "Động từ 'have' (có) ở quá khứ hoàn thành là 'had had'; trong văn nói Mỹ sau 'I' rất hay rút gọn trợ động từ đầu thành 'I'd had' (= 'I had had') để đỡ lặp âm. Thực tế là tối nay tôi không có bàn bào vỏ chanh mịn trong ngăn kéo.",
+      "trans": "Nếu tối nay mình có sẵn cái bàn bào vỏ chanh mịn trong ngăn kéo thì mình đã rắc thêm vỏ chanh tươi thơm lừng lên món mì Ý chanh rồi.",
+      "tip": "Từ 'grater' (/ˈɡreɪɾər/, 2 âm tiết, bàn bào) biến chữ 't' thành âm vỗ /ɾ/ nên trong tiếng Anh Mỹ phát âm giống hệt 'greater'."
+    },
+    {
+      "id": "c3_fill_0244",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "had_had",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "If they ____ sweet yellow mangoes in stock at the weekend grocery stall, I would have bought a whole crate for smoothies.",
+      "hint": "have",
+      "a": "had had",
+      "altAnswers": [
+        "'d had"
+      ],
+      "exp": "Khi động từ chính là 'have' trong vế 'If' loại 3, dùng 'had' (trợ động từ) + 'had' (V3) → 'had had' (hoặc rút gọn ''d had' sau đại từ 'they'). Thực tế là sạp thực phẩm cuối tuần đã hết xoài vàng ngọt nên tôi không mua cả thùng làm sinh tố được.",
+      "trans": "Nếu cuối tuần sạp thực phẩm còn sẵn xoài vàng ngọt thì mình đã mua nguyên một thùng để xay sinh tố rồi."
+    },
+    {
+      "id": "c3_fill_0245",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "passive_cond3",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "If the cafe owner had pasted his secret glaze recipe into the public channel, it ____ by competitors within an hour.",
+      "hint": "would / be / copy",
+      "a": "would have been copied",
+      "altAnswers": [
+        "would've been copied",
+        "'d have been copied"
+      ],
+      "exp": "Chủ ngữ 'it' (công thức nước sốt bí mật) bị sao chép → chia bị động điều kiện loại 3: 'would have been + V3' ('would have been copied'; rút gọn 'would've been copied' / ''d have been copied'). Thực tế là chủ quán không dán công thức vào kênh công khai nên đối thủ chưa sao chép được.",
+      "trans": "Nếu chủ quán cà phê dán công thức lớp sốt bí mật vào kênh công khai thì nó đã bị đối thủ sao chép chỉ trong vòng một tiếng.",
+      "tip": "Từ 'recipe' (/ˈrɛsəpi/, 3 âm tiết) kết thúc bằng âm /pi/ đọc rõ — ĐỪNG nhầm với 'receipt' (/rɪˈsiːt/, 2 âm tiết, hóa đơn)."
+    },
+    {
+      "id": "c3_fill_0246",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "passive_cond3",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Half the frosting swirls on our bake-sale cupcakes got flattened on the walk over!\nB: Ugh, if we had set the box flat inside a deeper tray, those cupcakes ____ at all.",
+      "hint": "would / not / be / smash",
+      "a": "wouldn't have been smashed",
+      "altAnswers": [
+        "would not have been smashed"
+      ],
+      "exp": "Thể bị động phủ định ở vế kết quả loại 3: 'wouldn't have been + V3' ('wouldn't have been smashed' / 'would not have been smashed'). Thực tế là họ không đặt hộp bánh phẳng trong khay sâu nên một nửa số bánh cupcake bị bẹp lớp kem.",
+      "trans": "A: Một nửa lớp kem xoáy trên bánh cupcake gây quỹ của tụi mình bị bẹp mất trên đường mang tới rồi!\nB: Chán thế, nếu tụi mình đặt hộp phẳng trong cái khay sâu hơn thì mấy chiếc cupcake đó đã chẳng bị đè nát chút nào."
+    },
+    {
+      "id": "c3_fill_0247",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "passive_cond3",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "If that oversized jar of Dijon mustard had stayed in my carry-on backpack, it ____ past the airport security scanner.",
+      "hint": "would / not / be / allow",
+      "a": "wouldn't have been allowed",
+      "altAnswers": [
+        "would not have been allowed"
+      ],
+      "exp": "Hũ mù tạt Dijon ('it') không được phép mang qua cửa an ninh (bị động phủ định loại 3): 'wouldn't have been + V3' → 'wouldn't have been allowed' ('would not have been allowed'). Thực tế là tôi đã bỏ nó vào hành lý ký gửi nên không bị giữ lại ở máy soi.",
+      "trans": "Nếu hũ mù tạt Dijon cỡ lớn đó vẫn nằm trong ba lô xách tay của mình thì nó đã không được phép mang qua máy soi an ninh sân bay.",
+      "tip": "Từ 'mustard' (/ˈmʌstərd/, 2 âm tiết, mù tạt) nhấn âm đầu /ˈmʌs/ và cong lưỡi rõ ở âm cuối /tərd/."
+    },
+    {
+      "id": "c3_fill_0248",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "inverted_had",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "____ Maya measured her olive oil with a spoon instead of pouring freely, that lunch dressing would have been much lighter.",
+      "hint": "inversion (omit 'if')",
+      "a": "Had",
+      "exp": "Đảo ngữ câu điều kiện loại 3 lược bỏ 'If' và đưa trợ động từ 'Had' lên đầu câu: 'Had + S + V3' → 'Had' (= If Maya had measured...). Thực tế là Maya rót dầu ô-liu thẳng tay thay vì đong bằng thìa nên nước trộn salad hơi nhiều dầu.",
+      "trans": "Giá mà Maya đong dầu ô-liu bằng thìa thay vì rót tự do thì phần nước sốt trộn bữa trưa đó đã nhẹ nhàng hơn nhiều."
+    },
+    {
+      "id": "c3_fill_0249",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "inverted_had",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: These Sunday lemon ricotta pancakes feel slightly runny in the center.\nB: Good catch! Had Leo ____ the ricotta in cheesecloth overnight, the middle would have baked up fluffy.",
+      "hint": "drain",
+      "a": "drained",
+      "exp": "Trong câu đảo ngữ loại 3 'Had + S + V3', trợ động từ 'Had' đã đứng ở đầu mệnh đề, nên sau chủ ngữ 'Leo' chỉ cần điền V3 → 'drained'. Thực tế là Leo không lọc ráo nước phô mai ricotta qua vải xô qua đêm nên giữa bánh kếp hơi ướt.",
+      "trans": "A: Mấy cái bánh kếp chanh ricotta Chủ nhật này ở giữa hơi ướt một chút.\nB: Tinh ý đấy! Giá mà Leo để ráo phô mai ricotta trong vải xô qua đêm thì phần giữa bánh đã nướng xốp mềm rồi.",
+      "tip": "Từ 'ricotta' (/rɪˈkɑːɾə/, 3 âm tiết) nhấn ở âm tiết giữa '-co-' (/ˈkɑː/), còn cặp '-tt-' được người Mỹ đọc lướt thành âm vỗ /ɾ/."
+    },
+    {
+      "id": "c3_fill_0250",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "inverted_had",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Had the commercial crew ____ spare ice packs backstage, the artisan gelato would have melted fast under those studio spotlights.",
+      "hint": "not / keep",
+      "a": "not kept",
+      "exp": "Đảo ngữ phủ định điều kiện loại 3 đặt 'not' NGAY SAU chủ ngữ trước V3: 'Had + S + not + V3'. Động từ 'keep' có V3 là 'kept' (keep – kept – kept) → 'not kept'. Thực tế là ê-kíp quay quảng cáo có giữ sẵn túi đá dự phòng sau hậu trường nên kem gelato không bị chảy dưới đèn trường quay.",
+      "trans": "Nếu ê-kíp quay quảng cáo không giữ sẵn túi đá dự phòng ở hậu trường thì món kem gelato thủ công đã chảy rất nhanh dưới ánh đèn trường quay."
     }
   ]
 }
