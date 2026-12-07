@@ -6,17 +6,17 @@ Tài liệu này hướng dẫn sửa câu hỏi, mở rộng ngân hàng cuốn
 
 ---
 
-## 1. Hiện Trạng Kho Dữ Liệu (Phase 1 — Hoàn Tất)
+## 1. Hiện Trạng Kho Dữ Liệu (Phase 2 — Hoàn Tất)
 
-Số liệu thực tế từ `data/manifest.json` (`schemaVersion: 2`, `version: "2.0.0"`, cập nhật `2026-12-07`):
+Số liệu thực tế từ `data/manifest.json` (`schemaVersion: 2`, `version: "2.1.0"`, cập nhật `2026-12-07`):
 
-- **Tổng số câu:** **`2.800 / 2.800`** Phase 1 (`100%` Phase 1 · **`10.0%`** mục tiêu dài hạn **`28.000`** câu).
-- **Tệp dữ liệu:** **`56 / 56`** file (`14` chủ đề × `4` mode × `50` câu/file = `700` `mc` + `700` `order` + `700` `fill` + `700` `error`).
-- **Nguồn gốc (`sources`):** `280` `curated` (10 `mc` + 10 `order` / chủ đề, bảo tồn từ `data/curated/`) + `2.520` `authored` + `0` `manual`.
-- **Phân bổ độ khó:** `easy: 1.239 (44.2%)` · `medium: 1.120 (40.0%)` · `hard: 441 (15.8%)`.
-- **Hội thoại ngắn A/B (`miniDialogues`):** `421` (`30.1%` trên `1.400` câu `mc` + `fill`; `0` ở `order` & `error`).
-- **Mẹo nói kiểu Mỹ (`tips`):** `1.248` (`44.6%` tổng số câu).
-- **Trạng thái kiểm định:** `0` error, `0` warning (`validate_db.py --all --strict`), `30/30` unit test (`test_engine.mjs`).
+- **Tổng số câu:** **`5.600 / 5.600`** Phase 2 (`200%` Phase 1 · **`20.0%`** mục tiêu dài hạn **`28.000`** câu).
+- **Tệp dữ liệu:** **`56 / 56`** file (`14` chủ đề × `4` mode × `100` câu/file = `1.400` `mc` + `1.400` `order` + `1.400` `fill` + `1.400` `error`).
+- **Nguồn gốc (`sources`):** `280` `curated` (10 `mc` + 10 `order` / chủ đề, bảo tồn từ `data/curated/`) + `5.320` `authored` + `0` `manual`.
+- **Phân bổ độ khó:** `easy: 2.520 (45.0%)` · `medium: 2.240 (40.0%)` · `hard: 840 (15.0%)`.
+- **Hội thoại ngắn A/B (`miniDialogues`):** `840` (`420` `mc` + `420` `fill` = `30.0%` trên `2.800` câu `mc` + `fill`; `0` ở `order` & `error`).
+- **Mẹo nói kiểu Mỹ (`tips`):** `2.538` (`45.3%` tổng số câu).
+- **Trạng thái kiểm định:** `0` error, `0` warning (`validate_db.py --all --strict --min-count 100`), `30/30` unit test (`test_engine.mjs`).
 
 ---
 
@@ -137,7 +137,7 @@ python3 scripts/build_manifest.py --require-all
 
 ### `scripts/test_engine.mjs` (Node.js Unit & Full-Bank Tests)
 
-Không dùng cờ CLI — chạy trực tiếp `30` bài test (`db-loader`, `quiz-engine`, `grader`, `storage`) kèm tự chấm 100% kho câu hỏi thật (`2.800` đáp án chính + `846` `altAnswers`):
+Không dùng cờ CLI — chạy trực tiếp `30` bài test (`db-loader`, `quiz-engine`, `grader`, `storage`) kèm tự chấm 100% kho câu hỏi thật (`5.600` đáp án chính + `1.763` `altAnswers` + `1.400/1.400` `order` token multisets):
 
 ```bash
 node scripts/test_engine.mjs

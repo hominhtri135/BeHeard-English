@@ -997,6 +997,980 @@
       "exp": "Trong mệnh đề quan hệ không xác định (sau dấu phẩy), 'whose + danh từ' ('whose dirt road' = con đường đất của anh ấy/chủ nhà) dùng để chỉ sự sở hữu. Đừng để bẫy đồng âm 'who's' (= who is / who has) đánh lừa!",
       "trans": "A: Tối thứ Sáu tụi mình có nên lái xe lên căn nhà gỗ trên núi nữa không?\nB: Hỏi lại chủ nhà trước đã, con đường đất nhà họ thường bị ngập sau mưa lớn.",
       "tip": "Khi nói câu có 'whose' đứng sau dấu phẩy, hạ nhẹ giọng trước dấu phẩy rồi ngắt một nhịp ngắn để câu B1 nghe rõ ý và tự nhiên."
+    },
+    {
+      "id": "pos_mc_0051",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "singular_s",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "I locked myself out of my apartment, so I had to wait for my ____ spare key when he got off work.",
+      "opts": [
+        "landlord's",
+        "landlords'",
+        "landlords",
+        "landlord'"
+      ],
+      "a": "A",
+      "exp": "Đại từ 'he' cho thấy chỉ có MỘT chủ nhà (danh từ số ít 'landlord'), nên dùng sở hữu cách thêm 's: 'landlord's'. Tránh đặt dấu nháy sau '-s' ('landlords'') vì đó là sở hữu cách số nhiều, và không dùng 'landlords' thiếu dấu nháy.",
+      "trans": "Tôi tự khóa mình ở ngoài căn hộ, nên phải đợi lấy chìa khóa dự phòng của chủ nhà khi chú ấy tan làm.",
+      "tip": "Cụm 'lock myself out (of my apartment/car)' là cách người Mỹ nói cực tự nhiên khi lỡ để quên chìa khóa bên trong."
+    },
+    {
+      "id": "pos_mc_0052",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "poss_adj",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Are you flying back to Da Nang for your nieces' party next weekend?\nB: Definitely! I wouldn't miss ____ first birthday for anything.",
+      "opts": [
+        "theirs",
+        "their",
+        "them",
+        "they"
+      ],
+      "a": "B",
+      "exp": "Cần một tính từ sở hữu đứng trước cụm danh từ 'first birthday' để chỉ các cháu gái ('nieces' — số nhiều), nên chọn 'their'. Người Việt hay nhầm đại từ sở hữu 'theirs' (chỉ đứng một mình, không đi kèm danh từ) hoặc tân ngữ 'them'.",
+      "trans": "A: Cuối tuần sau bạn có bay về Đà Nẵng dự tiệc của mấy đứa cháu gái không?\nB: Chắc chắn rồi! Mình không đời nào bỏ lỡ sinh nhật đầu tiên của tụi nhỏ đâu."
+    },
+    {
+      "id": "pos_mc_0053",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "poss_pronoun",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Excuse me, did your table order an extra plate of fresh spring rolls?\nB: Yes, that one is ____ — thanks so much!",
+      "opts": [
+        "our",
+        "our's",
+        "ours",
+        "us"
+      ],
+      "a": "C",
+      "exp": "Cuối mệnh đề không còn danh từ theo sau, nên phải dùng đại từ sở hữu 'ours' (= our plate of spring rolls). Lỗi kinh điển của người học là thêm dấu nháy thành 'our's' — các đại từ sở hữu KHÔNG BAO GIỜ có dấu nháy đơn!",
+      "trans": "A: Xin lỗi, bàn mình có gọi thêm một đĩa gỏi cuốn tươi không ạ?\nB: Có, đĩa đó của tụi mình — cảm ơn nhiều nhé!",
+      "tip": "Ở Mỹ, người ta phân biệt rõ 'fresh spring rolls' (gỏi cuốn tươi kiểu Việt) với 'egg rolls' / 'fried spring rolls' (chả giò chiên giòn)."
+    },
+    {
+      "id": "pos_mc_0054",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "singular_s",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Before she caught her flight to Denver, we waited for our ____ final sign-off on the client proposal.",
+      "opts": [
+        "managers",
+        "managers'",
+        "manager'",
+        "manager's"
+      ],
+      "a": "D",
+      "exp": "Mệnh đề đầu dùng 'she', xác nhận chỉ có MỘT quản lý (số ít 'manager'). Do đó cần thêm 's sau danh từ số ít: 'manager's' (sự phê duyệt cuối cùng của quản lý).",
+      "trans": "Trước khi chị ấy kịp chuyến bay đi Denver, tụi mình đã đợi sự phê duyệt cuối cùng của quản lý cho bản đề xuất gửi khách hàng."
+    },
+    {
+      "id": "pos_mc_0055",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "poss_adj",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Professor Chen left ____ tablet charger plugged into the podium after our morning lecture.",
+      "opts": [
+        "his",
+        "him",
+        "he's",
+        "he"
+      ],
+      "a": "A",
+      "exp": "Trước cụm danh từ 'tablet charger' cần tính từ sở hữu 'his' (= của thầy ấy). Đừng nhầm 'he's' (= he is / he has) hay tân ngữ 'him' đứng trước danh từ.",
+      "trans": "Giáo sư Chen để quên bộ sạc máy tính bảng đang cắm ở bục giảng sau buổi học sáng nay.",
+      "tip": "Khi nói nhanh, âm /h/ trong 'his' giữa câu thường được đọc rất nhẹ hoặc lược nhẹ: 'left his' nghe gần giống /left ɪz/."
+    },
+    {
+      "id": "pos_mc_0056",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "poss_pronoun",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Do you want to sit by the window on the flight to Chicago?\nB: Actually, Nina already picked 14A, so the window seat is ____.",
+      "opts": [
+        "her",
+        "hers",
+        "her's",
+        "she's"
+      ],
+      "a": "B",
+      "exp": "Dùng đại từ sở hữu 'hers' đứng một mình thay cho 'her seat'. Tránh hai bẫy quen thuộc: 'her' (thiếu danh từ phía sau) và 'her's' (dạng sai hoàn toàn vì đại từ sở hữu không có dấu nháy).",
+      "trans": "A: Bạn có muốn ngồi cạnh cửa sổ trên chuyến bay đi Chicago không?\nB: Thật ra Nina chọn ghế 14A rồi, nên ghế cửa sổ là của cô ấy."
+    },
+    {
+      "id": "pos_mc_0057",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "whose_q",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: ____ promo code gave us twenty percent off the checkout total?\nB: That was Vy's — she got it in a birthday email.",
+      "opts": [
+        "Who's",
+        "Who",
+        "Whose",
+        "Whom"
+      ],
+      "a": "C",
+      "exp": "Câu hỏi muốn biết mã giảm giá ('promo code') thuộc về ai, nên dùng từ để hỏi sở hữu 'Whose + danh từ'. 'Who's' là viết tắt của 'Who is / Who has', không đứng trước danh từ chỉ đồ vật để hỏi chủ sở hữu.",
+      "trans": "A: Mã khuyến mãi của ai mà giúp tụi mình được giảm 20% tổng hóa đơn vậy?\nB: Của Vy đó — bạn ấy nhận được trong email chúc mừng sinh nhật.",
+      "tip": "Từ 'promo code' (/ˈproʊmoʊ koʊd/, viết tắt của promotional code) là cách nói phổ biến nhất khi mua sắm online ở Mỹ."
+    },
+    {
+      "id": "pos_mc_0058",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "poss_adj",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Before joining the Saturday trail run, Mei adjusted ____ shoelaces twice so she wouldn't trip.",
+      "opts": [
+        "hers",
+        "she",
+        "her's",
+        "her"
+      ],
+      "a": "D",
+      "exp": "Đứng ngay trước danh từ 'shoelaces' (dây giày) để chỉ sở hữu của Mei ('she'), phải dùng tính từ sở hữu 'her'. 'Hers' không đi kèm danh từ, còn 'her's' không tồn tại trong tiếng Anh.",
+      "trans": "Trước khi tham gia buổi chạy địa hình thứ Bảy, Mei chỉnh lại dây giày hai lần để không bị vấp."
+    },
+    {
+      "id": "pos_mc_0059",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "singular_s",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "After that short afternoon shower, ____ rooftop herb garden smells like fresh mint and basil.",
+      "opts": [
+        "Trang's",
+        "Trangs",
+        "Trangs'",
+        "Trang"
+      ],
+      "a": "A",
+      "exp": "Tên riêng số ít 'Trang' (chỉ một người) thêm 's để tạo sở hữu cách: 'Trang's rooftop herb garden' (vườn rau thơm sân thượng của Trang). Không bỏ dấu nháy thành 'Trangs' hay để trống 'Trang'.",
+      "trans": "Sau cơn mưa rào ngắn buổi chiều, vườn rau thơm trên sân thượng của Trang tỏa mùi bạc hà và húng quế tươi.",
+      "tip": "Trong tiếng Anh Mỹ, chữ 'h' trong 'herb' hoàn toàn CÂM: đọc là /ɜːrb/ (khác tiếng Anh-Anh đọc /hɜːb/)."
+    },
+    {
+      "id": "pos_mc_0060",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "poss_pronoun",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Hey, someone left a pair of white wireless earbuds on the couch after game night.\nB: Wait — are those ____, or did Jake leave them?",
+      "opts": [
+        "your",
+        "yours",
+        "your's",
+        "you're"
+      ],
+      "a": "B",
+      "exp": "Sau 'are those' không có danh từ, nên dùng đại từ sở hữu 'yours' (= your earbuds). Tránh nhầm 'your' (tính từ sở hữu), 'you're' (= you are), và lỗi viết sai phổ biến 'your's'.",
+      "trans": "A: Này, ai đó để quên một cặp tai nghe không dây màu trắng trên ghế sofa sau buổi chơi game tối qua kìa.\nB: Khoan — cái đó của bạn hay Jake để quên vậy?"
+    },
+    {
+      "id": "pos_mc_0061",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "homophone_trap",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "We need to replace the drip coffee maker because ____ glass pot cracked on the counter.",
+      "opts": [
+        "it's",
+        "its'",
+        "its",
+        "it"
+      ],
+      "a": "C",
+      "exp": "'Its' (KHÔNG có dấu nháy) là tính từ sở hữu của vật ('the drip coffee maker'). Rất nhiều người học bị bẫy chọn 'it's' (= it is / it has), còn 'its'' là dạng không hề tồn tại.",
+      "trans": "Tụi mình cần thay máy pha cà phê nhỏ giọt vì bình thủy tinh của nó bị nứt trên mặt bếp rồi.",
+      "tip": "Mẹo kiểm tra nhanh trong 2 giây: thử thay bằng 'it is' — 'because it is glass pot cracked' nghe vô nghĩa, vậy chắc chắn phải viết 'its'!"
+    },
+    {
+      "id": "pos_mc_0062",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "standalone_place",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Where is the whole family having hotpot this Sunday?\nB: We're going over to my ____ — she makes the best spicy broth.",
+      "opts": [
+        "aunt",
+        "aunts",
+        "aunts'",
+        "aunt's"
+      ],
+      "a": "D",
+      "exp": "Khi nói 'đến nhà ai đó', tiếng Anh lược bỏ danh từ 'house/place' sau sở hữu cách: 'to my aunt's' (= to my aunt's house). Vì vế sau dùng 'she' (một người dì/cô), phải dùng số ít 'aunt's', không dùng 'aunts'' hay bỏ 's thành 'aunt'.",
+      "trans": "A: Chủ nhật này cả nhà ăn lẩu ở đâu vậy?\nB: Tụi mình sang nhà dì mình — dì nấu nước dùng cay ngon nhất luôn.",
+      "tip": "Cụm 'go over to + tên/'s' (sang nhà ai chơi/ăn cơm) cực kỳ tự nhiên trong giao tiếp hằng ngày ở Mỹ, ví dụ: 'go over to my grandma's'."
+    },
+    {
+      "id": "pos_mc_0063",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "singular_s",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Everyone orders the steamed dumplings here because the ____ homemade chili oil is famous — he makes a fresh batch every morning.",
+      "opts": [
+        "chef's",
+        "chefs'",
+        "chefs",
+        "chef'"
+      ],
+      "a": "A",
+      "exp": "Đại từ 'he' khẳng định chỉ có MỘT đầu bếp (số ít 'chef'). Thêm 's thành 'chef's' để chỉ dầu ớt tự làm của người đầu bếp đó.",
+      "trans": "Ai tới đây cũng gọi há cảo hấp vì dầu ớt tự làm của đầu bếp rất nổi tiếng — chú ấy làm một mẻ mới mỗi sáng."
+    },
+    {
+      "id": "pos_mc_0064",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "poss_own",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Our office provides standard gear, but Khoa prefers bringing ____ own ergonomic keyboard from home.",
+      "opts": [
+        "him",
+        "his",
+        "himself",
+        "he's"
+      ],
+      "a": "B",
+      "exp": "Trước 'own + danh từ' (của riêng ai), LUÔN dùng tính từ sở hữu: 'his own ergonomic keyboard' (bàn phím công thái học riêng của anh ấy). Không dùng 'him', 'himself' hay 'he's' trước 'own'.",
+      "trans": "Văn phòng có cấp thiết bị tiêu chuẩn, nhưng Khoa thích mang bàn phím công thái học riêng của mình từ nhà theo hơn.",
+      "tip": "Nhấn trọng âm vào từ 'own' (/oʊn/) khi nói ('his OWN keyboard') để làm nổi bật ý 'của riêng, không dùng chung'."
+    },
+    {
+      "id": "pos_mc_0065",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "whose_q",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: ____ vocabulary flashcards are spread all over the study room table?\nB: Oops, those are mine! I stepped out to refill my water bottle.",
+      "opts": [
+        "Who's",
+        "Who",
+        "Whose",
+        "Which"
+      ],
+      "a": "C",
+      "exp": "Câu trả lời 'those are mine' xác nhận câu hỏi đang tìm CHỦ SỞ HỮU của bộ thẻ từ vựng ('vocabulary flashcards'), nên chọn 'Whose'. 'Who's' (= Who is/has) sai ngữ pháp trước danh từ, còn 'Which' hỏi lựa chọn chứ không hỏi của ai.",
+      "trans": "A: Thẻ học từ vựng của ai mà bày khắp bàn phòng tự học thế này?\nB: Ấy chết, của mình đó! Mình vừa ra ngoài lấy thêm nước."
+    },
+    {
+      "id": "pos_mc_0066",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "homophone_trap",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Before stepping out of the rideshare car, make sure ____ phone isn't still sitting on the back seat.",
+      "opts": [
+        "you're",
+        "yours",
+        "you",
+        "your"
+      ],
+      "a": "D",
+      "exp": "Đứng trước danh từ 'phone' cần tính từ sở hữu 'your'. Bẫy đồng âm 'you're' (= you are) tạo ra cụm sai 'you are phone', còn 'yours' không đứng trước danh từ.",
+      "trans": "Trước khi bước xuống xe công nghệ, nhớ kiểm tra xem điện thoại của bạn có còn để trên ghế sau không nhé.",
+      "tip": "Hai từ 'your' và 'you're' phát âm giống hệt nhau trong tiếng Mỹ nói nhanh (/jər/), nên khi viết tin nhắn hay email rất dễ gõ nhầm."
+    },
+    {
+      "id": "pos_mc_0067",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "poss_pronoun",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "The cashier got our bags mixed up — she dropped Eric's warranty card into my bag and slipped ____ into his.",
+      "opts": [
+        "mine",
+        "mines",
+        "my",
+        "me"
+      ],
+      "a": "A",
+      "exp": "Chỗ trống thay thế cho cụm danh từ 'my warranty card' (không lặp lại 'warranty card'), nên phải dùng đại từ sở hữu 'mine'. Lỗi rất phổ biến của người Việt là thêm '-s' thành 'mines' (sai hoàn toàn!).",
+      "trans": "Thu ngân bỏ nhầm hai túi của tụi mình — chị ấy thả phiếu bảo hành của Eric vào túi tôi và nhét phiếu của tôi vào túi anh ấy."
+    },
+    {
+      "id": "pos_mc_0068",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "poss_own",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Do I need to rent a jump rope for the boxing class tonight?\nB: You can borrow a studio one, or bring ____ own if you prefer.",
+      "opts": [
+        "yours",
+        "your",
+        "you're",
+        "yourself"
+      ],
+      "a": "B",
+      "exp": "Cụm 'bring your own' (= mang đồ của riêng bạn theo) luôn dùng tính từ sở hữu 'your' đứng trước 'own', kể cả khi danh từ phía sau ('jump rope') được lược bỏ. Không dùng đại từ sở hữu 'yours own'.",
+      "trans": "A: Tối nay mình có cần thuê dây nhảy cho lớp boxing không?\nB: Bạn có thể mượn dây của phòng tập, hoặc mang dây riêng của bạn nếu thích.",
+      "tip": "Từ viết tắt BYO ('Bring Your Own') cực kỳ phổ biến trên thiệp mời ở Mỹ, ví dụ 'BYO mat' (tự mang thảm tập)."
+    },
+    {
+      "id": "pos_mc_0069",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "homophone_trap",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "After getting caught in a coastal drizzle, the hikers hung ____ damp windbreakers near the fireplace.",
+      "opts": [
+        "they're",
+        "there",
+        "their",
+        "theirs"
+      ],
+      "a": "C",
+      "exp": "Cần tính từ sở hữu đứng trước cụm danh từ 'damp windbreakers' để chỉ áo khoác của những người đi bộ đường dài ('the hikers'), nên chọn 'their'. Phân biệt bộ ba đồng âm: 'they're' (= they are), 'there' (ở đó), 'their' (của họ).",
+      "trans": "Sau khi gặp cơn mưa phùn ven biển, nhóm leo núi treo những chiếc áo gió ẩm của họ gần lò sưởi."
+    },
+    {
+      "id": "pos_mc_0070",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "poss_adj",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "We logged in early and snagged balcony seats for ____ favorite indie singer's acoustic tour in Ho Chi Minh City.",
+      "opts": [
+        "ours",
+        "us",
+        "our's",
+        "our"
+      ],
+      "a": "D",
+      "exp": "Chủ ngữ 'We' và phía sau là cụm danh từ 'favorite indie singer's acoustic tour', nên cần tính từ sở hữu 'our'. 'Ours' đứng độc lập không đi trước danh từ, còn 'our's' là lỗi chính tả.",
+      "trans": "Tụi mình đăng nhập sớm và săn được vé tầng ban công cho đêm diễn acoustic của ca sĩ indie yêu thích tại TP.HCM."
+    },
+    {
+      "id": "pos_mc_0071",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "poss_own",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "After three years of sharing a cramped dorm, I finally saved enough to rent a place of ____ own near West Lake.",
+      "opts": [
+        "my",
+        "mine",
+        "me",
+        "myself"
+      ],
+      "a": "A",
+      "exp": "Cấu trúc cố định 'a/an + danh từ + of + tính từ sở hữu + own' (= của riêng ai): 'a place of my own' (một chỗ ở của riêng tôi). Rất nhiều người học nhầm sang 'of mine own' do quen mẫu sở hữu kép 'a friend of mine'!",
+      "trans": "Sau ba năm ở chung ký túc xá chật chội, cuối cùng tôi cũng tiết kiệm đủ để thuê một chỗ ở riêng gần Hồ Tây."
+    },
+    {
+      "id": "pos_mc_0072",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "whose_q",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: ____ toddler dropped this bright blue sippy cup under the dining table?\nB: Oh, that belongs to my cousin's son — thank you!",
+      "opts": [
+        "Who's",
+        "Whose",
+        "Who",
+        "Whom"
+      ],
+      "a": "B",
+      "exp": "Đứng trước danh từ 'toddler' (em bé tập đi) để hỏi con của ai nên dùng 'Whose'. Bẫy đồng âm 'Who's' (= Who is / Who has) sai ngữ pháp trong vị trí này.",
+      "trans": "A: Bé nhà ai làm rơi bình tập uống màu xanh dương dưới bàn ăn thế này?\nB: Ồ, cái đó của con trai anh họ mình — cảm ơn bạn nhé!",
+      "tip": "Người Mỹ gọi trẻ khoảng 1–3 tuổi mới tập đi là 'toddler' (/ˈtɑːdlər/), thay vì gọi chung chung là 'baby' như trẻ sơ sinh."
+    },
+    {
+      "id": "pos_mc_0073",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "standalone_place",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Instead of going to a noisy restaurant, we ordered takeout and ate over at ____.",
+      "opts": [
+        "Minh",
+        "Minhs",
+        "Minh's",
+        "Minhs'"
+      ],
+      "a": "C",
+      "exp": "Khi chỉ nhà riêng của một người bạn, ta dùng 'at + tên riêng's' (lược bỏ 'house/apartment'): 'over at Minh's' (= ở nhà Minh). Nói 'at Minh' thiếu 's là sai ngữ pháp.",
+      "trans": "Thay vì ra nhà hàng ồn ào, tụi mình gọi đồ mang về rồi ăn ở nhà Minh."
+    },
+    {
+      "id": "pos_mc_0074",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "plural_s_apos",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "The IT specialist updated all four ____ laptops before the afternoon security briefing.",
+      "opts": [
+        "intern's",
+        "interns",
+        "intern'",
+        "interns'"
+      ],
+      "a": "D",
+      "exp": "Cụm 'all four' và danh từ số nhiều 'laptops' chỉ rõ có BỐN thực tập sinh ('interns'). Với danh từ số nhiều có quy tắc tận cùng bằng '-s', chỉ thêm dấu nháy đơn phía SAU '-s': 'interns''.",
+      "trans": "Chuyên viên IT đã cập nhật máy tính xách tay của cả bốn bạn thực tập sinh trước buổi họp bảo mật buổi chiều.",
+      "tip": "Về phát âm, 'intern's' và 'interns'' đọc giống hệt nhau (/ˈɪntɜːrnz/), nên khi nói phải dựa vào từ chỉ số lượng như 'all four' để người nghe biết số ít hay số nhiều."
+    },
+    {
+      "id": "pos_mc_0075",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "irreg_plural_s",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "For their biology thesis, the grad students tracked the lab ____ sleep cycles over three weeks.",
+      "opts": [
+        "mice's",
+        "mices'",
+        "mices",
+        "mice'"
+      ],
+      "a": "A",
+      "exp": "'Mice' là dạng số nhiều bất quy tắc của 'mouse' và KHÔNG kết thúc bằng '-s', nên tạo sở hữu cách bằng cách thêm 's: 'mice's' (tương tự children's, men's, women's, people's). Không bao giờ viết 'mices' hay 'mices''!",
+      "trans": "Cho luận văn sinh học, các học viên cao học đã theo dõi chu kỳ ngủ của đàn chuột phòng thí nghiệm suốt ba tuần.",
+      "tip": "Vì 'mice' kết thúc bằng âm /s/, khi thêm 's ta đọc thêm một âm tiết /ɪz/: mice's → /ˈmaɪsɪz/."
+    },
+    {
+      "id": "pos_mc_0076",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "standalone_place",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Did you book a downtown hotel for your conference in Portland?\nB: No, I'm crashing at ____ — she has a guest room right near the tram line.",
+      "opts": [
+        "Tessa",
+        "Tessa's",
+        "Tessas",
+        "Tessas'"
+      ],
+      "a": "B",
+      "exp": "Dùng sở hữu cách đứng độc lập 'at Tessa's' để chỉ nhà/căn hộ của Tessa (lược 'place/apartment'). Bỏ 's thành 'at Tessa' là lỗi dịch sát tiếng Việt rất hay gặp.",
+      "trans": "A: Bạn đặt khách sạn khu trung tâm cho hội nghị ở Portland chưa?\nB: Chưa, mình ở nhờ nhà Tessa — cô ấy có phòng cho khách ngay gần tuyến tàu điện.",
+      "tip": "Động từ 'crash at someone's (place)' là cách nói thân mật chuẩn Mỹ có nghĩa 'ngủ nhờ / ở tạm nhà bạn vài đêm'."
+    },
+    {
+      "id": "pos_mc_0077",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "plural_s_apos",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "During the noon rush at the grocery store, both ____ barcode scanners froze at the exact same moment.",
+      "opts": [
+        "cashier's",
+        "cashiers",
+        "cashiers'",
+        "cashier'"
+      ],
+      "a": "C",
+      "exp": "Từ 'both' (cả hai) xác nhận có hai thu ngân ('cashiers', số nhiều tận cùng bằng '-s'). Vì vậy đặt dấu nháy đơn SAU '-s': 'cashiers''.",
+      "trans": "Vào giờ cao điểm buổi trưa ở siêu thị, máy quét mã vạch của cả hai thu ngân bị đứng cùng một lúc."
+    },
+    {
+      "id": "pos_mc_0078",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "plural_s_apos",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "After six weeks of interval training, all twelve ____ lap times improved noticeably.",
+      "opts": [
+        "swimmer's",
+        "swimmers",
+        "swimmer'",
+        "swimmers'"
+      ],
+      "a": "D",
+      "exp": "'All twelve' khẳng định chủ sở hữu là số nhiều ('swimmers'). Danh từ số nhiều có '-s' chỉ cần thêm dấu nháy đơn ở cuối: 'swimmers'' — không chọn số ít 'swimmer's'.",
+      "trans": "Sau sáu tuần tập biến tốc, thành tích bơi mỗi vòng của cả mười hai vận động viên đều cải thiện rõ rệt."
+    },
+    {
+      "id": "pos_mc_0079",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "ending_s_name",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Did Marcus say we could borrow his camping gear for the weekend trip?\nB: Yep, I already packed ____ portable stove in the trunk.",
+      "opts": [
+        "Marcus's",
+        "Marcu's",
+        "Marcus",
+        "Marcuses"
+      ],
+      "a": "A",
+      "exp": "Tên gốc ở câu A là 'Marcus' (kết thúc bằng '-s'). Sở hữu cách chuẩn tiếng Anh Mỹ giữ nguyên chữ 's' gốc rồi thêm 's: 'Marcus's' (một số phong cách viết cũng chấp nhận 'Marcus''). Tuyệt đối không xóa 's' gốc thành 'Marcu's'!",
+      "trans": "A: Marcus có nói tụi mình mượn đồ cắm trại của bạn ấy cho chuyến đi cuối tuần được không?\nB: Ừ, mình chất sẵn bếp gas mini của Marcus vào cốp xe rồi.",
+      "tip": "Phát âm 'Marcus's' thành 3 âm tiết: /ˈmɑːrkəsɪz/. Ngoài ra nhớ người Mỹ gọi cốp sau ô tô là 'trunk' (không dùng 'boot' của Anh-Anh)."
+    },
+    {
+      "id": "pos_mc_0080",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "double_poss",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Daniel invited us to a streaming party for a short documentary filmed by an old college buddy of ____.",
+      "opts": [
+        "him",
+        "his",
+        "he's",
+        "he"
+      ],
+      "a": "B",
+      "exp": "Mẫu sở hữu kép 'a/an + danh từ + of + đại từ sở hữu' yêu cầu 'his' (= một trong những người bạn đại học cũ của anh ấy). Lỗi phổ biến của người Việt là dùng tân ngữ 'of him' (sai ngữ pháp trong mẫu này).",
+      "trans": "Daniel mời tụi mình tham gia buổi xem chung một phim tài liệu ngắn do một người bạn đại học cũ của anh ấy quay."
+    },
+    {
+      "id": "pos_mc_0081",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "inanimate_of",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Your newly renovated kitchen looks so bright — I really love ____!",
+      "opts": [
+        "the color's cabinets",
+        "color of cabinets",
+        "the color of the cabinets",
+        "the cabinets color's"
+      ],
+      "a": "C",
+      "exp": "Với đặc điểm của đồ vật vô tri, tiếng Anh dùng cấu trúc 'the + thuộc tính + of + the + vật': 'the color of the cabinets' (màu sắc của những chiếc tủ bếp). Không lược bỏ mạo từ 'the' hay đảo sai thành 'the color's cabinets'.",
+      "trans": "Căn bếp mới sửa của bạn trông sáng sủa quá — mình cực kỳ thích màu tủ bếp luôn!",
+      "tip": "Lưu ý chính tả Mỹ là 'color' (không có chữ 'u' như 'colour' trong tiếng Anh-Anh)."
+    },
+    {
+      "id": "pos_mc_0082",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "double_poss",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: These garlic butter noodles taste incredible — where did you get the recipe?\nB: It's actually a family recipe of ____ — she taught me last month.",
+      "opts": [
+        "Maya",
+        "Mayas",
+        "Mayas'",
+        "Maya's"
+      ],
+      "a": "D",
+      "exp": "Cấu trúc sở hữu kép cũng áp dụng cho tên riêng: 'a/an + danh từ + of + Tên's' → 'a family recipe of Maya's' (một trong những công thức gia đình của Maya). Quên thêm 's sau 'Maya' là lỗi rất hay gặp!",
+      "trans": "A: Món mì bơ tỏi này ngon xuất sắc — bạn lấy công thức ở đâu vậy?\nB: Thật ra là một công thức gia đình của Maya đó — tháng trước bạn ấy chỉ mình.",
+      "tip": "Dùng 'a + N + of + Tên's' (a friend of Maya's, a photo of Maya's) giúp nhấn mạnh đây chỉ là MỘT trong nhiều thứ/người thuộc về họ."
+    },
+    {
+      "id": "pos_mc_0083",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "ending_s_name",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Luis grew up in San Diego, and ____ crispy grilled fish tacos are legendary among our friends.",
+      "opts": [
+        "Luis's",
+        "Lui's",
+        "Luis",
+        "Luises"
+      ],
+      "a": "A",
+      "exp": "Tên riêng 'Luis' kết thúc bằng '-s' vẫn giữ nguyên toàn bộ tên rồi thêm 's: 'Luis's' (một số ấn phẩm cũng dùng 'Luis''). Không được bỏ chữ 's' gốc thành 'Lui's'.",
+      "trans": "Luis lớn lên ở San Diego, và món taco cá nướng giòn của anh ấy nổi tiếng khắp nhóm bạn tụi mình."
+    },
+    {
+      "id": "pos_mc_0084",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "double_poss",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Everyone on the Zoom call got excited when Elena pitched that clever onboarding idea of ____.",
+      "opts": [
+        "her",
+        "hers",
+        "her's",
+        "she"
+      ],
+      "a": "B",
+      "exp": "Sau từ chỉ định 'that + danh từ + of', tiếng Anh vẫn dùng mẫu sở hữu kép với đại từ sở hữu: 'that clever onboarding idea of hers'. Không dùng 'her' (tính từ sở hữu/tân ngữ) và không bao giờ viết 'her's'.",
+      "trans": "Mọi người trong cuộc họp Zoom đều hào hứng khi Elena trình bày ý tưởng đón nhân viên mới rất thông minh của cô ấy.",
+      "tip": "Từ 'onboarding' (/ˈɑːnbɔːrdɪŋ/) cực hay dùng ở công ty Mỹ để chỉ quy trình hướng dẫn nhân viên mới hoặc người dùng mới."
+    },
+    {
+      "id": "pos_mc_0085",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "poss_own",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "When two teammates dropped the course, Hana finished coding the entire prototype on ____ own.",
+      "opts": [
+        "hers",
+        "herself",
+        "her",
+        "her's"
+      ],
+      "a": "C",
+      "exp": "Thành ngữ 'on + tính từ sở hữu + own' nghĩa là 'tự mình, một mình (không cần ai giúp)' (= by herself): 'on her own'. Người Việt hay trộn hai mẫu thành sai 'on herself own' hoặc 'on hers own'.",
+      "trans": "Khi hai thành viên cùng nhóm bỏ môn, Hana đã tự mình lập trình xong toàn bộ bản mẫu."
+    },
+    {
+      "id": "pos_mc_0086",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "inanimate_of",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "With budget airlines, always double-check ____ after adding baggage fees before you click pay.",
+      "opts": [
+        "the price's ticket",
+        "price of ticket",
+        "the ticket price's",
+        "the price of the ticket"
+      ],
+      "a": "D",
+      "exp": "Khi diễn đạt giá của một vật cụ thể bằng 'of', giữ đủ mạo từ 'the' ở cả hai vế: 'the price of the ticket'. Tránh đảo sai thành 'the price's ticket' hay bỏ 'the' thành 'price of ticket'.",
+      "trans": "Với các hãng bay giá rẻ, luôn kiểm tra kỹ lại giá vé sau khi cộng phí hành lý rồi hẵng bấm thanh toán."
+    },
+    {
+      "id": "pos_mc_0087",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "irreg_plural_s",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Excuse me, do you carry waterproof rain boots in stock?\nB: Yes! The ____ styles are displayed right past the umbrella rack.",
+      "opts": [
+        "women's",
+        "womens'",
+        "womens",
+        "woman'"
+      ],
+      "a": "A",
+      "exp": "'Women' là số nhiều bất quy tắc của 'woman' (không có '-s'), nên sở hữu cách là 'women's' — đặt dấu nháy TRƯỚC 's'. Lỗi rất hay gặp là viết 'womens'' như danh từ có quy tắc.",
+      "trans": "A: Xin lỗi, cửa hàng mình có sẵn ủng đi mưa chống nước không ạ?\nB: Có ạ! Các mẫu dành cho nữ được trưng bày ngay qua giá để ô.",
+      "tip": "Chú ý phát âm: 'woman's' (1 người) đọc là /ˈwʊmənz/, còn 'women's' (nhiều người) đổi hẳn nguyên âm đầu thành /ˈwɪmɪnz/!"
+    },
+    {
+      "id": "pos_mc_0088",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "ending_s_name",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Tess just joined our weekend cycling club, and ____ lightweight carbon bike flies up steep hills.",
+      "opts": [
+        "Tes's",
+        "Tess's",
+        "Tess",
+        "Tesses"
+      ],
+      "a": "B",
+      "exp": "Tên 'Tess' tận cùng bằng '-ss', khi chuyển sang sở hữu cách giữ nguyên cả hai chữ 's' rồi thêm 's: 'Tess's' (một số tài liệu viết 'Tess''). Không cắt bớt chữ 's' thành 'Tes's'.",
+      "trans": "Tess vừa tham gia câu lạc bộ đạp xe cuối tuần của tụi mình, và chiếc xe đạp khung carbon siêu nhẹ của cô ấy leo dốc nhanh như bay."
+    },
+    {
+      "id": "pos_mc_0089",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "plural_s_apos",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Strong gusts rattled the windows all night, yet both ____ metal roofs survived the mountain storm without a leak.",
+      "opts": [
+        "cabin's",
+        "cabins",
+        "cabins'",
+        "cabin'"
+      ],
+      "a": "C",
+      "exp": "Từ 'both' và 'metal roofs' (số nhiều) cho thấy có HAI căn nhà gỗ ('cabins'). Vì 'cabins' là số nhiều có '-s', đặt dấu nháy đơn SAU '-s': 'cabins''.",
+      "trans": "Gió giật mạnh làm cửa sổ rung lắc suốt đêm, nhưng mái tôn của cả hai căn nhà gỗ đều trụ vững qua cơn bão núi mà không bị dột."
+    },
+    {
+      "id": "pos_mc_0090",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "time_duration",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "My voice is still a little hoarse from singing along at ____ rooftop concert in District 1.",
+      "opts": [
+        "last nights",
+        "last nights'",
+        "last's night",
+        "last night's"
+      ],
+      "a": "D",
+      "exp": "Cụm thời gian 'last night' khi bổ nghĩa cho danh từ 'rooftop concert' phải gắn 's vào từ CUỐI cùng: 'last night's' (= tối qua). Không gắn 's vào 'last' ('last's night') hay bỏ dấu nháy.",
+      "trans": "Giọng mình vẫn còn hơi khàn vì hát theo ở buổi hòa nhạc sân thượng tối qua tại Quận 1."
+    },
+    {
+      "id": "pos_mc_0091",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "time_duration",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Our team lead pushed ____ morning standup back by fifteen minutes while the office Wi-Fi rebooted.",
+      "opts": [
+        "today's",
+        "todays",
+        "todays'",
+        "today'"
+      ],
+      "a": "A",
+      "exp": "Từ chỉ thời gian số ít 'today' thêm 's để tạo sở hữu cách đứng trước danh từ: 'today's morning standup' (buổi họp nhanh sáng nay). Không bỏ dấu nháy thành 'todays'.",
+      "trans": "Trưởng nhóm đã lùi buổi họp nhanh sáng nay lại 15 phút trong lúc Wi-Fi văn phòng khởi động lại."
+    },
+    {
+      "id": "pos_mc_0092",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "double_poss",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "While waiting for coffee outside the library, I chatted with a former economics professor of ____.",
+      "opts": [
+        "Minh",
+        "Minhs",
+        "Minhs'",
+        "Minh's"
+      ],
+      "a": "D",
+      "exp": "Mẫu sở hữu kép với tên riêng: 'a + danh từ + of + Tên's' → 'a former economics professor of Minh's' (một thầy giáo kinh tế cũ của Minh). Bỏ 's thành 'of Minh' là không tự nhiên và sai mẫu sở hữu kép.",
+      "trans": "Trong lúc chờ cà phê trước thư viện, tôi đã trò chuyện với một giáo sư kinh tế cũ của Minh."
+    },
+    {
+      "id": "pos_mc_0093",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "irreg_plural_s",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "I scored two gently used ____ picture books at the downtown thrift store for my little nephew.",
+      "opts": [
+        "childrens'",
+        "childrens",
+        "children's",
+        "children'"
+      ],
+      "a": "C",
+      "exp": "'Children' đã là số nhiều bất quy tắc (không có '-s' ở cuối), nên sở hữu cách phải viết là 'children's' (thêm 's). Tránh lỗi rất phổ biến là viết 'childrens''.",
+      "trans": "Mình săn được hai cuốn sách tranh thiếu nhi còn rất mới ở tiệm đồ cũ khu trung tâm cho cậu cháu trai nhỏ."
+    },
+    {
+      "id": "pos_mc_0094",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "compound_poss",
+      "context": "daily_life",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "I borrowed my ____ cordless drill on Saturday to hang three floating shelves in the living room.",
+      "opts": [
+        "brother-in-law's",
+        "brother's-in-law",
+        "brothers-in-law",
+        "brother-in-laws'"
+      ],
+      "a": "A",
+      "exp": "Với danh từ ghép số ít có gạch nối như 'brother-in-law' (anh/em rể), LUÔN gắn 's vào TỪ CUỐI CÙNG của cụm: 'brother-in-law's'. Đừng nhầm với quy tắc chia số nhiều ('brothers-in-law') mà gắn 's vào 'brother' thành 'brother's-in-law'!",
+      "trans": "Hôm thứ Bảy tôi mượn máy khoan không dây của anh rể để treo ba chiếc kệ gắn tường trong phòng khách.",
+      "tip": "Phân biệt rõ: số nhiều là 'brothers-in-law' (thêm -s ở danh từ chính), còn sở hữu cách số ít là 'brother-in-law's' (thêm 's ở cuối cùng)."
+    },
+    {
+      "id": "pos_mc_0095",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "joint_separate",
+      "context": "family_friends",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Everyone dressed up for ____ engagement dinner at the riverside patio last Friday — they're getting married next spring.",
+      "opts": [
+        "Sam's and Priya's",
+        "Sam and Priya's",
+        "Sam's and Priya",
+        "Sam and Priyas'"
+      ],
+      "a": "B",
+      "exp": "Hai người tổ chức CHUNG một bữa tiệc đính hôn ('engagement dinner' số ít + 'they're getting married'), nên là sở hữu chung — chỉ thêm 's ở tên thứ hai: 'Sam and Priya's'. Thêm 's cho cả hai ('Sam's and Priya's') chỉ dùng khi họ có hai bữa tiệc riêng biệt.",
+      "trans": "Ai cũng ăn mặc chỉn chu dự tiệc đính hôn của Sam và Priya ở sân hiên ven sông thứ Sáu tuần trước — mùa xuân tới hai bạn ấy cưới.",
+      "tip": "Cụm động từ 'dress up' nghĩa là ăn mặc lịch sự/đẹp hơn bình thường cho một dịp đặc biệt (khác 'get dressed' chỉ là mặc quần áo bình thường)."
+    },
+    {
+      "id": "pos_mc_0096",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "time_duration",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: How many strawberries did you grab at the farmers market?\nB: I picked up ____, so we'll have plenty for smoothies all week.",
+      "opts": [
+        "ten dollar's worth",
+        "ten dollar worth's",
+        "ten dollars' worth",
+        "ten dollars worths"
+      ],
+      "a": "C",
+      "exp": "Mẫu chỉ giá trị/lượng tiền: 'số lượng + đơn vị tiền (sở hữu cách) + worth (of + N)'. Vì 'ten dollars' là số nhiều tận cùng bằng '-s', đặt dấu nháy đơn SAU '-s': 'ten dollars' worth' (lượng dâu trị giá 10 đô). Với 1 đô mới viết 'a dollar's worth'.",
+      "trans": "A: Bạn mua bao nhiêu dâu tây ở chợ nông sản vậy?\nB: Mình mua 10 đô tiền dâu, nên tụi mình có dư làm sinh tố cả tuần.",
+      "tip": "Mẫu 'X dollars' worth of Y' hay 'a week's worth of groceries' (đồ ăn đủ dùng một tuần) nghe cực kỳ chuẩn bản xứ Mỹ!"
+    },
+    {
+      "id": "pos_mc_0097",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "compound_poss",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "When boarding started in a rush, I almost unplugged ____ laptop charger from the charging station.",
+      "opts": [
+        "someone's else",
+        "someone else",
+        "someone's else's",
+        "someone else's"
+      ],
+      "a": "D",
+      "exp": "Với cụm đại từ bất định đi kèm 'else' (someone else, anyone else, nobody else), dấu sở hữu 's LUÔN đặt sau 'else': 'someone else's' (= của người khác). Đừng viết 'someone's else' hay lặp hai dấu nháy 'someone's else's'!",
+      "trans": "Lúc bắt đầu lên máy bay vội vàng, tôi suýt rút nhầm sạc laptop của người khác ở trạm sạc.",
+      "tip": "Đọc nối âm 'else's' thành 2 âm tiết rõ ràng: /ˈelsɪz/ (someone else's charger)."
+    },
+    {
+      "id": "pos_mc_0098",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "joint_separate",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "After the half marathon, the coach wrote down ____ individual finish times on the clipboard.",
+      "opts": [
+        "Noah's and Devon's",
+        "Noah and Devon's",
+        "Noah's and Devon",
+        "Noah and Devons'"
+      ],
+      "a": "A",
+      "exp": "Từ 'individual' và 'finish times' (số nhiều) nhấn mạnh mỗi người có một thành tích RIÊNG biệt, nên phải gắn 's vào CẢ HAI tên: 'Noah's and Devon's'. Không gộp thành 'Noah and Devon's'.",
+      "trans": "Sau giải bán marathon, huấn luyện viên ghi lại thời gian về đích riêng của Noah và của Devon lên bảng kẹp giấy."
+    },
+    {
+      "id": "pos_mc_0099",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "compound_poss",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "We packed my ____ insulated cooler with iced tea and fruit before driving out to the beach.",
+      "opts": [
+        "mother's-in-law",
+        "mother-in-law's",
+        "mothers-in-law",
+        "mother-in-laws'"
+      ],
+      "a": "B",
+      "exp": "Danh từ ghép số ít 'mother-in-law' (mẹ chồng/mẹ vợ) gắn 's vào từ CUỐI cùng: 'mother-in-law's'. Không đặt 's sau 'mother' ('mother's-in-law').",
+      "trans": "Tụi mình chất trà đá và trái cây vào thùng giữ nhiệt của mẹ vợ trước khi lái xe ra biển."
+    },
+    {
+      "id": "pos_mc_0100",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "homophone_trap",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "At the weekend art fair in Hanoi, I met a young illustrator ____ watercolor prints sold out before noon.",
+      "opts": [
+        "who's",
+        "who",
+        "whom",
+        "whose"
+      ],
+      "a": "D",
+      "exp": "Trong mệnh đề quan hệ xác định chỉ sở hữu (họa sĩ minh họa CÓ các bản in màu nước bán hết trước trưa), phải dùng 'whose + danh từ': 'whose watercolor prints'. 'Who's' (= who is / who has) là bẫy đồng âm sai ngữ pháp.",
+      "trans": "Ở hội chợ nghệ thuật cuối tuần tại Hà Nội, tôi gặp một họa sĩ minh họa trẻ có các bản in màu nước bán sạch trước buổi trưa.",
+      "tip": "Mệnh đề quan hệ với 'whose' cực kỳ hữu ích ở trình độ B1 để gộp hai câu ngắn cho mượt hơn khi kể chuyện về người bạn mới gặp."
     }
   ]
 }

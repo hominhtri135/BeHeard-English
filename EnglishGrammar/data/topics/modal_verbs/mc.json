@@ -995,6 +995,979 @@
       "a": "D",
       "exp": "Dùng 'had better + V nguyên mẫu' để đưa ra lời cảnh báo cấp bách có hậu quả xấu nếu không làm (đau bụng vì salad hải sản để ngoài nắng nhiều giờ). Tránh nhầm sang 'would better', 'have better', hay thêm 'to' ('had better to').",
       "trans": "Món salad hải sản đó để ngoài nắng mấy tiếng rồi—tụi mình nên vứt đi ngay trước khi có ai bị đau bụng."
+    },
+    {
+      "id": "mod_mc_0051",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "ability_can",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Do you really adjust your apartment AC from the bus?\nB: Yeah, this smart thermostat ____ connect to my phone app from anywhere.",
+      "opts": [
+        "cans",
+        "can",
+        "can to",
+        "is can"
+      ],
+      "a": "B",
+      "exp": "Động từ khuyết thiếu 'can' diễn tả khả năng ở hiện tại và không bao giờ chia '-s' theo chủ ngữ số ít ('this smart thermostat'), không kèm 'to' và không đi với 'is'. Người Việt hay thêm '-s' ('cans') hoặc kẹp 'is' ('is can') khi thấy chủ ngữ số ít.",
+      "trans": "A: Bạn chỉnh máy lạnh căn hộ ngay từ trên xe buýt được thật hả?\nB: Ừ, bộ điều nhiệt thông minh này có thể kết nối với ứng dụng điện thoại từ bất cứ đâu.",
+      "tip": "Trong tiếng Mỹ tự nhiên, 'can' không nhấn mạnh thường đọc lướt thành /kən/ (e.g., it can connect → /ɪt kən kəˈnɛkt/), khác hẳn 'can't' luôn nhấn rõ /kænt/."
+    },
+    {
+      "id": "mod_mc_0052",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "modal_form",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "The barista can ____ up your oat milk matcha latte if you prefer it hot.",
+      "opts": [
+        "to heat",
+        "heating",
+        "heats",
+        "heat"
+      ],
+      "a": "D",
+      "exp": "Sau mọi động từ khuyết thiếu ('can', 'should', 'must', 'will'), động từ chính luôn ở dạng nguyên mẫu không 'to' ('heat'). Tránh lỗi phổ biến như thêm 'to' ('can to heat'), thêm '-ing' ('can heating') hoặc chia '-s' ('can heats').",
+      "trans": "Nhân viên pha chế có thể hâm nóng ly matcha latte sữa yến mạch nếu bạn thích uống nóng."
+    },
+    {
+      "id": "mod_mc_0053",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Is tomorrow's onboarding webinar live?\nB: No, it's prerecorded, so you ____ join at 9 AM sharp—watch it whenever you're free.",
+      "opts": [
+        "don't have to",
+        "mustn't",
+        "haven't to",
+        "doesn't have to"
+      ],
+      "a": "A",
+      "exp": "Dùng 'don't have to' để nói không bắt buộc (xem lúc nào rảnh cũng được). Rất nhiều người học nhầm sang 'mustn't' (bị cấm hoàn toàn—sai nghĩa), 'haven't to' (sai cấu trúc phủ định) hoặc chia sai ngôi 'doesn't have to' với 'you'.",
+      "trans": "A: Buổi hội thảo hội nhập ngày mai có phát trực tiếp không?\nB: Không, video quay sẵn rồi nên bạn không cần vào lúc 9 giờ đúng đâu—rảnh lúc nào xem lúc đó.",
+      "tip": "Khi nói nhanh bằng tiếng Mỹ, 'have to' chuyển âm /v/ thành /f/, đọc là /ˈhæftə/, nên 'don't have to' nghe như /doʊnt ˈhæftə/."
+    },
+    {
+      "id": "mod_mc_0054",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "inability_cant",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "The campus printer is out of black ink again, so I ____ print my lab report here.",
+      "opts": [
+        "doesn't can",
+        "can't to",
+        "can't",
+        "isn't can"
+      ],
+      "a": "C",
+      "exp": "Phủ định của 'can' là 'can't' (hoặc 'cannot') + động từ nguyên mẫu không 'to'. Không bao giờ mượn trợ động từ 'do/does' ('doesn't can') hay động từ 'be' ('isn't can') trước 'can'.",
+      "trans": "Máy in trong trường lại hết mực đen rồi, nên mình không thể in báo cáo thí nghiệm ở đây được."
+    },
+    {
+      "id": "mod_mc_0055",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "prohibition_mustnt",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Sign on the airport door: Unauthorized visitors ____ enter the baggage-handling area.",
+      "opts": [
+        "don't have to",
+        "mustn't",
+        "mustn't to",
+        "aren't must"
+      ],
+      "a": "B",
+      "exp": "Biển báo cấm tuyệt đối dùng 'mustn't + V nguyên mẫu' ('mustn't enter' = cấm vào). Khác hẳn 'don't have to' (không bắt buộc nhưng vẫn được phép vào); còn 'mustn't to' và 'aren't must' đều sai ngữ pháp.",
+      "trans": "Biển báo trên cửa sân bay: Khách không có thẩm quyền không được phép bước vào khu vực xử lý hành lý.",
+      "tip": "Trong 'mustn't' (/ˈmʌsənt/), chữ 't' đầu tiên bị câm! Ngoài ra, khi nói chuyện đời thường ở Mỹ, người bản xứ hay dùng 'can't' hoặc 'aren't allowed to' thay cho 'mustn't'."
+    },
+    {
+      "id": "mod_mc_0056",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "polite_request",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: This mug is a birthday present for my coworker.\nB: ____ you like a gift receipt inside the bag?",
+      "opts": [
+        "Should",
+        "Do",
+        "Must",
+        "Would"
+      ],
+      "a": "D",
+      "exp": "Mẫu câu mời/đề nghị lịch sự chuẩn tiếng Anh là 'Would you like + danh từ / to V?'. Không dùng 'Do you like' (hỏi sở thích chung chung), 'Should you like' hay 'Must you like' trong tình huống bán hàng.",
+      "trans": "A: Cái cốc này là quà sinh nhật cho đồng nghiệp mình.\nB: Bạn có muốn mình bỏ thêm hóa đơn quà tặng vào túi không?"
+    },
+    {
+      "id": "mod_mc_0057",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "advice_should",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "You ____ warm up your shoulders for five minutes before starting a pickleball match.",
+      "opts": [
+        "should",
+        "should to",
+        "musts",
+        "could have"
+      ],
+      "a": "A",
+      "exp": "Dùng 'should + V nguyên mẫu' để đưa ra lời khuyên hữu ích trong hiện tại hoặc thói quen chung. Tránh thêm 'to' ('should to'), chia '-s' cho 'must' ('musts'), hay dùng 'could have' (chỉ khả năng trong quá khứ).",
+      "trans": "Bạn nên khởi động vai năm phút trước khi bắt đầu một trận pickleball.",
+      "tip": "Chữ 'l' trong 'should' (/ʃʊd/), 'could' (/kʊd/) và 'would' (/wʊd/) đều câm hoàn toàn—đừng đọc thành /ʃʊld/!"
+    },
+    {
+      "id": "mod_mc_0058",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "possibility_may",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Should we cancel our Sunday ridge hike?\nB: Let's wait a bit—I'm not sure yet, and the morning fog ____ clear up by noon.",
+      "opts": [
+        "must to",
+        "has to",
+        "might",
+        "was able to"
+      ],
+      "a": "C",
+      "exp": "Cụm 'I'm not sure yet' báo hiệu khả năng chưa chắc chắn trong tương lai nên dùng 'might + V nguyên mẫu'. 'has to' mang nghĩa bắt buộc (mâu thuẫn với sự không chắc chắn), 'was able to' là quá khứ, còn 'must to' sai ngữ pháp.",
+      "trans": "A: Tụi mình có nên hủy chuyến leo đường sống núi Chủ nhật không?\nB: Chờ thêm chút đã—mình chưa chắc đâu, sương mù buổi sáng có thể sẽ tan trước trưa."
+    },
+    {
+      "id": "mod_mc_0059",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "be_able_to",
+      "context": "family_friends",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Ever since misplacing her reading glasses last month, my grandmother ____ read tiny labels without a magnifying glass.",
+      "opts": [
+        "hasn't can",
+        "hasn't been able to",
+        "didn't can",
+        "isn't able to"
+      ],
+      "a": "B",
+      "exp": "Dấu hiệu 'Ever since misplacing her reading glasses last month' đòi hỏi thì hiện tại hoàn thành. Vì 'can' không có dạng phân từ (không dùng 'hasn't can'), ta bắt buộc dùng 'hasn't been able to + V nguyên mẫu'. 'isn't able to' là hiện tại đơn nên không khớp với 'ever since...'.",
+      "trans": "Kể từ khi làm thất lạc kính đọc sách tháng trước, bà mình vẫn chưa thể đọc chữ nhỏ trên nhãn mà không có kính lúp.",
+      "tip": "Cụm 'ever since' (kể từ khi...) rất được người Mỹ ưa dùng để nhấn mạnh một trạng thái kéo dài liên tục đến hiện tại."
+    },
+    {
+      "id": "mod_mc_0060",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "promise_will",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "That indie rock playlist was awesome—I ____ text you the Spotify link as soon as I get home.",
+      "opts": [
+        "will to",
+        "am",
+        "would have",
+        "will"
+      ],
+      "a": "D",
+      "exp": "Dùng 'will + V nguyên mẫu' để đưa ra lời hứa hoặc quyết định ngay lúc nói. 'will to' sai vì dư 'to', 'am' không đi trước động từ nguyên mẫu 'text', còn 'would have' dùng cho tình huống giả định quá khứ.",
+      "trans": "Danh sách nhạc indie rock đó hay quá—về tới nhà mình sẽ nhắn bạn đường link Spotify ngay."
+    },
+    {
+      "id": "mod_mc_0061",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "inability_cant",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Want to split an order of birria tacos from that food truck?\nB: I'd love to, but it's cash-only and I ____ pay with my debit card.",
+      "opts": [
+        "can't",
+        "don't can",
+        "couldn't have",
+        "can't to"
+      ],
+      "a": "A",
+      "exp": "Diễn tả việc không thể làm ở hiện tại (xe bán đồ ăn chỉ nhận tiền mặt) dùng 'can't + V nguyên mẫu'. Người học Việt dễ mắc lỗi dịch từng chữ thành 'don't can' hoặc thêm 'to' thành 'can't to'.",
+      "trans": "A: Bạn có muốn chia đôi một phần taco birria ở xe đồ ăn kia không?\nB: Mình thích lắm, nhưng ở đó chỉ nhận tiền mặt nên mình không trả bằng thẻ ghi nợ được.",
+      "tip": "Ở Mỹ, 'can't' đọc là /kænt/ (âm /æ/ mở ngang miệng, khác với /kɑːnt/ của Anh-Anh), và chữ 't' cuối thường là âm tắc thanh hầu nhẹ /kænʔ/ khi đứng trước phụ âm."
+    },
+    {
+      "id": "mod_mc_0062",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "past_ability_could",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "My phone screen was cracked right over the barcode yesterday, so I ____ open the apartment package locker by myself.",
+      "opts": [
+        "can't",
+        "didn't can",
+        "couldn't",
+        "mustn't"
+      ],
+      "a": "C",
+      "exp": "Trạng từ 'yesterday' và động từ 'was cracked' cho thấy sự việc đã xảy ra trong quá khứ, nên phải dùng 'couldn't + V nguyên mẫu'. Tuyệt đối không dùng 'didn't can', và 'can't' hay 'mustn't' không dùng cho khả năng trong quá khứ.",
+      "trans": "Hôm qua màn hình điện thoại mình bị nứt đúng ngay chỗ mã vạch nên mình không tự mở tủ nhận hàng của chung cư được."
+    },
+    {
+      "id": "mod_mc_0063",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "permission_may",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Excuse me, Mr. Foster. ____ I step into the hallway for a quick call from my dentist?\nB: Of course—go right ahead.",
+      "opts": [
+        "Must",
+        "May",
+        "Do",
+        "Would"
+      ],
+      "a": "B",
+      "exp": "Dùng 'May I + V nguyên mẫu?' để xin phép một cách trang trọng, lịch sự với giáo viên hoặc người lớn tuổi. 'Must I' mang nghĩa hỏi sự bắt buộc, còn 'Do I' và 'Would I' không dùng để xin phép trực tiếp.",
+      "trans": "A: Thưa thầy Foster, em có thể ra hành lang nghe nhanh cuộc gọi từ phòng khám nha khoa không ạ?\nB: Tất nhiên rồi—em cứ tự nhiên.",
+      "tip": "Cụm đáp lại 'Go right ahead!' (/ɡoʊ raɪt əˈhɛd/) rất tự nhiên và thân thiện trong tiếng Mỹ khi đồng ý cho ai đó làm gì."
+    },
+    {
+      "id": "mod_mc_0064",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "polite_request",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "I'm recording a voice-over at the next desk—would you mind ____ your headphones in?",
+      "opts": [
+        "plug",
+        "to plug",
+        "plugged",
+        "plugging"
+      ],
+      "a": "D",
+      "exp": "Cấu trúc nhờ vả lịch sự 'Would you mind + V-ing?' luôn đòi hỏi danh động từ ('plugging', gấp đôi chữ 'g' vì kết thúc bằng phụ-nguyên-phụ có 1 âm tiết). Nhiều học viên quen tay dùng 'to plug' hoặc 'plug' là sai ngữ pháp.",
+      "trans": "Mình đang thu âm lồng tiếng ở bàn bên cạnh—bạn có phiền cắm tai nghe vào giúp mình không?"
+    },
+    {
+      "id": "mod_mc_0065",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "modal_form",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "At the automatic e-gate, every passenger must ____ the photo page of their passport on the glass reader.",
+      "opts": [
+        "scan",
+        "scanning",
+        "to scan",
+        "scans"
+      ],
+      "a": "A",
+      "exp": "Sau động từ khuyết thiếu 'must' luôn là động từ nguyên mẫu không 'to' ('scan'), dù chủ ngữ 'every passenger' là số ít. Không dùng 'scanning', 'to scan' hay 'scans'.",
+      "trans": "Tại cổng tự động, mỗi hành khách phải quét trang có ảnh hộ chiếu trên mặt kính đọc mã.",
+      "tip": "Chú ý nối phụ âm giữa 'must' và động từ theo sau: trong 'must scan', chữ 't' thường nuốt nhẹ để câu nói trôi chảy hơn (/mʌs skæn/)."
+    },
+    {
+      "id": "mod_mc_0066",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Did you manage to swap that jacket at the thrift shop last Saturday?\nB: Yes, I ____ wait in a twenty-minute line, though.",
+      "opts": [
+        "must",
+        "musted",
+        "had to",
+        "have to"
+      ],
+      "a": "C",
+      "exp": "'must' không có dạng quá khứ (tuyệt đối không có 'musted'!). Để nói 'đã phải làm gì' vào thời điểm quá khứ ('last Saturday'), ta bắt buộc dùng 'had to + V nguyên mẫu'.",
+      "trans": "A: Thứ Bảy rồi bạn có đổi được cái áo khoác ở tiệm đồ cũ không?\nB: Có, nhưng mình phải xếp hàng hai mươi phút lận."
+    },
+    {
+      "id": "mod_mc_0067",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "should_have",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "I feel so dizzy after that noon run—I really ____ more water before heading out.",
+      "opts": [
+        "should drank",
+        "should have drunk",
+        "must drink",
+        "should to drink"
+      ],
+      "a": "B",
+      "exp": "Dùng 'should have + V3' để diễn tả sự tiếc nuối về việc đáng lẽ nên làm trong quá khứ nhưng đã không làm. Lưu ý V3 của 'drink' là 'drunk' (drink–drank–drunk), không dùng V2 'should drank' hay thêm 'to'.",
+      "trans": "Mình thấy chóng mặt quá sau buổi chạy bộ buổi trưa—đáng lẽ mình nên uống thêm nước trước khi ra ngoài.",
+      "tip": "Khi nói chuyện hằng ngày ở Mỹ, 'should have' được rút gọn thành 'should've' (/ˈʃʊdəv/)—cẩn thận đừng viết nhầm thành 'should of'!"
+    },
+    {
+      "id": "mod_mc_0068",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "advice_shouldnt",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Careful! You ____ stare at your phone while walking down those steep porch steps.",
+      "opts": [
+        "don't should",
+        "shouldn't to",
+        "aren't should",
+        "shouldn't"
+      ],
+      "a": "D",
+      "exp": "Phủ định lời khuyên là 'shouldn't + V nguyên mẫu' ('shouldn't stare' = không nên nhìn chằm chằm). Không mượn 'don't' ('don't should'), không thêm 'to' ('shouldn't to') và không kèm 'aren't'.",
+      "trans": "Cẩn thận đó! Bạn không nên dán mắt vào điện thoại khi đang bước xuống mấy bậc thềm dốc kia."
+    },
+    {
+      "id": "mod_mc_0069",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "ability_can",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Who should we invite for the escape room challenge on Friday?\nB: Invite Priya—she ____ crack logic puzzles faster than anyone I know.",
+      "opts": [
+        "can",
+        "is can",
+        "can to",
+        "cans"
+      ],
+      "a": "A",
+      "exp": "Dùng 'can + V nguyên mẫu' để nói về khả năng hiện tại của ai đó. Vì 'can' là động từ khuyết thiếu nên giữ nguyên dạng với ngôi 'she' (không viết 'cans', 'is can' hay 'can to').",
+      "trans": "A: Thứ Sáu này tụi mình nên rủ ai chơi trò thoát khỏi phòng kín đây?\nB: Rủ Priya đi—cậu ấy có thể giải câu đố logic nhanh hơn bất kỳ ai mình biết.",
+      "tip": "Động từ 'crack a puzzle / code' (phá giải câu đố/mật mã) là cách nói cực kỳ tự nhiên trong tiếng Anh Mỹ thay cho 'solve'."
+    },
+    {
+      "id": "mod_mc_0070",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "obligation_must",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Park notice during dry season: Campers ____ extinguish all campfires completely before going to sleep.",
+      "opts": [
+        "must to",
+        "can't",
+        "must",
+        "don't have to"
+      ],
+      "a": "C",
+      "exp": "Quy định an toàn bắt buộc trên biển báo dùng 'must + V nguyên mẫu' ('must extinguish' = bắt buộc phải dập tắt). 'can't' và 'don't have to' sai hoàn toàn về nghĩa, còn 'must to' sai ngữ pháp.",
+      "trans": "Thông báo công viên mùa khô: Người cắm trại phải dập tắt hoàn toàn lửa trại trước khi đi ngủ."
+    },
+    {
+      "id": "mod_mc_0071",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "As the new product intern, Quang ____ upload a quick progress update to Slack every Friday afternoon.",
+      "opts": [
+        "have to",
+        "has to",
+        "must to",
+        "is have to"
+      ],
+      "a": "B",
+      "exp": "Khác với 'must', bán khuyết thiếu 'have to' phải chia theo chủ ngữ: ngôi thứ ba số ít ('Quang') đi với 'has to + V nguyên mẫu'. Tránh viết 'have to', 'must to' hay kẹp 'is' ('is have to').",
+      "trans": "Là thực tập sinh sản phẩm mới, Quang phải đăng cập nhật tiến độ ngắn lên Slack mỗi chiều thứ Sáu.",
+      "tip": "Trong tiếng Mỹ, 'has to' được phát âm vô thanh thành /ˈhæstə/ (chữ 's' đọc /s/, không phải /z/ như trong 'he has a dog')."
+    },
+    {
+      "id": "mod_mc_0072",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "advice_should",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: My bathroom door hinge keeps squeaking every morning.\nB: You ____ spray a little oil on it—that fixes it right away.",
+      "opts": [
+        "should to",
+        "musted",
+        "had better to",
+        "should"
+      ],
+      "a": "D",
+      "exp": "Đưa ra gợi ý nhẹ nhàng trong đời sống hằng ngày dùng 'should + V nguyên mẫu' ('should spray'). Ba phương án còn lại đều sai ngữ pháp ('should to', 'had better to' dư 'to'; 'musted' không tồn tại).",
+      "trans": "A: Bản lề cửa phòng tắm nhà mình sáng nào cũng kêu cót két.\nB: Bạn nên xịt một chút dầu vào đó—làm vậy là hết kêu ngay."
+    },
+    {
+      "id": "mod_mc_0073",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Kids under five eat free at this ramen spot, so my niece ____ pay for her noodle bowl.",
+      "opts": [
+        "doesn't have to",
+        "don't have to",
+        "mustn't",
+        "doesn't has to"
+      ],
+      "a": "A",
+      "exp": "Diễn tả sự không bắt buộc với chủ ngữ số ít 'my niece' dùng 'doesn't have to + V nguyên mẫu'. Lưu ý sau 'doesn't', 'have' trở về nguyên mẫu (không viết 'doesn't has to'), và không dùng 'mustn't' (cấm).",
+      "trans": "Trẻ dưới năm tuổi được ăn miễn phí ở quán ramen này, nên cháu gái mình không phải trả tiền cho tô mì của bé.",
+      "tip": "Người Mỹ rất hay gọi một quán ăn/cà phê quen là 'spot' (ramen spot, coffee spot, lunch spot)—nghe tự nhiên và gần gũi hơn 'restaurant'."
+    },
+    {
+      "id": "mod_mc_0074",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "polite_request",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Good evening, front desk. How can I help you?\nB: ____ you schedule an airport shuttle for 5:30 AM tomorrow, please?",
+      "opts": [
+        "May",
+        "Must",
+        "Could",
+        "Should"
+      ],
+      "a": "C",
+      "exp": "Để nhờ ai đó làm giúp việc gì một cách lịch sự, dùng 'Could you + V nguyên mẫu...?'. Lưu ý lỗi rất hay gặp: KHÔNG dùng 'May you...?' để nhờ vả ('May' chỉ đi với 'I/we' để xin phép).",
+      "trans": "A: Chào buổi tối, quầy lễ tân nghe ạ. Tôi có thể giúp gì cho bạn?\nB: Bạn có thể đặt giúp mình xe trung chuyển ra sân bay lúc 5 giờ 30 sáng mai được không?"
+    },
+    {
+      "id": "mod_mc_0075",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "deduction_must_cant",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Professor Patel is giving the keynote speech at a conference in Austin today, so he ____ be in his office right now.",
+      "opts": [
+        "mustn't",
+        "doesn't have to",
+        "didn't have to",
+        "can't"
+      ],
+      "a": "D",
+      "exp": "Khi suy luận logic chắc chắn một điều KHÔNG thể đúng ở hiện tại, tiếng Anh dùng 'can't be' (không thể nào là...). Bẫy kinh điển của người Việt là dùng 'mustn't' (vốn chỉ dùng để cấm đoán, không phải suy luận phủ định đối lập với 'must be').",
+      "trans": "Hôm nay giáo sư Patel đang phát biểu chính ở hội thảo tại Austin, nên chắc chắn thầy không thể đang ở trong văn phòng lúc này được.",
+      "tip": "Nhớ cặp suy luận đối lập ở hiện tại: chắc chắn ĐÚNG → 'must be'; chắc chắn SAI → 'can't be' (tuyệt đối không dùng 'mustn't be'!)."
+    },
+    {
+      "id": "mod_mc_0076",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "promise_will",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Message me when the fresh sourdough comes out of the oven, and I ____ stop by to pick up two loaves.",
+      "opts": [
+        "would have",
+        "will",
+        "will to",
+        "musted"
+      ],
+      "a": "B",
+      "exp": "Dùng 'will + V nguyên mẫu' ('will stop by') để hứa hoặc cam kết làm một việc trong tương lai. 'will to' thừa 'to', 'would have' sai thì (dùng cho giả định quá khứ), còn 'musted' sai hoàn toàn.",
+      "trans": "Nhắn mình khi bánh mì men tự nhiên mới ra lò nhé, mình sẽ ghé qua lấy hai ổ."
+    },
+    {
+      "id": "mod_mc_0077",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "past_ability_could",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: You made it to the top of that climbing wall so fast!\nB: Thanks! Six months ago, I ____ even reach the halfway mark.",
+      "opts": [
+        "couldn't",
+        "can't",
+        "didn't can",
+        "won't be able to"
+      ],
+      "a": "A",
+      "exp": "Mốc thời gian 'Six months ago' chỉ rõ quá khứ, nên phải dùng 'couldn't + V nguyên mẫu' để diễn tả việc trước đây không làm được. Không dùng 'can't' (hiện tại), 'won't be able to' (tương lai) hay 'didn't can' (sai ngữ pháp).",
+      "trans": "A: Bạn leo lên đỉnh bức tường leo núi nhanh thật đấy!\nB: Cảm ơn nhé! Sáu tháng trước mình thậm chí còn không leo nổi tới nửa đường.",
+      "tip": "Cụm 'even' đặt ngay sau 'couldn't' ('couldn't even reach') giúp nhấn mạnh mức độ bất ngờ khi so sánh quá khứ và hiện tại."
+    },
+    {
+      "id": "mod_mc_0078",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "inability_cant",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Our car battery died this morning, so we ____ drive out to the farmers market until the tow truck arrives.",
+      "opts": [
+        "can't to",
+        "doesn't can",
+        "can't",
+        "mustn't to"
+      ],
+      "a": "C",
+      "exp": "Vì ắc quy xe vừa hết nên hiện tại chúng tôi không thể lái xe đi: dùng 'can't + V nguyên mẫu'. Ba lựa chọn còn lại đều sai dạng động từ khuyết thiếu ('can't to', 'mustn't to' dư 'to'; 'doesn't can' sai trợ động từ).",
+      "trans": "Sáng nay ắc quy xe tụi mình bị hết điện nên không thể lái ra chợ nông sản cho đến khi xe cứu hộ tới."
+    },
+    {
+      "id": "mod_mc_0079",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "prohibition_mustnt",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Theater announcement: Audience members ____ record any video during the live Broadway musical.",
+      "opts": [
+        "don't have to",
+        "haven't to",
+        "mustn't to",
+        "mustn't"
+      ],
+      "a": "D",
+      "exp": "Thông báo cấm quay phim trong nhà hát dùng 'mustn't + V nguyên mẫu' (nghiêm cấm). 'don't have to' nghĩa là 'không bắt buộc' (sai ý), còn 'haven't to' và 'mustn't to' đều sai ngữ pháp.",
+      "trans": "Thông báo của nhà hát: Khán giả không được phép quay bất kỳ video nào trong suốt vở nhạc kịch Broadway trực tiếp.",
+      "tip": "Trong thông báo ở rạp hát/sân bay Mỹ, ngoài 'mustn't', bạn cũng sẽ rất hay nghe 'may not' hoặc 'are strictly prohibited from + V-ing'."
+    },
+    {
+      "id": "mod_mc_0080",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "should_have",
+      "context": "family_friends",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: My cousin looks half asleep at the family brunch!\nB: Yeah, he ____ up until 3 AM putting together the photo slideshow.",
+      "opts": [
+        "shouldn't stayed",
+        "shouldn't have stayed",
+        "mustn't stay",
+        "shouldn't to stay"
+      ],
+      "a": "B",
+      "exp": "Dùng 'shouldn't have + V3' để nói về một việc đã làm trong quá khứ mà đáng lẽ không nên làm (thức đến 3 giờ sáng). Thiếu 'have' ('shouldn't stayed'), dùng hiện tại ('mustn't stay') hay thêm 'to' đều sai.",
+      "trans": "A: Anh họ mình trông ngái ngủ quá ở bữa brunch gia đình kìa!\nB: Ừ, đáng lẽ ảnh không nên thức tới 3 giờ sáng để làm bài trình chiếu ảnh.",
+      "tip": "Trong giao tiếp Mỹ, 'shouldn't have' đọc nối mềm thành /ˈʃʊdntəv/. Khi cảm ơn ai tặng quà bất ngờ, người Mỹ cũng hay nói vui: 'Oh, you shouldn't have!' (Ôi, bạn khách sáo quá!)."
+    },
+    {
+      "id": "mod_mc_0081",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "advice_shouldnt",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "You ____ cram fifty new idioms five minutes before your speaking interview—it only increases stress.",
+      "opts": [
+        "shouldn't",
+        "not should",
+        "don't should",
+        "shouldn't to"
+      ],
+      "a": "A",
+      "exp": "Lời khuyên phủ định luôn đặt 'not' ngay sau 'should' thành 'shouldn't' (hoặc 'should not') + V nguyên mẫu. Tránh đặt 'not' trước ('not should'), mượn 'don't' ('don't should') hay thêm 'to'.",
+      "trans": "Bạn không nên nhồi nhét năm mươi thành ngữ mới ngay năm phút trước buổi phỏng vấn nói—chỉ thêm căng thẳng thôi."
+    },
+    {
+      "id": "mod_mc_0082",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "possibility_may",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Because of heavy snow in Denver, our connecting flight ____ leave an hour late—the gate agent hasn't confirmed yet.",
+      "opts": [
+        "has to",
+        "is can",
+        "must to",
+        "may"
+      ],
+      "a": "D",
+      "exp": "Mệnh đề 'the gate agent hasn't confirmed yet' diễn tả khả năng chưa chắc chắn nên chọn 'may + V nguyên mẫu'. 'has to' chỉ sự bắt buộc (không hợp ngữ cảnh chưa xác nhận), còn 'is can' và 'must to' sai ngữ pháp.",
+      "trans": "Vì tuyết rơi dày ở Denver, chuyến bay nối chuyến của tụi mình có thể khởi hành trễ một tiếng—nhân viên cửa bay vẫn chưa xác nhận.",
+      "tip": "Chú ý phân biệt 'may be' (2 từ: động từ 'có thể là', e.g. 'It may be delayed') và 'maybe' (1 từ: trạng từ 'có lẽ', đứng đầu câu)."
+    },
+    {
+      "id": "mod_mc_0083",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "permission_may",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Hey Devon, ____ I borrow your stepladder for ten minutes to replace my kitchen lightbulb?",
+      "opts": [
+        "must",
+        "would",
+        "can",
+        "do"
+      ],
+      "a": "C",
+      "exp": "Với hàng xóm hoặc bạn bè thân mật, 'can I + V nguyên mẫu?' là cách xin phép tự nhiên nhất trong tiếng Anh Mỹ. 'must I' mang nghĩa hỏi bắt buộc, còn 'would I' và 'do I' không dùng để hỏi mượn đồ.",
+      "trans": "Này Devon, mình mượn cái thang gấp của bạn mười phút để thay bóng đèn bếp được không?"
+    },
+    {
+      "id": "mod_mc_0084",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "polite_request",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: ____ you mind warming up this almond croissant for me?\nB: Not at all—it'll just take a moment.",
+      "opts": [
+        "Can",
+        "Would",
+        "Should",
+        "May"
+      ],
+      "a": "B",
+      "exp": "Cụm cố định để nhờ vả rất lịch sự là 'Would you mind + V-ing?' (hoặc 'Do you mind + V-ing?'). Không bao giờ thay 'Would' bằng 'Can', 'Should' hay 'May' trước 'you mind'.",
+      "trans": "A: Bạn có phiền hâm nóng giúp mình chiếc bánh sừng bò hạnh nhân này không?\nB: Không phiền chút nào—chỉ mất một lát thôi.",
+      "tip": "Khi đồng ý với câu hỏi 'Would you mind...?', người Mỹ trả lời 'Not at all' hoặc 'Of course not' (Không phiền đâu!), chứ không nói 'Yes' vì 'Yes' có nghĩa là 'Tôi CÓ phiền'."
+    },
+    {
+      "id": "mod_mc_0085",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "be_able_to",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Once we finish upgrading the server next Monday, remote teams ____ sync large video files twice as fast.",
+      "opts": [
+        "will be able to",
+        "will can",
+        "can to",
+        "would can"
+      ],
+      "a": "A",
+      "exp": "Tiếng Anh KHÔNG cho phép đặt hai động từ khuyết thiếu đứng liền nhau ('will can', 'would can' đều sai!). Để diễn tả khả năng trong tương lai sau 'will', phải dùng 'will be able to + V nguyên mẫu'.",
+      "trans": "Ngay khi tụi mình nâng cấp xong máy chủ vào thứ Hai tới, các nhóm làm việc từ xa sẽ có thể đồng bộ tệp video lớn nhanh gấp đôi.",
+      "tip": "Mệnh đề 'Once + S + V (hiện tại đơn)' (ngay khi...) rất phổ biến trong họp công việc ở Mỹ, đi kèm 'will' hoặc 'will be able to' ở mệnh đề chính."
+    },
+    {
+      "id": "mod_mc_0086",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "ability_can",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Just type the serial number into this warranty page, and it ____ verify your repair coverage immediately.",
+      "opts": [
+        "cans",
+        "can to",
+        "is can",
+        "can"
+      ],
+      "a": "D",
+      "exp": "Động từ khuyết thiếu 'can' luôn giữ nguyên hình thức với mọi chủ ngữ (kể cả 'it') và theo sau trực tiếp bởi V nguyên mẫu 'verify'. Không thêm '-s', không thêm 'to' và không dùng 'is can'.",
+      "trans": "Chỉ cần nhập số sê-ri vào trang bảo hành này, nó có thể kiểm tra hạn bảo hành sửa chữa của bạn ngay lập tức."
+    },
+    {
+      "id": "mod_mc_0087",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "obligation_must",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Clinic instructions: Patients ____ fast for at least eight hours before a morning blood test, or the lab cannot guarantee accurate results.",
+      "opts": [
+        "don't have to",
+        "must to",
+        "must",
+        "might not"
+      ],
+      "a": "C",
+      "exp": "Hướng dẫn y tế bắt buộc (nếu không làm sẽ không có kết quả chính xác) dùng 'must + V nguyên mẫu' ('fast' ở đây là động từ: nhịn ăn). 'don't have to' và 'might not' sai nghĩa, còn 'must to' sai ngữ pháp.",
+      "trans": "Hướng dẫn của phòng khám: Bệnh nhân phải nhịn ăn ít nhất tám tiếng trước khi xét nghiệm máu buổi sáng, nếu không phòng lab không thể đảm bảo kết quả chính xác.",
+      "tip": "Lưu ý động từ 'fast' (/fæst/) trong ngữ cảnh y tế nghĩa là 'nhịn ăn' (ví dụ: 'fasting blood test' = xét nghiệm máu lúc đói), không phải tính từ 'nhanh'."
+    },
+    {
+      "id": "mod_mc_0088",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "past_ability_could",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Growing up near the beach in Nha Trang, my cousin ____ swim across the entire cove by the time he turned eight.",
+      "opts": [
+        "can",
+        "could",
+        "is able to",
+        "could to"
+      ],
+      "a": "B",
+      "exp": "Cụm 'Growing up... by the time he turned eight' chỉ khả năng tổng quát trong quá khứ, nên dùng 'could + V nguyên mẫu'. 'can' và 'is able to' ở thì hiện tại nên không hợp, còn 'could to' dư 'to'.",
+      "trans": "Lớn lên gần biển ở Nha Trang, em họ mình đã có thể bơi ngang cả cái vịnh nhỏ trước khi lên tám tuổi."
+    },
+    {
+      "id": "mod_mc_0089",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "promise_will",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Please take good care of my signed hardcover novel!\nB: I promise I ____ bend any pages or set my mug on it.",
+      "opts": [
+        "don't will",
+        "won't to",
+        "wouldn't have",
+        "won't"
+      ],
+      "a": "D",
+      "exp": "Lời hứa phủ định ('tôi hứa sẽ không...') dùng 'won't' (= 'will not') + V nguyên mẫu. Không viết 'don't will', không thêm 'to' ('won't to') và không dùng 'wouldn't have' (giả định quá khứ).",
+      "trans": "A: Nhớ giữ gìn cẩn thận cuốn tiểu thuyết bìa cứng có chữ ký của mình nhé!\nB: Mình hứa sẽ không làm gập trang nào hay đặt cốc nước lên nó đâu.",
+      "tip": "Phân biệt rõ phát âm tiếng Mỹ giữa 'won't' (/woʊnt/ — tròn môi âm /oʊ/) và 'want' (/wɑːnt/ — mở miệng rộng âm /ɑː/)."
+    },
+    {
+      "id": "mod_mc_0090",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "advice_should",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "The UV index is super high for this afternoon's street festival, so everyone ____ put on sunscreen.",
+      "opts": [
+        "should",
+        "shoulds",
+        "should to",
+        "musted"
+      ],
+      "a": "A",
+      "exp": "Dùng 'should + V nguyên mẫu' ('should put on') để khuyên bảo. Dù 'everyone' là chủ ngữ số ít, 'should' tuyệt đối không thêm '-s' ('shoulds') và không kèm 'to' ('should to').",
+      "trans": "Chỉ số tia UV chiều nay cho lễ hội đường phố rất cao, nên mọi người nên thoa kem chống nắng."
+    },
+    {
+      "id": "mod_mc_0091",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "had_better",
+      "context": "daily_life",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "The leasing office charges a $75 late fee after 5 PM, so you ____ forget to drop off the signed renewal today.",
+      "opts": [
+        "had not better",
+        "would better not",
+        "had better not",
+        "had better don't"
+      ],
+      "a": "C",
+      "exp": "Dạng phủ định chuẩn của 'had better' là 'had better not + V nguyên mẫu' (đặt 'not' SAU 'better', KHÔNG phải trước!). Tránh các lỗi kinh điển như 'had not better', 'would better not' hay 'had better don't'.",
+      "trans": "Văn phòng cho thuê thu phí trễ hạn 75 đô sau 5 giờ chiều, nên tốt hơn hết là bạn đừng quên nộp bản gia hạn đã ký hôm nay.",
+      "tip": "Cụm 'drop off' (ghé qua giao/nộp/thả ai đó xuống) cực kỳ thông dụng trong đời sống ở Mỹ: drop off a package, drop off a form, drop off a friend."
+    },
+    {
+      "id": "mod_mc_0092",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Because the headset arrived damaged last Tuesday, I ____ pay anything for return shipping.",
+      "opts": [
+        "didn't had to",
+        "didn't have to",
+        "don't have to",
+        "mustn't"
+      ],
+      "a": "B",
+      "exp": "Diễn tả việc đã KHÔNG phải làm trong quá khứ ('last Tuesday') dùng 'didn't have to + V nguyên mẫu'. Lưu ý sau trợ động từ 'didn't', động từ 'have' phải trở về nguyên mẫu (không viết 'didn't had to'!).",
+      "trans": "Vì cái tai nghe giao tới bị hỏng hôm thứ Ba tuần trước nên mình không phải trả đồng nào phí gửi trả."
+    },
+    {
+      "id": "mod_mc_0093",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "advice_shouldnt",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Sleep coaches say people ____ scroll through work emails right before turning off the lights.",
+      "opts": [
+        "not should",
+        "shouldn't to",
+        "doesn't should",
+        "shouldn't"
+      ],
+      "a": "D",
+      "exp": "Khuyên không nên làm gì dùng 'shouldn't + V nguyên mẫu' ('shouldn't scroll'). Không đặt 'not' phía trước ('not should'), không mượn 'doesn't' và không thêm 'to'.",
+      "trans": "Các chuyên gia giấc ngủ nói mọi người không nên lướt email công việc ngay trước khi tắt đèn đi ngủ."
+    },
+    {
+      "id": "mod_mc_0094",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "prohibition_mustnt",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Chemistry lab rule: Students ____ bring coffee cups or snacks anywhere near the experiment benches.",
+      "opts": [
+        "mustn't",
+        "don't have to",
+        "mustn't to",
+        "haven't to"
+      ],
+      "a": "A",
+      "exp": "Nội quy an toàn phòng thí nghiệm cấm mang đồ ăn thức uống: dùng 'mustn't + V nguyên mẫu'. 'don't have to' chỉ nghĩa không bắt buộc (sai hoàn toàn), còn 'mustn't to' và 'haven't to' sai ngữ pháp.",
+      "trans": "Nội quy phòng thí nghiệm hóa học: Sinh viên không được mang ly cà phê hay đồ ăn vặt đến gần bàn thí nghiệm."
+    },
+    {
+      "id": "mod_mc_0095",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "deduction_must_cant",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Wait, what smells like warm brown sugar in the hallway?\nB: Chloe ____ be baking cinnamon rolls again—she makes a fresh tray every Sunday morning!",
+      "opts": [
+        "must to",
+        "can't",
+        "must",
+        "should have"
+      ],
+      "a": "C",
+      "exp": "Suy luận logic gần như chắc chắn về điều đang diễn ra ngay lúc nói dùng 'must be + V-ing' ('must be baking' = chắc hẳn đang nướng). 'can't' trái ngược bằng chứng, 'must to' dư 'to', còn 'should have' sai cấu trúc và nghĩa.",
+      "trans": "A: Khoan đã, ngoài hành lang thơm mùi đường nâu ấm áp gì thế?\nB: Chắc chắn Chloe lại đang nướng bánh cuộn quế rồi—sáng Chủ nhật nào cô ấy cũng làm một khay mới!",
+      "tip": "Cấu trúc 'must be + V-ing' rất hay dùng khi nói tiếng Mỹ để đoán việc ai đó đang làm dựa trên dấu hiệu thấy/nghe/ngửi được ngay lúc đó."
+    },
+    {
+      "id": "mod_mc_0096",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "modal_form",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Every applicant must ____ a one-page resume in PDF format before clicking submit.",
+      "opts": [
+        "to upload",
+        "upload",
+        "uploads",
+        "uploading"
+      ],
+      "a": "B",
+      "exp": "Sau 'must' luôn dùng động từ nguyên mẫu không 'to' ('upload'). Rất nhiều người học bị chủ ngữ số ít 'Every applicant' đánh lừa mà chọn 'uploads', hoặc quen tay thêm 'to' thành 'must to upload'.",
+      "trans": "Mỗi ứng viên phải tải lên một bản sơ yếu lý lịch dài một trang định dạng PDF trước khi bấm nộp."
+    },
+    {
+      "id": "mod_mc_0097",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "permission_may",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Mrs. Nguyen, ____ I leave my muddy rain boots on the porch mat?",
+      "opts": [
+        "must",
+        "would",
+        "do",
+        "may"
+      ],
+      "a": "D",
+      "exp": "Khi xin phép người lớn tuổi một cách lịch sự ('Mrs. Nguyen'), dùng 'may I + V nguyên mẫu?'. 'must I' là hỏi có bắt buộc không, còn 'would I' và 'do I' không dùng để xin phép.",
+      "trans": "Cô Nguyễn ơi, cháu có thể để đôi ủng đi mưa dính bùn ở tấm thảm ngoài hiên được không ạ?"
+    },
+    {
+      "id": "mod_mc_0098",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "possibility_may",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "There is still a small chance of extra seats, so the box office ____ release another batch of tickets on Friday.",
+      "opts": [
+        "might",
+        "has to",
+        "is able",
+        "must to"
+      ],
+      "a": "A",
+      "exp": "Cụm 'a small chance' (một cơ hội nhỏ) diễn tả khả năng không chắc chắn trong tương lai nên chọn 'might + V nguyên mẫu'. 'has to' mang nghĩa bắt buộc (sai ý), 'is able' thiếu 'to', còn 'must to' thừa 'to'.",
+      "trans": "Vẫn còn một chút cơ hội có thêm ghế, nên phòng vé có thể sẽ mở bán thêm một đợt vé nữa vào thứ Sáu."
+    },
+    {
+      "id": "mod_mc_0099",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Did you ____ show a printed hotel reservation at immigration when you landed in Seoul?",
+      "opts": [
+        "had to",
+        "has to",
+        "have to",
+        "having to"
+      ],
+      "a": "C",
+      "exp": "Trong câu hỏi quá khứ với trợ động từ 'Did', bán khuyết thiếu trở về dạng nguyên mẫu 'have to' ('Did you have to show...?'). Lỗi rất phổ biến là chia quá khứ hai lần thành 'Did you had to...?'.",
+      "trans": "Bạn có phải xuất trình bản in đặt phòng khách sạn ở quầy nhập cảnh khi hạ cánh xuống Seoul không?"
+    },
+    {
+      "id": "mod_mc_0100",
+      "type": "mc",
+      "tag": "modal_verbs",
+      "subskill": "possibility_may",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "We're still watching the weekend wind forecast, so we ____ reschedule the lakeside camping trip.",
+      "opts": [
+        "has to",
+        "may",
+        "musted",
+        "are able"
+      ],
+      "a": "B",
+      "exp": "Cụm 'still watching the forecast' cho thấy quyết định chưa chắc chắn, nên dùng 'may + V nguyên mẫu' ('may reschedule'). 'has to' vừa sai ngôi với 'we' vừa sai nghĩa bắt buộc; 'musted' không tồn tại; 'are able' thiếu 'to'.",
+      "trans": "Tụi mình vẫn đang theo dõi dự báo gió cuối tuần nên có thể sẽ dời lịch chuyến cắm trại bên hồ."
     }
   ]
 }

@@ -1171,6 +1171,1160 @@
       "exp": "Câu điều kiện loại 1 kết hợp động từ khuyết thiếu 'might' ở mệnh đề chính để diễn tả khả năng chưa chắc chắn (có thể ở trong nhà nếu bão mạnh hơn). Nhớ đặt dấu phẩy sau mệnh đề 'If' khi nó đứng đầu câu.",
       "trans": "Nếu cơn bão trở nên tệ hơn, có thể tụi mình sẽ ở trong nhà.",
       "tip": "Lưu ý trạng từ 'indoors' (ở trong nhà) có đuôi '-s' và đi trực tiếp sau 'stay' mà không cần giới từ 'in'."
+    },
+    {
+      "id": "mod_order_0051",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "ability_can",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "bread",
+        "can",
+        "roommate",
+        "bake",
+        "my",
+        "sourdough"
+      ],
+      "a": "My roommate can bake sourdough bread.",
+      "exp": "Cấu trúc khẳng định diễn tả khả năng: S + can + V nguyên mẫu + O ('My roommate can bake sourdough bread.'). 'sourdough' đứng trước 'bread' để bổ nghĩa loại bánh mì men tự nhiên.",
+      "trans": "Bạn cùng phòng của mình có thể nướng bánh mì men tự nhiên.",
+      "tip": "Từ 'sourdough' đọc là /ˈsaʊərdoʊ/ (ghép âm 'sour' /ˈsaʊər/ và 'dough' /doʊ/ với đuôi 'gh' câm)."
+    },
+    {
+      "id": "mod_order_0052",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "polite_request",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "bowls",
+        "we",
+        "of",
+        "could",
+        "pho",
+        "two",
+        "get",
+        "?"
+      ],
+      "a": "Could we get two bowls of pho?",
+      "exp": "Câu gọi món lịch sự trong nhà hàng đảo 'Could' lên đầu: Could + we + get + món ăn? Cụm định lượng 'two bowls of pho' (hai tô phở) luôn có giới từ 'of'.",
+      "trans": "Cho tụi mình gọi hai tô phở được không ạ?"
+    },
+    {
+      "id": "mod_order_0053",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "inability_cant",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "open",
+        "file",
+        "I",
+        "PDF",
+        "can't",
+        "this"
+      ],
+      "a": "I can't open this PDF file.",
+      "exp": "Câu phủ định với 'can't' theo trật tự S + can't + V nguyên mẫu + O. 'this' đứng đầu cụm danh từ, theo sau là danh từ bổ nghĩa 'PDF' rồi mới đến danh từ chính 'file'.",
+      "trans": "Mình không thể mở tệp PDF này được.",
+      "tip": "Khi báo lỗi kỹ thuật trong cuộc họp Zoom, 'I can't open this file' hoặc 'This PDF won't open' là hai câu ngắn gọn và tự nhiên nhất."
+    },
+    {
+      "id": "mod_order_0054",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "advice_should",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "flashcards",
+        "should",
+        "daily",
+        "review",
+        "you",
+        "those"
+      ],
+      "a": "You should review those flashcards daily.",
+      "exp": "Lời khuyên dùng S + should + V nguyên mẫu + O ('You should review those flashcards'), còn trạng từ tần suất 'daily' (hằng ngày) đặt tự nhiên ở cuối câu.",
+      "trans": "Bạn nên ôn lại mấy thẻ từ vựng đó mỗi ngày."
+    },
+    {
+      "id": "mod_order_0055",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "our",
+        "to",
+        "we",
+        "passports",
+        "show",
+        "have"
+      ],
+      "a": "We have to show our passports.",
+      "exp": "Cấu trúc 'have to' diễn tả quy định bắt buộc từ bên ngoài: S + have to + V nguyên mẫu + O. Lưu ý đừng tách rời 'have' và 'to' khỏi nhau.",
+      "trans": "Chúng ta phải xuất trình hộ chiếu.",
+      "tip": "Nhớ giữ nguyên âm /æ/ rõ ràng ở 'have' khi nối thành 'have to' (/ˈhæftə/): 'We have to show' → /wi ˈhæftə ʃoʊ/."
+    },
+    {
+      "id": "mod_order_0056",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "permission_may",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "hoodie",
+        "I",
+        "on",
+        "try",
+        "can",
+        "this",
+        "?"
+      ],
+      "a": "Can I try this hoodie on?",
+      "altAnswers": [
+        "Can I try on this hoodie?"
+      ],
+      "exp": "Câu xin phép dùng 'Can I + V nguyên mẫu?'. Cụm động từ tách được 'try on' (mặc thử) cho phép đặt danh từ 'this hoodie' ở giữa ('try this hoodie on') hoặc ngay sau ('try on this hoodie').",
+      "trans": "Mình có thể mặc thử chiếc áo hoodie này được không?"
+    },
+    {
+      "id": "mod_order_0057",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "advice_shouldnt",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "old",
+        "shouldn't",
+        "shoes",
+        "you",
+        "running",
+        "wear"
+      ],
+      "a": "You shouldn't wear old running shoes.",
+      "exp": "Lời khuyên phủ định: S + shouldn't + V nguyên mẫu + O. Trong cụm danh từ, tính từ chỉ tuổi/tình trạng 'old' đứng trước danh từ chỉ mục đích 'running shoes' (giày chạy bộ).",
+      "trans": "Bạn không nên mang giày chạy bộ cũ.",
+      "tip": "Ở Mỹ, người ta gọi giày chạy là 'running shoes' và giày thể thao thường ngày là 'sneakers' (tránh dùng từ Anh-Anh 'trainers')."
+    },
+    {
+      "id": "mod_order_0058",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "possibility_may",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "afternoon",
+        "might",
+        "windy",
+        "it",
+        "this",
+        "get"
+      ],
+      "a": "It might get windy this afternoon.",
+      "altAnswers": [
+        "This afternoon, it might get windy."
+      ],
+      "exp": "Dự đoán thời tiết chưa chắc chắn dùng 'It might + get + tính từ' ('get windy' = trở gió). Cụm thời gian 'this afternoon' thường ở cuối câu nhưng cũng có thể đảo lên đầu để nhấn mạnh.",
+      "trans": "Chiều nay trời có thể sẽ nổi gió."
+    },
+    {
+      "id": "mod_order_0059",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "promise_will",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "land",
+        "Mom",
+        "I'll",
+        "when",
+        "text",
+        "we"
+      ],
+      "a": "I'll text Mom when we land.",
+      "altAnswers": [
+        "When we land, I'll text Mom."
+      ],
+      "exp": "Dùng 'I'll + V nguyên mẫu' ('I will text') để hứa hẹn, đi kèm mệnh đề thời gian 'when + hiện tại đơn' ('when we land' — KHÔNG thêm 'will' sau 'when'!). Hai vế có thể đổi vị trí cho nhau.",
+      "trans": "Khi nào tụi mình hạ cánh thì mình sẽ nhắn tin cho mẹ.",
+      "tip": "Từ 'Mom' được viết hoa khi dùng như tên gọi trực tiếp (không có 'my' đứng trước); nếu có 'my' thì viết thường ('my mom')."
+    },
+    {
+      "id": "mod_order_0060",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "ability_can",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "balls",
+        "juggle",
+        "Diego",
+        "four",
+        "can",
+        "tennis"
+      ],
+      "a": "Diego can juggle four tennis balls.",
+      "exp": "Trật tự câu khẳng định với 'can': S + can + V nguyên mẫu + O. Số từ 'four' đứng trước cụm danh từ ghép 'tennis balls'.",
+      "trans": "Diego có thể tung hứng bốn quả bóng tennis."
+    },
+    {
+      "id": "mod_order_0061",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "lease",
+        "to",
+        "renew",
+        "I",
+        "my",
+        "have"
+      ],
+      "a": "I have to renew my lease.",
+      "exp": "Diễn tả việc cần/phải làm trong sinh hoạt hằng ngày: S + have to + V nguyên mẫu + O ('renew my lease' = gia hạn hợp đồng thuê nhà).",
+      "trans": "Mình phải gia hạn hợp đồng thuê nhà."
+    },
+    {
+      "id": "mod_order_0062",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "advice_should",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "brew",
+        "try",
+        "should",
+        "their",
+        "you",
+        "cold"
+      ],
+      "a": "You should try their cold brew.",
+      "exp": "Gợi ý đồ uống dùng 'You should + V nguyên mẫu + O'. Tính từ sở hữu 'their' đứng trước cụm 'cold brew' (cà phê ủ lạnh).",
+      "trans": "Bạn nên thử cà phê ủ lạnh của quán họ.",
+      "tip": "Trong quán cà phê ở Mỹ, 'cold brew' (/koʊld bruː/) khác với 'iced coffee'—cold brew được ủ lạnh 12–24 tiếng nên đậm và ít chua hơn."
+    },
+    {
+      "id": "mod_order_0063",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "promise_will",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "notes",
+        "Nora",
+        "the",
+        "email",
+        "will",
+        "meeting"
+      ],
+      "a": "Nora will email the meeting notes.",
+      "exp": "Cấu trúc 'S + will + V nguyên mẫu + O' ('email' là động từ: gửi email). 'meeting' đóng vai trò bổ nghĩa đứng trước 'notes' (biên bản/ghi chú cuộc họp).",
+      "trans": "Nora sẽ gửi email ghi chú cuộc họp."
+    },
+    {
+      "id": "mod_order_0064",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "permission_may",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "scanner",
+        "I",
+        "use",
+        "the",
+        "may",
+        "campus",
+        "?"
+      ],
+      "a": "May I use the campus scanner?",
+      "exp": "Câu hỏi xin phép lịch sự đảo 'May' lên đầu: May + I + V nguyên mẫu + O? Cụm 'the campus scanner' (máy quét của trường) có mạo từ 'the' đứng đầu.",
+      "trans": "Mình có thể sử dụng máy quét của trường được không ạ?",
+      "tip": "Ở câu hỏi Yes/No với 'May I...?', giọng cuối câu thường lên nhẹ (rising intonation) để nghe lịch sự và thân thiện."
+    },
+    {
+      "id": "mod_order_0065",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "request_can",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "bag",
+        "watch",
+        "you",
+        "my",
+        "can",
+        "carry-on",
+        "?"
+      ],
+      "a": "Can you watch my carry-on bag?",
+      "exp": "Câu nhờ vả thân mật: Can + you + V nguyên mẫu + O? 'carry-on' là tính từ ghép đứng trước 'bag' (túi hành lý xách tay).",
+      "trans": "Bạn trông giúp mình túi hành lý xách tay được không?"
+    },
+    {
+      "id": "mod_order_0066",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "inability_cant",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "receipt",
+        "can't",
+        "the",
+        "find",
+        "I",
+        "paper"
+      ],
+      "a": "I can't find the paper receipt.",
+      "exp": "Câu phủ định với 'can't' giữ động từ 'find' ở dạng nguyên mẫu. Lưu ý từ 'receipt' có chữ 'p' câm (/rɪˈsiːt/), đứng sau danh từ bổ nghĩa 'paper'.",
+      "trans": "Mình không tìm thấy hóa đơn giấy."
+    },
+    {
+      "id": "mod_order_0067",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "ability_can",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "easily",
+        "twenty",
+        "swim",
+        "Quynh",
+        "laps",
+        "can"
+      ],
+      "a": "Quynh can swim twenty laps easily.",
+      "altAnswers": [
+        "Quynh can easily swim twenty laps."
+      ],
+      "exp": "Trạng từ chỉ cách thức 'easily' (một cách dễ dàng) có thể đứng cuối câu hoặc xen giữa động từ khuyết thiếu 'can' và động từ chính 'swim' ('can easily swim').",
+      "trans": "Quỳnh có thể bơi hai mươi vòng hồ một cách dễ dàng.",
+      "tip": "Chú ý đặt trạng từ giữa modal và động từ chính ('can easily swim', 'will definitely come')—người bản xứ nói kiểu này rất thường xuyên!"
+    },
+    {
+      "id": "mod_order_0068",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "advice_should",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "ponchos",
+        "should",
+        "reusable",
+        "we",
+        "rain",
+        "bring"
+      ],
+      "a": "We should bring reusable rain ponchos.",
+      "exp": "Cấu trúc gợi ý: S + should + V nguyên mẫu + O. Trong cụm danh từ, tính từ 'reusable' (tái sử dụng được) đứng trước danh từ ghép 'rain ponchos' (áo mưa cánh dơi).",
+      "trans": "Tụi mình nên mang theo áo mưa tái sử dụng."
+    },
+    {
+      "id": "mod_order_0069",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "polite_request",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "mango",
+        "like",
+        "you",
+        "some",
+        "would",
+        "slices",
+        "?"
+      ],
+      "a": "Would you like some mango slices?",
+      "exp": "Lời mời lịch sự đảo 'Would' lên đầu: Would you like + some + danh từ? Dù là câu hỏi, ta vẫn dùng 'some' (thay vì 'any') khi mời đồ ăn thức uống.",
+      "trans": "Bạn có muốn ăn vài lát xoài không?",
+      "tip": "Khi nói nhanh, 'Would you' nối âm thành /ˈwʊdʒə/ ('Would you like some...' → /ˈwʊdʒə laɪk səm/)."
+    },
+    {
+      "id": "mod_order_0070",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "inability_cant",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "ads",
+        "skip",
+        "we",
+        "streaming",
+        "can't",
+        "these"
+      ],
+      "a": "We can't skip these streaming ads.",
+      "exp": "Trật tự câu phủ định: S + can't + V nguyên mẫu + O. 'these' đi với danh từ số nhiều 'streaming ads' (quảng cáo phát trực tuyến).",
+      "trans": "Tụi mình không thể bỏ qua mấy quảng cáo phát trực tuyến này."
+    },
+    {
+      "id": "mod_order_0071",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "obligation_must",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "jars",
+        "recycle",
+        "must",
+        "clean",
+        "tenants",
+        "glass"
+      ],
+      "a": "Tenants must recycle clean glass jars.",
+      "exp": "Nội quy chung cư dùng 'S + must + V nguyên mẫu + O'. Trong cụm danh từ, tính từ tình trạng 'clean' đứng trước chất liệu 'glass' rồi đến danh từ chính 'jars'.",
+      "trans": "Người thuê nhà phải tái chế lọ thủy tinh sạch.",
+      "tip": "Ở Mỹ, thứ tự tính từ tự nhiên là tình trạng/nhận xét trước chất liệu: 'clean glass jars', 'old leather shoes', 'warm wool sweater'."
+    },
+    {
+      "id": "mod_order_0072",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "promise_will",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "napkins",
+        "won't",
+        "extra",
+        "I",
+        "the",
+        "forget"
+      ],
+      "a": "I won't forget the extra napkins.",
+      "exp": "Lời hứa phủ định dùng 'S + won't + V nguyên mẫu + O' ('won't' = 'will not'). 'the extra napkins' nghĩa là phần khăn giấy xin thêm.",
+      "trans": "Mình sẽ không quên lấy thêm khăn giấy đâu."
+    },
+    {
+      "id": "mod_order_0073",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "wh_question",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "this",
+        "submit",
+        "should",
+        "where",
+        "essay",
+        "I",
+        "?"
+      ],
+      "a": "Where should I submit this essay?",
+      "exp": "Câu hỏi Wh- với động từ khuyết thiếu có cấu trúc: Wh- + modal + S + V nguyên mẫu + O? Đừng quên đảo 'should' ra trước 'I' (tránh viết 'Where I should submit?').",
+      "trans": "Mình nên nộp bài luận này ở đâu?",
+      "tip": "Động từ 'submit' nhấn âm hai (/səbˈmɪt/). Trong nói chuyện ở trường Mỹ, bạn cũng có thể dùng cụm động từ 'turn in' ('Where should I turn this essay in?')."
+    },
+    {
+      "id": "mod_order_0074",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "call",
+        "has",
+        "Phong",
+        "today",
+        "a",
+        "to",
+        "client",
+        "join"
+      ],
+      "a": "Phong has to join a client call today.",
+      "altAnswers": [
+        "Today, Phong has to join a client call."
+      ],
+      "exp": "Chủ ngữ số ít 'Phong' đi với 'has to + V nguyên mẫu' ('join a client call'). Trạng từ 'today' thường đứng cuối câu hoặc đảo lên đầu kèm dấu phẩy.",
+      "trans": "Hôm nay Phong phải tham gia một cuộc gọi với khách hàng.",
+      "tip": "Cụm 'join a call' (tham gia cuộc gọi) đi trực tiếp với tân ngữ, KHÔNG thêm giới từ 'in' ('join in a call' là dư 'in'!)."
+    },
+    {
+      "id": "mod_order_0075",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "prohibition_mustnt",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "row",
+        "mustn't",
+        "exit",
+        "the",
+        "block",
+        "you",
+        "emergency"
+      ],
+      "a": "You mustn't block the emergency exit row.",
+      "exp": "Quy định cấm trên máy bay: S + mustn't + V nguyên mẫu + O. Cụm danh từ 'the emergency exit row' giữ đúng trật tự: khẩn cấp (emergency) → lối thoát (exit) → hàng ghế (row).",
+      "trans": "Bạn không được chặn hàng ghế lối thoát hiểm khẩn cấp."
+    },
+    {
+      "id": "mod_order_0076",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "box",
+        "have",
+        "keep",
+        "don't",
+        "the",
+        "you",
+        "cardboard",
+        "to"
+      ],
+      "a": "You don't have to keep the cardboard box.",
+      "exp": "Phủ định của 'have to' là 'don't have to + V nguyên mẫu' (không cần phải/không bắt buộc). Nhớ giữ đúng cụm 'don't have to' liền nhau trước động từ 'keep'.",
+      "trans": "Bạn không cần phải giữ lại cái hộp các-tông đâu.",
+      "tip": "Từ 'cardboard' (bìa các-tông) phát âm trong tiếng Mỹ là /ˈkɑːrdbɔːrd/ với cả hai âm /r/ cong lưỡi nhẹ."
+    },
+    {
+      "id": "mod_order_0077",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "past_ability_could",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "winter",
+        "couldn't",
+        "toes",
+        "Mateo",
+        "last",
+        "his",
+        "touch"
+      ],
+      "a": "Mateo couldn't touch his toes last winter.",
+      "altAnswers": [
+        "Last winter, Mateo couldn't touch his toes."
+      ],
+      "exp": "Khả năng trong quá khứ dùng 'couldn't + V nguyên mẫu' ('couldn't touch'). Cụm thời gian quá khứ 'last winter' đứng cuối hoặc đầu câu đều tự nhiên.",
+      "trans": "Mùa đông năm ngoái Mateo không thể cúi chạm tới ngón chân mình."
+    },
+    {
+      "id": "mod_order_0078",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "possibility_may",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "tonight",
+        "may",
+        "thunderstorm",
+        "Austin",
+        "a",
+        "hit",
+        "sudden"
+      ],
+      "a": "A sudden thunderstorm may hit Austin tonight.",
+      "altAnswers": [
+        "Tonight, a sudden thunderstorm may hit Austin."
+      ],
+      "exp": "Dự báo khả năng xảy ra: S + may + V nguyên mẫu + O ('may hit Austin'). Trạng từ thời gian 'tonight' đặt ở cuối câu hoặc đảo lên đầu kèm dấu phẩy.",
+      "trans": "Tối nay một cơn giông bất ngờ có thể đổ bộ vào Austin.",
+      "tip": "Trong bản tin thời tiết Mỹ, động từ 'hit' rất hay dùng cho bão/mưa lớn ('a storm may hit the coast', 'the heat wave hit Texas')."
+    },
+    {
+      "id": "mod_order_0079",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "past_ability_could",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "watches",
+        "could",
+        "grandpa",
+        "old",
+        "repair",
+        "my",
+        "mechanical"
+      ],
+      "a": "My grandpa could repair old mechanical watches.",
+      "exp": "Khả năng trong quá khứ: S + could + V nguyên mẫu + O. Thứ tự tính từ trong cụm danh từ: tuổi tác ('old') đứng trước loại/chủng loại ('mechanical').",
+      "trans": "Ông ngoại/nội mình từng có thể sửa những chiếc đồng hồ cơ cũ."
+    },
+    {
+      "id": "mod_order_0080",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "polite_request",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "volume",
+        "please",
+        "turn",
+        "the",
+        "could",
+        "down",
+        "you",
+        "speaker",
+        "?"
+      ],
+      "a": "Could you turn down the speaker volume, please?",
+      "altAnswers": [
+        "Could you please turn down the speaker volume?",
+        "Could you turn the speaker volume down, please?",
+        "Could you please turn the speaker volume down?"
+      ],
+      "exp": "Câu nhờ vả lịch sự 'Could you...?' có thể đặt 'please' ở cuối câu (sau dấu phẩy) hoặc ngay sau 'you'. Cụm động từ tách được 'turn down' cũng cho phép đặt 'the speaker volume' ở giữa hoặc sau 'down'.",
+      "trans": "Bạn vặn nhỏ âm lượng loa xuống một chút giúp mình được không?",
+      "tip": "Đặt 'please' ngay trước động từ ('Could you please turn down...?') nghe trang trọng và khẩn thiết hơn một chút so với đặt ở cuối câu."
+    },
+    {
+      "id": "mod_order_0081",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "plumber",
+        "to",
+        "you",
+        "have",
+        "did",
+        "the",
+        "call",
+        "apartment",
+        "?"
+      ],
+      "a": "Did you have to call the apartment plumber?",
+      "exp": "Câu hỏi quá khứ của 'have to' mượn trợ động từ 'Did' và giữ 'have to' ở dạng nguyên mẫu: Did + S + have to + V nguyên mẫu + O? (Lưu ý chữ 'b' trong 'plumber' câm: /ˈplʌmər/).",
+      "trans": "Bạn có phải gọi thợ sửa ống nước của chung cư không?"
+    },
+    {
+      "id": "mod_order_0082",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "polite_request",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "mind",
+        "dumplings",
+        "to",
+        "would",
+        "packing",
+        "go",
+        "you",
+        "these",
+        "?"
+      ],
+      "a": "Would you mind packing these dumplings to go?",
+      "exp": "Cấu trúc nhờ vả lịch sự 'Would you mind + V-ing + O?' luôn dùng 'packing'. Cụm 'to go' đặt ở cuối câu có nghĩa là 'gói mang về' trong tiếng Anh Mỹ.",
+      "trans": "Bạn có phiền gói mấy miếng há cảo này cho mình mang về không?",
+      "tip": "Ở Mỹ, khi gọi đồ mang đi hãy nói 'to go' (e.g., 'Could I get this to go?') thay vì từ Anh-Anh 'takeaway'."
+    },
+    {
+      "id": "mod_order_0083",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "polite_request",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "invite",
+        "again",
+        "sending",
+        "mind",
+        "that",
+        "you",
+        "calendar",
+        "would",
+        "?"
+      ],
+      "a": "Would you mind sending that calendar invite again?",
+      "exp": "Theo mẫu 'Would you mind + V-ing + O + again?'. 'calendar' bổ nghĩa trước danh từ 'invite' (lời mời họp trên lịch — rất phổ biến trong tiếng Mỹ công sở).",
+      "trans": "Bạn có phiền gửi lại lời mời lịch họp đó một lần nữa không?"
+    },
+    {
+      "id": "mod_order_0084",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "past_ability_could",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "from",
+        "lecture",
+        "couldn't",
+        "outside",
+        "Yen",
+        "hear",
+        "the"
+      ],
+      "a": "Yen couldn't hear the lecture from outside.",
+      "altAnswers": [
+        "From outside, Yen couldn't hear the lecture."
+      ],
+      "exp": "Dùng 'couldn't + V nguyên mẫu' ('hear') để nói không nghe được trong quá khứ. Cụm giới từ chỉ vị trí 'from outside' đặt cuối câu (hoặc đầu câu để nhấn mạnh).",
+      "trans": "Yến không thể nghe thấy bài giảng từ bên ngoài.",
+      "tip": "Phân biệt 'hear' (âm thanh lọt vào tai, thụ động — hay đi với 'can/could') và 'listen to' (chủ động chú ý nghe)."
+    },
+    {
+      "id": "mod_order_0085",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "Seattle",
+        "to",
+        "had",
+        "flight",
+        "we",
+        "our",
+        "reschedule",
+        "to"
+      ],
+      "a": "We had to reschedule our flight to Seattle.",
+      "exp": "Quá khứ của 'have to / must' là 'had to + V nguyên mẫu'. Câu có hai từ 'to': một từ đi trong 'had to reschedule', một từ là giới từ chỉ đích đến 'flight to Seattle'.",
+      "trans": "Tụi mình đã phải đổi lịch chuyến bay đi Seattle."
+    },
+    {
+      "id": "mod_order_0086",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "prohibition_mustnt",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "rooms",
+        "mustn't",
+        "food",
+        "into",
+        "shoppers",
+        "the",
+        "fitting",
+        "take"
+      ],
+      "a": "Shoppers mustn't take food into the fitting rooms.",
+      "exp": "Biển báo cấm: S + mustn't + take + O + into + địa điểm. 'fitting rooms' là phòng thử đồ trong cửa hàng quần áo.",
+      "trans": "Khách mua sắm không được mang đồ ăn vào phòng thử đồ.",
+      "tip": "Khi nói 'vào phòng thử đồ' ở Mỹ, bạn có thể dùng cả 'fitting room' lẫn 'dressing room'. Chú ý 'mustn't' đọc câm chữ 't' đầu: /ˈmʌsənt/."
+    },
+    {
+      "id": "mod_order_0087",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "brace",
+        "have",
+        "Nga",
+        "wear",
+        "does",
+        "a",
+        "to",
+        "knee",
+        "?"
+      ],
+      "a": "Does Nga have to wear a knee brace?",
+      "exp": "Câu hỏi hiện tại đơn với chủ ngữ số ít 'Nga' dùng trợ động từ 'Does' + S + 'have to' (nguyên mẫu, KHÔNG dùng 'has to'!) + V nguyên mẫu.",
+      "trans": "Nga có phải đeo đai bảo vệ đầu gối không?"
+    },
+    {
+      "id": "mod_order_0088",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "wh_question",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "for",
+        "we",
+        "Hoi",
+        "time",
+        "should",
+        "what",
+        "An",
+        "leave",
+        "?"
+      ],
+      "a": "What time should we leave for Hoi An?",
+      "exp": "Cụm từ để hỏi 'What time' đứng đầu, theo sau là đảo ngữ 'should + we + leave'. Cụm 'leave for + nơi đến' nghĩa là khởi hành đi tới nơi đó.",
+      "trans": "Mấy giờ tụi mình nên khởi hành đi Hội An?"
+    },
+    {
+      "id": "mod_order_0089",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "home",
+        "have",
+        "brother",
+        "drive",
+        "my",
+        "didn't",
+        "us",
+        "to"
+      ],
+      "a": "My brother didn't have to drive us home.",
+      "exp": "Phủ định quá khứ của 'have to' là 'didn't have to + V nguyên mẫu'. Lưu ý 'home' ở đây là trạng từ chỉ hướng nên đi thẳng sau 'drive us' (KHÔNG có 'to' trước 'home').",
+      "trans": "Anh trai mình đã không phải lái xe chở tụi mình về nhà.",
+      "tip": "Nhớ cấu trúc 'drive/walk/take someone home'—không bao giờ thêm giới từ 'to' trước 'home' sau các động từ di chuyển!"
+    },
+    {
+      "id": "mod_order_0090",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "possibility_may",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "late",
+        "might",
+        "screening",
+        "tonight",
+        "the",
+        "start",
+        "film",
+        "outdoor"
+      ],
+      "a": "The outdoor film screening might start late tonight.",
+      "altAnswers": [
+        "Tonight, the outdoor film screening might start late.",
+        "The outdoor film screening tonight might start late."
+      ],
+      "exp": "Cụm chủ ngữ 'The outdoor film screening' (buổi chiếu phim ngoài trời) đi với 'might + start + late'. Trạng từ 'tonight' đặt ở cuối câu, đầu câu, hoặc ngay sau cụm chủ ngữ đều đúng.",
+      "trans": "Buổi chiếu phim ngoài trời tối nay có thể bắt đầu muộn."
+    },
+    {
+      "id": "mod_order_0091",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "server",
+        "to",
+        "don't",
+        "wait",
+        "customers",
+        "a",
+        "for",
+        "have"
+      ],
+      "a": "Customers don't have to wait for a server.",
+      "exp": "Diễn tả không bắt buộc (quán tự phục vụ): S + don't have to + wait for + O. Nhớ động từ 'wait' luôn cần giới từ 'for' trước đối tượng mình chờ.",
+      "trans": "Khách hàng không cần phải chờ nhân viên phục vụ."
+    },
+    {
+      "id": "mod_order_0092",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "polite_request",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "receipt",
+        "email",
+        "could",
+        "me",
+        "the",
+        "please",
+        "you",
+        "digital",
+        "?"
+      ],
+      "a": "Could you please email me the digital receipt?",
+      "altAnswers": [
+        "Could you email me the digital receipt, please?"
+      ],
+      "exp": "Cấu trúc 'email + ai đó + cái gì' ('email me the digital receipt') theo sau 'Could you...?'. Từ 'please' có thể đặt giữa 'you' và 'email', hoặc ở cuối câu sau dấu phẩy.",
+      "trans": "Bạn có thể vui lòng gửi email hóa đơn điện tử cho mình được không?",
+      "tip": "Từ 'receipt' có âm 'p' câm hoàn toàn, đọc là /rɪˈsiːt/ (nhấn âm hai)—đừng nhầm với 'recipe' (/ˈrɛsəpi/, công thức nấu ăn)!"
+    },
+    {
+      "id": "mod_order_0093",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "obligation_must",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "pool",
+        "must",
+        "before",
+        "rinse",
+        "swimmers",
+        "the",
+        "entering",
+        "off"
+      ],
+      "a": "Swimmers must rinse off before entering the pool.",
+      "altAnswers": [
+        "Before entering the pool, swimmers must rinse off."
+      ],
+      "exp": "Nội quy hồ bơi: S + must + V nguyên mẫu ('rinse off' = tráng/xối người qua nước) + before + V-ing ('entering the pool'). Cụm 'Before entering the pool' có thể đảo lên đầu câu kèm dấu phẩy.",
+      "trans": "Người bơi phải tráng người sạch trước khi xuống hồ."
+    },
+    {
+      "id": "mod_order_0094",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "had_better",
+      "context": "daily_life",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "pipe",
+        "better",
+        "leaking",
+        "you",
+        "before",
+        "call",
+        "had",
+        "maintenance",
+        "starts",
+        "that"
+      ],
+      "a": "You had better call maintenance before that pipe starts leaking.",
+      "altAnswers": [
+        "Before that pipe starts leaking, you had better call maintenance."
+      ],
+      "exp": "Lời khuyên khẩn cấp: S + had better + V nguyên mẫu ('call maintenance' = gọi bộ phận bảo trì), nối với mệnh đề thời gian hiện tại đơn 'before that pipe starts leaking'.",
+      "trans": "Tốt hơn hết là bạn nên gọi bảo trì trước khi cái ống đó bắt đầu rò rỉ.",
+      "tip": "Khi nói nhanh, 'You had better' hầu như luôn rút gọn thành 'You'd better' (/jud ˈbɛɾər/, âm 't' đôi đọc bật nhẹ thành âm flap /ɾ/ trong tiếng Mỹ)."
+    },
+    {
+      "id": "mod_order_0095",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "be_able_to",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "vendor",
+        "been",
+        "Monday",
+        "hasn't",
+        "able",
+        "our",
+        "Hannah",
+        "since",
+        "reach",
+        "to"
+      ],
+      "a": "Hannah hasn't been able to reach our vendor since Monday.",
+      "altAnswers": [
+        "Since Monday, Hannah hasn't been able to reach our vendor."
+      ],
+      "exp": "Trong thì hiện tại hoàn thành ('since Monday'), ta không dùng 'can' mà phải dùng 'hasn't been able to + V nguyên mẫu' ('reach' = liên hệ được). 'Since Monday' có thể đảo lên đầu câu.",
+      "trans": "Từ thứ Hai tới giờ Hannah vẫn chưa thể liên hệ được với nhà cung cấp của tụi mình.",
+      "tip": "Cấu trúc 'be able to' cực kỳ hữu ích khi bạn cần chia ở thì hoàn thành ('has been able to') hoặc tương lai ('will be able to')—những chỗ mà 'can' không dùng được."
+    },
+    {
+      "id": "mod_order_0096",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "should_have",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "draft",
+        "up",
+        "last",
+        "should",
+        "my",
+        "backed",
+        "night",
+        "have",
+        "I",
+        "thesis"
+      ],
+      "a": "I should have backed up my thesis draft last night.",
+      "altAnswers": [
+        "Last night, I should have backed up my thesis draft.",
+        "I should have backed my thesis draft up last night.",
+        "Last night, I should have backed my thesis draft up."
+      ],
+      "exp": "Diễn tả sự tiếc nuối trong quá khứ: S + should have + V3 ('backed up' = sao lưu). Vì 'back up' là cụm động từ tách được và 'last night' có thể đảo lên đầu câu, nên câu có nhiều cách sắp xếp hợp lệ.",
+      "trans": "Tối qua đáng lẽ mình nên sao lưu bản nháp luận văn.",
+      "tip": "Đuôi '-ed' trong 'backed' đọc là /t/ (/bækt/) vì đứng sau âm vô thanh /k/, rồi nối liền sang 'up' thành /bækt ʌp/."
+    },
+    {
+      "id": "mod_order_0097",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "should_have",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "booked",
+        "tight",
+        "shouldn't",
+        "connection",
+        "a",
+        "such",
+        "we",
+        "airport",
+        "have"
+      ],
+      "a": "We shouldn't have booked such a tight airport connection.",
+      "exp": "Cấu trúc tiếc nuối phủ định: S + shouldn't have + V3 ('booked'). Lưu ý trật tự cụm cảm thán 'such + a/an + tính từ + danh từ đếm được số ít' ('such a tight airport connection' = chuyến nối chuyến sát giờ như vậy).",
+      "trans": "Đáng lẽ tụi mình không nên đặt chuyến nối chuyến sát giờ như vậy."
+    },
+    {
+      "id": "mod_order_0098",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "had_better",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "trail",
+        "not",
+        "better",
+        "we",
+        "up",
+        "had",
+        "muddy",
+        "today",
+        "hike",
+        "that"
+      ],
+      "a": "We had better not hike up that muddy trail today.",
+      "altAnswers": [
+        "Today, we had better not hike up that muddy trail."
+      ],
+      "exp": "Phủ định của 'had better' đặt 'not' ngay SAU 'better': S + had better not + V nguyên mẫu ('hike up'). Tránh lỗi phổ biến là đặt 'not' thành 'had not better'.",
+      "trans": "Tốt hơn hết là hôm nay tụi mình đừng leo lên con đường mòn lầy lội đó."
+    },
+    {
+      "id": "mod_order_0099",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "deduction_must_cant",
+      "context": "family_friends",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "drove",
+        "be",
+        "miles",
+        "so",
+        "hundred",
+        "he",
+        "must",
+        "six",
+        "Carlos",
+        "hungry",
+        "just"
+      ],
+      "a": "Carlos just drove six hundred miles, so he must be hungry.",
+      "exp": "Mệnh đề đầu đưa bằng chứng quá khứ ('Carlos just drove six hundred miles'), nối bằng ', so' với suy luận chắc chắn ở hiện tại 'he must be hungry' (chắc hẳn anh ấy đói lắm). Chú ý 'six hundred' không thêm '-s' ở 'hundred'.",
+      "trans": "Carlos vừa lái xe sáu trăm dặm, nên chắc hẳn anh ấy đói lắm.",
+      "tip": "Trong tiếng Anh Mỹ nói chuyện thường ngày, trạng từ 'just' rất hay đi với quá khứ đơn ('Carlos just drove...', 'I just ate') thay vì hiện tại hoàn thành."
+    },
+    {
+      "id": "mod_order_0100",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "be_able_to",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "documentary",
+        "able",
+        "we",
+        "tonight",
+        "be",
+        "stream",
+        "will",
+        "that",
+        "to",
+        "?"
+      ],
+      "a": "Will we be able to stream that documentary tonight?",
+      "exp": "Câu hỏi khả năng trong tương lai dùng 'Will + S + be able to + V nguyên mẫu + O?' (không dùng 'Will we can...?'). Trạng từ 'tonight' đặt tự nhiên ở cuối câu hỏi.",
+      "trans": "Tối nay tụi mình có thể xem trực tuyến bộ phim tài liệu đó không?"
     }
   ]
 }

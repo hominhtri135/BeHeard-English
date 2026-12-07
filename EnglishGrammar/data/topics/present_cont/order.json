@@ -1203,6 +1203,1239 @@
       ],
       "exp": "Cấu trúc phàn nàn: The weather app (chủ ngữ) + is + always + changing + our weekend rain forecast (tân ngữ ghép). Trong cụm danh từ tiếng Anh, danh từ chính ('app', 'forecast') luôn đứng sau cùng.",
       "trans": "Ứng dụng thời tiết lúc nào cũng thay đổi dự báo mưa cuối tuần của tụi mình!"
+    },
+    {
+      "id": "pc_order_0051",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "now_cue",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "phone",
+        "right",
+        "charging",
+        "my",
+        "now",
+        "I'm"
+      ],
+      "a": "I'm charging my phone right now.",
+      "altAnswers": [
+        "Right now I'm charging my phone.",
+        "Right now, I'm charging my phone."
+      ],
+      "exp": "Câu khẳng định hiện tại tiếp diễn diễn tả việc đang làm ngay lúc này: I'm + charging + my phone + right now. Lưu ý 'charge' bỏ '-e' câm trước '-ing' → 'charging', và 'right' luôn đứng ngay trước 'now'.",
+      "trans": "Ngay lúc này mình đang sạc điện thoại.",
+      "tip": "Cụm 'right now' ở cuối câu thường nhấn mạnh vào 'NOW', còn khi đặt đầu câu ('Right now, ...') dùng để nhấn mạnh mốc thời điểm hiện tại."
+    },
+    {
+      "id": "pc_order_0052",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "now_cue",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "espresso",
+        "barista",
+        "fresh",
+        "brewing",
+        "the",
+        "is"
+      ],
+      "a": "The barista is brewing fresh espresso.",
+      "exp": "Trật tự câu khẳng định: Chủ ngữ số ít (The barista) + is + brewing + tân ngữ (fresh espresso). Tính từ 'fresh' đứng trước danh từ không đếm được 'espresso', và động từ 'brew' không gấp đôi chữ 'w' khi thêm '-ing'.",
+      "trans": "Nhân viên pha chế đang pha espresso mới."
+    },
+    {
+      "id": "pc_order_0053",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "now_cue",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "Zoom",
+        "calling",
+        "Elena",
+        "on",
+        "is",
+        "Hey!"
+      ],
+      "a": "Hey! Elena is calling on Zoom.",
+      "exp": "Từ cảm thán 'Hey!' mở đầu để gọi chú ý, theo sau là mệnh đề hiện tại tiếp diễn 'Elena is calling on Zoom.' Trong tiếng Anh, ứng dụng gọi điện/nền tảng trực tuyến đi với giới từ 'on' ('on Zoom', 'on FaceTime').",
+      "trans": "Này! Elena đang gọi trên Zoom kìa.",
+      "tip": "Luôn giữ nguyên âm /uː/ dài trong 'Zoom' (/zuːm/) và nhớ dùng giới từ 'on' ('hop on Zoom', 'talk on the phone')."
+    },
+    {
+      "id": "pc_order_0054",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "now_cue",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "now",
+        "flight",
+        "boarding",
+        "right",
+        "our",
+        "is"
+      ],
+      "a": "Our flight is boarding right now.",
+      "altAnswers": [
+        "Right now our flight is boarding.",
+        "Right now, our flight is boarding."
+      ],
+      "exp": "Chủ ngữ số ít 'Our flight' đi với 'is boarding' (đang mời hành khách lên máy bay) + 'right now'. Cụm thời gian 'right now' có thể đặt ở cuối câu hoặc đảo lên đầu câu để nhấn mạnh sự gấp gáp.",
+      "trans": "Chuyến bay của tụi mình đang gọi lên máy bay ngay lúc này rồi."
+    },
+    {
+      "id": "pc_order_0055",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "now_cue",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "cheering",
+        "crowd",
+        "loudly",
+        "is",
+        "the",
+        "Listen!"
+      ],
+      "a": "Listen! The crowd is cheering loudly.",
+      "altAnswers": [
+        "Listen! The crowd is loudly cheering."
+      ],
+      "exp": "Trong tiếng Anh-Mỹ, danh từ tập hợp 'the crowd' (đám đông) chia động từ số ít → 'is cheering'. Trạng từ cách thức 'loudly' thường đặt cuối câu sau động từ chính (hoặc chen giữa 'is' và 'cheering').",
+      "trans": "Nghe kìa! Đám đông đang reo hò rất to."
+    },
+    {
+      "id": "pc_order_0056",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "ing_spelling",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "gift",
+        "wrapping",
+        "Ben",
+        "a",
+        "birthday",
+        "is"
+      ],
+      "a": "Ben is wrapping a birthday gift.",
+      "exp": "'Wrap' (một âm tiết, r-a-p) gấp đôi chữ 'p' khi thêm '-ing' → 'wrapping'. Cụm danh từ 'a birthday gift' đặt danh từ bổ nghĩa 'birthday' trước danh từ chính 'gift', đừng quên mạo từ 'a'!",
+      "trans": "Ben đang gói một món quà sinh nhật.",
+      "tip": "Từ 'gift' và 'present' đều có nghĩa là quà, nhưng trong tiếng Mỹ mua sắm thường dùng 'gift' nhiều hơn ('gift wrap', 'gift card', 'gift receipt')."
+    },
+    {
+      "id": "pc_order_0057",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "ing_spelling",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "river",
+        "jogging",
+        "by",
+        "Kate",
+        "the",
+        "is"
+      ],
+      "a": "Kate is jogging by the river.",
+      "altAnswers": [
+        "By the river, Kate is jogging.",
+        "By the river Kate is jogging."
+      ],
+      "exp": "'Jog' (j-o-g, một âm tiết CVC) phải gấp đôi 'g' trước '-ing' → 'jogging'. Cụm nơi chốn 'by the river' (bên bờ sông) đặt ở cuối câu (hoặc đảo lên đầu câu để nhấn mạnh địa điểm).",
+      "trans": "Kate đang chạy bộ bên bờ sông."
+    },
+    {
+      "id": "pc_order_0058",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "ing_spelling",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "cookies",
+        "today",
+        "baking",
+        "chocolate",
+        "Nga",
+        "is"
+      ],
+      "a": "Nga is baking chocolate cookies today.",
+      "altAnswers": [
+        "Today Nga is baking chocolate cookies.",
+        "Today, Nga is baking chocolate cookies."
+      ],
+      "exp": "Động từ 'bake' bỏ '-e' câm khi thêm '-ing' → 'baking'. Cụm 'chocolate cookies' ở dạng số nhiều nên không cần mạo từ 'a'. Trạng từ 'today' có thể đứng cuối hoặc đầu câu.",
+      "trans": "Hôm nay Nga đang nướng bánh quy sô-cô-la.",
+      "tip": "Ở Mỹ, người ta gọi bánh quy ngọt là 'cookies' (/ˈkʊkiz/), còn từ 'biscuits' là bánh mì mềm ăn kèm bữa sáng (khác với tiếng Anh-Anh)."
+    },
+    {
+      "id": "pc_order_0059",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "ing_spelling",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "hallway",
+        "are",
+        "chatting",
+        "in",
+        "students",
+        "the"
+      ],
+      "a": "Students are chatting in the hallway.",
+      "altAnswers": [
+        "In the hallway, students are chatting.",
+        "In the hallway students are chatting."
+      ],
+      "exp": "'Chat' (một âm tiết, ch-a-t) gấp đôi 't' thành 'chatting'. Trật tự chuẩn: Chủ ngữ số nhiều (Students) + are chatting + nơi chốn (in the hallway). Nhớ luôn có 'the' trước 'hallway'.",
+      "trans": "Các bạn sinh viên đang trò chuyện ngoài hành lang."
+    },
+    {
+      "id": "pc_order_0060",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "ing_spelling",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "dessert",
+        "cutting",
+        "brother",
+        "for",
+        "watermelon",
+        "my",
+        "is"
+      ],
+      "a": "My brother is cutting watermelon for dessert.",
+      "altAnswers": [
+        "For dessert, my brother is cutting watermelon.",
+        "For dessert my brother is cutting watermelon."
+      ],
+      "exp": "'Cut' gấp đôi 't' thành 'cutting'. 'Watermelon' khi chỉ phần dưa hấu cắt ra ăn là danh từ không đếm được nên không cần 'a', và 'for dessert' (cho món tráng miệng) dùng giới từ 'for'.",
+      "trans": "Anh trai mình đang cắt dưa hấu làm món tráng miệng.",
+      "tip": "Chú ý trọng âm và chính tả: 'des-SERT' (/dɪˈzɜːrt/ — hai chữ 's', món tráng miệng) khác với 'DE-sert' (/ˈdɛzərt/ — một chữ 's', sa mạc)!"
+    },
+    {
+      "id": "pc_order_0061",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "ing_spelling",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "quickly",
+        "batteries",
+        "flashlight",
+        "dying",
+        "old",
+        "are",
+        "my"
+      ],
+      "a": "My old flashlight batteries are dying quickly.",
+      "altAnswers": [
+        "My old flashlight batteries are quickly dying."
+      ],
+      "exp": "Động từ 'die' đổi '-ie' thành '-y' rồi thêm '-ing' → 'dying'. Chủ ngữ số nhiều 'My old flashlight batteries' đi với 'are dying', đặt tính từ 'old' trước danh từ ghép 'flashlight batteries'.",
+      "trans": "Mấy cục pin đèn pin cũ của mình đang hết pin nhanh chóng."
+    },
+    {
+      "id": "pc_order_0062",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "negative",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "tonight",
+        "driving",
+        "not",
+        "downtown",
+        "I'm"
+      ],
+      "a": "I'm not driving downtown tonight.",
+      "altAnswers": [
+        "Tonight I'm not driving downtown.",
+        "Tonight, I'm not driving downtown."
+      ],
+      "exp": "Phủ định rút gọn với 'I': I'm + not + driving + downtown + tonight. Lưu ý đặc biệt: 'downtown' là trạng từ chỉ hướng nên KHÔNG dùng giới từ 'to' phía trước (nói 'driving downtown', không phải 'driving to downtown').",
+      "trans": "Tối nay mình không lái xe vào khu trung tâm đâu.",
+      "tip": "Cả 'home', 'downtown', 'upstairs', 'downstairs' đều đi thẳng sau động từ chuyển động mà không cần 'to': 'go home', 'drive downtown', 'walk upstairs'."
+    },
+    {
+      "id": "pc_order_0063",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "negative",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "today",
+        "lab",
+        "attending",
+        "biology",
+        "isn't",
+        "Trung"
+      ],
+      "a": "Trung isn't attending biology lab today.",
+      "altAnswers": [
+        "Today Trung isn't attending biology lab.",
+        "Today, Trung isn't attending biology lab."
+      ],
+      "exp": "Câu phủ định với chủ ngữ số ít 'Trung': Trung + isn't + attending + biology lab + today. Nhớ động từ 'attend' là ngoại động từ, đi thẳng với tân ngữ (KHÔNG thêm 'to' thành 'attending to lab').",
+      "trans": "Hôm nay Trung không tham gia buổi thực hành sinh học."
+    },
+    {
+      "id": "pc_order_0064",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "negative",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "warmup",
+        "skipping",
+        "today",
+        "aren't",
+        "our",
+        "we"
+      ],
+      "a": "We aren't skipping our warmup today.",
+      "altAnswers": [
+        "Today we aren't skipping our warmup.",
+        "Today, we aren't skipping our warmup."
+      ],
+      "exp": "Phủ định số nhiều: We + aren't + skipping + our warmup + today. Động từ một âm tiết 'skip' (k-i-p) gấp đôi 'p' thành 'skipping'.",
+      "trans": "Hôm nay tụi mình sẽ không bỏ qua phần khởi động đâu."
+    },
+    {
+      "id": "pc_order_0065",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "negative",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "outside",
+        "now",
+        "snowing",
+        "right",
+        "isn't",
+        "it"
+      ],
+      "a": "It isn't snowing outside right now.",
+      "altAnswers": [
+        "Right now it isn't snowing outside.",
+        "Right now, it isn't snowing outside.",
+        "Outside it isn't snowing right now.",
+        "Outside, it isn't snowing right now."
+      ],
+      "exp": "Câu thời tiết phủ định dùng chủ ngữ giả 'It': It + isn't + snowing + outside + right now. Lưu ý KHÔNG gấp đôi 'w' trong 'snowing', và nơi chốn ('outside') đứng trước thời gian ('right now').",
+      "trans": "Ngay lúc này ngoài trời đang không có tuyết rơi."
+    },
+    {
+      "id": "pc_order_0066",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "negative",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "movies",
+        "showing",
+        "tonight",
+        "theater",
+        "midnight",
+        "isn't",
+        "the"
+      ],
+      "a": "The theater isn't showing midnight movies tonight.",
+      "altAnswers": [
+        "Tonight the theater isn't showing midnight movies.",
+        "Tonight, the theater isn't showing midnight movies."
+      ],
+      "exp": "Chủ ngữ số ít 'The theater' (chính tả Mỹ '-er', thay vì Anh '-re') đi với 'isn't showing' + cụm danh từ 'midnight movies' + 'tonight'. Danh từ 'midnight' đứng trước 'movies' để chỉ suất chiếu nửa đêm.",
+      "trans": "Tối nay rạp không chiếu phim suất nửa đêm.",
+      "tip": "Tiếng Anh-Mỹ viết 'theater' (/ˈθiːəɾər/) và nói 'show a movie' để chỉ rạp đang chiếu phim gì."
+    },
+    {
+      "id": "pc_order_0067",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "yn_question",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "coffee",
+        "ordering",
+        "you",
+        "today",
+        "iced",
+        "are",
+        "?"
+      ],
+      "a": "Are you ordering iced coffee today?",
+      "exp": "Câu hỏi Yes/No đảo 'Are' lên trước chủ ngữ 'you': Are + you + ordering + iced coffee + today? Tính từ 'iced' (có đá) đứng trước 'coffee' — đừng bỏ mất '-d' thành 'ice coffee' khi viết chuẩn!",
+      "trans": "Hôm nay bạn có gọi cà phê đá không?"
+    },
+    {
+      "id": "pc_order_0068",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "yn_question",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "call",
+        "joining",
+        "David",
+        "now",
+        "our",
+        "is",
+        "?"
+      ],
+      "a": "Is David joining our call now?",
+      "exp": "Đảo 'Is' lên đầu câu hỏi với chủ ngữ số ít 'David': Is + David + joining + our call + now? Lưu ý 'join' đi thẳng với 'our call' (không thêm giới từ 'in' hay 'to').",
+      "trans": "Bây giờ David đang vào cuộc gọi của tụi mình à?"
+    },
+    {
+      "id": "pc_order_0069",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "yn_question",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "sneakers",
+        "white",
+        "you",
+        "buying",
+        "those",
+        "are",
+        "?"
+      ],
+      "a": "Are you buying those white sneakers?",
+      "exp": "Câu hỏi Yes/No: Are + you + buying + those white sneakers? Trật tự cụm danh từ: từ chỉ định ('those') + màu sắc ('white') + danh từ số nhiều ('sneakers'). Giữ nguyên chữ 'y' trong 'buying'.",
+      "trans": "Bạn định mua đôi giày thể thao màu trắng kia à?",
+      "tip": "Từ 'sneakers' (/ˈsniːkərz/) luôn dùng ở số nhiều khi chỉ cả đôi, nên đi với 'those / these' chứ không dùng 'that / this'."
+    },
+    {
+      "id": "pc_order_0070",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "yn_question",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "soon",
+        "leaving",
+        "shuttle",
+        "the",
+        "is",
+        "?"
+      ],
+      "a": "Is the shuttle leaving soon?",
+      "exp": "Hỏi lịch xe trung chuyển sắp chạy bằng hiện tại tiếp diễn: Is + the shuttle + leaving + soon? Nhớ bỏ '-e' câm cuối 'leave' → 'leaving'.",
+      "trans": "Xe trung chuyển có sắp chạy chưa?",
+      "tip": "Nhớ kéo dài nguyên âm /iː/ trong 'leaving' (/ˈliːvɪŋ/ — rời đi) để tránh nhầm với 'living' (/ˈlɪvɪŋ/ — sinh sống)!"
+    },
+    {
+      "id": "pc_order_0071",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "yn_question",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "camping",
+        "jackets",
+        "bringing",
+        "extra",
+        "you",
+        "for",
+        "are",
+        "?"
+      ],
+      "a": "Are you bringing extra jackets for camping?",
+      "exp": "Hỏi về kế hoạch mang đồ cho chuyến cắm trại: Are + you + bringing + extra jackets + for camping? Tính từ 'extra' (thêm/dự phòng) đứng trước danh từ 'jackets', mục đích dùng 'for + V-ing'.",
+      "trans": "Bạn có mang thêm áo khoác dự phòng để đi cắm trại không?"
+    },
+    {
+      "id": "pc_order_0072",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "wh_question",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "lunch",
+        "cooking",
+        "what",
+        "for",
+        "you",
+        "are",
+        "?"
+      ],
+      "a": "What are you cooking for lunch?",
+      "exp": "Câu hỏi Wh- đảo ngữ: What + are + you + cooking + for lunch? Trước tên bữa ăn ('breakfast / lunch / dinner') dùng giới từ 'for' và không dùng mạo từ 'a/the'.",
+      "trans": "Bạn đang nấu gì cho bữa trưa thế?"
+    },
+    {
+      "id": "pc_order_0073",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "wh_question",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "now",
+        "downloading",
+        "podcast",
+        "are",
+        "which",
+        "you",
+        "?"
+      ],
+      "a": "Which podcast are you downloading now?",
+      "exp": "Cụm từ để hỏi 'Which podcast' (tập/kênh podcast nào) đi liền nhau ở đầu câu, rồi mới đảo 'are' trước 'you': Which podcast + are + you + downloading + now?",
+      "trans": "Bây giờ bạn đang tải xuống podcast nào thế?",
+      "tip": "Dùng 'Which' khi có một vài lựa chọn cụ thể trong đầu ('Which podcast?'), còn 'What' dùng khi hỏi rộng mở hơn."
+    },
+    {
+      "id": "pc_order_0074",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "wh_question",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "tonight",
+        "basketball",
+        "Omar",
+        "playing",
+        "where",
+        "is",
+        "?"
+      ],
+      "a": "Where is Omar playing basketball tonight?",
+      "exp": "Câu hỏi Wh- về địa điểm chơi thể thao tối nay: Where + is + Omar + playing + basketball + tonight? Tên môn thể thao không cần mạo từ 'the', và 'is' phải đảo lên trước 'Omar'.",
+      "trans": "Tối nay Omar chơi bóng rổ ở đâu thế?"
+    },
+    {
+      "id": "pc_order_0075",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "wh_question",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "meeting",
+        "rescheduling",
+        "status",
+        "they",
+        "Friday's",
+        "why",
+        "are",
+        "?"
+      ],
+      "a": "Why are they rescheduling Friday's status meeting?",
+      "exp": "Đảo 'are' trước 'they' sau 'Why': Why + are + they + rescheduling + Friday's status meeting? Động từ 'reschedule' (dời lịch) bỏ '-e' câm → 'rescheduling', còn sở hữu cách 'Friday's' đứng trước cụm danh từ 'status meeting'.",
+      "trans": "Sao họ lại đang dời lịch cuộc họp cập nhật tiến độ ngày thứ Sáu thế?",
+      "tip": "Trong tiếng Mỹ, 'schedule' đọc bắt đầu bằng âm /sk/ (/ˈskɛdʒuːl/), khác với kiểu Anh (/ˈʃɛdjuːl/)."
+    },
+    {
+      "id": "pc_order_0076",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "wh_prep",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "about",
+        "reading",
+        "what",
+        "you",
+        "are",
+        "?"
+      ],
+      "a": "What are you reading about?",
+      "exp": "Hỏi ai đó đang đọc về chủ đề gì: What + are + you + reading + about? Giữ nguyên giới từ 'about' của cụm 'read about something' ở cuối câu hỏi, nhớ đảo 'are' trước 'you'.",
+      "trans": "Bạn đang đọc về chủ đề gì thế?",
+      "tip": "Khi muốn hỏi cụ thể hơn nội dung một bài báo hay cuốn sách bạn mình đang cầm, 'What are you reading about?' nghe tự nhiên và thân thiện hơn 'What is the topic?'."
+    },
+    {
+      "id": "pc_order_0077",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "wh_prep",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "laughing",
+        "now",
+        "at",
+        "who",
+        "right",
+        "you",
+        "are",
+        "?"
+      ],
+      "a": "Who are you laughing at right now?",
+      "exp": "Cụm động từ 'laugh at someone' (cười nhạo/cười ai đó) giữ giới từ 'at' ngay sau 'laughing', trước cụm thời gian 'right now'. Tránh bỏ quên 'at' khi dịch từ tiếng Việt.",
+      "trans": "Ngay lúc này bạn đang cười ai thế?"
+    },
+    {
+      "id": "pc_order_0078",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "wh_prep",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "heading",
+        "next",
+        "store",
+        "to",
+        "are",
+        "which",
+        "you",
+        "?"
+      ],
+      "a": "Which store are you heading to next?",
+      "exp": "Cụm 'Which store' đứng đầu câu, theo sau là đảo ngữ 'are you heading to' ('head to' = đi tới) và trạng từ 'next' (tiếp theo) ở cuối câu.",
+      "trans": "Tiếp theo bạn định ghé cửa hàng nào thế?",
+      "tip": "Trong tiếng Mỹ hằng ngày, động từ 'head to' (/hɛd tuː/) thay cho 'go to' cực kỳ tự nhiên: 'I'm heading to the grocery store' (Mình đang đi ra siêu thị)."
+    },
+    {
+      "id": "pc_order_0079",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "wh_prep",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "on",
+        "today",
+        "focusing",
+        "campaign",
+        "team",
+        "which",
+        "is",
+        "marketing",
+        "your",
+        "?"
+      ],
+      "a": "Which marketing campaign is your team focusing on today?",
+      "altAnswers": [
+        "Which campaign is your marketing team focusing on today?"
+      ],
+      "exp": "Cụm từ để hỏi 'Which marketing campaign' đứng đầu câu; trong tiếng Anh-Mỹ, danh từ tập hợp 'your team' chia số ít nên đảo 'is' trước 'your team'. Giữ giới từ 'on' ('focus on') trước 'today'.",
+      "trans": "Hôm nay nhóm của bạn đang tập trung vào chiến dịch marketing nào thế?"
+    },
+    {
+      "id": "pc_order_0080",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "temporary",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "week",
+        "bedroom",
+        "painting",
+        "this",
+        "my",
+        "I'm"
+      ],
+      "a": "I'm painting my bedroom this week.",
+      "altAnswers": [
+        "This week I'm painting my bedroom.",
+        "This week, I'm painting my bedroom."
+      ],
+      "exp": "Công việc sửa sang tạm thời trong tuần này ('this week') dùng hiện tại tiếp diễn: I'm + painting + my bedroom + this week. Cụm 'this week' có thể đứng cuối hoặc đầu câu.",
+      "trans": "Tuần này mình đang sơn lại phòng ngủ của mình."
+    },
+    {
+      "id": "pc_order_0081",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "temporary",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "Monday",
+        "Thanh",
+        "near",
+        "staying",
+        "until",
+        "Ben",
+        "we're",
+        "Market"
+      ],
+      "a": "We're staying near Ben Thanh Market until Monday.",
+      "altAnswers": [
+        "Until Monday we're staying near Ben Thanh Market.",
+        "Until Monday, we're staying near Ben Thanh Market.",
+        "We're staying until Monday near Ben Thanh Market."
+      ],
+      "exp": "Nơi ở tạm khi du lịch dùng 'stay' (không dùng 'live') ở thì hiện tại tiếp diễn: We're staying + near Ben Thanh Market + until Monday. Nhớ giữ nguyên 'y' trong 'staying' và viết hoa tên riêng 'Ben Thanh Market', 'Monday'.",
+      "trans": "Tụi mình đang ở gần chợ Bến Thành cho đến thứ Hai.",
+      "tip": "Từ 'until' (/ənˈtɪl/) trong văn nói Mỹ thân mật hay rút ngắn thành 'til' ('staying here 'til Monday'), nhưng khi viết trang trọng hãy dùng đầy đủ 'until'."
+    },
+    {
+      "id": "pc_order_0082",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "temporary",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "freshmen",
+        "currently",
+        "roommate",
+        "tutoring",
+        "school",
+        "high",
+        "is",
+        "my"
+      ],
+      "a": "My roommate is currently tutoring high school freshmen.",
+      "altAnswers": [
+        "Currently my roommate is tutoring high school freshmen.",
+        "Currently, my roommate is tutoring high school freshmen.",
+        "My roommate is tutoring high school freshmen currently."
+      ],
+      "exp": "Trạng từ 'currently' (hiện tại) thường đặt giữa 'is' và V-ing ('is currently tutoring') để nhấn mạnh công việc làm thêm giai đoạn này. Lưu ý 'high school freshmen' (học sinh lớp 9 ở Mỹ / năm nhất THPT) đứng liền nhau làm tân ngữ.",
+      "trans": "Hiện tại bạn cùng phòng của mình đang dạy kèm cho học sinh trung học đầu cấp."
+    },
+    {
+      "id": "pc_order_0083",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "temporary",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "drinks",
+        "month",
+        "back",
+        "sugary",
+        "cutting",
+        "on",
+        "this",
+        "I'm"
+      ],
+      "a": "I'm cutting back on sugary drinks this month.",
+      "altAnswers": [
+        "This month I'm cutting back on sugary drinks.",
+        "This month, I'm cutting back on sugary drinks."
+      ],
+      "exp": "Cụm động từ ba từ 'cut back on something' nghĩa là cắt giảm (đồ uống có đường, cà phê, chi tiêu). Nhớ gấp đôi 't' trong 'cutting' và đặt cụm 'back on' ngay sau 'cutting'.",
+      "trans": "Tháng này mình đang cắt giảm đồ uống có đường.",
+      "tip": "'Cut back on' cực kỳ tự nhiên khi nói về thói quen ăn uống lành mạnh: 'I'm cutting back on caffeine / sugar / fast food'."
+    },
+    {
+      "id": "pc_order_0084",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "temporary",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "slides",
+        "away",
+        "handling",
+        "while",
+        "all",
+        "designer",
+        "is",
+        "I'm",
+        "our",
+        "client"
+      ],
+      "a": "While our designer is away, I'm handling all client slides.",
+      "altAnswers": [
+        "While our designer is away I'm handling all client slides.",
+        "I'm handling all client slides while our designer is away."
+      ],
+      "exp": "Mệnh đề phụ 'While our designer is away' nêu lý do tạm thời, nối với mệnh đề chính 'I'm handling all client slides' ('handle' bỏ '-e' → 'handling'). Khi 'While...' đứng đầu câu cần có dấu phẩy ngăn cách.",
+      "trans": "Trong lúc bạn thiết kế của tụi mình đi vắng, mình đang phụ trách toàn bộ slide cho khách hàng."
+    },
+    {
+      "id": "pc_order_0085",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "future_arrangement",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "Sunday",
+        "us",
+        "cousins",
+        "visiting",
+        "on",
+        "are",
+        "my"
+      ],
+      "a": "My cousins are visiting us on Sunday.",
+      "altAnswers": [
+        "On Sunday my cousins are visiting us.",
+        "On Sunday, my cousins are visiting us."
+      ],
+      "exp": "Lịch ghé thăm đã hẹn vào Chủ nhật dùng hiện tại tiếp diễn: My cousins (số nhiều) + are visiting + us + on Sunday. Lưu ý 'visit' nhấn âm đầu ('VI-sit') nên KHÔNG gấp đôi chữ 't' → 'visiting'.",
+      "trans": "Chủ nhật này mấy anh chị em họ của mình sẽ đến thăm tụi mình."
+    },
+    {
+      "id": "pc_order_0086",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "future_arrangement",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "Hue",
+        "morning",
+        "catching",
+        "tomorrow",
+        "train",
+        "Nina",
+        "to",
+        "the",
+        "is"
+      ],
+      "a": "Nina is catching the morning train to Hue tomorrow.",
+      "altAnswers": [
+        "Tomorrow Nina is catching the morning train to Hue.",
+        "Tomorrow, Nina is catching the morning train to Hue.",
+        "Nina is catching the train to Hue tomorrow morning.",
+        "Tomorrow morning Nina is catching the train to Hue.",
+        "Tomorrow morning, Nina is catching the train to Hue."
+      ],
+      "exp": "Cụm 'catch the train / catch a flight' (bắt tàu / chuyến bay) dùng ở hiện tại tiếp diễn cho chuyến đi ngày mai đã đặt vé: Nina + is catching + the morning train to Hue + tomorrow.",
+      "trans": "Ngày mai Nina sẽ bắt chuyến tàu sáng đi Huế.",
+      "tip": "Từ 'catch' đi với phương tiện có giờ chạy cố định rất hay: 'catch the bus', 'catch the morning train', 'catch an early flight'."
+    },
+    {
+      "id": "pc_order_0087",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "future_arrangement",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "four",
+        "eye",
+        "tomorrow",
+        "doctor",
+        "at",
+        "seeing",
+        "my",
+        "I'm"
+      ],
+      "a": "I'm seeing my eye doctor at four tomorrow.",
+      "altAnswers": [
+        "I'm seeing my eye doctor tomorrow at four.",
+        "Tomorrow I'm seeing my eye doctor at four.",
+        "Tomorrow, I'm seeing my eye doctor at four.",
+        "Tomorrow at four I'm seeing my eye doctor.",
+        "Tomorrow at four, I'm seeing my eye doctor.",
+        "At four tomorrow I'm seeing my eye doctor.",
+        "At four tomorrow, I'm seeing my eye doctor."
+      ],
+      "exp": "'See my eye doctor' mang nghĩa 'đi khám bác sĩ mắt' theo lịch hẹn nên chia hiện tại tiếp diễn ('I'm seeing' — nhớ giữ nguyên '-ee' khi thêm '-ing'). Giờ cụ thể đi với 'at' ('at four').",
+      "trans": "Ngày mai lúc 4 giờ mình có hẹn đi khám bác sĩ mắt."
+    },
+    {
+      "id": "pc_order_0088",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "future_arrangement",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "night",
+        "performing",
+        "Friday",
+        "band",
+        "downtown",
+        "on",
+        "is",
+        "our"
+      ],
+      "a": "Our band is performing downtown on Friday night.",
+      "altAnswers": [
+        "On Friday night our band is performing downtown.",
+        "On Friday night, our band is performing downtown."
+      ],
+      "exp": "Trong tiếng Anh-Mỹ, 'our band' (ban nhạc) chia động từ số ít 'is performing'. Nơi chốn 'downtown' đứng trước thời gian 'on Friday night' (thứ + buổi luôn dùng giới từ 'on').",
+      "trans": "Tối thứ Sáu ban nhạc của tụi mình sẽ biểu diễn ở khu trung tâm.",
+      "tip": "Nhớ dùng 'on' khi có tên thứ đi kèm buổi trong ngày: 'on Friday night', 'on Monday morning' (chứ không dùng 'in/at'!)."
+    },
+    {
+      "id": "pc_order_0089",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "future_arrangement",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "five",
+        "washing",
+        "new",
+        "between",
+        "machine",
+        "delivering",
+        "and",
+        "two",
+        "our",
+        "they're"
+      ],
+      "a": "They're delivering our new washing machine between two and five.",
+      "altAnswers": [
+        "Between two and five, they're delivering our new washing machine.",
+        "Between two and five they're delivering our new washing machine."
+      ],
+      "exp": "Lịch giao hàng đã chốt dùng hiện tại tiếp diễn: They're delivering + our new washing machine + between two and five. Lưu ý cặp giới từ 'between X and Y' (giữa X và Y — không dùng 'between two to five').",
+      "trans": "Họ sẽ giao chiếc máy giặt mới của tụi mình trong khoảng từ hai đến năm giờ."
+    },
+    {
+      "id": "pc_order_0090",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "gradual_change",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "April",
+        "up",
+        "faster",
+        "weather",
+        "warming",
+        "this",
+        "the",
+        "is"
+      ],
+      "a": "The weather is warming up faster this April.",
+      "altAnswers": [
+        "This April the weather is warming up faster.",
+        "This April, the weather is warming up faster."
+      ],
+      "exp": "Cụm động từ 'warm up' (ấm dần lên) kết hợp 'faster' mô tả sự thay đổi thời tiết dần dần: The weather + is warming up + faster + this April. Không dùng 'in' trước 'this April'.",
+      "trans": "Tháng Tư này thời tiết đang ấm lên nhanh hơn."
+    },
+    {
+      "id": "pc_order_0091",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "gradual_change",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "easier",
+        "loud",
+        "English",
+        "much",
+        "getting",
+        "out",
+        "is",
+        "speaking"
+      ],
+      "a": "Speaking English out loud is getting much easier.",
+      "exp": "Cả cụm danh động từ 'Speaking English out loud' (nói to tiếng Anh) đóng vai trò chủ ngữ SỐ ÍT nên đi với 'is getting'. Đặt 'much' TRƯỚC tính từ so sánh hơn 'easier' để nhấn mạnh ('dễ hơn nhiều').",
+      "trans": "Việc nói to tiếng Anh đang trở nên dễ dàng hơn nhiều.",
+      "tip": "Cụm 'out loud' (/aʊt laʊd/ — thành tiếng) hay đi với 'speak', 'read', 'laugh' — ví dụ: 'Practice speaking out loud for ten minutes a day!'."
+    },
+    {
+      "id": "pc_order_0092",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "gradual_change",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "now",
+        "down",
+        "airport",
+        "slowing",
+        "near",
+        "traffic",
+        "the",
+        "is"
+      ],
+      "a": "Traffic near the airport is slowing down now.",
+      "altAnswers": [
+        "Traffic near the airport is now slowing down.",
+        "Now traffic near the airport is slowing down.",
+        "Now, traffic near the airport is slowing down.",
+        "Near the airport, traffic is slowing down now.",
+        "Near the airport traffic is slowing down now.",
+        "Near the airport, traffic is now slowing down.",
+        "Near the airport traffic is now slowing down."
+      ],
+      "exp": "'Traffic' là danh từ không đếm được (không có '-s', chia số ít 'is'). Cụm động từ 'slow down' (chậm lại) không gấp đôi 'w' → 'is slowing down'.",
+      "trans": "Bây giờ giao thông gần sân bay đang chậm lại rồi."
+    },
+    {
+      "id": "pc_order_0093",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "dynamic_stative",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "tea",
+        "freshly",
+        "smelling",
+        "jasmine",
+        "brewed",
+        "Grace",
+        "the",
+        "is"
+      ],
+      "a": "Grace is smelling the freshly brewed jasmine tea.",
+      "exp": "Khi 'smell' chỉ hành động chủ động ngửi thử, ta chia hiện tại tiếp diễn ('Grace is smelling...'). Thứ tự bổ ngữ: 'the' + 'freshly brewed' (mới pha) + 'jasmine' (hương nhài) + 'tea'.",
+      "trans": "Grace đang ngửi thử ấm trà hoa nhài mới pha."
+    },
+    {
+      "id": "pc_order_0094",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "dynamic_stative",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "fruits",
+        "ripe",
+        "weighing",
+        "clerk",
+        "dragon",
+        "those",
+        "the",
+        "is"
+      ],
+      "a": "The clerk is weighing those ripe dragon fruits.",
+      "exp": "'Weigh' ở đây là hành động cân hàng hóa nên chia hiện tại tiếp diễn ('is weighing'). 'The clerk' (số ít) khớp 'is', còn 'those' (số nhiều) đi với 'ripe dragon fruits' (những quả thanh long chín).",
+      "trans": "Nhân viên đang cân mấy quả thanh long chín kia.",
+      "tip": "Ở Mỹ, nhân viên quầy bán hàng gọi là 'clerk' (/klɜːrk/ — đọc âm /ɜːr/, khác với kiểu Anh /klɑːk/)."
+    },
+    {
+      "id": "pc_order_0095",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "dynamic_stative",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "beach",
+        "wonderful",
+        "having",
+        "the",
+        "afternoon",
+        "at",
+        "we're",
+        "a"
+      ],
+      "a": "We're having a wonderful afternoon at the beach.",
+      "altAnswers": [
+        "At the beach, we're having a wonderful afternoon.",
+        "At the beach we're having a wonderful afternoon."
+      ],
+      "exp": "'Have a wonderful afternoon' diễn tả trải nghiệm đang tận hưởng (không phải sở hữu) nên chia được hiện tại tiếp diễn ('We're having'). Nhớ giữ mạo từ 'a' và giới từ 'at the beach'.",
+      "trans": "Tụi mình đang có một buổi chiều tuyệt vời ở bãi biển."
+    },
+    {
+      "id": "pc_order_0096",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "dynamic_stative",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "team",
+        "joining",
+        "about",
+        "swim",
+        "thinking",
+        "Vy",
+        "a",
+        "is"
+      ],
+      "a": "Vy is thinking about joining a swim team.",
+      "exp": "Khi 'think about + V-ing' mang nghĩa 'đang cân nhắc làm gì', ta dùng hiện tại tiếp diễn ('Vy is thinking about joining...'). Sau giới từ 'about' phải dùng V-ing ('joining').",
+      "trans": "Vy đang cân nhắc tham gia một đội bơi.",
+      "tip": "Trong tiếng Mỹ, thành viên của một đội dùng giới từ 'on': 'I'm on the swim team' (không dùng 'in the team' kiểu Anh!)."
+    },
+    {
+      "id": "pc_order_0097",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "dynamic_stative",
+      "context": "family_friends",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "stubborn",
+        "being",
+        "tonight",
+        "brother",
+        "so",
+        "teenage",
+        "why",
+        "is",
+        "your",
+        "?"
+      ],
+      "a": "Why is your teenage brother being so stubborn tonight?",
+      "exp": "Câu hỏi nâng cao B1 dùng 'is + S + being + tính từ' để hỏi về cách cư xử bướng bỉnh TẠM THỜI tối nay ('tonight'), không phải bản tính lâu dài. Nhớ đảo 'is' lên trước 'your teenage brother'.",
+      "trans": "Sao tối nay cậu em trai tuổi teen của bạn lại tỏ ra bướng bỉnh thế?",
+      "tip": "Nhấn trọng âm vào từ 'SO' và âm đầu của 'STUB-born' (/ˈstʌbərn/) để thể hiện sự ngạc nhiên khi hỏi."
+    },
+    {
+      "id": "pc_order_0098",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "always_complaint",
+      "context": "daily_life",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "night",
+        "slamming",
+        "door",
+        "always",
+        "late",
+        "front",
+        "Ken",
+        "at",
+        "the",
+        "is",
+        "!"
+      ],
+      "a": "Ken is always slamming the front door late at night!",
+      "altAnswers": [
+        "Late at night, Ken is always slamming the front door!",
+        "Late at night Ken is always slamming the front door!"
+      ],
+      "exp": "Cấu trúc phàn nàn 'is always + V-ing': Ken + is + always + slamming + the front door + late at night! Lưu ý 'slam' (đóng sầm cửa — CVC) gấp đôi chữ 'm' → 'slamming', và 'always' đứng giữa 'is' và 'slamming'.",
+      "trans": "Ken lúc nào cũng đóng sầm cửa trước vào lúc đêm khuya!"
+    },
+    {
+      "id": "pc_order_0099",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "always_complaint",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "movies",
+        "Instagram",
+        "scrolling",
+        "watch",
+        "constantly",
+        "while",
+        "through",
+        "we",
+        "you're",
+        "!"
+      ],
+      "a": "You're constantly scrolling through Instagram while we watch movies!",
+      "altAnswers": [
+        "While we watch movies, you're constantly scrolling through Instagram!",
+        "While we watch movies you're constantly scrolling through Instagram!",
+        "You're scrolling through Instagram constantly while we watch movies!",
+        "While we watch movies, you're scrolling through Instagram constantly!",
+        "While we watch movies you're scrolling through Instagram constantly!"
+      ],
+      "exp": "Câu phàn nàn dùng 'You're constantly + V-ing' kết hợp mệnh đề thời gian 'while we watch movies' (thói quen mỗi lần xem phim). Cụm 'scroll through' nghĩa là lướt mạng xã hội.",
+      "trans": "Cậu cứ liên tục lướt Instagram trong lúc tụi mình xem phim!"
+    },
+    {
+      "id": "pc_order_0100",
+      "type": "order",
+      "tag": "present_cont",
+      "subskill": "always_complaint",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "rain",
+        "out",
+        "flipping",
+        "heavy",
+        "always",
+        "umbrella",
+        "during",
+        "inside",
+        "my",
+        "is",
+        "!"
+      ],
+      "a": "My umbrella is always flipping inside out during heavy rain!",
+      "altAnswers": [
+        "During heavy rain, my umbrella is always flipping inside out!",
+        "During heavy rain my umbrella is always flipping inside out!"
+      ],
+      "exp": "Dùng 'is always flipping' (gấp đôi 'p' trong 'flip') để than phiền chiếc ô cứ hay bị lộn ngược. Cụm cố định 'inside out' (lộn mặt trong ra ngoài) đứng liền sau 'flipping', không đảo thành 'out inside'.",
+      "trans": "Chiếc ô của mình lúc nào cũng bị lật ngược khi trời mưa to!",
+      "tip": "Phân biệt ba cụm hay nhầm: 'inside out' (lộn ngược trong ra ngoài — áo, ô), 'upside down' (lộn ngược trên xuống dưới), và 'backwards' (mặc ngược trước ra sau)."
     }
   ]
 }

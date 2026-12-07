@@ -1178,6 +1178,1232 @@
       "exp": "'Nobody' là đại từ bất định luôn chia số ít ('watches', thêm '-es' sau '-ch') và tự mang nghĩa phủ định nên không dùng 'doesn't'. Cụm 'during the week' nghĩa là 'trong các ngày làm việc/đi học trong tuần'.",
       "trans": "Không ai trong nhà tôi xem TV phát trực tiếp vào các ngày trong tuần.",
       "tip": "Từ 'live' (phát trực tiếp) ở đây là tính từ, đọc là /laɪv/ (vần với 'five'), khác với động từ 'live' (sống) đọc /lɪv/!"
+    },
+    {
+      "id": "ps_order_0051",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "affirm_habit",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "front",
+        "twice",
+        "lock",
+        "door",
+        "the",
+        "I"
+      ],
+      "a": "I lock the front door twice.",
+      "exp": "Trật tự câu khẳng định hiện tại đơn: S + V + O + trạng từ chỉ số lần ('twice' đứng cuối câu). Với chủ ngữ 'I', động từ 'lock' giữ nguyên mẫu; 'front' đứng trước 'door' tạo cụm danh từ 'the front door' (cửa chính).",
+      "trans": "Tôi khóa cửa chính hai lần.",
+      "tip": "Trong tiếng Anh, đừng nói 'two times' khi có thể nói 'twice' (/twaɪs/) — ngắn gọn và tự nhiên hơn nhiều (once, twice, three times)."
+    },
+    {
+      "id": "ps_order_0052",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "to_be",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "designer",
+        "sister",
+        "is",
+        "graphic",
+        "my",
+        "a",
+        "younger"
+      ],
+      "a": "My younger sister is a graphic designer.",
+      "exp": "Giới thiệu nghề nghiệp luôn dùng 'to be + a/an + nghề nghiệp' (người Việt rất hay quên mạo từ 'a'!). Tính từ 'younger' đứng trước 'sister', chủ ngữ số ít đi với 'is'.",
+      "trans": "Em gái tôi là nhà thiết kế đồ họa."
+    },
+    {
+      "id": "ps_order_0053",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "stative_verb",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "matcha",
+        "sweet",
+        "that",
+        "so",
+        "tastes",
+        "iced"
+      ],
+      "a": "That iced matcha tastes so sweet.",
+      "exp": "Động từ giác quan 'taste' nối trực tiếp với tính từ ('so sweet'), không dùng trạng từ. Chủ ngữ 'That iced matcha' là danh từ không đếm được nên chia 'tastes'.",
+      "trans": "Ly matcha đá đó có vị ngọt quá.",
+      "tip": "Nhớ dùng 'iced' (có đuôi '-ed', đọc /aɪst/) cho đồ uống lạnh: 'iced coffee', 'iced tea', 'iced matcha' — không nói 'ice coffee'."
+    },
+    {
+      "id": "ps_order_0054",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "negative",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "meetings",
+        "on",
+        "don't",
+        "Thursdays",
+        "we",
+        "have"
+      ],
+      "a": "We don't have meetings on Thursdays.",
+      "altAnswers": [
+        "On Thursdays, we don't have meetings."
+      ],
+      "exp": "Câu phủ định với 'we' có trật tự S + don't + V nguyên mẫu + O + thời gian. 'On Thursdays' (số nhiều) nghĩa là vào các ngày thứ Năm hằng tuần — có thể đưa lên đầu câu để nhấn mạnh.",
+      "trans": "Chúng tôi không có cuộc họp nào vào các ngày thứ Năm.",
+      "tip": "Thêm '-s' vào thứ trong tuần ('on Mondays', 'on Fridays') là cách cực gọn để nói 'mỗi thứ Hai/thứ Sáu' thay vì 'every Monday'."
+    },
+    {
+      "id": "ps_order_0055",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "yn_question",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "library",
+        "you",
+        "at",
+        "do",
+        "the",
+        "study",
+        "?"
+      ],
+      "a": "Do you study at the library?",
+      "exp": "Câu hỏi Yes/No hiện tại đơn: Do + S + V nguyên mẫu + cụm nơi chốn ('at the library')? Với chủ ngữ 'you', trợ động từ 'Do' đứng đầu câu và 'study' giữ nguyên mẫu.",
+      "trans": "Bạn có học ở thư viện không?"
+    },
+    {
+      "id": "ps_order_0056",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "timetable",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "arrives",
+        "minutes",
+        "airport",
+        "every",
+        "the",
+        "ten",
+        "train"
+      ],
+      "a": "The airport train arrives every ten minutes.",
+      "altAnswers": [
+        "Every ten minutes, the airport train arrives."
+      ],
+      "exp": "Lịch chạy tàu cố định dùng hiện tại đơn: 'The airport train' (số ít) + 'arrives'. Cụm 'every + số đếm + danh từ số nhiều' ('every ten minutes') diễn tả tần suất đều đặn.",
+      "trans": "Tàu đi sân bay đến cứ mỗi mười phút một chuyến.",
+      "tip": "Đuôi '-s' sau âm hữu thanh /v/ trong 'arrives' đọc là /z/ (/əˈraɪvz/), và 'airport' đứng trước 'train' làm danh từ bổ nghĩa."
+    },
+    {
+      "id": "ps_order_0057",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "stative_verb",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "well",
+        "shirt",
+        "really",
+        "linen",
+        "this",
+        "fits"
+      ],
+      "a": "This linen shirt fits really well.",
+      "altAnswers": [
+        "This linen shirt really fits well."
+      ],
+      "exp": "Danh từ chất liệu 'linen' (vải lanh) đứng trước 'shirt'. 'Fit' chia số ít 'fits' và đi cùng trạng từ 'really well' (rất vừa vặn — không dùng tính từ 'good' trong văn chuẩn).",
+      "trans": "Chiếc áo sơ mi vải lanh này mặc rất vừa."
+    },
+    {
+      "id": "ps_order_0058",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "affirm_habit",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "dog",
+        "after",
+        "Dan",
+        "dinner",
+        "his",
+        "walks"
+      ],
+      "a": "Dan walks his dog after dinner.",
+      "altAnswers": [
+        "After dinner, Dan walks his dog."
+      ],
+      "exp": "'Walk the/his dog' là ngoại động từ nghĩa là 'dắt chó đi dạo' — không cần thêm 'with'! Chủ ngữ số ít 'Dan' chia 'walks', cụm thời gian 'after dinner' đặt cuối hoặc đầu câu.",
+      "trans": "Dan dắt chó đi dạo sau bữa tối.",
+      "tip": "Chữ 'l' trong 'walk/walks' hoàn toàn câm! Người Mỹ đọc 'walks' là /wɔːks/ (hoặc /wɑːks/), KHÔNG đọc thành 'uốc-lờ'."
+    },
+    {
+      "id": "ps_order_0059",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "to_be",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "chilly",
+        "in",
+        "mornings",
+        "are",
+        "Dalat",
+        "spring"
+      ],
+      "a": "Spring mornings in Dalat are chilly.",
+      "altAnswers": [
+        "In Dalat, spring mornings are chilly.",
+        "Spring mornings are chilly in Dalat."
+      ],
+      "exp": "Chủ ngữ chính là 'Spring mornings' (số nhiều) nên đi với 'are' + tính từ 'chilly' (se lạnh). Đừng chia 'is' theo tên thành phố 'Dalat' đứng ngay trước động từ!",
+      "trans": "Những buổi sáng mùa xuân ở Đà Lạt se lạnh."
+    },
+    {
+      "id": "ps_order_0060",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "negative",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "games",
+        "doesn't",
+        "night",
+        "Linh",
+        "video",
+        "at",
+        "play"
+      ],
+      "a": "Linh doesn't play video games at night.",
+      "altAnswers": [
+        "At night, Linh doesn't play video games."
+      ],
+      "exp": "Phủ định hiện tại đơn với chủ ngữ ngôi thứ ba số ít 'Linh': S + doesn't + V nguyên mẫu ('play') + 'video games' + 'at night'. Lưu ý dùng giới từ 'at' trước 'night' (không dùng 'in night').",
+      "trans": "Linh không chơi trò chơi điện tử vào ban đêm.",
+      "tip": "Khi nói 'at night' trong tiếng Anh Mỹ, nhớ không có 'the' ('at night' = ban đêm nói chung; chỉ dùng 'in the evening/morning/afternoon')."
+    },
+    {
+      "id": "ps_order_0061",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "spell_ies",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "trash",
+        "evening",
+        "Binh",
+        "the",
+        "every",
+        "empties"
+      ],
+      "a": "Binh empties the trash every evening.",
+      "altAnswers": [
+        "Every evening, Binh empties the trash."
+      ],
+      "exp": "Động từ 'empty' (đổ rác/làm trống) kết thúc bằng phụ âm 't' + 'y', nên với chủ ngữ 'Binh' đổi thành 'empties'. Tiếng Anh Mỹ dùng 'trash' hoặc 'garbage' thay cho 'rubbish' (Anh).",
+      "trans": "Bình đổ rác mỗi buổi tối."
+    },
+    {
+      "id": "ps_order_0062",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "affirm_habit",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "Sunday",
+        "call",
+        "parents",
+        "every",
+        "me",
+        "my"
+      ],
+      "a": "My parents call me every Sunday.",
+      "altAnswers": [
+        "Every Sunday, my parents call me."
+      ],
+      "exp": "Sau 'call' đi thẳng tân ngữ 'me' (không có giới từ 'to' hay 'for'!). Chủ ngữ 'My parents' (số nhiều) đi với động từ nguyên mẫu 'call'; sau 'every' dùng danh từ số ít 'Sunday'.",
+      "trans": "Bố mẹ tôi gọi điện cho tôi mỗi Chủ nhật.",
+      "tip": "Lỗi kinh điển của người Việt là nói 'call to me' hay 'call for me' — chỉ cần 'call me' là chuẩn Mỹ!"
+    },
+    {
+      "id": "ps_order_0063",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "wh_question",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "sugar",
+        "you",
+        "how",
+        "want",
+        "much",
+        "do",
+        "?"
+      ],
+      "a": "How much sugar do you want?",
+      "exp": "Cụm từ để hỏi 'How much + danh từ không đếm được' ('How much sugar') luôn đi liền nhau ở đầu câu, tiếp theo là trợ động từ 'do' + chủ ngữ 'you' + động từ nguyên mẫu 'want'.",
+      "trans": "Bạn muốn bao nhiêu đường?"
+    },
+    {
+      "id": "ps_order_0064",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "yn_question",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "calendar",
+        "share",
+        "does",
+        "online",
+        "Mark",
+        "his",
+        "?"
+      ],
+      "a": "Does Mark share his calendar online?",
+      "altAnswers": [
+        "Does Mark share his online calendar?"
+      ],
+      "exp": "Câu hỏi Yes/No với chủ ngữ số ít 'Mark': Does + Mark + share (nguyên mẫu, bỏ '-s') + his calendar + online?",
+      "trans": "Mark có chia sẻ lịch làm việc trực tuyến không?",
+      "tip": "Từ 'online' đã là trạng từ sẵn nên đứng trực tiếp sau tân ngữ — KHÔNG thêm giới từ 'on' thành 'on online'."
+    },
+    {
+      "id": "ps_order_0065",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "negative",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "homework",
+        "assign",
+        "our",
+        "weekend",
+        "doesn't",
+        "teacher"
+      ],
+      "a": "Our teacher doesn't assign weekend homework.",
+      "altAnswers": [
+        "Our weekend teacher doesn't assign homework."
+      ],
+      "exp": "'Our teacher' (số ít) + 'doesn't assign' (nguyên mẫu) + 'weekend homework'. Lưu ý 'homework' là danh từ không đếm được nên không có 'a' hay '-s'.",
+      "trans": "Giáo viên của chúng tôi không giao bài tập về nhà cuối tuần."
+    },
+    {
+      "id": "ps_order_0066",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "wh_question",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "terminal",
+        "stop",
+        "does",
+        "shuttle",
+        "which",
+        "at",
+        "this",
+        "?"
+      ],
+      "a": "Which terminal does this shuttle stop at?",
+      "altAnswers": [
+        "At which terminal does this shuttle stop?"
+      ],
+      "exp": "Trong tiếng Anh Mỹ giao tiếp tự nhiên, giới từ 'at' đứng cuối câu hỏi: 'Which terminal does this shuttle stop at?'. Cách đặt 'At which terminal...' đầu câu cũng đúng nhưng mang sắc thái trang trọng hơn.",
+      "trans": "Xe trung chuyển này dừng ở nhà ga nào vậy?",
+      "tip": "Đừng ngại kết thúc câu hỏi bằng giới từ khi nói chuyện với người Mỹ ('Where are you from?', 'Which gate does it leave from?')."
+    },
+    {
+      "id": "ps_order_0067",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "timetable",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "opens",
+        "8:00",
+        "corner",
+        "AM",
+        "the",
+        "at",
+        "pharmacy"
+      ],
+      "a": "The corner pharmacy opens at 8:00 AM.",
+      "altAnswers": [
+        "At 8:00 AM, the corner pharmacy opens."
+      ],
+      "exp": "Cụm danh từ 'The corner pharmacy' (hiệu thuốc ở góc phố) là chủ ngữ số ít nên động từ chia 'opens'. Giờ chính xác luôn đi với giới từ 'at'.",
+      "trans": "Hiệu thuốc ở góc phố mở cửa lúc 8 giờ sáng."
+    },
+    {
+      "id": "ps_order_0068",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "freq_adverb",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "hiking",
+        "skip",
+        "before",
+        "we",
+        "breakfast",
+        "never"
+      ],
+      "a": "We never skip breakfast before hiking.",
+      "altAnswers": [
+        "Before hiking, we never skip breakfast."
+      ],
+      "exp": "Trạng từ tần suất 'never' đứng trước động từ thường 'skip' (bỏ bữa). Sau giới từ 'before', động từ ở dạng V-ing ('hiking').",
+      "trans": "Chúng tôi không bao giờ bỏ bữa sáng trước khi đi leo núi.",
+      "tip": "Động từ 'skip' rất đa dụng trong tiếng Mỹ: 'skip breakfast' (bỏ bữa sáng), 'skip a workout' (bỏ buổi tập), 'skip the line' (bỏ qua hàng chờ)."
+    },
+    {
+      "id": "ps_order_0069",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "affirm_habit",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "burgers",
+        "on",
+        "neighbors",
+        "Saturdays",
+        "my",
+        "grill"
+      ],
+      "a": "My neighbors grill burgers on Saturdays.",
+      "altAnswers": [
+        "On Saturdays, my neighbors grill burgers."
+      ],
+      "exp": "Chủ ngữ số nhiều 'My neighbors' (hàng xóm của tôi — chính tả Mỹ không có 'u') đi với động từ nguyên mẫu 'grill' (nướng vỉ). 'On Saturdays' có thể đứng đầu hoặc cuối câu.",
+      "trans": "Hàng xóm của tôi nướng bánh mì kẹp thịt vào các ngày thứ Bảy."
+    },
+    {
+      "id": "ps_order_0070",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "yn_question",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "dramas",
+        "like",
+        "do",
+        "Korean",
+        "friends",
+        "your",
+        "?"
+      ],
+      "a": "Do your friends like Korean dramas?",
+      "altAnswers": [
+        "Do your Korean friends like dramas?"
+      ],
+      "exp": "Câu hỏi Yes/No với chủ ngữ số nhiều 'your friends' bắt đầu bằng 'Do', theo sau là động từ nguyên mẫu 'like' và tân ngữ 'Korean dramas' (tính từ quốc tịch luôn viết hoa).",
+      "trans": "Bạn bè của bạn có thích phim truyền hình Hàn Quốc không?",
+      "tip": "Trong tiếng Mỹ, nhiều bạn trẻ gọi tắt 'Korean dramas' là 'K-dramas' (/ˈkeɪ ˌdrɑːməz/)."
+    },
+    {
+      "id": "ps_order_0071",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "freq_adverb",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "quiet",
+        "is",
+        "hallway",
+        "always",
+        "our",
+        "apartment"
+      ],
+      "a": "Our apartment hallway is always quiet.",
+      "exp": "Trạng từ tần suất 'always' đứng SAU động từ 'to be' ('is always quiet'), không đứng trước ('always is'). Danh từ 'apartment' đứng trước 'hallway' tạo cụm 'hành lang chung cư'.",
+      "trans": "Hành lang chung cư của chúng tôi lúc nào cũng yên tĩnh."
+    },
+    {
+      "id": "ps_order_0072",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "negative",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "downtown",
+        "live",
+        "cousins",
+        "near",
+        "my",
+        "don't"
+      ],
+      "a": "My cousins don't live near downtown.",
+      "exp": "Phủ định hiện tại đơn với chủ ngữ số nhiều 'My cousins' dùng 'don't live'. Sau 'near' đi thẳng danh từ 'downtown' (không nói 'near to downtown').",
+      "trans": "Các anh chị em họ của tôi không sống gần khu trung tâm.",
+      "tip": "Từ 'cousin' đọc là /ˈkʌzən/ (vần với 'dozen'), không đọc là 'cao-zìn'! Và nhớ 'near' không đi kèm 'to'."
+    },
+    {
+      "id": "ps_order_0073",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "affirm_habit",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "soup",
+        "usually",
+        "rice",
+        "I",
+        "and",
+        "eat"
+      ],
+      "a": "I usually eat rice and soup.",
+      "altAnswers": [
+        "I usually eat soup and rice.",
+        "Usually, I eat rice and soup.",
+        "Usually, I eat soup and rice."
+      ],
+      "exp": "Trạng từ 'usually' thường đứng trước động từ thường 'eat' (hoặc đứng đầu câu để nhấn mạnh). Hai danh từ nối bằng 'and' ('rice and soup' / 'soup and rice') có thể đổi vị trí cho nhau.",
+      "trans": "Tôi thường ăn cơm và canh."
+    },
+    {
+      "id": "ps_order_0074",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "wh_question",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "call",
+        "does",
+        "long",
+        "team",
+        "the",
+        "how",
+        "take",
+        "weekly",
+        "?"
+      ],
+      "a": "How long does the weekly team call take?",
+      "exp": "Cấu trúc hỏi thời lượng: 'How long + does + S (số ít) + take?'. Trong cụm danh từ 'the weekly team call', tính từ 'weekly' đứng trước danh từ bổ nghĩa 'team' rồi mới tới danh từ chính 'call'.",
+      "trans": "Cuộc gọi nhóm hằng tuần kéo dài bao lâu?",
+      "tip": "Nhấn nhịp vào các từ mang nghĩa chính: 'How LONG does the WEEKly team CALL TAKE?' để câu hỏi nghe tự nhiên đúng ngữ điệu Mỹ."
+    },
+    {
+      "id": "ps_order_0075",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "spell_ies",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "public",
+        "worries",
+        "speaking",
+        "rarely",
+        "about",
+        "Ngoc",
+        "in",
+        "English"
+      ],
+      "a": "Ngoc rarely worries about speaking English in public.",
+      "exp": "'Rarely' đứng trước động từ thường 'worries' (từ 'worry' → đổi 'y' thành 'ies' với chủ ngữ 'Ngoc'). Sau 'worry about', động từ phải ở dạng V-ing ('speaking').",
+      "trans": "Ngọc hiếm khi lo lắng về việc nói tiếng Anh trước đám đông."
+    },
+    {
+      "id": "ps_order_0076",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "negative",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "checked",
+        "include",
+        "budget",
+        "bags",
+        "don't",
+        "free",
+        "airlines"
+      ],
+      "a": "Budget airlines don't include free checked bags.",
+      "exp": "Chủ ngữ số nhiều 'Budget airlines' (các hãng hàng không giá rẻ) đi với phủ định 'don't include'. Trong cụm 'free checked bags', tính từ 'free' đứng trước phân từ phân loại 'checked' (hành lý ký gửi).",
+      "trans": "Các hãng hàng không giá rẻ không bao gồm hành lý ký gửi miễn phí.",
+      "tip": "Ở sân bay Mỹ, phân biệt: 'carry-on bag' (hành lý xách tay) và 'checked bag' (hành lý ký gửi)."
+    },
+    {
+      "id": "ps_order_0077",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "wh_question",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "beans",
+        "usually",
+        "do",
+        "coffee",
+        "where",
+        "buy",
+        "you",
+        "fresh",
+        "?"
+      ],
+      "a": "Where do you usually buy fresh coffee beans?",
+      "exp": "Câu hỏi Wh- có trạng từ tần suất: 'Where + do + S + usually + V nguyên mẫu + O?'. Lưu ý 'usually' đứng ngay giữa chủ ngữ 'you' và động từ chính 'buy'.",
+      "trans": "Bạn thường mua hạt cà phê tươi ở đâu?"
+    },
+    {
+      "id": "ps_order_0078",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "freq_adverb",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "yoga",
+        "other",
+        "takes",
+        "day",
+        "Hanh",
+        "every",
+        "a",
+        "class"
+      ],
+      "a": "Hanh takes a yoga class every other day.",
+      "altAnswers": [
+        "Every other day, Hanh takes a yoga class."
+      ],
+      "exp": "Cụm 'every other day' nghĩa là 'cách một ngày một lần' (hôm nay tập, mai nghỉ, mốt tập). Chủ ngữ 'Hanh' số ít nên 'take' chia 'takes'; tiếng Anh dùng 'take a class' thay vì 'learn a class'.",
+      "trans": "Hạnh đi học lớp yoga cách một ngày một lần."
+    },
+    {
+      "id": "ps_order_0079",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "spell_es",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "chores",
+        "Friday",
+        "all",
+        "finishes",
+        "before",
+        "Tuan",
+        "night",
+        "his"
+      ],
+      "a": "Tuan finishes all his chores before Friday night.",
+      "altAnswers": [
+        "Before Friday night, Tuan finishes all his chores."
+      ],
+      "exp": "Động từ 'finish' kết thúc bằng '-sh' nên chia với 'Tuan' thành 'finishes'. Lưu ý trật tự 'all' đứng TRƯỚC tính từ sở hữu 'his' ('all his chores', không nói 'his all chores').",
+      "trans": "Tuấn làm xong hết việc nhà trước tối thứ Sáu.",
+      "tip": "'Finishes' đọc 3 âm tiết: /ˈfɪnɪʃɪz/. Từ 'chores' (/tʃɔːrz/ — việc nhà vặt) gần như luôn dùng ở dạng số nhiều."
+    },
+    {
+      "id": "ps_order_0080",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "freq_adverb",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "birthday",
+        "ever",
+        "forgets",
+        "grandpa",
+        "hardly",
+        "anyone's",
+        "my"
+      ],
+      "a": "My grandpa hardly ever forgets anyone's birthday.",
+      "exp": "'Hardly ever' (hầu như không bao giờ) đi liền nhau trước động từ thường 'forgets'. Vì 'hardly ever' mang nghĩa gần như phủ định nên câu đi với 'anyone's' thay vì 'everyone's', và KHÔNG dùng 'doesn't'.",
+      "trans": "Ông tôi hầu như không bao giờ quên sinh nhật của bất kỳ ai."
+    },
+    {
+      "id": "ps_order_0081",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "stative_verb",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "mushrooms",
+        "comes",
+        "pot",
+        "tofu",
+        "with",
+        "this",
+        "and",
+        "hot"
+      ],
+      "a": "This hot pot comes with tofu and mushrooms.",
+      "altAnswers": [
+        "This hot pot comes with mushrooms and tofu."
+      ],
+      "exp": "Khi giới thiệu món ăn đi kèm nguyên liệu gì, dùng cụm 'come with' ở hiện tại đơn ('This hot pot comes with...'). Hai món 'tofu' và 'mushrooms' nối bằng 'and' có thể đổi thứ tự.",
+      "trans": "Nồi lẩu này đi kèm đậu phụ và nấm.",
+      "tip": "Đi ăn nhà hàng ở Mỹ, hãy hỏi phục vụ: 'What does this dish come with?' (Món này ăn kèm với gì ạ?) — chuẩn bản xứ 100%!"
+    },
+    {
+      "id": "ps_order_0082",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "spell_ies",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "hours",
+        "replies",
+        "business",
+        "chats",
+        "support",
+        "during",
+        "to",
+        "live",
+        "customer"
+      ],
+      "a": "Customer support replies to live chats during business hours.",
+      "altAnswers": [
+        "During business hours, customer support replies to live chats.",
+        "Live customer support replies to chats during business hours.",
+        "During business hours, live customer support replies to chats."
+      ],
+      "exp": "'Customer support' (bộ phận hỗ trợ khách hàng) là danh từ không đếm được/tập hợp số ít, nên 'reply' đổi 'y' → 'ies' thành 'replies'. Nhớ luôn có giới từ 'to' sau 'reply' ('reply to chats/emails').",
+      "trans": "Bộ phận hỗ trợ khách hàng trả lời tin nhắn trực tuyến trong giờ hành chính."
+    },
+    {
+      "id": "ps_order_0083",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "facts",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "sound",
+        "travels",
+        "in",
+        "faster",
+        "light",
+        "air",
+        "much",
+        "than"
+      ],
+      "a": "Light travels much faster than sound in air.",
+      "altAnswers": [
+        "In air, light travels much faster than sound."
+      ],
+      "exp": "Quy luật vật lý luôn đúng dùng hiện tại đơn: 'Light' (ánh sáng — không đếm được, số ít) + 'travels'. Từ nhấn mạnh 'much' đứng trước dạng so sánh hơn 'faster than'.",
+      "trans": "Ánh sáng truyền đi nhanh hơn âm thanh rất nhiều trong không khí.",
+      "tip": "Chính tả Mỹ giữ 1 chữ 'l' khi chia 'travel' ở các dạng: 'travels', 'traveling', 'traveled' (Anh viết hai chữ 'l': travelling/travelled)."
+    },
+    {
+      "id": "ps_order_0084",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "yn_question",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "pickup",
+        "offer",
+        "hotel",
+        "does",
+        "free",
+        "boutique",
+        "airport",
+        "this",
+        "?"
+      ],
+      "a": "Does this boutique hotel offer free airport pickup?",
+      "exp": "Câu hỏi Yes/No với chủ ngữ số ít 'this boutique hotel': Does + S + offer (nguyên mẫu) + 'free airport pickup' (dịch vụ đón sân bay miễn phí).",
+      "trans": "Khách sạn nhỏ phong cách này có dịch vụ đón sân bay miễn phí không?"
+    },
+    {
+      "id": "ps_order_0085",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "stative_verb",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "dollars",
+        "owe",
+        "dinner",
+        "Sarah",
+        "still",
+        "for",
+        "twenty",
+        "I"
+      ],
+      "a": "I still owe Sarah twenty dollars for dinner.",
+      "altAnswers": [
+        "For dinner, I still owe Sarah twenty dollars."
+      ],
+      "exp": "'Owe' (nợ tiền/nợ ân tình) là động từ trạng thái, dùng cấu trúc 'owe + người + số tiền + for + món đồ/bữa ăn'. Trạng từ 'still' đứng trước động từ thường 'owe'.",
+      "trans": "Tôi vẫn nợ Sarah hai mươi đô la tiền ăn tối."
+    },
+    {
+      "id": "ps_order_0086",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "wh_question",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "sleep",
+        "hours",
+        "on",
+        "do",
+        "weeknights",
+        "many",
+        "you",
+        "how",
+        "?"
+      ],
+      "a": "How many hours do you sleep on weeknights?",
+      "exp": "'How many + danh từ đếm được số nhiều' ('How many hours') đứng đầu câu, sau đó đảo 'do + you + sleep'. Dùng giới từ 'on' trước 'weeknights' (các tối trong tuần).",
+      "trans": "Bạn ngủ bao nhiêu tiếng vào các tối trong tuần?",
+      "tip": "Chữ 'h' trong 'hour/hours' câm hoàn toàn! Đọc 'hours' là /ˈaʊərz/ (nghe giống từ 'ours')."
+    },
+    {
+      "id": "ps_order_0087",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "freq_adverb",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "spring",
+        "rains",
+        "in",
+        "late",
+        "it",
+        "during",
+        "Phoenix",
+        "rarely"
+      ],
+      "a": "It rarely rains in Phoenix during late spring.",
+      "altAnswers": [
+        "During late spring, it rarely rains in Phoenix.",
+        "In Phoenix, it rarely rains during late spring.",
+        "It rarely rains during late spring in Phoenix."
+      ],
+      "exp": "Nói về thời tiết dùng chủ ngữ giả 'It' + trạng từ 'rarely' + động từ 'rains'. Cụm nơi chốn ('in Phoenix') và thời gian ('during late spring') thường đặt nơi chốn trước thời gian, nhưng cũng có thể đảo lên đầu câu.",
+      "trans": "Ở Phoenix hiếm khi mưa vào cuối mùa xuân."
+    },
+    {
+      "id": "ps_order_0088",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "affirm_habit",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "films",
+        "shows",
+        "Fridays",
+        "local",
+        "theater",
+        "on",
+        "classic",
+        "our"
+      ],
+      "a": "Our local theater shows classic films on Fridays.",
+      "altAnswers": [
+        "On Fridays, our local theater shows classic films.",
+        "Our classic theater shows local films on Fridays.",
+        "On Fridays, our classic theater shows local films."
+      ],
+      "exp": "Chủ ngữ số ít 'Our local theater' (rạp phim địa phương — chính tả Mỹ '-er') đi với động từ 'shows' (trình chiếu). Lưu ý 'on Fridays' = vào mỗi thứ Sáu hằng tuần.",
+      "trans": "Rạp phim địa phương của chúng tôi chiếu phim kinh điển vào các ngày thứ Sáu.",
+      "tip": "Ở Mỹ viết 'theater' (thay vì 'theatre' kiểu Anh) và đọc /ˈθiːətər/."
+    },
+    {
+      "id": "ps_order_0089",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "negative",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "weather",
+        "enjoy",
+        "in",
+        "roommate",
+        "camping",
+        "doesn't",
+        "humid",
+        "my"
+      ],
+      "a": "My roommate doesn't enjoy camping in humid weather.",
+      "altAnswers": [
+        "In humid weather, my roommate doesn't enjoy camping."
+      ],
+      "exp": "Sau 'doesn't' dùng động từ nguyên mẫu 'enjoy', và sau 'enjoy' luôn là V-ing ('camping', KHÔNG nói 'enjoy to camp'). 'Weather' không đếm được nên không có 'a' trước 'humid weather'.",
+      "trans": "Bạn cùng phòng của tôi không thích cắm trại trong thời tiết ẩm ướt."
+    },
+    {
+      "id": "ps_order_0090",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "stative_verb",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "hilarious",
+        "sounds",
+        "me",
+        "podcast",
+        "to",
+        "comedy",
+        "that"
+      ],
+      "a": "That comedy podcast sounds hilarious to me.",
+      "altAnswers": [
+        "To me, that comedy podcast sounds hilarious."
+      ],
+      "exp": "'Sound + tính từ' ('sounds hilarious' — nghe cực kỳ hài hước) chia số ít với 'That comedy podcast'. Cụm 'to me' (đối với tôi) diễn đạt ý kiến cá nhân một cách nhẹ nhàng.",
+      "trans": "Chương trình podcast hài đó nghe buồn cười ghê với tôi.",
+      "tip": "Từ 'hilarious' (/hɪˈlɛriəs/) nghĩa là 'rất hài hước', tự nhiên hơn nhiều so với lặp đi lặp lại 'very funny'!"
+    },
+    {
+      "id": "ps_order_0091",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "spell_es",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "match",
+        "teaches",
+        "breathing",
+        "before",
+        "Elena",
+        "every",
+        "Coach",
+        "exercises"
+      ],
+      "a": "Coach Elena teaches breathing exercises before every match.",
+      "altAnswers": [
+        "Before every match, Coach Elena teaches breathing exercises."
+      ],
+      "exp": "Chức danh 'Coach' đứng trước tên riêng 'Elena' tạo chủ ngữ số ít → 'teach' thêm '-es' thành 'teaches'. Cụm 'breathing exercises' nghĩa là 'các bài tập hít thở'.",
+      "trans": "Huấn luyện viên Elena dạy các bài tập hít thở trước mỗi trận đấu."
+    },
+    {
+      "id": "ps_order_0092",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "facts",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "road",
+        "covers",
+        "winter",
+        "thick",
+        "the",
+        "every",
+        "fog",
+        "mountain"
+      ],
+      "a": "Thick fog covers the mountain road every winter.",
+      "altAnswers": [
+        "Every winter, thick fog covers the mountain road."
+      ],
+      "exp": "Danh từ không đếm được 'Thick fog' (sương mù dày đặc) chia động từ số ít 'covers'. Cụm 'every winter' diễn tả hiện tượng thời tiết lặp lại hằng năm.",
+      "trans": "Sương mù dày đặc bao phủ con đường núi vào mỗi mùa đông."
+    },
+    {
+      "id": "ps_order_0093",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "wh_question",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "start",
+        "concert",
+        "does",
+        "tonight",
+        "time",
+        "evening",
+        "the",
+        "what",
+        "?"
+      ],
+      "a": "What time does the evening concert start tonight?",
+      "exp": "Hỏi giờ sự kiện có lịch cố định dù diễn ra tối nay ('tonight') vẫn dùng hiện tại đơn: 'What time + does + the evening concert + start (nguyên mẫu) + tonight?'.",
+      "trans": "Buổi hòa nhạc tối nay bắt đầu lúc mấy giờ?",
+      "tip": "Từ 'tonight' đã mang nghĩa 'vào tối nay' nên KHÔNG dùng giới từ 'in/on/at' đứng trước ('tonight', không phải 'in tonight')."
+    },
+    {
+      "id": "ps_order_0094",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "freq_adverb",
+      "context": "daily_life",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "workweek",
+        "ever",
+        "takeout",
+        "during",
+        "hardly",
+        "a",
+        "I",
+        "busy",
+        "order"
+      ],
+      "a": "I hardly ever order takeout during a busy workweek.",
+      "altAnswers": [
+        "During a busy workweek, I hardly ever order takeout."
+      ],
+      "exp": "'Hardly ever' (hầu như không bao giờ) đặt trước động từ thường 'order' (đặt đồ ăn mang về — 'takeout' là từ chuẩn Mỹ, thay cho 'takeaway' kiểu Anh). Cụm thời gian 'during a busy workweek' đặt cuối hoặc đầu câu.",
+      "trans": "Tôi hầu như không bao giờ đặt đồ ăn mang về trong một tuần làm việc bận rộn."
+    },
+    {
+      "id": "ps_order_0095",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "short_agreement",
+      "context": "family_friends",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "neither",
+        "seafood",
+        "mom",
+        "like",
+        "my",
+        "and",
+        "does",
+        "brother",
+        "doesn't",
+        "my"
+      ],
+      "a": "My brother doesn't like seafood, and neither does my mom.",
+      "altAnswers": [
+        "My mom doesn't like seafood, and neither does my brother."
+      ],
+      "exp": "Câu ghép đồng tình phủ định: 'S1 + doesn't + V, and neither + does + S2'. Vì 'neither' đã mang nghĩa phủ định nên sau nó dùng 'does' (khẳng định) và đảo lên trước chủ ngữ thứ hai. Lưu ý có dấu phẩy trước 'and' nối hai mệnh đề độc lập.",
+      "trans": "Anh trai tôi không thích hải sản, và mẹ tôi cũng không.",
+      "tip": "Nhấn giọng vào hai chủ ngữ đối chiếu: 'My BROther doesn't like seafood, and neither does my MOM.'"
+    },
+    {
+      "id": "ps_order_0096",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "tricky_singular",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "sugar",
+        "contains",
+        "vegetarian",
+        "on",
+        "every",
+        "or",
+        "menu",
+        "zero",
+        "this",
+        "dish",
+        "dairy"
+      ],
+      "a": "Every dish on this vegetarian menu contains zero dairy or sugar.",
+      "altAnswers": [
+        "Every dish on this vegetarian menu contains zero sugar or dairy.",
+        "Every vegetarian dish on this menu contains zero dairy or sugar.",
+        "Every vegetarian dish on this menu contains zero sugar or dairy."
+      ],
+      "exp": "'Every + danh từ số ít' ('Every dish') luôn chia động từ số ít → 'contains' (chứa — động từ trạng thái). Hai danh từ 'dairy' (chế phẩm từ sữa) và 'sugar' nối bằng 'or' có thể đổi vị trí cho nhau.",
+      "trans": "Mỗi món ăn trong thực đơn chay này đều không chứa sữa hay đường."
+    },
+    {
+      "id": "ps_order_0097",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "stative_verb",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "zones",
+        "matters",
+        "across",
+        "when",
+        "communication",
+        "time",
+        "really",
+        "work",
+        "different",
+        "good",
+        "teammates"
+      ],
+      "a": "Good communication really matters when teammates work across different time zones.",
+      "altAnswers": [
+        "When teammates work across different time zones, good communication really matters."
+      ],
+      "exp": "'Good communication' (không đếm được, số ít) + trạng từ 'really' + động từ trạng thái 'matters' (thực sự quan trọng). Khi đảo mệnh đề 'when' lên đầu câu, nhớ thêm dấu phẩy ngăn cách hai vế.",
+      "trans": "Giao tiếp tốt thực sự quan trọng khi đồng đội làm việc ở các múi giờ khác nhau.",
+      "tip": "Thay vì lúc nào cũng nói 'is very important', dùng 'really matters' giúp tiếng Anh nói của bạn nghe tự nhiên và có trọng lượng hơn hẳn!"
+    },
+    {
+      "id": "ps_order_0098",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "tricky_singular",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "recording",
+        "before",
+        "student",
+        "audio",
+        "submits",
+        "Monday",
+        "a",
+        "each",
+        "morning",
+        "short"
+      ],
+      "a": "Each student submits a short audio recording before Monday morning.",
+      "altAnswers": [
+        "Before Monday morning, each student submits a short audio recording."
+      ],
+      "exp": "'Each + danh từ đếm được số ít' ('Each student') luôn chia động từ số ít 'submits' (nộp bài). Cụm thời gian 'before Monday morning' có thể đặt ở đầu hoặc cuối câu.",
+      "trans": "Mỗi học viên nộp một đoạn ghi âm ngắn trước sáng thứ Hai."
+    },
+    {
+      "id": "ps_order_0099",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "wh_question",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "customs",
+        "does",
+        "airport",
+        "to",
+        "long",
+        "at",
+        "take",
+        "clear",
+        "this",
+        "it",
+        "how",
+        "?"
+      ],
+      "a": "How long does it take to clear customs at this airport?",
+      "exp": "Mẫu câu hỏi thời lượng hoàn chỉnh: 'How long + does + it + take + to + V nguyên mẫu + nơi chốn?'. Cụm 'clear customs' (làm thủ tục hải quan) luôn có 's' ở cuối 'customs'.",
+      "trans": "Làm thủ tục hải quan ở sân bay này mất bao lâu vậy?",
+      "tip": "Đừng quên '-s' ở 'customs' (/ˈkʌstəmz/ — hải quan); thiếu '-s' thành 'custom' nghĩa là phong tục tập quán!"
+    },
+    {
+      "id": "ps_order_0100",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "uncountable_subj",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "years",
+        "costs",
+        "camping",
+        "yet",
+        "more",
+        "equipment",
+        "usually",
+        "lasts",
+        "quality",
+        "for",
+        "it"
+      ],
+      "a": "Quality camping equipment usually costs more, yet it lasts for years.",
+      "altAnswers": [
+        "Usually, quality camping equipment costs more, yet it lasts for years.",
+        "Quality camping equipment costs more, yet it usually lasts for years.",
+        "Quality camping equipment lasts for years, yet it usually costs more.",
+        "Quality camping equipment usually lasts for years, yet it costs more.",
+        "Usually, quality camping equipment lasts for years, yet it costs more."
+      ],
+      "exp": "'Equipment' (thiết bị/dụng cụ) là danh từ KHÔNG đếm được (không thêm '-s' thành 'equipments') nên cả hai động từ 'costs' và 'lasts' (với 'it') đều chia số ít. Liên từ 'yet' (nhưng/tuy nhiên) nối hai mệnh đề độc lập có dấu phẩy phía trước.",
+      "trans": "Dụng cụ cắm trại chất lượng thường đắt hơn, nhưng lại dùng bền nhiều năm."
     }
   ]
 }

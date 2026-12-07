@@ -120,6 +120,13 @@ const loader = createDbLoader(createFsFetch(APP_ROOT, fetchLog));
 const manifest = await loader.loadManifest();
 const ALL_TOPIC_IDS = manifest.topics.map((t) => t.id);
 const ALL_CONTEXT_IDS = manifest.contexts.map((c) => c.id);
+const getManifestModeCount = (topicId, modeId) => {
+  const topic = manifest.topics.find((t) => t.id === topicId);
+  assert.ok(topic, `Topic ${topicId} missing from manifest`);
+  const mode = topic.modes?.[modeId];
+  assert.ok(mode && mode.available, `Mode ${topicId}:${modeId} missing/unavailable in manifest`);
+  return mode.count;
+};
 
 /* ==================== 1. DB-LOADER ==================== */
 await suite('1. db-loader (real manifest + lazy loading + caching + legacy)', async () => {
@@ -129,7 +136,21 @@ await suite('1. db-loader (real manifest + lazy loading + caching + legacy)', as
     assert.equal(fetchLog[0].options?.cache, 'no-cache');
     assert.equal(manifest.topics.length, 14, 'Expected 14 topics in manifest');
     assert.equal(manifest.contexts.length, 10, 'Expected 10 contexts in manifest');
-    assert.equal(manifest.totalQuestions, 2800, 'Expected 2800 totalQuestions');
+    const summedQuestions = manifest.topics.reduce((sum, t) => {
+      const modeSum = MODE_ORDER.reduce((ms, m) => {
+        assert.ok(t.modes[m]?.available, `${t.id}:${m} must be available`);
+        assert.ok(t.modes[m].count > 0, `${t.id}:${m} must have > 0 items`);
+        return ms + t.modes[m].count;
+      }, 0);
+      assert.equal(t.count, modeSum, `Topic ${t.id} count must equal sum of mode counts`);
+      return sum + modeSum;
+    }, 0);
+    assert.ok(summedQuestions > 0, 'Expected non-empty question bank');
+    assert.equal(
+      manifest.totalQuestions,
+      summedQuestions,
+      `Expected manifest.totalQuestions (${manifest.totalQuestions}) to equal summed mode counts (${summedQuestions})`
+    );
   });
 
   await test('buildRelativeFileUrl avoids double data/ prefix and leading slash', () => {
@@ -147,6 +168,8 @@ await suite('1. db-loader (real manifest + lazy loading + caching + legacy)', as
     const localLoader = createDbLoader(createFsFetch(APP_ROOT, localLog));
     const progressEvents = [];
 
+    const psMcCount = getManifestModeCount('present_simple', 'mc');
+    const psErrCount = getManifestModeCount('present_simple', 'error');
     const first = await localLoader.loadPools(
       manifest,
       ['present_simple'],
@@ -156,7 +179,7 @@ await suite('1. db-loader (real manifest + lazy loading + caching + legacy)', as
     assert.equal(localLog.length, 1, 'Only 1 JSON file should be fetched');
     assert.match(localLog[0].url, /^\.\/data\/topics\/present_simple\/mc\.json(\?|$)/);
     assert.ok(!localLog[0].url.includes('data/data/'));
-    assert.equal(first['present_simple:mc'].length, 50);
+    assert.equal(first['present_simple:mc'].length, psMcCount);
     assert.equal(progressEvents.length, 1);
     assert.equal(progressEvents[0].fromCache, false);
 
@@ -169,7 +192,7 @@ await suite('1. db-loader (real manifest + lazy loading + caching + legacy)', as
       (ev) => cachedEvents.push(ev)
     );
     assert.equal(localLog.length, 1, 'Repeat call must NOT re-fetch');
-    assert.equal(second['present_simple:mc'].length, 50);
+    assert.equal(second['present_simple:mc'].length, psMcCount);
     assert.equal(cachedEvents[0].fromCache, true);
     assert.deepEqual(localLoader.getCachedKeys(), ['present_simple:mc']);
 
@@ -181,7 +204,7 @@ await suite('1. db-loader (real manifest + lazy loading + caching + legacy)', as
     );
     assert.equal(localLog.length, 2, 'Should fetch only uncached present_simple:error');
     assert.match(localLog[1].url, /^\.\/data\/topics\/present_simple\/error\.json(\?|$)/);
-    assert.equal(third['present_simple:error'].length, 50);
+    assert.equal(third['present_simple:error'].length, psErrCount);
 
     // clearCache forces fresh fetch
     localLoader.clearCache();
@@ -192,10 +215,11 @@ await suite('1. db-loader (real manifest + lazy loading + caching + legacy)', as
 
   await test('loadPools returns shallow copy so caller mutation does not corrupt cache', async () => {
     const localLoader = createDbLoader(createFsFetch(APP_ROOT, []));
+    const passiveMcCount = getManifestModeCount('passive', 'mc');
     const p1 = await localLoader.loadPools(manifest, ['passive'], ['mc']);
     p1['passive:mc'].pop();
     const p2 = await localLoader.loadPools(manifest, ['passive'], ['mc']);
-    assert.equal(p2['passive:mc'].length, 50);
+    assert.equal(p2['passive:mc'].length, passiveMcCount);
   });
 
   await test('loadPools throws clean error on HTTP 404', async () => {
@@ -255,12 +279,17 @@ await suite('1. db-loader (real manifest + lazy loading + caching + legacy)', as
   });
 });
 
-// Load all 56 pools (14 topics x 4 modes = 2,800 items) once for all remaining tests
+// Load all pools (topics x modes) once for all remaining tests
 const allPools = await loader.loadPools(manifest, ALL_TOPIC_IDS, [...MODE_ORDER]);
 const allPoolKeys = Object.keys(allPools);
-assert.equal(allPoolKeys.length, 56, 'Expected 56 topic:mode pools');
+const expectedPoolCount = ALL_TOPIC_IDS.length * MODE_ORDER.length;
+assert.equal(allPoolKeys.length, expectedPoolCount, `Expected ${expectedPoolCount} topic:mode pools`);
 const totalLoadedItems = Object.values(allPools).reduce((s, arr) => s + arr.length, 0);
-assert.equal(totalLoadedItems, 2800, 'Expected 2,800 total loaded items');
+assert.equal(
+  totalLoadedItems,
+  manifest.totalQuestions,
+  `Expected ${manifest.totalQuestions} total loaded items`
+);
 
 /* ==================== 2. QUIZ-ENGINE ==================== */
 await suite('2. quiz-engine (unlimited topics, quotas, filters, distributions, unseen-first)', async () => {
@@ -340,36 +369,40 @@ await suite('2. quiz-engine (unlimited topics, quotas, filters, distributions, u
     });
     assert.deepEqual(split21, { mc: 6, order: 5, fill: 5, error: 5 });
 
-    // 1 topic x 1 mode has 50 items; request 120 -> auto-clamps to 50 + warning
+    // 1 topic x 1 mode -> request above pool size auto-clamps to pool length + 1 warning
+    const psMcLen = allPools['present_simple:mc'].length;
+    const psFillLen = allPools['present_simple:fill'].length;
+    const reqPerMode = psMcLen + 70;
     const clampedPerMode = buildQuiz({
       pools: allPools,
       config: {
         selectedTopics: ['present_simple'],
         enabledModes: ['mc'],
         countMode: 'per_mode',
-        perModeCounts: { mc: 120 },
+        perModeCounts: { mc: reqPerMode },
         poolStrategy: 'all',
       },
       rng: mulberry32(7),
     });
-    assert.equal(clampedPerMode.requestedTotal, 120);
-    assert.equal(clampedPerMode.actualTotal, 50);
+    assert.equal(clampedPerMode.requestedTotal, reqPerMode);
+    assert.equal(clampedPerMode.actualTotal, psMcLen);
     assert.equal(clampedPerMode.warnings.length, 1);
 
-    // 1 topic x 2 modes has 100 items total; request total=150 -> clamps to 50+50=100 + 2 warnings
+    // 1 topic x 2 modes -> request above both pools auto-clamps to sum + 2 warnings
+    const reqTotal = Math.max(psMcLen, psFillLen) * 2 + 50;
     const clampedTotal = buildQuiz({
       pools: allPools,
       config: {
         selectedTopics: ['present_simple'],
         enabledModes: ['mc', 'fill'],
         countMode: 'total',
-        totalCount: 150,
+        totalCount: reqTotal,
         poolStrategy: 'all',
       },
       rng: mulberry32(8),
     });
-    assert.equal(clampedTotal.requestedTotal, 150);
-    assert.equal(clampedTotal.actualTotal, 100);
+    assert.equal(clampedTotal.requestedTotal, reqTotal);
+    assert.equal(clampedTotal.actualTotal, psMcLen + psFillLen);
     assert.equal(clampedTotal.warnings.length, 2);
   });
 
@@ -580,12 +613,18 @@ await suite('2. quiz-engine (unlimited topics, quotas, filters, distributions, u
     for (const t of topics) assert.ok(rand[t] >= 0 && rand[t] <= 50);
   });
 
-  await test('Unseen-First zero-repeat: 5 x 10 quizzes on present_simple:mc = 50 unique IDs, #6 cycles oldest-first', () => {
+  await test('Unseen-First zero-repeat: full pool sweep on present_simple:mc gives 0 repeats, next quiz cycles oldest-first', () => {
     const store = createStorage(createMemoryAdapter());
+    const poolLen = allPools['present_simple:mc'].length;
+    const batchSize = 10;
     const batchIds = [];
     const allSeenIds = new Set();
 
-    for (let round = 1; round <= 5; round += 1) {
+    let remaining = poolLen;
+    let round = 0;
+    while (remaining > 0) {
+      round += 1;
+      const take = Math.min(batchSize, remaining);
       const progress = store.loadProgress();
       const quiz = buildQuiz({
         pools: allPools,
@@ -593,14 +632,14 @@ await suite('2. quiz-engine (unlimited topics, quotas, filters, distributions, u
           selectedTopics: ['present_simple'],
           enabledModes: ['mc'],
           countMode: 'per_mode',
-          perModeCounts: { mc: 10 },
+          perModeCounts: { mc: take },
           poolStrategy: 'unseen_first',
           topicDistribution: 'balanced',
         },
         progress,
         rng: mulberry32(500 + round),
       });
-      assert.equal(quiz.actualTotal, 10, `Round ${round} must return 10 items`);
+      assert.equal(quiz.actualTotal, take, `Round ${round} must return ${take} items`);
       assert.deepEqual(quiz.cycledKeys, [], `Round ${round} must NOT cycle yet`);
 
       const ids = quiz.items.map((it) => it.id);
@@ -610,78 +649,91 @@ await suite('2. quiz-engine (unlimited topics, quotas, filters, distributions, u
         allSeenIds.add(id);
       }
       store.markSeen(quiz.items);
+      remaining -= take;
     }
 
-    assert.equal(allSeenIds.size, 50, '5 x 10 quizzes must cover all 50 unique IDs with 0 repeats');
+    assert.equal(
+      allSeenIds.size,
+      poolLen,
+      `${round} quizzes must cover all ${poolLen} unique IDs with 0 repeats`
+    );
 
-    // Quiz #6: pool exhausted -> must populate cycledKeys and wrap oldest-first (exact round 1 IDs!)
-    const quiz6 = buildQuiz({
+    // Next quiz after exhaustion -> must populate cycledKeys and wrap oldest-first (exact Round 1 IDs!)
+    const wrapQuiz1 = buildQuiz({
       pools: allPools,
       config: {
         selectedTopics: ['present_simple'],
         enabledModes: ['mc'],
         countMode: 'per_mode',
-        perModeCounts: { mc: 10 },
+        perModeCounts: { mc: batchSize },
         poolStrategy: 'unseen_first',
         topicDistribution: 'balanced',
       },
       progress: store.loadProgress(),
-      rng: mulberry32(506),
+      rng: mulberry32(500 + round + 1),
     });
-    assert.equal(quiz6.actualTotal, 10);
-    assert.deepEqual(quiz6.cycledKeys, ['present_simple:mc']);
+    assert.equal(wrapQuiz1.actualTotal, batchSize);
+    assert.deepEqual(wrapQuiz1.cycledKeys, ['present_simple:mc']);
     assert.deepEqual(
-      quiz6.items.map((it) => it.id).sort(),
+      wrapQuiz1.items.map((it) => it.id).sort(),
       [...batchIds[0]].sort(),
-      'Quiz #6 must wrap strictly to the 10 oldest-seen items (Round 1)'
+      `Quiz #${round + 1} must wrap strictly to the ${batchSize} oldest-seen items (Round 1)`
     );
 
-    // Partial spillover check: mark quiz6 seen, verify Round 2 becomes the next oldest!
-    store.markSeen(quiz6.items);
-    const quiz7 = buildQuiz({
+    // Partial spillover check: mark wrapQuiz1 seen, verify Round 2 becomes the next oldest!
+    store.markSeen(wrapQuiz1.items);
+    const wrapQuiz2 = buildQuiz({
       pools: allPools,
       config: {
         selectedTopics: ['present_simple'],
         enabledModes: ['mc'],
         countMode: 'per_mode',
-        perModeCounts: { mc: 10 },
+        perModeCounts: { mc: batchSize },
         poolStrategy: 'unseen_first',
       },
       progress: store.loadProgress(),
-      rng: mulberry32(507),
+      rng: mulberry32(500 + round + 2),
     });
     assert.deepEqual(
-      quiz7.items.map((it) => it.id).sort(),
+      wrapQuiz2.items.map((it) => it.id).sort(),
       [...batchIds[1]].sort(),
-      'Quiz #7 must wrap to Round 2 items after Round 1 LRU rotation'
+      `Quiz #${round + 2} must wrap to Round 2 items after Round 1 LRU rotation`
     );
   });
 
-  await test('Unseen-First with random distribution across 2 topics exhausts all 100 unseen before cycling', () => {
+  await test('Unseen-First with random distribution across 2 topics exhausts all unseen before cycling', () => {
     const store = createStorage(createMemoryAdapter());
+    const twoTopicLen =
+      allPools['present_simple:fill'].length + allPools['past_simple:fill'].length;
+    const batchSize = 20;
     const seen = new Set();
-    for (let r = 1; r <= 5; r += 1) {
+    let remaining = twoTopicLen;
+    let r = 0;
+    while (remaining > 0) {
+      r += 1;
+      const take = Math.min(batchSize, remaining);
       const q = buildQuiz({
         pools: allPools,
         config: {
           selectedTopics: ['present_simple', 'past_simple'],
           enabledModes: ['fill'],
           countMode: 'per_mode',
-          perModeCounts: { fill: 20 },
+          perModeCounts: { fill: take },
           poolStrategy: 'unseen_first',
           topicDistribution: 'random',
         },
         progress: store.loadProgress(),
         rng: mulberry32(550 + r),
       });
-      assert.equal(q.actualTotal, 20);
+      assert.equal(q.actualTotal, take);
       assert.deepEqual(q.cycledKeys, []);
       for (const it of q.items) seen.add(it.id);
       store.markSeen(q.items);
+      remaining -= take;
     }
-    assert.equal(seen.size, 100);
+    assert.equal(seen.size, twoTopicLen);
 
-    const q6 = buildQuiz({
+    const qWrap = buildQuiz({
       pools: allPools,
       config: {
         selectedTopics: ['present_simple', 'past_simple'],
@@ -692,10 +744,13 @@ await suite('2. quiz-engine (unlimited topics, quotas, filters, distributions, u
         topicDistribution: 'random',
       },
       progress: store.loadProgress(),
-      rng: mulberry32(556),
+      rng: mulberry32(550 + r + 1),
     });
-    assert.equal(q6.actualTotal, 5);
-    assert.ok(q6.cycledKeys.length >= 1, 'Expected cycledKeys populated after all 100 seen');
+    assert.equal(qWrap.actualTotal, 5);
+    assert.ok(
+      qWrap.cycledKeys.length >= 1,
+      `Expected cycledKeys populated after all ${twoTopicLen} seen`
+    );
   });
 
   await test('mistakes_only draws strictly from recorded wrong IDs and deletes fixed IDs', () => {
@@ -760,7 +815,11 @@ await suite('2. quiz-engine (unlimited topics, quotas, filters, distributions, u
   await test('mc option shuffle preserves exact correct option text AND aligns optHints on real word_type/mc.json', () => {
     const wtItems = allPools['word_type:mc'];
     const withHints = wtItems.filter((it) => Array.isArray(it.optHints) && it.optHints.length === 4);
-    assert.equal(withHints.length, 50, 'All 50 real word_type:mc items should have 4 optHints');
+    assert.equal(
+      withHints.length,
+      wtItems.length,
+      `All ${wtItems.length} real word_type:mc items should have 4 optHints`
+    );
 
     let anyOrderChanged = false;
     for (let seed = 1; seed <= 10; seed += 1) {
@@ -770,7 +829,7 @@ await suite('2. quiz-engine (unlimited topics, quotas, filters, distributions, u
           selectedTopics: ['word_type'],
           enabledModes: ['mc'],
           countMode: 'per_mode',
-          perModeCounts: { mc: 50 },
+          perModeCounts: { mc: wtItems.length },
           shuffleOptions: true,
           poolStrategy: 'all',
         },
@@ -806,7 +865,7 @@ await suite('2. quiz-engine (unlimited topics, quotas, filters, distributions, u
         selectedTopics: ['word_type'],
         enabledModes: ['mc'],
         countMode: 'per_mode',
-        perModeCounts: { mc: 50 },
+        perModeCounts: { mc: wtItems.length },
         shuffleOptions: false,
         poolStrategy: 'all',
       },
@@ -932,7 +991,7 @@ await suite('2. quiz-engine (unlimited topics, quotas, filters, distributions, u
 });
 
 /* ==================== 3. GRADER ==================== */
-await suite('3. grader (edge cases + ALL 2,800 real items + ALL altAnswers)', async () => {
+await suite(`3. grader (edge cases + ALL ${manifest.totalQuestions.toLocaleString('en-US')} real items + ALL altAnswers)`, async () => {
   await test('order edge cases: altAnswers, trailing apostrophes, Shh!, ? spacing, commas/spaces, curly apostrophes', () => {
     // altAnswers
     const altItem = {
@@ -1092,27 +1151,47 @@ await suite('3. grader (edge cases + ALL 2,800 real items + ALL altAnswers)', as
     assert.equal(gradeItem(errItem, undefined).unanswered, true);
   });
 
-  await test('ALL 700 real order items grade correct against own a AND every altAnswers', () => {
+  const expectedOrderTotal = ALL_TOPIC_IDS.reduce((s, t) => s + getManifestModeCount(t, 'order'), 0);
+  const expectedFillTotal = ALL_TOPIC_IDS.reduce((s, t) => s + getManifestModeCount(t, 'fill'), 0);
+  const expectedMcTotal = ALL_TOPIC_IDS.reduce((s, t) => s + getManifestModeCount(t, 'mc'), 0);
+  const expectedErrorTotal = ALL_TOPIC_IDS.reduce((s, t) => s + getManifestModeCount(t, 'error'), 0);
+  const sortedWordMultiset = (text) =>
+    normalizeText(text, { keepApostrophe: true }).split(' ').filter(Boolean).sort();
+
+  await test(`ALL ${expectedOrderTotal} real order items grade correct against a, altAnswers & token multiset`, () => {
     let count = 0;
     let altCount = 0;
     for (const t of ALL_TOPIC_IDS) {
       for (const item of allPools[`${t}:order`]) {
         count += 1;
+        const tokenBag = sortedWordMultiset(formatOrderTokens(item.tokens));
+        assert.deepEqual(
+          tokenBag,
+          sortedWordMultiset(item.a),
+          `order ${item.id} token multiset mismatch vs a="${item.a}"`
+        );
         const r = gradeItem(item, item.a);
         assert.equal(r.correct, true, `order ${item.id} failed self-grade on a="${item.a}"`);
         for (const alt of item.altAnswers || []) {
           altCount += 1;
+          assert.deepEqual(
+            tokenBag,
+            sortedWordMultiset(alt),
+            `order ${item.id} token multiset mismatch vs altAnswer="${alt}"`
+          );
           const ra = gradeItem(item, alt);
           assert.equal(ra.correct, true, `order ${item.id} failed altAnswer="${alt}"`);
         }
       }
     }
-    assert.equal(count, 700, 'Expected exactly 700 order items');
+    assert.equal(count, expectedOrderTotal, `Expected exactly ${expectedOrderTotal} order items`);
     assert.ok(altCount > 0, 'Expected at least 1 order altAnswer');
-    console.log(`         (verified ${count} order primary answers + ${altCount} altAnswers)`);
+    console.log(
+      `         (verified ${count} order primary answers + ${altCount} altAnswers + ${count}/${count} token multisets)`
+    );
   });
 
-  await test('ALL 700 real fill items grade correct against own a AND every altAnswers', () => {
+  await test(`ALL ${expectedFillTotal} real fill items grade correct against own a AND every altAnswers`, () => {
     let count = 0;
     let altCount = 0;
     for (const t of ALL_TOPIC_IDS) {
@@ -1127,12 +1206,12 @@ await suite('3. grader (edge cases + ALL 2,800 real items + ALL altAnswers)', as
         }
       }
     }
-    assert.equal(count, 700, 'Expected exactly 700 fill items');
+    assert.equal(count, expectedFillTotal, `Expected exactly ${expectedFillTotal} fill items`);
     assert.ok(altCount > 0, 'Expected at least 1 fill altAnswer');
     console.log(`         (verified ${count} fill primary answers + ${altCount} altAnswers)`);
   });
 
-  await test('ALL 700 real mc + 700 real error items grade correct on declared answer (and false on wrong indices)', () => {
+  await test(`ALL ${expectedMcTotal} real mc + ${expectedErrorTotal} real error items grade correct on declared answer (and false on wrong indices)`, () => {
     let mcCount = 0;
     let errCount = 0;
     for (const t of ALL_TOPIC_IDS) {
@@ -1157,9 +1236,11 @@ await suite('3. grader (edge cases + ALL 2,800 real items + ALL altAnswers)', as
         }
       }
     }
-    assert.equal(mcCount, 700, 'Expected exactly 700 mc items');
-    assert.equal(errCount, 700, 'Expected exactly 700 error items');
-    console.log(`         (verified ${mcCount} mc + ${errCount} error items = 1,400 items)`);
+    assert.equal(mcCount, expectedMcTotal, `Expected exactly ${expectedMcTotal} mc items`);
+    assert.equal(errCount, expectedErrorTotal, `Expected exactly ${expectedErrorTotal} error items`);
+    console.log(
+      `         (verified ${mcCount} mc + ${errCount} error items = ${(mcCount + errCount).toLocaleString('en-US')} items)`
+    );
   });
 
   await test('gradeQuiz with total === 0 returns percent: 0 (NOT NaN), plus breakdown checks', () => {

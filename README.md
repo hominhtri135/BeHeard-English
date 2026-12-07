@@ -14,7 +14,7 @@ Mỗi thư mục con viết hoa (`PascalCase`) là một ứng dụng độc l�
 
 | Ứng dụng | Thư mục | Trình độ | Trạng thái | Mô tả & Quy mô | Link trực tiếp |
 | --- | --- | :-: | :-: | --- | --- |
-| 🚀 **Grammar Master** | `EnglishGrammar/` | A1–B1 | **Active** | 14 chủ đề ngữ pháp × 4 dạng bài (`mc`, `order`, `fill`, `error`), **2.800 câu** biên soạn thủ công chuẩn Anh–Mỹ (mục tiêu dài hạn 28.000 câu) | [Mở app](https://hominhtri135.github.io/BeHeard-English/EnglishGrammar/) · [README](./EnglishGrammar/README.md) |
+| 🚀 **Grammar Master** | `EnglishGrammar/` | A1–B1 | **Active** | 14 chủ đề ngữ pháp × 4 dạng bài (`mc`, `order`, `fill`, `error`), **5.600 câu** biên soạn thủ công chuẩn Anh–Mỹ (**20%** mục tiêu dài hạn 28.000 câu) | [Mở app](https://hominhtri135.github.io/BeHeard-English/EnglishGrammar/) · [README](./EnglishGrammar/README.md) |
 | 🗣️ **Speaking Shadowing** | — | A1–B2 | *Planned* | Luyện nói đuổi, nối âm & ngữ điệu giao tiếp kiểu Mỹ | *Sắp ra mắt* |
 | 📚 **Vocabulary Builder** | — | A1–B1 | *Planned* | Học từ vựng & cụm từ (collocations/phrasal verbs) theo ngữ cảnh đời thực | *Sắp ra mắt* |
 | 🎧 **Listening Lab** | — | A1–B2 | *Planned* | Nghe hiểu hội thoại tốc độ tự nhiên của người Mỹ | *Sắp ra mắt* |
