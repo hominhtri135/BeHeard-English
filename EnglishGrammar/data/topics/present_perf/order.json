@@ -2410,6 +2410,1209 @@
       "exp": "Trạng từ 'easily' đặt trước cụm so sánh nhất ('easily the funniest movie' = chắc chắn/vượt trội là bộ phim hài nhất), kết hợp với mệnh đề hiện tại hoàn thành 'I have ever watched'.",
       "trans": "Phần tiếp theo đó chắc chắn là bộ phim hài hước nhất mà tôi từng xem.",
       "tip": "Thêm 'easily' hoặc 'hands down' trước so sánh nhất ('easily the best pho in town') là cách nhấn mạnh cực kỳ tự nhiên của người Mỹ!"
+    },
+    {
+      "id": "pp_order_0101",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "present_result",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "painted",
+        "our",
+        "balcony",
+        "has",
+        "landlord",
+        "the",
+        "railing"
+      ],
+      "a": "Our landlord has painted the balcony railing.",
+      "altAnswers": [
+        "The landlord has painted our balcony railing."
+      ],
+      "exp": "Cấu trúc khẳng định hiện tại hoàn thành: S ('Our landlord') + has + V3 ('painted') + O ('the balcony railing'), dùng khi nhấn mạnh kết quả mới sơn xong ở hiện tại. Có thể hoán đổi từ hạn định 'Our' và 'the' ('The landlord has painted our balcony railing.').",
+      "trans": "Chủ nhà của tụi mình đã sơn lại lan can ban công rồi."
+    },
+    {
+      "id": "pp_order_0102",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "since_for",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "lived",
+        "downstairs",
+        "2018",
+        "since",
+        "has",
+        "Nina"
+      ],
+      "a": "Nina has lived downstairs since 2018.",
+      "altAnswers": [
+        "Since 2018, Nina has lived downstairs."
+      ],
+      "exp": "Diễn tả việc sống ở tầng dưới kéo dài từ mốc 2018 đến nay: 'Nina has lived downstairs since 2018.' Cụm thời gian 'Since 2018' cũng có thể đảo lên đầu câu kèm dấu phẩy.",
+      "trans": "Nina đã sống ở tầng dưới từ năm 2018.",
+      "tip": "Trong tiếng Mỹ, 'downstairs' (/ˌdaʊnˈstɛrz/) và 'upstairs' (/ˌʌpˈstɛrz/) là trạng từ nên không cần giới từ 'at' hay 'in' phía trước."
+    },
+    {
+      "id": "pp_order_0103",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "just_already",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "bakery",
+        "just",
+        "a",
+        "has",
+        "nearby",
+        "new",
+        "opened"
+      ],
+      "a": "A new bakery has just opened nearby.",
+      "altAnswers": [
+        "Nearby, a new bakery has just opened."
+      ],
+      "exp": "Trạng từ 'just' đứng giữa trợ động từ 'has' và V3 'opened' để báo tin mới vừa xảy ra: 'A new bakery has just opened nearby.' Có thể đảo 'Nearby,' lên đầu câu.",
+      "trans": "Một tiệm bánh mới vừa khai trương ngay gần đây."
+    },
+    {
+      "id": "pp_order_0104",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "yet_neg",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "yet",
+        "haven't",
+        "cleaned",
+        "desk",
+        "my",
+        "I"
+      ],
+      "a": "I haven't cleaned my desk yet.",
+      "exp": "Câu phủ định hiện tại hoàn thành với 'yet' đặt ở cuối câu: S ('I') + haven't + V3 ('cleaned') + O ('my desk') + yet.",
+      "trans": "Mình vẫn chưa dọn bàn làm việc nữa.",
+      "tip": "Khi nói nhanh, chữ 't' cuối trong 'haven't' thường được giữ hơi (unreleased /t/) trước phụ âm 'c' của 'cleaned': /ˈhævənt kliːnd/."
+    },
+    {
+      "id": "pp_order_0105",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "ever_q",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "studied",
+        "ever",
+        "you",
+        "here",
+        "have",
+        "?"
+      ],
+      "a": "Have you ever studied here?",
+      "exp": "Câu hỏi trải nghiệm dùng cấu trúc: Have + you + ever + V3 ('studied') + trạng từ nơi chốn ('here')? Lưu ý 'ever' đứng ngay trước V3.",
+      "trans": "Bạn đã bao giờ học bài ở đây chưa?"
+    },
+    {
+      "id": "pp_order_0106",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "present_result",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "renewed",
+        "passport",
+        "her",
+        "Linh",
+        "has",
+        "already"
+      ],
+      "a": "Linh has already renewed her passport.",
+      "altAnswers": [
+        "Linh has renewed her passport already."
+      ],
+      "exp": "'Already' thường đứng giữa 'has' và V3 ('has already renewed'), nhưng trong tiếng Anh-Mỹ giao tiếp cũng hoàn toàn tự nhiên khi đặt ở cuối câu ('renewed her passport already').",
+      "trans": "Linh đã gia hạn hộ chiếu rồi.",
+      "tip": "Động từ 'renew' (/rɪˈnuː/) dùng cho mọi giấy tờ và hợp đồng sắp hết hạn: renew a passport, renew a lease (gia hạn hợp đồng thuê nhà)."
+    },
+    {
+      "id": "pp_order_0107",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "yet_q",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "mailed",
+        "yet",
+        "you",
+        "the",
+        "have",
+        "package",
+        "?"
+      ],
+      "a": "Have you mailed the package yet?",
+      "exp": "Câu hỏi kiểm tra việc vặt đã xong chưa: Have + S ('you') + V3 ('mailed') + O ('the package') + yet?",
+      "trans": "Bạn đã gửi bưu kiện đó qua bưu điện chưa?",
+      "tip": "Trong tiếng Mỹ, người ta dùng động từ 'mail' ('mail a package/letter') thay vì 'post' như tiếng Anh-Anh."
+    },
+    {
+      "id": "pp_order_0108",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "never",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "pickleball",
+        "never",
+        "tried",
+        "I've",
+        "before"
+      ],
+      "a": "I've never tried pickleball before.",
+      "exp": "'Never' đặt giữa 'I've' (= I have) và V3 'tried', còn 'before' đứng cuối câu để nhấn mạnh từ trước đến nay chưa từng thử.",
+      "trans": "Trước giờ mình chưa bao giờ thử chơi pickleball."
+    },
+    {
+      "id": "pp_order_0109",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "unfinished_time",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "all",
+        "has",
+        "week",
+        "humid",
+        "stayed",
+        "air",
+        "the"
+      ],
+      "a": "The air has stayed humid all week.",
+      "altAnswers": [
+        "All week, the air has stayed humid."
+      ],
+      "exp": "Động từ nối 'stay' + tính từ 'humid' (ẩm ướt) chia ở hiện tại hoàn thành với chủ ngữ không đếm được 'The air' → 'has stayed humid'. Cụm 'all week' có thể đặt cuối hoặc đầu câu.",
+      "trans": "Cả tuần nay không khí cứ ẩm ướt suốt."
+    },
+    {
+      "id": "pp_order_0110",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "been_vs_gone",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "theater",
+        "that",
+        "been",
+        "twice",
+        "we've",
+        "to"
+      ],
+      "a": "We've been to that theater twice.",
+      "exp": "Nói về trải nghiệm đã từng đến rạp phim đó hai lần: 'We've been to + nơi chốn + twice.' Không dùng 'gone' khi đã quay về.",
+      "trans": "Tụi mình đã đến rạp chiếu phim đó hai lần rồi.",
+      "tip": "Chú ý chính tả tiếng Anh-Mỹ: 'theater' (/ˈθiːətər/), không viết 'theatre'."
+    },
+    {
+      "id": "pp_order_0111",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "hallway",
+        "we've",
+        "the",
+        "swept",
+        "already",
+        "stairs"
+      ],
+      "a": "We've already swept the hallway stairs.",
+      "altAnswers": [
+        "We've swept the hallway stairs already."
+      ],
+      "exp": "'Swept' là V3 của 'sweep' (sweep – swept – swept). Trạng từ 'already' đứng giữa 'we've' và 'swept' hoặc đặt ở cuối câu đều chuẩn.",
+      "trans": "Tụi mình đã quét cầu thang hành lang rồi."
+    },
+    {
+      "id": "pp_order_0112",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "present_result",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "adopted",
+        "a",
+        "our",
+        "have",
+        "kitten",
+        "neighbors"
+      ],
+      "a": "Our neighbors have adopted a kitten.",
+      "exp": "Chủ ngữ số nhiều 'Our neighbors' đi với 'have' + V3 'adopted' để báo tin vui mới trong khu chung cư.",
+      "trans": "Hàng xóm của tụi mình mới nhận nuôi một chú mèo con.",
+      "tip": "Chính tả Mỹ viết 'neighbor' (không có chữ 'u' như 'neighbour' của Anh-Anh), đọc là /ˈneɪbər/."
+    },
+    {
+      "id": "pp_order_0113",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "how_many",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "bagels",
+        "bought",
+        "cheese",
+        "have",
+        "many",
+        "how",
+        "you",
+        "?"
+      ],
+      "a": "How many cheese bagels have you bought?",
+      "exp": "Câu hỏi số lượng: How many + cụm danh từ đếm được số nhiều ('cheese bagels') + have + S ('you') + V3 ('bought')?",
+      "trans": "Bạn đã mua bao nhiêu cái bánh mì vòng phô mai vậy?"
+    },
+    {
+      "id": "pp_order_0114",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "just_already",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "the",
+        "upgraded",
+        "has",
+        "just",
+        "router",
+        "he"
+      ],
+      "a": "He has just upgraded the router.",
+      "exp": "Cụm 'has just upgraded' diễn tả hành động vừa nâng cấp xong cục phát Wi-Fi ngay trước lúc nói.",
+      "trans": "Anh ấy vừa mới nâng cấp cục phát Wi-Fi xong.",
+      "tip": "Người Mỹ phát âm 'router' là /ˈraʊtər/ (giống 'out'), khác với /ˈruːtər/ của người Anh."
+    },
+    {
+      "id": "pp_order_0115",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "since_for",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "April",
+        "has",
+        "since",
+        "here",
+        "tutored",
+        "Trang"
+      ],
+      "a": "Trang has tutored here since April.",
+      "altAnswers": [
+        "Since April, Trang has tutored here."
+      ],
+      "exp": "'Since April' nêu mốc thời gian bắt đầu việc dạy kèm ở đây và vẫn tiếp diễn đến hiện tại. Có thể đảo 'Since April,' ra đầu câu.",
+      "trans": "Trang đã dạy kèm ở đây từ tháng Tư."
+    },
+    {
+      "id": "pp_order_0116",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "yet_neg",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "yet",
+        "our",
+        "haven't",
+        "booked",
+        "we",
+        "homestay"
+      ],
+      "a": "We haven't booked our homestay yet.",
+      "exp": "Câu phủ định với 'haven't + V3' ('haven't booked') và 'yet' đặt ở cuối câu để nói về việc chuẩn bị chuyến đi chưa hoàn thành.",
+      "trans": "Tụi mình vẫn chưa đặt homestay nữa."
+    },
+    {
+      "id": "pp_order_0117",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "built",
+        "bookshelf",
+        "I've",
+        "the",
+        "already",
+        "wooden"
+      ],
+      "a": "I've already built the wooden bookshelf.",
+      "altAnswers": [
+        "I've built the wooden bookshelf already."
+      ],
+      "exp": "'Built' là V3 của 'build' (build – built – built). Trong cụm danh từ, tính từ 'wooden' đứng trước danh từ 'bookshelf'; 'already' đặt giữa hoặc cuối câu đều đúng.",
+      "trans": "Mình đã lắp xong cái kệ sách gỗ rồi.",
+      "tip": "Từ 'built' (/bɪlt/) có chữ 'u' hoàn toàn câm, đọc y hệt âm /ɪ/ trong 'milk'!"
+    },
+    {
+      "id": "pp_order_0118",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "yet_q",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "yet",
+        "has",
+        "stretched",
+        "calves",
+        "his",
+        "he",
+        "?"
+      ],
+      "a": "Has he stretched his calves yet?",
+      "exp": "Câu hỏi hiện tại hoàn thành ngôi thứ ba số ít với 'yet' đặt ở cuối câu: Has + he + V3 ('stretched') + O ('his calves' = cơ bắp chân) + yet?",
+      "trans": "Anh ấy đã giãn cơ bắp chân chưa?"
+    },
+    {
+      "id": "pp_order_0119",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "present_result",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "cooled",
+        "has",
+        "down",
+        "nicely",
+        "tonight",
+        "it"
+      ],
+      "a": "It has cooled down nicely tonight.",
+      "altAnswers": [
+        "Tonight, it has cooled down nicely.",
+        "It has nicely cooled down tonight.",
+        "Tonight, it has nicely cooled down."
+      ],
+      "exp": "Cụm động từ 'cool down' nghĩa là trời dịu mát hẳn lại. 'Tonight' là khoảng thời gian chưa kết thúc nên dùng hiện tại hoàn thành 'has cooled down'.",
+      "trans": "Tối nay trời đã dịu mát dễ chịu hẳn."
+    },
+    {
+      "id": "pp_order_0120",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "ever_q",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "pottery",
+        "tried",
+        "ever",
+        "you",
+        "have",
+        "class",
+        "a",
+        "?"
+      ],
+      "a": "Have you ever tried a pottery class?",
+      "exp": "Câu hỏi trải nghiệm với 'a pottery class' (một lớp làm gốm): Have + you + ever + tried + a pottery class?",
+      "trans": "Bạn đã bao giờ thử học một lớp làm gốm chưa?",
+      "tip": "Từ 'pottery' trong tiếng Mỹ đọc là /ˈpɑːtəri/ (chữ 'tt' nghe gần giống âm /d/ nhẹ khi nói nhanh)."
+    },
+    {
+      "id": "pp_order_0121",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "never",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "baked",
+        "never",
+        "sourdough",
+        "she",
+        "bread",
+        "has"
+      ],
+      "a": "She has never baked sourdough bread.",
+      "exp": "'Never' đặt giữa 'has' và V3 'baked' để diễn tả trải nghiệm chưa từng làm: 'She has never baked sourdough bread.'",
+      "trans": "Cô ấy chưa bao giờ tự nướng bánh mì men tự nhiên."
+    },
+    {
+      "id": "pp_order_0122",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "just_already",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "just",
+        "tailor",
+        "hemmed",
+        "the",
+        "pants",
+        "my",
+        "has"
+      ],
+      "a": "The tailor has just hemmed my pants.",
+      "altAnswers": [
+        "My tailor has just hemmed the pants."
+      ],
+      "exp": "'The tailor' (thợ may) là chủ ngữ số ít đi với 'has just + V3' ('hemmed' = lên lai quần). Có thể hoán đổi 'the' và 'my' ('My tailor has just hemmed the pants.'); 'pants' trong tiếng Anh-Mỹ nghĩa là quần dài.",
+      "trans": "Thợ may vừa mới lên lai quần cho mình xong.",
+      "tip": "'Hem' (/hɛm/) là động từ cực tiện khi đi sửa đồ: 'get my pants hemmed' = đi cắt gấu / lên lai quần."
+    },
+    {
+      "id": "pp_order_0123",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "how_long",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "how",
+        "long",
+        "owned",
+        "have",
+        "these",
+        "curtains",
+        "you",
+        "?"
+      ],
+      "a": "How long have you owned these curtains?",
+      "exp": "Câu hỏi khoảng thời gian: How long + have + S ('you') + V3 ('owned') + O ('these curtains')? Nhớ đảo 'have' lên trước chủ ngữ 'you'.",
+      "trans": "Bạn đã dùng bộ rèm cửa này bao lâu rồi?"
+    },
+    {
+      "id": "pp_order_0124",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "unfinished_time",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "with",
+        "caught",
+        "recently",
+        "up",
+        "old",
+        "friends",
+        "I've",
+        "three"
+      ],
+      "a": "I've caught up with three old friends recently.",
+      "altAnswers": [
+        "Recently, I've caught up with three old friends.",
+        "I've recently caught up with three old friends."
+      ],
+      "exp": "'Caught up with' (V3 của 'catch up with' = gặp gỡ/trò chuyện hỏi thăm sau thời gian xa cách). Trạng từ 'recently' linh hoạt đứng cuối câu, đầu câu (có phẩy), hoặc giữa 'I've' và 'caught'.",
+      "trans": "Gần đây mình đã gặp hàn huyên lại với ba người bạn cũ.",
+      "tip": "Cụm 'catch up with someone' là cách nói chuẩn Mỹ 100% thay cho cách nói cứng nhắc 'meet and talk about news'."
+    },
+    {
+      "id": "pp_order_0125",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "since_for",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "open",
+        "been",
+        "has",
+        "that",
+        "three",
+        "months",
+        "for",
+        "roastery"
+      ],
+      "a": "That roastery has been open for three months.",
+      "altAnswers": [
+        "For three months, that roastery has been open."
+      ],
+      "exp": "'Open' ở đây là tính từ ('đang mở cửa kinh doanh'), nên cần 'has been open' + 'for three months' (khoảng thời gian), không nói 'has opened for three months'.",
+      "trans": "Quán rang xay cà phê đó đã mở cửa được ba tháng rồi."
+    },
+    {
+      "id": "pp_order_0126",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "present_result",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "mounted",
+        "an",
+        "acoustic",
+        "panel",
+        "behind",
+        "his",
+        "monitor",
+        "Alex",
+        "has"
+      ],
+      "a": "Alex has mounted an acoustic panel behind his monitor.",
+      "altAnswers": [
+        "Behind his monitor, Alex has mounted an acoustic panel."
+      ],
+      "exp": "Diễn tả cập nhật góc làm việc tại nhà: S ('Alex') + has + V3 ('mounted' = gắn lên tường) + O ('an acoustic panel') + nơi chốn ('behind his monitor').",
+      "trans": "Alex đã gắn một tấm tiêu âm phía sau màn hình máy tính của anh ấy.",
+      "tip": "'Acoustic' (/əˈkuːstɪk/) dùng cho cả 'acoustic guitar' lẫn 'acoustic panel' (tấm tiêu âm cho phòng họp online đỡ vang)."
+    },
+    {
+      "id": "pp_order_0127",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "how_many",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "flashcards",
+        "many",
+        "how",
+        "made",
+        "far",
+        "so",
+        "have",
+        "you",
+        "?"
+      ],
+      "a": "How many flashcards have you made so far?",
+      "altAnswers": [
+        "So far, how many flashcards have you made?"
+      ],
+      "exp": "Câu hỏi số lượng tích lũy: 'How many flashcards + have + you + made + so far?'. 'So far' (cho đến lúc này) thường đứng cuối câu hỏi, cũng có thể đặt ở đầu câu kèm dấu phẩy.",
+      "trans": "Cho đến lúc này bạn đã làm được bao nhiêu thẻ từ vựng rồi?"
+    },
+    {
+      "id": "pp_order_0128",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "been_vs_gone",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "in",
+        "Busan",
+        "for",
+        "been",
+        "has",
+        "eight",
+        "days",
+        "Tuan"
+      ],
+      "a": "Tuan has been in Busan for eight days.",
+      "altAnswers": [
+        "For eight days, Tuan has been in Busan."
+      ],
+      "exp": "Chỉ việc đang lưu trú tại một thành phố trong một khoảng thời gian: 'has been IN Busan for eight days', không dùng 'to' khi đi kèm 'for + khoảng thời gian'.",
+      "trans": "Tuấn đã ở Busan được tám ngày rồi.",
+      "tip": "Nhớ nối âm nhẹ 'been in' thành /bɪn ɪn/ khi nói nhanh, và 'for eight' nối phụ âm /r/ thành /fər eɪt/."
+    },
+    {
+      "id": "pp_order_0129",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "yet_neg",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "picked",
+        "up",
+        "cleaning",
+        "dry",
+        "yet",
+        "haven't",
+        "my",
+        "I"
+      ],
+      "a": "I haven't picked up my dry cleaning yet.",
+      "altAnswers": [
+        "I haven't picked my dry cleaning up yet."
+      ],
+      "exp": "'Pick up' là cụm động từ tách được (separable phrasal verb) khi tân ngữ là cụm danh từ ('my dry cleaning'), nên cả 'picked up my dry cleaning' và 'picked my dry cleaning up' đều đúng chuẩn.",
+      "trans": "Mình vẫn chưa đi lấy đồ giặt khô nữa."
+    },
+    {
+      "id": "pp_order_0130",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "since_for",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "that",
+        "clinic",
+        "visited",
+        "we've",
+        "dental",
+        "2020",
+        "since",
+        "corner"
+      ],
+      "a": "We've visited that corner dental clinic since 2020.",
+      "altAnswers": [
+        "Since 2020, we've visited that corner dental clinic."
+      ],
+      "exp": "Trật tự bổ nghĩa danh từ: that + corner (vị trí) + dental (mục đích) + clinic (danh từ chính). 'Since 2020' chỉ mốc thời gian bắt đầu, có thể đảo lên đầu câu.",
+      "trans": "Tụi mình đã khám ở phòng khám nha khoa đầu góc phố đó từ năm 2020.",
+      "tip": "Trong tiếng Mỹ, danh từ 'corner' đặt ngay trước danh từ khác rất tự nhiên: corner bakery, corner pharmacy, corner dental clinic."
+    },
+    {
+      "id": "pp_order_0131",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "present_result",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "settled",
+        "parked",
+        "pollen",
+        "every",
+        "on",
+        "has",
+        "spring",
+        "motorbike"
+      ],
+      "a": "Spring pollen has settled on every parked motorbike.",
+      "exp": "Chủ ngữ không đếm được 'Spring pollen' (phấn hoa mùa xuân) đi với 'has' + V3 'settled' (= phủ/đọng xuống) + 'on every parked motorbike'.",
+      "trans": "Phấn hoa mùa xuân đã phủ lên mọi chiếc xe máy đang đậu."
+    },
+    {
+      "id": "pp_order_0132",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "life_experience",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "borrowed",
+        "from",
+        "board",
+        "four",
+        "games",
+        "we've",
+        "Elena"
+      ],
+      "a": "We've borrowed four board games from Elena.",
+      "exp": "Động từ 'borrow' đi với giới từ 'from' ('borrow something from someone' = mượn cái gì của ai). Đừng nhầm với 'lend ... to' (cho ai mượn).",
+      "trans": "Tụi mình đã mượn bốn bộ board game từ Elena rồi.",
+      "tip": "Phân biệt nhanh: 'borrow FROM' (mượn về phía mình) vs 'lend TO' (cho đi) — lỗi người Việt hay nhầm nhất khi nói chuyện với hàng xóm!"
+    },
+    {
+      "id": "pp_order_0133",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "just_already",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "smart",
+        "locks",
+        "installed",
+        "already",
+        "upstairs",
+        "management",
+        "has"
+      ],
+      "a": "Management has already installed smart locks upstairs.",
+      "altAnswers": [
+        "Management has installed smart locks upstairs already.",
+        "Upstairs, management has already installed smart locks.",
+        "Upstairs, management has installed smart locks already."
+      ],
+      "exp": "Trong tiếng Anh-Mỹ, 'Management' (ban quản lý chung cư) là danh từ tập hợp dùng không cần 'the' và chia số ít ('has'). 'Already' đứng giữa 'has' và 'installed' hoặc ở cuối câu đều đúng.",
+      "trans": "Ban quản lý đã lắp khóa thông minh ở tầng trên rồi."
+    },
+    {
+      "id": "pp_order_0134",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "how_long",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "known",
+        "each",
+        "have",
+        "long",
+        "how",
+        "other",
+        "your",
+        "parents",
+        "?"
+      ],
+      "a": "How long have your parents known each other?",
+      "exp": "Câu hỏi khoảng thời gian với động từ trạng thái 'know' (V3: 'known'): 'How long + have + your parents + known + each other?'.",
+      "trans": "Bố mẹ bạn đã quen biết nhau được bao lâu rồi?",
+      "tip": "Từ 'known' (/noʊn/) có chữ 'k' câm đầu từ và âm /n/ cuối rõ nét để không bị nhầm với 'know' (/noʊ/)."
+    },
+    {
+      "id": "pp_order_0135",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "how_much",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "oat",
+        "milk",
+        "much",
+        "how",
+        "bought",
+        "Omar",
+        "has",
+        "?"
+      ],
+      "a": "How much oat milk has Omar bought?",
+      "exp": "'Oat milk' (sữa yến mạch) là danh từ không đếm được nên đi với 'How much'. Chủ ngữ số ít 'Omar' đi với trợ động từ 'has' + V3 'bought'.",
+      "trans": "Omar đã mua bao nhiêu sữa yến mạch rồi?"
+    },
+    {
+      "id": "pp_order_0136",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "been_vs_gone",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "coworking",
+        "gone",
+        "that",
+        "to",
+        "has",
+        "space",
+        "downtown",
+        "Phuc"
+      ],
+      "a": "Phuc has gone to that downtown coworking space.",
+      "altAnswers": [
+        "Phuc has gone to that coworking space downtown."
+      ],
+      "exp": "'Has gone to' diễn tả Phúc đã đi tới không gian làm việc chung ở khu trung tâm và hiện đang ở đó. 'Downtown' có thể đứng trước ('downtown coworking space') hoặc sau ('coworking space downtown') đều tự nhiên.",
+      "trans": "Phúc đã đến không gian làm việc chung ở khu trung tâm đó rồi.",
+      "tip": "Trong tiếng Mỹ, 'downtown' (/ˌdaʊnˈtaʊn/) là khu trung tâm thương mại — khác với 'city center' trong tiếng Anh-Anh."
+    },
+    {
+      "id": "pp_order_0137",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "unfinished_time",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "speaking",
+        "improved",
+        "lately",
+        "has",
+        "pronunciation",
+        "my",
+        "partner's"
+      ],
+      "a": "My speaking partner's pronunciation has improved lately.",
+      "altAnswers": [
+        "Lately, my speaking partner's pronunciation has improved."
+      ],
+      "exp": "Sở hữu cách 'My speaking partner's pronunciation' (phát âm của bạn luyện nói cùng tôi) là chủ ngữ số ít đi với 'has improved'. 'Lately' (dạo gần đây) có thể đứng cuối hoặc đầu câu.",
+      "trans": "Dạo gần đây phát âm của bạn luyện nói cùng mình đã tiến bộ rõ."
+    },
+    {
+      "id": "pp_order_0138",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "ever_q",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "taken",
+        "train",
+        "overnight",
+        "ever",
+        "have",
+        "to",
+        "Hue",
+        "you",
+        "an",
+        "?"
+      ],
+      "a": "Have you ever taken an overnight train to Hue?",
+      "exp": "Mạo từ 'an' đứng trước tính từ bắt đầu bằng nguyên âm 'overnight' (/ˌoʊvərˈnaɪt/). Cấu trúc câu hỏi: 'Have you ever taken + an overnight train to Hue?'.",
+      "trans": "Bạn đã bao giờ đi tàu đêm ra Huế chưa?",
+      "tip": "'Overnight train' (tàu chạy qua đêm) là cụm chuẩn Mỹ; cũng dùng tương tự cho 'overnight bus' hay 'overnight flight'."
+    },
+    {
+      "id": "pp_order_0139",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "found",
+        "flea",
+        "a",
+        "lamp",
+        "at",
+        "that",
+        "market",
+        "vintage",
+        "I've"
+      ],
+      "a": "I've found a vintage lamp at that flea market.",
+      "altAnswers": [
+        "At that flea market, I've found a vintage lamp.",
+        "I've found that vintage lamp at a flea market.",
+        "At a flea market, I've found that vintage lamp."
+      ],
+      "exp": "'Found' là V3 của 'find' (find – found – found). Cụm danh từ: 'a vintage lamp' (chiếc đèn cổ điển) và 'that flea market' (chợ đồ cũ đó).",
+      "trans": "Mình đã tìm được một chiếc đèn cổ điển ở khu chợ đồ cũ đó."
+    },
+    {
+      "id": "pp_order_0140",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "irregular_v3",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "already",
+        "around",
+        "four",
+        "laps",
+        "run",
+        "has",
+        "pond",
+        "Rachel",
+        "the"
+      ],
+      "a": "Rachel has already run four laps around the pond.",
+      "altAnswers": [
+        "Rachel has run four laps around the pond already."
+      ],
+      "exp": "Động từ 'run' có V3 giống hệt V1: run – ran – run (đừng nhầm 'has ran'). 'Already' có thể đứng giữa 'has' và 'run' hoặc ở cuối câu.",
+      "trans": "Rachel đã chạy được bốn vòng quanh hồ rồi."
+    },
+    {
+      "id": "pp_order_0141",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "never",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "seen",
+        "this",
+        "fog",
+        "neighborhood",
+        "thick",
+        "never",
+        "has",
+        "such"
+      ],
+      "a": "This neighborhood has never seen such thick fog.",
+      "exp": "Cấu trúc 'such + tính từ + danh từ không đếm được' ('such thick fog' = sương mù dày đặc đến vậy). Chủ ngữ 'This neighborhood' chia số ít với 'has never seen'.",
+      "trans": "Khu phố này chưa bao giờ thấy sương mù dày đặc đến thế.",
+      "tip": "Người Mỹ rất thích dùng 'This city/neighborhood has never seen...' để nhấn mạnh sự việc hiếm gặp thay vì cứ dùng 'There has never been...'."
+    },
+    {
+      "id": "pp_order_0142",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "wh_question",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "which",
+        "episodes",
+        "podcast",
+        "you",
+        "recommended",
+        "neighbors",
+        "to",
+        "have",
+        "our",
+        "?"
+      ],
+      "a": "Which podcast episodes have you recommended to our neighbors?",
+      "altAnswers": [
+        "Which neighbors have you recommended our podcast episodes to?"
+      ],
+      "exp": "Câu hỏi Wh- với 'Which': 'Which podcast episodes' (tân ngữ) + have + S ('you') + V3 ('recommended') + 'to our neighbors'? Nhớ dùng 'recommend something TO someone'.",
+      "trans": "Bạn đã giới thiệu những tập podcast nào cho hàng xóm của tụi mình thế?"
+    },
+    {
+      "id": "pp_order_0143",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "still_neg",
+      "context": "daily_life",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "still",
+        "hallway",
+        "burned-out",
+        "hasn't",
+        "bulb",
+        "replaced",
+        "building",
+        "that",
+        "staff"
+      ],
+      "a": "Building staff still hasn't replaced that burned-out hallway bulb.",
+      "exp": "Trạng từ nhấn mạnh 'still' đứng TRƯỚC 'hasn't' ('still hasn't replaced'). Trong tiếng Anh-Mỹ, 'staff' là danh từ tập hợp thường chia số ít ('hasn't'). Trật tự tính từ: 'that burned-out hallway bulb' (bóng đèn hành lang bị cháy đó).",
+      "trans": "Nhân viên tòa nhà vẫn chưa thay bóng đèn hành lang bị cháy đó.",
+      "tip": "Ở Mỹ dùng 'burned-out bulb' (bóng đèn cháy) và 'staff' thường đi với động từ số ít ('Our staff has...')."
+    },
+    {
+      "id": "pp_order_0144",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "since_clause",
+      "context": "family_friends",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "much",
+        "closer",
+        "moved",
+        "we've",
+        "since",
+        "gotten",
+        "across",
+        "street",
+        "Hannah",
+        "the"
+      ],
+      "a": "We've gotten much closer since Hannah moved across the street.",
+      "altAnswers": [
+        "Since Hannah moved across the street, we've gotten much closer."
+      ],
+      "exp": "Mệnh đề chính dùng hiện tại hoàn thành ('We've gotten much closer'), mệnh đề sau 'since' dùng quá khứ đơn ('Hannah moved across the street'). Có thể đảo mệnh đề 'Since...' lên đầu câu kèm dấu phẩy.",
+      "trans": "Tụi mình đã trở nên thân thiết hơn nhiều kể từ khi Hannah chuyển sang ở bên kia đường."
+    },
+    {
+      "id": "pp_order_0145",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "still_neg",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "still",
+        "reimbursed",
+        "haven't",
+        "they",
+        "desk",
+        "lamp",
+        "me",
+        "for",
+        "new",
+        "my"
+      ],
+      "a": "They still haven't reimbursed me for my new desk lamp.",
+      "exp": "Cấu trúc 'still haven't + V3' kết hợp với 'reimburse someone FOR something' (hoàn tiền cho ai về khoản chi nào đó). Không bao giờ đặt 'still' sau 'haven't'.",
+      "trans": "Họ vẫn chưa hoàn tiền chiếc đèn bàn mới cho tôi.",
+      "tip": "'Reimburse' (/ˌriːɪmˈbɜːrs/) là từ công sở cực hữu ích khi nhắc công ty hoàn trả chi phí thiết bị làm việc từ xa."
+    },
+    {
+      "id": "pp_order_0146",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "superlative_ever",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "quietest",
+        "the",
+        "study",
+        "this",
+        "is",
+        "room",
+        "ever",
+        "I've",
+        "used"
+      ],
+      "a": "This is the quietest study room I've ever used.",
+      "altAnswers": [
+        "This study room is the quietest I've ever used."
+      ],
+      "exp": "Cấu trúc so sánh nhất + hiện tại hoàn thành với 'ever': 'This is the quietest study room (that) I've ever used.' Lược bỏ 'that' rất tự nhiên trong giao tiếp Mỹ.",
+      "trans": "Đây là phòng tự học yên tĩnh nhất mà mình từng dùng."
+    },
+    {
+      "id": "pp_order_0147",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "first_time",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "first",
+        "time",
+        "left",
+        "the",
+        "it's",
+        "my",
+        "I've",
+        "with",
+        "cat",
+        "neighbors"
+      ],
+      "a": "It's the first time I've left my cat with neighbors.",
+      "exp": "Sau 'It's the first time' bắt buộc dùng thì hiện tại hoàn thành ('I've left' — leave – left – left), kết hợp giới từ 'with' ('leave a pet with neighbors' = gửi thú cưng cho hàng xóm trông giúp).",
+      "trans": "Đây là lần đầu tiên mình gửi mèo cho hàng xóm trông giúp."
+    },
+    {
+      "id": "pp_order_0148",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "since_clause",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "slept",
+        "way",
+        "since",
+        "better",
+        "bought",
+        "blackout",
+        "we've",
+        "we",
+        "curtains"
+      ],
+      "a": "We've slept way better since we bought blackout curtains.",
+      "altAnswers": [
+        "Since we bought blackout curtains, we've slept way better."
+      ],
+      "exp": "Kết hợp hiện tại hoàn thành 'We've slept way better' (sleep – slept – slept) với mệnh đề mốc thời gian quá khứ đơn 'since we bought blackout curtains' (rèm chắn sáng). Có thể đảo mệnh đề 'Since...' ra đầu câu.",
+      "trans": "Tụi mình ngủ ngon hơn hẳn từ khi mua rèm chắn sáng.",
+      "tip": "'Blackout curtains' (/ˈblækaʊt ˈkɜːrtənz/) là từ chuẩn Mỹ cho rèm cản nắng/chắn sáng 100% trong phòng ngủ chung cư."
+    },
+    {
+      "id": "pp_order_0149",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "since_for",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "rainy",
+        "Saturday",
+        "had",
+        "this",
+        "a",
+        "block",
+        "hasn't",
+        "since",
+        "early",
+        "October"
+      ],
+      "a": "This block hasn't had a rainy Saturday since early October.",
+      "altAnswers": [
+        "Since early October, this block hasn't had a rainy Saturday."
+      ],
+      "exp": "Cấu trúc phủ định với động từ chính 'have' → 'hasn't had' (chủ ngữ số ít 'This block' = khu dãy phố này). 'Since early October' có thể đứng cuối hoặc đầu câu kèm dấu phẩy.",
+      "trans": "Khu phố này chưa có một ngày thứ Bảy nào mưa kể từ đầu tháng Mười."
+    },
+    {
+      "id": "pp_order_0150",
+      "type": "order",
+      "tag": "present_perf",
+      "subskill": "superlative_ever",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "coziest",
+        "indie",
+        "the",
+        "theater",
+        "Brooklyn",
+        "visited",
+        "I've",
+        "ever",
+        "is",
+        "that",
+        "in"
+      ],
+      "a": "That is the coziest indie theater in Brooklyn I've ever visited.",
+      "altAnswers": [
+        "That indie theater in Brooklyn is the coziest I've ever visited.",
+        "That is the coziest indie theater I've ever visited in Brooklyn.",
+        "That indie theater is the coziest in Brooklyn I've ever visited.",
+        "That indie theater is the coziest I've ever visited in Brooklyn.",
+        "In Brooklyn, that is the coziest indie theater I've ever visited.",
+        "In Brooklyn, that indie theater is the coziest I've ever visited."
+      ],
+      "exp": "Cấu trúc so sánh nhất + hiện tại hoàn thành với 'ever': 'That is the coziest indie theater in Brooklyn I've ever visited.' Cụm 'in Brooklyn' cũng có thể đặt cuối câu, đầu câu, hoặc gắn vào chủ ngữ 'That indie theater in Brooklyn'.",
+      "trans": "Đó là rạp phim độc lập ấm cúng nhất ở Brooklyn mà mình từng đến."
     }
   ]
 }

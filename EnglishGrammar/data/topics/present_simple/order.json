@@ -2404,6 +2404,1277 @@
       ],
       "exp": "'Equipment' (thiết bị/dụng cụ) là danh từ KHÔNG đếm được (không thêm '-s' thành 'equipments') nên cả hai động từ 'costs' và 'lasts' (với 'it') đều chia số ít. Liên từ 'yet' (nhưng/tuy nhiên) nối hai mệnh đề độc lập có dấu phẩy phía trước.",
       "trans": "Dụng cụ cắm trại chất lượng thường đắt hơn, nhưng lại dùng bền nhiều năm."
+    },
+    {
+      "id": "ps_order_0101",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "affirm_habit",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "door",
+        "fob",
+        "this",
+        "key",
+        "lobby",
+        "the",
+        "unlocks"
+      ],
+      "a": "This key fob unlocks the lobby door.",
+      "altAnswers": [
+        "The key fob unlocks this lobby door.",
+        "This lobby key fob unlocks the door.",
+        "The lobby key fob unlocks this door."
+      ],
+      "exp": "Trật tự câu khẳng định cơ bản: S ('This key fob' — thẻ từ này) + V-s ('unlocks') + O ('the lobby door' — cửa sảnh). Vì 'key fob' là số ít nên 'unlock' thêm '-s'.",
+      "trans": "Chiếc thẻ từ này mở cửa sảnh chung cư.",
+      "tip": "Ở chung cư Mỹ, 'key fob' (/kiː fɑːb/) là thẻ/chìa khóa từ nhỏ gắn móc khóa để quẹt mở cổng, thang máy hoặc gara."
+    },
+    {
+      "id": "ps_order_0102",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "there_be",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "mat",
+        "under",
+        "spare",
+        "is",
+        "a",
+        "there",
+        "key",
+        "the"
+      ],
+      "a": "There is a spare key under the mat.",
+      "altAnswers": [
+        "Under the mat, there is a spare key."
+      ],
+      "exp": "Cấu trúc 'There is + a/an + N số ít + cụm nơi chốn' giới thiệu sự tồn tại của một đồ vật ('a spare key' — chìa khóa dự phòng). Cụm nơi chốn 'Under the mat' cũng có thể đưa lên đầu câu để nhấn mạnh.",
+      "trans": "Có một chiếc chìa khóa dự phòng ở dưới tấm thảm chùi chân."
+    },
+    {
+      "id": "ps_order_0103",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "negative",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "doesn't",
+        "pork",
+        "food",
+        "this",
+        "truck",
+        "serve"
+      ],
+      "a": "This food truck doesn't serve pork.",
+      "exp": "Chủ ngữ số ít 'This food truck' đi với phủ định 'doesn't + V nguyên mẫu' ('doesn't serve'). Nhớ không thêm '-s' vào 'serve' khi đã có 'doesn't'.",
+      "trans": "Xe đồ ăn lưu động này không phục vụ thịt heo.",
+      "tip": "'Food truck' (xe bán đồ ăn đường phố) rất phổ biến ở các thành phố Mỹ, nhất là vào giờ trưa văn phòng và lễ hội cuối tuần."
+    },
+    {
+      "id": "ps_order_0104",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "to_be",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "bright",
+        "very",
+        "lounge",
+        "is",
+        "apartment",
+        "our"
+      ],
+      "a": "Our apartment lounge is very bright.",
+      "exp": "Cấu trúc S + to be + (very) + tính từ: 'Our apartment lounge' (số ít) + 'is' + 'very bright'. 'Apartment' đóng vai trò danh từ bổ nghĩa đứng trước 'lounge'.",
+      "trans": "Phòng sinh hoạt chung ở chung cư chúng tôi rất sáng sủa."
+    },
+    {
+      "id": "ps_order_0105",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "yn_question",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "free",
+        "tutoring",
+        "offer",
+        "center",
+        "does",
+        "the",
+        "?"
+      ],
+      "a": "Does the center offer free tutoring?",
+      "exp": "Câu hỏi Yes/No với chủ ngữ số ít 'the center' và động từ thường 'offer': 'Does + S + V nguyên mẫu + O?'.",
+      "trans": "Trung tâm đó có dạy kèm miễn phí không?",
+      "tip": "Câu hỏi Yes/No kết thúc bằng ngữ điệu đi LÊN ở cuối từ 'tutoring' (/ˈtuːtərɪŋ↗/)."
+    },
+    {
+      "id": "ps_order_0106",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "timetable",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "downtown",
+        "leaves",
+        "shuttle",
+        "the",
+        "at",
+        "noon"
+      ],
+      "a": "The downtown shuttle leaves at noon.",
+      "altAnswers": [
+        "At noon, the downtown shuttle leaves.",
+        "The shuttle leaves downtown at noon.",
+        "At noon, the shuttle leaves downtown."
+      ],
+      "exp": "Lịch chạy xe cố định dùng thì hiện tại đơn ('leaves'). Lưu ý 'downtown' có thể đứng trước 'shuttle' (tuyến xe trung tâm) hoặc sau 'leaves' (rời khỏi khu trung tâm).",
+      "trans": "Xe trung chuyển khu trung tâm rời bến vào lúc giữa trưa."
+    },
+    {
+      "id": "ps_order_0107",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "wh_question",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "cost",
+        "a",
+        "trim",
+        "does",
+        "how",
+        "much",
+        "?"
+      ],
+      "a": "How much does a trim cost?",
+      "exp": "Hỏi giá cả ở hiện tại đơn: 'How much + does + N số ít ('a trim' — tỉa tóc) + cost?'. Dùng 'does' vì 'a trim' là số ít và 'cost' là động từ thường.",
+      "trans": "Tỉa tóc tốn bao nhiêu tiền vậy?"
+    },
+    {
+      "id": "ps_order_0108",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "freq_adverb",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "always",
+        "helmet",
+        "a",
+        "Kevin",
+        "wears",
+        "bike"
+      ],
+      "a": "Kevin always wears a bike helmet.",
+      "exp": "Trạng từ tần suất 'always' đứng TRƯỚC động từ thường 'wears'. 'Bike helmet' là danh từ ghép (mũ bảo hiểm đi xe đạp).",
+      "trans": "Kevin luôn đội mũ bảo hiểm khi đi xe đạp.",
+      "tip": "Đọc nối mượt 'wears a' thành /wɛrz ə/, đừng quên bật âm /z/ ở cuối 'wears' trước khi nối sang 'a'."
+    },
+    {
+      "id": "ps_order_0109",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "negative",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "in",
+        "open",
+        "our",
+        "pool",
+        "doesn't",
+        "April"
+      ],
+      "a": "Our pool doesn't open in April.",
+      "altAnswers": [
+        "In April, our pool doesn't open."
+      ],
+      "exp": "Câu phủ định về lịch mở cửa hằng năm: 'Our pool' (số ít) + 'doesn't open' + 'in April'. Nhớ dùng giới từ 'in' trước tháng.",
+      "trans": "Hồ bơi khu chúng tôi không mở cửa vào tháng Tư."
+    },
+    {
+      "id": "ps_order_0110",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "affirm_habit",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "records",
+        "collects",
+        "vintage",
+        "uncle",
+        "vinyl",
+        "my"
+      ],
+      "a": "My uncle collects vintage vinyl records.",
+      "exp": "Thứ tự tính từ & danh từ ghép: 'vintage' (cổ điển) + 'vinyl' (chất liệu nhựa đĩa than) + 'records' (đĩa nhạc). Chủ ngữ số ít 'My uncle' nên 'collect' thêm '-s'.",
+      "trans": "Chú tôi sưu tầm các đĩa than cổ điển.",
+      "tip": "'Vinyl' phát âm là /ˈvaɪnəl/ (2 âm tiết, nhấn âm đầu, vần /aɪ/ như 'fine'), không đọc là 'vi-nin'."
+    },
+    {
+      "id": "ps_order_0111",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "spell_ies",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "balcony",
+        "dries",
+        "the",
+        "towels",
+        "on",
+        "Vy"
+      ],
+      "a": "Vy dries towels on the balcony.",
+      "altAnswers": [
+        "On the balcony, Vy dries towels."
+      ],
+      "exp": "'Dry' đổi 'y' thành 'i' + '-es' thành 'dries' với chủ ngữ số ít 'Vy'. Cụm giới từ 'on the balcony' (ngoài ban công) thường đặt cuối câu nhưng cũng có thể đảo lên đầu.",
+      "trans": "Vy phơi khăn tắm ngoài ban công."
+    },
+    {
+      "id": "ps_order_0112",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "yn_question",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "roommates",
+        "near",
+        "live",
+        "do",
+        "here",
+        "your",
+        "?"
+      ],
+      "a": "Do your roommates live near here?",
+      "exp": "Câu hỏi Yes/No với chủ ngữ số nhiều 'your roommates' và động từ thường 'live' cần 'Do' đứng đầu câu. Cụm 'near here' (gần đây) không có giới từ 'to' ở giữa.",
+      "trans": "Các bạn cùng phòng của cậu có sống gần đây không?",
+      "tip": "Cụm 'near here' (/nɪr hɪr/) nghe tự nhiên và thân mật khi hỏi đường hay hỏi chuyện hàng xóm — đừng nói nhầm thành 'near to here'."
+    },
+    {
+      "id": "ps_order_0113",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "stative_verb",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "really",
+        "sourdough",
+        "smells",
+        "fresh",
+        "that",
+        "bread"
+      ],
+      "a": "That sourdough bread smells really fresh.",
+      "altAnswers": [
+        "That sourdough bread really smells fresh."
+      ],
+      "exp": "'Smell' (có mùi) là động từ nối/trạng thái, đi trực tiếp với tính từ 'fresh' (không dùng trạng từ 'freshly'). Chủ ngữ 'That sourdough bread' là không đếm được nên 'smell' thêm '-s'.",
+      "trans": "Ổ bánh mì men tự nhiên đó thơm mùi tươi mới quá."
+    },
+    {
+      "id": "ps_order_0114",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "negative",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "don't",
+        "workers",
+        "noise",
+        "like",
+        "hallway",
+        "remote"
+      ],
+      "a": "Remote workers don't like hallway noise.",
+      "exp": "Chủ ngữ số nhiều 'Remote workers' (người làm việc từ xa) đi với 'don't like'. 'Hallway' bổ nghĩa cho 'noise' (tiếng ồn ngoài hành lang).",
+      "trans": "Những người làm việc từ xa không thích tiếng ồn ngoài hành lang.",
+      "tip": "Từ 'remote' nhấn âm hai: /rɪˈmoʊt/. Âm /t/ trong 'don't like' thường giữ nhẹ lại (glottal stop), không bật mạnh."
+    },
+    {
+      "id": "ps_order_0115",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "there_be",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "quiet",
+        "are",
+        "there",
+        "two",
+        "booths",
+        "upstairs",
+        "study"
+      ],
+      "a": "There are two quiet study booths upstairs.",
+      "altAnswers": [
+        "Upstairs, there are two quiet study booths.",
+        "There are two quiet upstairs study booths."
+      ],
+      "exp": "Dùng 'There are' với danh từ số nhiều 'two quiet study booths' (hai buồng học yên tĩnh). Trạng từ nơi chốn 'upstairs' đứng cuối câu hoặc đầu câu.",
+      "trans": "Có hai buồng học yên tĩnh ở trên lầu."
+    },
+    {
+      "id": "ps_order_0116",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "wh_question",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "stop",
+        "closest",
+        "where",
+        "the",
+        "is",
+        "bus",
+        "?"
+      ],
+      "a": "Where is the closest bus stop?",
+      "exp": "Câu hỏi vị trí với động từ to be 'is': 'Where is + chủ ngữ số ít ('the closest bus stop')?'. Không dùng 'does' trong câu chỉ có to be.",
+      "trans": "Trạm xe buýt gần nhất ở đâu vậy?"
+    },
+    {
+      "id": "ps_order_0117",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "spell_es",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "neatly",
+        "Leo",
+        "shirts",
+        "dress",
+        "presses"
+      ],
+      "a": "Leo presses dress shirts neatly.",
+      "altAnswers": [
+        "Leo neatly presses dress shirts."
+      ],
+      "exp": "'Press' (ủi/là phẳng quần áo ở tiệm giặt ủi) kết thúc bằng '-ss' nên chia 'presses' với chủ ngữ 'Leo'. Trạng từ cách thức 'neatly' có thể đứng cuối câu hoặc trước động từ chính.",
+      "trans": "Leo ủi áo sơ mi rất phẳng phiu gọn gàng.",
+      "tip": "Trong tiếng Mỹ, 'dress shirt' là áo sơ mi lịch sự mặc đi làm/dự tiệc, còn 'press a shirt' nghĩa là ủi phẳng bằng máy ép hoặc bàn ủi hơi."
+    },
+    {
+      "id": "ps_order_0118",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "affirm_habit",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "court",
+        "on",
+        "play",
+        "we",
+        "pickleball",
+        "this"
+      ],
+      "a": "We play pickleball on this court.",
+      "altAnswers": [
+        "On this court, we play pickleball."
+      ],
+      "exp": "Chủ ngữ 'We' dùng động từ nguyên mẫu 'play' + tên môn thể thao (KHÔNG có 'the' trước 'pickleball'). Giới từ đi với 'court' (sân chơi) là 'on'.",
+      "trans": "Chúng tôi chơi pickleball trên sân này."
+    },
+    {
+      "id": "ps_order_0119",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "to_be",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "packed",
+        "farmers",
+        "the",
+        "Saturday",
+        "always",
+        "market",
+        "is"
+      ],
+      "a": "The Saturday farmers market is always packed.",
+      "exp": "Trạng từ tần suất 'always' đứng SAU động từ to be 'is' và TRƯỚC tính từ 'packed' (đông nghịt người). 'Saturday farmers market' là cụm danh từ ghép số ít.",
+      "trans": "Chợ nông sản thứ Bảy lúc nào cũng đông nghịt.",
+      "tip": "Người Mỹ rất hay dùng 'packed' (/pækt/) thay cho 'very crowded' khi nói về quán xá, chợ, hay bãi đậu xe đông chật người."
+    },
+    {
+      "id": "ps_order_0120",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "negative",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "cover",
+        "charge",
+        "a",
+        "pub",
+        "doesn't",
+        "that"
+      ],
+      "a": "That pub doesn't charge a cover.",
+      "exp": "Chủ ngữ số ít 'That pub' + 'doesn't' + động từ nguyên mẫu 'charge' (thu phí). Cụm 'a cover' (viết gọn của 'cover charge') nghĩa là phí vào cửa quán nhạc/pub.",
+      "trans": "Quán pub đó không thu phí vào cửa."
+    },
+    {
+      "id": "ps_order_0121",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "facts",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "absorbs",
+        "fridge",
+        "soda",
+        "odors",
+        "bad",
+        "baking"
+      ],
+      "a": "Baking soda absorbs bad fridge odors.",
+      "exp": "Mẹo/sự thật đời sống dùng thì hiện tại đơn. 'Baking soda' (muối nở) là danh từ không đếm được nên động từ 'absorb' (hút mùi) thêm '-s' thành 'absorbs'.",
+      "trans": "Baking soda giúp hút mùi hôi trong tủ lạnh."
+    },
+    {
+      "id": "ps_order_0122",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "affirm_habit",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "split",
+        "the",
+        "bill",
+        "we",
+        "Wi-Fi",
+        "evenly"
+      ],
+      "a": "We split the Wi-Fi bill evenly.",
+      "altAnswers": [
+        "We evenly split the Wi-Fi bill."
+      ],
+      "exp": "Thói quen ở ghép với chủ ngữ 'We': 'split' (chia tiền) giữ nguyên mẫu. Trạng từ 'evenly' (chia đều) có thể đặt ở cuối câu hoặc ngay trước 'split'.",
+      "trans": "Chúng tôi chia đều hóa đơn tiền mạng Wi-Fi.",
+      "tip": "Động từ 'split' (/splɪt/) cực kỳ thông dụng khi ở chung nhà hoặc đi ăn cùng bạn ở Mỹ: 'split the rent', 'split the check', 'split the Wi-Fi bill'."
+    },
+    {
+      "id": "ps_order_0123",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "spell_es",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "and",
+        "juice",
+        "cart",
+        "mixes",
+        "corner",
+        "lime",
+        "Mai's",
+        "mango"
+      ],
+      "a": "Mai's corner cart mixes mango and lime juice.",
+      "altAnswers": [
+        "Mai's corner cart mixes lime and mango juice.",
+        "Mai's corner juice cart mixes mango and lime.",
+        "Mai's corner juice cart mixes lime and mango.",
+        "Mai's corner cart mixes mango juice and lime.",
+        "Mai's corner cart mixes lime juice and mango."
+      ],
+      "exp": "Động từ 'mix' tận cùng bằng '-x' nên chia số ít thành 'mixes' (đọc 2 âm tiết /ˈmɪksɪz/) theo chủ ngữ 'Mai's corner cart'. Hai danh từ 'mango' và 'lime' nối bằng 'and' có thể đổi chỗ cho nhau.",
+      "trans": "Xe nước góc phố của Mai pha nước ép xoài và chanh."
+    },
+    {
+      "id": "ps_order_0124",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "wh_question",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "tickets",
+        "repair",
+        "who",
+        "building",
+        "handles",
+        "online",
+        "?"
+      ],
+      "a": "Who handles online building repair tickets?",
+      "altAnswers": [
+        "Who handles building repair tickets online?"
+      ],
+      "exp": "Câu hỏi chủ ngữ với 'Who' không cần trợ động từ 'does', chia thẳng động từ số ít 'handles'. 'Online' có thể đứng trước cụm danh từ (phiếu yêu cầu trực tuyến) hoặc cuối câu (xử lý qua mạng).",
+      "trans": "Ai xử lý các phiếu yêu cầu sửa chữa tòa nhà trực tuyến vậy?",
+      "tip": "Từ 'handle' (/ˈhændəl/ — phụ trách, giải quyết) rất hay dùng thay cho 'deal with' hoặc 'solve' trong cả công việc lẫn chuyện chung cư."
+    },
+    {
+      "id": "ps_order_0125",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "freq_adverb",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "rarely",
+        "study",
+        "in",
+        "dorm",
+        "the",
+        "I",
+        "kitchen",
+        "loud"
+      ],
+      "a": "I rarely study in the loud dorm kitchen.",
+      "altAnswers": [
+        "In the loud dorm kitchen, I rarely study."
+      ],
+      "exp": "Trạng từ tần suất 'rarely' (hiếm khi) đứng trước động từ thường 'study', không dùng kèm 'don't'. 'Loud' là tính từ bổ nghĩa đứng trước danh từ ghép 'dorm kitchen'.",
+      "trans": "Tôi hiếm khi học bài trong gian bếp ký túc xá ồn ào."
+    },
+    {
+      "id": "ps_order_0126",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "timetable",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "express",
+        "at",
+        "leaves",
+        "last",
+        "PM",
+        "airport",
+        "our",
+        "the",
+        "10:15",
+        "corner"
+      ],
+      "a": "The last airport express leaves our corner at 10:15 PM.",
+      "altAnswers": [
+        "At 10:15 PM, the last airport express leaves our corner.",
+        "Our last airport express leaves the corner at 10:15 PM.",
+        "At 10:15 PM, our last airport express leaves the corner."
+      ],
+      "exp": "Lịch chạy chuyến xe cuối dùng hiện tại đơn ('leaves'). Cụm giờ 'at 10:15 PM' thường đặt cuối câu nhưng cũng có thể đảo lên đầu câu kèm dấu phẩy.",
+      "trans": "Chuyến xe buýt nhanh ra sân bay cuối cùng rời góc phố chúng tôi lúc 10 giờ 15 tối.",
+      "tip": "Cách đọc giờ Mỹ tự nhiên: '10:15 PM' đọc là 'ten fifteen PM' (/tɛn fɪfˈtiːn piːˈɛm/), ngắn gọn hơn nhiều so với 'a quarter past ten'."
+    },
+    {
+      "id": "ps_order_0127",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "negative",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "electronic",
+        "copy",
+        "store",
+        "keys",
+        "hardware",
+        "doesn't",
+        "car",
+        "that",
+        "local"
+      ],
+      "a": "That local hardware store doesn't copy electronic car keys.",
+      "exp": "Chủ ngữ số ít 'That local hardware store' (cửa hàng ngũ kim địa phương) đi với 'doesn't + V nguyên mẫu' ('copy'). 'Electronic' bổ nghĩa đứng trước 'car keys'.",
+      "trans": "Cửa hàng ngũ kim địa phương đó không đánh chìa khóa ô tô điện tử."
+    },
+    {
+      "id": "ps_order_0128",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "freq_adverb",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "every",
+        "lifts",
+        "downstairs",
+        "Noah",
+        "morning",
+        "other",
+        "weights"
+      ],
+      "a": "Noah lifts weights downstairs every other morning.",
+      "altAnswers": [
+        "Every other morning, Noah lifts weights downstairs.",
+        "Downstairs, Noah lifts weights every other morning.",
+        "Noah lifts weights every other morning downstairs."
+      ],
+      "exp": "Trật tự chuẩn của trạng ngữ là Nơi chốn ('downstairs') trước Thời gian ('every other morning'). Tuy nhiên cả hai trạng ngữ này đều linh hoạt đưa lên đầu câu khi nhấn mạnh.",
+      "trans": "Noah tập nâng tạ ở tầng dưới cách ngày một sáng."
+    },
+    {
+      "id": "ps_order_0129",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "spell_ies",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "market",
+        "on",
+        "skies",
+        "relies",
+        "our",
+        "clear",
+        "flea",
+        "and",
+        "sunshine",
+        "weekend"
+      ],
+      "a": "Our weekend flea market relies on clear skies and sunshine.",
+      "altAnswers": [
+        "Our weekend flea market relies on sunshine and clear skies."
+      ],
+      "exp": "'Rely on' (phụ thuộc vào) có phụ âm 'l' + 'y' nên đổi thành 'relies on' với chủ ngữ số ít 'Our weekend flea market'. Hai cụm 'clear skies' và 'sunshine' đảo chỗ cho nhau vẫn hoàn toàn tự nhiên.",
+      "trans": "Chợ trời cuối tuần của chúng tôi phụ thuộc vào bầu trời quang đãng và ánh nắng.",
+      "tip": "'Flea market' (/fliː ˈmɑːrkɪt/) là chợ trời/chợ đồ cũ ngoài trời rất phổ biến vào cuối tuần ở Mỹ; chú ý 'relies on' nối âm thành /rɪˈlaɪz ɑːn/."
+    },
+    {
+      "id": "ps_order_0130",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "yn_question",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "host",
+        "nights",
+        "neighbor",
+        "game",
+        "does",
+        "still",
+        "board",
+        "Sunday",
+        "your",
+        "?"
+      ],
+      "a": "Does your neighbor still host Sunday board game nights?",
+      "exp": "Câu hỏi Yes/No với trạng từ 'still' (vẫn còn): 'Does + S + still + V nguyên mẫu + O?'. 'Still' luôn đứng trước động từ thường 'host'.",
+      "trans": "Hàng xóm của cậu có còn tổ chức các buổi tối chơi board game vào Chủ nhật không?"
+    },
+    {
+      "id": "ps_order_0131",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "spell_es",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "barcode",
+        "flashes",
+        "reads",
+        "green",
+        "scanner",
+        "your",
+        "the",
+        "mailroom",
+        "when",
+        "it"
+      ],
+      "a": "The mailroom scanner flashes green when it reads your barcode.",
+      "altAnswers": [
+        "When it reads your barcode, the mailroom scanner flashes green.",
+        "Your mailroom scanner flashes green when it reads the barcode.",
+        "When it reads the barcode, your mailroom scanner flashes green.",
+        "When the mailroom scanner reads your barcode, it flashes green.",
+        "When your mailroom scanner reads the barcode, it flashes green."
+      ],
+      "exp": "Cả hai động từ đều chia hiện tại đơn số ít: 'flash' tận cùng '-sh' thành 'flashes', 'read' thành 'reads'. Mệnh đề 'when' có thể đứng sau hoặc đứng đầu câu kèm dấu phẩy.",
+      "trans": "Máy quét ở phòng nhận thư nháy đèn xanh khi nó đọc mã vạch của bạn.",
+      "tip": "Ở chung cư hiện đại tại Mỹ, 'mailroom' (/ˈmeɪlruːm/) là phòng chứa hộp thư và tủ bưu kiện — bạn quét mã vạch (barcode) trên điện thoại để mở ngăn tủ."
+    },
+    {
+      "id": "ps_order_0132",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "affirm_habit",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "books",
+        "and",
+        "month",
+        "my",
+        "trade",
+        "paperback",
+        "cousins",
+        "every",
+        "I"
+      ],
+      "a": "My cousins and I trade paperback books every month.",
+      "altAnswers": [
+        "Every month, my cousins and I trade paperback books."
+      ],
+      "exp": "Chủ ngữ ghép 'My cousins and I' (luôn đặt 'I' ở sau cho lịch sự) là số nhiều nên dùng 'trade' nguyên mẫu. Cụm thời gian 'every month' đứng cuối hoặc đầu câu.",
+      "trans": "Mấy anh chị em họ và tôi trao đổi sách bìa mềm với nhau mỗi tháng."
+    },
+    {
+      "id": "ps_order_0133",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "wh_question",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "mi",
+        "iced",
+        "which",
+        "tea",
+        "and",
+        "sells",
+        "jasmine",
+        "vendor",
+        "banh",
+        "?"
+      ],
+      "a": "Which vendor sells banh mi and iced jasmine tea?",
+      "altAnswers": [
+        "Which vendor sells iced jasmine tea and banh mi?",
+        "Which vendor sells banh mi and jasmine iced tea?",
+        "Which vendor sells jasmine iced tea and banh mi?"
+      ],
+      "exp": "Câu hỏi chủ ngữ bắt đầu bằng 'Which + N số ít' ('Which vendor') không dùng 'does', mà chia trực tiếp động từ số ít 'sells'. Hai món 'banh mi' và 'iced jasmine tea' có thể hoán đổi vị trí.",
+      "trans": "Người bán nào bán bánh mì và trà lài đá vậy?"
+    },
+    {
+      "id": "ps_order_0134",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "stative_verb",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "video",
+        "shade",
+        "good",
+        "matters",
+        "during",
+        "balcony",
+        "calls",
+        "afternoon",
+        "really"
+      ],
+      "a": "Good balcony shade really matters during afternoon video calls.",
+      "altAnswers": [
+        "During afternoon video calls, good balcony shade really matters.",
+        "Really good balcony shade matters during afternoon video calls.",
+        "During afternoon video calls, really good balcony shade matters."
+      ],
+      "exp": "'Matter' (quan trọng) là động từ trạng thái; 'shade' (bóng râm) là danh từ không đếm được nên chia số ít 'matters'. Trạng từ 'really' đứng ngay trước động từ để nhấn mạnh.",
+      "trans": "Bóng râm tốt ngoài ban công thật sự rất quan trọng trong các cuộc gọi video buổi chiều.",
+      "tip": "Dùng động từ 'matter' ('It really matters!') thay vì lặp mãi 'It is very important' sẽ giúp phần nói của bạn tự nhiên chuẩn Mỹ hơn nhiều."
+    },
+    {
+      "id": "ps_order_0135",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "there_be",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "behind",
+        "charging",
+        "there",
+        "library",
+        "free",
+        "the",
+        "four",
+        "printer",
+        "outlets",
+        "are"
+      ],
+      "a": "There are four free charging outlets behind the library printer.",
+      "altAnswers": [
+        "Behind the library printer, there are four free charging outlets."
+      ],
+      "exp": "Dùng 'There are' với cụm số nhiều 'four free charging outlets' (bốn ổ cắm sạc trống/miễn phí). Thứ tự bổ nghĩa: số đếm 'four' + tính từ 'free' + 'charging outlets'.",
+      "trans": "Có bốn ổ cắm sạc trống phía sau máy in của thư viện."
+    },
+    {
+      "id": "ps_order_0136",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "wh_question",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "take",
+        "how",
+        "does",
+        "to",
+        "a",
+        "long",
+        "rideshare",
+        "downtown",
+        "?"
+      ],
+      "a": "How long does a rideshare to downtown take?",
+      "exp": "Câu hỏi thời gian với chủ ngữ cụ thể 'a rideshare to downtown' (chuyến xe công nghệ vào trung tâm): 'How long + does + S + take?'. Động từ 'take' giữ nguyên mẫu ở cuối câu.",
+      "trans": "Đi xe công nghệ vào trung tâm mất bao lâu?",
+      "tip": "Từ 'rideshare' (/ˈraɪdʃɛr/) là từ tiếng Mỹ phổ biến chỉ dịch vụ xe công nghệ như Uber, Lyft hoặc Grab."
+    },
+    {
+      "id": "ps_order_0137",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "stative_verb",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "fabric",
+        "belongs",
+        "3C",
+        "bottle",
+        "extra",
+        "that",
+        "of",
+        "softener",
+        "apartment",
+        "to"
+      ],
+      "a": "That extra bottle of fabric softener belongs to apartment 3C.",
+      "exp": "'Belong to' (thuộc về) là động từ trạng thái không chia tiếp diễn. Chủ ngữ chính 'That extra bottle' là số ít nên dùng 'belongs to'.",
+      "trans": "Chai nước xả vải dư đó là của căn hộ 3C."
+    },
+    {
+      "id": "ps_order_0138",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "negative",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "gym",
+        "open",
+        "allow",
+        "or",
+        "our",
+        "bare",
+        "doesn't",
+        "sandals",
+        "building",
+        "feet"
+      ],
+      "a": "Our building gym doesn't allow bare feet or open sandals.",
+      "altAnswers": [
+        "Our building gym doesn't allow open sandals or bare feet."
+      ],
+      "exp": "Trong câu phủ định liệt kê hai thứ bị cấm, ta dùng 'or' (không dùng 'and'): 'doesn't allow bare feet or open sandals'. Hai cụm danh từ nối bằng 'or' có thể đổi vị trí cho nhau.",
+      "trans": "Phòng tập của tòa nhà chúng tôi không cho phép đi chân trần hay mang dép hở mũi.",
+      "tip": "Cẩn thận quy tắc phủ định: tiếng Việt nói 'không cho phép A và B', nhưng tiếng Anh chuẩn dùng 'doesn't allow A or B'!"
+    },
+    {
+      "id": "ps_order_0139",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "freq_adverb",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "Portland",
+        "it",
+        "before",
+        "freezes",
+        "overnight",
+        "November",
+        "in",
+        "seldom"
+      ],
+      "a": "It seldom freezes overnight in Portland before November.",
+      "altAnswers": [
+        "Before November, it seldom freezes overnight in Portland.",
+        "Before November, it seldom freezes in Portland overnight.",
+        "In Portland, it seldom freezes overnight before November.",
+        "It seldom freezes in Portland overnight before November.",
+        "It seldom freezes overnight before November in Portland.",
+        "In Portland, before November, it seldom freezes overnight.",
+        "Before November, in Portland, it seldom freezes overnight."
+      ],
+      "exp": "'Seldom' (hiếm khi) đứng trước động từ thường 'freezes' và mang sẵn nghĩa phủ định nên không dùng 'doesn't'. Các cụm nơi chốn 'in Portland' và thời gian 'before November' có thể linh hoạt thay đổi vị trí.",
+      "trans": "Ở Portland, trời hiếm khi đóng băng qua đêm trước tháng Mười Một."
+    },
+    {
+      "id": "ps_order_0140",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "timetable",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "sets",
+        "6:00",
+        "Friday",
+        "guitar",
+        "at",
+        "begin",
+        "PM",
+        "every",
+        "acoustic"
+      ],
+      "a": "Acoustic guitar sets begin at 6:00 PM every Friday.",
+      "altAnswers": [
+        "Every Friday, acoustic guitar sets begin at 6:00 PM.",
+        "Acoustic guitar sets begin every Friday at 6:00 PM.",
+        "At 6:00 PM every Friday, acoustic guitar sets begin.",
+        "Every Friday at 6:00 PM, acoustic guitar sets begin."
+      ],
+      "exp": "Chủ ngữ số nhiều 'Acoustic guitar sets' (các suất diễn guitar acoustic) đi với động từ nguyên mẫu 'begin'. Giờ cụ thể dùng 'at 6:00 PM', lịch lặp dùng 'every Friday'.",
+      "trans": "Các suất diễn guitar acoustic bắt đầu lúc 6 giờ tối mỗi thứ Sáu."
+    },
+    {
+      "id": "ps_order_0141",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "spell_ies",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "plumbing",
+        "crew",
+        "urgent",
+        "always",
+        "messages",
+        "maintenance",
+        "to",
+        "quickly",
+        "the",
+        "replies"
+      ],
+      "a": "The maintenance crew always replies quickly to urgent plumbing messages.",
+      "altAnswers": [
+        "The maintenance crew always replies to urgent plumbing messages quickly.",
+        "The maintenance crew always quickly replies to urgent plumbing messages."
+      ],
+      "exp": "Trong tiếng Anh Mỹ, danh từ tập hợp 'The maintenance crew' (đội bảo trì) thường chia số ít: 'replies' (từ 'reply' đổi 'y' → 'ies'). Trạng từ 'quickly' có thể đứng sau 'replies' hoặc cuối câu.",
+      "trans": "Đội bảo trì luôn phản hồi nhanh các tin nhắn khẩn về đường ống nước.",
+      "tip": "Từ 'plumbing' (/ˈplʌmɪŋ/ — hệ thống ống nước) có chữ 'b' hoàn toàn CÂM, giống 'plumber' (/ˈplʌmər/) và 'climb' (/klaɪm/)."
+    },
+    {
+      "id": "ps_order_0142",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "short_agreement",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "does",
+        "porch",
+        "and",
+        "cookouts",
+        "so",
+        "Ken",
+        "weekend",
+        "loves",
+        "Hannah"
+      ],
+      "a": "Ken loves weekend porch cookouts, and so does Hannah.",
+      "altAnswers": [
+        "Hannah loves weekend porch cookouts, and so does Ken."
+      ],
+      "exp": "Mệnh đề đồng tình khẳng định với động từ thường 'loves': ', and so does + S số ít'. Vì cả 'Ken' và 'Hannah' đều là tên riêng số ít nên hai tên có thể hoán đổi cho nhau.",
+      "trans": "Ken rất thích tiệc nướng cuối tuần ngoài hiên, và Hannah cũng vậy."
+    },
+    {
+      "id": "ps_order_0143",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "tricky_singular",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "dollars",
+        "of",
+        "local",
+        "twelve",
+        "every",
+        "at",
+        "jar",
+        "costs",
+        "single",
+        "stall",
+        "honey",
+        "this"
+      ],
+      "a": "Every single jar of local honey at this stall costs twelve dollars.",
+      "altAnswers": [
+        "At this stall, every single jar of local honey costs twelve dollars.",
+        "Every single jar of local honey costs twelve dollars at this stall.",
+        "Every single jar of honey at this local stall costs twelve dollars.",
+        "At this local stall, every single jar of honey costs twelve dollars.",
+        "Every single jar of honey costs twelve dollars at this local stall."
+      ],
+      "exp": "'Every single + N số ít' ('Every single jar') nhấn mạnh từng hũ một và luôn đi với động từ số ít 'costs'. Cụm nơi chốn 'at this stall' có thể đưa lên đầu câu kèm dấu phẩy.",
+      "trans": "Mỗi hũ mật ong địa phương ở gian hàng này đều có giá mười hai đô la.",
+      "tip": "Thêm 'single' sau 'every' ('every single jar', 'every single day') tạo sắc thái nhấn mạnh tự nhiên 'từng cái một / không sót cái nào'."
+    },
+    {
+      "id": "ps_order_0144",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "uncountable_subj",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "hallway",
+        "rarely",
+        "bothers",
+        "from",
+        "teammates",
+        "noise",
+        "headphones",
+        "noise-canceling",
+        "repairs",
+        "background",
+        "wearing"
+      ],
+      "a": "Background noise from hallway repairs rarely bothers teammates wearing noise-canceling headphones.",
+      "exp": "Chủ ngữ chính là 'Background noise' (tạp âm nền — danh từ KHÔNG đếm được, số ít), đừng bị danh từ số nhiều 'repairs' đứng gần đánh lừa! Trạng từ 'rarely' đứng trước động từ số ít 'bothers'.",
+      "trans": "Tiếng ồn nền từ việc sửa chữa ngoài hành lang hiếm khi làm phiền đồng đội đang đeo tai nghe chống ồn."
+    },
+    {
+      "id": "ps_order_0145",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "tricky_singular",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "marker",
+        "those",
+        "working",
+        "two",
+        "of",
+        "neither",
+        "study",
+        "library",
+        "a",
+        "has",
+        "rooms",
+        "whiteboard"
+      ],
+      "a": "Neither of those two library study rooms has a working whiteboard marker.",
+      "exp": "Trong ngữ pháp chuẩn, 'Neither of + N số nhiều' (cả hai đều không) chia động từ số ít: 'has'. Không dùng thêm 'doesn't' vì 'neither' đã mang nghĩa phủ định.",
+      "trans": "Không phòng học nào trong hai phòng học thư viện đó có bút viết bảng còn mực.",
+      "tip": "Khi nói 'bút còn viết được / máy còn chạy tốt', người Mỹ rất hay dùng tính từ 'working' trước danh từ: 'a working marker', 'a working outlet'."
+    },
+    {
+      "id": "ps_order_0146",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "freq_adverb",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "patio",
+        "ever",
+        "I",
+        "lock",
+        "forget",
+        "before",
+        "window",
+        "hardly",
+        "trips",
+        "to",
+        "every",
+        "long"
+      ],
+      "a": "Before long trips, I hardly ever forget to lock every patio window.",
+      "altAnswers": [
+        "I hardly ever forget to lock every patio window before long trips."
+      ],
+      "exp": "'Hardly ever' (hầu như không bao giờ) đứng giữa chủ ngữ 'I' và động từ thường 'forget'. 'Forget to + V' mang nghĩa quên làm việc cần làm ('to lock every patio window').",
+      "trans": "Trước những chuyến đi dài, tôi hầu như không bao giờ quên khóa mọi cửa sổ hướng ra sân hiên."
+    },
+    {
+      "id": "ps_order_0147",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "there_be",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "Saturday",
+        "short",
+        "there",
+        "outside",
+        "is",
+        "line",
+        "barbershop",
+        "mornings",
+        "a",
+        "always",
+        "on",
+        "the"
+      ],
+      "a": "There is always a short line outside the barbershop on Saturday mornings.",
+      "altAnswers": [
+        "On Saturday mornings, there is always a short line outside the barbershop.",
+        "Outside the barbershop, there is always a short line on Saturday mornings.",
+        "There is always a short line on Saturday mornings outside the barbershop."
+      ],
+      "exp": "Cấu trúc 'There is + always + a/an + N số ít' ('a short line' — hàng chờ ngắn). Trong tiếng Anh Mỹ dùng 'line' (không dùng 'queue'). Hai cụm nơi chốn và thời gian có thể đổi thứ tự linh hoạt.",
+      "trans": "Vào sáng thứ Bảy lúc nào cũng có một hàng chờ ngắn bên ngoài tiệm cắt tóc."
+    },
+    {
+      "id": "ps_order_0148",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "facts",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "calories",
+        "around",
+        "walking",
+        "thirty",
+        "neighborhood",
+        "burns",
+        "of",
+        "one",
+        "minutes",
+        "fifty",
+        "brisk",
+        "hundred"
+      ],
+      "a": "Thirty minutes of brisk neighborhood walking burns around one hundred fifty calories.",
+      "exp": "Khoảng thời gian xem như một hoạt động/đơn vị duy nhất ('Thirty minutes of brisk neighborhood walking') chia động từ SỐ ÍT: 'burns'. Trong tiếng Mỹ chuẩn, '150' đọc là 'one hundred fifty' (không cần 'and').",
+      "trans": "Ba mươi phút đi bộ nhanh quanh khu phố đốt cháy khoảng một trăm năm mươi calo.",
+      "tip": "Từ 'brisk' (/brɪsk/ — nhanh, dứt khoát, phấn chấn) cực hay dùng với 'walk' ('a brisk walk' = đi bộ nhanh tập thể dục) hoặc thời tiết mát se lạnh ('brisk air')."
+    },
+    {
+      "id": "ps_order_0149",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "uncountable_subj",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "two",
+        "our",
+        "roof",
+        "from",
+        "garden",
+        "fills",
+        "spring",
+        "sloped",
+        "rainwater",
+        "every",
+        "barrels",
+        "apartment"
+      ],
+      "a": "Rainwater from our sloped apartment roof fills two garden barrels every spring.",
+      "altAnswers": [
+        "Every spring, rainwater from our sloped apartment roof fills two garden barrels."
+      ],
+      "exp": "'Rainwater' (nước mưa) là danh từ KHÔNG đếm được nên động từ chia số ít 'fills'. Cụm 'sloped apartment roof' có tính từ 'sloped' (dốc/nghiêng) đứng trước danh từ ghép 'apartment roof'.",
+      "trans": "Nước mưa từ mái dốc chung cư chúng tôi chảy đầy hai thùng tưới vườn vào mỗi mùa xuân."
+    },
+    {
+      "id": "ps_order_0150",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "short_agreement",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "neither",
+        "loud",
+        "don't",
+        "throw",
+        "and",
+        "we",
+        "upstairs",
+        "weeknight",
+        "neighbors",
+        "my",
+        "parties",
+        "do"
+      ],
+      "a": "My upstairs neighbors don't throw loud weeknight parties, and neither do we.",
+      "altAnswers": [
+        "We don't throw loud weeknight parties, and neither do my upstairs neighbors.",
+        "My neighbors upstairs don't throw loud weeknight parties, and neither do we.",
+        "We don't throw loud weeknight parties, and neither do my neighbors upstairs."
+      ],
+      "exp": "Mệnh đề đồng tình phủ định: ', and neither + do/does + S'. Vì cả 'My upstairs neighbors' và 'we' đều số nhiều (cùng đi với 'don't' và 'do'), hai chủ ngữ có thể đổi vị trí cho nhau mà vẫn chuẩn ngữ pháp.",
+      "trans": "Hàng xóm tầng trên của tôi không tổ chức tiệc ồn ào vào tối ngày thường, và chúng tôi cũng không.",
+      "tip": "Trong tiếng Mỹ, người ta nói 'throw a party' (tổ chức tiệc) và 'weeknight' (tối các ngày trong tuần từ thứ Hai đến thứ Năm/Sáu) rất tự nhiên trong lời nói."
     }
   ]
 }

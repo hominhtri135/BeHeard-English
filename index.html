@@ -1326,7 +1326,7 @@
           <div class="hero-kpi">
             <span class="hero-kpi-icon" aria-hidden="true">✅</span>
             <div class="hero-kpi-text">
-              <div class="hero-kpi-value" id="kpi-total-questions">5.600</div>
+              <div class="hero-kpi-value" id="kpi-total-questions">8.400</div>
               <div class="hero-kpi-label">Câu hỏi đã kiểm duyệt</div>
             </div>
           </div>
@@ -1455,7 +1455,7 @@
               'Speaking tips & giải thích tiếng Việt'
             ],
             fallbackStats: {
-              totalQuestions: 5600,
+              totalQuestions: 8400,
               topics: 14,
               modes: 4,
               phase1Target: 2800,
@@ -1717,6 +1717,22 @@
         return parts.join(' · ') || 'Sẵn sàng luyện tập';
       }
 
+      function getMilestoneBadge(stats) {
+        if (stats.longTermTarget > 0 && stats.totalQuestions >= stats.longTermTarget) {
+          return '✓ 100% Hoàn thành';
+        }
+        if (stats.phase1Target > 0 && stats.totalQuestions >= stats.phase1Target) {
+          const phaseNum = Math.floor(stats.totalQuestions / stats.phase1Target);
+          return `✓ Đạt Phase ${phaseNum}`;
+        }
+        const slots = stats.topics > 0 && stats.modes > 0 ? stats.topics * stats.modes : 0;
+        const perMode = slots > 0 ? Math.floor(stats.totalQuestions / slots) : 0;
+        if (perMode >= 50) {
+          return `✓ Mốc ${formatNumber(perMode)}/mode`;
+        }
+        return '';
+      }
+
       function renderStatsPanelHtml(project, stats) {
         const hasTarget = stats.longTermTarget > 0;
         const rawPct = hasTarget ? (stats.totalQuestions / stats.longTermTarget) * 100 : 0;
@@ -1724,7 +1740,7 @@
         const pctLabel = clampedPct > 0 && clampedPct < 1
           ? clampedPct.toFixed(1)
           : String(Math.round(clampedPct));
-        const phase1Reached = stats.phase1Target > 0 && stats.totalQuestions >= stats.phase1Target;
+        const milestoneBadge = getMilestoneBadge(stats);
         const sourceText = stats.isLive
           ? 'Trực tiếp'
           : (isFileProtocol ? 'Dự phòng (file://)' : 'Dự phòng');
@@ -1761,7 +1777,7 @@
               <div class="progress-box">
                 <div class="progress-top">
                   <span class="progress-label">Tiến độ dài hạn</span>
-                  ${phase1Reached ? `<span class="phase-pill">✓ Đạt Phase 1</span>` : ''}
+                  ${milestoneBadge ? `<span class="phase-pill">${escapeHtml(milestoneBadge)}</span>` : ''}
                 </div>
                 <div
                   class="progress-track"

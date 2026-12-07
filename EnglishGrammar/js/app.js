@@ -215,6 +215,7 @@ function computeSetupSummary() {
   let estimatedPool = 0;
   let isApprox = false;
   let unseenRemaining = 0;
+  const modeAvail = { mc: 0, order: 0, fill: 0, error: 0 };
   const warnings = [];
 
   for (const tid of selectedTopics) {
@@ -224,6 +225,7 @@ function computeSetupSummary() {
       const modeMeta = t.modes?.[m];
       if (!modeMeta || modeMeta.available === false) continue;
       const est = estimateTopicModePool(modeMeta, s, state.progress, tid, m, totalContexts);
+      modeAvail[m] = (modeAvail[m] || 0) + est.count;
       estimatedPool += est.count;
       if (est.isApprox) isApprox = true;
 
@@ -271,6 +273,7 @@ function computeSetupSummary() {
     topicCount: selectedTopics.length,
     modeCount: enabledModes.length,
     modeQuotas,
+    modeAvail,
     plannedTotal,
     estimatedPool,
     isApprox,
@@ -372,6 +375,7 @@ function renderSetup() {
   renderCountControls(dom.countControls, {
     settings: state.settings,
     modeQuotas: summary.modeQuotas,
+    modeAvail: summary.modeAvail,
   });
 
   renderContextPills(dom.contextPills, {
@@ -1448,7 +1452,10 @@ function bindEvents() {
         const numEl = row.querySelector('[data-action="per-mode-input"]');
         const rngEl = row.querySelector('[data-action="per-mode-slider"]');
         if (numEl && numEl !== el) numEl.value = String(n);
-        if (rngEl && rngEl !== el) rngEl.value = String(Math.min(50, n));
+        if (rngEl && rngEl !== el) {
+          const sliderMax = Number(rngEl.max) || 200;
+          rngEl.value = String(Math.min(sliderMax, n));
+        }
       }
       const summary = computeSetupSummary();
       renderSummaryBar(dom.summaryBar, { summary, settings: state.settings });

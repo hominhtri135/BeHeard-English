@@ -370,11 +370,13 @@ await suite('2. quiz-engine (unlimited topics, quotas, filters, distributions, u
     assert.deepEqual(split21, { mc: 6, order: 5, fill: 5, error: 5 });
 
     // 1 topic x 1 mode -> request above pool size auto-clamps to pool length + 1 warning
-    const psMcLen = allPools['present_simple:mc'].length;
+    // (computeModeQuotas caps per_mode at 200, so slice to 150 if bank grows >= 200/mode)
+    const psMcFull = allPools['present_simple:mc'];
     const psFillLen = allPools['present_simple:fill'].length;
-    const reqPerMode = psMcLen + 70;
+    const perModePool = psMcFull.length < 200 ? psMcFull : psMcFull.slice(0, 150);
+    const reqPerMode = Math.min(200, perModePool.length + 50);
     const clampedPerMode = buildQuiz({
-      pools: allPools,
+      pools: { 'present_simple:mc': perModePool },
       config: {
         selectedTopics: ['present_simple'],
         enabledModes: ['mc'],
@@ -385,11 +387,17 @@ await suite('2. quiz-engine (unlimited topics, quotas, filters, distributions, u
       rng: mulberry32(7),
     });
     assert.equal(clampedPerMode.requestedTotal, reqPerMode);
-    assert.equal(clampedPerMode.actualTotal, psMcLen);
+    assert.equal(clampedPerMode.actualTotal, perModePool.length);
     assert.equal(clampedPerMode.warnings.length, 1);
 
+    // Requests above the 200/mode engine cap are clamped to 200
+    assert.deepEqual(
+      computeModeQuotas({ enabledModes: ['mc'], countMode: 'per_mode', perModeCounts: { mc: 250 } }),
+      { mc: 200 }
+    );
+
     // 1 topic x 2 modes -> request above both pools auto-clamps to sum + 2 warnings
-    const reqTotal = Math.max(psMcLen, psFillLen) * 2 + 50;
+    const reqTotal = Math.max(psMcFull.length, psFillLen) * 2 + 50;
     const clampedTotal = buildQuiz({
       pools: allPools,
       config: {
@@ -402,7 +410,7 @@ await suite('2. quiz-engine (unlimited topics, quotas, filters, distributions, u
       rng: mulberry32(8),
     });
     assert.equal(clampedTotal.requestedTotal, reqTotal);
-    assert.equal(clampedTotal.actualTotal, psMcLen + psFillLen);
+    assert.equal(clampedTotal.actualTotal, psMcFull.length + psFillLen);
     assert.equal(clampedTotal.warnings.length, 2);
   });
 

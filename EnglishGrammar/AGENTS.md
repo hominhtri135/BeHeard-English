@@ -1,6 +1,6 @@
 # AGENTS.md — EnglishGrammar (`Grammar Master`)
 
-> **Phạm vi:** Dự án con độc lập **Grammar Master (v2)** — luyện ngữ pháp tiếng Anh Mỹ giao tiếp (`A1–B1`), **14 chủ đề × 4 chế độ** (`mc`, `order`, `fill`, `error`), hiện có **5.600 câu** (Phase 2: 100/mode, **20%** mục tiêu dài hạn **28.000 câu** = 500/mode).
+> **Phạm vi:** Dự án con độc lập **Grammar Master (v2)** — luyện ngữ pháp tiếng Anh Mỹ giao tiếp (`A1–B1`), **14 chủ đề × 4 chế độ** (`mc`, `order`, `fill`, `error`), hiện có **8.400 câu** (Phase 3: 150/mode, **30%** mục tiêu dài hạn **28.000 câu** = 500/mode).
 > **Kế thừa:** Tuân thủ toàn bộ 6 luật gốc trong [`../AGENTS.md`](../AGENTS.md).
 
 ## Bảng Định Tuyến Đọc Tài Liệu

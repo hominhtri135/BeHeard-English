@@ -1971,6 +1971,978 @@
       "exp": "Bị động với 'get' ('got + V3') cực kỳ phổ biến khi kể sự cố ngoài ý muốn trong quá khứ ('last night'). 'got deleted' nghĩa là 'lỡ bị xóa mất'. 'was deleting' là chủ động, còn 'got delete/deleting' sai dạng phân từ.",
       "trans": "Ôi không — bản thu podcast thô của mình tối qua lỡ bị xóa mất trước khi mình kịp xuất bản sao lưu.",
       "tip": "Người Mỹ rất hay dùng 'got + V3' cho sự cố công nghệ/đời sống: 'My file got deleted', 'My account got locked', 'My phone got soaked!'"
+    },
+    {
+      "id": "pasv_mc_0101",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "present_passive",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A fresh six-digit pickup code ____ to your phone every time a courier scans a box into our apartment locker.",
+      "opts": [
+        "is texted",
+        "texts",
+        "was texted",
+        "is texting"
+      ],
+      "a": "A",
+      "exp": "Diễn tả quy trình lặp lại tự động mỗi lần giao hàng ('every time') nên dùng bị động Hiện tại đơn: 'is + V3'. Chủ ngữ 'a fresh six-digit pickup code' là số ít và nhận hành động nên chọn 'is texted'. 'texts' và 'is texting' là chủ động, còn 'was texted' dùng cho quá khứ.",
+      "trans": "Một mã nhận hàng sáu chữ số mới được nhắn về điện thoại của bạn mỗi khi nhân viên giao hàng quét kiện vào tủ khóa chung cư.",
+      "tip": "Đuôi '-ed' sau âm /t/ trong 'texted' đọc thêm một âm tiết là /ɪd/: /ˈtɛkstɪd/ (không nuốt thành 'text')."
+    },
+    {
+      "id": "pasv_mc_0102",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "past_passive",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Did you pick up Mom's silk ao dai from the dry cleaners?\nB: Yes, it ____ and pressed by noon yesterday, and it looks spotless.",
+      "opts": [
+        "steamed",
+        "was steamed",
+        "is steamed",
+        "were steamed"
+      ],
+      "a": "B",
+      "exp": "Có mốc thời gian quá khứ rõ ràng 'by noon yesterday' và chủ ngữ số ít 'it' (chiếc áo dài lụa) chịu tác động nên dùng bị động Quá khứ đơn: 'was steamed'. Lưu ý không dùng 'were' cho chủ ngữ số ít và tránh quên 'was' thành câu chủ động 'steamed'.",
+      "trans": "A: Bạn lấy áo dài lụa của mẹ ở tiệm giặt khô về chưa?\nB: Rồi, áo được hấp hơi và là phẳng xong trước trưa hôm qua, nhìn sạch tinh luôn."
+    },
+    {
+      "id": "pasv_mc_0103",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "present_passive",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "At that tiny neighborhood bun cha spot, the seasoned pork patties ____ over real charcoal every morning.",
+      "opts": [
+        "is grilled",
+        "grill",
+        "are grilled",
+        "are grilling"
+      ],
+      "a": "C",
+      "exp": "Thói quen hằng ngày ('every morning') với chủ ngữ số nhiều 'the seasoned pork patties' (những miếng chả thịt tẩm ướp) cần bị động Hiện tại đơn 'are + V3' → 'are grilled'. Người Việt hay nhầm chia 'is grilled' vì nhìn nhầm danh từ đứng gần hoặc thiếu 'are'.",
+      "trans": "Ở quán bún chả nhỏ trong khu phố đó, những miếng chả thịt tẩm ướp được nướng trên than hoa thật mỗi sáng.",
+      "tip": "Đuôi '-ed' của 'grilled' đứng sau âm hữu thanh /l/ nên đọc là /d/ (/ɡrɪld/), không đọc thành /ɪd/ ('gril-lịt')."
+    },
+    {
+      "id": "pasv_mc_0104",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "past_passive",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "The torn cork bulletin board in our coworking lounge ____ with a sleek magnetic one last Thursday.",
+      "opts": [
+        "replaced",
+        "is replaced",
+        "were replaced",
+        "was replaced"
+      ],
+      "a": "D",
+      "exp": "Hành động đã hoàn tất trong quá khứ ('last Thursday') với chủ ngữ số ít 'the torn cork bulletin board' (tấm bảng tin bằng gỗ bần bị rách) dùng bị động Quá khứ đơn 'was replaced'. 'replaced' thiếu 'was' sẽ biến thành câu chủ động sai nghĩa.",
+      "trans": "Tấm bảng tin gỗ bần bị rách ở phòng sinh hoạt chung của không gian làm việc đã được thay bằng bảng nam châm gọn đẹp vào thứ Năm tuần trước."
+    },
+    {
+      "id": "pasv_mc_0105",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "future_passive",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: The dorm laundry card reader is jammed again.\nB: Don't worry — a notice on the door says it ____ by a technician tomorrow morning.",
+      "opts": [
+        "will be fixed",
+        "will fix",
+        "will fixed",
+        "is fixed"
+      ],
+      "a": "A",
+      "exp": "Có dấu hiệu tương lai 'tomorrow morning' và cụm tác nhân 'by a technician' nên dùng bị động Tương lai đơn: 'will be + V3' → 'will be fixed'. Lỗi phổ biến của người học là bỏ quên 'be' thành 'will fixed' hoặc quên chia bị động ('will fix').",
+      "trans": "A: Đầu đọc thẻ giặt ở ký túc xá lại bị kẹt nữa rồi.\nB: Đừng lo — thông báo trên cửa ghi sáng mai kỹ thuật viên sẽ sửa xong.",
+      "tip": "Khi nói chuyện tự nhiên, 'it will be fixed' thường rút gọn thành 'it'll be fixed' (/ˈɪtəl bi fɪkst/), đuôi '-ed' đọc là /t/."
+    },
+    {
+      "id": "pasv_mc_0106",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "modal_passive",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Renters heading back to Da Nang Airport know that muddy scooters ____ before return, or the shop charges a cleaning fee.",
+      "opts": [
+        "must washed",
+        "must be washed",
+        "must to be washed",
+        "must being washed"
+      ],
+      "a": "B",
+      "exp": "Cấu trúc bị động với động từ khuyết thiếu là 'modal + be + V3' → 'must be washed' (phải được rửa sạch). Sau 'must' luôn dùng 'be' nguyên mẫu — không bao giờ thêm 'to' ('must to be'), không bỏ 'be' ('must washed') hay dùng 'being'.",
+      "trans": "Khách thuê xe quay lại sân bay Đà Nẵng đều biết rằng xe tay ga dính bùn phải được rửa sạch trước khi trả, nếu không tiệm sẽ tính phí vệ sinh."
+    },
+    {
+      "id": "pasv_mc_0107",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "present_passive",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: How come the coats at this thrift store always look so neat?\nB: Every donated jacket ____ for loose buttons and stains before it goes on the rack.",
+      "opts": [
+        "are checked",
+        "checks",
+        "is checked",
+        "checked"
+      ],
+      "a": "C",
+      "exp": "Cụm 'Every + danh từ số ít' ('Every donated jacket') luôn đi với động từ số ít! Diễn tả quy trình thường xuyên của cửa hàng đồ cũ nên dùng bị động Hiện tại đơn 'is checked'. Người Việt hay dịch 'mọi chiếc áo' là số nhiều rồi chia nhầm 'are checked'.",
+      "trans": "A: Sao áo khoác ở tiệm đồ cũ này lúc nào trông cũng chỉn chu thế nhỉ?\nB: Mọi chiếc áo quyên góp đều được kiểm tra nút lỏng và vết bẩn trước khi treo lên giá.",
+      "tip": "Người Mỹ gọi tiệm đồ cũ/từ thiện là 'thrift store' (không dùng từ Anh-Anh 'charity shop'). Cụm 'How come...?' rất tự nhiên khi hỏi 'Sao lại...?'."
+    },
+    {
+      "id": "pasv_mc_0108",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "past_passive",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "The punctured rear tire on my cycling coach's bicycle ____ in fifteen minutes yesterday afternoon.",
+      "opts": [
+        "patched",
+        "is patched",
+        "were patched",
+        "was patched"
+      ],
+      "a": "D",
+      "exp": "Chủ ngữ chính là 'the punctured rear tire' (chiếc lốp sau bị thủng — số ít) và có mốc 'yesterday afternoon', nên dùng bị động Quá khứ đơn 'was patched' (được vá). 'patched' là chủ động, còn 'were patched' sai số ít/nhiều.",
+      "trans": "Chiếc lốp sau bị thủng trên xe đạp của huấn luyện viên đạp xe đã được vá trong mười lăm phút chiều hôm qua."
+    },
+    {
+      "id": "pasv_mc_0109",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "future_passive",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "All piles of wet fall leaves along Maple Street ____ by city sweepers next Monday morning.",
+      "opts": [
+        "will be cleared",
+        "will clear",
+        "are cleared",
+        "were cleared"
+      ],
+      "a": "A",
+      "exp": "Mốc tương lai 'next Monday morning' kết hợp với 'by city sweepers' yêu cầu bị động Tương lai đơn: 'will be cleared'. Chú ý không dùng 'will clear' vì các đống lá không thể tự dọn chính mình.",
+      "trans": "Tất cả các đống lá mùa thu ướt dọc đường Maple sẽ được đội quét dọn thành phố thu gom vào sáng thứ Hai tới."
+    },
+    {
+      "id": "pasv_mc_0110",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "present_passive",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Colorful flyers for local open-mic nights ____ on the community bulletin board beside the coffee shop every week.",
+      "opts": [
+        "pin",
+        "are pinned",
+        "is pinned",
+        "were pinned"
+      ],
+      "a": "B",
+      "exp": "Chủ ngữ số nhiều 'colorful flyers' (những tờ rơi nhiều màu) cùng trạng từ tần suất 'every week' đi với bị động Hiện tại đơn 'are pinned' (nhân đôi phụ âm 'n' vì 'pin' là CVC ngắn có 1 âm tiết).",
+      "trans": "Những tờ rơi đầy màu sắc cho các đêm diễn tự do trong khu phố được ghim lên bảng tin cộng đồng cạnh quán cà phê mỗi tuần.",
+      "tip": "'Open-mic night' (/ˌoʊpən ˈmaɪk naɪt/) là đêm diễn sân khấu mở ở quán cà phê/bar, ai cũng có thể đăng ký lên hát, đọc thơ hoặc diễn hài."
+    },
+    {
+      "id": "pasv_mc_0111",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "negative_passive",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Can I toss this greasy pizza box into the blue recycling bin?\nB: No, oily cardboard ____ by our city pickup crew — put it in the regular trash.",
+      "opts": [
+        "doesn't accept",
+        "aren't accepted",
+        "isn't accepted",
+        "wasn't accepted"
+      ],
+      "a": "C",
+      "exp": "'Oily cardboard' (bìa các-tông dính dầu mỡ) là danh từ không đếm được nên chia động từ số ít 'isn't accepted' trong câu bị động phủ định Hiện tại đơn (nêu quy định chung). Tránh dùng 'doesn't accept' (chủ động) hay 'aren't accepted' (số nhiều).",
+      "trans": "A: Mình quăng hộp pizza dính dầu này vào thùng tái chế màu xanh được không?\nB: Không, đội thu gom thành phố không nhận bìa các-tông dính dầu đâu — bỏ vào thùng rác thường đi."
+    },
+    {
+      "id": "pasv_mc_0112",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "modal_passive",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Grandpa's tailored wool suit ____ instead of tossed into a regular home washing machine.",
+      "opts": [
+        "should dry-clean",
+        "should be dry-cleaning",
+        "should dry-cleaned",
+        "should be dry-cleaned"
+      ],
+      "a": "D",
+      "exp": "Khuyên cách bảo quản quần áo ở dạng bị động dùng 'should be + V3': 'should be dry-cleaned' (nên được giặt khô). 'should dry-cleaned' thiếu trợ động từ 'be', còn 'should dry-clean' và 'should be dry-cleaning' đều là chủ động.",
+      "trans": "Bộ vest len may đo của ông nên được mang đi giặt khô thay vì ném vào máy giặt thường ở nhà.",
+      "tip": "Trong tiếng Anh Mỹ, động từ ghép 'dry-clean' thường có dấu gạch nối ('get my suit dry-cleaned'), còn danh từ chỉ tiệm là 'dry cleaners' (không cần gạch nối)."
+    },
+    {
+      "id": "pasv_mc_0113",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "past_passive",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Our favorite neighborhood taco shop ____ by two sisters from Austin back in 2017.",
+      "opts": [
+        "was founded",
+        "founded",
+        "is founded",
+        "was found"
+      ],
+      "a": "A",
+      "exp": "Mốc 'back in 2017' và cụm 'by two sisters' dùng bị động Quá khứ đơn 'was founded' (được thành lập). Bẫy cực hay gặp: 'found' (V1: thành lập → V3: 'founded') khác hoàn toàn 'find' (V1: tìm thấy → V3: 'found')!",
+      "trans": "Quán taco quen thuộc trong khu phố chúng tôi được hai chị em đến từ Austin thành lập hồi năm 2017."
+    },
+    {
+      "id": "pasv_mc_0114",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "future_passive",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Where should I stack the monitor boxes for our two new remote designers?\nB: Leave them by the mailroom — they ____ by FedEx before 4 PM today.",
+      "opts": [
+        "will pick up",
+        "will be picked up",
+        "will picked up",
+        "were picked up"
+      ],
+      "a": "B",
+      "exp": "Cụm động từ 'pick up' (đến lấy hàng) ở bị động Tương lai đơn là 'will be picked up' ('before 4 PM today' chưa diễn ra vì người nói vừa dặn 'Leave them by the mailroom'). Nhớ giữ nguyên giới từ 'up' sau V3!",
+      "trans": "A: Mình nên xếp mấy thùng màn hình cho hai bạn thiết kế làm từ xa mới ở đâu?\nB: Để cạnh phòng nhận thư nhé — bên FedEx sẽ đến lấy trước 4 giờ chiều nay.",
+      "tip": "Nối âm tự nhiên cho 'picked up': đọc /pɪkt ʌp/ liền mạch như 'pick-tup' (/pɪkˈtʌp/), rất phổ biến khi nói chuyện ở văn phòng Mỹ."
+    },
+    {
+      "id": "pasv_mc_0115",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "negative_passive",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Electric scooters without a valid campus permit ____ beside the library wheelchair ramp.",
+      "opts": [
+        "don't allow",
+        "isn't allowed",
+        "aren't allowed",
+        "weren't allowed"
+      ],
+      "a": "C",
+      "exp": "Nêu nội quy chung tại trường học với chủ ngữ số nhiều 'electric scooters' nên dùng bị động phủ định Hiện tại đơn 'aren't allowed'. Người học dễ bị danh từ số ít 'permit' đánh lạc hướng mà chọn nhầm 'isn't allowed'.",
+      "trans": "Xe scooter điện không có thẻ phép hợp lệ của trường không được phép để cạnh dốc xe lăn của thư viện."
+    },
+    {
+      "id": "pasv_mc_0116",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "modal_passive",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Your wrinkled blazer ____ overnight by the hotel's express dry-cleaning service before tomorrow's meeting.",
+      "opts": [
+        "can pressed",
+        "can press",
+        "can be pressing",
+        "can be pressed"
+      ],
+      "a": "D",
+      "exp": "Diễn tả khả năng/dịch vụ có sẵn ở dạng bị động: 'can be + V3' → 'can be pressed' (có thể được là phẳng qua đêm). Không bỏ 'be' ('can pressed') và không dùng dạng chủ động 'can press'.",
+      "trans": "Chiếc áo blazer bị nhăn của bạn có thể được dịch vụ giặt khô nhanh của khách sạn là phẳng qua đêm trước cuộc họp ngày mai.",
+      "tip": "Ở tiệm giặt khô Mỹ, 'press' (/prɛs/) nghĩa là là/ủi phẳng bằng máy ép hơi chuyên dụng, và đuôi '-ed' trong 'pressed' đọc là /t/ (/prɛst/)."
+    },
+    {
+      "id": "pasv_mc_0117",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "yn_passive",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: ____ donation receipts handed out when you drop off old books at that thrift store?\nB: Yes, just ask the volunteer by the side window.",
+      "opts": [
+        "Are",
+        "Do",
+        "Is",
+        "Were"
+      ],
+      "a": "A",
+      "exp": "Câu hỏi Yes/No bị động Hiện tại đơn có công thức 'Am/Is/Are + S + V3...?'. Chủ ngữ 'donation receipts' (biên nhận quyên góp) là số nhiều và hỏi về quy định thường lệ nên dùng 'Are'. Rất nhiều bạn hay dùng nhầm 'Do' trước phân từ 'handed out'.",
+      "trans": "A: Khi mang sách cũ tới quyên góp ở tiệm đồ cũ đó họ có phát biên nhận không?\nB: Có, cứ hỏi tình nguyện viên ở cửa sổ bên hông là được."
+    },
+    {
+      "id": "pasv_mc_0118",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "present_passive",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "All public water fountains along the riverside jogging path ____ for filter pressure every Thursday morning.",
+      "opts": [
+        "is inspected",
+        "are inspected",
+        "inspect",
+        "are inspecting"
+      ],
+      "a": "B",
+      "exp": "Chủ ngữ số nhiều 'all public water fountains' (các vòi nước uống công cộng) đi với trạng từ tần suất 'every Thursday morning' → bị động Hiện tại đơn 'are inspected' (được kiểm tra). Tránh chọn 'inspect' vì vòi nước không tự kiểm tra.",
+      "trans": "Tất cả các vòi nước uống công cộng dọc đường chạy bộ ven sông đều được kiểm tra áp suất bộ lọc mỗi sáng thứ Năm."
+    },
+    {
+      "id": "pasv_mc_0119",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "passive_prep",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "To handle sudden Saigon downpours, our apartment's motorbike awning ____ heavy waterproof canvas.",
+      "opts": [
+        "is made in",
+        "makes of",
+        "is made of",
+        "are made of"
+      ],
+      "a": "C",
+      "exp": "Dùng 'be made of' khi chất liệu vẫn còn nhìn thấy/giữ nguyên bản chất vật lý ('heavy waterproof canvas' — vải bạt chống thấm dày). 'is made in' chỉ nơi sản xuất, còn 'are made of' sai số ít vì 'awning' (mái hiên) là số ít.",
+      "trans": "Để chống chọi những cơn mưa rào bất chợt ở Sài Gòn, mái che xe máy của chung cư chúng tôi được làm bằng vải bạt chống thấm dày.",
+      "tip": "Mẹo nhớ nhanh: 'made of' = vẫn thấy rõ chất liệu gốc (wood, canvas, glass); 'made from' = đã biến đổi hoàn toàn (wine from grapes, tofu from soybeans)."
+    },
+    {
+      "id": "pasv_mc_0120",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "past_passive",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "That bright jazz mural on the side wall of the corner laundromat ____ by local high schoolers last spring.",
+      "opts": [
+        "painted",
+        "is painted",
+        "were painted",
+        "was painted"
+      ],
+      "a": "D",
+      "exp": "Mốc thời gian quá khứ 'last spring' và 'by local high schoolers' cho thấy cần bị động Quá khứ đơn. Chủ ngữ 'that bright jazz mural' (bức tranh tường chủ đề nhạc jazz) là số ít nên chọn 'was painted'.",
+      "trans": "Bức tranh tường nhạc jazz rực rỡ trên vách hông tiệm giặt tự động ở góc phố được học sinh cấp ba địa phương vẽ hồi mùa xuân năm ngoái."
+    },
+    {
+      "id": "pasv_mc_0121",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "wh_passive",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Our building switched to smart package lockers last week. Where ____ oversized boxes kept now?\nB: At the leasing office down the hall.",
+      "opts": [
+        "do",
+        "are",
+        "is",
+        "were"
+      ],
+      "a": "B",
+      "exp": "Câu hỏi Wh- bị động Hiện tại đơn ('now'): 'Where + are + S (số nhiều) + V3?'. 'oversized boxes' là số nhiều nên dùng 'are'. Không dùng 'do' vì động từ chính là phân từ 'kept', và không dùng 'were' vì câu hỏi nói về quy định hiện tại ('now').",
+      "trans": "A: Tòa nhà mình vừa chuyển sang tủ nhận hàng thông minh tuần trước. Giờ mấy thùng hàng quá khổ được giữ ở đâu?\nB: Ở văn phòng quản lý thuê nhà cuối hành lang ấy.",
+      "tip": "Trong tiếng Anh Mỹ luôn dùng 'package' (/ˈpækɪdʒ/) cho bưu kiện giao hàng (người Anh mới hay dùng 'parcel')."
+    },
+    {
+      "id": "pasv_mc_0122",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "future_passive",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Our family minivan ____ and vacuumed at the express car wash before Aunt Mai lands tonight.",
+      "opts": [
+        "will wash",
+        "was washed",
+        "will be washed",
+        "is going to wash"
+      ],
+      "a": "C",
+      "exp": "Hành động sẽ diễn ra trước tối nay ('before Aunt Mai lands tonight') nên dùng bị động Tương lai đơn 'will be washed' (và song song với 'vacuumed'). 'will wash' và 'is going to wash' đều là chủ động sai nghĩa.",
+      "trans": "Chiếc xe minivan của gia đình mình sẽ được rửa và hút bụi ở tiệm rửa xe nhanh trước khi dì Mai hạ cánh tối nay."
+    },
+    {
+      "id": "pasv_mc_0123",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "be_going_to_passive",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Look at the city permit taped to the bakery window — a shaded patio ____ out back next month.",
+      "opts": [
+        "is going to add",
+        "going to be added",
+        "are going to be added",
+        "is going to be added"
+      ],
+      "a": "D",
+      "exp": "Kế hoạch đã có giấy phép cụ thể ('city permit') dùng bị động với 'be going to': 'am/is/are + going to be + V3'. Chủ ngữ số ít 'a shaded patio' (khoảng sân hiên có mái che) đi với 'is going to be added'. Đừng bỏ quên 'is' ở đầu cụm!",
+      "trans": "Nhìn giấy phép thành phố dán trên cửa kính tiệm bánh kìa — tháng sau họ sẽ làm thêm một khoảng sân hiên râm mát phía sau.",
+      "tip": "Khi nói nhanh, người Mỹ đọc 'is going to be' thành /ɪz ˈɡʌnə bi/ (gonna be), nhưng khi viết bài hay email luôn viết đầy đủ 'is going to be'."
+    },
+    {
+      "id": "pasv_mc_0124",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "pres_cont_passive",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Sorry — what's that loud drilling noise on your mic during our stand-up call?\nB: My balcony glass railing ____ right now, so I'm working from the kitchen.",
+      "opts": [
+        "is being installed",
+        "is installing",
+        "has been installed",
+        "was being installed"
+      ],
+      "a": "A",
+      "exp": "Sự việc đang diễn ra ngay lúc gọi điện ('right now', 'drilling noise') cần bị động Hiện tại tiếp diễn: 'is being + V3' → 'is being installed'. Lỗi rất hay gặp là thiếu 'being' hoặc dùng chủ động 'is installing'.",
+      "trans": "A: Xin lỗi — tiếng khoan ồn trong mic của bạn lúc họp nhanh buổi sáng là gì thế?\nB: Lan can kính ban công nhà mình đang được lắp ngay lúc này nên mình phải ra bếp ngồi làm."
+    },
+    {
+      "id": "pasv_mc_0125",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "pres_perf_passive",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A covered bike shelter and a free tire-pump station ____ behind the student union since September.",
+      "opts": [
+        "has been built",
+        "have been built",
+        "were built",
+        "are being built"
+      ],
+      "a": "B",
+      "exp": "Có 'since September' diễn tả kết quả kéo dài đến hiện tại nên dùng bị động Hiện tại hoàn thành. Chủ ngữ ghép 'A covered bike shelter and a free tire-pump station' là số nhiều (2 công trình) nên phải chọn 'have been built', không chọn 'has been built'.",
+      "trans": "Một nhà để xe đạp có mái che và một trạm bơm lốp miễn phí đã được xây phía sau hội trường sinh viên kể từ tháng Chín.",
+      "tip": "'Build' (/bɪld/) – 'built' (/bɪlt/) – 'built': chữ 'u' hoàn toàn câm, đừng đọc nhầm thành /bjuːlt/!"
+    },
+    {
+      "id": "pasv_mc_0126",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "passive_prep",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "After the neighborhood renovation, the old brick train depot ____ its weekend farmers market and rooftop cafe.",
+      "opts": [
+        "is known by",
+        "is known with",
+        "is known for",
+        "knows for"
+      ],
+      "a": "C",
+      "exp": "Cụm bị động cố định 'be known for + N' nghĩa là 'nổi tiếng nhờ/về điều gì'. Không dùng 'known by' (chỉ dấu hiệu nhận biết hoặc người biết đến) hay 'known with'.",
+      "trans": "Sau đợt cải tạo khu phố, nhà ga tàu hỏa bằng gạch cũ nay nổi tiếng với chợ nông sản cuối tuần và quán cà phê sân thượng."
+    },
+    {
+      "id": "pasv_mc_0127",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "pres_cont_passive",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Hi, is my gray trench coat ready for pickup?\nB: Almost! A loose cuff button ____ back on at the tailoring counter right now.",
+      "opts": [
+        "is sewing",
+        "is sewn",
+        "was being sewn",
+        "is being sewn"
+      ],
+      "a": "D",
+      "exp": "'Almost!' và 'right now' cho thấy hành động đang diễn ra ngay tại quầy sửa đồ → bị động Hiện tại tiếp diễn 'is being sewn'. Lưu ý động từ bất quy tắc: 'sew – sewed – sewn' (hoặc 'sewed').",
+      "trans": "A: Chào bạn, áo khoác măng-tô xám của mình lấy được chưa?\nB: Sắp xong rồi ạ! Một chiếc khuy tay áo bị lỏng đang được khâu lại ở quầy sửa ngay lúc này."
+    },
+    {
+      "id": "pasv_mc_0128",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "pres_perf_passive",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Every wooden ramp at the neighborhood skatepark ____ for loose screws twice so far this year.",
+      "opts": [
+        "has been inspected",
+        "have been inspected",
+        "was inspected",
+        "is inspected"
+      ],
+      "a": "A",
+      "exp": "'twice so far this year' (hai lần tính đến lúc này trong năm) là dấu hiệu chuẩn của thì Hiện tại hoàn thành. Vì 'Every + danh từ số ít' ('Every wooden ramp') là chủ ngữ số ít nên dùng 'has been inspected', không dùng 'have been inspected'.",
+      "trans": "Mọi dốc gỗ ở sân trượt ván trong khu phố đã được kiểm tra ốc vít lỏng hai lần tính đến lúc này trong năm.",
+      "tip": "Mẹo tránh mất điểm: cứ thấy 'so far' (tính đến nay) thì ưu tiên ngay Hiện tại hoàn thành ('has/have been + V3') thay vì Quá khứ đơn."
+    },
+    {
+      "id": "pasv_mc_0129",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "be_going_to_passive",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "According to the neighborhood bulletin, three dead oak trees beside the bus stop ____ this Friday ahead of storm season.",
+      "opts": [
+        "is going to be removed",
+        "are going to be removed",
+        "are going to remove",
+        "were going to be removed"
+      ],
+      "a": "B",
+      "exp": "Thông báo kế hoạch đã chốt cho thứ Sáu này ('this Friday') với chủ ngữ số nhiều 'three dead oak trees' → dùng 'are going to be removed'. Tránh dùng 'is going to' (sai số nhiều) hoặc thiếu 'be' ('are going to remove' là chủ động).",
+      "trans": "Theo bảng tin khu phố, ba cây sồi chết cạnh trạm xe buýt sẽ được đốn bỏ vào thứ Sáu này trước mùa bão."
+    },
+    {
+      "id": "pasv_mc_0130",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "yn_passive",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "____ the vintage arcade machines at the corner diner already been repaired, or are they still unplugged?",
+      "opts": [
+        "Have",
+        "Has",
+        "Are",
+        "Did"
+      ],
+      "a": "A",
+      "exp": "Thấy cụm 'already been repaired' phía sau thì chắc chắn là câu hỏi Yes/No bị động Hiện tại hoàn thành: 'Have/Has + S + (already) been + V3?'. Chủ ngữ 'the vintage arcade machines' là số nhiều nên chọn 'Have'.",
+      "trans": "Mấy chiếc máy chơi game thùng cổ điển ở quán ăn góc phố đã được sửa xong rồi chưa, hay vẫn còn rút điện?",
+      "tip": "Trong câu hỏi nhanh, 'Have the...' đọc lướt nhẹ âm /h/ hoặc giữ /hæv ðə/, nhấn trọng âm vào 'vintage', 'already' và 'repaired'."
+    },
+    {
+      "id": "pasv_mc_0131",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "pres_cont_passive",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Why is there yellow tape across the third-floor trash chute?\nB: It ____ at the moment, so carry your garbage bags down to the basement.",
+      "opts": [
+        "unclogs",
+        "is unclogged",
+        "was being unclogged",
+        "is being unclogged"
+      ],
+      "a": "D",
+      "exp": "Cụm 'at the moment' cho biết ống đổ rác đang được thông ngay lúc nói → bị động Hiện tại tiếp diễn 'is being unclogged'. Lưu ý động từ 'unclog' (thông tắc) nhân đôi 'g' trước '-ed' → 'unclogged'.",
+      "trans": "A: Sao lại dán băng keo vàng ngang cửa ống đổ rác tầng ba thế?\nB: Nó đang được thông tắc ngay lúc này nên bạn chịu khó mang túi rác xuống tầng hầm nhé."
+    },
+    {
+      "id": "pasv_mc_0132",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "modal_passive",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If nobody is home on Saturday, Grandma's care package ____ inside the lobby smart locker for up to 72 hours.",
+      "opts": [
+        "can hold",
+        "can be holding",
+        "can be held",
+        "can held"
+      ],
+      "a": "C",
+      "exp": "Bị động với 'can': 'can be + V3'. Quá khứ phân từ của 'hold' (giữ hộ) là 'held' (hold – held – held) → 'can be held'. 'can hold' là chủ động, còn 'can held' thiếu 'be'.",
+      "trans": "Nếu thứ Bảy không có ai ở nhà, thùng quà của bà ngoại có thể được giữ trong tủ khóa thông minh ở sảnh tối đa 72 tiếng.",
+      "tip": "'Care package' (/ˈkɛr ˌpækɪdʒ/) là cụm tiếng Mỹ rất ấm áp, chỉ hộp quà gồm đồ ăn, nhu yếu phẩm gia đình gửi cho con cháu sống xa nhà."
+    },
+    {
+      "id": "pasv_mc_0133",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "pres_perf_passive",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "That cozy corner noodle bar ____ an 'A' sanitation rating by city health inspectors for five years straight.",
+      "opts": [
+        "has been awarded",
+        "is awarded",
+        "was awarded",
+        "has awarded"
+      ],
+      "a": "A",
+      "exp": "'for five years straight' (năm năm liên tiếp cho đến nay) đi với Hiện tại hoàn thành; 'by city health inspectors' xác nhận câu bị động → 'has been awarded'. 'has awarded' thiếu 'been' sẽ đổi ngược thành quán tự trao giải!",
+      "trans": "Quán mì ấm cúng ở góc phố đó đã được thanh tra y tế thành phố chấm điểm vệ sinh hạng 'A' suốt năm năm liền."
+    },
+    {
+      "id": "pasv_mc_0134",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "be_going_to_passive",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Will our coworking Wi-Fi cut out tomorrow morning?\nB: Only briefly — the underground fiber cable ____ between 6:00 and 6:20 AM.",
+      "opts": [
+        "is going to upgrade",
+        "are going to be upgraded",
+        "was going to be upgraded",
+        "is going to be upgraded"
+      ],
+      "a": "D",
+      "exp": "Lịch bảo trì đã ấn định khung giờ cụ thể ('between 6:00 and 6:20 AM' ngày mai) dùng bị động 'be going to': chủ ngữ số ít 'the underground fiber cable' → 'is going to be upgraded'.",
+      "trans": "A: Sáng mai Wi-Fi ở văn phòng chung có bị ngắt không?\nB: Chỉ một lát thôi — cáp quang ngầm sẽ được nâng cấp trong khoảng 6:00 đến 6:20 sáng."
+    },
+    {
+      "id": "pasv_mc_0135",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "negative_passive",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Because we forgot to print the event date, our charity thrift-swap flyers ____ on the campus board yesterday.",
+      "opts": [
+        "didn't post",
+        "weren't posted",
+        "wasn't posted",
+        "aren't posted"
+      ],
+      "a": "B",
+      "exp": "Mốc 'yesterday' và chủ ngữ số nhiều 'our charity thrift-swap flyers' đòi hỏi bị động phủ định Quá khứ đơn: 'weren't posted'. Rất nhiều bạn hay dùng nhầm 'didn't post' (chủ động) khi muốn nói 'không được dán lên'.",
+      "trans": "Vì tụi mình quên in ngày tổ chức, tờ rơi buổi trao đổi đồ cũ từ thiện đã không được dán lên bảng tin trường hôm qua.",
+      "tip": "Cẩn thận phân biệt nhanh: 'We didn't post the flyers' (chủ động) vs 'The flyers weren't posted' (bị động)."
+    },
+    {
+      "id": "pasv_mc_0136",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "modal_passive",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "According to signs at the long-term airport lot, valuable electronics ____ in plain sight inside parked cars.",
+      "opts": [
+        "shouldn't leave",
+        "shouldn't left",
+        "shouldn't be left",
+        "shouldn't be leaving"
+      ],
+      "a": "C",
+      "exp": "Khuyến cáo an toàn dạng bị động phủ định với 'shouldn't': 'shouldn't be + V3' → 'shouldn't be left' (leave – left – left). Không bỏ 'be' ('shouldn't left') và không dùng chủ động ('shouldn't leave').",
+      "trans": "Theo biển báo ở bãi đậu xe dài ngày tại sân bay, các thiết bị điện tử có giá trị không nên bị để lộ ra trong xe đã đỗ."
+    },
+    {
+      "id": "pasv_mc_0137",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "pres_perf_passive",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "All the vintage denim jackets in the back corner of the thrift store ____ down by forty percent since Monday.",
+      "opts": [
+        "have been marked",
+        "has been marked",
+        "were marked",
+        "have marked"
+      ],
+      "a": "A",
+      "exp": "'since Monday' đòi hỏi thì Hiện tại hoàn thành; cụm động từ 'mark down' (giảm giá ghi trên tem) ở dạng bị động với chủ ngữ số nhiều 'all the vintage denim jackets' là 'have been marked' (down).",
+      "trans": "Tất cả áo khoác jeans cổ điển ở góc sau tiệm đồ cũ đã được giảm giá bốn mươi phần trăm kể từ thứ Hai.",
+      "tip": "Ở Mỹ, người bán hàng rất hay dùng cụm 'be marked down' (được giảm giá trên nhãn): 'These sneakers are marked down 30%'."
+    },
+    {
+      "id": "pasv_mc_0138",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "wh_passive",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: The rowing machine in our apartment gym feels brand-new today.\nB: Right? When ____ the frayed handlebar strap replaced?",
+      "opts": [
+        "did",
+        "were",
+        "is",
+        "was"
+      ],
+      "a": "D",
+      "exp": "Hỏi thời điểm một việc đã hoàn thành ('feels brand-new today' → đã được thay trước đó) nên dùng câu hỏi Wh- bị động Quá khứ đơn: 'When + was + S (số ít) + V3?'. 'the frayed handlebar strap' là số ít nên chọn 'was', không dùng 'did' hay 'were'.",
+      "trans": "A: Máy chèo thuyền ở phòng gym chung cư hôm nay kéo mượt như mới ấy.\nB: Đúng không? Dây tay cầm bị sờn được thay lúc nào thế?"
+    },
+    {
+      "id": "pasv_mc_0139",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "pres_cont_passive",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Let's grab iced peach tea under the shade canopy while our muddy hatchback ____ by the detailing crew right now.",
+      "opts": [
+        "is hand-washing",
+        "is being hand-washed",
+        "has been hand-washed",
+        "was hand-washed"
+      ],
+      "a": "B",
+      "exp": "Cụm 'while ... right now' kết hợp 'by the detailing crew' cho thấy chiếc xe đang được rửa tay ngay lúc này → bị động Hiện tại tiếp diễn 'is being hand-washed'. 'is hand-washing' là chủ động sai nghĩa.",
+      "trans": "Tụi mình gọi trà đào đá ngồi dưới mái che mát trong lúc đội chăm sóc xe đang rửa tay chiếc hatchback dính bùn kia nhé."
+    },
+    {
+      "id": "pasv_mc_0140",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "passive_prep",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Those quirky pendant lamps above the neighborhood jazz lounge ____ recycled bicycle rims and melted glass.",
+      "opts": [
+        "are made in",
+        "is made from",
+        "are made from",
+        "make from"
+      ],
+      "a": "C",
+      "exp": "Dùng 'be made from' khi vật liệu ban đầu đã được tái chế/chế biến thành một sản phẩm hoàn toàn khác (vành xe đạp tái chế & thủy tinh nung chảy → đèn thả trần). Chủ ngữ số nhiều 'those quirky pendant lamps' đi với 'are made from'.",
+      "trans": "Mấy chiếc đèn thả trần độc đáo phía trên phòng nhạc jazz khu phố được làm từ vành xe đạp tái chế và thủy tinh nung chảy.",
+      "tip": "Từ 'bicycle' (/ˈbaɪsɪkəl/) thường rút gọn thành 'bike' trong hội thoại hằng ngày, còn trong mô tả trang trí/tái chế người Mỹ hay dùng đầy đủ 'bicycle rims'."
+    },
+    {
+      "id": "pasv_mc_0141",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "negative_passive",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Should we haul our broken bookshelf out to the curb tonight?\nB: Hold on — bulky furniture ____ unless you book a special pickup online first.",
+      "opts": [
+        "won't be collected",
+        "won't collect",
+        "wasn't collected",
+        "didn't collect"
+      ],
+      "a": "A",
+      "exp": "Câu điều kiện loại 1 với 'unless + hiện tại đơn' ('unless you book...'), mệnh đề chính dùng tương lai phủ định dạng bị động: 'won't be collected' (sẽ không được thu gom). 'furniture' là danh từ không đếm được và không thể tự thu gom.",
+      "trans": "A: Tối nay tụi mình khiêng cái kệ sách hỏng ra lề đường nhé?\nB: Khoan đã — đồ nội thất cồng kềnh sẽ không được thu gom trừ khi bạn đặt lịch lấy rác đặc biệt trên mạng trước."
+    },
+    {
+      "id": "pasv_mc_0142",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "yn_passive",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "____ your brother's linen shirt properly pressed when he picked it up from the dry cleaners yesterday?",
+      "opts": [
+        "Did",
+        "Was",
+        "Were",
+        "Has"
+      ],
+      "a": "B",
+      "exp": "Câu hỏi Yes/No bị động Quá khứ đơn ('yesterday'): 'Was + S (số ít) + (adv) + V3?'. Trạng từ 'properly' xen giữa chủ ngữ và V3 'pressed' dễ làm bạn quên mất cấu trúc bị động mà chọn nhầm 'Did'!",
+      "trans": "Chiếc áo sơ mi vải lanh của anh trai bạn có được là phẳng cẩn thận khi anh ấy lấy ở tiệm giặt khô hôm qua không?"
+    },
+    {
+      "id": "pasv_mc_0143",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "past_cont_passive",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "When we walked past our favorite pho shop at 10 AM yesterday, the cracked front window ____ by two technicians.",
+      "opts": [
+        "was replacing",
+        "is being replaced",
+        "was being replaced",
+        "were being replaced"
+      ],
+      "a": "C",
+      "exp": "Một hành động đang diễn ra tại thời điểm xác định trong quá khứ ('when we walked past... at 10 AM yesterday') ở dạng bị động phải dùng Quá khứ tiếp diễn bị động: 'was/were + being + V3'. Chủ ngữ số ít 'the cracked front window' → 'was being replaced'.",
+      "trans": "Lúc tụi mình đi ngang quán phở quen vào 10 giờ sáng hôm qua, tấm kính mặt tiền bị nứt đang được hai kỹ thuật viên thay mới.",
+      "tip": "Nhớ đủ 3 mảnh của bị động tiếp diễn quá khứ: 'was/were + being + V3'. Khi nói nhanh, 'was being' lướt nhẹ thành /wəz ˈbiːɪŋ/."
+    },
+    {
+      "id": "pasv_mc_0144",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "pres_perf_passive",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Three returned work laptops ____ from the building's smart locker yet because our IT coordinator is out sick.",
+      "opts": [
+        "haven't retrieved",
+        "hasn't been retrieved",
+        "aren't being retrieved",
+        "haven't been retrieved"
+      ],
+      "a": "D",
+      "exp": "Dùng bị động Hiện tại hoàn thành phủ định với 'yet': 'haven't/hasn't + been + V3'. Chủ ngữ số nhiều 'three returned work laptops' đòi hỏi 'haven't been retrieved' (chưa được lấy ra). 'haven't retrieved' thiếu 'been' sẽ thành chủ động.",
+      "trans": "Ba chiếc laptop công ty được trả lại vẫn chưa được lấy ra khỏi tủ khóa thông minh của tòa nhà vì điều phối viên IT đang nghỉ ốm."
+    },
+    {
+      "id": "pasv_mc_0145",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "get_passive",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Why did you ride the bus to class today?\nB: Ugh, my bike ____ by campus security last night because I locked it to a fire-exit railing.",
+      "opts": [
+        "got confiscated",
+        "got confiscate",
+        "got confiscating",
+        "was confiscating"
+      ],
+      "a": "A",
+      "exp": "Bị động với 'get' ('got + V3') rất tự nhiên khi kể sự cố xui xẻo/bất ngờ trong quá khứ ('last night'). 'got confiscated' nghĩa là 'bị tịch thu'. Tránh giữ nguyên mẫu 'confiscate' hoặc dùng '-ing' sau 'got'.",
+      "trans": "A: Sao hôm nay cậu lại đi xe buýt tới lớp thế?\nB: Chán lắm, tối qua xe đạp mình bị bảo vệ trường thu giữ vì mình khóa vào lan can lối thoát hiểm.",
+      "tip": "Động từ 'confiscate' nhấn âm đầu: /ˈkɑːnfɪskeɪt/ → quá khứ phân từ 'confiscated' (/ˈkɑːnfɪskeɪtɪd/)."
+    },
+    {
+      "id": "pasv_mc_0146",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "past_cont_passive",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "The scratched bumper on my friend's rental SUV ____ by the lot manager right when our airport shuttle pulled up.",
+      "opts": [
+        "was photographing",
+        "was being photographed",
+        "has been photographed",
+        "were being photographed"
+      ],
+      "a": "B",
+      "exp": "Hành động đang diễn ra đúng lúc xe buýt sân bay tấp vào ('right when our airport shuttle pulled up') dùng bị động Quá khứ tiếp diễn. Chủ ngữ chính 'the scratched bumper' (cản xe bị xước) là số ít nên chọn 'was being photographed'.",
+      "trans": "Cản xe bị trầy trên chiếc SUV thuê của bạn mình đang được quản lý bãi chụp ảnh lại đúng lúc xe trung chuyển sân bay tấp vào."
+    },
+    {
+      "id": "pasv_mc_0147",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "wh_passive",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Could you tell me how long unclaimed coats ____ at this dry-cleaning shop before they're donated?",
+      "opts": [
+        "are kept",
+        "are they kept",
+        "were they kept",
+        "keep"
+      ],
+      "a": "A",
+      "exp": "Câu hỏi gián tiếp mở đầu bằng 'Could you tell me...' KHÔNG đảo ngữ ở mệnh đề sau ('how long + S + V', không lặp 'they' hay đảo 'are' lên trước chủ ngữ!). Hỏi quy định chung ở bị động Hiện tại đơn → 'are kept'.",
+      "trans": "Bạn có thể cho mình biết áo khoác không ai đến nhận được giữ tại tiệm giặt khô này bao lâu trước khi đem đi quyên góp không?"
+    },
+    {
+      "id": "pasv_mc_0148",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "intransitive_trap",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "My spare bike-lock key mysteriously ____ right after I emptied my gym locker yesterday evening.",
+      "opts": [
+        "was vanished",
+        "vanished",
+        "got vanished",
+        "is vanished"
+      ],
+      "a": "B",
+      "exp": "Bẫy nội động từ kinh điển! 'vanish' (biến mất tăm) giống 'disappear', 'happen', 'arrive' — là nội động từ (intransitive verb) nên KHÔNG BAO GIỜ chia bị động ('was vanished' / 'got vanished' ❌). Chọn Quá khứ đơn chủ động 'vanished'.",
+      "trans": "Chìa khóa dự phòng khóa xe đạp của mình biến mất một cách bí ẩn ngay sau khi mình dọn tủ đồ phòng gym tối qua.",
+      "tip": "Nhớ bộ nội động từ CẤM chia bị động: happen, occur, appear, disappear, vanish, arrive, last, exist!"
+    },
+    {
+      "id": "pasv_mc_0149",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "past_cont_passive",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Did you get into the Saturday flea market on Pine Street right at 8 AM?\nB: Not quite — thick mud from Friday's storm ____ off the sidewalks when we drove past.",
+      "opts": [
+        "was hosing",
+        "were being hosed",
+        "was being hosed",
+        "is being hosed"
+      ],
+      "a": "C",
+      "exp": "'when we drove past' là mốc quá khứ cắt ngang một việc đang diễn ra → bị động Quá khứ tiếp diễn. 'thick mud' (bùn dày) là danh từ không đếm được (số ít) nên dùng 'was being hosed' (đang được xịt rửa bằng vòi nước).",
+      "trans": "A: Sáng thứ Bảy bạn có vào chợ trời đường Pine đúng 8 giờ không?\nB: Chưa hẳn — lúc tụi mình lái xe ngang qua thì lớp bùn dày sau cơn bão thứ Sáu vẫn đang được xịt rửa khỏi vỉa hè."
+    },
+    {
+      "id": "pasv_mc_0150",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "get_passive",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Poor Mia — her vintage velvet dress accidentally ____ with bleach backstage before last night's choir concert.",
+      "opts": [
+        "got stain",
+        "got staining",
+        "was staining",
+        "got stained"
+      ],
+      "a": "D",
+      "exp": "Cấu trúc bị động 'got + V3' ('got stained' — bị dính vết ố/tẩy) cực kỳ tự nhiên để kể tai nạn trang phục không mong muốn trong quá khứ ('last night'). Sau 'got' phải là V3, không dùng nguyên mẫu 'stain' hay '-ing'.",
+      "trans": "Tội nghiệp Mia — chiếc váy nhung cổ điển của cô ấy tối qua lỡ bị dính thuốc tẩy sau cánh gà trước buổi hòa nhạc hợp xướng.",
+      "tip": "'Choir' có cách viết rất đánh lừa: đọc là /ˈkwaɪər/ (nghe như 'khoai-ờ'), hoàn toàn không đọc âm /tʃ/!"
     }
   ]
 }

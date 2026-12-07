@@ -319,7 +319,7 @@ export function renderModeCards(container, { settings, manifest, progress }) {
           <div class="mode-card-en">${escapeHtml(info.en)}</div>
           <div class="mode-card-desc">${escapeHtml(info.desc)}</div>
           <span class="mode-avail-badge ${modeAvail === 0 && selectedTopics.length > 0 ? 'is-zero' : ''}">
-            ${selectedTopics.length === 0 ? 'Chọn chủ đề' : `${approx ? '~' : ''}${modeAvail} câu sẵn sàng`}
+            ${selectedTopics.length === 0 ? 'Chọn chủ đề' : `${approx ? '~' : ''}${formatNumber(modeAvail)} câu sẵn sàng`}
           </span>
         </div>
       </label>
@@ -330,7 +330,7 @@ export function renderModeCards(container, { settings, manifest, progress }) {
   container.appendChild(frag);
 }
 
-export function renderCountControls(container, { settings, modeQuotas }) {
+export function renderCountControls(container, { settings, modeQuotas, modeAvail }) {
   container.textContent = '';
   const enabledModes = MODE_ORDER.filter((m) => (settings.enabledModes || []).includes(m));
   const frag = document.createDocumentFragment();
@@ -349,6 +349,8 @@ export function renderCountControls(container, { settings, modeQuotas }) {
     for (const mode of enabledModes) {
       const info = MODE_META_VI[mode];
       const val = Number(settings.perModeCounts?.[mode]) || 10;
+      const rawAvail = modeAvail && Number.isFinite(modeAvail[mode]) ? Number(modeAvail[mode]) : 200;
+      const sliderMax = Math.max(1, Math.min(200, rawAvail));
       list.appendChild(
         htmlToElement(`
           <div class="count-row">
@@ -369,8 +371,8 @@ export function renderCountControls(container, { settings, modeQuotas }) {
               type="range"
               class="range-slider"
               min="1"
-              max="50"
-              value="${Math.min(50, val)}"
+              max="${sliderMax}"
+              value="${Math.min(sliderMax, val)}"
               aria-label="Thanh trượt số câu ${escapeHtml(info.label)}"
               data-action="per-mode-slider"
               data-mode="${escapeHtml(mode)}"
