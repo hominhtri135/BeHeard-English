@@ -1,0 +1,1303 @@
+{
+  "topic": "past_perf",
+  "mode": "order",
+  "schemaVersion": 2,
+  "items": [
+    {
+      "id": "pap_order_0001",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "before_clause",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "pap_ord_finished_before",
+      "conceptId": "pap_finished_dinner_before",
+      "tokens": [
+        "had",
+        "finished",
+        "we",
+        "dinner",
+        "he",
+        "before",
+        "arrived"
+      ],
+      "a": "We had finished dinner before he arrived.",
+      "altAnswers": [
+        "Before he arrived, we had finished dinner.",
+        "He had finished dinner before we arrived.",
+        "Before we arrived, he had finished dinner.",
+        "We had arrived before he finished dinner.",
+        "Before he finished dinner, we had arrived.",
+        "He had arrived before we finished dinner.",
+        "Before we finished dinner, he had arrived."
+      ],
+      "exp": "Hành động ăn tối xong xảy ra trước khi anh ấy đến, nên mệnh đề trước dùng Quá khứ hoàn thành ('We had finished dinner') và mệnh đề sau 'before' dùng Quá khứ đơn ('he arrived'). Bạn cũng có thể đưa 'Before he arrived,' lên đầu câu với dấu phẩy ngăn cách.",
+      "trans": "Chúng tôi đã ăn tối xong trước khi anh ấy đến.",
+      "tip": "Trong giao tiếp tiếng Mỹ, người nói thường rút gọn 'We had' thành 'We'd' ('We'd finished dinner...') và không cần mạo từ 'the' trước 'dinner'."
+    },
+    {
+      "id": "pap_order_0002",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "never_before",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "pap_ord_never_abroad",
+      "conceptId": "pap_never_been_abroad",
+      "tokens": [
+        "never",
+        "she",
+        "been",
+        "had",
+        "abroad",
+        "before"
+      ],
+      "a": "She had never been abroad before.",
+      "exp": "Để nói ai đó chưa từng có trải nghiệm nào trước một thời điểm trong quá khứ, đặt trạng từ 'never' ngay giữa 'had' và V3: 'S + had + never + been'. Lưu ý 'abroad' là trạng từ nên không thêm giới từ 'to' ở trước (không nói 'been to abroad').",
+      "trans": "Trước đó cô ấy chưa từng ra nước ngoài bao giờ."
+    },
+    {
+      "id": "pap_order_0003",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "when_clause",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "pap_ord_already_when",
+      "conceptId": "pap_already_left_came",
+      "tokens": [
+        "had",
+        "left",
+        "they",
+        "already",
+        "when",
+        "arrived",
+        "I"
+      ],
+      "a": "They had already left when I arrived.",
+      "altAnswers": [
+        "When I arrived, they had already left.",
+        "They had left already when I arrived.",
+        "When I arrived, they had left already.",
+        "I had already left when they arrived.",
+        "When they arrived, I had already left.",
+        "I had left already when they arrived.",
+        "When they arrived, I had left already.",
+        "They had already arrived when I left.",
+        "When I left, they had already arrived.",
+        "They had arrived already when I left.",
+        "When I left, they had arrived already.",
+        "I had already arrived when they left.",
+        "When they left, I had already arrived.",
+        "I had arrived already when they left.",
+        "When they left, I had arrived already."
+      ],
+      "exp": "Trạng từ 'already' thường đứng giữa 'had' và V3 ('had already left'), hoặc cuối mệnh đề ('had left already'). Hành động rời đi xảy ra trước lúc 'I arrived', nên tuyệt đối không đặt 'had' vào mệnh đề 'when I arrived'.",
+      "trans": "Khi tôi đến thì họ đã rời đi rồi.",
+      "tip": "Khi nói chuyện tự nhiên, 'when I arrived' hoặc 'when I got there' chuẩn tiếng Mỹ hơn là 'when I came' đứng một mình không có nơi chốn."
+    },
+    {
+      "id": "pap_order_0004",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "affirmative",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "pap_ord_left_keys",
+      "conceptId": "pap_left_keys_home",
+      "tokens": [
+        "left",
+        "I",
+        "had",
+        "keys",
+        "my",
+        "home",
+        "at"
+      ],
+      "a": "I had left my keys at home.",
+      "exp": "Cấu trúc khẳng định cơ bản của Quá khứ hoàn thành: 'S + had + V3 + O + nơi chốn'. Khi có nhắc rõ địa điểm ('at home'), tiếng Anh rất chuộng dùng động từ 'leave' (left) để nói 'để quên đồ ở đâu đó'.",
+      "trans": "Tôi đã để quên chìa khóa ở nhà."
+    },
+    {
+      "id": "pap_order_0005",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "before_clause",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "pap_ord_studied_before",
+      "conceptId": "pap_studied_before_test",
+      "tokens": [
+        "had",
+        "she",
+        "studied",
+        "before",
+        "the",
+        "test"
+      ],
+      "a": "She had studied before the test.",
+      "altAnswers": [
+        "Before the test, she had studied."
+      ],
+      "exp": "Cấu trúc 'S + had + V3 + before + mốc/sự kiện quá khứ' diễn tả việc ôn bài đã hoàn thành trước giờ kiểm tra. Lưu ý động từ 'study' tận cùng bằng phụ âm + 'y' nên đổi 'y' thành 'i' rồi thêm '-ed' ('studied').",
+      "trans": "Cô ấy đã ôn bài trước kỳ kiểm tra."
+    },
+    {
+      "id": "pap_order_0006",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "never_before",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "pap_ord_never_flown",
+      "conceptId": "pap_never_flown_before",
+      "tokens": [
+        "had",
+        "he",
+        "never",
+        "flown",
+        "before",
+        "that"
+      ],
+      "a": "He had never flown before that.",
+      "altAnswers": [
+        "Before that, he had never flown."
+      ],
+      "exp": "Dùng 'S + had + never + V3' để kể trải nghiệm chưa từng xảy ra trước một sự kiện quá khứ ('before that'). Chú ý dạng bất quy tắc của 'fly' là fly – flew – flown (không dùng 'flied' hay 'had flew').",
+      "trans": "Trước lần đó anh ấy chưa bao giờ đi máy bay."
+    },
+    {
+      "id": "pap_order_0007",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "before_clause",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "pap_ord_lost_weight",
+      "conceptId": "pap_lost_weight_wedding",
+      "tokens": [
+        "lost",
+        "had",
+        "weight",
+        "he",
+        "before",
+        "wedding",
+        "the"
+      ],
+      "a": "He had lost weight before the wedding.",
+      "altAnswers": [
+        "Before the wedding, he had lost weight."
+      ],
+      "exp": "Hành động giảm cân diễn ra và hoàn tất trước ngày cưới ('before the wedding'), nên chia Quá khứ hoàn thành 'had lost weight'. Cụm 'lose weight' là cụm cố định (không thêm 'the' hay 'a' trước 'weight').",
+      "trans": "Anh ấy đã giảm cân trước đám cưới."
+    },
+    {
+      "id": "pap_order_0008",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "by_time",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "pap_ord_by_hour",
+      "conceptId": "pap_finished_work_by_6",
+      "tokens": [
+        "finished",
+        "work",
+        "had",
+        "I",
+        "by",
+        "6",
+        "PM"
+      ],
+      "a": "I had finished work by 6 PM.",
+      "altAnswers": [
+        "By 6 PM, I had finished work."
+      ],
+      "exp": "Giới từ 'by + giờ cụ thể' ('by 6 PM' = trước hoặc chậm nhất đến 6 giờ chiều) là dấu hiệu quen thuộc của thì Quá khứ hoàn thành khi kể chuyện. Lưu ý không dùng 'the' trước 'work' trong cụm 'finish work'.",
+      "trans": "Tôi đã làm xong việc trước 6 giờ chiều.",
+      "tip": "Người Mỹ dùng hệ 12 giờ với AM/PM thay vì 18:00 trong đời sống hằng ngày ('by 6 PM')."
+    },
+    {
+      "id": "pap_order_0009",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "never_before",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "pap_ord_never_met",
+      "conceptId": "pap_never_met_that",
+      "tokens": [
+        "met",
+        "had",
+        "they",
+        "before",
+        "never",
+        "that"
+      ],
+      "a": "They had never met before that.",
+      "altAnswers": [
+        "Before that, they had never met."
+      ],
+      "exp": "Trật tự từ chuẩn là 'S + had + never + V3 + before that'. Người Việt hay đặt 'never' trước 'had' ('they never had met'), nhưng trong tiếng Anh thông thường 'never' đứng sau trợ động từ 'had'.",
+      "trans": "Trước đó họ chưa từng gặp nhau."
+    },
+    {
+      "id": "pap_order_0010",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "just_already",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "pap_ord_already_seen",
+      "conceptId": "pap_already_seen_movie",
+      "tokens": [
+        "had",
+        "seen",
+        "movie",
+        "I",
+        "that",
+        "already"
+      ],
+      "a": "I had already seen that movie.",
+      "altAnswers": [
+        "I had seen that movie already."
+      ],
+      "exp": "Cấu trúc 'S + had + already + V3' diễn tả việc đã xem bộ phim trước thời điểm đang kể. Trong tiếng Anh-Mỹ, 'already' có thể đứng giữa 'had' và 'seen' hoặc đặt ở cuối câu để nhấn mạnh.",
+      "trans": "Trước lúc đó tôi đã xem bộ phim ấy rồi."
+    },
+    {
+      "id": "pap_order_0011",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "negative_hadnt",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "yet",
+        "breakfast",
+        "we",
+        "eaten",
+        "hadn't"
+      ],
+      "a": "We hadn't eaten breakfast yet.",
+      "exp": "Trong câu phủ định thì Quá khứ hoàn thành, 'yet' (vẫn chưa) luôn đứng ở cuối câu: 'S + hadn't + V3 + O + yet'. Chú ý không thêm 'the' hay 'a' trước 'breakfast'.",
+      "trans": "Lúc đó chúng tôi vẫn chưa ăn sáng."
+    },
+    {
+      "id": "pap_order_0012",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "just_already",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "washed",
+        "dishes",
+        "had",
+        "Linh",
+        "the",
+        "just"
+      ],
+      "a": "Linh had just washed the dishes.",
+      "exp": "Trạng từ 'just' (vừa mới) luôn đứng ngay giữa trợ động từ 'had' và phân từ V3 ('had just washed'). Người Việt hay quen cụm 'do/wash the dishes' nhưng đôi khi quên mạo từ 'the' trước 'dishes'.",
+      "trans": "Linh vừa mới rửa bát xong.",
+      "tip": "Để nói 'rửa bát/chén', người Mỹ dùng cả 'wash the dishes' và 'do the dishes' — luôn có 'the' nhé!"
+    },
+    {
+      "id": "pap_order_0013",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "by_time",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "closed",
+        "store",
+        "by",
+        "had",
+        "the",
+        "PM",
+        "9"
+      ],
+      "a": "The store had closed by 9 PM.",
+      "altAnswers": [
+        "By 9 PM, the store had closed."
+      ],
+      "exp": "Cấu trúc 'S + had + V3 + by + giờ' diễn tả cửa hàng đã đóng cửa trước mốc 9 giờ tối. Khi đảo 'By 9 PM,' lên đầu câu, nhớ đặt dấu phẩy phía sau.",
+      "trans": "Cửa hàng đã đóng cửa trước 9 giờ tối rồi."
+    },
+    {
+      "id": "pap_order_0014",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "negative_hadnt",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "guide",
+        "hadn't",
+        "Nam",
+        "the",
+        "downloaded",
+        "study"
+      ],
+      "a": "Nam hadn't downloaded the study guide.",
+      "exp": "Câu phủ định dùng 'hadn't + V3' ('hadn't downloaded'). Lưu ý trật tự cụm danh từ ghép trong tiếng Anh: 'study guide' (tài liệu ôn tập), từ bổ nghĩa 'study' đứng trước danh từ chính 'guide'.",
+      "trans": "Nam chưa tải tài liệu ôn tập về máy."
+    },
+    {
+      "id": "pap_order_0015",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "just_already",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "sent",
+        "she",
+        "invoice",
+        "already",
+        "had",
+        "the"
+      ],
+      "a": "She had already sent the invoice.",
+      "altAnswers": [
+        "She had sent the invoice already."
+      ],
+      "exp": "Dùng 'had already sent' (V3 của 'send' là 'sent') để nói cô ấy đã gửi hóa đơn xong trước đó. 'Already' thường đặt giữa 'had' và 'sent', hoặc ở cuối câu.",
+      "trans": "Cô ấy đã gửi hóa đơn rồi.",
+      "tip": "Trong công việc văn phòng, 'invoice' là hóa đơn thanh toán gửi cho khách hàng/đối tác (khác với 'receipt' là biên lai sau khi trả tiền)."
+    },
+    {
+      "id": "pap_order_0016",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "by_time",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "noon",
+        "stopped",
+        "the",
+        "by",
+        "rain",
+        "had"
+      ],
+      "a": "The rain had stopped by noon.",
+      "altAnswers": [
+        "By noon, the rain had stopped."
+      ],
+      "exp": "Cụm 'by noon' (trước/đến trưa) đi cùng Quá khứ hoàn thành 'had stopped'. Chú ý gấp đôi 'p' thành 'stopped' và phát âm đuôi '-ed' là /t/ (/stɑːpt/).",
+      "trans": "Cơn mưa đã tạnh trước buổi trưa."
+    },
+    {
+      "id": "pap_order_0017",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "negative_hadnt",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "door",
+        "locked",
+        "I",
+        "back",
+        "the",
+        "hadn't"
+      ],
+      "a": "I hadn't locked the back door.",
+      "exp": "Cấu trúc phủ định 'S + hadn't + V3 + O'. Trong cụm 'the back door' (cửa sau), tính từ 'back' đứng trước danh từ 'door', ngược với trật tự tiếng Việt.",
+      "trans": "Tôi đã chưa khóa cửa sau."
+    },
+    {
+      "id": "pap_order_0018",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "yn_question",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "iced",
+        "you",
+        "had",
+        "before",
+        "coffee",
+        "tried",
+        "?"
+      ],
+      "a": "Had you tried iced coffee before?",
+      "exp": "Câu hỏi Yes/No ở Quá khứ hoàn thành đảo 'Had' lên trước chủ ngữ: 'Had + S + V3 + O + before?'. Lưu ý tính từ 'iced' (có đá) có đuôi '-ed' trong cụm 'iced coffee' (đừng viết 'ice coffee').",
+      "trans": "Trước đó bạn đã từng thử cà phê đá chưa?",
+      "tip": "Khi gọi đồ ở quán Mỹ, nhớ đọc rõ âm /t/ nối nhẹ trong 'iced coffee' và 'iced tea' (viết là 'iced', không phải 'ice')."
+    },
+    {
+      "id": "pap_order_0019",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "just_already",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "game",
+        "beaten",
+        "my",
+        "already",
+        "had",
+        "brother",
+        "that"
+      ],
+      "a": "My brother had already beaten that game.",
+      "altAnswers": [
+        "My brother had beaten that game already."
+      ],
+      "exp": "Động từ 'beat' (phá đảo trò chơi / đánh bại) có V3 là 'beaten' (beat – beat – beaten). Đặt 'already' giữa 'had' và 'beaten' hoặc ở cuối câu.",
+      "trans": "Anh trai tôi đã phá đảo trò chơi đó rồi."
+    },
+    {
+      "id": "pap_order_0020",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "by_time",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "miles",
+        "by",
+        "Anna",
+        "three",
+        "run",
+        "7",
+        "had",
+        "AM"
+      ],
+      "a": "Anna had run three miles by 7 AM.",
+      "altAnswers": [
+        "By 7 AM, Anna had run three miles."
+      ],
+      "exp": "Động từ 'run' có 3 cột là run – ran – run, nên sau 'had' phải là 'run' (đừng viết 'had ran'). Cụm 'by 7 AM' có thể đứng cuối hoặc đầu câu.",
+      "trans": "Đến 7 giờ sáng, Anna đã chạy được ba dặm rồi."
+    },
+    {
+      "id": "pap_order_0021",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "negative_hadnt",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "receipt",
+        "they",
+        "kept",
+        "store",
+        "hadn't",
+        "the"
+      ],
+      "a": "They hadn't kept the store receipt.",
+      "exp": "Dùng 'hadn't + kept' (V3 của 'keep' là 'kept', không phải 'keeped'). Danh từ 'store' bổ nghĩa đứng trước 'receipt' ('the store receipt' = biên lai cửa hàng).",
+      "trans": "Họ đã không giữ lại hóa đơn của cửa hàng.",
+      "tip": "Lưu ý phát âm từ 'receipt': chữ 'p' hoàn toàn câm, đọc là /rɪˈsiːt/."
+    },
+    {
+      "id": "pap_order_0022",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "yn_question",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "flight",
+        "already",
+        "had",
+        "boarded",
+        "the",
+        "?"
+      ],
+      "a": "Had the flight already boarded?",
+      "altAnswers": [
+        "Had the flight boarded already?"
+      ],
+      "exp": "Câu hỏi Yes/No đảo 'Had' lên đầu: 'Had + the flight + already + boarded?'. Động từ 'board' dùng được nội động từ để chỉ chuyến bay đã cho khách lên máy bay.",
+      "trans": "Lúc đó chuyến bay đã lên khách rồi à?"
+    },
+    {
+      "id": "pap_order_0023",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "when_clause",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "set",
+        "when",
+        "left",
+        "sun",
+        "had",
+        "we",
+        "the"
+      ],
+      "a": "The sun had set when we left.",
+      "altAnswers": [
+        "When we left, the sun had set.",
+        "We had left when the sun set.",
+        "When the sun set, we had left."
+      ],
+      "exp": "Mặt trời lặn ('had set') xảy ra trước lúc chúng tôi rời đi ('when we left'). Lưu ý 'set' có cả 3 cột giống nhau: set – set – set.",
+      "trans": "Lúc chúng tôi rời đi thì mặt trời đã lặn rồi.",
+      "tip": "Trong tiếng Mỹ, cụm 'the sun had set' hoặc 'it had gotten dark' nghe rất tự nhiên khi kể lại chuyến đi chơi về muộn."
+    },
+    {
+      "id": "pap_order_0024",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "just_already",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "driver",
+        "already",
+        "Mom",
+        "the",
+        "paid",
+        "delivery",
+        "had"
+      ],
+      "a": "Mom had already paid the delivery driver.",
+      "altAnswers": [
+        "Mom had paid the delivery driver already."
+      ],
+      "exp": "Động từ 'pay' có V3 là 'paid' (không viết 'payed'). Trong cụm danh từ 'the delivery driver' (tài xế giao hàng), 'delivery' đứng trước bổ nghĩa cho 'driver'.",
+      "trans": "Mẹ đã trả tiền cho anh giao hàng rồi."
+    },
+    {
+      "id": "pap_order_0025",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "by_time",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "library",
+        "by",
+        "left",
+        "had",
+        "everyone",
+        "midnight",
+        "the"
+      ],
+      "a": "Everyone had left the library by midnight.",
+      "altAnswers": [
+        "By midnight, everyone had left the library."
+      ],
+      "exp": "Dùng 'had left' cùng 'by midnight' (trước/đến nửa đêm). Trong thì Quá khứ hoàn thành, mọi chủ ngữ kể cả đại từ bất định 'everyone' đều dùng chung một trợ động từ 'had'.",
+      "trans": "Đến nửa đêm, mọi người đều đã rời khỏi thư viện."
+    },
+    {
+      "id": "pap_order_0026",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "negative_hadnt",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "song",
+        "before",
+        "we",
+        "new",
+        "heard",
+        "that",
+        "hadn't"
+      ],
+      "a": "We hadn't heard that new song before.",
+      "exp": "Phủ định trải nghiệm trước một mốc quá khứ dùng 'hadn't + V3 + before'. Chú ý V3 của 'hear' là 'heard' (đọc /hɜːrd/, giống 'bird', không đọc là /hɪərd/).",
+      "trans": "Trước đó chúng tôi chưa từng nghe bài hát mới ấy."
+    },
+    {
+      "id": "pap_order_0027",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "when_clause",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "logged",
+        "had",
+        "when",
+        "the",
+        "in",
+        "meeting",
+        "I",
+        "started"
+      ],
+      "a": "The meeting had started when I logged in.",
+      "altAnswers": [
+        "When I logged in, the meeting had started.",
+        "I had logged in when the meeting started.",
+        "When the meeting started, I had logged in."
+      ],
+      "exp": "Cuộc họp đã bắt đầu ('had started') trước lúc tôi đăng nhập vào ('when I logged in'). Cụm động từ 'log in' (đăng nhập) khi chia quá khứ gấp đôi 'g' thành 'logged in'.",
+      "trans": "Khi tôi đăng nhập vào thì cuộc họp đã bắt đầu rồi."
+    },
+    {
+      "id": "pap_order_0028",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "yn_question",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "Spanish",
+        "before",
+        "studied",
+        "Minh",
+        "had",
+        "college",
+        "?"
+      ],
+      "a": "Had Minh studied Spanish before college?",
+      "altAnswers": [
+        "Before college, had Minh studied Spanish?"
+      ],
+      "exp": "Đảo 'Had' lên trước chủ ngữ riêng 'Minh': 'Had Minh studied Spanish before college?'. Nhớ không thêm 'the' trước 'college' khi nói chung về bậc đại học.",
+      "trans": "Minh đã học tiếng Tây Ban Nha trước khi vào đại học chưa?"
+    },
+    {
+      "id": "pap_order_0029",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "wh_question",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "her",
+        "parked",
+        "where",
+        "motorbike",
+        "she",
+        "had",
+        "?"
+      ],
+      "a": "Where had she parked her motorbike?",
+      "exp": "Câu hỏi Wh- ở thì Quá khứ hoàn thành: 'Wh- + had + S + V3 + O?'. Lưu ý không đặt chủ ngữ 'she' trước 'had' ('Where she had parked?' là sai trật tự câu hỏi trực tiếp).",
+      "trans": "Cô ấy đã gửi/đậu xe máy của mình ở đâu vậy?",
+      "tip": "Đuôi '-ed' của 'parked' đứng sau âm /k/ vô thanh nên đọc là /t/ (/pɑːrkt/), đừng đọc thành hai âm tiết."
+    },
+    {
+      "id": "pap_order_0030",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "when_clause",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "closed",
+        "we",
+        "cafe",
+        "for",
+        "when",
+        "had",
+        "lunch",
+        "arrived",
+        "the"
+      ],
+      "a": "When we arrived, the cafe had closed for lunch.",
+      "altAnswers": [
+        "The cafe had closed for lunch when we arrived.",
+        "When we arrived for lunch, the cafe had closed.",
+        "The cafe had closed when we arrived for lunch.",
+        "We had arrived for lunch when the cafe closed.",
+        "When the cafe closed, we had arrived for lunch.",
+        "We had arrived when the cafe closed for lunch.",
+        "When the cafe closed for lunch, we had arrived."
+      ],
+      "exp": "Quán cà phê đã đóng cửa nghỉ trưa ('had closed for lunch') trước khi chúng tôi đến ('when we arrived'). Nhớ đặt dấu phẩy sau mệnh đề 'When we arrived,' khi đứng đầu câu.",
+      "trans": "Khi chúng tôi đến thì quán cà phê đã đóng cửa nghỉ trưa rồi.",
+      "tip": "Cụm 'closed for lunch' (đóng cửa nghỉ trưa) hoặc 'out for lunch' rất gọn và thông dụng."
+    },
+    {
+      "id": "pap_order_0031",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "after_clause",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "drove",
+        "after",
+        "us",
+        "straight",
+        "had",
+        "we",
+        "Grandma",
+        "over",
+        "called"
+      ],
+      "a": "After Grandma had called us, we drove straight over.",
+      "altAnswers": [
+        "We drove straight over after Grandma had called us."
+      ],
+      "exp": "Mệnh đề 'After' chứa hành động xảy ra trước ('had called us'), mệnh đề chính dùng Quá khứ đơn ('drove straight over' = lái xe thẳng qua đó). Đừng đặt dấu phẩy nếu 'after' nằm giữa câu.",
+      "trans": "Sau khi bà gọi cho chúng tôi, chúng tôi lái xe thẳng sang nhà bà ngay."
+    },
+    {
+      "id": "pap_order_0032",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "cause_effect",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "weights",
+        "sore",
+        "because",
+        "I",
+        "had",
+        "heavy",
+        "was",
+        "lifted",
+        "I"
+      ],
+      "a": "I was sore because I had lifted heavy weights.",
+      "altAnswers": [
+        "Because I had lifted heavy weights, I was sore."
+      ],
+      "exp": "Giải thích nguyên nhân trong quá khứ: kết quả dùng Quá khứ đơn ('I was sore' — bị đau nhức cơ), nguyên nhân xảy ra trước dùng 'because + S + had + V3' ('had lifted heavy weights').",
+      "trans": "Tôi bị đau nhức cơ vì trước đó tôi đã tập tạ nặng.",
+      "tip": "Sau khi đi gym bị mỏi/đau cơ, người Mỹ nói 'I'm sore' / 'I was sore' thay vì 'my muscle is painful'."
+    },
+    {
+      "id": "pap_order_0033",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "realized_that",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "wrong",
+        "suitcase",
+        "realized",
+        "I",
+        "grabbed",
+        "black",
+        "the",
+        "I",
+        "had"
+      ],
+      "a": "I realized I had grabbed the wrong black suitcase.",
+      "exp": "Sau 'I realized' (tôi nhận ra — QKĐ), việc cầm nhầm vali xảy ra trước đó nên chia 'had grabbed' (gấp đôi 'b'). Chú ý trật tự tính từ: 'the wrong black suitcase' (ý kiến/xác định 'wrong' trước màu sắc 'black').",
+      "trans": "Tôi nhận ra mình đã cầm nhầm chiếc vali màu đen."
+    },
+    {
+      "id": "pap_order_0034",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "by_the_time",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "clouds",
+        "time",
+        "packed",
+        "gathered",
+        "by",
+        "up",
+        "dark",
+        "we",
+        "had",
+        "the"
+      ],
+      "a": "By the time we packed up, dark clouds had gathered.",
+      "altAnswers": [
+        "Dark clouds had gathered by the time we packed up.",
+        "By the time dark clouds gathered, we had packed up.",
+        "We had packed up by the time dark clouds gathered."
+      ],
+      "exp": "Cấu trúc 'By the time + S + V2, S + had + V3'. Cụm động từ 'pack up' nghĩa là thu dọn đồ đạc (sau buổi dã ngoại/đi biển), và mây đen kéo đến trước lúc thu dọn xong.",
+      "trans": "Vào lúc chúng tôi thu dọn đồ đạc xong thì mây đen đã kéo đến dày đặc.",
+      "tip": "Nối âm 'packed up' nghe như /pæktʌp/, giữ nhịp câu mượt mà khi kể chuyện."
+    },
+    {
+      "id": "pap_order_0035",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "after_clause",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "crashed",
+        "had",
+        "file",
+        "laptop",
+        "saved",
+        "after",
+        "my",
+        "the",
+        "I"
+      ],
+      "a": "After I had saved the file, my laptop crashed.",
+      "altAnswers": [
+        "My laptop crashed after I had saved the file.",
+        "After I had saved my file, the laptop crashed.",
+        "The laptop crashed after I had saved my file."
+      ],
+      "exp": "Lưu tệp ('had saved') xảy ra trước khi máy tính bị treo/sập nguồn ('crashed'), nên 'had saved' nằm trong mệnh đề 'after'. Câu này diễn tả một pha hú vía rất quen thuộc khi làm việc!",
+      "trans": "Sau khi tôi lưu xong tệp tin thì laptop của tôi bị sập nguồn."
+    },
+    {
+      "id": "pap_order_0036",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "cause_effect",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "change",
+        "smiled",
+        "brought",
+        "because",
+        "exact",
+        "cashier",
+        "had",
+        "the",
+        "I"
+      ],
+      "a": "The cashier smiled because I had brought exact change.",
+      "altAnswers": [
+        "Because I had brought exact change, the cashier smiled."
+      ],
+      "exp": "Kết quả 'The cashier smiled' ở Quá khứ đơn, nguyên nhân trước đó dùng 'because I had brought exact change' (mang đủ tiền lẻ). Không dùng 'a/an' trước 'change' (tiền lẻ là danh từ không đếm được).",
+      "trans": "Nhân viên thu ngân mỉm cười vì tôi đã chuẩn bị sẵn tiền lẻ vừa đúng số tiền."
+    },
+    {
+      "id": "pap_order_0037",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "realized_that",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "pizza",
+        "eaten",
+        "someone",
+        "my",
+        "noticed",
+        "leftover",
+        "I",
+        "had"
+      ],
+      "a": "I noticed someone had eaten my leftover pizza.",
+      "exp": "Sau 'I noticed' (QKĐ), có thể lược bỏ 'that' trong văn nói tự nhiên và chia hành động xảy ra trước ở Quá khứ hoàn thành ('had eaten'). 'Leftover' (đứng trước danh từ) là tính từ nghĩa là 'đồ ăn còn thừa lại'.",
+      "trans": "Tôi phát hiện ai đó đã ăn mất phần pizza thừa của mình.",
+      "tip": "Ở Mỹ, người ta hay lược bỏ chữ 'that' sau 'realized', 'noticed', 'found out' khi nói chuyện: 'I noticed someone had eaten...'."
+    },
+    {
+      "id": "pap_order_0038",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "by_the_time",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "ended",
+        "time",
+        "online",
+        "livestream",
+        "by",
+        "we",
+        "the",
+        "had",
+        "checked",
+        "the"
+      ],
+      "a": "By the time we checked online, the livestream had ended.",
+      "altAnswers": [
+        "The livestream had ended by the time we checked online."
+      ],
+      "exp": "Cụm 'By the time + S + V2' ('we checked online') kết hợp mệnh đề chính 'the livestream had ended'. Lưu ý trong câu này có hai chữ 'the': một trong 'by the time', một trước 'livestream'.",
+      "trans": "Lúc chúng tôi lên mạng kiểm tra thì buổi phát trực tiếp đã kết thúc rồi."
+    },
+    {
+      "id": "pap_order_0039",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "after_clause",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "jogging",
+        "after",
+        "had",
+        "I",
+        "legs",
+        "started",
+        "stretched",
+        "I",
+        "my"
+      ],
+      "a": "After I had stretched my legs, I started jogging.",
+      "altAnswers": [
+        "I started jogging after I had stretched my legs."
+      ],
+      "exp": "Giãn cơ chân ('had stretched my legs') xong rồi mới bắt đầu chạy bộ ('started jogging'). Sau 'start', động từ dạng '-ing' ('started jogging') rất tự nhiên khi kể hoạt động thể thao.",
+      "trans": "Sau khi giãn cơ chân xong, tôi bắt đầu chạy bộ."
+    },
+    {
+      "id": "pap_order_0040",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "cause_effect",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "overnight",
+        "rained",
+        "picnic",
+        "because",
+        "canceled",
+        "it",
+        "was",
+        "the",
+        "had"
+      ],
+      "a": "The picnic was canceled because it had rained overnight.",
+      "altAnswers": [
+        "Because it had rained overnight, the picnic was canceled."
+      ],
+      "exp": "Buổi dã ngoại bị hủy (bị động QKĐ: 'was canceled') do trời đã mưa suốt đêm trước đó ('because it had rained overnight'). Chú ý chính tả tiếng Anh-Mỹ viết 'canceled' với một chữ 'l'.",
+      "trans": "Buổi dã ngoại đã bị hủy vì đêm hôm trước trời mưa."
+    },
+    {
+      "id": "pap_order_0041",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "when_clause",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "got",
+        "party",
+        "already",
+        "when",
+        "there",
+        "cousins",
+        "had",
+        "my",
+        "started",
+        "the"
+      ],
+      "a": "The party had already started when my cousins got there.",
+      "altAnswers": [
+        "When my cousins got there, the party had already started.",
+        "The party had started already when my cousins got there.",
+        "When my cousins got there, the party had started already."
+      ],
+      "exp": "Bữa tiệc đã bắt đầu ('had already started') trước lúc mấy anh chị em họ tôi đến nơi ('when my cousins got there'). Lưu ý 'get there' không có giới từ 'to' (không nói 'got to there').",
+      "trans": "Khi mấy anh chị em họ của tôi đến nơi thì bữa tiệc đã bắt đầu rồi.",
+      "tip": "Trong tiếng Mỹ giao tiếp, 'got there' (đến đó) nghe tự nhiên và thân mật hơn 'arrived there' rất nhiều."
+    },
+    {
+      "id": "pap_order_0042",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "realized_that",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "wrong",
+        "name",
+        "barista",
+        "my",
+        "spelled",
+        "noticed",
+        "we",
+        "had",
+        "the"
+      ],
+      "a": "We noticed the barista had spelled my name wrong.",
+      "exp": "Sau 'We noticed' (QKĐ), nhân viên pha chế đã viết sai tên từ lúc pha nước trước đó nên dùng 'had spelled'. Tiếng Anh-Mỹ ưu tiên 'spelled' thay vì 'spelt'.",
+      "trans": "Chúng tôi để ý thấy bạn pha chế đã viết sai tên tôi."
+    },
+    {
+      "id": "pap_order_0043",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "wh_question",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "many",
+        "before",
+        "visited",
+        "age",
+        "how",
+        "you",
+        "countries",
+        "twenty",
+        "had",
+        "?"
+      ],
+      "a": "How many countries had you visited before age twenty?",
+      "altAnswers": [
+        "Before age twenty, how many countries had you visited?"
+      ],
+      "exp": "Cụm từ hỏi 'How many + danh từ số nhiều' ('How many countries') đứng đầu câu, theo sau là đảo ngữ 'had + S + V3' ('had you visited').",
+      "trans": "Bạn đã đến thăm bao nhiêu quốc gia trước năm hai mươi tuổi?",
+      "tip": "Cụm 'before age twenty' (hoặc 'before turning twenty') rất gọn và phổ biến khi hỏi về cột mốc cuộc đời bằng tiếng Mỹ."
+    },
+    {
+      "id": "pap_order_0044",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "by_the_time",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "sale",
+        "by",
+        "mall",
+        "time",
+        "reached",
+        "the",
+        "weekend",
+        "ended",
+        "the",
+        "we",
+        "had",
+        "the"
+      ],
+      "a": "By the time we reached the mall, the weekend sale had ended.",
+      "altAnswers": [
+        "The weekend sale had ended by the time we reached the mall."
+      ],
+      "exp": "Động từ 'reach' (đến nơi) không đi kèm giới từ 'to' hay 'at' ('reached the mall', không nói 'reached to the mall'). Đợt giảm giá kết thúc trước lúc đến nơi nên dùng 'had ended'.",
+      "trans": "Lúc chúng tôi đến trung tâm thương mại thì đợt giảm giá cuối tuần đã kết thúc rồi.",
+      "tip": "Người Mỹ gọi gọn trung tâm thương mại là 'the mall' ('go to the mall', 'meet at the mall')."
+    },
+    {
+      "id": "pap_order_0045",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "had_had",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "relieved",
+        "our",
+        "after",
+        "had",
+        "team",
+        "weekly",
+        "check-in",
+        "felt",
+        "had",
+        "we",
+        "the"
+      ],
+      "a": "After we had had our weekly check-in, the team felt relieved.",
+      "altAnswers": [
+        "The team felt relieved after we had had our weekly check-in.",
+        "After we had had the weekly check-in, our team felt relieved.",
+        "Our team felt relieved after we had had the weekly check-in."
+      ],
+      "exp": "Câu dùng hai chữ 'had' liền nhau: 'had' đầu là trợ động từ Quá khứ hoàn thành, 'had' sau là V3 của 'have' trong cụm 'have a check-in' (họp cập nhật nhanh). Cả nhóm thấy nhẹ nhõm sau cuộc họp đó.",
+      "trans": "Sau khi họp cập nhật hằng tuần xong, cả nhóm cảm thấy nhẹ nhõm hẳn.",
+      "tip": "Khi đọc 'we had had', hạ giọng lướt chữ 'had' đầu (/həd/) và nhấn rõ chữ 'had' sau (/hæd/) để người nghe hiểu ngay."
+    },
+    {
+      "id": "pap_order_0046",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "after_clause",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "sense",
+        "break",
+        "problem",
+        "after",
+        "taken",
+        "made",
+        "a",
+        "math",
+        "I",
+        "had",
+        "the",
+        "short"
+      ],
+      "a": "After I had taken a short break, the math problem made sense.",
+      "altAnswers": [
+        "The math problem made sense after I had taken a short break."
+      ],
+      "exp": "Mệnh đề 'After I had taken a short break' chia Quá khứ hoàn thành (V3 của 'take' là 'taken'), còn 'made sense' (trở nên dễ hiểu/hợp lý) chia Quá khứ đơn. Ghi nhớ cụm tự nhiên 'take a break' và 'make sense'.",
+      "trans": "Sau khi tôi nghỉ giải lao một lát thì bài toán bỗng trở nên dễ hiểu."
+    },
+    {
+      "id": "pap_order_0047",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "cause_effect",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "highway",
+        "slowly",
+        "tree",
+        "because",
+        "blocked",
+        "fallen",
+        "traffic",
+        "the",
+        "had",
+        "moved",
+        "a"
+      ],
+      "a": "Traffic moved slowly because a fallen tree had blocked the highway.",
+      "altAnswers": [
+        "Because a fallen tree had blocked the highway, traffic moved slowly."
+      ],
+      "exp": "Cây đổ chặn đường cao tốc ('had blocked the highway') xảy ra trước khi xe cộ di chuyển chậm chạp ('moved slowly'). Lưu ý 'fallen' đứng trước 'tree' là tính từ phân từ (cây bị đổ), còn 'slowly' là trạng từ bổ nghĩa cho 'moved'.",
+      "trans": "Xe cộ di chuyển chậm chạp vì một cái cây bị đổ đã chắn ngang đường cao tốc.",
+      "tip": "'Traffic' là danh từ không đếm được nên không thêm 'a' hay 's' ('Traffic moved slowly', không nói 'A traffic')."
+    },
+    {
+      "id": "pap_order_0048",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "by_the_time",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "episodes",
+        "by",
+        "battery",
+        "three",
+        "watched",
+        "time",
+        "I",
+        "almost",
+        "the",
+        "had",
+        "died",
+        "the"
+      ],
+      "a": "By the time the battery died, I had watched almost three episodes.",
+      "altAnswers": [
+        "I had watched almost three episodes by the time the battery died.",
+        "By the time the battery died, I had almost watched three episodes.",
+        "I had almost watched three episodes by the time the battery died.",
+        "By the time I watched three episodes, the battery had almost died.",
+        "The battery had almost died by the time I watched three episodes."
+      ],
+      "exp": "Cấu trúc 'By the time + S + V2, S + had + V3'. Trạng từ 'almost' đứng ngay trước số lượng 'three episodes' (gần ba tập phim), không đặt sau danh từ.",
+      "trans": "Đến lúc pin cạn sạch thì tôi đã xem được gần ba tập phim rồi."
+    },
+    {
+      "id": "pap_order_0049",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "had_had",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "sleep",
+        "felt",
+        "after",
+        "stronger",
+        "night's",
+        "I",
+        "had",
+        "much",
+        "a",
+        "I",
+        "had",
+        "full"
+      ],
+      "a": "I felt much stronger after I had had a full night's sleep.",
+      "altAnswers": [
+        "After I had had a full night's sleep, I felt much stronger."
+      ],
+      "exp": "Cụm 'have a full night's sleep' (ngủ trọn một giấc qua đêm) chia ở Quá khứ hoàn thành sau 'after' trở thành 'had had a full night's sleep'. Từ 'much' đứng trước tính từ so sánh hơn 'stronger' để nhấn mạnh mức độ.",
+      "trans": "Tôi thấy khỏe hơn hẳn sau khi ngủ một giấc tròn đầy qua đêm.",
+      "tip": "Tiếng Mỹ rất thích cụm 'a full night's sleep' hoặc 'a good night's sleep' (có sở hữu cách 's sau 'night')."
+    },
+    {
+      "id": "pap_order_0050",
+      "type": "order",
+      "tag": "past_perf",
+      "subskill": "realized_that",
+      "context": "family_friends",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "Dalat",
+        "engaged",
+        "friend",
+        "had",
+        "my",
+        "in",
+        "out",
+        "found",
+        "I",
+        "best",
+        "gotten"
+      ],
+      "a": "I found out my best friend had gotten engaged in Dalat.",
+      "altAnswers": [
+        "My best friend found out I had gotten engaged in Dalat.",
+        "In Dalat, I found out my best friend had gotten engaged.",
+        "In Dalat, my best friend found out I had gotten engaged."
+      ],
+      "exp": "Sau cụm động từ 'found out' (phát hiện/biết tin — QKĐ), việc bạn thân đính hôn xảy ra trước đó nên dùng Quá khứ hoàn thành 'had gotten engaged'. Trong tiếng Anh-Mỹ, V3 chuẩn của 'get' là 'gotten'.",
+      "trans": "Tôi biết tin bạn thân của mình đã đính hôn ở Đà Lạt.",
+      "tip": "Người Mỹ dùng 'had gotten' (thay vì 'had got' của Anh-Anh) khi nói về sự thay đổi trạng thái như 'get engaged', 'get married', 'get lost'."
+    }
+  ]
+}

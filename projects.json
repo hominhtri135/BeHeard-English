@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "brand": "Be Heard English",
+  "updatedAt": "2026-12-07",
+  "categories": [
+    {
+      "id": "grammar",
+      "label": "Ngữ pháp",
+      "labelEn": "Grammar",
+      "icon": "📘"
+    },
+    {
+      "id": "speaking",
+      "label": "Nói & Phát âm",
+      "labelEn": "Speaking",
+      "icon": "🎙️"
+    },
+    {
+      "id": "vocabulary",
+      "label": "Từ vựng",
+      "labelEn": "Vocabulary",
+      "icon": "🗂️"
+    },
+    {
+      "id": "listening",
+      "label": "Nghe hiểu",
+      "labelEn": "Listening",
+      "icon": "🎧"
+    }
+  ],
+  "projects": [
+    {
+      "id": "english-grammar",
+      "folder": "EnglishGrammar",
+      "name": "Grammar Master",
+      "nameVi": "Luyện Ngữ Pháp Tiếng Anh Mỹ",
+      "category": "grammar",
+      "categoryLabel": "Ngữ pháp",
+      "level": "A1–B1",
+      "icon": "🚀",
+      "status": "active",
+      "path": "./EnglishGrammar/",
+      "manifest": "./EnglishGrammar/data/manifest.json",
+      "description": "14 chủ đề ngữ pháp trọng tâm với 4 chế độ Trắc nghiệm, Sắp xếp, Điền từ và Tìm lỗi sai — 100% biên soạn tay chuẩn giao tiếp Mỹ.",
+      "highlights": [
+        "100% biên soạn tay chuẩn Mỹ",
+        "Hội thoại ngắn A/B thực tế",
+        "Chống lặp câu Unseen-First",
+        "Speaking tips & giải thích tiếng Việt"
+      ],
+      "fallbackStats": {
+        "totalQuestions": 2800,
+        "topics": 14,
+        "modes": 4,
+        "phase1Target": 2800,
+        "longTermTarget": 28000
+      },
+      "accentColor": "#031383"
+    },
+    {
+      "id": "speaking-shadowing",
+      "folder": "SpeakingShadowing",
+      "name": "Speaking Shadowing",
+      "nameVi": "Luyện Phản Xạ & Ngữ Điệu Mỹ",
+      "category": "speaking",
+      "categoryLabel": "Nói & Phát âm",
+      "level": "A1–B2",
+      "icon": "🎙️",
+      "status": "planned",
+      "description": "Luyện nhịp điệu, trọng âm và nối âm qua mẫu câu giao tiếp đời sống tự nhiên chuẩn tiếng Anh Mỹ.",
+      "accentColor": "#0284c7"
+    },
+    {
+      "id": "vocabulary-builder",
+      "folder": "VocabularyBuilder",
+      "name": "Vocabulary Builder",
+      "nameVi": "Từ Vựng & Cụm Động Từ Thực Chiến",
+      "category": "vocabulary",
+      "categoryLabel": "Từ vựng",
+      "level": "A1–B1",
+      "icon": "🗂️",
+      "status": "planned",
+      "description": "Hệ thống từ vựng, phrasal verbs và collocations ứng dụng cao cho giao tiếp hằng ngày, công sở và du lịch.",
+      "accentColor": "#16a34a"
+    },
+    {
+      "id": "listening-lab",
+      "folder": "ListeningLab",
+      "name": "Listening Lab",
+      "nameVi": "Luyện Nghe Hội Thoại Đời Sống",
+      "category": "listening",
+      "categoryLabel": "Nghe hiểu",
+      "level": "A1–B2",
+      "icon": "🎧",
+      "status": "planned",
+      "description": "Bài tập nghe hiểu hội thoại ngắn tốc độ tự nhiên, phân tích rút gọn âm và cách diễn đạt bản xứ.",
+      "accentColor": "#7c3aed"
+    }
+  ]
+}

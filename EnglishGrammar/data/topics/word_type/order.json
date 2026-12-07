@@ -1,0 +1,1221 @@
+{
+  "topic": "word_type",
+  "mode": "order",
+  "schemaVersion": 2,
+  "items": [
+    {
+      "id": "wt_order_0001",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "adj_before_noun",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "wt_ord_reads_adj_n",
+      "conceptId": "wt_interesting_book",
+      "tokens": [
+        "reads",
+        "book",
+        "interesting",
+        "an",
+        "she",
+        "every",
+        "night"
+      ],
+      "a": "She reads an interesting book every night.",
+      "altAnswers": [
+        "Every night, she reads an interesting book."
+      ],
+      "exp": "Cấu trúc chuẩn: Chủ ngữ (She) + Động từ (reads) + Mạo từ (an) + Tính từ đuôi '-ing' (interesting) + Danh từ (book) + Cụm thời gian (every night). Nhớ dùng 'an' trước 'interesting' vì từ này bắt đầu bằng nguyên âm /ɪ/, và cụm 'every night' cũng có thể đảo lên đầu câu để nhấn mạnh.",
+      "trans": "Mỗi tối cô ấy đều đọc một cuốn sách thú vị.",
+      "tip": "Tiếng Việt nói 'cuốn sách thú vị' (danh từ trước, tính từ sau), nên khi nói nhanh tiếng Anh đừng đảo ngược thành 'a book interesting' nhé!"
+    },
+    {
+      "id": "wt_order_0002",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "adv_verb",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "wt_ord_finished_adv",
+      "conceptId": "wt_finished_quickly",
+      "tokens": [
+        "quickly",
+        "the",
+        "finished",
+        "assignment",
+        "he"
+      ],
+      "a": "He finished the assignment quickly.",
+      "altAnswers": [
+        "He quickly finished the assignment."
+      ],
+      "exp": "Trạng từ chỉ cách thức 'quickly' bổ nghĩa cho động từ 'finished' có thể đặt ở cuối câu (sau tân ngữ 'the assignment') hoặc ngay trước động từ ('He quickly finished...'). Lỗi phổ biến của người Việt là chen trạng từ vào giữa động từ và tân ngữ ('finished quickly the assignment' ❌).",
+      "trans": "Cậu ấy đã hoàn thành bài tập rất nhanh."
+    },
+    {
+      "id": "wt_order_0003",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "adj_adv_combo",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "wt_ord_beautiful_ly",
+      "conceptId": "wt_beautiful_song_ly",
+      "tokens": [
+        "beautiful",
+        "sings",
+        "song",
+        "she",
+        "a",
+        "beautifully"
+      ],
+      "a": "She sings a beautiful song beautifully.",
+      "exp": "Câu này tạo sự đối chiếu rõ rệt giữa tính từ và trạng từ trong cùng họ từ: 'beautiful' (tính từ) đứng trước danh từ 'song', còn 'beautifully' (trạng từ) đứng cuối câu để bổ nghĩa cho động từ 'sings'. Đừng đặt nhầm hai vị trí cho nhau!",
+      "trans": "Cô ấy hát một bản nhạc hay một cách thật tuyệt vời.",
+      "tip": "Câu này hay dùng để luyện phân biệt tính từ và trạng từ; còn khi nói chuyện tự nhiên ở Mỹ, người bản xứ thường tránh lặp gốc từ bằng cách nói 'She sings that lovely song beautifully'."
+    },
+    {
+      "id": "wt_order_0004",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "adj_adv_combo",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "wt_ord_experienced_carefully",
+      "conceptId": "wt_driver_carefully",
+      "tokens": [
+        "carefully",
+        "driver",
+        "the",
+        "drove",
+        "car",
+        "the",
+        "experienced"
+      ],
+      "a": "The experienced driver drove the car carefully.",
+      "altAnswers": [
+        "The experienced driver carefully drove the car."
+      ],
+      "exp": "Tính từ 'experienced' (có kinh nghiệm) bổ nghĩa cho danh từ chỉ người 'driver', không đi với 'car'. Trạng từ 'carefully' bổ nghĩa cho động từ 'drove' nên đứng cuối câu hoặc ngay trước 'drove' (tránh chen vào giữa 'drove' và 'the car').",
+      "trans": "Người tài xế dày dạn kinh nghiệm lái chiếc xe rất cẩn thận."
+    },
+    {
+      "id": "wt_order_0005",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "adv_verb",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "wt_ord_played_happily",
+      "conceptId": "wt_children_happily_park",
+      "tokens": [
+        "happily",
+        "children",
+        "playground",
+        "the",
+        "the",
+        "in",
+        "played"
+      ],
+      "a": "The children played happily in the playground.",
+      "altAnswers": [
+        "The children happily played in the playground.",
+        "The children played in the playground happily.",
+        "In the playground, the children played happily."
+      ],
+      "exp": "Vì 'played' ở đây là nội động từ (không có tân ngữ trực tiếp), trạng từ chỉ cách thức 'happily' thường đứng ngay sau động từ và trước cụm nơi chốn ('in the playground'). Câu có hai mạo từ 'the' cho cả 'the children' và 'the playground'.",
+      "trans": "Bọn trẻ chơi đùa vui vẻ trong sân chơi.",
+      "tip": "Nhớ quy tắc thứ tự trạng từ tiếng Anh là M–P–T (Manner → Place → Time: cách thức → nơi chốn → thời gian), nên 'played happily in the playground' nghe tự nhiên nhất."
+    },
+    {
+      "id": "wt_order_0006",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "adj_after_be",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "wt_ord_very_difficult",
+      "conceptId": "wt_exam_yesterday_diff",
+      "tokens": [
+        "difficult",
+        "exam",
+        "very",
+        "was",
+        "the",
+        "yesterday"
+      ],
+      "a": "The exam yesterday was very difficult.",
+      "altAnswers": [
+        "The exam was very difficult yesterday.",
+        "Yesterday, the exam was very difficult."
+      ],
+      "exp": "Sau động từ 'to be' ('was'), trạng từ chỉ mức độ 'very' đứng ngay trước tính từ 'difficult'. Trạng từ thời gian 'yesterday' rất linh hoạt: có thể đặt sau 'The exam', cuối câu, hoặc đầu câu có dấu phẩy.",
+      "trans": "Bài kiểm tra hôm qua rất khó."
+    },
+    {
+      "id": "wt_order_0007",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "adv_verb",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "wt_ord_speaks_fluently",
+      "conceptId": "wt_speaks_eng_fr_fluently",
+      "tokens": [
+        "speaks",
+        "French",
+        "fluently",
+        "she",
+        "and",
+        "English"
+      ],
+      "a": "She speaks English and French fluently.",
+      "altAnswers": [
+        "She speaks French and English fluently."
+      ],
+      "exp": "Trạng từ 'fluently' (một cách trôi chảy) bổ nghĩa cho động từ 'speaks' phải đứng SAU cụm tân ngữ 'English and French'. Rất nhiều bạn Việt dịch theo trật tự tiếng Việt thành 'speaks fluently English' — sai trật tự từ chuẩn!",
+      "trans": "Cô ấy nói tiếng Anh và tiếng Pháp rất trôi chảy.",
+      "tip": "Khi nói tự nhiên trong phỏng vấn xin việc ở Mỹ, bạn cũng có thể dùng tính từ: 'I'm fluent in English and Vietnamese'."
+    },
+    {
+      "id": "wt_order_0008",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "adj_before_noun",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "wt_ord_old_man_slowly",
+      "conceptId": "wt_old_man_slowly",
+      "tokens": [
+        "old",
+        "man",
+        "the",
+        "walked",
+        "slowly",
+        "street",
+        "down",
+        "the"
+      ],
+      "a": "The old man walked slowly down the street.",
+      "altAnswers": [
+        "The old man slowly walked down the street.",
+        "The old man walked down the street slowly.",
+        "The man walked slowly down the old street.",
+        "The man slowly walked down the old street.",
+        "The man walked down the old street slowly."
+      ],
+      "exp": "Tính từ 'old' đứng giữa 'the' và danh từ ('the old man'), còn trạng từ 'slowly' bổ nghĩa cho nội động từ 'walked' nên thường đứng ngay trước cụm giới từ 'down the street' (theo thứ tự Cách thức → Nơi chốn).",
+      "trans": "Cụ ông thong thả bước dọc xuống con phố."
+    },
+    {
+      "id": "wt_order_0009",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "adj_adv_combo",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "wt_ord_intelligent_hard",
+      "conceptId": "wt_intelligent_student",
+      "tokens": [
+        "student",
+        "hard",
+        "studies",
+        "the",
+        "intelligent",
+        "very"
+      ],
+      "a": "The intelligent student studies very hard.",
+      "altAnswers": [
+        "The very intelligent student studies hard."
+      ],
+      "exp": "Tính từ 'intelligent' đứng trước danh từ 'student', còn 'hard' là trạng từ bất quy tắc (không thêm '-ly') đứng sau động từ 'studies'. Trạng từ 'very' có thể bổ nghĩa cho trạng từ 'hard' ('very hard') hoặc cho tính từ 'intelligent' ('very intelligent').",
+      "trans": "Bạn sinh viên thông minh đó học tập rất chăm chỉ."
+    },
+    {
+      "id": "wt_order_0010",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "adj_after_be",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "wt_ord_extremely_sunny",
+      "conceptId": "wt_weather_extremely_sunny",
+      "tokens": [
+        "weather",
+        "today",
+        "is",
+        "sunny",
+        "the",
+        "extremely"
+      ],
+      "a": "The weather today is extremely sunny.",
+      "altAnswers": [
+        "Today, the weather is extremely sunny.",
+        "The weather is extremely sunny today."
+      ],
+      "exp": "Trạng từ mức độ 'extremely' (cực kỳ) phải đứng ngay trước tính từ thời tiết 'sunny' sau động từ 'is'. Trạng từ thời gian 'today' có thể đặt sau 'The weather', cuối câu, hoặc đầu câu có dấu phẩy.",
+      "trans": "Thời tiết hôm nay cực kỳ nắng.",
+      "tip": "Thay vì nói 'The weather today is...' nghe hơi sách giáo khoa, khi trò chuyện mở đầu (small talk) người Mỹ hay rút gọn thành 'It's super sunny out today!'."
+    },
+    {
+      "id": "wt_order_0011",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "adj_after_linking_verb",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "sweet",
+        "tastes",
+        "coffee",
+        "surprisingly",
+        "iced",
+        "this"
+      ],
+      "a": "This iced coffee tastes surprisingly sweet.",
+      "exp": "Sau động từ chỉ giác quan 'tastes' (có vị) là cụm 'trạng từ + tính từ' ('surprisingly sweet' — ngọt đến bất ngờ). Trong cụm chủ ngữ, từ hạn định 'this' đứng trước tính từ 'iced' rồi mới đến danh từ 'coffee'.",
+      "trans": "Ly cà phê đá này có vị ngọt đến bất ngờ.",
+      "tip": "Nếu bạn muốn gọi ít ngọt ở quán cà phê Mỹ, hãy nói 'Could I get this iced coffee lightly sweetened?' hoặc 'less sweet, please'."
+    },
+    {
+      "id": "wt_order_0012",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "ed_vs_ing_adj",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "excited",
+        "you",
+        "trip",
+        "about",
+        "are",
+        "your",
+        "?"
+      ],
+      "a": "Are you excited about your trip?",
+      "exp": "Câu hỏi Yes/No với tính từ đuôi '-ed' đảo 'Are' lên trước chủ ngữ 'you', theo sau là cụm 'excited about + danh từ' (háo hức về điều gì). Nhớ dùng 'excited' (không phải 'exciting') khi hỏi cảm xúc của người khác.",
+      "trans": "Bạn có háo hức về chuyến đi của mình không?"
+    },
+    {
+      "id": "wt_order_0013",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "adj_before_noun",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "shoes",
+        "sells",
+        "affordable",
+        "store",
+        "that",
+        "running",
+        "downtown"
+      ],
+      "a": "That downtown store sells affordable running shoes.",
+      "exp": "Tính từ 'downtown' đứng ngay trước danh từ 'store' tạo chủ ngữ; tính từ đánh giá giá cả 'affordable' (giá phải chăng) đứng trước cụm danh từ 'running shoes' (giày chạy bộ). Đừng đảo ngược thành 'running affordable shoes'.",
+      "trans": "Cửa hàng ở khu trung tâm đó bán giày chạy bộ giá phải chăng.",
+      "tip": "Từ 'affordable' (/əˈfɔːrdəbəl/) lịch sự và tích cực hơn 'cheap', vì 'cheap' đôi khi hàm ý 'rẻ tiền, chất lượng kém'."
+    },
+    {
+      "id": "wt_order_0014",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "irregular_adv",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "fast",
+        "brother",
+        "runs",
+        "younger",
+        "my",
+        "very"
+      ],
+      "a": "My younger brother runs very fast.",
+      "exp": "Tính từ 'younger' đứng giữa 'My' và danh từ 'brother'. Sau động từ thường 'runs', ta dùng cụm trạng từ 'very fast' ('fast' là trạng từ bất quy tắc, tuyệt đối không viết 'fastly'!).",
+      "trans": "Em trai mình chạy rất nhanh."
+    },
+    {
+      "id": "wt_order_0015",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "adj_after_linking_verb",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "friendly",
+        "roommate",
+        "really",
+        "sounds",
+        "new",
+        "your"
+      ],
+      "a": "Your new roommate sounds really friendly.",
+      "exp": "Động từ nối 'sounds' (nghe có vẻ) luôn đi với tính từ để phản hồi về điều người khác vừa kể. Dù có đuôi '-ly', 'friendly' vẫn là tính từ (không phải trạng từ) nên đi chuẩn với 'really' đứng trước.",
+      "trans": "Bạn cùng phòng mới của bạn nghe có vẻ rất thân thiện.",
+      "tip": "Người Mỹ cực kỳ hay dùng 'sounds + adj' để đáp lời tự nhiên: 'She sounds super friendly!', 'That sounds awesome!', 'Sounds good!'."
+    },
+    {
+      "id": "wt_order_0016",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "irregular_adv",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "on",
+        "well",
+        "English",
+        "Linh",
+        "Zoom",
+        "speaks"
+      ],
+      "a": "Linh speaks English well on Zoom.",
+      "altAnswers": [
+        "On Zoom, Linh speaks English well."
+      ],
+      "exp": "Trạng từ bất quy tắc 'well' đứng ngay sau tân ngữ 'English' (không chen vào giữa thành 'speaks well English' ❌) và đứng trước cụm địa điểm/nền tảng 'on Zoom'.",
+      "trans": "Linh nói tiếng Anh rất tốt khi họp trên Zoom."
+    },
+    {
+      "id": "wt_order_0017",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "adj_after_linking_verb",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "cloudy",
+        "dark",
+        "sky",
+        "looks",
+        "and",
+        "the"
+      ],
+      "a": "The sky looks dark and cloudy.",
+      "altAnswers": [
+        "The sky looks cloudy and dark."
+      ],
+      "exp": "Động từ nối 'looks' (trông có vẻ) kết nối chủ ngữ 'The sky' với hai tính từ song song nối bởi 'and' ('dark and cloudy' hoặc 'cloudy and dark'). Đuôi '-y' trong 'cloudy' biến danh từ 'cloud' (mây) thành tính từ.",
+      "trans": "Bầu trời trông tối sầm và nhiều mây."
+    },
+    {
+      "id": "wt_order_0018",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "ed_vs_ing_adj",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "comedy",
+        "watched",
+        "tonight",
+        "an",
+        "we",
+        "amazing"
+      ],
+      "a": "We watched an amazing comedy tonight.",
+      "altAnswers": [
+        "Tonight, we watched an amazing comedy."
+      ],
+      "exp": "Tính từ đuôi '-ing' ('amazing' — tuyệt vời) đứng trước danh từ chỉ bộ phim 'comedy' (phim hài), dùng mạo từ 'an' vì 'amazing' bắt đầu bằng nguyên âm /ə/. Trạng từ thời gian 'tonight' đặt ở cuối hoặc đầu câu.",
+      "trans": "Tối nay tụi mình đã xem một bộ phim hài cực kỳ hay."
+    },
+    {
+      "id": "wt_order_0019",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "adj_after_linking_verb",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "wonderful",
+        "pho",
+        "really",
+        "smells",
+        "chicken",
+        "this"
+      ],
+      "a": "This chicken pho smells really wonderful.",
+      "exp": "Cụm danh từ ghép 'chicken pho' đặt 'chicken' trước 'pho' (ngược với tiếng Việt 'phở gà'). Sau động từ nối 'smells' (có mùi) phải dùng tính từ 'wonderful' chứ không dùng trạng từ 'wonderfully'.",
+      "trans": "Tô phở gà này thơm thật tuyệt vời.",
+      "tip": "Lúc khen đồ ăn đang nấu hoặc vừa bưng ra, người Mỹ hay nói gọn 'Mmm, that smells amazing!' hoặc 'It smells wonderful in here!'."
+    },
+    {
+      "id": "wt_order_0020",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "object_noun",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "flight",
+        "more",
+        "need",
+        "information",
+        "about",
+        "our",
+        "we"
+      ],
+      "a": "We need more information about our flight.",
+      "exp": "Danh từ đuôi '-tion' ('information' — thông tin) làm tân ngữ trực tiếp cho động từ 'need', đứng sau từ chỉ lượng 'more'. Lưu ý 'information' là danh từ KHÔNG đếm được, không bao giờ thêm '-s' thành 'informations'!",
+      "trans": "Chúng tôi cần thêm thông tin về chuyến bay của mình."
+    },
+    {
+      "id": "wt_order_0021",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "negative_affix",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "uncomfortable",
+        "feel",
+        "sneakers",
+        "really",
+        "new",
+        "these"
+      ],
+      "a": "These new sneakers feel really uncomfortable.",
+      "exp": "Chủ ngữ số nhiều 'These new sneakers' đi với động từ nối nguyên mẫu 'feel' (không thêm '-s'), theo sau là trạng từ mức độ 'really' + tính từ phủ định 'uncomfortable' (tiền tố 'un-').",
+      "trans": "Đôi giày thể thao mới này mang vào thấy khó chịu thật."
+    },
+    {
+      "id": "wt_order_0022",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "subject_noun",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "routine",
+        "healthy",
+        "with",
+        "starts",
+        "a",
+        "happiness"
+      ],
+      "a": "Happiness starts with a healthy routine.",
+      "exp": "Danh từ trừu tượng 'Happiness' (hạnh phúc — đuôi '-ness') làm chủ ngữ số ít không đếm được nên động từ 'starts' thêm '-s'. Ở cuối câu, tính từ 'healthy' (lành mạnh) đứng trước danh từ 'routine' (thói quen sinh hoạt).",
+      "trans": "Hạnh phúc bắt đầu từ một lối sinh hoạt lành mạnh."
+    },
+    {
+      "id": "wt_order_0023",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "ed_vs_ing_adj",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "tiring",
+        "commute",
+        "long",
+        "is",
+        "my",
+        "really"
+      ],
+      "a": "My long commute is really tiring.",
+      "altAnswers": [
+        "My really long commute is tiring."
+      ],
+      "exp": "'Commute' (quãng đường đi làm hằng ngày) là sự vật gây mệt mỏi nên dùng tính từ đuôi '-ing' là 'tiring'. Trạng từ 'really' có thể đứng trước 'tiring' (thật sự mệt mỏi) hoặc trước 'long' (thật sự dài).",
+      "trans": "Quãng đường đi làm dài của mình thực sự rất mệt mỏi.",
+      "tip": "Từ 'commute' (/kəˈmjuːt/) vừa là danh từ vừa là động từ cực hay dùng trong tiếng Mỹ để nói việc đi đi về về giữa nhà và công ty/trường học."
+    },
+    {
+      "id": "wt_order_0024",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "object_noun",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "explanation",
+        "me",
+        "clear",
+        "gave",
+        "a",
+        "Dad"
+      ],
+      "a": "Dad gave me a clear explanation.",
+      "exp": "Cấu trúc 'give + someone + something': 'Dad gave me' + cụm danh từ 'a clear explanation' (mạo từ + tính từ + danh từ đuôi '-tion'). Chú ý chính tả: động từ là 'explain' (có 'i'), nhưng danh từ là 'explanation' (bỏ 'i'!).",
+      "trans": "Bố đã giải thích rõ ràng cho mình."
+    },
+    {
+      "id": "wt_order_0025",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "ed_vs_ing_adj",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "beach",
+        "relaxed",
+        "felt",
+        "the",
+        "I",
+        "at",
+        "so"
+      ],
+      "a": "I felt so relaxed at the beach.",
+      "altAnswers": [
+        "At the beach, I felt so relaxed."
+      ],
+      "exp": "Sau 'felt' (quá khứ của động từ nối 'feel') là trạng từ nhấn mạnh 'so' + tính từ đuôi '-ed' 'relaxed' để diễn tả cảm xúc thư thái của chủ ngữ 'I'. Cụm nơi chốn 'at the beach' đặt ở cuối hoặc đầu câu.",
+      "trans": "Mình cảm thấy vô cùng thư giãn khi ở bãi biển.",
+      "tip": "Chú ý đuôi '-ed' của 'relaxed' phát âm là /t/ (rɪˈlækst), chỉ có 2 âm tiết — không đọc thành 3 âm tiết 're-lax-id' nhé!"
+    },
+    {
+      "id": "wt_order_0026",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "verb_after_modal",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "deliver",
+        "Friday",
+        "this",
+        "by",
+        "can",
+        "order",
+        "you",
+        "?"
+      ],
+      "a": "Can you deliver this order by Friday?",
+      "exp": "Câu hỏi yêu cầu với động từ khuyết thiếu 'Can' theo trật tự: Can + S (you) + V nguyên mẫu (deliver) + O (this order) + thời hạn (by Friday). Nhớ phân biệt động từ 'deliver' (giao hàng) với danh từ 'delivery' (việc giao hàng).",
+      "trans": "Bên bạn có thể giao đơn hàng này trước thứ Sáu không?"
+    },
+    {
+      "id": "wt_order_0027",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "adj_before_noun",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "salad",
+        "spicy",
+        "ordered",
+        "papaya",
+        "Linh",
+        "a"
+      ],
+      "a": "Linh ordered a spicy papaya salad.",
+      "exp": "Khi miêu tả món ăn, tính từ chỉ hương vị 'spicy' (cay) luôn đứng trước danh từ chỉ nguyên liệu 'papaya' (đu đủ), rồi mới đến danh từ chính 'salad' (gỏi): a spicy papaya salad.",
+      "trans": "Linh gọi một đĩa gỏi đu đủ cay."
+    },
+    {
+      "id": "wt_order_0028",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "adv_modifying_adj",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "simple",
+        "app",
+        "new",
+        "surprisingly",
+        "scheduling",
+        "is",
+        "our"
+      ],
+      "a": "Our new scheduling app is surprisingly simple.",
+      "exp": "Trong cụm chủ ngữ, 'our' + tính từ 'new' + danh từ phụ chỉ công dụng 'scheduling' + danh từ chính 'app'. Sau 'is', trạng từ 'surprisingly' bổ nghĩa ngay trước tính từ 'simple'.",
+      "trans": "Ứng dụng đặt lịch mới của tụi mình đơn giản đến bất ngờ.",
+      "tip": "Ở Mỹ, 'scheduling' đọc bắt đầu bằng /sk/ (/ˈskedʒuːlɪŋ/), khác với giọng Anh hay đọc là /ʃ/."
+    },
+    {
+      "id": "wt_order_0029",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "person_vs_abstract_noun",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "Hue",
+        "tourists",
+        "welcome",
+        "foreign",
+        "always",
+        "to",
+        "locals",
+        "friendly"
+      ],
+      "a": "Friendly locals always welcome foreign tourists to Hue.",
+      "altAnswers": [
+        "Locals always welcome friendly foreign tourists to Hue."
+      ],
+      "exp": "Hai danh từ chỉ người là 'locals' (người dân địa phương) và 'tourists' (khách du lịch — khác với 'tourism' = ngành du lịch). Trạng từ tần suất 'always' đứng ngay trước động từ thường 'welcome', theo mẫu 'welcome someone to a place'.",
+      "trans": "Người dân địa phương thân thiện luôn chào đón du khách nước ngoài đến Huế."
+    },
+    {
+      "id": "wt_order_0030",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "negative_affix",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "unsafe",
+        "up",
+        "without",
+        "is",
+        "weights",
+        "heavy",
+        "warming",
+        "lifting"
+      ],
+      "a": "Lifting heavy weights without warming up is unsafe.",
+      "altAnswers": [
+        "Without warming up, lifting heavy weights is unsafe."
+      ],
+      "exp": "Cụm danh động từ 'Lifting heavy weights' (nâng tạ nặng) làm chủ ngữ số ít nên đi với 'is' và tính từ phủ định 'unsafe' (không an toàn). Sau giới từ 'without' là V-ing ('warming up' — khởi động).",
+      "trans": "Nâng tạ nặng mà không khởi động thì rất mất an toàn."
+    },
+    {
+      "id": "wt_order_0031",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "ed_vs_ing_adj",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "ending",
+        "surprised",
+        "the",
+        "was",
+        "unexpected",
+        "by",
+        "movie's",
+        "everyone"
+      ],
+      "a": "Everyone was surprised by the movie's unexpected ending.",
+      "exp": "'Everyone' luôn đi với động từ số ít 'was', kết hợp tính từ đuôi '-ed' 'surprised by...' (ngạc nhiên trước điều gì). Tính từ phủ định 'unexpected' (bất ngờ) đứng giữa sở hữu cách 'the movie's' và danh từ 'ending'.",
+      "trans": "Ai cũng bất ngờ trước cái kết không ngờ tới của bộ phim."
+    },
+    {
+      "id": "wt_order_0032",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "subject_noun",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "teams",
+        "mistakes",
+        "remote",
+        "prevents",
+        "in",
+        "communication",
+        "most",
+        "clear"
+      ],
+      "a": "Clear communication prevents most mistakes in remote teams.",
+      "altAnswers": [
+        "In remote teams, clear communication prevents most mistakes.",
+        "Clear communication in remote teams prevents most mistakes."
+      ],
+      "exp": "Danh từ không đếm được 'communication' (sự giao tiếp — có tính từ 'clear' đứng trước) làm chủ ngữ số ít, nên động từ 'prevents' thêm '-s'. Cụm 'in remote teams' có thể đặt cuối hoặc đảo lên đầu câu.",
+      "trans": "Giao tiếp rõ ràng giúp tránh hầu hết sai sót trong các nhóm làm việc từ xa."
+    },
+    {
+      "id": "wt_order_0033",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "negative_affix",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "dangerous",
+        "make",
+        "more",
+        "drivers",
+        "intersections",
+        "much",
+        "busy",
+        "careless"
+      ],
+      "a": "Careless drivers make busy intersections much more dangerous.",
+      "exp": "Hậu tố '-less' tạo tính từ phủ định: 'careless' (bất cẩn — trái nghĩa 'careful'). Cấu trúc 'make + O + adj' diễn tả 'làm cho cái gì trở nên thế nào', với 'much more dangerous' (nguy hiểm hơn nhiều) bổ nghĩa cho 'busy intersections'.",
+      "trans": "Những tài xế bất cẩn khiến các ngã tư đông đúc trở nên nguy hiểm hơn nhiều.",
+      "tip": "Từ 'intersection' (/ˌɪntərˈsekʃən/) là từ chuẩn tiếng Mỹ chỉ ngã tư/giao lộ (rất tiện dùng khi mô tả giao thông Việt Nam)."
+    },
+    {
+      "id": "wt_order_0034",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "adv_modifying_adj",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "active",
+        "at",
+        "grandmother",
+        "remarkably",
+        "stays",
+        "seventy-five",
+        "my"
+      ],
+      "a": "My grandmother stays remarkably active at seventy-five.",
+      "altAnswers": [
+        "At seventy-five, my grandmother stays remarkably active."
+      ],
+      "exp": "Động từ nối 'stays' (vẫn duy trì trạng thái) đi với tính từ 'active' (năng động, khỏe khoắn), và trạng từ 'remarkably' (đáng kinh ngạc) đứng ngay trước 'active' để nhấn mạnh mức độ.",
+      "trans": "Bà ngoại mình vẫn cực kỳ năng động ở tuổi bảy mươi lăm."
+    },
+    {
+      "id": "wt_order_0035",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "ed_vs_ing_adj",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "far",
+        "satisfied",
+        "meal",
+        "with",
+        "are",
+        "so",
+        "your",
+        "you",
+        "?"
+      ],
+      "a": "Are you satisfied with your meal so far?",
+      "altAnswers": [
+        "So far, are you satisfied with your meal?"
+      ],
+      "exp": "Cụm tính từ đuôi '-ed' 'be satisfied with + N' (hài lòng với...) dùng khi hỏi cảm nhận của khách hàng; nhớ đi với giới từ 'with', không phải 'about' hay 'in'. 'So far' (cho đến lúc này) đứng cuối câu hỏi.",
+      "trans": "Cho đến lúc này bạn có hài lòng với bữa ăn của mình không?",
+      "tip": "Ở nhà hàng Mỹ, nhân viên phục vụ hay quay lại bàn hỏi 'How is everything tasting so far?' hoặc 'Are you satisfied with your meal?' — câu trả lời ngắn gọn thân thiện là 'Everything's great, thanks!'."
+    },
+    {
+      "id": "wt_order_0036",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "object_noun",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "delivery",
+        "convenience",
+        "free",
+        "love",
+        "next-day",
+        "the",
+        "of",
+        "customers"
+      ],
+      "a": "Customers love the convenience of free next-day delivery.",
+      "exp": "Mẫu 'the + danh từ ('convenience') + of + cụm danh từ ('free next-day delivery')' làm tân ngữ cho động từ 'love'. Tính từ 'free' đứng trước tính từ ghép 'next-day' và danh từ 'delivery'.",
+      "trans": "Khách hàng rất thích sự tiện lợi của dịch vụ giao hàng miễn phí ngày hôm sau."
+    },
+    {
+      "id": "wt_order_0037",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "subject_noun",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "ride",
+        "pollution",
+        "ruined",
+        "Sunday",
+        "heavy",
+        "our",
+        "bike",
+        "the"
+      ],
+      "a": "The heavy pollution ruined our Sunday bike ride.",
+      "exp": "Danh từ đuôi '-tion' ('pollution' — sự ô nhiễm) đi với tính từ 'heavy' (nặng, dày đặc) làm chủ ngữ. Cụm tân ngữ xếp đúng trật tự: tính từ sở hữu 'our' + 'Sunday' + 'bike' + danh từ chính 'ride'.",
+      "trans": "Không khí ô nhiễm nặng đã phá hỏng buổi đạp xe ngày Chủ nhật của tụi mình."
+    },
+    {
+      "id": "wt_order_0038",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "person_vs_abstract_noun",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "club",
+        "organizer",
+        "our",
+        "of",
+        "became",
+        "the",
+        "main",
+        "Mai"
+      ],
+      "a": "Mai became the main organizer of our club.",
+      "exp": "Sau động từ nối 'became' (trở thành) là danh từ chỉ người 'organizer' (người tổ chức — khác với 'organization' = tổ chức). Trong tiếng Mỹ, hậu tố là '-izer' (organizer), không phải '-iser'.",
+      "trans": "Mai đã trở thành người tổ chức chính cho câu lạc bộ của tụi mình."
+    },
+    {
+      "id": "wt_order_0039",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "adj_after_linking_verb",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "midnight",
+        "peaceful",
+        "lobby",
+        "hotel",
+        "after",
+        "became",
+        "the"
+      ],
+      "a": "The hotel lobby became peaceful after midnight.",
+      "altAnswers": [
+        "After midnight, the hotel lobby became peaceful."
+      ],
+      "exp": "'Became' là động từ nối nên theo sau bắt buộc là tính từ 'peaceful' (yên bình — đuôi '-ful'), không dùng trạng từ 'peacefully'. Cụm thời gian 'after midnight' có thể đứng cuối hoặc đầu câu.",
+      "trans": "Sảnh khách sạn trở nên yên bình sau nửa đêm."
+    },
+    {
+      "id": "wt_order_0040",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "adv_modifying_adj",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "recovery",
+        "important",
+        "balanced",
+        "is",
+        "for",
+        "meals",
+        "extremely",
+        "eating"
+      ],
+      "a": "Eating balanced meals is extremely important for recovery.",
+      "altAnswers": [
+        "For recovery, eating balanced meals is extremely important."
+      ],
+      "exp": "Chủ ngữ là cụm V-ing 'Eating balanced meals' (ăn các bữa cân bằng dinh dưỡng — chia động từ số ít 'is', không dùng 'are' dù 'meals' số nhiều!). Trạng từ 'extremely' bổ nghĩa ngay trước tính từ 'important', theo sau là 'for + danh từ' ('recovery').",
+      "trans": "Ăn uống cân bằng cực kỳ quan trọng cho quá trình phục hồi."
+    },
+    {
+      "id": "wt_order_0041",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "irregular_adv",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "lately",
+        "to",
+        "Sarah",
+        "have",
+        "talked",
+        "cousin",
+        "your",
+        "you",
+        "?"
+      ],
+      "a": "Have you talked to your cousin Sarah lately?",
+      "exp": "Trạng từ 'lately' (gần đây — khác hoàn toàn với 'late' = muộn) thường đứng ở cuối câu hỏi thì hiện tại hoàn thành ('Have you talked...?'). Tên riêng 'Sarah' đứng ngay sau danh từ quan hệ 'your cousin'.",
+      "trans": "Gần đây bạn có nói chuyện với chị họ Sarah không?",
+      "tip": "Câu hỏi mở đầu rất tự nhiên khi gặp bạn cũ: 'What have you been up to lately?' (Dạo này bạn làm gì thế?)."
+    },
+    {
+      "id": "wt_order_0042",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "person_vs_abstract_noun",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "mural",
+        "painted",
+        "street",
+        "artist",
+        "colorful",
+        "talented",
+        "that",
+        "a"
+      ],
+      "a": "A talented artist painted that colorful street mural.",
+      "altAnswers": [
+        "That talented artist painted a colorful street mural.",
+        "A talented street artist painted that colorful mural.",
+        "That talented street artist painted a colorful mural."
+      ],
+      "exp": "Danh từ chỉ người 'artist' (họa sĩ / nghệ sĩ — đuôi '-ist') đi với tính từ 'talented' (tài năng), còn 'mural' (tranh tường) đi với tính từ 'colorful' (đầy màu sắc — chính tả Mỹ không có chữ 'u'). Danh từ bổ nghĩa 'street' có thể ghép thành 'street mural' (tranh tường đường phố) hoặc 'street artist' (nghệ sĩ đường phố).",
+      "trans": "Một nghệ sĩ tài năng đã vẽ bức tranh tường đường phố đầy màu sắc đó."
+    },
+    {
+      "id": "wt_order_0043",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "irregular_adv",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "presentation",
+        "dropped",
+        "hear",
+        "because",
+        "hardly",
+        "the",
+        "I",
+        "Wi-Fi",
+        "could",
+        "her"
+      ],
+      "a": "Because the Wi-Fi dropped, I could hardly hear her presentation.",
+      "altAnswers": [
+        "I could hardly hear her presentation because the Wi-Fi dropped."
+      ],
+      "exp": "Trạng từ mang nghĩa phủ định 'hardly' (hầu như không) đứng giữa động từ khuyết thiếu 'could' và động từ nguyên mẫu 'hear' ('could hardly hear'). Khi mệnh đề 'Because...' đứng đầu câu thì thêm dấu phẩy trước mệnh đề chính.",
+      "trans": "Vì mạng Wi-Fi bị chập chờn, mình hầu như không nghe rõ bài thuyết trình của cô ấy.",
+      "tip": "Khi họp online mà mất kết nối, người Mỹ hay nói gọn 'My Wi-Fi dropped' hoặc 'You're breaking up' (tiếng bạn bị giật/đứt quãng)."
+    },
+    {
+      "id": "wt_order_0044",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "negative_affix",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "practice",
+        "impossible",
+        "memorize",
+        "seems",
+        "without",
+        "word",
+        "it",
+        "English",
+        "every",
+        "to"
+      ],
+      "a": "It seems impossible to memorize every English word without practice.",
+      "altAnswers": [
+        "Without practice, it seems impossible to memorize every English word."
+      ],
+      "exp": "Cấu trúc chủ ngữ giả 'It seems + adj + to V': dùng tính từ phủ định 'impossible' (bất khả thi — tiền tố 'im-' trước 'p') và động từ đuôi '-ize' 'memorize' (ghi nhớ — chính tả Mỹ). Cụm 'without practice' có thể đảo lên đầu câu.",
+      "trans": "Có vẻ bất khả thi nếu muốn thuộc lòng mọi từ tiếng Anh mà không luyện tập."
+    },
+    {
+      "id": "wt_order_0045",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "subject_noun",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "frustration",
+        "flight",
+        "of",
+        "caused",
+        "morning",
+        "the",
+        "cancellation",
+        "our",
+        "real",
+        "unexpected"
+      ],
+      "a": "The unexpected cancellation of our morning flight caused real frustration.",
+      "exp": "Câu kết hợp hai danh từ đuôi '-tion': chủ ngữ 'The unexpected cancellation' (việc hủy chuyến bất ngờ — nối với 'of our morning flight') và tân ngữ 'real frustration' (sự bực bội thực sự) sau động từ 'caused'.",
+      "trans": "Việc chuyến bay buổi sáng bị hủy đột ngột đã gây ra sự bực bội thực sự.",
+      "tip": "Chú ý chính tả Mỹ: động từ quá khứ thường viết 1 chữ 'l' ('canceled'), nhưng danh từ 'cancellation' vẫn viết 2 chữ 'l'!"
+    },
+    {
+      "id": "wt_order_0046",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "adv_modifying_adj",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "here",
+        "at",
+        "noticeably",
+        "market",
+        "buying",
+        "local",
+        "cheaper",
+        "the",
+        "is",
+        "groceries"
+      ],
+      "a": "Buying groceries at the local market is noticeably cheaper here.",
+      "altAnswers": [
+        "Here, buying groceries at the local market is noticeably cheaper.",
+        "Buying groceries here at the local market is noticeably cheaper.",
+        "Buying groceries at the local market here is noticeably cheaper."
+      ],
+      "exp": "Chủ ngữ là cụm V-ing 'Buying groceries at the local market' (số ít → dùng 'is'). Trạng từ 'noticeably' (rõ rệt — từ gốc 'notice') đứng ngay trước tính từ so sánh hơn 'cheaper' để nhấn mạnh mức độ chênh lệch.",
+      "trans": "Mua thực phẩm ở chợ địa phương ở đây rẻ hơn rõ rệt."
+    },
+    {
+      "id": "wt_order_0047",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "verb_after_modal",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "night",
+        "should",
+        "menu",
+        "before",
+        "simplify",
+        "dinner",
+        "the",
+        "opening",
+        "you",
+        "seriously"
+      ],
+      "a": "You should seriously simplify the dinner menu before opening night.",
+      "altAnswers": [
+        "Before opening night, you should seriously simplify the dinner menu.",
+        "Seriously, you should simplify the dinner menu before opening night."
+      ],
+      "exp": "Động từ đuôi '-ify' ('simplify' — đơn giản hóa) đứng ở dạng nguyên mẫu sau 'should'. Trạng từ nhấn mạnh 'seriously' thường chen giữa 'should' và 'simplify' (hoặc đứng đầu câu làm trạng từ thái độ 'Seriously, ...').",
+      "trans": "Bạn nên nghiêm túc tinh giản thực đơn bữa tối trước đêm khai trương.",
+      "tip": "Từ 'Seriously?' hoặc 'Seriously, ...' đầu câu là cách người Mỹ nhấn mạnh sự chân thành hoặc ngạc nhiên trong lời nói hằng ngày."
+    },
+    {
+      "id": "wt_order_0048",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "adj_after_linking_verb",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "falls",
+        "slippery",
+        "rain",
+        "grows",
+        "whenever",
+        "road",
+        "dangerously",
+        "mountain",
+        "heavy",
+        "the"
+      ],
+      "a": "The mountain road grows dangerously slippery whenever heavy rain falls.",
+      "altAnswers": [
+        "Whenever heavy rain falls, the mountain road grows dangerously slippery."
+      ],
+      "exp": "'Grows' ở đây là động từ nối (= becomes: trở nên), theo sau là cấu trúc 'trạng từ + tính từ' ('dangerously slippery' — trơn trượt một cách nguy hiểm). Mệnh đề phụ 'whenever heavy rain falls' có thể đảo lên đầu câu (thêm dấu phẩy).",
+      "trans": "Con đường đèo trở nên trơn trượt nguy hiểm mỗi khi trời đổ mưa lớn."
+    },
+    {
+      "id": "wt_order_0049",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "irregular_adv",
+      "context": "daily_life",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "sleep",
+        "hard",
+        "gets",
+        "so",
+        "enough",
+        "Tuan",
+        "barely",
+        "he",
+        "works",
+        "because"
+      ],
+      "a": "Because Tuan works so hard, he barely gets enough sleep.",
+      "altAnswers": [
+        "Because he works so hard, Tuan barely gets enough sleep.",
+        "Tuan barely gets enough sleep because he works so hard."
+      ],
+      "exp": "Câu đối chiếu hai trạng từ hay gây nhầm: 'hard' (chăm chỉ — đi trong cụm 'works so hard') và 'barely' (hầu như không, đồng nghĩa 'hardly' — đứng trước động từ thường 'gets'). Chú ý 'enough' đứng TRƯỚC danh từ 'sleep' ('enough sleep'), và thêm dấu phẩy khi mệnh đề 'Because' đứng đầu câu.",
+      "trans": "Vì Tuấn làm việc quá chăm chỉ nên anh ấy hầu như không ngủ đủ giấc."
+    },
+    {
+      "id": "wt_order_0050",
+      "type": "order",
+      "tag": "word_type",
+      "subskill": "object_noun",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "fall",
+        "dramatically",
+        "since",
+        "flexibility",
+        "improved",
+        "has",
+        "Hoa's",
+        "last",
+        "yoga",
+        "daily"
+      ],
+      "a": "Daily yoga has dramatically improved Hoa's flexibility since last fall.",
+      "altAnswers": [
+        "Since last fall, daily yoga has dramatically improved Hoa's flexibility.",
+        "Daily yoga has improved Hoa's flexibility dramatically since last fall.",
+        "Since last fall, daily yoga has improved Hoa's flexibility dramatically."
+      ],
+      "exp": "Trong thì hiện tại hoàn thành, trạng từ đuôi '-ally' ('dramatically' — vượt bậc) thường đặt giữa 'has' và V3 'improved' (hoặc sau tân ngữ 'Hoa's flexibility'). Danh từ đuôi '-ity' ('flexibility' — sự dẻo dai) đứng sau sở hữu cách 'Hoa's'.",
+      "trans": "Tập yoga hằng ngày đã cải thiện độ dẻo dai của Hoa một cách vượt bậc từ mùa thu năm ngoái.",
+      "tip": "Người Mỹ dùng 'fall' thay cho 'autumn' trong giao tiếp hằng ngày ('last fall', 'this fall', 'fall semester')."
+    }
+  ]
+}

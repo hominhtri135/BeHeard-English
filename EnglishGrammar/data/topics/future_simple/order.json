@@ -1,0 +1,1217 @@
+{
+  "topic": "future_simple",
+  "mode": "order",
+  "schemaVersion": 2,
+  "items": [
+    {
+      "id": "fs_order_0001",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "future_fact",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "fs_ord_will_travel",
+      "conceptId": "fs_travel_japan",
+      "tokens": [
+        "travel",
+        "will",
+        "to",
+        "Japan",
+        "next",
+        "I",
+        "year"
+      ],
+      "a": "I will travel to Japan next year.",
+      "altAnswers": [
+        "Next year, I will travel to Japan."
+      ],
+      "exp": "Cấu trúc câu khẳng định tương lai đơn: S + will + V nguyên mẫu + trạng ngữ thời gian ('next year'). Lưu ý cụm 'travel to + địa điểm' luôn có giới từ 'to', và KHÔNG thêm 'to' ngay sau 'will' ('will to travel' là sai).",
+      "trans": "Năm sau tôi sẽ đi du lịch Nhật Bản.",
+      "tip": "Cụm chỉ thời gian như 'next year' thường đặt cuối câu; nếu đưa lên đầu câu để nhấn mạnh ('Next year, I will...'), nhớ thêm dấu phẩy khi viết."
+    },
+    {
+      "id": "fs_order_0002",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "going_to_plan",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "fs_ord_going_visit",
+      "conceptId": "fs_visit_mom",
+      "tokens": [
+        "are",
+        "visit",
+        "going",
+        "to",
+        "we",
+        "our",
+        "mom"
+      ],
+      "a": "We are going to visit our mom.",
+      "exp": "Dùng 'S + am/is/are + going to + V nguyên mẫu' để nói về kế hoạch/dự định đã có từ trước. Chủ ngữ 'We' đi với 'are', và đừng quên sau 'visit' đi thẳng tới tân ngữ ('visit our mom', không thêm 'to').",
+      "trans": "Chúng tôi định sẽ đi thăm mẹ.",
+      "tip": "Khi nói nhanh, 'We are going to' rút thành 'We're gonna' (/wɪr ˈɡʌnə/), còn trong tiếng Mỹ từ 'mom' viết bằng chữ 'o' (Anh-Anh viết 'mum')."
+    },
+    {
+      "id": "fs_order_0003",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "spontaneous",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "fs_ord_call_back",
+      "conceptId": "fs_call_you_back",
+      "tokens": [
+        "call",
+        "you",
+        "I",
+        "back",
+        "later",
+        "will"
+      ],
+      "a": "I will call you back later.",
+      "altAnswers": [
+        "Later, I will call you back."
+      ],
+      "exp": "Với cụm động từ tách được 'call back', khi tân ngữ là đại từ ('you', 'him', 'her', 'them') thì bắt buộc đặt GIỮA động từ và tiểu từ: 'call you back' (KHÔNG nói 'call back you'). Đây là lỗi cực kỳ phổ biến của người Việt.",
+      "trans": "Lát nữa mình sẽ gọi lại cho bạn.",
+      "tip": "Câu 'I'll call you back' là mẫu câu điện thoại cực kỳ quen thuộc; nối âm 'call you' nghe mượt mà hơn và nhấn vào từ 'back'."
+    },
+    {
+      "id": "fs_order_0004",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "going_to_plan",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "fs_ord_see_doctor",
+      "conceptId": "fs_see_doctor",
+      "tokens": [
+        "going",
+        "is",
+        "to",
+        "she",
+        "doctor",
+        "the",
+        "see"
+      ],
+      "a": "She is going to see the doctor.",
+      "exp": "Kế hoạch đi khám bệnh dùng 'S + is going to + V nguyên mẫu'. Lưu ý người Mỹ nói 'see the doctor' (hoặc 'see a doctor') và luôn có mạo từ 'the/a' trước danh từ đếm được số ít 'doctor'—đừng bỏ mạo từ thành 'see doctor'.",
+      "trans": "Cô ấy định đi khám bác sĩ."
+    },
+    {
+      "id": "fs_order_0005",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "wh_question",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "fs_ord_wh_will",
+      "conceptId": "fs_what_do_tomorrow",
+      "tokens": [
+        "will",
+        "tomorrow",
+        "what",
+        "you",
+        "do",
+        "?"
+      ],
+      "a": "What will you do tomorrow?",
+      "exp": "Câu hỏi Wh- ở tương lai đơn phải đảo 'will' lên trước chủ ngữ: What + will + S + V nguyên mẫu? Người Việt hay quên đảo ngữ và sắp nhầm thành 'What you will do tomorrow?'.",
+      "trans": "Ngày mai bạn sẽ làm gì?",
+      "tip": "Nếu hỏi về kế hoạch đã lên sẵn của bạn bè cho ngày mai, người Mỹ cũng rất hay hỏi 'What are you going to do tomorrow?' hoặc 'What are you up to tomorrow?'."
+    },
+    {
+      "id": "fs_order_0006",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "negative",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "fs_ord_not_going_to",
+      "conceptId": "fs_not_eat_that",
+      "tokens": [
+        "not",
+        "I",
+        "going",
+        "am",
+        "to",
+        "that",
+        "eat"
+      ],
+      "a": "I am not going to eat that.",
+      "exp": "Câu phủ định với 'be going to' đặt 'not' ngay SAU động từ 'be': S + am/is/are + not + going to + V nguyên mẫu. Đừng đặt nhầm 'not' trước 'am' hoặc sau 'going to' ('going to not eat').",
+      "trans": "Tôi không đời nào ăn món đó đâu."
+    },
+    {
+      "id": "fs_order_0007",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "yn_question",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "fs_ord_will_yn",
+      "conceptId": "fs_will_rain_tonight",
+      "tokens": [
+        "rain",
+        "it",
+        "will",
+        "tonight",
+        "?"
+      ],
+      "a": "Will it rain tonight?",
+      "exp": "Câu hỏi Yes/No dự đoán thời tiết dùng chủ ngữ giả 'it' và đảo 'will' lên đầu: Will + it + V nguyên mẫu? Không dùng 'be' trước động từ 'rain' ('Will it be rain?' là lỗi thường gặp).",
+      "trans": "Tối nay trời có mưa không nhỉ?",
+      "tip": "Câu hỏi Yes/No cần lên giọng nhẹ ở cuối câu ('tonight↗?'), khác với câu hỏi Wh- thường xuống giọng ở cuối."
+    },
+    {
+      "id": "fs_order_0008",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "adverb_pos",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "fs_ord_will_probably",
+      "conceptId": "fs_probably_late",
+      "tokens": [
+        "probably",
+        "will",
+        "he",
+        "late",
+        "be"
+      ],
+      "a": "He will probably be late.",
+      "altAnswers": [
+        "He probably will be late."
+      ],
+      "exp": "Vị trí tự nhiên nhất của trạng từ 'probably' trong câu khẳng định là giữa 'will' và động từ nguyên mẫu ('will probably be'). Vì 'late' là tính từ nên bắt buộc có 'be' theo sau, tránh thiếu 'be' như 'He will late'.",
+      "trans": "Anh ấy có lẽ sẽ đến muộn.",
+      "tip": "Trong câu nhấn mạnh, người Mỹ đôi khi nói 'He probably WILL be late' (nhấn mạnh vào 'will'), nhưng trật tự chuẩn hàng ngày là 'He'll probably be late'."
+    },
+    {
+      "id": "fs_order_0009",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "going_to_plan",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "fs_ord_watch_movie",
+      "conceptId": "fs_going_watch_movie",
+      "tokens": [
+        "are",
+        "to",
+        "we",
+        "movie",
+        "a",
+        "going",
+        "watch"
+      ],
+      "a": "We are going to watch a movie.",
+      "exp": "Kế hoạch giải trí dùng 'S + are going to + V nguyên mẫu'. Nhớ giữ mạo từ 'a' trước 'movie' và đặt 'going to' đúng thứ tự trước động từ chính 'watch'.",
+      "trans": "Tụi mình định sẽ xem một bộ phim."
+    },
+    {
+      "id": "fs_order_0010",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "wh_question",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "fs_ord_wh_when",
+      "conceptId": "fs_when_guests_arrive",
+      "tokens": [
+        "will",
+        "when",
+        "arrive",
+        "guests",
+        "our",
+        "?"
+      ],
+      "a": "When will our guests arrive?",
+      "exp": "Câu hỏi thời gian trong tương lai: When + will + S ('our guests') + V nguyên mẫu ('arrive')? Cụm danh từ 'our guests' phải đi liền nhau ngay sau 'will', và không thêm '-s' vào 'arrive'.",
+      "trans": "Khi nào khách của chúng ta sẽ đến?"
+    },
+    {
+      "id": "fs_order_0011",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "promise",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "homework",
+        "before",
+        "I'll",
+        "dinner",
+        "my",
+        "finish"
+      ],
+      "a": "I'll finish my homework before dinner.",
+      "altAnswers": [
+        "Before dinner, I'll finish my homework."
+      ],
+      "exp": "Lời hứa dùng dạng rút gọn 'I'll' (= I will) + V nguyên mẫu ('finish'). Lưu ý 'homework' là danh từ không đếm được nên không có 'a' hay '-s' ('homeworks' là sai).",
+      "trans": "Con sẽ làm xong bài tập về nhà trước bữa tối.",
+      "tip": "Từ 'I'll' đọc gọn là /aɪl/ (một âm tiết nhẹ, giống từ 'aisle'), giúp câu nói tự nhiên và nhanh hơn 'I will'."
+    },
+    {
+      "id": "fs_order_0012",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "going_to_plan",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "going",
+        "club",
+        "Nam",
+        "to",
+        "is",
+        "the",
+        "join"
+      ],
+      "a": "Nam is going to join the club.",
+      "exp": "Dự định tham gia câu lạc bộ dùng 'is going to + V nguyên mẫu' vì 'Nam' là chủ ngữ số ít. Lưu ý động từ 'join' đi trực tiếp với tân ngữ ('join the club', không dùng 'join in the club').",
+      "trans": "Nam định sẽ tham gia câu lạc bộ đó."
+    },
+    {
+      "id": "fs_order_0013",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "yn_question",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "take",
+        "going",
+        "you",
+        "class",
+        "are",
+        "that",
+        "to",
+        "?"
+      ],
+      "a": "Are you going to take that class?",
+      "exp": "Câu hỏi Yes/No về kế hoạch học tập: Are + you + going to + V nguyên mẫu ('take')? Trong tiếng Mỹ, để nói 'đăng ký/học một môn học', ta dùng cụm tự nhiên 'take a class' thay vì 'study a class'.",
+      "trans": "Bạn có định đăng ký học lớp đó không?"
+    },
+    {
+      "id": "fs_order_0014",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "negative",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "Friday",
+        "class",
+        "have",
+        "won't",
+        "our",
+        "on",
+        "homework",
+        "any"
+      ],
+      "a": "Our class won't have any homework on Friday.",
+      "altAnswers": [
+        "On Friday, our class won't have any homework."
+      ],
+      "exp": "Câu phủ định với 'won't' đi kèm từ hạn định 'any' trước danh từ không đếm được 'homework'. Nhớ dùng giới từ 'on' trước các thứ trong tuần ('on Friday', không dùng 'in Friday').",
+      "trans": "Lớp mình sẽ không có bài tập về nhà nào vào thứ Sáu."
+    },
+    {
+      "id": "fs_order_0015",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "time_clause",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "starts",
+        "my",
+        "notes",
+        "before",
+        "I'll",
+        "exam",
+        "again",
+        "review",
+        "the",
+        "speaking"
+      ],
+      "a": "I'll review my notes again before the speaking exam starts.",
+      "altAnswers": [
+        "Before the speaking exam starts, I'll review my notes again.",
+        "I'll review my speaking notes again before the exam starts.",
+        "Before the exam starts, I'll review my speaking notes again."
+      ],
+      "exp": "Mệnh đề chính dùng 'I'll + V' ('I'll review'), còn mệnh đề thời gian sau 'before' chia hiện tại đơn ('the speaking exam starts') dù nói về tương lai. Nếu đảo 'Before...' lên đầu câu, nhớ đặt dấu phẩy trước 'I'll'.",
+      "trans": "Mình sẽ xem lại ghi chú một lần nữa trước khi bài thi nói bắt đầu.",
+      "tip": "Tránh dịch từng chữ từ tiếng Việt sang 'before the exam will start'—đây là lỗi mất điểm phổ biến nhất ở trình độ A2–B1."
+    },
+    {
+      "id": "fs_order_0016",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "spontaneous",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "jacket",
+        "buy",
+        "instead",
+        "the",
+        "I'll",
+        "blue"
+      ],
+      "a": "I'll buy the blue jacket instead.",
+      "altAnswers": [
+        "Instead, I'll buy the blue jacket."
+      ],
+      "exp": "Quyết định đổi lựa chọn ngay lúc mua sắm dùng 'I'll + V nguyên mẫu'. Tính từ chỉ màu sắc 'blue' đứng trước danh từ 'jacket', còn 'instead' (thay vào đó) đứng gọn ở cuối câu.",
+      "trans": "Thay vào đó, mình sẽ mua chiếc áo khoác màu xanh dương."
+    },
+    {
+      "id": "fs_order_0017",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "request_offer",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "these",
+        "carry",
+        "you",
+        "bags",
+        "will",
+        "grocery",
+        "?"
+      ],
+      "a": "Will you carry these grocery bags?",
+      "exp": "Câu nhờ vả bắt đầu bằng 'Will you + V nguyên mẫu...?'. Cụm danh từ ghép 'these grocery bags' đặt danh từ bổ nghĩa 'grocery' (số ít) trước danh từ chính 'bags' (số nhiều).",
+      "trans": "Bạn xách giúp mình mấy túi đồ đi chợ này được không?",
+      "tip": "Từ 'grocery' trong tiếng Mỹ đọc là /ˈɡroʊsəri/ hoặc /ˈɡroʊʃri/ (nghe gần như 'gro-shree')."
+    },
+    {
+      "id": "fs_order_0018",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "going_to_plan",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "shoes",
+        "to",
+        "return",
+        "Trang",
+        "running",
+        "going",
+        "those",
+        "is"
+      ],
+      "a": "Trang is going to return those running shoes.",
+      "exp": "Kế hoạch đổi/trả hàng dùng 'is going to + return'. Cụm 'those running shoes' xếp theo thứ tự: từ chỉ định ('those') + danh động từ chỉ mục đích ('running') + danh từ ('shoes').",
+      "trans": "Trang định đi trả lại đôi giày chạy bộ đó."
+    },
+    {
+      "id": "fs_order_0019",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "wh_question",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "going",
+        "groceries",
+        "are",
+        "where",
+        "buy",
+        "you",
+        "to",
+        "?"
+      ],
+      "a": "Where are you going to buy groceries?",
+      "exp": "Câu hỏi Wh- với 'be going to': Where + are + you + going to + V nguyên mẫu ('buy')? Nhớ đảo 'are' lên trước 'you' thay vì nói 'Where you are going to buy...'.",
+      "trans": "Bạn định mua thực phẩm ở đâu thế?"
+    },
+    {
+      "id": "fs_order_0020",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "adverb_pos",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "won't",
+        "market",
+        "credit",
+        "probably",
+        "accept",
+        "that",
+        "cards",
+        "small",
+        "weekend"
+      ],
+      "a": "That small weekend market probably won't accept credit cards.",
+      "exp": "Trong câu phủ định với 'won't', trạng từ 'probably' đứng TRƯỚC 'won't' ('probably won't accept'), không đặt sau 'won't'. Cụm chủ ngữ 'That small weekend market' đặt tính từ kích thước 'small' trước danh từ phụ 'weekend'.",
+      "trans": "Khu chợ nhỏ mở cuối tuần đó chắc là sẽ không nhận thẻ tín dụng đâu.",
+      "tip": "Khi muốn hỏi trực tiếp nhân viên xem quán có nhận thẻ không, người Mỹ hỏi ngắn gọn: 'Do you take card?' hoặc 'Is it cash only?'."
+    },
+    {
+      "id": "fs_order_0021",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "future_fact",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "close",
+        "will",
+        "gate",
+        "the",
+        "at",
+        "boarding",
+        "nine"
+      ],
+      "a": "The boarding gate will close at nine.",
+      "altAnswers": [
+        "At nine, the boarding gate will close."
+      ],
+      "exp": "Thông báo mốc giờ tương lai ở sân bay dùng 'will + V nguyên mẫu' ('will close'). Cụm 'boarding gate' là cổng lên máy bay, và trước giờ cụ thể luôn dùng giới từ 'at'.",
+      "trans": "Cổng lên máy bay sẽ đóng lúc chín giờ."
+    },
+    {
+      "id": "fs_order_0022",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "going_to_evidence",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "suitcase",
+        "to",
+        "is",
+        "your",
+        "over",
+        "going",
+        "tip",
+        "Careful!"
+      ],
+      "a": "Careful! Your suitcase is going to tip over.",
+      "exp": "Cảnh báo điều sắp xảy ra ngay trước mắt dùng 'Careful!' + S + is going to + V ('tip over' = bị đổ/lật nghiêng). Chủ ngữ 'Your suitcase' số ít nên dùng 'is going to'.",
+      "trans": "Cẩn thận! Vali của bạn sắp bị đổ rồi kìa.",
+      "tip": "Cụm động từ 'tip over' rất hay dùng khi đồ vật đứng cao như vali, ly nước hay ghế sắp bị nghiêng đổ."
+    },
+    {
+      "id": "fs_order_0023",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "going_to_plan",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "to",
+        "friends",
+        "Nang",
+        "are",
+        "my",
+        "fly",
+        "going",
+        "to",
+        "Da"
+      ],
+      "a": "My friends are going to fly to Da Nang.",
+      "exp": "Chú ý câu có HAI từ 'to': từ thứ nhất thuộc cấu trúc 'going to fly' (dự định), từ thứ hai là giới từ chỉ hướng 'fly to Da Nang'. Người học hay vô tình làm rơi một chữ 'to' khi sắp câu dài.",
+      "trans": "Bạn bè mình dự định sẽ bay đi Đà Nẵng."
+    },
+    {
+      "id": "fs_order_0024",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "time_clause",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "as",
+        "safely",
+        "I'll",
+        "lands",
+        "Mom",
+        "soon",
+        "text",
+        "my",
+        "as",
+        "flight"
+      ],
+      "a": "I'll text Mom as soon as my flight lands safely.",
+      "altAnswers": [
+        "As soon as my flight lands safely, I'll text Mom."
+      ],
+      "exp": "Cụm liên từ 'as soon as' (ngay khi) mở đầu mệnh đề thời gian tương lai nên động từ chia hiện tại đơn ('lands', vì 'my flight' số ít), còn mệnh đề chính dùng 'I'll text'. Trạng từ 'safely' đứng sau động từ 'lands'.",
+      "trans": "Con sẽ nhắn tin cho mẹ ngay khi chuyến bay hạ cánh an toàn.",
+      "tip": "Trong tiếng Mỹ, 'text' là ngoại động từ đi thẳng với người nhận: 'text Mom' (KHÔNG cần 'to' như 'text to Mom')."
+    },
+    {
+      "id": "fs_order_0025",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "spontaneous",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "coffees",
+        "now",
+        "two",
+        "I'll",
+        "iced",
+        "grab"
+      ],
+      "a": "I'll grab two iced coffees now.",
+      "altAnswers": [
+        "Now, I'll grab two iced coffees."
+      ],
+      "exp": "Quyết định tức thì đi mua đồ uống dùng 'I'll + grab'. Khi gọi theo số lượng ly tại quán, người Mỹ dùng tự nhiên dạng số nhiều 'two iced coffees' thay cho 'two cups of iced coffee'.",
+      "trans": "Bây giờ mình sẽ đi mua hai ly cà phê đá.",
+      "tip": "Nhớ dùng 'iced coffee' (có đuôi -ed, đọc /aɪst/), không nói 'ice coffee' vì 'iced' là tính từ nghĩa là 'có cho đá'."
+    },
+    {
+      "id": "fs_order_0026",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "request_offer",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "me",
+        "hot",
+        "pass",
+        "will",
+        "the",
+        "sauce",
+        "you",
+        "?"
+      ],
+      "a": "Will you pass me the hot sauce?",
+      "exp": "Cấu trúc nhờ đưa đồ trên bàn ăn: Will you pass + người ('me') + vật ('the hot sauce')? Đặt tân ngữ chỉ người ngay sau 'pass' sẽ không cần giới từ 'to' (nếu đảo sẽ là 'pass the hot sauce to me').",
+      "trans": "Bạn chuyền giúp mình chai tương ớt được không?"
+    },
+    {
+      "id": "fs_order_0027",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "will_opinion",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "soup",
+        "really",
+        "I",
+        "this",
+        "love",
+        "think",
+        "you'll",
+        "noodle"
+      ],
+      "a": "I think you'll really love this noodle soup.",
+      "altAnswers": [
+        "I really think you'll love this noodle soup."
+      ],
+      "exp": "Dự đoán dựa trên ý kiến cá nhân: I think + S + 'll + (really) + V nguyên mẫu. Trạng từ nhấn mạnh 'really' đứng giữa 'you'll' và động từ chính 'love', tạo sắc thái nhiệt tình khi giới thiệu món ăn.",
+      "trans": "Mình nghĩ bạn sẽ rất thích món bún/phở này đấy."
+    },
+    {
+      "id": "fs_order_0028",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "time_clause",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "main",
+        "dessert",
+        "everyone",
+        "we'll",
+        "course",
+        "after",
+        "their",
+        "finishes",
+        "order"
+      ],
+      "a": "We'll order dessert after everyone finishes their main course.",
+      "altAnswers": [
+        "After everyone finishes their main course, we'll order dessert."
+      ],
+      "exp": "Sau 'after' chỉ thời điểm tương lai, ta dùng hiện tại đơn 'finishes' (đi với 'everyone' số ít), kết hợp mệnh đề chính 'We'll order'. Trong tiếng Mỹ hiện đại, đại từ sở hữu 'their' đi với 'everyone' rất tự nhiên để bao gồm mọi giới tính.",
+      "trans": "Tụi mình sẽ gọi món tráng miệng sau khi mọi người ăn xong món chính.",
+      "tip": "Phân biệt phát âm: 'dessert' (tráng miệng, hai chữ s) nhấn âm hai /dɪˈzɜːrt/, còn 'desert' (sa mạc, một chữ s) nhấn âm đầu /ˈdezərt/."
+    },
+    {
+      "id": "fs_order_0029",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "spontaneous",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "trash",
+        "out",
+        "I'll",
+        "the",
+        "now",
+        "take"
+      ],
+      "a": "I'll take out the trash now.",
+      "altAnswers": [
+        "I'll take the trash out now.",
+        "Now, I'll take out the trash.",
+        "Now, I'll take the trash out."
+      ],
+      "exp": "Với cụm động từ tách được 'take out' và tân ngữ danh từ 'the trash', bạn có thể nói cả 'take out the trash' lẫn 'take the trash out'. Người Mỹ dùng 'trash' hoặc 'garbage' thay cho 'rubbish' (Anh-Anh).",
+      "trans": "Bây giờ mình sẽ đi đổ rác."
+    },
+    {
+      "id": "fs_order_0030",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "promise",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "forget",
+        "won't",
+        "door",
+        "lock",
+        "I",
+        "the",
+        "to"
+      ],
+      "a": "I won't forget to lock the door.",
+      "exp": "Lời hứa phủ định dùng 'I won't + V nguyên mẫu'. Lưu ý cấu trúc 'forget to V' diễn tả quên phải làm một việc trong tương lai (khác với 'forget V-ing' là quên việc đã làm trong quá khứ).",
+      "trans": "Mình sẽ không quên khóa cửa đâu."
+    },
+    {
+      "id": "fs_order_0031",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "going_to_evidence",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "soon",
+        "battery",
+        "is",
+        "out",
+        "laptop",
+        "going",
+        "run",
+        "my",
+        "to"
+      ],
+      "a": "My laptop battery is going to run out soon.",
+      "altAnswers": [
+        "Soon, my laptop battery is going to run out."
+      ],
+      "exp": "Dự đoán dựa trên dấu hiệu pin yếu trước mắt dùng 'is going to + run out' (hết/cạn pin). Cụm danh từ 'My laptop battery' có danh từ chính 'battery' số ít nên đi với 'is'.",
+      "trans": "Pin laptop của mình sắp hết rồi.",
+      "tip": "Ngoài 'run out', người Mỹ cũng hay nói ngắn gọn 'My laptop is about to die' hoặc 'My battery's dying'."
+    },
+    {
+      "id": "fs_order_0032",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "negative",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "open",
+        "mailbox",
+        "won't",
+        "old",
+        "key",
+        "the",
+        "my",
+        "apartment"
+      ],
+      "a": "My old apartment key won't open the mailbox.",
+      "altAnswers": [
+        "The old apartment key won't open my mailbox.",
+        "My apartment key won't open the old mailbox.",
+        "The apartment key won't open my old mailbox.",
+        "My old key won't open the apartment mailbox.",
+        "The old key won't open my apartment mailbox.",
+        "My key won't open the old apartment mailbox.",
+        "The key won't open my old apartment mailbox."
+      ],
+      "exp": "Dùng 'won't + V nguyên mẫu' để nói về đồ vật không hoạt động/không mở được (refusal). Trong cụm chủ ngữ, tính từ 'old' đứng trước danh từ phụ 'apartment' và danh từ chính 'key'.",
+      "trans": "Chìa khóa căn hộ cũ của mình không mở được hộp thư."
+    },
+    {
+      "id": "fs_order_0033",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "spontaneous",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "updated",
+        "today",
+        "email",
+        "slides",
+        "I'll",
+        "the",
+        "you"
+      ],
+      "a": "I'll email you the updated slides today.",
+      "altAnswers": [
+        "Today, I'll email you the updated slides."
+      ],
+      "exp": "Động từ 'email' đi được với hai tân ngữ theo mẫu: email + người ('you') + vật ('the updated slides'), rất gọn khi giao tiếp công việc. Tránh thêm thừa 'to' thành 'email to you'.",
+      "trans": "Hôm nay mình sẽ gửi email cho bạn bộ slide đã cập nhật."
+    },
+    {
+      "id": "fs_order_0034",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "yn_question",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "Zoom",
+        "boss",
+        "will",
+        "join",
+        "the",
+        "our",
+        "call",
+        "?"
+      ],
+      "a": "Will our boss join the Zoom call?",
+      "altAnswers": [
+        "Will the boss join our Zoom call?"
+      ],
+      "exp": "Câu hỏi Yes/No với 'will': Will + S ('our boss') + V nguyên mẫu ('join') + O ('the Zoom call')? Không dùng giới từ 'in' sau 'join' ('join in the call' không tự nhiên).",
+      "trans": "Sếp của tụi mình có tham gia cuộc gọi Zoom không?",
+      "tip": "Trong môi trường làm việc online ở Mỹ, người ta cũng hay nói 'hop on the Zoom call' (vào họp Zoom nhanh) rất thân thiện."
+    },
+    {
+      "id": "fs_order_0035",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "promise",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "PM",
+        "final",
+        "we'll",
+        "by",
+        "report",
+        "five",
+        "the",
+        "send"
+      ],
+      "a": "We'll send the final report by five PM.",
+      "altAnswers": [
+        "By five PM, we'll send the final report."
+      ],
+      "exp": "Cam kết deadline công việc dùng 'We'll + V nguyên mẫu' kết hợp giới từ 'by' (muộn nhất là / trước mốc giờ). Phân biệt 'by 5 PM' (nộp lúc nào trước 5 giờ cũng được) với 'until 5 PM' (làm liên tục tới 5 giờ).",
+      "trans": "Tụi mình sẽ gửi báo cáo cuối cùng trước 5 giờ chiều.",
+      "tip": "Cụm 'by five PM' là từ khóa bắt buộc khi hẹn deadline với khách hàng hoặc sếp nước ngoài—đừng nhầm sang 'until'."
+    },
+    {
+      "id": "fs_order_0036",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "adverb_pos",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "deadline",
+        "remote",
+        "will",
+        "meet",
+        "our",
+        "tight",
+        "definitely",
+        "team",
+        "that"
+      ],
+      "a": "Our remote team will definitely meet that tight deadline.",
+      "altAnswers": [
+        "Our remote team definitely will meet that tight deadline.",
+        "That remote team will definitely meet our tight deadline.",
+        "That remote team definitely will meet our tight deadline."
+      ],
+      "exp": "Trạng từ nhấn mạnh 'definitely' thường đặt giữa 'will' và động từ nguyên mẫu ('will definitely meet'). Cụm 'meet a deadline' là collocation chuẩn nghĩa là 'hoàn thành kịp hạn chót' (không dịch từng chữ là 'catch a deadline').",
+      "trans": "Đội ngũ làm việc từ xa của chúng ta chắc chắn sẽ kịp thời hạn gấp rút đó.",
+      "tip": "Bộ ba collocation công việc cực hay: 'meet a deadline' (kịp hạn), 'miss a deadline' (trễ hạn), 'tight deadline' (hạn chót gấp)."
+    },
+    {
+      "id": "fs_order_0037",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "future_fact",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "next",
+        "gym",
+        "open",
+        "new",
+        "will",
+        "the",
+        "week"
+      ],
+      "a": "The new gym will open next week.",
+      "altAnswers": [
+        "Next week, the new gym will open."
+      ],
+      "exp": "Thông báo ngày khai trương trong tương lai dùng 'will + V nguyên mẫu' ('will open'). Lưu ý KHÔNG dùng giới từ 'in' hay 'on' trước 'next week' ('in next week' là lỗi rất hay gặp).",
+      "trans": "Phòng gym mới sẽ mở cửa vào tuần tới."
+    },
+    {
+      "id": "fs_order_0038",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "negative",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "race",
+        "run",
+        "going",
+        "Huy",
+        "in",
+        "the",
+        "to",
+        "isn't"
+      ],
+      "a": "Huy isn't going to run in the race.",
+      "exp": "Phủ định kế hoạch với chủ ngữ số ít 'Huy' dùng 'isn't going to + V nguyên mẫu'. Cụm 'run in a race' dùng giới từ 'in' để chỉ việc tham gia cuộc đua.",
+      "trans": "Huy sẽ không chạy trong cuộc đua đó đâu."
+    },
+    {
+      "id": "fs_order_0039",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "going_to_plan",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "fall",
+        "start",
+        "to",
+        "Sarah",
+        "this",
+        "going",
+        "yoga",
+        "is"
+      ],
+      "a": "Sarah is going to start yoga this fall.",
+      "altAnswers": [
+        "This fall, Sarah is going to start yoga."
+      ],
+      "exp": "Kế hoạch rèn luyện sức khỏe dùng 'is going to + start'. Trước 'this fall' không dùng giới từ 'in', và 'fall' là từ tiếng Mỹ tự nhiên cho mùa thu (thay cho 'autumn' của Anh-Anh).",
+      "trans": "Mùa thu này Sarah định bắt đầu tập yoga."
+    },
+    {
+      "id": "fs_order_0040",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "time_clause",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "jog",
+        "cold",
+        "after",
+        "I'll",
+        "some",
+        "finish",
+        "right",
+        "water",
+        "I",
+        "my",
+        "drink"
+      ],
+      "a": "I'll drink some cold water right after I finish my jog.",
+      "altAnswers": [
+        "Right after I finish my jog, I'll drink some cold water."
+      ],
+      "exp": "Cụm 'right after' (ngay sau khi) dẫn dắt mệnh đề thời gian chia hiện tại đơn ('I finish'), còn mệnh đề chính chia tương lai đơn ('I'll drink'). Không được dùng 'right after I will finish'.",
+      "trans": "Mình sẽ uống ít nước mát ngay sau khi chạy bộ xong.",
+      "tip": "Từ 'right' đứng trước 'after / before / now' mang nghĩa 'ngay lập tức': 'right after work', 'right before bed'."
+    },
+    {
+      "id": "fs_order_0041",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "promise",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "for",
+        "always",
+        "here",
+        "be",
+        "I'll",
+        "you"
+      ],
+      "a": "I'll always be here for you.",
+      "exp": "Câu hứa chân thành với trạng từ tần suất 'always' đặt GIỮA 'I'll' và động từ nguyên mẫu 'be': I'll + always + be. Đừng đặt sai thành 'I always will be' trong câu nói bình thường.",
+      "trans": "Mình sẽ luôn ở bên cạnh bạn.",
+      "tip": "Đây là câu động viên kinh điển trong tiếng Mỹ khi an ủi bạn thân hoặc người nhà; nhấn ấm áp vào 'always' và 'here'."
+    },
+    {
+      "id": "fs_order_0042",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "wh_question",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "dinner",
+        "invite",
+        "going",
+        "who",
+        "to",
+        "you",
+        "are",
+        "to",
+        "?"
+      ],
+      "a": "Who are you going to invite to dinner?",
+      "exp": "Câu có HAI từ 'to': một của 'going to invite' và một của cấu trúc 'invite someone to dinner' (mời ai ăn tối). Trong tiếng Mỹ giao tiếp, 'Who' làm tân ngữ ở đầu câu tự nhiên hơn nhiều so với 'Whom'.",
+      "trans": "Bạn định mời ai đến ăn tối thế?"
+    },
+    {
+      "id": "fs_order_0043",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "adverb_pos",
+      "context": "family_friends",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "big",
+        "won't",
+        "dinner",
+        "my",
+        "definitely",
+        "miss",
+        "Grandma's",
+        "birthday",
+        "cousins"
+      ],
+      "a": "My cousins definitely won't miss Grandma's big birthday dinner.",
+      "altAnswers": [
+        "Grandma's cousins definitely won't miss my big birthday dinner."
+      ],
+      "exp": "Giống 'probably', trong câu phủ định với 'won't', trạng từ 'definitely' đặt TRƯỚC 'won't' ('definitely won't miss'). Lưu ý trật tự sở hữu cách: 'Grandma's' + tính từ 'big' + cụm danh từ 'birthday dinner'.",
+      "trans": "Mấy anh chị em họ của mình chắc chắn sẽ không bỏ lỡ bữa tiệc sinh nhật lớn của bà đâu."
+    },
+    {
+      "id": "fs_order_0044",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "will_opinion",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "sunny",
+        "bet",
+        "be",
+        "I",
+        "will",
+        "tomorrow"
+      ],
+      "a": "I bet tomorrow will be sunny.",
+      "exp": "Sau 'I bet' (mình cá là), mệnh đề dự đoán dùng 'will be + tính từ' ('will be sunny'). Đừng quên động từ 'be' trước tính từ 'sunny' ('tomorrow will sunny' là sai).",
+      "trans": "Mình cá là ngày mai trời sẽ nắng đẹp."
+    },
+    {
+      "id": "fs_order_0045",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "going_to_evidence",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "rain",
+        "gray",
+        "bring",
+        "to",
+        "those",
+        "are",
+        "clouds",
+        "going"
+      ],
+      "a": "Those gray clouds are going to bring rain.",
+      "exp": "Dự đoán dựa vào dấu hiệu thực tế (mây xám trước mắt) dùng 'be going to'. Chủ ngữ 'Those gray clouds' số nhiều nên đi với 'are going to'. Lưu ý chính tả tiếng Mỹ viết 'gray' (Anh-Anh viết 'grey').",
+      "trans": "Những đám mây xám kia sắp mang mưa tới rồi.",
+      "tip": "Mẹo nhớ chính tả nhanh: grAy ở America (Mỹ), còn grEy ở England (Anh)."
+    },
+    {
+      "id": "fs_order_0046",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "wh_question",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "weekend",
+        "are",
+        "spend",
+        "how",
+        "to",
+        "rainy",
+        "we",
+        "this",
+        "going",
+        "?"
+      ],
+      "a": "How are we going to spend this rainy weekend?",
+      "exp": "Câu hỏi kế hoạch với 'How': How + are + we + going to + V nguyên mẫu ('spend')? Cụm danh từ 'this rainy weekend' đặt tính từ 'rainy' trước 'weekend'.",
+      "trans": "Tụi mình định tận hưởng cuối tuần mưa gió này thế nào đây?"
+    },
+    {
+      "id": "fs_order_0047",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "request_offer",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "volume",
+        "down",
+        "TV",
+        "will",
+        "the",
+        "turn",
+        "you",
+        "?"
+      ],
+      "a": "Will you turn down the TV volume?",
+      "altAnswers": [
+        "Will you turn the TV volume down?"
+      ],
+      "exp": "Câu nhờ vả bắt đầu bằng 'Will you + turn down...?'. Vì 'the TV volume' là cụm danh từ (không phải đại từ), bạn có thể đặt sau 'down' hoặc xen giữa 'turn' và 'down'.",
+      "trans": "Bạn vặn nhỏ tiếng TV giúp mình được không?",
+      "tip": "Bộ cụm động từ âm lượng rất hay dùng: 'turn up' (vặn to), 'turn down' (vặn nhỏ), 'turn on' (bật), 'turn off' (tắt)."
+    },
+    {
+      "id": "fs_order_0048",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "yn_question",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "new",
+        "soon",
+        "will",
+        "album",
+        "release",
+        "they",
+        "a",
+        "?"
+      ],
+      "a": "Will they release a new album soon?",
+      "exp": "Câu hỏi Yes/No với 'will': Will + they + release + a new album + soon? Chú ý dùng mạo từ 'a' (không phải 'an') vì từ đứng ngay sau là 'new' (/nuː/), dù 'album' bắt đầu bằng nguyên âm.",
+      "trans": "Họ sắp phát hành album mới sớm chứ?"
+    },
+    {
+      "id": "fs_order_0049",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "negative",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "stay",
+        "credits",
+        "aren't",
+        "for",
+        "we",
+        "to",
+        "the",
+        "going"
+      ],
+      "a": "We aren't going to stay for the credits.",
+      "exp": "Phủ định kế hoạch với chủ ngữ 'We' dùng 'aren't going to + V nguyên mẫu'. Trong rạp phim, 'the credits' là phần danh sách ê-kíp chạy cuối phim.",
+      "trans": "Tụi mình sẽ không ở lại xem phần giới thiệu cuối phim đâu."
+    },
+    {
+      "id": "fs_order_0050",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "will_opinion",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "concert",
+        "pretty",
+        "live",
+        "I'm",
+        "everyone",
+        "enjoy",
+        "jazz",
+        "will",
+        "that",
+        "sure"
+      ],
+      "a": "I'm pretty sure everyone will enjoy that live jazz concert.",
+      "exp": "Cụm 'I'm pretty sure (that)...' (mình khá chắc là...) dùng với 'will + V nguyên mẫu' để đưa ra dự đoán cá nhân. Trong cụm danh từ cuối, trật tự tự nhiên là 'that + live (trực tiếp) + jazz (thể loại) + concert'.",
+      "trans": "Mình khá chắc chắn mọi người sẽ thích buổi hòa nhạc jazz trực tiếp đó.",
+      "tip": "Tính từ 'live' (biểu diễn trực tiếp) đọc là /laɪv/ (giống 'life'), khác với động từ 'live' (sống) đọc là /lɪv/."
+    }
+  ]
+}

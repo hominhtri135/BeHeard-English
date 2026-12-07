@@ -1,0 +1,435 @@
+# Be Heard Grammar Question Bank — Authoring Guide (v2)
+
+> **Constitution for all 14 Topic Authors and QA Reviewers.**  
+> Every item in `EnglishGrammar/data/topics/<topic>/<mode>.json` must follow this guide before merging.
+
+---
+
+## 1. Mission, Role & Voice
+
+You are a **native American English speaking teacher** writing practical grammar practice for the **"Be Heard" Speaking class** in Vietnam (university students & working adults, **CEFR A1–B1**).
+
+- **Natural Spoken American English**: Write sentences people actually say out loud in 2026 — at work on Zoom, at a coffee shop, at the airport, with roommates, or chatting with foreign friends.
+- **Preferred American vocabulary & spelling**:
+  - Words: `apartment`, `vacation`, `coworker`, `movie theater`, `grocery store`, `commute`, `soccer`, `gotten`, `favorite`, `cell phone`, `fall` (season), `check` (restaurant bill), `line`, `restroom`, `sneakers`, `pants`, `parking lot`, `elevator`, `gas`, `trash`, `fries`, `chips`.
+  - Spelling: `color`, `favorite`, `neighbor`, `center`, `theater`, `organize`, `realize`, `traveling`, `canceled`, `program`, `check`.
+- **Standard contractions are encouraged** in natural speech: `I'm`, `you're`, `he's`, `she's`, `it's`, `we're`, `they're`, `don't`, `doesn't`, `didn't`, `won't`, `can't`, `couldn't`, `wouldn't`, `shouldn't`, `haven't`, `hasn't`, `hadn't`, `I've`, `I'd`, `I'll`, `isn't`, `aren't`, `wasn't`, `weren't`.
+- **NO slang spellings as tested answers or prompt text**:
+  - **ERROR** if `gonna`, `wanna`, `gotta`, `ain't`, or `dunno` appears in `q`, `opts`, `a`, `tokens`, `correction`, or `correctedSentence`.
+  - You *may* mention reduced spoken pronunciation inside the Vietnamese `tip` field (e.g., *"Khi nói nhanh, người Mỹ thường đọc 'going to' thành 'gonna', nhưng khi viết hãy dùng 'going to'."*).
+
+### Banned / Avoid Outdated or British Terms
+
+Replace these whenever writing new items or polishing legacy curated items:
+
+| Avoid (Outdated / UK) | Use Instead (US) | Notes |
+| --- | --- | --- |
+| `stewardess` | `flight attendant` | Outdated & gendered |
+| `cinema` | `movie theater` | Use *"go to the movies"* or *"movie theater"* |
+| `mobile phone` | `cell phone` / `phone` | In casual speech, just `phone` is best |
+| `flat` (housing) | `apartment` | Avoid `flat` for housing (`flat tire` is fine) |
+| `lift` (machine) | `elevator` | `give someone a lift` (a ride) is okay, `give a ride` is even clearer |
+| `lorry` | `truck` | UK only |
+| `petrol` | `gas` | `gas station`, not `petrol station` |
+| `rubbish` | `trash` / `garbage` | `take out the trash` |
+| `crisps` | `chips` / `potato chips` | And `chips` (UK) → `fries` |
+| `trousers` | `pants` | UK only |
+| `trainers` (shoes) | `sneakers` | UK only |
+| `waistcoat` | `vest` | UK only |
+| `queue` (everyday) | `line` | `wait in line` |
+| `autumn` | `fall` | Prefer `fall` in casual American speech |
+| `fortnight` | `two weeks` | Rarely used in US English |
+| `holiday` (a trip) | `vacation` | Keep `holiday` only for public/cultural holidays (Tet, Thanksgiving, Christmas) |
+
+---
+
+## 2. STRICT PROHIBITION: Zero Script-Generated Questions
+
+- **DO NOT** write or run any Python, JavaScript, or shell script to generate, permute, template-fill, or bulk-translate questions.
+- **Every single question must be hand-authored directly as natural JSON.** No Mad-Libs slots (`"Tom plays soccer on Monday"` / `"Anna plays tennis on Tuesday"`). Every item should feel like a unique, memorable micro-scene.
+- Scripts in `scripts/` may **ONLY** be used to validate (`validate_db.py`) and rebuild metadata (`build_manifest.py`).
+- Allowed `source` values: `"curated"`, `"authored"`, `"manual"`. **`"generated"` is strictly banned** by both `schema.json` and `validate_db.py`.
+
+---
+
+## 3. Working with Legacy Curated Items (`data/curated/*.json`)
+
+**Never edit or delete `data/curated/<topic>.json`.** Those 14 files preserve the 280 original extracted items (10 `mc` + 10 `order` per topic).
+
+When creating `data/topics/<topic>/<mode>.json` for Phase 1 (50 items/mode = 200 items/topic):
+
+1. **`mc.json` (50 items)**:
+   - Items `0001`–`0010`: Carry over all 10 legacy `mc` items with `source: "curated"` and IDs `<prefix>_mc_0001`..`0010`.
+   - **Editorially polish them**:
+     - Fix outdated/British wording (e.g., `stewardess` → `flight attendant`, `cinema` → `movie theater`).
+     - Fix missing articles or awkward phrasing (e.g., `wear uniform` → `wear a uniform`).
+     - Upgrade weak/obviously-fake distractors to plausible learner errors.
+     - Add `context` (from the 10 allowed codes).
+     - Expand brief 1-line `exp` into a helpful 2–3 line Vietnamese explanation with real context + learner pitfall, and add `tip` where genuinely useful.
+   - Items `0011`–`0050`: Hand-author **40 NEW** `mc` items with `source: "authored"`.
+2. **`order.json` (50 items)**:
+   - Items `0001`–`0010`: Carry over all 10 legacy `order` items with `source: "curated"` and IDs `<prefix>_order_0001`..`0010`.
+   - **Editorially polish them**: fix typos/casing quirks (e.g., `tV` → `TV`), missing commas after leading `If`-clauses in `a`, missing `altAnswers`, outdated terms, and enrich `context` + `exp` + `tip`. Ensure ordinary first word is lowercased in `tokens` and `?`/`!` is a separate final token when `a` ends with `?`/`!`.
+   - Items `0011`–`0050`: Hand-author **40 NEW** `order` items with `source: "authored"`.
+3. **`fill.json` (50 items)**:
+   - Items `0001`–`0050`: Hand-author **50 NEW** `fill` items with `source: "authored"`.
+4. **`error.json` (50 items)**:
+   - Items `0001`–`0050`: Hand-author **50 NEW** `error` items with `source: "authored"`.
+
+### Scaling Beyond Phase 1 (50 → 500 per mode)
+Never renumber existing IDs. Append new hand-authored items starting at `0051` up to `0500` (4-digit zero-padded: `ps_mc_0051` .. `ps_mc_0500`). Re-check all file ratios on the full file with `validate_db.py`.
+
+---
+
+## 4. The 14 Grammar Topics & ID Prefixes
+
+Output location: `EnglishGrammar/data/topics/<topic>/<mode>.json` where `<mode>` ∈ `{mc, order, fill, error}`.
+
+| # | Topic ID | Prefix | English Name | Vietnamese Name | Category | Level |
+| :-: | --- | :-: | --- | --- | --- | :-: |
+| 1 | `present_simple` | `ps` | Present Simple | Hiện tại đơn | `tenses` | A1 |
+| 2 | `past_simple` | `pas` | Past Simple | Quá khứ đơn | `tenses` | A1 |
+| 3 | `future_simple` | `fs` | Future Simple | Tương lai đơn | `tenses` | A1–A2 |
+| 4 | `present_cont` | `pc` | Present Continuous | Hiện tại tiếp diễn | `tenses` | A1 |
+| 5 | `present_perf` | `pp` | Present Perfect | Hiện tại hoàn thành | `tenses` | A2 |
+| 6 | `past_perf` | `pap` | Past Perfect | Quá khứ hoàn thành | `tenses` | B1 |
+| 7 | `cond_3` | `c3` | Conditional Type 3 | Câu điều kiện loại 3 | `clauses` | B1 |
+| 8 | `wish` | `wsh` | Wish Sentences | Câu ước với Wish | `clauses` | A2–B1 |
+| 9 | `passive` | `pasv` | Passive Voice | Câu bị động | `structures` | A2–B1 |
+| 10 | `modal_verbs` | `mod` | Modal Verbs | Động từ khuyết thiếu | `structures` | A1–A2 |
+| 11 | `comp_adj` | `cmp` | Comparative Adjectives | So sánh hơn | `modifiers` | A1–A2 |
+| 12 | `sup_adj` | `sup` | Superlative Adjectives | So sánh nhất | `modifiers` | A1–A2 |
+| 13 | `possessive` | `pos` | Possessive Case | Sở hữu cách & Đại từ sở hữu | `modifiers` | A1 |
+| 14 | `word_type` | `wt` | Word Type | Từ loại (Danh – Động – Tính – Trạng) | `vocabulary` | A2–B1 |
+
+---
+
+## 5. The 10 Speaking Context Codes
+
+Blend **everyday American life** with **natural Vietnam-relatable situations** when speaking English to foreigners or international coworkers (e.g., Hanoi, Da Nang, Ho Chi Minh City, pho, banh mi, iced coffee, Zoom calls, motorbike, street food, Tet, night market).
+
+> **Diacritics rule:** English fields (`q`, `opts`, `a`, `tokens`, `altAnswers`, `hint`, `correction`, `correctedSentence`) must contain **ZERO Vietnamese diacritics**. Use ASCII loanwords/names (`pho`, `Hanoi`, `Da Nang`, `Saigon`, `Minh`, `Linh`, `Tet`). Conversely, Vietnamese fields (`exp`, `trans`, and `tip` when present) **MUST** use proper Vietnamese diacritics.
+
+| Code | English Label | Vietnamese Label | Example Situations |
+| --- | --- | --- | --- |
+| `daily_life` | Daily Life & Routines | Đời sống hằng ngày | morning routine, commute, motorbike, apartment chores, neighbors |
+| `family_friends` | Family & Friends | Gia đình & Bạn bè | roommates, parents, reunions, catching up, texting, Tet dinner |
+| `food_cafe` | Food & Coffee Shops | Ẩm thực & Quán cà phê | ordering iced coffee, pho, street food, split the check, cooking |
+| `work_online` | Work & Online Meetings | Công việc & Họp online | Zoom calls, deadlines, coworkers, emails, remote work, slides |
+| `study_campus` | Study & Campus | Học tập & Giảng đường | exams, group projects, library, IELTS/speaking class, professors |
+| `travel_airport` | Travel & Airports | Du lịch & Sân bay | boarding gate, flight attendant, hotel check-in, Da Nang trip, delayed flight |
+| `shopping` | Shopping & Errands | Mua sắm & Giao dịch | grocery store, receipts, returning sneakers, online delivery, sales |
+| `health_sports` | Health & Sports | Sức khỏe & Thể thao | gym, jogging, soccer, doctor visit, sleep, sore throat |
+| `weather_weekend` | Weather & Weekends | Thời tiết & Cuối tuần | sudden rain, fall breeze, weekend getaway, picnic, traffic |
+| `entertainment` | Entertainment & Media | Giải trí & Truyền thông | movie theater, podcasts, Netflix shows, concerts, gaming, music |
+
+---
+
+## 6. Exact Quotas per 50-Item File (and Scaling Rules)
+
+All percentages scale linearly with file size `N` (`N = 50` in Phase 1; long-term target `N = 500`).
+
+| Metric | Target (N = 50) | Validator Accepted Range | Scaling Rule |
+| --- | --- | --- | --- |
+| Total items | `50` | `>= 50` (with `--min-count 50`) | Long-term `500` |
+| Curated items (`mc` & `order`) | `10` | `>= 10` when `N >= 50` | IDs `0001`–`0010` |
+| Difficulty: `easy` (A1) | `22–23` (45%) | `19–26` | `[0.38, 0.52]` |
+| Difficulty: `medium` (A2) | `20` (40%) | `17–23` | `[0.34, 0.46]` |
+| Difficulty: `hard` (B1) | `7–8` (15%) | `5–11` | `[0.10, 0.22]` |
+| Mini-dialogues (`A: ...\nB: ...`) in `mc` & `fill` | `~15` (30%) | `11–20` | `[0.22, 0.40]` |
+| Mini-dialogues in `order` & `error` | `0` | `== 0` | Always `0` |
+| Distinct `context` codes | `8–10` | `>= 7` of 10 | `>= 7` |
+| Max items per single `context` | `<= 8` | `<= 12` | `<= 0.24 * N` |
+| Distinct `subskill` values | `6–10` | `>= 5` | `>= 5` (`snake_case`) |
+| Max items per single `subskill` | `<= 12` | `<= 15` | `<= 0.30 * N` |
+| Answer balance `A / B / C / D` (`mc` AND `error`) | `12–13` each (25%) | `10–15` each | `[round(0.20*N), round(0.30*N)]` |
+| Speaking `tip` coverage | `18–22` (35–45%) | `>= 15` | `>= 0.30 * N` |
+| Cross-mode exact completed-sentence overlaps | `0` | `<= 3` per topic | Across all 4 files of a topic |
+
+### How to Balance `A / B / C / D` in `error` Mode (Stop Dumping Errors in B!)
+
+A common mistake is putting almost every error in slot **B** (main verb). Intentionally plan 12–13 items per slot before writing:
+
+- **Slot A (sentence opening — 12–13 items)**:
+  - Wrong auxiliary in questions (`[A:Does]` your coworkers... → `Do`)
+  - Wrong determiner/article/possessive (`[A:Mines]` apartment... → `My`; `[A:An]` university... → `A`)
+  - Wrong leading conjunction/if-clause verb (`If I [A:would know]...` → `had known`; `[A:Despite]` it rained... → `Although`)
+  - Wrong subject form or opening adverb (`[A:Yesterday]`, I will...; `[A:Quick]` she ran... → `Quickly`)
+- **Slot B (main verb / auxiliary / subject-verb — 12–13 items)**:
+  - Missing `-s/-es`, double past (`didn't [B:went]`), wrong participle, missing `be` in passive/continuous, wrong modal verb form (`must [B:to go]`).
+- **Slot C (middle clause / preposition / comparative / noun phrase — 12–13 items)**:
+  - Wrong preposition (`good [C:in]` → `at`, `interested [C:for]` → `in`, `since [C:three years]` → `for`)
+  - Wrong comparative/superlative marker (`more [C:easier]` → `easier`, `taller [C:as]` → `than`)
+  - Wrong word type inside middle phrase (`a very [C:comfortably]` → `comfortable` chair)
+  - Wrong second-clause auxiliary after comma (`If he had left early, he [C:will]` → `would` have caught the bus).
+- **Slot D (sentence tail — 12–13 items)**:
+  - Wrong adverb/adjective at end (`speaks English very [D:good]` → `well`)
+  - Wrong possessive pronoun (`a friend of [D:me]` → `mine`; `that phone is [D:her]` → `hers`)
+  - Wrong time expression (`seen him [D:yesterday]` → `recently` / `since yesterday`)
+  - Wrong trailing verb/infinitive/gerund/participle (`decided [D:going]` → `to go`; `would have [D:win]` → `won`).
+
+---
+
+## 7. Schema v2 Field Contract
+
+File wrapper (`data/topics/<topic>/<mode>.json`):
+```json
+{
+  "topic": "present_simple",
+  "mode": "mc",
+  "schemaVersion": 2,
+  "items": [ ... ]
+}
+```
+
+### Common Fields (Every Item)
+- `id` *(required)*: `<prefix>_<mode>_0001` (lowercase `a-z0-9_`, globally unique across all 56 files).
+- `type` *(required)*: `"mc" | "order" | "fill" | "error"` (must match wrapper `mode`).
+- `tag` *(required)*: One of the 14 topic IDs (must match wrapper `topic`).
+- `subskill` *(required)*: Non-empty `snake_case` string (e.g., `third_person_es`, `yn_question`, `adv_of_manner`).
+- `context` *(required)*: One of the 10 context codes.
+- `difficulty` *(required)*: `"easy" | "medium" | "hard"`.
+- `source` *(required)*: `"curated" | "authored" | "manual"` (NEVER `"generated"`).
+- `exp` *(required)*: **2–3 lines in Vietnamese** explaining: (1) real-life speaking context / grammar rule, (2) why the correct answer fits (and briefly why tempting distractors fail), (3) common Vietnamese learner pitfall.
+- `trans` *(required)*: Natural Vietnamese translation (not word-for-word machine translation). For mini-dialogues, preserve `A: ...\nB: ...`.
+- `tip` *(optional — omit key when unused, never `""`)*: Genuinely useful American English speaking, pronunciation, linking, contraction, or pragmatics tip in Vietnamese (cover `>= 30%`, aim `35–45%`). No filler like *"Hãy nhớ kỹ quy tắc này!"*.
+- `patternId`, `conceptId` *(optional)*: Legacy/editorial tracking tags if useful.
+
+### Mode-Specific Rules
+
+1. **`mc` (Multiple Choice)**:
+   - `q`: Contains `____` **exactly once**. Mini-dialogues use `"A: ...\nB: ..."` (newline `\n`).
+   - `opts`: Array of **4 distinct** (case-insensitive) non-empty strings.
+     - **NO POS tags inside `opts`** (never `"beauty (noun)"` — put `"noun"` in `optHints`!).
+     - **NO meta-options** (never `"B or C"`, `"Both A and B"`, `"All of the above"`, `"None of the above"`).
+   - `a`: `"A" | "B" | "C" | "D"`.
+   - `optHints` *(optional; **REQUIRED for `word_type`**)*: Array of 4 short strings (e.g., `["noun", "adjective", "adverb", "verb"]`) shown only after the learner answers.
+
+2. **`order` (Sentence Reordering)**:
+   - `tokens`: **4–13 single-word** non-empty strings with **NO spaces inside any token**.
+     - Length targets: `easy` **4–8** tokens, `medium` **6–10** tokens, `hard` **8–13** tokens.
+     - Shuffle tokens so they are NOT already in canonical order.
+     - Lowercase an ordinary sentence-initial word so it doesn't give away the answer (`"Usually"` → `"usually"`).
+     - **Keep capitalization** for `I`, `I'm`, `I'd`, `I've`, `I'll`, proper nouns (`Tom`, `Japan`, `Hanoi`, `Monday`, `English`, `Zoom`), and acronyms (`TV`, `AM`, `PM`, `USB`, `AI`).
+     - If `a` ends with `?` or `!`, put `"?"` or `"!"` as a **separate final token** (`tokens[-1]`). Do **not** include `.` or `,` as tokens.
+     - Mid-sentence interjections like `"Shh!"` or `"Hey!"` are allowed when `a` ends with `.` (e.g., `["sleeping", "baby", "the", "is", "Shh!"]` → `"Shh! The baby is sleeping."`).
+   - `a`: Canonical punctuated American English sentence (starts capitalized, ends with `.`, `?`, or `!`, includes proper commas such as after a leading `If`-clause).
+   - `altAnswers` *(optional)*: Array of all other grammatically valid sentences made from the **exact same token multiset**:
+     - Coordinated pairs: `"I like coffee and tea."` / `"I like tea and coffee."`
+     - Movable time adverbs: `"Tomorrow I will call him."` / `"I will call him tomorrow."`
+     - Swapped `If`-clauses: `"If it hadn't rained, we would have walked."` / `"We would have walked if it hadn't rained."`
+     - **`comp_adj` warning**: Avoid reversible comparison pairs like `Tom is taller than Ben` (unless both are in `altAnswers` — far better to use clearly asymmetric real-world comparisons like `"The subway is faster than the bus."` or `"A laptop is heavier than a tablet."`!).
+
+3. **`fill` (Fill in the Blank)**:
+   - `q`: Contains `____` **exactly once**. Mini-dialogues use `"A: ...\nB: ..."`.
+   - `hint`: Clear, unambiguous cue shown to the learner (e.g., `"not / go"`, `"write"`, `"beauty"`, `"be / late"`). For `passive`, specify verb and clearly signal passive via context (e.g., `"build"`).
+   - `posHint` *(optional — recommended for `word_type`)*: Part of speech cue (e.g., `"adverb"`, `"noun"`).
+   - `a`: Primary natural American English answer.
+   - `altAnswers` *(optional — strongly recommended whenever contractions apply)*: Array of distinct accepted variants — **always pair contractions and full forms** (e.g., `a: "doesn't go"`, `altAnswers: ["does not go"]`; `a: "would've called"`, `altAnswers: ["would have called"]`; `a: "canceled"`, `altAnswers: ["cancelled"]`).
+
+4. **`error` (Error Identification)**:
+   - `q`: Single sentence (NO mini-dialogues) containing `[A:...]`, `[B:...]`, `[C:...]`, `[D:...]` **exactly once each in ascending order A → B → C → D**.
+   - `opts`: Array of 4 strings matching the **exact text** inside `[A:...]`, `[B:...]`, `[C:...]`, `[D:...]`.
+   - `a`: `"A" | "B" | "C" | "D"`.
+   - `correction`: Distinct replacement string for slot `a` (`correction.lower() != opts[idx].lower()`). Note: write a real replacement (avoid deleting a word to empty string; instead include the neighboring word inside the bracket, e.g., `[C:more faster]` → `correction: "faster"`).
+   - `correctedSentence`: **Exact sentence** produced by replacing the erroneous `[X:...]` with `correction` and unwrapping the other three markers (leaving punctuation and spacing clean).
+
+---
+
+## 8. Concrete PASS vs FAIL Examples
+
+### Mode 1: `mc`
+
+**FAIL — Two valid answers + British word + weak explanation (`modal_verbs`):**
+```json
+{
+  "q": "You ____ book cinema tickets early on weekends.",
+  "opts": ["should", "ought to", "must", "can"],
+  "a": "A",
+  "exp": "Dùng should để khuyên."
+}
+```
+*Why it fails:* Both `should` and `ought to` are correct advice! Uses UK `cinema` instead of `movie theater`. `exp` is 1 bare line with no context or learner pitfall.
+
+**FAIL — `wish` ambiguity (`was` vs `were`):**
+```json
+{
+  "q": "I wish I ____ closer to my office.",
+  "opts": ["am", "was", "were", "will be"],
+  "a": "C"
+}
+```
+*Why it fails:* In real spoken American English, native speakers say both *"I wish I were"* (standard/tested) and *"I wish I was"* (informal speech). Never pit `was` directly against `were` in `mc` unless explicitly testing formal writing — instead use `["am", "were", "would be", "have been"]` and explain the spoken `was` nuance in `tip`!
+
+**FAIL — POS tag leaked inside `opts` (`word_type`):**
+```json
+{
+  "opts": ["confidence (noun)", "confident (adj)", "confidently (adv)", "confide (verb)"]
+}
+```
+*Why it fails:* Leaks the answer! Keep `opts` bare (`["confidence", "confident", "confidently", "confide"]`) and move labels into `optHints`.
+
+**PASS (`modal_verbs`, mini-dialogue, natural US English):**
+```json
+{
+  "id": "mod_mc_0014",
+  "type": "mc",
+  "tag": "modal_verbs",
+  "subskill": "advice_should",
+  "context": "entertainment",
+  "difficulty": "easy",
+  "source": "authored",
+  "q": "A: Do you think we can just buy tickets at the movie theater tonight?\nB: It's opening night, so we ____ reserve seats online first.",
+  "opts": ["should", "could have", "must to", "are"],
+  "a": "A",
+  "exp": "Dùng 'should + V nguyên mẫu' để đưa ra lời khuyên hợp lý cho tình huống hiện tại/tương lai (phim mới ra rạp nên đặt vé trước). Người Việt hay nhầm thêm 'to' sau động từ khuyết thiếu ('must to' là sai ngữ pháp), còn 'could have' chỉ dùng cho quá khứ.",
+  "trans": "A: Bạn nghĩ tối nay tụi mình cứ ra rạp mua vé luôn được không?\nB: Tối nay chiếu mở màn đó, nên tụi mình nên đặt chỗ trước trên mạng.",
+  "tip": "Trong tiếng Mỹ, 'should' khi nói nhanh thường được rút nhẹ âm nguyên âm, nghe như /ʃəd/ (we should reserve → /wi ʃəd rɪˈzɜːrv/), và chữ 'l' hoàn toàn câm."
+}
+```
+
+---
+
+### Mode 2: `order`
+
+**FAIL — Multi-word token + leaked capitalization + missing `?` token + reversible comparison:**
+```json
+{
+  "tokens": ["Usually", "does", "Ben", "taller than", "Tom"],
+  "a": "Tom is taller than Ben."
+}
+```
+*Why it fails:* `"taller than"` contains a space (violates single-word rule), `"Usually"` is capitalized and not even in `a`, and `"Tom is taller than Ben"` is reversible without `altAnswers`.
+
+**PASS (`cond_3`, clean tokens + `altAnswers` + comma in `a`):**
+```json
+{
+  "id": "c3_order_0012",
+  "type": "order",
+  "tag": "cond_3",
+  "subskill": "if_clause_negative",
+  "context": "work_online",
+  "difficulty": "medium",
+  "source": "authored",
+  "tokens": ["alarm", "set", "had", "my", "if", "I", "wouldn't", "have", "overslept", "I"],
+  "a": "If I had set my alarm, I wouldn't have overslept.",
+  "altAnswers": [
+    "I wouldn't have overslept if I had set my alarm."
+  ],
+  "exp": "Câu điều kiện loại 3 diễn tả sự tiếc nuối về việc đã không xảy ra trong quá khứ: If + S + had + V3, S + wouldn't have + V3. Lưu ý khi mệnh đề 'If' đứng đầu câu cần có dấu phẩy ngăn cách; 'set' có V1–V2–V3 giống nhau (set–set–set), đừng thêm '-ed' thành 'setted'.",
+  "trans": "Nếu tôi đặt báo thức thì tôi đã không ngủ quên rồi.",
+  "tip": "Khi nói chuyện tự nhiên ở Mỹ, 'wouldn't have' thường được nối âm thành 'wouldn't've' (/ˈwʊdntəv/) để câu trôi chảy hơn."
+}
+```
+
+---
+
+### Mode 3: `fill`
+
+**FAIL — Ambiguous hint + missing contraction alternative + robotic sentence:**
+```json
+{
+  "q": "She ____ to school.",
+  "hint": "go",
+  "a": "does not go"
+}
+```
+*Why it fails:* `hint: "go"` doesn't tell the learner it's negative! Missing `altAnswers: ["doesn't go"]`. No time context so `went`, `is going`, `goes` all fit!
+
+**PASS (`present_simple`, clear context + contraction & full form):**
+```json
+{
+  "id": "ps_fill_0008",
+  "type": "fill",
+  "tag": "present_simple",
+  "subskill": "negative_third_person",
+  "context": "food_cafe",
+  "difficulty": "easy",
+  "source": "authored",
+  "q": "A: Should I grab an iced latte for Linh?\nB: No, thanks. She ____ coffee after 2 PM because it keeps her awake.",
+  "hint": "not / drink",
+  "a": "doesn't drink",
+  "altAnswers": ["does not drink"],
+  "exp": "Câu nói về thói quen hằng ngày với chủ ngữ ngôi thứ ba số ít 'She' nên dùng phủ định 'doesn't + V nguyên mẫu'. Lỗi rất phổ biến của người Việt là giữ lại '-s' thành 'doesn't drinks' hoặc dùng nhầm 'don't drink'.",
+  "trans": "A: Mình mua thêm một ly latte đá cho Linh nhé?\nB: Thôi cảm ơn. Cô ấy không uống cà phê sau 2 giờ chiều vì nó làm cô ấy khó ngủ.",
+  "tip": "Khi muốn nói 'mua nhanh một ly đồ uống/đồ ăn', người Mỹ rất hay dùng động từ 'grab' (grab a coffee, grab lunch) thay vì lúc nào cũng dùng 'buy'."
+}
+```
+
+---
+
+### Mode 4: `error`
+
+**FAIL — TWO errors in one sentence + empty-string deletion + `correctedSentence` mismatch:**
+```json
+{
+  "q": "She [A:work] at [B:a] university and [C:go] home [D:by the bus].",
+  "opts": ["work", "a", "go", "by the bus"],
+  "a": "A",
+  "correction": "works",
+  "correctedSentence": "She works at a university and goes home by bus."
+}
+```
+*Why it fails:* THREE errors (`work`→`works`, `go`→`goes`, `by the bus`→`by bus`)! Only slot `A` was marked wrong, so substituting `A` doesn't even match `correctedSentence`.
+
+**PASS (`present_perf`, error placed in slot D for A/B/C/D balance, exactly 1 error):**
+```json
+{
+  "id": "pp_error_0019",
+  "type": "error",
+  "tag": "present_perf",
+  "subskill": "since_vs_for",
+  "context": "daily_life",
+  "difficulty": "medium",
+  "source": "authored",
+  "q": "My [A:older sister] [B:has lived] in that [C:downtown apartment] [D:since three years].",
+  "opts": ["older sister", "has lived", "downtown apartment", "since three years"],
+  "a": "D",
+  "correction": "for three years",
+  "correctedSentence": "My older sister has lived in that downtown apartment for three years.",
+  "exp": "'Three years' là một khoảng thời gian (duration), nên trong thì hiện tại hoàn thành phải dùng 'for', không dùng 'since' (chỉ mốc thời gian như 'since 2023'). Người Việt hay dịch 'từ 3 năm nay' nên dễ nhầm sang 'since'.",
+  "trans": "Chị gái tôi đã sống ở căn hộ khu trung tâm đó được ba năm rồi.",
+  "tip": "Trong tiếng Mỹ, 'downtown' dùng trực tiếp như tính từ trước danh từ ('downtown apartment', 'downtown office') mà không cần giới từ."
+}
+```
+
+---
+
+## 9. Two-Layer QA Rubric
+
+Every topic must pass **both** layers before it is marked done.
+
+### Layer 1: Automated Technical Validation (`validate_db.py`)
+Run on your topic (and before updating the manifest):
+```bash
+python3 EnglishGrammar/scripts/validate_db.py --topic <topic_id> --strict --report
+```
+- **Must exit with code `0` (zero errors).**
+- Review every `WARNING` too (British/outdated terms, unexpected capitalization in `order` tokens, etc.) and fix unless intentionally justified.
+- Check overall progress across all 14 topics:
+  ```bash
+  python3 EnglishGrammar/scripts/validate_db.py --progress
+  ```
+- Pull a random audit sample for human review:
+  ```bash
+  python3 EnglishGrammar/scripts/validate_db.py --topic <topic_id> --sample 12 --seed 42
+  ```
+
+### Layer 2: Native American ESL Reviewer Checklist (PASS / FAIL)
+
+A reviewer inspects at least 20% of items (plus all `hard` items and any flagged warnings) against these 10 gates:
+
+| # | Gate | FAIL Trigger |
+| :-: | --- | --- |
+| 1 | **Spoken Naturalness** | Stiff textbook English no native American speaker would say out loud. |
+| 2 | **Single Unambiguous Answer** | Two `opts` could reasonably be accepted in `mc` (e.g., `must`/`have to`, `was`/`were`, `should`/`ought to`), or `fill` allows a different unlisted tense. |
+| 3 | **Plausible Distractors** | Joke options, impossible gibberish, or leaked POS/meta labels. |
+| 4 | **Single Error Only (`error`)** | A second unflagged grammar/article/preposition mistake exists outside the answer slot. |
+| 5 | **American English Fidelity** | Outdated or UK terms (`stewardess`, `cinema`, `petrol`, `mobile phone`, `lorry`, `autumn`, `fortnight`) or slang spellings (`gonna`, `wanna`) in tested fields. |
+| 6 | **Authentic Contexts** | Repetitive subjects (`John`/`Mary`), childish scenarios, or missing Vietnam-relatable/adult scenes. |
+| 7 | **Zero Template Smell** | Pairs of items that look copy-pasted with only one noun/name swapped. |
+| 8 | **`altAnswers` Completeness** | `order` omits obvious valid swaps (`If`-clause order, `X and Y`); `fill` omits standard contraction/full-form twin. |
+| 9 | **Vietnamese `exp` & `trans`** | Robotic translation, factually wrong grammar explanation, fewer than 2 meaningful points, or missing diacritics. |
+| 10 | **High-Value `tip`** | Generic filler instead of real US speaking, linking, stress, or pragmatic advice. |
+
+**Verdict:** `PASS` only when **all 10 gates pass** and Layer 1 exits `0`. Any FAIL returns exact item IDs + suggested fixes to the topic author.

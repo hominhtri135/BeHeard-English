@@ -1,0 +1,419 @@
+{
+  "topic": "future_simple",
+  "schemaVersion": 2,
+  "items": [
+    {
+      "id": "fs_mc_0001",
+      "type": "mc",
+      "tag": "future_simple",
+      "subskill": "will_opinion",
+      "patternId": "fs_mc_think_will",
+      "conceptId": "fs_think_rain",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Dự đoán dựa trên quan điểm cá nhân (I think) -> Dùng 'Will'.",
+      "trans": "Tôi nghĩ ngày mai trời sẽ mưa.",
+      "q": "I think it ____ rain tomorrow.",
+      "opts": [
+        "will",
+        "is going to",
+        "is",
+        "shall"
+      ],
+      "a": "A"
+    },
+    {
+      "id": "fs_mc_0002",
+      "type": "mc",
+      "tag": "future_simple",
+      "subskill": "going_to_evidence",
+      "patternId": "fs_mc_evidence",
+      "conceptId": "fs_clouds_rain",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Dự đoán có bằng chứng cụ thể ở hiện tại (clouds) -> Dùng 'Be going to'.",
+      "trans": "Nhìn mây kìa! Trời sắp mưa rồi.",
+      "q": "Look at the clouds! It ____ rain.",
+      "opts": [
+        "will",
+        "is going to",
+        "wills",
+        "going to"
+      ],
+      "a": "B"
+    },
+    {
+      "id": "fs_mc_0003",
+      "type": "mc",
+      "tag": "future_simple",
+      "subskill": "promise",
+      "patternId": "fs_mc_promise",
+      "conceptId": "fs_promise_help",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Lời hứa (Promise) -> Dùng 'Will'.",
+      "trans": "Tôi hứa tôi sẽ giúp bạn.",
+      "q": "I promise I ____ help you.",
+      "opts": [
+        "am going to",
+        "will",
+        "am",
+        "do"
+      ],
+      "a": "B"
+    },
+    {
+      "id": "fs_mc_0004",
+      "type": "mc",
+      "tag": "future_simple",
+      "subskill": "future_fact",
+      "patternId": "fs_mc_arrive_time",
+      "conceptId": "fs_arrive_8pm",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Diễn tả một sự kiện sẽ xảy ra trong tương lai (Future fact).",
+      "trans": "Họ sẽ đến lúc 8 giờ tối.",
+      "q": "They ____ arrive at 8 PM.",
+      "opts": [
+        "will",
+        "is going to",
+        "go to",
+        "shall"
+      ],
+      "a": "A"
+    },
+    {
+      "id": "fs_mc_0005",
+      "type": "mc",
+      "tag": "future_simple",
+      "subskill": "spontaneous",
+      "patternId": "fs_mc_spontaneous",
+      "conceptId": "fs_call_later",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Quyết định đưa ra ngay lúc nói (Spontaneous decision) -> Dùng 'Will'.",
+      "trans": "Tôi phải đi rồi. Tôi sẽ gọi lại cho bạn sau.",
+      "q": "I have to go now. I ____ call you later.",
+      "opts": [
+        "am",
+        "will",
+        "am going",
+        "going to"
+      ],
+      "a": "B"
+    },
+    {
+      "id": "fs_mc_0006",
+      "type": "mc",
+      "tag": "future_simple",
+      "subskill": "going_to_plan",
+      "patternId": "fs_mc_plan_meeting",
+      "conceptId": "fs_meeting_tomorrow",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Kế hoạch/Dự định đã có từ trước (Plan) -> Dùng 'Be going to'.",
+      "trans": "Chúng tôi định sẽ có cuộc họp vào sáng mai.",
+      "q": "We ____ have a meeting tomorrow morning.",
+      "opts": [
+        "are going to",
+        "wills",
+        "go to",
+        "shall"
+      ],
+      "a": "A"
+    },
+    {
+      "id": "fs_mc_0007",
+      "type": "mc",
+      "tag": "future_simple",
+      "subskill": "going_to_plan",
+      "patternId": "fs_mc_plan_abroad",
+      "conceptId": "fs_study_abroad",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Kế hoạch chắc chắn trong tương lai -> Dùng 'Be going to'.",
+      "trans": "Cô ấy dự định đi du học vào năm sau.",
+      "q": "She ____ study abroad next year.",
+      "opts": [
+        "is",
+        "is going to",
+        "goes to",
+        "shall"
+      ],
+      "a": "B"
+    },
+    {
+      "id": "fs_mc_0008",
+      "type": "mc",
+      "tag": "future_simple",
+      "subskill": "request_offer",
+      "patternId": "fs_mc_will_request",
+      "conceptId": "fs_help_box",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Câu yêu cầu/đề nghị (Request) -> Dùng 'Will'.",
+      "trans": "Bạn giúp tôi bê cái hộp này được không?",
+      "q": "____ you help me with this box?",
+      "opts": [
+        "Will",
+        "Are",
+        "Do",
+        "Shall"
+      ],
+      "a": "A"
+    },
+    {
+      "id": "fs_mc_0009",
+      "type": "mc",
+      "tag": "future_simple",
+      "subskill": "promise",
+      "patternId": "fs_mc_assurance",
+      "conceptId": "fs_dont_worry_time",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Lời hứa/Sự đảm bảo (Assurance) -> Dùng 'Will'.",
+      "trans": "Đừng lo, tôi sẽ có mặt đúng giờ.",
+      "q": "Don't worry, I ____ be there on time.",
+      "opts": [
+        "am",
+        "will",
+        "am going",
+        "going to"
+      ],
+      "a": "B"
+    },
+    {
+      "id": "fs_mc_0010",
+      "type": "mc",
+      "tag": "future_simple",
+      "subskill": "negative",
+      "patternId": "fs_mc_will_not",
+      "conceptId": "fs_think_not_come",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Phủ định của tương lai đơn: Will not (Won't).",
+      "trans": "Tôi nghĩ họ sẽ không đến bữa tiệc đâu.",
+      "q": "I think they ____ not come to the party.",
+      "opts": [
+        "will",
+        "are",
+        "do",
+        "is"
+      ],
+      "a": "A"
+    },
+    {
+      "id": "fs_order_0001",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "future_fact",
+      "patternId": "fs_ord_will_travel",
+      "conceptId": "fs_travel_japan",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Cấu trúc tương lai đơn: S + will + V.",
+      "trans": "Tôi sẽ đi Nhật vào năm sau.",
+      "tokens": [
+        "travel",
+        "will",
+        "to",
+        "Japan",
+        "next",
+        "I",
+        "year"
+      ],
+      "a": "I will travel to Japan next year."
+    },
+    {
+      "id": "fs_order_0002",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "going_to_plan",
+      "patternId": "fs_ord_going_visit",
+      "conceptId": "fs_visit_mom",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Dự định: S + be going to + V.",
+      "trans": "Chúng tôi định đi thăm mẹ.",
+      "tokens": [
+        "are",
+        "visit",
+        "going",
+        "to",
+        "we",
+        "our",
+        "mom"
+      ],
+      "a": "We are going to visit our mom."
+    },
+    {
+      "id": "fs_order_0003",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "spontaneous",
+      "patternId": "fs_ord_call_back",
+      "conceptId": "fs_call_you_back",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Quyết định tức thì: Will.",
+      "trans": "Tôi sẽ gọi lại cho bạn sau.",
+      "tokens": [
+        "call",
+        "you",
+        "I",
+        "back",
+        "later",
+        "will"
+      ],
+      "a": "I will call you back later."
+    },
+    {
+      "id": "fs_order_0004",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "going_to_plan",
+      "patternId": "fs_ord_see_doctor",
+      "conceptId": "fs_see_doctor",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Kế hoạch đi khám bệnh -> Dùng Be going to.",
+      "trans": "Cô ấy định đi gặp bác sĩ.",
+      "tokens": [
+        "going",
+        "is",
+        "to",
+        "she",
+        "doctor",
+        "the",
+        "see"
+      ],
+      "a": "She is going to see the doctor."
+    },
+    {
+      "id": "fs_order_0005",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "wh_question",
+      "patternId": "fs_ord_wh_will",
+      "conceptId": "fs_what_do_tomorrow",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Câu hỏi Wh- với Will.",
+      "trans": "Ngày mai bạn sẽ làm gì?",
+      "tokens": [
+        "will",
+        "tomorrow",
+        "what",
+        "you",
+        "do",
+        "?"
+      ],
+      "a": "What will you do tomorrow?"
+    },
+    {
+      "id": "fs_order_0006",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "negative",
+      "patternId": "fs_ord_not_going_to",
+      "conceptId": "fs_not_eat_that",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Phủ định của tương lai gần: Be + not + going to.",
+      "trans": "Tôi không định ăn cái đó đâu.",
+      "tokens": [
+        "not",
+        "I",
+        "going",
+        "am",
+        "to",
+        "that",
+        "eat"
+      ],
+      "a": "I am not going to eat that."
+    },
+    {
+      "id": "fs_order_0007",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "yn_question",
+      "patternId": "fs_ord_will_yn",
+      "conceptId": "fs_will_rain_tonight",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Câu hỏi Yes/No về dự đoán.",
+      "trans": "Liệu tối nay trời có mưa không?",
+      "tokens": [
+        "rain",
+        "it",
+        "will",
+        "tonight",
+        "?"
+      ],
+      "a": "Will it rain tonight?"
+    },
+    {
+      "id": "fs_order_0008",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "adverb_pos",
+      "patternId": "fs_ord_will_probably",
+      "conceptId": "fs_probably_late",
+      "difficulty": "hard",
+      "source": "curated",
+      "exp": "Vị trí trạng từ: Will + probably + V.",
+      "trans": "Anh ấy có lẽ sẽ đến muộn.",
+      "tokens": [
+        "probably",
+        "will",
+        "he",
+        "late",
+        "be"
+      ],
+      "a": "He will probably be late."
+    },
+    {
+      "id": "fs_order_0009",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "going_to_plan",
+      "patternId": "fs_ord_watch_movie",
+      "conceptId": "fs_going_watch_movie",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Kế hoạch giải trí -> Be going to.",
+      "trans": "Chúng tôi định đi xem phim.",
+      "tokens": [
+        "are",
+        "to",
+        "we",
+        "movie",
+        "a",
+        "going",
+        "watch"
+      ],
+      "a": "We are going to watch a movie."
+    },
+    {
+      "id": "fs_order_0010",
+      "type": "order",
+      "tag": "future_simple",
+      "subskill": "wh_question",
+      "patternId": "fs_ord_wh_when",
+      "conceptId": "fs_when_guests_arrive",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Câu hỏi về thời gian trong tương lai.",
+      "trans": "Khi nào khách của chúng ta sẽ đến?",
+      "tokens": [
+        "will",
+        "when",
+        "arrive",
+        "guests",
+        "our",
+        "?"
+      ],
+      "a": "When will our guests arrive?"
+    }
+  ]
+}

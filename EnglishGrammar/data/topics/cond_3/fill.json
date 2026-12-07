@@ -1,0 +1,837 @@
+{
+  "topic": "cond_3",
+  "mode": "fill",
+  "schemaVersion": 2,
+  "items": [
+    {
+      "id": "c3_fill_0001",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "if_pos",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If I ____ my keys on the hook by the door, I wouldn't have searched for twenty minutes.",
+      "hint": "hang",
+      "a": "had hung",
+      "exp": "Vế kết quả 'wouldn't have searched' cho biết đây là câu điều kiện loại 3 (thực tế đã mất 20 phút tìm chìa khóa). Mệnh đề 'If' cần Quá khứ hoàn thành 'had + V3'. Động từ 'hang' (treo đồ vật) có V3 là 'hung' (hang – hung – hung), không dùng 'hanged'.",
+      "trans": "Nếu tôi treo chìa khóa lên móc cạnh cửa, tôi đã không phải tìm suốt hai mươi phút rồi."
+    },
+    {
+      "id": "c3_fill_0002",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "if_pos",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Did you save me a slice of pizza?\nB: Sorry, I finished it! If you ____ me earlier, I would have left you two slices.",
+      "hint": "text",
+      "a": "had texted",
+      "exp": "Người B đã ăn hết pizza rồi, nên giả định trái với quá khứ trong mệnh đề 'If' chia 'had + V3' → 'had texted'. Tránh chỉ viết 'texted' (quá khứ đơn) vì sai công thức loại 3.",
+      "trans": "A: Bạn có chừa cho mình miếng pizza nào không?\nB: Xin lỗi, mình ăn hết rồi! Nếu bạn nhắn tin cho mình sớm hơn, mình đã để dành cho bạn hai miếng.",
+      "tip": "Từ 'texted' tận cùng bằng âm /t/ nên đuôi '-ed' đọc rõ thành âm tiết /-ɪd/: /ˈtekstɪd/."
+    },
+    {
+      "id": "c3_fill_0003",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "if_pos",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Daniel ____ the chapter before lecture, he would have understood the professor's slides.",
+      "hint": "read",
+      "a": "had read",
+      "exp": "Buổi giảng đã kết thúc ('would have understood'), nên vế 'If' chia Quá khứ hoàn thành 'had read'. Động từ 'read' viết giống nhau ở cả 3 cột (read – read – read), nhưng phát âm khác nhau!",
+      "trans": "Nếu Daniel đọc chương sách trước giờ giảng, cậu ấy đã hiểu bài chiếu của giáo sư rồi.",
+      "tip": "Đọc to câu này nhớ đổi nguyên âm: 'read' ở V1 là /riːd/, nhưng ở V3 ('had read') đọc là /red/ giống màu đỏ 'red'."
+    },
+    {
+      "id": "c3_fill_0004",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "if_pos",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If they ____ a taxi instead of walking, they would have reached the terminal on time.",
+      "hint": "take",
+      "a": "had taken",
+      "exp": "Vế kết quả 'would have reached' yêu cầu vế 'If' dùng 'had + V3'. Động từ bất quy tắc 'take' có 3 dạng take – took – taken, nên phải điền 'had taken' (không dùng V2 'had took').",
+      "trans": "Nếu họ đi taxi thay vì đi bộ, họ đã đến nhà ga sân bay kịp giờ rồi."
+    },
+    {
+      "id": "c3_fill_0005",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "if_pos",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Those running shorts are sold out in medium!\nB: Yeah, if I ____ them last week, they would have arrived by Thursday.",
+      "hint": "order",
+      "a": "had ordered",
+      "exp": "Có mốc quá khứ 'last week' và vế sau 'would have arrived by Thursday', nên vế 'if' bắt buộc chia Quá khứ hoàn thành 'had ordered'. Người Việt hay quên trợ động từ 'had' khi thấy trạng từ chỉ thời gian quá khứ.",
+      "trans": "A: Cái quần đùi chạy bộ đó hết cỡ M rồi!\nB: Ừ, nếu tuần trước mình đặt luôn thì thứ Năm hàng đã về tới rồi."
+    },
+    {
+      "id": "c3_fill_0006",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "if_neg",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Chloe ____ her umbrella on the bus, she wouldn't have bought a spare one at the corner store.",
+      "hint": "not / leave",
+      "a": "hadn't left",
+      "altAnswers": [
+        "had not left"
+      ],
+      "exp": "Thực tế Chloe đã để quên ô trên xe buýt. Mệnh đề 'If' phủ định loại 3 dùng 'hadn't + V3' (hoặc 'had not + V3'). V3 của 'leave' là 'left' (leave – left – left).",
+      "trans": "Nếu Chloe không bỏ quên ô trên xe buýt, cô ấy đã không phải mua cái dự phòng ở tiệm góc phố."
+    },
+    {
+      "id": "c3_fill_0007",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "if_neg",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Did Mike make it to your sister's wedding?\nB: Barely! If he ____ the wrong exit on the highway, he would have gotten there early.",
+      "hint": "not / take",
+      "a": "hadn't taken",
+      "altAnswers": [
+        "had not taken"
+      ],
+      "exp": "Giả định phủ định về lỗi rẽ nhầm lối ra trên cao tốc trong quá khứ: 'hadn't taken' / 'had not taken'. Lỗi hay gặp là dùng 'didn't take' hoặc dùng nhầm V2 'hadn't took'.",
+      "trans": "A: Mike có đến kịp đám cưới chị gái bạn không?\nB: Suýt soát luôn! Nếu anh ấy không rẽ nhầm lối ra trên cao tốc, anh ấy đã đến sớm rồi.",
+      "tip": "Từ 'Barely!' đứng một mình trong hội thoại Mỹ có nghĩa là 'Suýt soát / May mà kịp trong gang tấc!'."
+    },
+    {
+      "id": "c3_fill_0008",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "if_neg",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If I ____ such a huge bowl of bun cha for lunch, I wouldn't have felt so sleepy at 2 PM.",
+      "hint": "not / eat",
+      "a": "hadn't eaten",
+      "altAnswers": [
+        "had not eaten"
+      ],
+      "exp": "Bữa trưa đã ăn xong và lúc 2 giờ chiều đã buồn ngủ rồi ('wouldn't have felt'). Mệnh đề 'If' phủ định loại 3 dùng 'hadn't eaten' (eat – ate – eaten). Không viết 'hadn't ate'.",
+      "trans": "Nếu bữa trưa tôi không ăn một tô bún chả to đùng như thế, lúc 2 giờ chiều tôi đã không buồn ngủ rũ rượi."
+    },
+    {
+      "id": "c3_fill_0009",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "if_neg",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Noah ____ up past midnight playing video games, he would have woken up refreshed for morning practice.",
+      "hint": "not / stay",
+      "a": "hadn't stayed",
+      "altAnswers": [
+        "had not stayed"
+      ],
+      "exp": "Cụm động từ 'stay up' (thức khuya) trong mệnh đề 'If' phủ định loại 3 chia là 'hadn't stayed' (vì 'up' đã có sẵn sau chỗ trống). Lưu ý giữ nguyên 'y' khi thêm '-ed' sau nguyên âm 'a' → 'stayed'.",
+      "trans": "Nếu Noah không thức quá nửa đêm chơi điện tử, cậu ấy đã thức dậy tỉnh táo cho buổi tập sáng rồi."
+    },
+    {
+      "id": "c3_fill_0010",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "result_pos",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Why didn't Olivia join our brainstorming call?\nB: Her calendar invite never went through. She ____ if she had gotten the link.",
+      "hint": "join",
+      "a": "would have joined",
+      "altAnswers": [
+        "would've joined"
+      ],
+      "exp": "Vế 'if she had gotten the link' báo hiệu điều kiện loại 3 (thực tế Olivia không nhận được đường link). Vế kết quả khẳng định dùng 'would have + V3' → 'would have joined' (rút gọn 'would've joined').",
+      "trans": "A: Sao Olivia không tham gia cuộc gọi thảo luận ý tưởng của tụi mình?\nB: Lời mời trên lịch của cô ấy chưa gửi đi được. Cô ấy đã tham gia nếu nhận được link rồi.",
+      "tip": "Nói nhanh trong văn phòng Mỹ: 'She would've joined' đọc là /ʃi ˈwʊdəv dʒɔɪnd/ — cụm 'go through' nghĩa là 'được gửi đi / được duyệt thành công'."
+    },
+    {
+      "id": "c3_fill_0011",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "result_pos",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If you had asked me for help moving your couch, I ____ right over.",
+      "hint": "come",
+      "a": "would have come",
+      "altAnswers": [
+        "would've come"
+      ],
+      "exp": "Vế kết quả loại 3 dùng 'would have + V3'. Động từ 'come' bất quy tắc với V1 và V3 giống nhau (come – came – come), nên phải viết 'would have come', đừng nhầm thành 'would have came'!",
+      "trans": "Nếu bạn nhờ mình phụ khiêng chiếc ghế sofa, mình đã chạy sang ngay rồi.",
+      "tip": "Cụm 'come right over' nghĩa là 'sang nhà bạn ngay lập tức', và người Mỹ hay gọi ghế sofa là 'couch'."
+    },
+    {
+      "id": "c3_fill_0012",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "result_pos",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If the evening breeze had cooled things down sooner, we ____ dinner out on the balcony.",
+      "hint": "eat",
+      "a": "would have eaten",
+      "altAnswers": [
+        "would've eaten"
+      ],
+      "exp": "Khớp với mệnh đề 'If... had cooled', vế kết quả loại 3 cần 'would have + V3'. V3 của 'eat' là 'eaten' (eat – ate – eaten) → 'would have eaten' / 'would've eaten'.",
+      "trans": "Nếu gió tối làm trời mát sớm hơn, tụi mình đã ăn tối ngoài ban công rồi."
+    },
+    {
+      "id": "c3_fill_0013",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "result_pos",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Did you catch that acoustic band at the rooftop lounge?\nB: No, I left at nine. I ____ if I had known they were playing.",
+      "hint": "stay",
+      "a": "would have stayed",
+      "altAnswers": [
+        "would've stayed"
+      ],
+      "exp": "Người B đã về lúc 9 giờ nên lỡ ban nhạc. Vế kết quả đi với 'if I had known' chia 'would have + V3' → 'would have stayed' (hoặc dạng rút gọn 'would've stayed').",
+      "trans": "A: Bạn có kịp xem ban nhạc acoustic ở quán sân thượng đó không?\nB: Không, mình về lúc 9 giờ rồi. Mình đã ở lại nếu biết họ biểu diễn."
+    },
+    {
+      "id": "c3_fill_0014",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "result_pos",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If the cashier had scanned my rewards app, I ____ ten percent off the whole order.",
+      "hint": "get",
+      "a": "would have gotten",
+      "altAnswers": [
+        "would've gotten",
+        "would have got",
+        "would've got"
+      ],
+      "exp": "Vế kết quả loại 3 với động từ 'get' trong tiếng Anh-Mỹ chuẩn là 'would have gotten' (dạng rút gọn 'would've gotten'). Tiếng Anh-Anh dùng 'got' cũng được chấp nhận ở đây.",
+      "trans": "Nếu thu ngân quét ứng dụng tích điểm của tôi, tôi đã được giảm 10% toàn bộ đơn hàng.",
+      "tip": "Cụm 'ten percent off' (giảm 10%) cực kỳ tiện khi mua sắm ở Mỹ — ví dụ: 'Do I get 10% off with a student ID?'."
+    },
+    {
+      "id": "c3_fill_0015",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "result_neg",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Mark had written down a grocery list, he ____ the eggs and milk.",
+      "hint": "not / forget",
+      "a": "wouldn't have forgotten",
+      "altAnswers": [
+        "would not have forgotten"
+      ],
+      "exp": "Vế kết quả phủ định loại 3 theo công thức 'wouldn't have + V3'. V3 của 'forget' là 'forgotten' (forget – forgot – forgotten). Nhớ nhân đôi chữ 't' trong 'forgotten'.",
+      "trans": "Nếu Mark ghi danh sách đi chợ ra giấy, anh ấy đã không quên mua trứng và sữa rồi."
+    },
+    {
+      "id": "c3_fill_0016",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "result_neg",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Oh no, did you drop your iced coffee on your jacket?\nB: Ugh, yes. If the lid had snapped shut, I ____ it everywhere.",
+      "hint": "not / spill",
+      "a": "wouldn't have spilled",
+      "altAnswers": [
+        "would not have spilled",
+        "wouldn't have spilt",
+        "would not have spilt"
+      ],
+      "exp": "Cà phê đã đổ ra áo vì nắp ly không đóng chặt ('had snapped shut'). Vế kết quả phủ định dùng 'wouldn't have spilled' (chuẩn tiếng Anh-Mỹ; 'spilt' kiểu Anh cũng được chấp nhận).",
+      "trans": "A: Ôi trời, bạn làm đổ cà phê đá lên áo khoác à?\nB: Ừ, chán ghê. Nếu cái nắp đóng khít thì mình đã không làm đổ tung tóe rồi."
+    },
+    {
+      "id": "c3_fill_0017",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "result_neg",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Trang had proofread her lab report once more, she ____ that obvious typo in the title.",
+      "hint": "not / miss",
+      "a": "wouldn't have missed",
+      "altAnswers": [
+        "would not have missed"
+      ],
+      "exp": "Động từ 'miss' ở đây nghĩa là 'bỏ sót (một lỗi đánh máy)'. Vế kết quả phủ định loại 3 chia 'wouldn't have missed' (hoặc 'would not have missed').",
+      "trans": "Nếu Trang đọc soát lại báo cáo thí nghiệm thêm một lần nữa, cô ấy đã không bỏ sót lỗi chính tả rõ mồn một ở tiêu đề.",
+      "tip": "'Proofread' (đọc soát lỗi) chia bất quy tắc giống 'read': viết giống hệt nhau nhưng V3 đọc là /ˈpruːfred/."
+    },
+    {
+      "id": "c3_fill_0018",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "result_neg",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If we had weighed our suitcases at home, we ____ that overweight baggage fee.",
+      "hint": "not / pay",
+      "a": "wouldn't have paid",
+      "altAnswers": [
+        "would not have paid"
+      ],
+      "exp": "Tình huống quá cân hành lý ở sân bay: vế kết quả phủ định loại 3 dùng 'wouldn't have paid'. Chú ý chính tả bất quy tắc: 'pay' → 'paid' (tuyệt đối không viết 'payed').",
+      "trans": "Nếu tụi mình cân vali ở nhà trước, tụi mình đã không phải đóng phí hành lý quá cân đó rồi."
+    },
+    {
+      "id": "c3_fill_0019",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "flipped_clause",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Ryan would have answered your Slack message immediately if he ____ on a client call.",
+      "hint": "not / be",
+      "a": "hadn't been",
+      "altAnswers": [
+        "had not been"
+      ],
+      "exp": "Câu điều kiện loại 3 đảo vế (không có dấu phẩy trước 'if'). Với cụm trạng thái 'on a client call' (đang họp điện thoại với khách hàng), mệnh đề 'if' phủ định dùng 'hadn't been' (không dùng 'wasn't').",
+      "trans": "Ryan đã trả lời tin nhắn Slack của bạn ngay lập tức nếu lúc đó anh ấy không đang gọi điện với khách hàng."
+    },
+    {
+      "id": "c3_fill_0020",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "flipped_clause",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Sounds like game night ended pretty suddenly!\nB: Right? We would have finished the final round if the power ____ out.",
+      "hint": "not / go",
+      "a": "hadn't gone",
+      "altAnswers": [
+        "had not gone"
+      ],
+      "exp": "Cụm 'the power goes out' nghĩa là 'bị mất điện'. Vì vế trước là 'would have finished', vế 'if' phủ định phía sau phải chia 'hadn't gone' (go – went – gone), không viết 'hadn't went'.",
+      "trans": "A: Nghe có vẻ buổi tối chơi board game kết thúc đột ngột ghê!\nB: Đúng không? Tụi mình đã chơi xong vòng cuối rồi nếu không bị mất điện.",
+      "tip": "Từ 'Right?' lên giọng là câu đệm rất hay của người Mỹ để đồng tình với nhận xét của người đối diện ('Đúng quá đi chứ!')."
+    },
+    {
+      "id": "c3_fill_0021",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "had_been",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Saturday morning ____ less foggy, we would have ridden our bikes around West Lake.",
+      "hint": "be",
+      "a": "had been",
+      "exp": "Sáng thứ Bảy đã qua và có nhiều sương mù ('would have ridden'). Với tính từ 'foggy' trong mệnh đề 'If' loại 3, dùng 'had been' thay vì 'was'.",
+      "trans": "Nếu sáng thứ Bảy ít sương mù hơn, tụi mình đã đạp xe quanh Hồ Tây rồi."
+    },
+    {
+      "id": "c3_fill_0022",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "had_been",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If the pool water ____ warmer, Khoa would have swum ten more laps.",
+      "hint": "be",
+      "a": "had been",
+      "exp": "Mệnh đề 'If' loại 3 mô tả trạng thái nước hồ bơi trong quá khứ dùng 'had been', khớp với 'would have swum' (swim – swam – swum) ở vế kết quả.",
+      "trans": "Nếu nước hồ bơi ấm hơn, Khoa đã bơi thêm mười vòng nữa rồi.",
+      "tip": "Để ý V3 của 'swim' là 'swum' (/swʌm/), giống quy luật nguyên âm i – a – u của 'drink – drank – drunk' và 'sing – sang – sung'."
+    },
+    {
+      "id": "c3_fill_0023",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "if_pos",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If Rachel ____ during the off-season, her boutique hotel in Hoi An would have cost half as much.",
+      "hint": "travel",
+      "a": "had traveled",
+      "altAnswers": [
+        "had travelled"
+      ],
+      "exp": "Mệnh đề 'If' loại 3 chia 'had + V3'. Trong tiếng Anh-Mỹ, 'travel' chỉ giữ MỘT chữ 'l' khi thêm '-ed' → 'had traveled' (cách viết 'had travelled' của tiếng Anh-Anh cũng được chấp nhận).",
+      "trans": "Nếu Rachel đi du lịch vào mùa thấp điểm, khách sạn nhỏ ở Hội An của cô ấy đã rẻ hơn một nửa.",
+      "tip": "Chính tả Mỹ ưu tiên 1 chữ 'l' khi trọng âm không rơi vào âm tiết cuối: 'traveled', 'canceled', 'labeled'."
+    },
+    {
+      "id": "c3_fill_0024",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "if_neg",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Did the product launch go smoothly?\nB: Mostly! If the vendor ____ the catering at the last minute, it would have been totally stress-free.",
+      "hint": "not / cancel",
+      "a": "hadn't canceled",
+      "altAnswers": [
+        "had not canceled",
+        "hadn't cancelled",
+        "had not cancelled"
+      ],
+      "exp": "Bên cung cấp đã hủy đặt tiệc vào phút chót nên sự kiện mới căng thẳng. Vế 'If' phủ định loại 3 dùng 'hadn't canceled' (chuẩn Mỹ 1 chữ 'l'; 'cancelled' kiểu Anh cũng hợp lệ).",
+      "trans": "A: Buổi ra mắt sản phẩm có suôn sẻ không?\nB: Cơ bản là ổn! Nếu nhà cung cấp không hủy dịch vụ ăn uống vào phút chót thì mọi thứ đã hoàn toàn nhẹ đầu."
+    },
+    {
+      "id": "c3_fill_0025",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "if_neg",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If my neighbor ____ his car window slightly open overnight, the storm wouldn't have soaked the seats.",
+      "hint": "not / leave",
+      "a": "hadn't left",
+      "altAnswers": [
+        "had not left"
+      ],
+      "exp": "Cấu trúc 'leave + O + adj' nghĩa là 'để cái gì ở trạng thái nào' (để hé cửa kính xe). Trong mệnh đề 'If' phủ định loại 3, chia là 'hadn't left' / 'had not left'.",
+      "trans": "Nếu anh hàng xóm không để hé cửa kính ô tô qua đêm, cơn bão đã không làm ướt sũng mấy chiếc ghế."
+    },
+    {
+      "id": "c3_fill_0026",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "result_pos",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If our advisor had shared sample questions earlier, everyone in the seminar ____ more confident.",
+      "hint": "feel",
+      "a": "would have felt",
+      "altAnswers": [
+        "would've felt"
+      ],
+      "exp": "Vế 'If' là 'had shared' (giảng viên đã không gửi sớm), nên vế kết quả dùng 'would have + V3'. Động từ 'feel' có V3 là 'felt' (feel – felt – felt), cẩn thận đừng viết nhầm sang 'fell' (V2 của 'fall' – ngã)!",
+      "trans": "Nếu cố vấn của tụi mình chia sẻ câu hỏi mẫu sớm hơn, mọi người trong buổi hội thảo đã cảm thấy tự tin hơn rồi."
+    },
+    {
+      "id": "c3_fill_0027",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "result_neg",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: How is your ankle after yesterday's soccer match?\nB: Still sore. If I had iced it right away, it ____ up this badly.",
+      "hint": "not / swell",
+      "a": "wouldn't have swollen",
+      "altAnswers": [
+        "would not have swollen",
+        "wouldn't have swelled",
+        "would not have swelled"
+      ],
+      "exp": "Cụm động từ 'swell up' (sưng tấy lên) có dạng phân từ hai bất quy tắc là 'swollen' (swell – swelled – swollen). Vế kết quả phủ định loại 3 là 'wouldn't have swollen'.",
+      "trans": "A: Cổ chân bạn sao rồi sau trận đá bóng hôm qua?\nB: Vẫn còn đau ê ẩm. Nếu mình chườm đá ngay lúc đó thì nó đã không sưng to thế này.",
+      "tip": "Trong tiếng Mỹ, 'ice' được dùng thẳng như động từ ('ice your ankle' = chườm đá lên cổ chân), rất ngắn gọn khi nói về chấn thương thể thao."
+    },
+    {
+      "id": "c3_fill_0028",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "result_neg",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If the theater had lowered the hallway lights before the trailer, the glare ____ the front row.",
+      "hint": "not / bother",
+      "a": "wouldn't have bothered",
+      "altAnswers": [
+        "would not have bothered"
+      ],
+      "exp": "Tình huống ở rạp phim: ánh đèn chói đã làm phiền hàng ghế đầu. Vế kết quả phủ định loại 3 chia 'wouldn't have bothered' (hoặc 'would not have bothered'). Lưu ý chính tả Mỹ là 'theater' (không phải 'theatre').",
+      "trans": "Nếu rạp chiếu phim hạ đèn hành lang trước đoạn giới thiệu phim, ánh sáng chói đã không làm phiền hàng ghế đầu."
+    },
+    {
+      "id": "c3_fill_0029",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "flipped_clause",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "My delivery box wouldn't have gotten soggy on the porch if the driver ____ it inside the locker.",
+      "hint": "put",
+      "a": "had put",
+      "exp": "Vế kết quả đứng trước ('wouldn't have gotten soggy') nên mệnh đề 'if' theo sau chia Quá khứ hoàn thành 'had + V3'. Động từ 'put' có cả 3 cột giống nhau (put – put – put), tuyệt đối không viết 'putted'.",
+      "trans": "Thùng hàng giao của tôi đã không bị ướt nhũn ngoài hiên nếu tài xế bỏ nó vào trong tủ khóa."
+    },
+    {
+      "id": "c3_fill_0030",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "flipped_clause",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Did Grandma love the Tet photo slideshow?\nB: She teared up! It would have been even sweeter if Phong ____ us that reunion clip in time.",
+      "hint": "send",
+      "a": "had sent",
+      "exp": "Bữa tiệc chiếu ảnh Tết đã diễn ra rồi ('would have been even sweeter'). Mệnh đề 'if' đứng sau cần 'had + V3' của 'send' (send – sent – sent) → 'had sent'. Đừng nhầm 'send' (V1) với 'sent' (V3).",
+      "trans": "A: Bà ngoại có thích bộ ảnh trình chiếu dịp Tết không?\nB: Bà rưng rưng nước mắt luôn! Mọi thứ sẽ còn ấm áp hơn nữa nếu Phong gửi kịp đoạn clip họp mặt cho tụi mình.",
+      "tip": "Cụm 'tear up' (/tɪr ʌp/) nghĩa là 'rưng rưng muốn khóc' vì xúc động — phân biệt với 'tear' (/ter/) nghĩa là 'xé rách'."
+    },
+    {
+      "id": "c3_fill_0031",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "flipped_clause",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "I would have exchanged that wool sweater yesterday if I ____ the original price tag on it.",
+      "hint": "keep",
+      "a": "had kept",
+      "exp": "Vì đã cắt mất mác giá nên hôm qua không đổi áo được. Mệnh đề 'if' loại 3 đứng sau cần Quá khứ hoàn thành: 'keep – kept – kept' → 'had kept'.",
+      "trans": "Hôm qua tôi đã đổi chiếc áo len đó rồi nếu tôi giữ nguyên mác giá gốc trên áo."
+    },
+    {
+      "id": "c3_fill_0032",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "could_have",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If I had fixed that leaky faucet last month, I ____ thirty dollars on my water bill.",
+      "hint": "could / save",
+      "a": "could have saved",
+      "altAnswers": [
+        "could've saved"
+      ],
+      "exp": "Gợi ý 'could / save' yêu cầu diễn tả cơ hội tiết kiệm trong quá khứ: 'could have + V3' → 'could have saved' (rút gọn 'could've saved'). Đừng quên 'have' ở giữa 'could' và 'saved'.",
+      "trans": "Nếu tháng trước tôi sửa cái vòi nước bị rỉ đó, tôi đã có thể tiết kiệm được ba mươi đô tiền nước.",
+      "tip": "Tiếng Mỹ gọi vòi nước là 'faucet' (/ˈfɔːsət/ hoặc /ˈfɑːsət/), còn tiếng Anh-Anh thường gọi là 'tap'."
+    },
+    {
+      "id": "c3_fill_0033",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "could_have",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: The tiramisu looked amazing. Why didn't we split one?\nB: If you had spoken up before I paid the check, we ____ a slice to go.",
+      "hint": "could / get",
+      "a": "could have gotten",
+      "altAnswers": [
+        "could've gotten",
+        "could have got",
+        "could've got"
+      ],
+      "exp": "Cơ hội bị lỡ trước khi thanh toán hóa đơn: 'could have + V3'. Tiếng Mỹ chuẩn dùng 'gotten' → 'could have gotten' / 'could've gotten' (dạng 'got' kiểu Anh cũng được chấp nhận).",
+      "trans": "A: Bánh tiramisu trông ngon quá. Sao tụi mình không gọi một phần ăn chung nhỉ?\nB: Nếu bạn lên tiếng trước khi mình thanh toán hóa đơn, tụi mình đã có thể mua một miếng mang về rồi.",
+      "tip": "Ở nhà hàng Mỹ, hóa đơn gọi là 'the check' ('Can we get the check?'), và đồ ăn mang về gọi là 'to go' thay vì 'takeaway'."
+    },
+    {
+      "id": "c3_fill_0034",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "could_have",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If Binh had joined the English speaking club in September, he ____ so much confidence by finals.",
+      "hint": "could / build",
+      "a": "could have built",
+      "altAnswers": [
+        "could've built"
+      ],
+      "exp": "Diễn tả kết quả có thể đạt được trong quá khứ với 'could': 'could have + V3'. Động từ 'build' đổi 'd' thành 't' ở V2/V3 (build – built – built) → 'could have built'.",
+      "trans": "Nếu Bình tham gia câu lạc bộ nói tiếng Anh từ tháng Chín, cậu ấy đã có thể xây dựng được rất nhiều sự tự tin trước kỳ thi cuối kỳ."
+    },
+    {
+      "id": "c3_fill_0035",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "could_have",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If Hannah hadn't broken her wrist in January, she ____ in the spring tennis tournament.",
+      "hint": "could / compete",
+      "a": "could have competed",
+      "altAnswers": [
+        "could've competed"
+      ],
+      "exp": "Mệnh đề 'If' dùng 'hadn't broken' (thực tế Hannah bị gãy cổ tay), vế kết quả với 'could' chia 'could have competed' (hoặc 'could've competed') để nói về khả năng tham gia giải đấu.",
+      "trans": "Nếu tháng Một Hannah không bị gãy cổ tay, cô ấy đã có thể thi đấu ở giải quần vợt mùa xuân rồi."
+    },
+    {
+      "id": "c3_fill_0036",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "might_have",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Do you think Jason saw us waving from across the street?\nB: Hard to tell. If he hadn't been wearing earbuds, he ____ us calling his name.",
+      "hint": "might / hear",
+      "a": "might have heard",
+      "altAnswers": [
+        "might've heard"
+      ],
+      "exp": "Người B không chắc chắn ('Hard to tell'), nên dùng 'might have + V3' cho giả định quá khứ. V3 của 'hear' là 'heard' (đọc /hɜːrd/, viết thêm 'd' chứ không thêm 'ed').",
+      "trans": "A: Bạn có nghĩ Jason thấy tụi mình vẫy tay từ bên kia đường không?\nB: Khó nói lắm. Nếu cậu ấy không đang đeo tai nghe, có thể cậu ấy đã nghe tụi mình gọi tên rồi."
+    },
+    {
+      "id": "c3_fill_0037",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "might_have",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If we had tested the checkout page on mobile first, we ____ that payment bug before Monday.",
+      "hint": "might / catch",
+      "a": "might have caught",
+      "altAnswers": [
+        "might've caught"
+      ],
+      "exp": "Trong công việc công nghệ, 'catch a bug' nghĩa là 'phát hiện ra lỗi phần mềm'. Phỏng đoán quá khứ dùng 'might have + V3' (catch – caught – caught) → 'might have caught' / 'might've caught'.",
+      "trans": "Nếu tụi mình kiểm thử trang thanh toán trên điện thoại trước, có thể tụi mình đã phát hiện ra lỗi thanh toán đó trước thứ Hai rồi.",
+      "tip": "Từ 'might've' nghe rất giống 'might of', nhưng trong văn viết công việc (email, Slack, báo cáo) bạn chỉ được viết 'might have' hoặc 'might've'."
+    },
+    {
+      "id": "c3_fill_0038",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "might_have",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If the wind had picked up any stronger during our picnic, it ____ our paper plates into the pond.",
+      "hint": "might / blow",
+      "a": "might have blown",
+      "altAnswers": [
+        "might've blown"
+      ],
+      "exp": "Động từ 'blow' (thổi bay) có 3 dạng blow – blew – blown. Với 'might' ở câu điều kiện loại 3, ta dùng 'might have blown' (tránh nhầm với V2 'blew').",
+      "trans": "Nếu gió nổi lên mạnh thêm chút nữa trong buổi dã ngoại, có thể nó đã thổi bay mấy cái đĩa giấy của tụi mình xuống ao rồi.",
+      "tip": "Cụm động từ 'pick up' dùng cho gió hoặc mưa ('the wind picked up') nghĩa là 'mạnh dần lên / to hơn'."
+    },
+    {
+      "id": "c3_fill_0039",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "might_have",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If I hadn't skipped the opening episode, that plot twist in the finale ____ more sense.",
+      "hint": "might / make",
+      "a": "might have made",
+      "altAnswers": [
+        "might've made"
+      ],
+      "exp": "Cụm 'make sense' (hợp lý, dễ hiểu) chuyển sang vế kết quả loại 3 với 'might' là 'might have made' (make – made – made). Không dùng 'might made' thiếu 'have'.",
+      "trans": "Nếu mình không bỏ qua tập mở đầu, cú ngoặt cốt truyện ở tập cuối có lẽ đã dễ hiểu hơn rồi."
+    },
+    {
+      "id": "c3_fill_0040",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "had_been",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Was the morning ferry to Phu Quoc crowded?\nB: Packed! If we ____ at the dock twenty minutes earlier, we would have gotten shaded seats.",
+      "hint": "be",
+      "a": "had been",
+      "exp": "Câu nói về vị trí có mặt tại bến tàu trong quá khứ ('at the dock'). Mệnh đề 'If' loại 3 với động từ 'be' chia 'had been', khớp với 'would have gotten' ở vế kết quả.",
+      "trans": "A: Chuyến phà sáng đi Phú Quốc có đông không?\nB: Đông nghịt luôn! Nếu tụi mình có mặt ở bến sớm hơn hai mươi phút thì đã có chỗ ngồi râm mát rồi.",
+      "tip": "Thay vì nói 'very crowded', người Mỹ rất hay dùng tính từ ngắn gọn 'packed!' ('The cafe was packed!')."
+    },
+    {
+      "id": "c3_fill_0041",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "had_been",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If the neighborhood grocery store ____ open past ten, I would have picked up fresh basil for pasta.",
+      "hint": "be",
+      "a": "had been",
+      "exp": "Trạng thái 'open' (mở cửa) đi với động từ 'be'. Trong câu điều kiện loại 3, mệnh đề 'If' phải là 'had been', không dùng 'was' hay 'were'.",
+      "trans": "Nếu cửa hàng tạp hóa gần nhà mở cửa sau 10 giờ, tôi đã ghé mua húng quế tươi để nấu mì Ý rồi."
+    },
+    {
+      "id": "c3_fill_0042",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "had_been",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If the noodle broth ____ a little hotter, the whole meal would have tasted incredible.",
+      "hint": "be",
+      "a": "had been",
+      "exp": "Nhận xét về bữa ăn đã ăn xong ('would have tasted incredible'). Mệnh đề 'If' với tính từ so sánh hơn 'a little hotter' bắt buộc dùng Quá khứ hoàn thành của 'be' → 'had been'.",
+      "trans": "Nếu nước dùng mì nóng hơn một chút, cả bữa ăn đã ngon tuyệt vời rồi."
+    },
+    {
+      "id": "c3_fill_0043",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "had_had",
+      "context": "family_friends",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "If ____ a portable charger in his backpack, Duc could have booked a Grab right outside the station.",
+      "hint": "he / have",
+      "a": "he'd had",
+      "altAnswers": [
+        "he had had"
+      ],
+      "exp": "Cấu trúc Quá khứ hoàn thành của động từ 'have' (có) là 'had had'. Khi đi sau đại từ chủ ngữ 'he', tiếng Anh nói thường rút gọn thành 'he'd had' (= 'he had had'). Đừng nhầm bỏ bớt một chữ 'had'!",
+      "trans": "Nếu cậu ấy có cục sạc dự phòng trong ba lô, Đức đã có thể đặt xe Grab ngay trước cổng ga rồi.",
+      "tip": "Trong tiếng Mỹ, 'portable charger' hoặc 'power bank' đều chỉ sạc dự phòng. Khi nói 'he'd had', nhấn giọng nhẹ vào 'had' (/hid ˈhæd/)."
+    },
+    {
+      "id": "c3_fill_0044",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "had_had",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Did your team finish updating the pitch deck on time?\nB: Just barely. If ____ one extra week, we would have filmed a short customer review too.",
+      "hint": "we / have",
+      "a": "we'd had",
+      "altAnswers": [
+        "we had had"
+      ],
+      "exp": "Giả định có thêm một tuần trong quá khứ dùng 'we had had', rút gọn tự nhiên thành 'we'd had'. Lưu ý chữ ''d' ở mệnh đề 'if' luôn là 'had', không bao giờ là 'would'.",
+      "trans": "A: Nhóm bạn có kịp cập nhật bộ slide thuyết trình gọi vốn đúng hạn không?\nB: Vừa kịp sát nút. Nếu tụi mình có thêm một tuần nữa, tụi mình đã quay thêm một đoạn cảm nhận ngắn của khách hàng rồi."
+    },
+    {
+      "id": "c3_fill_0045",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "had_had",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "If ____ sturdier boots on that muddy trail in Sapa, I wouldn't have slipped three times.",
+      "hint": "I / have",
+      "a": "I'd had",
+      "altAnswers": [
+        "I had had"
+      ],
+      "exp": "Để chia động từ sở hữu 'have' ở câu điều kiện loại 3 với chủ ngữ 'I', ta viết 'I had had' hoặc rút gọn mượt mà thành 'I'd had'. Lỗi phổ biến của người học là viết 'I had' (loại 2).",
+      "trans": "Nếu tôi có đôi bốt chắc chắn hơn trên con đường mòn lầy lội ở Sa Pa đó, tôi đã không bị trượt ngã ba lần.",
+      "tip": "Nối câu cực mượt: 'If I'd had...' đọc là /ɪf aɪd ˈhæd/, khác hẳn 'If I had...' (điều kiện loại 2 ở hiện tại)."
+    },
+    {
+      "id": "c3_fill_0046",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "inverted_had",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "____ she checked her banking app on Tuesday, she would have spotted that duplicate charge right away.",
+      "hint": "inversion (omit 'if')",
+      "a": "Had",
+      "exp": "Đảo ngữ trang trọng của câu điều kiện loại 3 lược bỏ 'If' và đưa 'Had' lên đầu câu: 'Had + S + V3, S + would have + V3'. Câu đầy đủ tương đương là 'If she had checked...'. Không thể điền 'If' vì sẽ thiếu 'had' trước 'checked'.",
+      "trans": "Giá mà thứ Ba cô ấy kiểm tra ứng dụng ngân hàng, cô ấy đã phát hiện ngay khoản trừ tiền bị lặp đó rồi.",
+      "tip": "Từ 'duplicate charge' (khoản tính tiền bị trùng) cực kỳ hữu ích khi bạn cần gọi tổng đài ngân hàng hoặc khiếu nại hóa đơn bằng tiếng Anh."
+    },
+    {
+      "id": "c3_fill_0047",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "inverted_had",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Had I ____ your flight into Saigon landed at Terminal 1, I would have waited outside Gate B.",
+      "hint": "know",
+      "a": "known",
+      "exp": "Trong đảo ngữ loại 3 'Had + S + V3', động từ chính sau chủ ngữ 'I' vẫn phải ở dạng phân từ hai (V3). V3 của 'know' là 'known' (know – knew – known), không dùng 'knew' hay 'know'.",
+      "trans": "Giá mà tôi biết chuyến bay vào Sài Gòn của bạn hạ cánh ở Nhà ga T1, tôi đã đứng đợi ngay ngoài Cổng B rồi."
+    },
+    {
+      "id": "c3_fill_0048",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "inverted_had",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: How did the debate finals go last weekend?\nB: We lost by two points. ____ we prepared stronger data for the rebuttal, we would have taken first place.",
+      "hint": "inversion (omit 'if')",
+      "a": "Had",
+      "exp": "Khi muốn bỏ 'If' để tạo câu điều kiện loại 3 đảo ngữ mang sắc thái nhấn mạnh, ta đảo trợ động từ 'Had' lên trước chủ ngữ 'we' → 'Had we prepared...' (= 'If we had prepared...').",
+      "trans": "A: Chung kết tranh biện cuối tuần trước thế nào rồi?\nB: Tụi mình thua sát nút hai điểm. Giá mà tụi mình chuẩn bị số liệu chắc hơn cho phần phản biện thì đã giành giải nhất rồi."
+    },
+    {
+      "id": "c3_fill_0049",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "could_have",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "If Lauren's physical therapist hadn't pushed her every week, she ____ her first half-marathon.",
+      "hint": "could / not / run",
+      "a": "couldn't have run",
+      "altAnswers": [
+        "could not have run"
+      ],
+      "exp": "Dạng phủ định 'couldn't have + V3' nhấn mạnh một việc đã KHÔNG THỂ đạt được trong quá khứ nếu thiếu yếu tố hỗ trợ. Chú ý 'run' có V1 và V3 giống nhau (run – ran – run), tránh lỗi phổ biến 'couldn't have ran'!",
+      "trans": "Nếu chuyên viên vật lý trị liệu của Lauren không đốc thúc cô ấy mỗi tuần, cô ấy đã không thể chạy hoàn thành giải bán marathon đầu tiên của mình.",
+      "tip": "Nghe nói nhanh, 'couldn't have' rút thành /ˈkʊdntəv/. Mẫu này rất hay dùng trong lời tri ân: 'I couldn't have done it if you hadn't helped me.'"
+    },
+    {
+      "id": "c3_fill_0050",
+      "type": "fill",
+      "tag": "cond_3",
+      "subskill": "might_have",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "If that independent film hadn't won the audience award, most viewers ____ of its director.",
+      "hint": "might / not / hear",
+      "a": "might not have heard",
+      "exp": "Vế kết quả phủ định mang sắc thái phỏng đoán quá khứ dùng 'might not have + V3' → 'might not have heard' (hear – heard – heard). Lưu ý cụm 'hear of someone' nghĩa là 'từng nghe biết đến tên tuổi ai đó'.",
+      "trans": "Nếu bộ phim độc lập đó không đoạt giải khán giả bình chọn, có lẽ hầu hết người xem đã chưa từng nghe đến tên đạo diễn của nó."
+    }
+  ]
+}

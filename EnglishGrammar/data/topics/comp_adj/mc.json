@@ -1,0 +1,998 @@
+{
+  "topic": "comp_adj",
+  "mode": "mc",
+  "schemaVersion": 2,
+  "items": [
+    {
+      "id": "cmp_mc_0001",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "short_er",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "cmp_mc_fast_er",
+      "conceptId": "cmp_car_faster",
+      "q": "My car is ____ than yours.",
+      "opts": [
+        "fast",
+        "faster",
+        "more fast",
+        "fastest"
+      ],
+      "a": "B",
+      "exp": "Khi so sánh hai sự vật có từ 'than', tính từ ngắn một âm tiết như 'fast' chỉ cần thêm đuôi '-er' thành 'faster'. Người Việt hay dịch chữ 'hơn' thành 'more' nên dễ chọn nhầm 'more fast' (sai ngữ pháp); còn 'fastest' là so sánh nhất (dùng cho từ 3 đối tượng trở lên).",
+      "trans": "Xe của tôi chạy nhanh hơn xe của bạn.",
+      "tip": "Trong tiếng Mỹ tự nhiên, 'than' thường được đọc nhẹ và lướt thành /ðən/ (faster than yours → /ˈfæstər ðən jʊrz/), không nhấn mạnh thành /ðæn/."
+    },
+    {
+      "id": "cmp_mc_0002",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "y_to_ier",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "cmp_mc_easy_ier",
+      "conceptId": "cmp_problem_easier",
+      "q": "This problem is ____ than that one.",
+      "opts": [
+        "easy",
+        "easier",
+        "more easy",
+        "easiest"
+      ],
+      "a": "B",
+      "exp": "Tính từ hai âm tiết kết thúc bằng phụ âm + 'y' như 'easy' được chia theo quy tắc đổi 'y' thành 'i' rồi thêm '-er' → 'easier'. Dù 'easy' có 2 âm tiết, người Việt thường nhầm coi nó là tính từ dài và nói 'more easy' — đây là lỗi sai rất phổ biến khi giao tiếp.",
+      "trans": "Vấn đề này dễ hơn vấn đề kia."
+    },
+    {
+      "id": "cmp_mc_0003",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "long_more",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "cmp_mc_more_beautiful",
+      "conceptId": "cmp_beautiful_sister",
+      "q": "She is ____ than her older sister.",
+      "opts": [
+        "more beautiful",
+        "most beautiful",
+        "beautifuler",
+        "beautiful"
+      ],
+      "a": "A",
+      "exp": "'Beautiful' là tính từ dài (3 âm tiết: beau-ti-ful), nên dạng so sánh hơn phải dùng 'more + tính từ + than' → 'more beautiful'. Tuyệt đối không thêm đuôi '-er' ('beautifuler') cho tính từ dài, còn 'most beautiful' là so sánh nhất.",
+      "trans": "Cô ấy xinh đẹp hơn chị gái mình."
+    },
+    {
+      "id": "cmp_mc_0004",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "short_er",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "cmp_mc_colder",
+      "conceptId": "cmp_today_colder",
+      "q": "Today is ____ than yesterday.",
+      "opts": [
+        "cold",
+        "colder",
+        "coldest",
+        "more cold"
+      ],
+      "a": "B",
+      "exp": "Khi trò chuyện về thời tiết và so sánh hai ngày với 'than', tính từ ngắn 'cold' (1 âm tiết) thêm '-er' thành 'colder'. Không dùng 'more cold' cho tính từ 1 âm tiết thông thường, và 'coldest' là so sánh nhất nên không đi cùng 'than'.",
+      "trans": "Hôm nay lạnh hơn hôm qua.",
+      "tip": "Ở Mỹ, hỏi và so sánh thời tiết ('It's way colder today than yesterday!') là cách mở đầu câu chuyện xã giao (small talk) tự nhiên nhất với đồng nghiệp."
+    },
+    {
+      "id": "cmp_mc_0005",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "y_to_ier",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "cmp_mc_heavier",
+      "conceptId": "cmp_box_heavier",
+      "q": "This box is ____ than that one.",
+      "opts": [
+        "heavier",
+        "heavy",
+        "heaviest",
+        "more heavy"
+      ],
+      "a": "A",
+      "exp": "'Heavy' là tính từ 2 âm tiết kết thúc bằng 'y', nên khi so sánh hơn phải đổi 'y' thành 'i' rồi thêm '-er' → 'heavier'. Tránh nói 'more heavy' hoặc viết sai chính tả kiểu 'heavyer' khi gửi tin nhắn hay email.",
+      "trans": "Cái thùng này nặng hơn cái kia."
+    },
+    {
+      "id": "cmp_mc_0006",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "irregular",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "cmp_mc_better",
+      "conceptId": "cmp_better_math",
+      "q": "He is ____ than me at math.",
+      "opts": [
+        "good",
+        "better",
+        "best",
+        "more good"
+      ],
+      "a": "B",
+      "exp": "'Good' là tính từ bất quy tắc: dạng so sánh hơn là 'better' và so sánh nhất là 'best'. Lỗi kinh điển của người học là nói 'more good' hoặc 'gooder'. Cụm 'good at + môn học/kỹ năng' khi so sánh trở thành 'better than ... at ...'.",
+      "trans": "Anh ấy giỏi toán hơn tôi.",
+      "tip": "Trong tiếng Mỹ nói hàng ngày, 'taller/better than me' hoàn toàn tự nhiên và phổ biến hơn nhiều so với 'than I' (vốn chỉ gặp trong văn viết trang trọng). Chữ 'tt' trong 'better' đọc nhẹ như âm 'd' mềm (/ˈbedər/)."
+    },
+    {
+      "id": "cmp_mc_0007",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "long_more",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "cmp_mc_more_interesting",
+      "conceptId": "cmp_movie_interesting",
+      "q": "The movie was ____ than the book.",
+      "opts": [
+        "interesting",
+        "more interesting",
+        "interestinger",
+        "most interesting"
+      ],
+      "a": "B",
+      "exp": "'Interesting' là tính từ dài (3–4 âm tiết), nên phải dùng 'more interesting' khi so sánh bộ phim với cuốn sách. 'Interestinger' không tồn tại trong tiếng Anh, còn 'most interesting' dùng để so sánh nhất với 'the'.",
+      "trans": "Bộ phim thú vị hơn cuốn sách."
+    },
+    {
+      "id": "cmp_mc_0008",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "long_more",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "cmp_mc_more_difficult",
+      "conceptId": "cmp_test_difficult",
+      "q": "This test is ____ than the last one.",
+      "opts": [
+        "difficult",
+        "difficulter",
+        "more difficult",
+        "most difficult"
+      ],
+      "a": "C",
+      "exp": "'Difficult' có 3 âm tiết (dif-fi-cult), nên so sánh hơn là 'more difficult'. Khi nói nhanh, người Mỹ cũng rất hay dùng 'harder' thay cho 'more difficult' vì ngắn gọn hơn, nhưng không bao giờ dùng 'difficulter'.",
+      "trans": "Bài kiểm tra này khó hơn bài trước."
+    },
+    {
+      "id": "cmp_mc_0009",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "short_er",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "cmp_mc_taller",
+      "conceptId": "cmp_taller_brother",
+      "q": "She is ____ than her brother.",
+      "opts": [
+        "tall",
+        "taller",
+        "tallest",
+        "more tall"
+      ],
+      "a": "B",
+      "exp": "'Tall' là tính từ ngắn 1 âm tiết nên thêm '-er' thành 'taller' khi có 'than'. Đừng dùng 'more tall' hay quên đổi dạng tính từ ('tall than'). 'Tallest' chỉ dùng cho so sánh nhất.",
+      "trans": "Cô ấy cao hơn anh trai mình."
+    },
+    {
+      "id": "cmp_mc_0010",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "cvc_double",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "cmp_mc_bigger",
+      "conceptId": "cmp_room_bigger",
+      "q": "My room is ____ than yours.",
+      "opts": [
+        "big",
+        "bigger",
+        "biggest",
+        "more big"
+      ],
+      "a": "B",
+      "exp": "'Big' theo mẫu 1 nguyên âm kẹp giữa 2 phụ âm (C-V-C: b-i-g), nên phải gấp đôi phụ âm cuối 'g' trước khi thêm '-er' → 'bigger'. Lỗi phổ biến của người Việt là viết thiếu một chữ 'g' ('biger') hoặc nói 'more big'.",
+      "trans": "Phòng của tôi rộng hơn phòng của bạn.",
+      "tip": "Nhớ nhanh 4 tính từ C-V-C hay dùng nhất khi nói: big → bigger, hot → hotter, thin → thinner, wet → wetter — tất cả đều gấp đôi phụ âm cuối khi viết."
+    },
+    {
+      "id": "cmp_mc_0011",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "silent_e_r",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Why did you move to a new apartment?\nB: The new place is much ____ to my office, so my commute is only ten minutes now.",
+      "opts": [
+        "close",
+        "more close",
+        "closer",
+        "closest"
+      ],
+      "a": "C",
+      "exp": "Tính từ 1 âm tiết tận cùng bằng '-e' câm ('close') chỉ cần thêm '-r' thành 'closer' (không viết 'closeer'). Từ nhấn mạnh 'much' đi trước bắt buộc dùng dạng so sánh hơn (nên loại 'close'), ngầm so sánh căn hộ mới với chỗ ở cũ dù không cần nói rõ 'than my old place'.",
+      "trans": "A: Sao bạn lại chuyển sang căn hộ mới thế?\nB: Chỗ mới gần văn phòng mình hơn nhiều, nên giờ đi làm chỉ mất mười phút thôi.",
+      "tip": "Chú ý phát âm: tính từ 'close' (gần) kết thúc bằng âm /s/, nên 'closer' đọc là /ˈkloʊsər/ (âm /s/), khác với động từ 'close' (đóng cửa) có âm /z/."
+    },
+    {
+      "id": "cmp_mc_0012",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "y_to_ier",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "My cousin Khoa is ____ than anyone else at our Tet dinner.",
+      "opts": [
+        "funny",
+        "more funny",
+        "funniest",
+        "funnier"
+      ],
+      "a": "D",
+      "exp": "'Funny' có 2 âm tiết kết thúc bằng 'y', nên đổi 'y' thành 'i' rồi thêm '-er' → 'funnier'. Dù cụm 'anyone else' mang ý nổi bật nhất trong bữa tiệc, vì có 'than' nên ta vẫn bắt buộc dùng so sánh hơn, không dùng 'funniest'.",
+      "trans": "Anh họ Khoa của tôi hài hước hơn bất kỳ ai khác trong bữa cơm Tết."
+    },
+    {
+      "id": "cmp_mc_0013",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "short_er",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Do you usually get coffee at the mall?\nB: No, the little cafe on our corner is ____ than the mall.",
+      "opts": [
+        "cheaper",
+        "more cheap",
+        "cheapest",
+        "cheap"
+      ],
+      "a": "A",
+      "exp": "'Cheap' là tính từ 1 âm tiết, so sánh hơn là 'cheaper'. Đừng bị đánh lừa bởi hai chữ nguyên âm 'ea' mà gấp đôi 'p' ('cheapper' là sai) hoặc thêm 'more' ('more cheap' là sai).",
+      "trans": "A: Bạn có hay mua cà phê ở trung tâm thương mại không?\nB: Không, quán cà phê nhỏ ở góc phố mình rẻ hơn ở đó.",
+      "tip": "Nếu muốn khen quán 'rẻ mà đáng tiền' một cách lịch sự hơn 'cheap' (đôi khi mang nghĩa 'rẻ tiền'), người Mỹ hay dùng 'more affordable' hoặc 'cheaper' kèm ngữ điệu tích cực."
+    },
+    {
+      "id": "cmp_mc_0014",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "y_to_ier",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Are you free for a quick Zoom call right now?\nB: Sorry, Monday mornings are always ____ than Fridays for our team.",
+      "opts": [
+        "busy",
+        "more busy",
+        "busiest",
+        "busier"
+      ],
+      "a": "D",
+      "exp": "'Busy' kết thúc bằng phụ âm 's' + 'y', nên so sánh hơn đổi 'y' thành 'i' + '-er' → 'busier'. Người Việt hay đọc lộn và viết 'more busy' khi giải thích lịch làm việc bận rộn.",
+      "trans": "A: Bây giờ bạn có rảnh gọi Zoom nhanh một chút không?\nB: Xin lỗi nhé, sáng thứ Hai lúc nào cũng bận hơn thứ Sáu đối với nhóm mình.",
+      "tip": "Từ 'busy' phát âm là /ˈbɪzi/ (âm 'i', không phải 'u'), nên 'busier' đọc là /ˈbɪziər/. Cụm 'a quick Zoom call' rất phổ biến trong môi trường làm việc Mỹ."
+    },
+    {
+      "id": "cmp_mc_0015",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "long_more",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Linh feels ____ about speaking English now than she did last semester.",
+      "opts": [
+        "confident",
+        "confidenter",
+        "more confident",
+        "most confident"
+      ],
+      "a": "C",
+      "exp": "Sau động từ nối 'feel' dùng tính từ; 'confident' là tính từ dài 3 âm tiết nên so sánh hơn là 'more confident'. Có từ 'than' đối chiếu giữa hiện tại ('now') và học kỳ trước ('last semester'), nên loại 'confident' và 'most confident'.",
+      "trans": "Bây giờ Linh cảm thấy tự tin hơn khi nói tiếng Anh so với học kỳ trước."
+    },
+    {
+      "id": "cmp_mc_0016",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "silent_e_r",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Should we walk back to the hotel after midnight?\nB: I think taking a taxi is ____ than walking alone in the dark.",
+      "opts": [
+        "safer",
+        "more safe",
+        "safest",
+        "safe"
+      ],
+      "a": "A",
+      "exp": "'Safe' là tính từ 1 âm tiết tận cùng bằng '-e' câm, chỉ cần thêm '-r' → 'safer'. Lỗi hay gặp là dùng 'more safe' hoặc nhầm sang danh từ 'safety'.",
+      "trans": "A: Sau nửa đêm tụi mình có nên đi bộ về khách sạn không?\nB: Mình nghĩ bắt taxi an toàn hơn là đi bộ một mình trong bóng tối.",
+      "tip": "Khi góp ý nhẹ nhàng với bạn đồng hành, mở đầu bằng 'I think ... is safer than ...' nghe thân thiện và bớt áp đặt hơn là ra lệnh."
+    },
+    {
+      "id": "cmp_mc_0017",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "cvc_double",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "The new laptop model is ____ than my old one, so it fits in my tote bag.",
+      "opts": [
+        "thin",
+        "thiner",
+        "more thin",
+        "thinner"
+      ],
+      "a": "D",
+      "exp": "'Thin' là tính từ 1 âm tiết theo mẫu phụ âm–nguyên âm–phụ âm (h-i-n), nên phải gấp đôi chữ 'n' trước khi thêm '-er' → 'thinner'. Phương án 'thiner' là lỗi chính tả rất hay gặp của người học.",
+      "trans": "Mẫu laptop mới mỏng hơn máy cũ của tôi nên bỏ vừa túi vải."
+    },
+    {
+      "id": "cmp_mc_0018",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "cvc_double",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Have you been going to the gym lately?\nB: Yeah, I feel ____ than I did six months ago.",
+      "opts": [
+        "fiter",
+        "fitter",
+        "fittest",
+        "fit"
+      ],
+      "a": "B",
+      "exp": "'Fit' (khỏe khoắn, săn chắc) có cấu trúc C-V-C (f-i-t) nên gấp đôi 't' thành 'fitter' khi so sánh hơn. Đáp án 'fiter' thiếu một chữ 't', 'fittest' là so sánh nhất (không đi với 'than'), còn 'fit' chưa ở dạng so sánh.",
+      "trans": "A: Dạo này bạn có đi tập gym không?\nB: Có chứ, mình thấy khỏe khoắn hơn hồi sáu tháng trước.",
+      "tip": "Ngoài 'fitter', người Mỹ rất hay nói 'in better shape' (I'm in better shape than last year) khi khen ai đó tập luyện hiệu quả."
+    },
+    {
+      "id": "cmp_mc_0019",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "short_er",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Ho Chi Minh City is usually ____ than Hanoi in December.",
+      "opts": [
+        "warm",
+        "more warm",
+        "warmer",
+        "warmest"
+      ],
+      "a": "C",
+      "exp": "'Warm' là tính từ ngắn 1 âm tiết (kết thúc bằng hai phụ âm '-rm'), chỉ cần thêm '-er' → 'warmer'. Không gấp đôi 'm' và không dùng 'more warm'.",
+      "trans": "Thành phố Hồ Chí Minh thường ấm hơn Hà Nội vào tháng Mười Hai."
+    },
+    {
+      "id": "cmp_mc_0020",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "silent_e_r",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "The 8 PM show is ____ than the 5 PM one, so we can grab dinner first.",
+      "opts": [
+        "later",
+        "more late",
+        "latter",
+        "latest"
+      ],
+      "a": "A",
+      "exp": "'Late' tận cùng bằng '-e' câm nên thêm '-r' → 'later' (muộn hơn về mặt thời gian). Cẩn thận đừng nhầm với 'latter' (cái thứ hai trong hai thứ vừa nhắc đến) — rất nhiều bạn hay gõ nhầm hai từ này.",
+      "trans": "Suất chiếu 8 giờ tối muộn hơn suất 5 giờ chiều, nên tụi mình có thể đi ăn tối trước."
+    },
+    {
+      "id": "cmp_mc_0021",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "cvc_double",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Can I try a sip of your pho broth?\nB: Sure, be careful though! This bowl is ____ than it looks.",
+      "opts": [
+        "hot",
+        "hoter",
+        "more hot",
+        "hotter"
+      ],
+      "a": "D",
+      "exp": "'Hot' có dạng C-V-C (h-o-t), nên khi thêm '-er' phải gấp đôi phụ âm 't' → 'hotter'. Cụm 'hotter than it looks' (nóng hơn vẻ bề ngoài) cực kỳ hữu ích khi ăn đồ nóng cùng bạn nước ngoài.",
+      "trans": "A: Mình nếm thử một ngụm nước phở của bạn được không?\nB: Được chứ, nhưng cẩn thận nhé! Tô này nóng hơn trông thấy đấy.",
+      "tip": "Từ 'hot' trong tiếng Anh có 2 nghĩa khi nói về đồ ăn: nóng (nhiệt độ) và cay (như 'spicy'). Nếu muốn chỉ rõ độ cay, dùng 'spicier' để tránh hiểu nhầm."
+    },
+    {
+      "id": "cmp_mc_0022",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "silent_e_r",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "The business-class seats are much ____ than the ones in economy.",
+      "opts": [
+        "wide",
+        "more wide",
+        "wider",
+        "widest"
+      ],
+      "a": "C",
+      "exp": "'Wide' là tính từ 1 âm tiết kết thúc bằng '-e' câm nên chỉ cần thêm '-r' → 'wider'. Trạng từ nhấn mạnh 'much' đứng trước 'wider' cùng với 'than' loại trừ 'wide' và 'widest'.",
+      "trans": "Ghế hạng thương gia rộng hơn ghế hạng phổ thông nhiều."
+    },
+    {
+      "id": "cmp_mc_0023",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "irregular",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Rush-hour traffic on this bridge is ____ than it was last year.",
+      "opts": [
+        "worse",
+        "badder",
+        "more bad",
+        "worst"
+      ],
+      "a": "A",
+      "exp": "'Bad' là tính từ bất quy tắc: so sánh hơn là 'worse', so sánh nhất là 'worst'. Không bao giờ dùng 'badder' hay 'more bad'. Cũng lưu ý phân biệt phát âm giữa 'worse' (/wɜːrs/) và 'worst' (/wɜːrst/, có âm /t/ cuối).",
+      "trans": "Tình trạng kẹt xe giờ cao điểm trên cây cầu này tệ hơn năm ngoái."
+    },
+    {
+      "id": "cmp_mc_0024",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "intensifiers",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Did your parents like the new house in Da Nang?\nB: They loved it! The kitchen is ____ brighter than their old one.",
+      "opts": [
+        "very",
+        "much",
+        "more",
+        "so"
+      ],
+      "a": "B",
+      "exp": "Để nhấn mạnh mức độ của so sánh hơn ('... hơn nhiều'), ta dùng 'much / a lot / far' + tính từ so sánh hơn ('much brighter'). Lỗi siêu phổ biến của người Việt là dùng 'very' hoặc 'so' trước so sánh hơn (*very brighter* ❌), hay lặp 'more' (*more brighter* ❌).",
+      "trans": "A: Bố mẹ bạn có thích ngôi nhà mới ở Đà Nẵng không?\nB: Thích lắm luôn! Căn bếp sáng sủa hơn chỗ cũ nhiều.",
+      "tip": "Trong giao tiếp thân mật, người Mỹ cực kỳ thích dùng 'way' thay cho 'much' để nhấn mạnh: 'way brighter', 'way bigger', 'way cheaper'!"
+    },
+    {
+      "id": "cmp_mc_0025",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "intensifiers",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: How's the new project management app working out?\nB: Honestly, it's ____ more organized than our old spreadsheet.",
+      "opts": [
+        "very",
+        "too",
+        "many",
+        "a lot"
+      ],
+      "a": "D",
+      "exp": "Cụm 'a lot' đứng trước tính từ so sánh hơn ('a lot more organized') để nhấn mạnh sự khác biệt lớn. Tuyệt đối không dùng 'very', 'too' hay 'many' (chỉ đi với danh từ đếm được số nhiều) trước dạng so sánh hơn.",
+      "trans": "A: Ứng dụng quản lý dự án mới dùng thế nào rồi?\nB: Thật lòng thì nó gọn gàng, có hệ thống hơn bảng tính cũ của tụi mình nhiều.",
+      "tip": "Khi nói 'it's a lot more...', người Mỹ nối âm 'lot' rất nhanh (/ə lɑːt mɔːr/), nghe tự nhiên và đời thường hơn 'far more' trong họp nhóm."
+    },
+    {
+      "id": "cmp_mc_0026",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "silent_e_r",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "The fabric on this jacket feels ____ than the cheaper one on the rack.",
+      "opts": [
+        "nice",
+        "more nice",
+        "nicer",
+        "nicest"
+      ],
+      "a": "C",
+      "exp": "'Nice' tận cùng bằng '-e' câm nên chỉ cần thêm '-r' → 'nicer'. Động từ giác quan 'feel' đi với tính từ để mô tả cảm giác khi chạm vào chất liệu vải.",
+      "trans": "Chất vải của chiếc áo khoác này sờ thích hơn chiếc rẻ hơn trên giá."
+    },
+    {
+      "id": "cmp_mc_0027",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "irregular",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Since I stopped drinking soda, I've been having ____ sugar than before.",
+      "opts": [
+        "less",
+        "littler",
+        "more little",
+        "fewer"
+      ],
+      "a": "A",
+      "exp": "'Little' có dạng so sánh hơn bất quy tắc là 'less', dùng trước danh từ không đếm được như 'sugar' (đường), 'water', 'time'. Không dùng 'fewer' (dành cho danh từ đếm được số nhiều như 'fewer cookies') và tuyệt đối không nói 'more little'.",
+      "trans": "Từ lúc bỏ nước ngọt có ga, tôi nạp ít đường hơn trước đây."
+    },
+    {
+      "id": "cmp_mc_0028",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "cvc_double",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "The hiking trail is ____ than usual because of last night's storm.",
+      "opts": [
+        "wet",
+        "weter",
+        "more wet",
+        "wetter"
+      ],
+      "a": "D",
+      "exp": "'Wet' thuộc mẫu C-V-C (w-e-t) nên gấp đôi phụ âm 't' trước khi thêm '-er' → 'wetter'. Cụm 'than usual' (hơn thường lệ) rất hay dùng khi mô tả thời tiết hoặc đường sá thay đổi.",
+      "trans": "Đường mòn leo núi ướt hơn thường lệ vì cơn bão đêm qua."
+    },
+    {
+      "id": "cmp_mc_0029",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "y_to_ier",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: How's the bun bo Hue at that new spot?\nB: Delicious, just a little ____ than I'm used to!",
+      "opts": [
+        "spicy",
+        "more spicy",
+        "spicier",
+        "spiciest"
+      ],
+      "a": "C",
+      "exp": "'Spicy' là tính từ 2 âm tiết tận cùng bằng 'y', đổi 'y' thành 'i' + '-er' → 'spicier'. Trạng từ 'a little' đứng trước để giảm nhẹ mức độ ('hơi cay hơn một chút').",
+      "trans": "A: Bún bò Huế ở quán mới đó thế nào?\nB: Ngon lắm, chỉ hơi cay hơn mức mình quen ăn một chút thôi!",
+      "tip": "Cụm 'than I'm used to' (hơn mức tôi quen) cực kỳ tự nhiên để nhận xét đồ ăn, thời tiết hay nhịp sống mà không chê thẳng thừng."
+    },
+    {
+      "id": "cmp_mc_0030",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "less_than",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Preparing my slides early made the presentation ____ than last time.",
+      "opts": [
+        "less stressful",
+        "lesser stressful",
+        "fewer stressful",
+        "least stressful"
+      ],
+      "a": "A",
+      "exp": "So sánh kém hơn dùng công thức 'less + tính từ + than' → 'less stressful than'. Không dùng 'lesser' hay 'fewer' trước tính từ, và 'least' là so sánh kém nhất (cần 'the' và không dùng với 'than').",
+      "trans": "Chuẩn bị slide sớm giúp buổi thuyết trình bớt căng thẳng hơn lần trước."
+    },
+    {
+      "id": "cmp_mc_0031",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "long_more",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Did you take the overnight bus to Dalat?\nB: No, I flew instead. It's way ____ than sitting upright for seven hours.",
+      "opts": [
+        "comfortable",
+        "comfortabler",
+        "most comfortable",
+        "more comfortable"
+      ],
+      "a": "D",
+      "exp": "'Comfortable' là tính từ dài nên so sánh hơn là 'more comfortable'. Từ 'way' ở phía trước là phó từ nhấn mạnh mang sắc thái nói tự nhiên (tương đương 'much' / 'a lot'), luôn đi với dạng so sánh hơn.",
+      "trans": "A: Bạn có đi xe khách đêm lên Đà Lạt không?\nB: Không, mình bay cho khỏe. Thoải mái hơn ngồi thẳng lưng bảy tiếng nhiều.",
+      "tip": "Trong tiếng Mỹ, 'comfortable' thường được rút gọn còn 3 âm tiết: /ˈkʌmftərbəl/ (nghe như 'CUMP-ter-bəl'), đừng đọc tách rõ từng chữ 'com-for-ta-ble'!"
+    },
+    {
+      "id": "cmp_mc_0032",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "as_as",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "I'm recovering from a knee injury, so I'm not ____ as I was last season.",
+      "opts": [
+        "faster",
+        "as faster",
+        "as fast",
+        "so faster"
+      ],
+      "a": "C",
+      "exp": "Cấu trúc so sánh không bằng là 'not as + tính từ nguyên mẫu + as' → 'not as fast as'. Lỗi người Việt hay mắc nhất là bỏ luôn tính từ đã thêm '-er' vào giữa cặp 'as... as' (*as faster as* ❌).",
+      "trans": "Tôi đang hồi phục sau chấn thương đầu gối nên không chạy nhanh bằng mùa giải trước.",
+      "tip": "Cấu trúc 'not as + adj + as' nghe mềm mỏng và lịch sự hơn khi so sánh tiêu cực (ví dụ: 'not as good as last year' nghe nhẹ nhàng hơn 'worse than last year')."
+    },
+    {
+      "id": "cmp_mc_0033",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "less_than",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "To be honest, the second season was ____ than the first one.",
+      "opts": [
+        "less exciting",
+        "more less exciting",
+        "less excited",
+        "least exciting"
+      ],
+      "a": "A",
+      "exp": "Dùng 'less + tính từ + than' để nói điều gì đó ít hấp dẫn hơn → 'less exciting than'. Không ghép 'more less' cùng nhau, không dùng 'least' khi có 'than', và tránh nhầm sang 'less excited' (đuôi '-ed' chỉ cảm xúc của người, không dùng để mô tả mùa phim).",
+      "trans": "Thật lòng mà nói, mùa thứ hai kém hấp dẫn hơn mùa đầu tiên."
+    },
+    {
+      "id": "cmp_mc_0034",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "as_as",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Do you need help with the client emails today?\nB: I'm good, thanks! My inbox isn't ____ as yesterday's.",
+      "opts": [
+        "busier",
+        "as busy",
+        "more busy",
+        "as busier"
+      ],
+      "a": "B",
+      "exp": "Vì phía sau chỗ trống có 'as' ('as yesterday's'), câu đang dùng cấu trúc 'isn't as + tính từ nguyên mẫu + as' → 'as busy'. Nếu dùng 'busier' thì phía sau phải là 'than', không phải 'as'.",
+      "trans": "A: Hôm nay bạn có cần giúp xử lý email khách hàng không?\nB: Mình ổn, cảm ơn nhé! Hộp thư hôm nay không dồn dập bằng hôm qua."
+    },
+    {
+      "id": "cmp_mc_0035",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "long_more",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Buying produce at the morning market is ____ than shopping at the international grocery store.",
+      "opts": [
+        "affordable",
+        "affordabler",
+        "more affordable",
+        "most affordable"
+      ],
+      "a": "C",
+      "exp": "'Affordable' (giá cả phải chăng, 4 âm tiết) là tính từ dài nên so sánh hơn là 'more affordable'. Từ 'produce' (/ˈproʊduːs/) là danh từ tiếng Mỹ chỉ rau củ quả tươi.",
+      "trans": "Mua rau củ ở chợ sáng có giá phải chăng hơn đi siêu thị thực phẩm quốc tế."
+    },
+    {
+      "id": "cmp_mc_0036",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "intensifiers",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Is the iced matcha latte sweet enough for you?\nB: Actually, could you make it ____ sweeter?",
+      "opts": [
+        "very",
+        "many",
+        "few",
+        "a bit"
+      ],
+      "a": "D",
+      "exp": "Khi muốn nói '... hơn một chút' (chênh lệch nhỏ), ta dùng 'a bit' hoặc 'a little' trước dạng so sánh hơn ('a bit sweeter'). Không dùng 'very' trước so sánh hơn, còn 'many/few' chỉ đi với danh từ đếm được số nhiều.",
+      "trans": "A: Ly matcha latte đá đã đủ ngọt với bạn chưa?\nB: Thực ra bạn có thể pha ngọt hơn một chút được không?",
+      "tip": "Khi nhờ nhân viên pha chế điều chỉnh đồ uống, dùng 'Could you make it a bit sweeter / less sweet?' rất lịch sự và đúng chuẩn tiếng Mỹ."
+    },
+    {
+      "id": "cmp_mc_0037",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "y_to_ier",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Let's move our picnic to Sunday — the forecast says it'll be ____ than Saturday.",
+      "opts": [
+        "sunnier",
+        "sunnyer",
+        "more sunny",
+        "sunniest"
+      ],
+      "a": "A",
+      "exp": "'Sunny' (2 âm tiết, tận cùng bằng 'y') đổi 'y' thành 'i' rồi thêm '-er' → 'sunnier'. Lưu ý không viết 'sunnyer' (quên đổi 'y' thành 'i') và không dùng 'sunniest' khi có 'than'.",
+      "trans": "Tụi mình dời buổi dã ngoại sang Chủ nhật đi — dự báo nói hôm đó sẽ nhiều nắng hơn thứ Bảy."
+    },
+    {
+      "id": "cmp_mc_0038",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "irregular",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Is Gate 28 right next to security?\nB: No, it's much ____ than Gate 12, so we should walk briskly.",
+      "opts": [
+        "far",
+        "more far",
+        "farthest",
+        "farther"
+      ],
+      "a": "D",
+      "exp": "'Far' là tính từ bất quy tắc khi so sánh hơn: 'farther' (hoặc 'further' cho khoảng cách vật lý). Không bao giờ dùng 'farer' hay 'more far'. Trước đó có 'much' và sau đó có 'than' nên loại 'far' và 'farthest'.",
+      "trans": "A: Cổng 28 có ở ngay cạnh cửa an ninh không?\nB: Không, nó xa hơn Cổng 12 nhiều, nên tụi mình nên đi nhanh một chút.",
+      "tip": "Trong tiếng Mỹ, 'farther' thường dùng cho khoảng cách địa lý đo được (cổng sân bay, quãng đường), còn 'further' dùng được cho cả khoảng cách lẫn nghĩa bóng ('further info')."
+    },
+    {
+      "id": "cmp_mc_0039",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "as_as",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Our street isn't ____ as the main avenue, so I sleep pretty well here.",
+      "opts": [
+        "noisier",
+        "as noisier",
+        "as noisy",
+        "more noisy"
+      ],
+      "a": "C",
+      "exp": "Sau 'isn't' và trước 'as the main avenue', ta cần 'as + tính từ nguyên mẫu' → 'as noisy'. Rất nhiều bạn thấy ý so sánh là tự động chọn 'noisier', nhưng 'noisier' phải đi với 'than', không đi với 'as'.",
+      "trans": "Con phố của tụi mình không ồn ào bằng đại lộ chính, nên tôi ngủ khá ngon ở đây."
+    },
+    {
+      "id": "cmp_mc_0040",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "comp_adverb",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Nam trained ____ than anyone else on the soccer team before the finals.",
+      "opts": [
+        "more hard",
+        "harder",
+        "hardlier",
+        "hardest"
+      ],
+      "a": "B",
+      "exp": "'Hard' vừa là tính từ vừa là trạng từ 1 âm tiết (chăm chỉ, hết sức), nên dạng so sánh hơn là 'harder'. Đừng nhầm với 'hardly' (hầu như không — nghĩa hoàn toàn khác!) và không nói 'more hard'.",
+      "trans": "Nam tập luyện chăm chỉ hơn bất kỳ ai khác trong đội bóng trước trận chung kết.",
+      "tip": "Nhớ phân biệt: 'work/train harder' = làm/tập chăm hơn; còn 'hardly work' = hầu như không làm việc. Đừng tự ý thêm '-ly' vào 'hard' hay 'fast'!"
+    },
+    {
+      "id": "cmp_mc_0041",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "intensifiers",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Hearing the band live at the stadium was ____ more exciting than streaming their album.",
+      "opts": [
+        "very",
+        "so",
+        "too",
+        "far"
+      ],
+      "a": "D",
+      "exp": "'Far' là một từ nhấn mạnh mạnh mẽ đứng trước tính từ so sánh hơn ('far more exciting' = phấn khích hơn rất nhiều). Các từ 'very', 'so', 'too' chỉ đứng trước tính từ nguyên mẫu ('very exciting'), không đứng trước 'more exciting'.",
+      "trans": "Nghe ban nhạc hát trực tiếp ở sân vận động phấn khích hơn nghe album trên mạng rất nhiều."
+    },
+    {
+      "id": "cmp_mc_0042",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "comp_adverb",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "In the fall, the sun sets much ____ than it does in July.",
+      "opts": [
+        "earlier",
+        "more early",
+        "early",
+        "earliest"
+      ],
+      "a": "A",
+      "exp": "Trạng từ 'early' có dạng so sánh hơn giống tính từ: đổi 'y' thành 'i' + '-er' → 'earlier' (không dùng 'more early' dù có đuôi '-ly'!). Từ 'much' đứng trước xác nhận cần dạng so sánh hơn.",
+      "trans": "Vào mùa thu, mặt trời lặn sớm hơn nhiều so với tháng Bảy."
+    },
+    {
+      "id": "cmp_mc_0043",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "double_comp",
+      "context": "family_friends",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Your dad seems so relaxed talking with your American friends now!\nB: Right? His English is getting ____ every month.",
+      "opts": [
+        "more and more good",
+        "good and better",
+        "better and better",
+        "the better and better"
+      ],
+      "a": "C",
+      "exp": "So sánh kép diễn tả sự tiến triển tăng dần ('ngày càng...') với tính từ ngắn/bất quy tắc dùng mẫu 'adj-er and adj-er' → 'better and better'. Không dùng 'more and more good' và không thêm 'the' trong mẫu này.",
+      "trans": "A: Bố bạn giờ nói chuyện với mấy người bạn Mỹ trông thoải mái quá!\nB: Đúng không? Tiếng Anh của bố mình càng ngày càng tiến bộ hơn mỗi tháng.",
+      "tip": "Cấu trúc 'getting + adj-er and adj-er' là mẫu câu khen ngợi cực tự nhiên (ví dụ: 'Your pronunciation is getting better and better!')."
+    },
+    {
+      "id": "cmp_mc_0044",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "irregular",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "If we want the bakery to deliver on time, we can't push the order deadline any ____ than Thursday.",
+      "opts": [
+        "far",
+        "more far",
+        "farthest",
+        "further"
+      ],
+      "a": "D",
+      "exp": "Khi nói về mức độ, thời gian hay kế hoạch (nghĩa bóng, không phải quãng đường vật lý), so sánh hơn bất quy tắc chuẩn của 'far' là 'further' ('any further than Thursday' = lùi xa hơn thứ Năm). Từ 'any' thường đứng trước so sánh hơn trong câu phủ định và câu hỏi.",
+      "trans": "Nếu muốn tiệm bánh giao đúng giờ, tụi mình không thể lùi hạn chót đặt hàng xa hơn thứ Năm đâu."
+    },
+    {
+      "id": "cmp_mc_0045",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "comp_adverb",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "The new team lead explains technical updates ____ than our previous manager did.",
+      "opts": [
+        "more clearly",
+        "more clear",
+        "clearlier",
+        "clearly"
+      ],
+      "a": "A",
+      "exp": "Để bổ nghĩa cho động từ hành động 'explains', ta cần trạng từ so sánh hơn. Với trạng từ có đuôi '-ly' ('clearly'), dùng 'more + trạng từ' → 'more clearly'. Đừng thêm '-er' ('clearlier' ❌) hoặc bỏ '-ly' ('more clear' là sai trong văn nói/viết chuẩn).",
+      "trans": "Trưởng nhóm mới giải thích các cập nhật kỹ thuật rõ ràng hơn người quản lý trước của chúng tôi.",
+      "tip": "Khi thuyết trình hoặc họp với sếp nước ngoài, dùng đúng cặp trạng từ so sánh ('speak more slowly', 'explain more clearly') sẽ khiến câu nói của bạn nghe chuyên nghiệp hẳn lên."
+    },
+    {
+      "id": "cmp_mc_0046",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "comp_adverb",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "After practicing for twenty minutes a day, Minh speaks English much ____ than he used to.",
+      "opts": [
+        "more fluent",
+        "fluenter",
+        "more fluently",
+        "most fluently"
+      ],
+      "a": "C",
+      "exp": "Động từ 'speaks' đòi hỏi trạng từ bổ nghĩa cách thức, nên phải dùng 'more fluently' (trôi chảy hơn), không dùng tính từ 'more fluent' (chỉ đứng sau 'be/become', ví dụ 'He is more fluent').",
+      "trans": "Sau khi luyện tập hai mươi phút mỗi ngày, Minh nói tiếng Anh trôi chảy hơn trước nhiều."
+    },
+    {
+      "id": "cmp_mc_0047",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "double_comp",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Why are we leaving for the airport three hours early?\nB: The terminal gets ____ right before Tet.",
+      "opts": [
+        "crowdeder and crowdeder",
+        "more and more crowded",
+        "more crowded and more",
+        "most and most crowded"
+      ],
+      "a": "B",
+      "exp": "Với tính từ dài như 'crowded' (2 âm tiết đuôi '-ed'), cấu trúc so sánh kép 'ngày càng...' là 'more and more + tính từ' → 'more and more crowded'. Tránh lặp tính từ sai chỗ như 'more crowded and more' hoặc thêm '-er'.",
+      "trans": "A: Sao tụi mình lại ra sân bay sớm tận ba tiếng vậy?\nB: Nhà ga càng ngày càng đông ngay trước dịp Tết đó."
+    },
+    {
+      "id": "cmp_mc_0048",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "less_than",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Buying refurbished headphones turned out to be ____ than ordering a brand-new pair.",
+      "opts": [
+        "far less expensive",
+        "very less expensive",
+        "more less expensive",
+        "far lesser expensive"
+      ],
+      "a": "A",
+      "exp": "Có thể kết hợp từ nhấn mạnh 'far / much / a lot' trước so sánh kém hơn 'less + tính từ' → 'far less expensive' (rẻ hơn rất nhiều). Không dùng 'very' hay 'more' trước 'less', và không đổi 'less' thành 'lesser' trước tính từ.",
+      "trans": "Mua tai nghe tân trang hóa ra rẻ hơn rất nhiều so với đặt một cặp mới tinh."
+    },
+    {
+      "id": "cmp_mc_0049",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "double_comp",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "The more consistently you stretch after running, ____ your muscles recover.",
+      "opts": [
+        "faster",
+        "the fastest",
+        "more faster",
+        "the faster"
+      ],
+      "a": "D",
+      "exp": "Cấu trúc so sánh đồng tiến ('càng..., càng...') bắt buộc có 'the' ở ĐẦU CẢ HAI vế: 'The + so sánh hơn + S + V, the + so sánh hơn + S + V' → 'the faster'. Rất nhiều người học quên mất 'the' ở vế thứ hai hoặc nhầm sang so sánh nhất 'the fastest'.",
+      "trans": "Bạn giãn cơ sau khi chạy càng đều đặn thì cơ bắp hồi phục càng nhanh.",
+      "tip": "Mẹo nhớ nhanh cấu trúc 'càng... càng...': thuộc câu cửa miệng siêu quen của người Mỹ — 'The sooner, the better!' (Càng sớm càng tốt!)."
+    },
+    {
+      "id": "cmp_mc_0050",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "double_comp",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "The longer I listen to that history podcast, ____ it becomes.",
+      "opts": [
+        "more fascinating",
+        "the most fascinating",
+        "the more fascinating",
+        "the fascinatinger"
+      ],
+      "a": "C",
+      "exp": "Mẫu câu đồng tiến với tính từ dài ở vế hai là 'the more + tính từ + S + V' → 'the more fascinating'. Dù có từ 'the', đây KHÔNG phải so sánh nhất ('the most fascinating') mà là cặp cấu trúc 'The -er..., the more...'.",
+      "trans": "Tôi nghe podcast lịch sử đó càng lâu thì nó càng trở nên cuốn hút hơn."
+    }
+  ]
+}

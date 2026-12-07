@@ -1,0 +1,999 @@
+{
+  "topic": "past_perf",
+  "mode": "mc",
+  "schemaVersion": 2,
+  "items": [
+    {
+      "id": "pap_mc_0001",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "when_clause",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "pap_mc_when_already",
+      "conceptId": "pap_train_left",
+      "q": "When I arrived at the station, the train ____ already left.",
+      "opts": [
+        "has",
+        "have",
+        "had",
+        "was"
+      ],
+      "a": "C",
+      "exp": "Hành động tàu rời ga xảy ra TRƯỚC hành động 'arrived' (đã đến) trong quá khứ, nên ta dùng thì Quá khứ hoàn thành 'had + V3' ('had already left'). Không chọn 'has/have' vì mốc thời gian nằm trong quá khứ, còn 'was left' mang nghĩa bị động (bị bỏ lại) nên sai nghĩa.",
+      "trans": "Khi tôi đến nhà ga thì tàu đã chạy mất rồi.",
+      "tip": "Trong tiếng Anh-Mỹ nói nhanh, 'already' thường đứng ngay giữa 'had' và V3 ('the train had already left'), và người bản xứ nhấn giọng vào 'alREADy' để thể hiện sự tiếc nuối."
+    },
+    {
+      "id": "pap_mc_0002",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "cause_effect",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "pap_mc_because_hadnt",
+      "conceptId": "pap_hungry_not_eaten",
+      "q": "She was hungry because she ____ eaten anything all day.",
+      "opts": [
+        "hasn't",
+        "hadn't",
+        "didn't",
+        "wouldn't"
+      ],
+      "a": "B",
+      "exp": "Dùng 'hadn't + V3' sau 'because' để giải thích nguyên nhân xảy ra trước một trạng thái trong quá khứ ('was hungry'). Người Việt rất hay nhầm sang 'didn't', nhưng sau 'didn't' phải là V nguyên mẫu ('didn't eat'), không bao giờ đi với 'eaten'.",
+      "trans": "Cô ấy thấy đói vì cả ngày hôm đó cô ấy chưa ăn gì cả.",
+      "tip": "Khi phát âm 'hadn't eaten' theo giọng Mỹ, âm /t/ cuối 'hadn't' thường bị giữ nhẹ (glottal stop), nghe gần giống /ˈhædn̩ʔ ˈiːtn̩/."
+    },
+    {
+      "id": "pap_mc_0003",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "before_clause",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "pap_mc_before_deadline",
+      "conceptId": "pap_finished_before_deadline",
+      "q": "They ____ finished the project before the deadline yesterday.",
+      "opts": [
+        "have",
+        "has",
+        "had",
+        "were"
+      ],
+      "a": "C",
+      "exp": "Việc hoàn thành dự án xảy ra trước một mốc thời gian cụ thể trong quá khứ ('before the deadline yesterday'), nên ta dùng 'had + V3'. Không dùng 'have/has' vì câu có 'yesterday', và không dùng 'were finished' vì phía sau có tân ngữ trực tiếp 'the project'.",
+      "trans": "Họ đã hoàn thành dự án trước hạn chót ngày hôm qua."
+    },
+    {
+      "id": "pap_mc_0004",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "never_before",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "pap_mc_never_before",
+      "conceptId": "pap_never_seen_sunset",
+      "q": "I ____ never seen such a beautiful sunset before that trip.",
+      "opts": [
+        "have",
+        "has",
+        "had",
+        "did"
+      ],
+      "a": "C",
+      "exp": "Để kể về trải nghiệm lần đầu tính đến một mốc trong quá khứ ('before that trip'), ta dùng 'had never + V3'. Nếu là tính đến hiện tại mới dùng 'have never seen'; còn 'did' không đi với phân từ 'seen'.",
+      "trans": "Trước chuyến đi đó, tôi chưa từng thấy cảnh hoàng hôn nào đẹp đến vậy.",
+      "tip": "Khi kể chuyện bằng tiếng Mỹ, người nói thường rút gọn 'I had' thành 'I'd' ('I'd never seen...') để câu nghe tự nhiên và nhẹ nhàng hơn."
+    },
+    {
+      "id": "pap_mc_0005",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "yn_question",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "pap_mc_had_q_before",
+      "conceptId": "pap_visited_paris_before",
+      "q": "____ you visited Paris before you moved to France?",
+      "opts": [
+        "Have",
+        "Had",
+        "Did",
+        "Were"
+      ],
+      "a": "B",
+      "exp": "Câu hỏi Yes/No thì Quá khứ hoàn thành đảo 'Had' lên đầu: 'Had + S + V3...?' để hỏi về việc xảy ra trước 'moved to France'. Lỗi phổ biến là chọn 'Did', nhưng 'Did' chỉ đi với V nguyên mẫu ('visit'), không đi với 'visited'.",
+      "trans": "Bạn đã từng đến thăm Paris trước khi chuyển sang Pháp sống chưa?"
+    },
+    {
+      "id": "pap_mc_0006",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "realized_that",
+      "context": "daily_life",
+      "difficulty": "hard",
+      "source": "curated",
+      "patternId": "pap_mc_realized_v3",
+      "conceptId": "pap_realized_forgot_wallet",
+      "q": "He suddenly realized he ____ his wallet at home.",
+      "opts": [
+        "had forget",
+        "was forgotten",
+        "had forgotten",
+        "has forgotten"
+      ],
+      "a": "C",
+      "exp": "Sau động từ tường thuật/nhận thức ở quá khứ ('realized'), hành động xảy ra trước đó (để quên ví) dùng Quá khứ hoàn thành 'had + V3' ('had forgotten'). Tránh lỗi 'had + V1' ('had forget'), bị động sai ('was forgotten'), hoặc dùng Hiện tại hoàn thành ('has forgotten').",
+      "trans": "Anh ấy chợt nhận ra mình đã để quên ví ở nhà."
+    },
+    {
+      "id": "pap_mc_0007",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "after_clause",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "curated",
+      "patternId": "pap_mc_after_had_had",
+      "conceptId": "pap_after_had_dinner",
+      "q": "After they ____ dinner, they went out for a walk.",
+      "opts": [
+        "had have",
+        "have",
+        "had had",
+        "have had"
+      ],
+      "a": "C",
+      "exp": "Cấu trúc 'After + S + had + V3, S + V2' nhấn mạnh bữa tối đã xong hẳn trước khi họ đi dạo. Vì động từ chính là 'have' (ăn) có V3 là 'had', nên ta có cụm 'had had' hoàn toàn đúng ngữ pháp; đừng viết nhầm thành 'had have'.",
+      "trans": "Sau khi ăn tối xong, họ ra ngoài đi dạo.",
+      "tip": "Khi đọc 'had had', người Mỹ lướt nhẹ chữ 'had' đầu tiên (trợ động từ, /həd/) hoặc rút gọn thành 'they'd had', rồi nhấn rõ chữ 'had' thứ hai (/hæd/)."
+    },
+    {
+      "id": "pap_mc_0008",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "when_clause",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "pap_mc_already_when",
+      "conceptId": "pap_already_left_office",
+      "q": "She ____ already left the office when I called her.",
+      "opts": [
+        "has",
+        "have",
+        "had",
+        "was"
+      ],
+      "a": "C",
+      "exp": "Hành động rời văn phòng đã hoàn tất trước khi tôi gọi điện ('called' — quá khứ đơn), nên phải dùng trợ động từ 'had'. 'Has/have' sai vì thuộc về hiện tại, còn 'was left' là bị động nên không đi với tân ngữ 'the office'.",
+      "trans": "Khi tôi gọi cho cô ấy thì cô ấy đã rời văn phòng rồi."
+    },
+    {
+      "id": "pap_mc_0009",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "never_before",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "pap_mc_never_met",
+      "conceptId": "pap_never_met_before",
+      "q": "We ____ never met before that day.",
+      "opts": [
+        "have",
+        "has",
+        "had",
+        "did"
+      ],
+      "a": "C",
+      "exp": "Cụm 'before that day' xác định rõ một mốc trong quá khứ, nên ta dùng 'had never + V3' ('had never met'). Nhiều bạn quen miệng dùng 'have never met', nhưng cụm đó chỉ dùng khi tính đến hiện tại (before today/now).",
+      "trans": "Trước ngày hôm đó, chúng tôi chưa từng gặp nhau."
+    },
+    {
+      "id": "pap_mc_0010",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "by_the_time",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "curated",
+      "patternId": "pap_mc_by_the_time",
+      "conceptId": "pap_by_time_cinema",
+      "q": "By the time we arrived at the movie theater, the movie ____.",
+      "opts": [
+        "had start",
+        "was started",
+        "had started",
+        "has started"
+      ],
+      "a": "C",
+      "exp": "Cấu trúc kinh điển 'By the time + S + V2, S + had + V3' diễn tả một việc đã xảy ra xong trước lúc ta đến nơi. 'Had start' thiếu đuôi '-ed', 'has started' sai thì (hiện tại hoàn thành), còn 'was started' sai dạng bị động.",
+      "trans": "Vào lúc chúng tôi đến rạp chiếu phim thì bộ phim đã bắt đầu rồi.",
+      "tip": "Trong tiếng Anh-Mỹ, người ta nói 'movie theater' (hoặc 'go to the movies') chứ không dùng 'cinema' như tiếng Anh-Anh."
+    },
+    {
+      "id": "pap_mc_0011",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "just_already",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Did Minh want the banh mi you bought for him?\nB: No, he ____ when I got to the cafe.",
+      "opts": [
+        "had already eaten",
+        "has already eaten",
+        "was already eaten",
+        "had already eat"
+      ],
+      "a": "A",
+      "exp": "Việc Minh ăn rồi xảy ra trước lúc người nói đến quán cà phê ('got to the cafe'), nên dùng 'had already eaten'. 'Has already eaten' sai vì bối cảnh là quá khứ, 'was already eaten' sai nghĩa bị động (bị ăn thịt!), còn 'had already eat' thiếu dạng V3.",
+      "trans": "A: Minh có lấy ổ bánh mì bạn mua cho anh ấy không?\nB: Không, lúc mình đến quán cà phê thì anh ấy đã ăn rồi.",
+      "tip": "Người Mỹ thường dùng 'already' đặt giữa 'had' và V3 để nhấn mạnh việc ai đó đã làm xong sớm hơn dự đoán."
+    },
+    {
+      "id": "pap_mc_0012",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "by_time",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "By 9 PM last night, Linh ____ all her English homework.",
+      "opts": [
+        "has finished",
+        "was finished",
+        "had finish",
+        "had finished"
+      ],
+      "a": "D",
+      "exp": "Cấu trúc 'By + mốc thời gian quá khứ' ('By 9 PM last night') báo hiệu thì Quá khứ hoàn thành 'had + V3'. Đừng quên thêm '-ed' cho động từ có quy tắc ('finished') thay vì viết 'had finish'.",
+      "trans": "Tính đến 9 giờ tối qua, Linh đã làm xong hết bài tập tiếng Anh rồi."
+    },
+    {
+      "id": "pap_mc_0013",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "negative_hadnt",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "My roommate got soaked in the rain because he ____ the weather forecast.",
+      "opts": [
+        "hasn't checked",
+        "hadn't checked",
+        "didn't checked",
+        "wasn't checked"
+      ],
+      "a": "B",
+      "exp": "Dạng phủ định Quá khứ hoàn thành là 'hadn't + V3' để chỉ việc chưa làm trước đó gây ra kết quả trong quá khứ ('got soaked' — bị ướt sũng). Lỗi rất hay gặp là 'didn't checked' (thừa '-ed' sau 'didn't').",
+      "trans": "Bạn cùng phòng tôi bị ướt sũng dưới mưa vì trước đó cậu ấy không xem dự báo thời tiết.",
+      "tip": "Cụm 'get soaked' (ướt như chuột lột) cực kỳ phổ biến trong giao tiếp hằng ngày ở Mỹ thay cho 'get very wet'."
+    },
+    {
+      "id": "pap_mc_0014",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "yn_question",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: ____ you ever flown alone before your trip to Da Nang?\nB: No, that was my very first time!",
+      "opts": [
+        "Had",
+        "Have",
+        "Did",
+        "Were"
+      ],
+      "a": "A",
+      "exp": "Để hỏi ai đó đã từng làm gì trước một sự kiện quá khứ chưa ('before your trip to Da Nang' + câu trả lời 'was'), ta dùng 'Had + S + ever + V3?'. 'Have' chỉ dùng cho trải nghiệm đến hiện tại, còn 'Did' không đi với 'flown'.",
+      "trans": "A: Trước chuyến đi Đà Nẵng, bạn đã bao giờ bay một mình chưa?\nB: Chưa, đó là lần đầu tiên của mình luôn!"
+    },
+    {
+      "id": "pap_mc_0015",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "cause_effect",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Tuan felt exhausted at the gym because he ____ well the night before.",
+      "opts": [
+        "hasn't slept",
+        "didn't slept",
+        "wasn't slept",
+        "hadn't slept"
+      ],
+      "a": "D",
+      "exp": "Đêm hôm trước không ngủ ngon ('the night before') xảy ra trước cảm giác kiệt sức ở phòng gym ('felt exhausted'), nên dùng 'hadn't slept'. Nhớ 'sleep' là động từ bất quy tắc: sleep – slept – slept, và không dùng 'didn't' kèm 'slept'.",
+      "trans": "Tuấn thấy kiệt sức ở phòng gym vì đêm hôm trước anh ấy ngủ không ngon."
+    },
+    {
+      "id": "pap_mc_0016",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "when_clause",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "When we reached the bakery at 6 PM, they ____ the last loaf of bread.",
+      "opts": [
+        "have sold",
+        "had sold",
+        "were sold",
+        "had sell"
+      ],
+      "a": "B",
+      "exp": "Tiệm bánh đã bán ổ bánh mì cuối cùng trước khi chúng tôi đến ('reached'), nên dùng 'had sold'. 'Had sell' sai vì chưa chia V3 của 'sell' (sold), còn 'were sold' sai nghĩa bị động.",
+      "trans": "Khi chúng tôi đến tiệm bánh lúc 6 giờ chiều, họ đã bán mất ổ bánh mì cuối cùng rồi."
+    },
+    {
+      "id": "pap_mc_0017",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "just_already",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Did you catch Grandma before she went to bed?\nB: Barely! She ____ off the TV when I called.",
+      "opts": [
+        "had just turned",
+        "has just turned",
+        "was just turned",
+        "had just turn"
+      ],
+      "a": "A",
+      "exp": "Cụm 'had just + V3' diễn tả hành động VỪA MỚI xảy ra ngay trước một hành động quá khứ khác ('when I called'). Không dùng 'has just turned' vì cuộc gọi đã diễn ra trong quá khứ.",
+      "trans": "A: Con có gọi kịp cho bà trước khi bà đi ngủ không?\nB: Suýt nữa thì không! Bà vừa mới tắt TV thì con gọi tới.",
+      "tip": "Từ 'Barely!' (Suýt soát / vừa kịp luôn!) là cách đáp lại cực kỳ tự nhiên và ngắn gọn trong hội thoại tiếng Mỹ."
+    },
+    {
+      "id": "pap_mc_0018",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "before_clause",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Khoa ____ his notes twice before the speaking quiz began.",
+      "opts": [
+        "has reviewed",
+        "was reviewed",
+        "had review",
+        "had reviewed"
+      ],
+      "a": "D",
+      "exp": "Việc xem lại ghi chú hoàn thành trước khi bài kiểm tra nói bắt đầu ('began' — quá khứ đơn), nên chia 'had reviewed'. Tránh chọn 'has reviewed' (hiện tại hoàn thành) hoặc 'had review' (thiếu '-ed').",
+      "trans": "Khoa đã xem lại ghi chú hai lần trước khi bài kiểm tra nói bắt đầu."
+    },
+    {
+      "id": "pap_mc_0019",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "negative_hadnt",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "I couldn't unlock my apartment door because I ____ my keys.",
+      "opts": [
+        "haven't brought",
+        "hadn't brought",
+        "didn't brought",
+        "wasn't brought"
+      ],
+      "a": "B",
+      "exp": "Hành động không mang chìa khóa xảy ra trước lúc không mở được cửa ('couldn't unlock' — quá khứ), nên dùng 'hadn't brought'. Nhiều học viên nhầm dùng 'didn't brought', nhưng 'didn't' chỉ đi với 'bring'.",
+      "trans": "Tôi không mở được cửa căn hộ vì tôi đã không mang theo chìa khóa."
+    },
+    {
+      "id": "pap_mc_0020",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "when_clause",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Did Maya make it to the concert on time last night?\nB: Not at all. The band ____ already played five songs when she got there.",
+      "opts": [
+        "has",
+        "were",
+        "had",
+        "did"
+      ],
+      "a": "C",
+      "exp": "Ban nhạc đã chơi 5 bài TRƯỚC lúc Maya đến nơi ('when she got there'), nên điền trợ động từ 'had' để tạo thành 'had already played'. 'Were played' sai bị động, 'did' không đi với 'played', còn 'has' sai thì.",
+      "trans": "A: Tối qua Maya có đến buổi hòa nhạc đúng giờ không?\nB: Không hề. Lúc cô ấy tới thì ban nhạc đã chơi xong năm bài rồi."
+    },
+    {
+      "id": "pap_mc_0021",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "by_time",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "By noon last Friday, Sarah ____ every email in her inbox.",
+      "opts": [
+        "had answered",
+        "has answered",
+        "was answered",
+        "had answer"
+      ],
+      "a": "A",
+      "exp": "'By noon last Friday' là một mốc thời gian rõ ràng trong quá khứ (tính đến trưa thứ Sáu tuần trước), nên ta dùng 'had answered' thay vì 'has answered'. 'Was answered' sai nghĩa bị động vì Sarah là người trả lời.",
+      "trans": "Tính đến trưa thứ Sáu tuần trước, Sarah đã trả lời sạch mọi email trong hộp thư đến.",
+      "tip": "Nói 'by noon' (trước/đến trưa) nghe gọn và tự nhiên hơn hẳn 'by 12 o'clock in the afternoon' trong tiếng Mỹ."
+    },
+    {
+      "id": "pap_mc_0022",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "cause_effect",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "I had to return the sneakers because I ____ the wrong size online.",
+      "opts": [
+        "have bought",
+        "was bought",
+        "had buy",
+        "had bought"
+      ],
+      "a": "D",
+      "exp": "Đặt mua nhầm cỡ giày xảy ra trước lúc phải trả hàng ('had to return' — quá khứ), nên chia 'had bought'. 'Buy' là động từ bất quy tắc (buy – bought – bought), tránh lỗi 'had buy'.",
+      "trans": "Tôi phải trả lại đôi giày thể thao vì đã đặt mua nhầm size trên mạng."
+    },
+    {
+      "id": "pap_mc_0023",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "never_before",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: How did Ben like the pho in Hanoi?\nB: He loved it! He ____ never tried it before that lunch.",
+      "opts": [
+        "has",
+        "had",
+        "did",
+        "was"
+      ],
+      "a": "B",
+      "exp": "Cả đoạn hội thoại đang kể chuyện trong quá khứ ('did Ben like', 'loved', 'before that lunch'), nên trải nghiệm 'chưa từng thử' phải dùng 'had never tried', không dùng 'has never tried'.",
+      "trans": "A: Ben thấy món phở ở Hà Nội thế nào?\nB: Anh ấy mê tít! Trước bữa trưa hôm đó anh ấy chưa từng thử phở bao giờ."
+    },
+    {
+      "id": "pap_mc_0024",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "just_already",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "When the rain started, we ____ our morning jog around the park.",
+      "opts": [
+        "had just finished",
+        "have just finished",
+        "were just finished",
+        "had just finish"
+      ],
+      "a": "A",
+      "exp": "Việc chạy bộ vừa mới kết thúc ngay trước lúc trời đổ mưa ('when the rain started'), nên dùng 'had just finished'. Nhớ không chọn 'have just finished' vì mốc thời gian nằm trong quá khứ.",
+      "trans": "Lúc trời bắt đầu mưa thì chúng tôi vừa chạy bộ buổi sáng quanh công viên xong."
+    },
+    {
+      "id": "pap_mc_0025",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "after_clause",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "After Mom ____ the kitchen, she sat down with a cup of hot tea.",
+      "opts": [
+        "has cleaned",
+        "was cleaned",
+        "had clean",
+        "had cleaned"
+      ],
+      "a": "D",
+      "exp": "Sau 'After' để chỉ hành động hoàn tất trước một hành động quá khứ khác ('sat down'), ta dùng 'had + V3' ('had cleaned'). 'Has cleaned' sai thì, 'was cleaned' sai dạng bị động, còn 'had clean' thiếu '-ed'.",
+      "trans": "Sau khi dọn dẹp xong nhà bếp, mẹ ngồi xuống uống một tách trà nóng.",
+      "tip": "Khi nói chuyện với người Mỹ, 'Mom' và 'Dad' không cần 'my' phía trước khi bạn đang nhắc đến bố mẹ ruột của mình ('Mom called me')."
+    },
+    {
+      "id": "pap_mc_0026",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "before_clause",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Were your balcony plants okay after the storm?\nB: Luckily, yes. I ____ them inside before the strong wind hit.",
+      "opts": [
+        "have moved",
+        "had moved",
+        "was moved",
+        "had move"
+      ],
+      "a": "B",
+      "exp": "Động tác mang cây vào nhà diễn ra trước khi gió lớn ập đến ('hit' — quá khứ đơn), nên dùng 'had moved'. Chú ý 'hit' có V1–V2–V3 giống nhau (hit – hit – hit), dựa vào 'Were' ở câu A ta biết cả tình huống ở quá khứ.",
+      "trans": "A: Mấy chậu cây ngoài ban công nhà bạn có ổn sau cơn bão không?\nB: May là ổn. Mình đã dời chúng vào nhà trước khi gió mạnh ập tới."
+    },
+    {
+      "id": "pap_mc_0027",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "by_the_time",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "By the time I got back with popcorn, my friend ____ two great seats.",
+      "opts": [
+        "had saved",
+        "has saved",
+        "was saved",
+        "had save"
+      ],
+      "a": "A",
+      "exp": "Với 'By the time + QKĐ' ('got back'), mệnh đề chính dùng Quá khứ hoàn thành 'had saved' (đã giữ chỗ trước rồi). Động từ 'save a seat' là cụm tự nhiên nghĩa là 'giữ chỗ ngồi'.",
+      "trans": "Lúc tôi mua bắp rang quay lại thì bạn tôi đã giữ sẵn hai chỗ ngồi rất đẹp rồi."
+    },
+    {
+      "id": "pap_mc_0028",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "realized_that",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "As soon as I stepped into the elevator, I realized I ____ my phone on my desk.",
+      "opts": [
+        "have left",
+        "was left",
+        "had leave",
+        "had left"
+      ],
+      "a": "D",
+      "exp": "Bỏ quên điện thoại trên bàn xảy ra trước khi nhận ra ('realized'), nên chia 'had left' (V3 của 'leave' là 'left'). 'Was left' là bị động nên sai vì chủ ngữ 'I' tự để quên điện thoại.",
+      "trans": "Vừa bước vào thang máy là tôi nhận ra mình đã để quên điện thoại trên bàn làm việc."
+    },
+    {
+      "id": "pap_mc_0029",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "cause_effect",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Why was Hannah smiling so much after class yesterday?\nB: Because she ____ her English certification exam on the first try!",
+      "opts": [
+        "has passed",
+        "was passed",
+        "had passed",
+        "had pass"
+      ],
+      "a": "C",
+      "exp": "Việc đậu kỳ thi chứng chỉ tiếng Anh xảy ra trước lúc Hannah cười tươi sau giờ học ('was smiling ... yesterday'), nên dùng 'had passed'. 'Has passed' sai thì vì có 'yesterday', còn 'was passed' sai nghĩa bị động.",
+      "trans": "A: Sao hôm qua tan học Hannah cười tươi thế?\nB: Vì bạn ấy đã thi đậu kỳ thi chứng chỉ tiếng Anh ngay lần đầu tiên!",
+      "tip": "Cụm 'on the first try' (ngay lần thử đầu tiên) rất hữu ích khi kể về việc thi đậu, lái xe hay nấu món mới."
+    },
+    {
+      "id": "pap_mc_0030",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "by_time",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "By 11 PM that night, all of our cousins ____ home after the Tet dinner.",
+      "opts": [
+        "had gone",
+        "have gone",
+        "had went",
+        "has gone"
+      ],
+      "a": "A",
+      "exp": "'By 11 PM that night' xác định rõ mốc quá khứ nên dùng Quá khứ hoàn thành 'had + V3'. Lỗi cực kỳ hay gặp của học viên là chọn 'had went' (dùng V2 thay vì V3); dạng đúng của 'go' là go – went – gone.",
+      "trans": "Đến 11 giờ đêm hôm đó, tất cả anh chị em họ của chúng tôi đều đã về nhà sau bữa cơm Tết."
+    },
+    {
+      "id": "pap_mc_0031",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "realized_that",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "At the boarding gate, Mai realized she ____ her boarding pass near security.",
+      "opts": [
+        "had dropped",
+        "has dropped",
+        "was dropped",
+        "had drop"
+      ],
+      "a": "A",
+      "exp": "Sau 'realized' (nhận ra — quá khứ đơn), sự việc làm rơi thẻ lên máy bay xảy ra trước đó nên chia 'had dropped'. Lưu ý quy tắc gấp đôi phụ âm cuối 'p' thành 'dropped' (đọc đuôi /t/).",
+      "trans": "Ở cửa lên máy bay, Mai mới nhận ra là mình đã làm rơi thẻ lên máy bay gần khu kiểm tra an ninh.",
+      "tip": "Khi nói về sân bay, người Mỹ gọi gọn 'security checkpoint' là 'security' ('go through security', 'near security')."
+    },
+    {
+      "id": "pap_mc_0032",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "wh_question",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: My cousin David spoke really good Japanese last summer.\nB: Really? How long ____ he studied it before he moved to Tokyo?",
+      "opts": [
+        "has",
+        "did",
+        "was",
+        "had"
+      ],
+      "a": "D",
+      "exp": "Câu hỏi Wh- ở thì Quá khứ hoàn thành: 'Wh- + had + S + V3?'. Hỏi khoảng thời gian học tiếng Nhật tính đến lúc anh ấy chuyển sang Tokyo ('moved' — quá khứ đơn) nên phải dùng 'had', không dùng 'has' hay 'did'.",
+      "trans": "A: Hè năm ngoái anh họ David của mình nói tiếng Nhật giỏi thật đấy.\nB: Thật á? Anh ấy đã học tiếng Nhật bao lâu trước khi chuyển sang Tokyo vậy?"
+    },
+    {
+      "id": "pap_mc_0033",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "by_the_time",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "By the time the taxi pulled up outside, the heavy rain ____ completely.",
+      "opts": [
+        "has stopped",
+        "had stopped",
+        "had stop",
+        "is stopping"
+      ],
+      "a": "B",
+      "exp": "'By the time + S + V2' ('pulled up' — tấp xe vào lề) đi cùng mệnh đề chính 'S + had + V3' ('had stopped'). Gấp đôi chữ 'p' khi thêm '-ed' vào 'stop', và không dùng 'has stopped' hay 'is stopping' cho chuyện quá khứ.",
+      "trans": "Vào lúc chiếc taxi dừng trước cửa thì cơn mưa lớn đã tạnh hẳn rồi."
+    },
+    {
+      "id": "pap_mc_0034",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "after_clause",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "After the designer ____ the final slides, our manager started the Zoom call.",
+      "opts": [
+        "has sent",
+        "was sent",
+        "had sent",
+        "had send"
+      ],
+      "a": "C",
+      "exp": "Sau 'After', hành động gửi bản slide cuối cùng xảy ra trước khi sếp bắt đầu cuộc họp Zoom ('started'), nên dùng 'had sent'. V3 của 'send' là 'sent', tránh lỗi 'had send' hay bị động sai 'was sent'.",
+      "trans": "Sau khi bạn thiết kế gửi bản slide cuối cùng, quản lý của chúng tôi mới bắt đầu cuộc gọi Zoom.",
+      "tip": "Trong môi trường làm việc Mỹ, người ta hay nói 'hop on a Zoom call' hoặc 'start the Zoom call' thay vì 'join an online meeting via Zoom'."
+    },
+    {
+      "id": "pap_mc_0035",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "cause_effect",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Why did Coach Chris keep Tyler on the bench in the second half?\nB: Because Tyler ____ his knee during warm-ups.",
+      "opts": [
+        "had hurt",
+        "has hurt",
+        "was hurt",
+        "had hurted"
+      ],
+      "a": "A",
+      "exp": "Chấn thương đầu gối lúc khởi động xảy ra trước hiệp hai, giải thích lý do phải ngồi dự bị ('did ... keep'). Động từ 'hurt' giữ nguyên cả 3 cột (hurt – hurt – hurt); 'had hurted' là lỗi thêm '-ed' rất phổ biến.",
+      "trans": "A: Sao huấn luyện viên Chris lại để Tyler ngồi ghế dự bị ở hiệp hai vậy?\nB: Vì Tyler đã bị đau đầu gối trong lúc khởi động."
+    },
+    {
+      "id": "pap_mc_0036",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "by_the_time",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "By the time I reached the payment page, someone else ____ the last jacket in my size.",
+      "opts": [
+        "has ordered",
+        "was ordered",
+        "had order",
+        "had ordered"
+      ],
+      "a": "D",
+      "exp": "Người khác đã đặt mua mất chiếc áo khoác trước lúc tôi vào được trang thanh toán ('reached'), nên dùng 'had ordered'. Không chọn 'has ordered' (hiện tại hoàn thành) hay 'was ordered' (sai bị động vì 'someone else' là người đặt mua).",
+      "trans": "Đến lúc tôi vào tới trang thanh toán thì người khác đã đặt mua mất chiếc áo khoác cuối cùng đúng cỡ của tôi rồi."
+    },
+    {
+      "id": "pap_mc_0037",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "realized_that",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Looking at the check, I realized the server ____ to add our fries.",
+      "opts": [
+        "has forgotten",
+        "had forgotten",
+        "was forgotten",
+        "had forget"
+      ],
+      "a": "B",
+      "exp": "Nhân viên quên tính tiền khoai tây chiên trước lúc tôi nhìn hóa đơn ('realized'), nên chia 'had forgotten' (forget – forgot – forgotten). 'Was forgotten' là bị động (bị lãng quên), không phù hợp ngữ cảnh.",
+      "trans": "Nhìn hóa đơn, tôi nhận ra nhân viên phục vụ đã quên tính phần khoai tây chiên của chúng tôi.",
+      "tip": "Ở nhà hàng Mỹ, 'the check' nghĩa là hóa đơn tính tiền ('Could we get the check, please?'), còn 'server' là cách gọi nhân viên phục vụ lịch sự và trung tính về giới."
+    },
+    {
+      "id": "pap_mc_0038",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "negative_hadnt",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Did Emily contribute much to the group meeting on Tuesday?\nB: Not really. She ____ the article we shared beforehand.",
+      "opts": [
+        "hadn't read",
+        "hasn't read",
+        "hadn't reading",
+        "doesn't read"
+      ],
+      "a": "A",
+      "exp": "Cuộc họp diễn ra hôm thứ Ba ('Did Emily contribute'), và việc chưa đọc bài báo xảy ra trước đó ('beforehand'), nên dùng 'hadn't read'. Lưu ý V3 'read' viết giống V1 nhưng đọc là /red/ (giống màu đỏ).",
+      "trans": "A: Hôm thứ Ba Emily có đóng góp nhiều cho buổi họp nhóm không?\nB: Không hẳn. Bạn ấy chưa đọc bài báo tụi mình chia sẻ trước đó."
+    },
+    {
+      "id": "pap_mc_0039",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "when_clause",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "When the nurse checked my arm, I explained that I ____ off my bike two days earlier.",
+      "opts": [
+        "have fallen",
+        "had fell",
+        "was fallen",
+        "had fallen"
+      ],
+      "a": "D",
+      "exp": "Cú ngã xe xảy ra hai ngày trước lúc y tá khám ('checked' / 'explained'), nên phải dùng 'had + V3' ('had fallen'). Lỗi rất hay gặp là lấy V2 'fell' ghép sau 'had' thành 'had fell'.",
+      "trans": "Khi y tá kiểm tra cánh tay tôi, tôi giải thích rằng mình đã bị ngã xe đạp hai ngày trước đó."
+    },
+    {
+      "id": "pap_mc_0040",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "before_clause",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Before we drove home from the grocery store, we ____ up the gas tank across the street.",
+      "opts": [
+        "have filled",
+        "had filled",
+        "were filled",
+        "had fill"
+      ],
+      "a": "B",
+      "exp": "Hành động đổ đầy xăng hoàn tất trước lúc lái xe về nhà ('drove home'), nên dùng 'had filled'. 'Have filled' sai thì (hiện tại hoàn thành), 'were filled' sai bị động, và 'had fill' thiếu '-ed'.",
+      "trans": "Trước khi lái xe từ siêu thị về nhà, chúng tôi đã đổ đầy bình xăng ở bên kia đường.",
+      "tip": "Tiếng Mỹ dùng 'gas' (xăng) và 'grocery store' (siêu thị thực phẩm), thay vì 'petrol' như tiếng Anh-Anh."
+    },
+    {
+      "id": "pap_mc_0041",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "yn_question",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: ____ you finished the novel before you watched the Netflix series last month?\nB: No, I actually binged the whole show in one weekend first.",
+      "opts": [
+        "Have",
+        "Did",
+        "Had",
+        "Were"
+      ],
+      "a": "C",
+      "exp": "Câu hỏi Yes/No về hành động hoàn thành trước một mốc quá khứ ('before you watched ... last month') dùng 'Had + S + V3?'. Không thể chọn 'Did' vì phía sau là 'finished' (có '-ed'), còn 'Have' thuộc hiện tại hoàn thành nên sai thì.",
+      "trans": "A: Tháng trước bạn đã đọc xong cuốn tiểu thuyết trước khi xem loạt phim trên Netflix chưa?\nB: Chưa, thật ra mình cày hết cả bộ phim trong một cuối tuần trước luôn.",
+      "tip": "Động từ 'binge' (hay 'binge-watch') nghĩa là 'cày phim liên tục nhiều tập' — từ lóng giao tiếp cực kỳ phổ biến của người Mỹ."
+    },
+    {
+      "id": "pap_mc_0042",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "never_before",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Before our winter trip to Chicago, Quang ____ real snow in person.",
+      "opts": [
+        "had never seen",
+        "has never seen",
+        "had never saw",
+        "never seen"
+      ],
+      "a": "A",
+      "exp": "Trải nghiệm chưa từng có trước một chuyến đi quá khứ dùng 'had never + V3' ('had never seen'). Đừng nhầm V2 'saw' thành 'had never saw', và đừng bỏ thiếu trợ động từ 'had' ('never seen').",
+      "trans": "Trước chuyến đi Chicago vào mùa đông, Quang chưa từng thấy tuyết thật ngoài đời."
+    },
+    {
+      "id": "pap_mc_0043",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "just_already",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "The client asked for new prices when we ____ two hundred flyers.",
+      "opts": [
+        "have already printed",
+        "were already printed",
+        "had already print",
+        "had already printed"
+      ],
+      "a": "D",
+      "exp": "Việc in 200 tờ rơi đã hoàn tất trước lúc khách hàng yêu cầu đổi giá ('asked'), nên dùng 'had already printed'. 'Have already printed' thuộc hiện tại hoàn thành, còn 'were already printed' sai nghĩa bị động.",
+      "trans": "Khách hàng yêu cầu đổi giá mới đúng lúc chúng tôi đã in xong hai trăm tờ rơi rồi.",
+      "tip": "Đặt 'already' giữa 'had' và V3 ('had already printed') giúp nhấn mạnh sự trớ trêu khi việc gì đó đã làm xong trước lúc có thay đổi."
+    },
+    {
+      "id": "pap_mc_0044",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "wh_question",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Where ____ you hidden the spare key before you moved out?\nB: Inside the blue mug on the top shelf!",
+      "opts": [
+        "have",
+        "had",
+        "did",
+        "were"
+      ],
+      "a": "B",
+      "exp": "Câu hỏi Wh- thì Quá khứ hoàn thành dùng 'Where + had + S + V3?' vì việc giấu chìa khóa xảy ra trước lúc dọn đi ('moved out'). 'Did' không đi được với V3 'hidden', còn 'have' sai thì.",
+      "trans": "A: Bạn đã giấu chìa khóa dự phòng ở đâu trước khi chuyển đi vậy?\nB: Ở trong cái ly sứ xanh trên kệ cao nhất đó!"
+    },
+    {
+      "id": "pap_mc_0045",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "by_time",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "By midnight last night, the airline ____ all the delayed passengers into a nearby hotel.",
+      "opts": [
+        "had booked",
+        "has booked",
+        "was booked",
+        "had book"
+      ],
+      "a": "A",
+      "exp": "'By midnight last night' chỉ mốc thời gian hoàn tất một hành động trong quá khứ (chuyến bay bị hoãn tối qua), nên chọn 'had booked' thay vì 'has booked'. 'Was booked' sai dạng bị động vì 'the airline' là chủ thể đặt phòng cho hành khách.",
+      "trans": "Đến nửa đêm qua, hãng hàng không đã đặt phòng khách sạn gần đó cho toàn bộ hành khách bị trễ chuyến."
+    },
+    {
+      "id": "pap_mc_0046",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "had_had",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Why did Minh skip the weekend soccer game?\nB: He felt terrible because he ____ a bad cold all week.",
+      "opts": [
+        "had have",
+        "has had",
+        "had had",
+        "have had"
+      ],
+      "a": "C",
+      "exp": "Khi diễn tả 'bị cảm lạnh' ('have a cold') xảy ra suốt tuần trước ngày đá bóng ('felt terrible'), ta chia Quá khứ hoàn thành 'had + V3 của have (had)' = 'had had'. 'Has had' và 'have had' thuộc hiện tại hoàn thành nên sai thì.",
+      "trans": "A: Sao Minh lại bỏ trận đá bóng cuối tuần thế?\nB: Cậu ấy thấy rất mệt vì bị cảm nặng suốt cả tuần trước đó.",
+      "tip": "Đừng ngại nói 'he'd had' khi kể chuyện: 'He'd had a bad cold all week' nghe mượt mà và cực kỳ chuẩn Mỹ!"
+    },
+    {
+      "id": "pap_mc_0047",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "after_clause",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "After Professor Clark ____ back our essays, everyone stayed to ask about their grades.",
+      "opts": [
+        "has given",
+        "had gave",
+        "was given",
+        "had given"
+      ],
+      "a": "D",
+      "exp": "Sau 'After', hành động trả bài luận diễn ra trước khi sinh viên ở lại hỏi điểm ('stayed'), nên dùng 'had + V3' ('had given'). Lỗi kinh điển là chọn V2 'gave' sau 'had' ('had gave'); nhớ: give – gave – given.",
+      "trans": "Sau khi giáo sư Clark trả bài luận, mọi người đều ở lại hỏi về điểm số của mình.",
+      "tip": "Ở đại học Mỹ, sinh viên thường gọi giảng viên là 'Professor + Họ' (ví dụ: 'Professor Clark') thay vì gọi 'Teacher'."
+    },
+    {
+      "id": "pap_mc_0048",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "by_the_time",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Did anything go wrong after the late show?\nB: Sadly, yes. By the time we walked back to the parking lot, someone ____ our car window.",
+      "opts": [
+        "has broken",
+        "had broken",
+        "had broke",
+        "was broken"
+      ],
+      "a": "B",
+      "exp": "'By the time + QKĐ' ('walked back') kết hợp 'had + V3' ('had broken') để chỉ việc kính xe đã bị đập vỡ trước lúc quay lại bãi đậu xe. Tránh lỗi dùng V2 'broke' thành 'had broke' (break – broke – broken).",
+      "trans": "A: Sau suất chiếu muộn có chuyện gì không ổn à?\nB: Tiếc là có. Lúc tụi mình đi bộ ra lại bãi đậu xe thì ai đó đã đập vỡ kính ô tô rồi.",
+      "tip": "Tiếng Mỹ gọi bãi đậu xe là 'parking lot' (ngoài trời) hoặc 'parking garage' (có mái/nhiều tầng), thay vì 'car park' (Anh-Anh)."
+    },
+    {
+      "id": "pap_mc_0049",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "had_had",
+      "context": "family_friends",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Even though my roommate and I ____ a small argument that morning, we still cooked dinner together that night.",
+      "opts": [
+        "had had",
+        "had have",
+        "have had",
+        "has had"
+      ],
+      "a": "A",
+      "exp": "Cuộc cãi vã nhỏ ('have an argument') xảy ra vào buổi sáng, trước lúc cả hai cùng nấu bữa tối ('cooked dinner ... that night'), nên dùng 'had + had'. Nhiều bạn thấy hai chữ 'had' liền nhau nên chọn nhầm 'had have', nhưng 'have' phải ở dạng V3.",
+      "trans": "Mặc dù sáng hôm đó tôi và bạn cùng phòng có tranh cãi nhỏ, tối đó chúng tôi vẫn nấu cơm ăn cùng nhau.",
+      "tip": "Cụm 'have an argument' (cãi nhau/tranh luận gay gắt) tự nhiên hơn 'do an argument' hay 'make an argument'."
+    },
+    {
+      "id": "pap_mc_0050",
+      "type": "mc",
+      "tag": "past_perf",
+      "subskill": "realized_that",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Did your mom like the birthday scarf you picked out?\nB: It was so funny—I later found out my sister ____ the exact same color the day before!",
+      "opts": [
+        "has chosen",
+        "had chose",
+        "was chosen",
+        "had chosen"
+      ],
+      "a": "D",
+      "exp": "Sau động từ 'found out' (phát hiện ra — quá khứ đơn), hành động chị gái chọn khăn diễn ra một ngày trước đó ('the day before'), nên dùng 'had chosen'. Lưu ý bất quy tắc: choose – chose – chosen (không viết 'had chose').",
+      "trans": "A: Mẹ bạn có thích chiếc khăn sinh nhật bạn chọn không?\nB: Buồn cười lắm—sau đó mình mới phát hiện chị gái mình đã chọn đúng y hệt màu đó từ hôm trước rồi!",
+      "tip": "Phân biệt nhanh: 'find out' là tình cờ biết/phát hiện thông tin, còn 'pick out' là chọn lựa đồ (quà, quần áo) rất hay dùng ở Mỹ."
+    }
+  ]
+}

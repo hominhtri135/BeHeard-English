@@ -1,0 +1,1259 @@
+{
+  "topic": "sup_adj",
+  "mode": "order",
+  "schemaVersion": 2,
+  "items": [
+    {
+      "id": "sup_order_0001",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "cvc_double",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "sup_ord_biggest",
+      "conceptId": "sup_russia_biggest",
+      "tokens": [
+        "biggest",
+        "the",
+        "Russia",
+        "country",
+        "is"
+      ],
+      "a": "Russia is the biggest country.",
+      "altAnswers": [
+        "The biggest country is Russia."
+      ],
+      "exp": "Cấu trúc cơ bản: S + be + the + Adj-est + danh từ. 'Big' là tính từ ngắn mẫu CVC nên gấp đôi chữ 'g' thành 'biggest'. Nga là quốc gia có diện tích lớn nhất thế giới.\nLưu ý mạo từ 'the' luôn đứng ngay trước tính từ so sánh nhất.",
+      "trans": "Nga là quốc gia lớn nhất."
+    },
+    {
+      "id": "sup_order_0002",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "long_most",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "sup_ord_most_difficult",
+      "conceptId": "sup_math_difficult",
+      "tokens": [
+        "subject",
+        "difficult",
+        "most",
+        "the",
+        "is",
+        "math"
+      ],
+      "a": "Math is the most difficult subject.",
+      "altAnswers": [
+        "The most difficult subject is math."
+      ],
+      "exp": "Với tính từ dài 'difficult' (3 âm tiết), cụm 'the most' luôn đứng trước tính từ rồi mới đến danh từ 'subject'. Trong tiếng Mỹ, tên môn học chung như 'math' không viết hoa khi đứng giữa câu.\nCũng có thể đảo cụm so sánh nhất lên làm chủ ngữ: 'The most difficult subject is math.'",
+      "trans": "Toán là môn học khó nhất.",
+      "tip": "Người Mỹ nói và viết 'math' (số ít, không có 's'), khác với tiếng Anh-Anh là 'maths'."
+    },
+    {
+      "id": "sup_order_0003",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "irregular",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "sup_ord_best_in_team",
+      "conceptId": "sup_best_player_team",
+      "tokens": [
+        "the",
+        "is",
+        "best",
+        "player",
+        "he",
+        "team",
+        "on",
+        "the"
+      ],
+      "a": "He is the best player on the team.",
+      "exp": "'Good' có dạng so sánh nhất bất quy tắc là 'the best'. Trật tự đúng: He + is + the best player + on the team.\nTrong tiếng Anh-Mỹ tự nhiên, ta nói 'on the team' (thuộc về đội), không nói 'in the team' hay 'of the team'.",
+      "trans": "Anh ấy là cầu thủ giỏi nhất trong đội.",
+      "tip": "Khi nói nhanh, 'He is' rút gọn thành 'He's' (/hiːz/), và nối mượt 'on the team' — luôn dùng 'on' cho cả đội thể thao lẫn nhóm dự án ở công ty!"
+    },
+    {
+      "id": "sup_order_0004",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "long_most",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "sup_ord_most_beautiful",
+      "conceptId": "sup_most_beautiful_girl",
+      "tokens": [
+        "the",
+        "most",
+        "she",
+        "is",
+        "girl",
+        "beautiful"
+      ],
+      "a": "She is the most beautiful girl.",
+      "exp": "Sắp xếp theo khung: S + be + the most + tính từ dài + danh từ. 'Beautiful' (3 âm tiết) đi với 'the most', đứng trước 'girl'.\nNgười Việt hay đặt ngược danh từ trước tính từ ('girl most beautiful') do ảnh hưởng từ tiếng Việt 'cô gái đẹp nhất'.",
+      "trans": "Cô ấy là cô gái xinh đẹp nhất."
+    },
+    {
+      "id": "sup_order_0005",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "wh_question",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "sup_ord_what_tallest",
+      "conceptId": "sup_tallest_building_world",
+      "tokens": [
+        "tallest",
+        "building",
+        "world",
+        "the",
+        "in",
+        "is",
+        "the",
+        "what",
+        "?"
+      ],
+      "a": "What is the tallest building in the world?",
+      "exp": "Câu hỏi Wh- với so sánh nhất: Wh- + is + the + Adj-est + noun + in + phạm vi? Hai từ 'the' chia cho 'the tallest building' và 'the world'.\nLưu ý giới từ 'in' đi với 'the world', không dùng 'of'.",
+      "trans": "Tòa nhà cao nhất thế giới là tòa nhà nào?",
+      "tip": "Trong giao tiếp tự nhiên, người Mỹ hay nói 'What's the tallest building...' (/wʌts ðə ˈtɔːlɪst/) và hạ giọng ở cuối câu hỏi có từ để hỏi Wh-."
+    },
+    {
+      "id": "sup_order_0006",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "y_to_iest",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "sup_ord_funniest_ever",
+      "conceptId": "sup_funniest_movie_ever",
+      "tokens": [
+        "the",
+        "funniest",
+        "movie",
+        "is",
+        "this",
+        "ever"
+      ],
+      "a": "This is the funniest movie ever.",
+      "exp": "'Funny' đổi 'y' thành 'i' rồi thêm '-est' -> 'the funniest'. Trong văn nói hiện đại, 'ever' đứng cuối cụm so sánh nhất để nhấn mạnh nghĩa 'từ trước đến nay' (rút gọn của 'I've ever seen').\nKhông đặt 'ever' trước 'the' hoặc chen giữa 'funniest' và 'movie'.",
+      "trans": "Đây là bộ phim hài hước nhất từ trước đến nay.",
+      "tip": "Thêm 'ever' ở cuối câu ('best coffee ever!', 'funniest movie ever!') là cách diễn đạt siêu tự nhiên của người Mỹ để thể hiện sự hào hứng."
+    },
+    {
+      "id": "sup_order_0007",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "long_most",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "sup_ord_most_important",
+      "conceptId": "sup_health_important",
+      "tokens": [
+        "most",
+        "important",
+        "thing",
+        "the",
+        "is",
+        "health"
+      ],
+      "a": "Health is the most important thing.",
+      "altAnswers": [
+        "The most important thing is health."
+      ],
+      "exp": "'Important' là tính từ dài (3 âm tiết) nên đi với 'the most' trước danh từ 'thing'. Danh từ trừu tượng 'health' khi nói chung không cần 'the'.\nBạn cũng có thể nhấn mạnh phần kết luận bằng cách đảo ngược: 'The most important thing is health.'",
+      "trans": "Sức khỏe là điều quan trọng nhất."
+    },
+    {
+      "id": "sup_order_0008",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "short_est",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "sup_ord_smallest",
+      "conceptId": "sup_mercury_smallest",
+      "tokens": [
+        "the",
+        "smallest",
+        "planet",
+        "is",
+        "Mercury"
+      ],
+      "a": "Mercury is the smallest planet.",
+      "altAnswers": [
+        "The smallest planet is Mercury."
+      ],
+      "exp": "'Small' là tính từ ngắn (1 âm tiết) -> 'the smallest'. Sao Thủy (Mercury) là hành tinh nhỏ nhất trong Hệ Mặt Trời (từ năm 2006 khi Sao Diêm Vương được xếp là hành tinh lùn).\nTên riêng các hành tinh như 'Mercury' luôn viết hoa và không dùng 'the' đứng trước.",
+      "trans": "Sao Thủy là hành tinh nhỏ nhất."
+    },
+    {
+      "id": "sup_order_0009",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "wh_question",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "sup_ord_who_richest",
+      "conceptId": "sup_who_richest_man",
+      "tokens": [
+        "the",
+        "richest",
+        "man",
+        "world",
+        "in",
+        "is",
+        "who",
+        "the",
+        "?"
+      ],
+      "a": "Who is the richest man in the world?",
+      "exp": "Câu hỏi tìm người đứng nhất: Who + is + the + Adj-est + noun + in the world? 'Rich' là tính từ 1 âm tiết nên thêm '-est' -> 'richest'.\nChú ý không quên cả hai mạo từ 'the' ('the richest man' và 'the world').",
+      "trans": "Ai là người đàn ông giàu nhất thế giới?",
+      "tip": "Nếu muốn hỏi chung không phân biệt giới tính trong giao tiếp hiện đại ở Mỹ, bạn có thể thay 'man' bằng 'person': \"Who's the richest person in the world?\""
+    },
+    {
+      "id": "sup_order_0010",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "possessive_no_the",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "sup_ord_my_worst",
+      "conceptId": "sup_my_worst_day",
+      "tokens": [
+        "worst",
+        "my",
+        "is",
+        "day",
+        "this",
+        "ever"
+      ],
+      "a": "This is my worst day ever.",
+      "exp": "Khi đã có tính từ sở hữu 'my', ta KHÔNG dùng 'the' trước 'worst' (dạng so sánh nhất bất quy tắc của 'bad'). 'Ever' đứng cuối câu để nhấn mạnh cảm xúc.\nRất nhiều người Việt hay quen miệng chèn thêm 'the' thành 'my the worst day' (sai).",
+      "trans": "Đây là ngày tệ nhất của tôi từ trước tới giờ."
+    },
+    {
+      "id": "sup_order_0011",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "short_est",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "sells",
+        "cheapest",
+        "coffee",
+        "this",
+        "the",
+        "iced",
+        "cafe"
+      ],
+      "a": "This cafe sells the cheapest iced coffee.",
+      "exp": "Cấu trúc: S + V + the + Adj-est + cụm danh từ. 'The cheapest' bổ nghĩa cho cả cụm 'iced coffee', nên đứng trước 'iced'.\nTránh đặt ngược 'iced cheapest coffee' — tính từ so sánh nhất luôn đứng đầu cụm tính từ.",
+      "trans": "Quán cà phê này bán cà phê đá rẻ nhất."
+    },
+    {
+      "id": "sup_order_0012",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "short_est",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "month",
+        "Hanoi",
+        "the",
+        "is",
+        "in",
+        "coldest",
+        "January"
+      ],
+      "a": "January is the coldest month in Hanoi.",
+      "altAnswers": [
+        "The coldest month in Hanoi is January.",
+        "In Hanoi, January is the coldest month.",
+        "In Hanoi, the coldest month is January."
+      ],
+      "exp": "'Cold' (1 âm tiết) -> 'the coldest'. Cụm địa điểm 'in Hanoi' thường đứng cuối câu, hoặc có thể đảo lên đầu câu kèm dấu phẩy để nhấn mạnh địa điểm.\nTháng 1 thực tế cũng là tháng lạnh nhất trong năm ở Hà Nội.",
+      "trans": "Tháng Một là tháng lạnh nhất ở Hà Nội."
+    },
+    {
+      "id": "sup_order_0013",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "short_est",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "line",
+        "in",
+        "shortest",
+        "waited",
+        "I",
+        "checkout",
+        "the"
+      ],
+      "a": "I waited in the shortest checkout line.",
+      "exp": "Trật tự cụm danh từ sau 'in': the + shortest (so sánh nhất) + checkout (danh từ phụ) + line (danh từ chính). Tiếng Mỹ dùng 'wait in line', khác tiếng Anh-Anh ('queue').\n'Short' là tính từ 1 âm tiết nên thêm '-est' thành 'shortest'.",
+      "trans": "Tôi đã đứng chờ ở hàng thanh toán ngắn nhất.",
+      "tip": "Tại Mỹ (trừ khu vực New York hay nói 'wait on line'), cách nói phổ biến nhất là 'wait in line' — và quầy tính tiền gọi là 'checkout line'."
+    },
+    {
+      "id": "sup_order_0014",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "cvc_double",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "day",
+        "yesterday",
+        "summer",
+        "hottest",
+        "was",
+        "all",
+        "the"
+      ],
+      "a": "Yesterday was the hottest day all summer.",
+      "altAnswers": [
+        "The hottest day all summer was yesterday."
+      ],
+      "exp": "'Hot' gấp đôi phụ âm 't' -> 'the hottest'. Chủ ngữ là trạng từ chỉ thời gian 'Yesterday' đi với 'was' (quá khứ đơn), và cụm 'all summer' chốt phạm vi thời gian ở cuối câu.\nCũng có thể đảo 'The hottest day all summer was yesterday.'",
+      "trans": "Hôm qua là ngày nóng nhất suốt cả mùa hè."
+    },
+    {
+      "id": "sup_order_0015",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "cvc_double",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "thinnest",
+        "has",
+        "screen",
+        "this",
+        "the",
+        "tablet"
+      ],
+      "a": "This tablet has the thinnest screen.",
+      "exp": "'Thin' (mỏng) có mẫu phụ âm–nguyên âm–phụ âm (t-h-i-n) nên gấp đôi chữ 'n' -> 'thinnest'. Trật tự đúng: This tablet + has + the thinnest screen.\nĐừng quên mạo từ 'the' trước 'thinnest'.",
+      "trans": "Chiếc máy tính bảng này có màn hình mỏng nhất."
+    },
+    {
+      "id": "sup_order_0016",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "cvc_double",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "saddest",
+        "that",
+        "ending",
+        "had",
+        "the",
+        "movie"
+      ],
+      "a": "That movie had the saddest ending.",
+      "exp": "'Sad' là tính từ 1 âm tiết mẫu CVC, gấp đôi chữ 'd' thành 'saddest'. Trật tự cơ bản: That movie + had + the saddest ending.\nĐừng quên mạo từ 'the' đứng ngay trước 'saddest'.",
+      "trans": "Bộ phim đó có cái kết buồn nhất."
+    },
+    {
+      "id": "sup_order_0017",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "silent_e_st",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "puppy",
+        "she",
+        "town",
+        "cutest",
+        "in",
+        "bought",
+        "the"
+      ],
+      "a": "She bought the cutest puppy in town.",
+      "exp": "'Cute' kết thúc bằng '-e' câm nên chỉ thêm '-st' -> 'the cutest'. Cụm 'in town' (trong thị trấn / trong vùng) không cần 'the' đứng trước 'town'.\nTrật tự câu trần thuật: S + V + O (the cutest puppy) + nơi chốn (in town).",
+      "trans": "Cô ấy đã mua chú cún con dễ thương nhất vùng.",
+      "tip": "Cụm 'in town' (không có 'the') cực phổ biến trong tiếng Mỹ sau so sánh nhất: \"the best tacos in town\", \"the cutest puppy in town\"."
+    },
+    {
+      "id": "sup_order_0018",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "silent_e_st",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "table",
+        "at",
+        "we",
+        "largest",
+        "corner",
+        "sat",
+        "the"
+      ],
+      "a": "We sat at the largest corner table.",
+      "exp": "'Large' tận cùng bằng '-e' nên thêm '-st' -> 'largest'. Khi có hai từ bổ nghĩa cho 'table', tính từ so sánh nhất 'largest' đứng trước danh từ phụ 'corner'.\nLưu ý dùng giới từ 'at' với 'table' ('sit at a table' = ngồi vào bàn).",
+      "trans": "Chúng tôi đã ngồi ở chiếc bàn góc rộng nhất."
+    },
+    {
+      "id": "sup_order_0019",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "silent_e_st",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "stop",
+        "closest",
+        "to",
+        "walked",
+        "the",
+        "bus",
+        "I"
+      ],
+      "a": "I walked to the closest bus stop.",
+      "exp": "'Close' (gần) thêm '-st' -> 'the closest'. Cụm danh từ ghép 'bus stop' (trạm xe buýt) giữ nguyên trật tự sau 'the closest'.\nĐọc phân biệt: tính từ 'close' /kloʊs/ (âm /s/) khác với động từ 'close' /kloʊz/ (âm /z/).",
+      "trans": "Tôi đã đi bộ ra trạm xe buýt gần nhất.",
+      "tip": "Từ 'closest' đọc là /ˈkloʊsɪst/ với âm /s/ vô thanh (không rung cổ họng), đừng nhầm với âm /z/ của động từ 'close the door'."
+    },
+    {
+      "id": "sup_order_0020",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "silent_e_st",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "file",
+        "latest",
+        "please",
+        "spreadsheet",
+        "the",
+        "open"
+      ],
+      "a": "Please open the latest spreadsheet file.",
+      "altAnswers": [
+        "Open the latest spreadsheet file, please."
+      ],
+      "exp": "Câu mệnh lệnh lịch sự trong cuộc họp online: Please + V nguyên mẫu + the latest + danh từ. 'Late' kết thúc bằng '-e' nên thêm '-st' -> 'latest' (mới nhất).\nTừ 'please' cũng có thể đặt cuối câu sau dấu phẩy.",
+      "trans": "Vui lòng mở tệp bảng tính mới nhất."
+    },
+    {
+      "id": "sup_order_0021",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "y_to_iest",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "tastiest",
+        "mi",
+        "bakery",
+        "makes",
+        "that",
+        "banh",
+        "the"
+      ],
+      "a": "That bakery makes the tastiest banh mi.",
+      "exp": "'Tasty' (ngon miệng) kết thúc bằng phụ âm + 'y', đổi 'y' -> 'i' rồi thêm '-est' -> 'the tastiest'. Chủ ngữ số ít 'That bakery' đi với 'makes'.\n'Banh mi' đã được đưa vào từ điển tiếng Anh-Mỹ nên dùng thẳng khi giới thiệu món ăn Việt cho người nước ngoài!",
+      "trans": "Tiệm bánh đó làm món bánh mì ngon nhất.",
+      "tip": "Người Mỹ rất hay dùng 'tasty' / 'the tastiest' khi khen đồ ăn đường phố vì nghe thân mật và tự nhiên hơn 'delicious' trong vài ngữ cảnh."
+    },
+    {
+      "id": "sup_order_0022",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "y_to_iest",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "box",
+        "heaviest",
+        "upstairs",
+        "carried",
+        "I",
+        "the"
+      ],
+      "a": "I carried the heaviest box upstairs.",
+      "exp": "'Heavy' đổi 'y' thành 'i' rồi thêm '-est' -> 'the heaviest'. Trạng từ chỉ hướng 'upstairs' (lên lầu) đứng ở cuối câu mà không cần giới từ 'to'.\nTránh sai phổ biến 'carried upstairs the heaviest box' — tân ngữ ngắn luôn đứng ngay sau động từ.",
+      "trans": "Tôi đã bê chiếc thùng nặng nhất lên lầu."
+    },
+    {
+      "id": "sup_order_0023",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "y_to_iest",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "question",
+        "today",
+        "easiest",
+        "asked",
+        "she",
+        "the"
+      ],
+      "a": "She asked the easiest question today.",
+      "altAnswers": [
+        "Today she asked the easiest question.",
+        "Today, she asked the easiest question."
+      ],
+      "exp": "'Easy' đổi 'y' thành 'i' rồi thêm '-est' -> 'the easiest'. Trạng từ thời gian 'today' thường đứng cuối câu, hoặc đưa lên đầu câu để nhấn mạnh.\nĐừng quên mạo từ 'the' đứng ngay trước 'easiest'.",
+      "trans": "Hôm nay cô ấy đã hỏi câu hỏi dễ nhất."
+    },
+    {
+      "id": "sup_order_0024",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "long_most",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "Korean",
+        "most",
+        "watched",
+        "drama",
+        "the",
+        "popular",
+        "we"
+      ],
+      "a": "We watched the most popular Korean drama.",
+      "exp": "Với tính từ dài 'popular' (3 âm tiết), ta đặt 'the most popular' trước tính từ chỉ quốc tịch 'Korean' và danh từ 'drama'.\nTính từ chỉ quốc tịch ('Korean', 'Vietnamese', 'American') luôn viết hoa chữ cái đầu.",
+      "trans": "Chúng tôi đã xem bộ phim truyền hình Hàn Quốc nổi tiếng nhất."
+    },
+    {
+      "id": "sup_order_0025",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "wh_question",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "way",
+        "reply",
+        "quickest",
+        "is",
+        "to",
+        "what",
+        "the",
+        "?"
+      ],
+      "a": "What is the quickest way to reply?",
+      "exp": "Mẫu câu hỏi hữu ích khi làm việc: What is + the + Adj-est + way + to + V? 'Quick' (1 âm tiết) -> 'the quickest'.\nLưu ý động từ 'is' đảo lên trước chủ ngữ cụm 'the quickest way' trong câu hỏi.",
+      "trans": "Cách nhanh nhất để trả lời là gì?",
+      "tip": "Dùng khung 'What's the quickest way to + V?' để hỏi nhanh trong công việc hoặc hỏi đường: \"What's the quickest way to reach HR?\""
+    },
+    {
+      "id": "sup_order_0026",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "least_sup",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "jeans",
+        "least",
+        "bought",
+        "of",
+        "she",
+        "expensive",
+        "the",
+        "pair"
+      ],
+      "a": "She bought the least expensive pair of jeans.",
+      "exp": "Cấu trúc 'the least + tính từ nguyên mẫu' diễn tả 'ít ... nhất'. Vì 'jeans' luôn ở dạng số nhiều, ta dùng đơn vị 'pair of jeans', và 'the least expensive' bổ nghĩa cho 'pair'.\nTránh đặt nhầm 'pair of the least expensive jeans' — cách nói tự nhiên là 'the least expensive pair of jeans'.",
+      "trans": "Cô ấy đã mua chiếc quần jeans có giá thấp nhất."
+    },
+    {
+      "id": "sup_order_0027",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "least_sup",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "tea",
+        "sweet",
+        "always",
+        "milk",
+        "least",
+        "order",
+        "I",
+        "the"
+      ],
+      "a": "I always order the least sweet milk tea.",
+      "exp": "Trạng từ tần suất 'always' đứng trước động từ thường 'order'. Cụm 'the least sweet' (ít ngọt nhất) đứng trước danh từ ghép 'milk tea'.\nNhớ dùng 'least', không dùng 'less' khi chọn món ít ngọt nhất trong cả thực đơn.",
+      "trans": "Tôi luôn gọi ly trà sữa ít ngọt nhất.",
+      "tip": "Ở tiệm trà sữa hay cà phê tại Mỹ, bạn cũng có thể nói thêm mức đường như '30% sweet' hoặc 'less sugar' sau khi chọn món."
+    },
+    {
+      "id": "sup_order_0028",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "least_sup",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "fly",
+        "day",
+        "Wednesday",
+        "crowded",
+        "to",
+        "the",
+        "least",
+        "is"
+      ],
+      "a": "Wednesday is the least crowded day to fly.",
+      "altAnswers": [
+        "The least crowded day to fly is Wednesday."
+      ],
+      "exp": "Mẫu câu gợi ý thời điểm du lịch: [Ngày] + is + the least crowded day + to V. Thứ trong tuần ('Wednesday') luôn viết hoa.\nCũng có thể đảo ngược: 'The least crowded day to fly is Wednesday.'",
+      "trans": "Thứ Tư là ngày ít đông đúc nhất để đi máy bay.",
+      "tip": "Phát âm 'Wednesday' chỉ có 2 âm tiết /ˈwenzdeɪ/ (chữ 'd' đầu tiên câm hoàn toàn, đừng đọc là 'Wed-nes-day'!)."
+    },
+    {
+      "id": "sup_order_0029",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "irregular",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "security",
+        "farthest",
+        "from",
+        "boarding",
+        "our",
+        "is",
+        "gate",
+        "the"
+      ],
+      "a": "Our boarding gate is the farthest from security.",
+      "exp": "'Far' có dạng so sánh nhất bất quy tắc là 'the farthest' (chuyên dùng cho khoảng cách vật lý trong tiếng Mỹ). Giới từ đi kèm luôn là 'from' (xa nhất tính từ điểm nào).\nCụm 'boarding gate' nghĩa là 'cổng lên máy bay' — từ vựng thiết yếu khi đi sân bay.",
+      "trans": "Cổng lên máy bay của chúng tôi nằm xa khu kiểm tra an ninh nhất."
+    },
+    {
+      "id": "sup_order_0030",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "irregular",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "Friday",
+        "bugs",
+        "fixed",
+        "most",
+        "on",
+        "the",
+        "Hannah"
+      ],
+      "a": "Hannah fixed the most bugs on Friday.",
+      "altAnswers": [
+        "On Friday, Hannah fixed the most bugs."
+      ],
+      "exp": "'The most' đứng trực tiếp trước danh từ số nhiều 'bugs' là dạng so sánh nhất bất quy tắc của 'many' (nhiều lỗi nhất).\nCụm thời gian 'on Friday' đặt cuối câu hoặc đảo lên đầu câu kèm dấu phẩy.",
+      "trans": "Hannah đã sửa nhiều lỗi phần mềm nhất vào thứ Sáu."
+    },
+    {
+      "id": "sup_order_0031",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "possessive_no_the",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "City",
+        "in",
+        "brother",
+        "Chi",
+        "my",
+        "Minh",
+        "lives",
+        "oldest",
+        "Ho"
+      ],
+      "a": "My oldest brother lives in Ho Chi Minh City.",
+      "exp": "Sau tính từ sở hữu 'my', KHÔNG dùng 'the' trước 'oldest' -> 'My oldest brother' (anh trai cả của tôi). Trong tiếng Mỹ, 'oldest' phổ biến hơn 'eldest' trong giao tiếp hàng ngày.\nĐộng từ 'lives' thêm '-s' vì chủ ngữ là ngôi thứ ba số ít.",
+      "trans": "Anh trai cả của tôi sống ở Thành phố Hồ Chí Minh.",
+      "tip": "Với anh chị em trong gia đình, người Mỹ ưu tiên nói 'my oldest brother / youngest sister' thay vì 'eldest' (nghe hơi cổ hoặc mang phong cách Anh-Anh)."
+    },
+    {
+      "id": "sup_order_0032",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "possessive_no_the",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "hardest",
+        "budget",
+        "our",
+        "is",
+        "annual",
+        "preparing",
+        "task",
+        "the"
+      ],
+      "a": "Preparing the annual budget is our hardest task.",
+      "altAnswers": [
+        "Our hardest task is preparing the annual budget.",
+        "Preparing our annual budget is the hardest task.",
+        "The hardest task is preparing our annual budget."
+      ],
+      "exp": "Chủ ngữ là cụm danh động từ 'Preparing the annual budget' (chia động từ số ít 'is'). Trước 'hardest task' khi đã có tính từ sở hữu 'our' thì KHÔNG thêm 'the' (vì 'our' và 'the' không đứng liền nhau).\nBạn cũng có thể đảo vị ngữ lên đầu câu hoặc đổi vị trí 'our' và 'the' ('Preparing our annual budget is the hardest task.').",
+      "trans": "Lập ngân sách hằng năm là nhiệm vụ khó nhất của chúng tôi."
+    },
+    {
+      "id": "sup_order_0033",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "possessive_no_the",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "came",
+        "night",
+        "latest",
+        "last",
+        "her",
+        "out",
+        "album",
+        "Thursday"
+      ],
+      "a": "Her latest album came out last Thursday night.",
+      "altAnswers": [
+        "Last Thursday night, her latest album came out."
+      ],
+      "exp": "'Her latest album' không có 'the' vì đã có tính từ sở hữu 'her'. Cụm động từ 'come out' (quá khứ: 'came out') nghĩa là 'ra mắt / phát hành' (album, phim, sách).\nTránh tách cụm 'last Thursday night' khi đặt cuối hoặc đầu câu.",
+      "trans": "Album mới nhất của cô ấy đã phát hành vào tối thứ Năm tuần trước.",
+      "tip": "Cụm 'come out' tự nhiên hơn nhiều so với 'be released' khi trò chuyện đời thường về phim ảnh hay âm nhạc: \"When does the new season come out?\""
+    },
+    {
+      "id": "sup_order_0034",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "in_vs_of",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "Saigon",
+        "traffic",
+        "that",
+        "worst",
+        "in",
+        "has",
+        "the",
+        "intersection"
+      ],
+      "a": "That intersection has the worst traffic in Saigon.",
+      "altAnswers": [
+        "In Saigon, that intersection has the worst traffic.",
+        "That intersection in Saigon has the worst traffic."
+      ],
+      "exp": "Trước tên thành phố ('Saigon'), dùng giới từ 'in' sau so sánh nhất ('the worst traffic in Saigon'), không dùng 'of'. 'Traffic' là danh từ không đếm được nên không có 'a' hay '-s'.\nCó thể đưa 'In Saigon,' lên đầu câu để nhấn mạnh địa điểm.",
+      "trans": "Ngã tư đó có tình trạng kẹt xe tệ nhất ở Sài Gòn.",
+      "tip": "Nói về ngã tư / giao lộ, người Mỹ dùng 'intersection' (nhấn âm 3: /ˌɪntərˈsekʃən/), rất hữu ích khi mô tả đường đi và kẹt xe."
+    },
+    {
+      "id": "sup_order_0035",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "in_vs_of",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "spring",
+        "Saturday",
+        "of",
+        "warmest",
+        "was",
+        "the",
+        "afternoon",
+        "that",
+        "the"
+      ],
+      "a": "That Saturday was the warmest afternoon of the spring.",
+      "altAnswers": [
+        "The warmest afternoon of the spring was that Saturday.",
+        "That Saturday afternoon was the warmest of the spring."
+      ],
+      "exp": "Trước khoảng thời gian xác định ('the spring', 'the year', 'the week'), dùng giới từ 'of' sau so sánh nhất -> 'of the spring'. 'Warm' (1 âm tiết) -> 'the warmest'.\nHai từ 'the' lần lượt đi với 'the warmest afternoon' và 'the spring'.",
+      "trans": "Thứ Bảy đó là buổi chiều ấm áp nhất của mùa xuân."
+    },
+    {
+      "id": "sup_order_0036",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "in_vs_of",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "national",
+        "on",
+        "youngest",
+        "is",
+        "Maya",
+        "the",
+        "team",
+        "swimmer",
+        "the"
+      ],
+      "a": "Maya is the youngest swimmer on the national team.",
+      "altAnswers": [
+        "The youngest swimmer on the national team is Maya.",
+        "On the national team, Maya is the youngest swimmer.",
+        "On the national team, the youngest swimmer is Maya."
+      ],
+      "exp": "Thành viên trong một đội thể thao đi với giới từ 'on' ('on the national team'). 'Young' (1 âm tiết) -> 'the youngest'.\nChú ý hai từ 'the' đứng trước 'youngest swimmer' và 'national team'.",
+      "trans": "Maya là vận động viên bơi lội trẻ nhất trong đội tuyển quốc gia."
+    },
+    {
+      "id": "sup_order_0037",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "in_vs_of",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "four",
+        "tallest",
+        "of",
+        "is",
+        "cousins",
+        "all",
+        "David",
+        "the"
+      ],
+      "a": "David is the tallest of all four cousins.",
+      "altAnswers": [
+        "Of all four cousins, David is the tallest.",
+        "The tallest of all four cousins is David."
+      ],
+      "exp": "Khi so sánh với một tập hợp đếm được số nhiều (4 người anh em họ -> từ 3 trở lên), dùng 'of' -> 'of all four cousins'.\nCó thể bỏ danh từ sau 'the tallest' vì đã rõ nghĩa từ 'cousins' phía sau; cũng có thể đảo 'Of all four cousins,' lên đầu câu.",
+      "trans": "David là người cao nhất trong cả bốn anh chị em họ."
+    },
+    {
+      "id": "sup_order_0038",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "one_of_the_plural",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "soups",
+        "of",
+        "in",
+        "one",
+        "is",
+        "pho",
+        "Vietnam",
+        "the",
+        "best"
+      ],
+      "a": "Pho is one of the best soups in Vietnam.",
+      "altAnswers": [
+        "One of the best soups in Vietnam is pho.",
+        "In Vietnam, pho is one of the best soups.",
+        "In Vietnam, one of the best soups is pho."
+      ],
+      "exp": "Cấu trúc 'one of the + so sánh nhất + danh từ số nhiều': 'one of the best soups' (nhớ thêm '-s' vào 'soups'!). Sau đó dùng 'in Vietnam' để chỉ quốc gia.\nĐừng bỏ 's' thành 'one of the best soup' — đây là lỗi phổ biến nhất của người học tiếng Anh tại Việt Nam.",
+      "trans": "Phở là một trong những món nước ngon nhất ở Việt Nam.",
+      "tip": "Khi nói 'one of the', người Mỹ hay nối âm rất nhanh thành /wʌn əv ðə/ (thậm chí nhẹ âm /v/: /wʌn ə ðə/) rồi nhấn mạnh vào 'BEST SOUPS'."
+    },
+    {
+      "id": "sup_order_0039",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "one_of_the_plural",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "in",
+        "safest",
+        "one",
+        "Nang",
+        "the",
+        "is",
+        "cities",
+        "of",
+        "Da",
+        "Vietnam"
+      ],
+      "a": "Da Nang is one of the safest cities in Vietnam.",
+      "altAnswers": [
+        "One of the safest cities in Vietnam is Da Nang.",
+        "In Vietnam, Da Nang is one of the safest cities.",
+        "In Vietnam, one of the safest cities is Da Nang."
+      ],
+      "exp": "Áp dụng 'one of the + so sánh nhất + danh từ số nhiều': 'one of the safest cities' ('city' -> 'cities'). 'Safe' tận cùng bằng '-e' nên chỉ thêm '-st'.\nGiới từ 'in' dùng trước tên quốc gia 'Vietnam'.",
+      "trans": "Đà Nẵng là một trong những thành phố an toàn nhất ở Việt Nam."
+    },
+    {
+      "id": "sup_order_0040",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "ever_present_perf",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "ever",
+        "essay",
+        "I've",
+        "that",
+        "longest",
+        "written",
+        "is",
+        "the"
+      ],
+      "a": "That is the longest essay I've ever written.",
+      "exp": "Mẫu kể trải nghiệm kinh điển: That is + the + Adj-est + noun + I've ever + V3. 'Write' có V3 là 'written'.\nLưu ý vị trí 'ever': luôn đứng giữa 'I've' (= I have) và 'written'.",
+      "trans": "Đó là bài luận dài nhất mà tôi từng viết.",
+      "tip": "Từ 'written' trong tiếng Mỹ hay có âm /t/ chặn họng nhẹ (glottal stop), đọc gọn thành /ˈrɪʔn/ hoặc /ˈrɪtən/."
+    },
+    {
+      "id": "sup_order_0041",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "wh_question",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "rain",
+        "month",
+        "heaviest",
+        "to",
+        "Hue",
+        "brings",
+        "the",
+        "which",
+        "?"
+      ],
+      "a": "Which month brings the heaviest rain to Hue?",
+      "exp": "Câu hỏi chủ ngữ (subject question) với 'Which month' không cần trợ động từ 'does' — động từ 'brings' chia trực tiếp theo số ít! 'Heavy' đổi 'y' -> 'i' rồi thêm '-est' -> 'the heaviest'.\nCụm 'bring [cái gì] to [nơi nào]' đặt 'the heaviest rain' trước 'to Hue'.",
+      "trans": "Tháng nào mang lại lượng mưa lớn nhất cho Huế?"
+    },
+    {
+      "id": "sup_order_0042",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "superlative_adv",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "practice",
+        "fastest",
+        "yesterday's",
+        "ran",
+        "during",
+        "Leo",
+        "morning",
+        "the"
+      ],
+      "a": "Leo ran the fastest during yesterday's morning practice.",
+      "altAnswers": [
+        "During yesterday's morning practice, Leo ran the fastest."
+      ],
+      "exp": "'Fast' vừa là tính từ vừa là trạng từ (KHÔNG có từ 'fastly'), nên so sánh nhất của trạng từ là '(the) fastest' đứng ngay sau động từ 'ran'.\nSở hữu cách 'yesterday's' bổ nghĩa cho cụm 'morning practice' (buổi tập sáng hôm qua).",
+      "trans": "Leo đã chạy nhanh nhất trong buổi tập sáng hôm qua."
+    },
+    {
+      "id": "sup_order_0043",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "emphatic_ordinal",
+      "context": "daily_life",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "get",
+        "by",
+        "way",
+        "fastest",
+        "downtown",
+        "is",
+        "subway",
+        "far",
+        "the",
+        "to",
+        "the"
+      ],
+      "a": "The subway is by far the fastest way to get downtown.",
+      "altAnswers": [
+        "By far the fastest way to get downtown is the subway."
+      ],
+      "exp": "'By far' đứng ngay trước 'the fastest' để nhấn mạnh mức độ vượt trội ('nhanh hơn hẳn'). Sau 'way' dùng 'to + V' ('to get downtown').\nLưu ý 'downtown' là trạng từ chỉ hướng nên KHÔNG dùng 'to' trước nó ('get downtown', không phải 'get to downtown').",
+      "trans": "Tàu điện ngầm chắc chắn là cách nhanh hơn hẳn để vào khu trung tâm.",
+      "tip": "Nhớ bỏ 'to' trước 'downtown' và 'home': 'get downtown', 'go downtown', 'drive downtown' — lỗi thêm 'to' cực phổ biến với người mới học!"
+    },
+    {
+      "id": "sup_order_0044",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "emphatic_ordinal",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "largest",
+        "on",
+        "building",
+        "science",
+        "is",
+        "campus",
+        "second",
+        "the",
+        "library",
+        "the"
+      ],
+      "a": "The science library is the second largest building on campus.",
+      "altAnswers": [
+        "The second largest building on campus is the science library.",
+        "On campus, the science library is the second largest building.",
+        "On campus, the second largest building is the science library."
+      ],
+      "exp": "Cấu trúc xếp hạng: the + số thứ tự ('second') + so sánh nhất ('largest') + danh từ ('building'). Giới từ đi với 'campus' luôn là 'on campus' (không có 'the').\nCũng có thể đảo 'The second largest building on campus is...' hoặc đưa 'On campus,' lên đầu câu.",
+      "trans": "Thư viện khoa học là tòa nhà lớn thứ hai trong khuôn viên trường.",
+      "tip": "Khi nói về đời sống đại học ở Mỹ, luôn dùng 'on campus' (trong khuôn viên trường) và 'off campus' (ngoài trường), không dùng 'in campus'."
+    },
+    {
+      "id": "sup_order_0045",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "emphatic_ordinal",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "trip",
+        "easily",
+        "Dalat",
+        "best",
+        "to",
+        "this",
+        "going",
+        "year",
+        "weekend",
+        "was",
+        "the"
+      ],
+      "a": "Going to Dalat was easily the best weekend trip this year.",
+      "altAnswers": [
+        "Easily the best weekend trip this year was going to Dalat.",
+        "This year, going to Dalat was easily the best weekend trip.",
+        "Going to Dalat this year was easily the best weekend trip."
+      ],
+      "exp": "Cụm danh động từ 'Going to Dalat' làm chủ ngữ số ít -> 'was'. Trạng từ 'easily' đặt ngay trước 'the best' để nhấn mạnh nghĩa 'chắc chắn là nhất'.\nTrật tự cuối câu: 'the best weekend trip' + 'this year'.",
+      "trans": "Đi Đà Lạt chắc chắn là chuyến đi chơi cuối tuần tuyệt nhất năm nay."
+    },
+    {
+      "id": "sup_order_0046",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "one_of_the_plural",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "coats",
+        "February",
+        "buy",
+        "best",
+        "times",
+        "one",
+        "winter",
+        "to",
+        "is",
+        "of",
+        "the"
+      ],
+      "a": "One of the best times to buy winter coats is February.",
+      "altAnswers": [
+        "February is one of the best times to buy winter coats."
+      ],
+      "exp": "Chủ ngữ là 'One of the best times to buy winter coats' — lưu ý 'times' ở số nhiều (sau 'one of the'), nhưng động từ chính là 'is' (chia số ít theo 'One'!).\nHoàn toàn tự nhiên khi đảo 'February' lên đầu câu.",
+      "trans": "Một trong những thời điểm tốt nhất để mua áo khoác mùa đông là tháng Hai.",
+      "tip": "Mẹo mua sắm & phát âm ở Mỹ: nhiều người Mỹ đọc 'February' thành /ˈfebjuˌeri/ (lướt chữ 'r' đầu), dù cách đọc chuẩn đầy đủ là /ˈfebruˌeri/."
+    },
+    {
+      "id": "sup_order_0047",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "one_of_the_plural",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "for",
+        "a",
+        "tools",
+        "remote",
+        "most",
+        "calendar",
+        "useful",
+        "is",
+        "one",
+        "teams",
+        "of",
+        "shared",
+        "the"
+      ],
+      "a": "One of the most useful tools for remote teams is a shared calendar.",
+      "altAnswers": [
+        "A shared calendar is one of the most useful tools for remote teams.",
+        "For remote teams, a shared calendar is one of the most useful tools.",
+        "For remote teams, one of the most useful tools is a shared calendar."
+      ],
+      "exp": "Kết hợp 'one of the most useful + danh từ số nhiều (tools)' với động từ số ít 'is' (chia theo 'One'). 'Useful' là tính từ 2 âm tiết đuôi '-ful' nên luôn dùng 'the most useful' (không có 'usefulest').\nCả 'a shared calendar' và 'For remote teams,' đều có thể đảo lên đầu câu.",
+      "trans": "Một trong những công cụ hữu ích nhất cho các nhóm làm việc từ xa là lịch dùng chung."
+    },
+    {
+      "id": "sup_order_0048",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "ever_present_perf",
+      "context": "family_friends",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "he's",
+        "for",
+        "dinner",
+        "was",
+        "ever",
+        "surprise",
+        "done",
+        "throwing",
+        "kindest",
+        "Mom",
+        "that",
+        "the",
+        "thing"
+      ],
+      "a": "Throwing that surprise dinner for Mom was the kindest thing he's ever done.",
+      "altAnswers": [
+        "Throwing that surprise dinner was the kindest thing he's ever done for Mom.",
+        "The kindest thing he's ever done was throwing that surprise dinner for Mom.",
+        "The kindest thing he's ever done for Mom was throwing that surprise dinner."
+      ],
+      "exp": "Động từ 'throw' đi với tiệc/bữa tối nghĩa là 'tổ chức' ('throw a surprise dinner'). Cụm 'he's ever done' (= he has ever done) bổ nghĩa cho 'the kindest thing'.\nCụm 'for Mom' có thể gắn sau 'dinner' hoặc chuyển ra sau 'done' đều đúng và tự nhiên!",
+      "trans": "Tổ chức bữa tối bất ngờ đó cho mẹ là điều tử tế nhất mà anh ấy từng làm.",
+      "tip": "Người Mỹ rất hay dùng 'throw a party / throw a dinner' (tổ chức tiệc) — nghe ấm áp và đời thường hơn nhiều so với 'organize a party'."
+    },
+    {
+      "id": "sup_order_0049",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "ever_present_perf",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "life",
+        "seen",
+        "inspiring",
+        "is",
+        "about",
+        "ever",
+        "most",
+        "ocean",
+        "film",
+        "documentary",
+        "I've",
+        "that",
+        "the"
+      ],
+      "a": "That documentary about ocean life is the most inspiring film I've ever seen.",
+      "altAnswers": [
+        "The most inspiring film I've ever seen is that documentary about ocean life.",
+        "That film about ocean life is the most inspiring documentary I've ever seen.",
+        "The most inspiring documentary I've ever seen is that film about ocean life."
+      ],
+      "exp": "Chủ ngữ đầy đủ 'That documentary about ocean life' nối với vị ngữ 'is the most inspiring film I've ever seen'. Tính từ đuôi '-ing' ('inspiring') luôn dùng 'the most'.\nCó thể đảo mệnh đề so sánh nhất lên đầu để tăng sức nhấn mạnh.",
+      "trans": "Bộ phim tài liệu về đời sống đại dương đó là bộ phim truyền cảm hứng nhất mà tôi từng xem."
+    },
+    {
+      "id": "sup_order_0050",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "superlative_adv",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "hardest",
+        "tournament",
+        "athletes",
+        "before",
+        "of",
+        "trains",
+        "all",
+        "the",
+        "Elena",
+        "every",
+        "out",
+        "the"
+      ],
+      "a": "Out of all the athletes, Elena trains the hardest before every tournament.",
+      "altAnswers": [
+        "Elena trains the hardest before every tournament out of all the athletes.",
+        "Elena trains the hardest out of all the athletes before every tournament.",
+        "Before every tournament, Elena trains the hardest out of all the athletes."
+      ],
+      "exp": "'Out of all the athletes,' đặt ở đầu câu (có dấu phẩy) để mở phạm vi so sánh. Trạng từ 'hard' (chăm chỉ) có dạng so sánh nhất là '(the) hardest' — KHÔNG nhầm với 'hardly' (hầu như không)!\nCụm 'before every tournament' và 'out of all the athletes' đều có thể thay đổi vị trí linh hoạt.",
+      "trans": "Trong số tất cả các vận động viên, Elena là người tập luyện chăm chỉ nhất trước mỗi giải đấu.",
+      "tip": "Cẩn thận bẫy 'hard' vs 'hardly': 'trains the hardest' = tập chăm nhất; còn 'hardly trains' = hầu như không tập!"
+    }
+  ]
+}

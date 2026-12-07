@@ -1,0 +1,1365 @@
+/**
+ * renderer.js — Safe, XSS-proof DOM rendering for Be Heard | Grammar Master.
+ * Strict escapeHtml() everywhere, zero inline event handlers, DocumentFragment batching.
+ */
+
+import { isMiniDialogue, MODE_ORDER } from './quiz-engine.js';
+
+const LETTERS = ['A', 'B', 'C', 'D'];
+
+export const MODE_META_VI = Object.freeze({
+  mc: { icon: '📝', label: 'Trắc nghiệm', en: 'Multiple Choice', desc: 'Chọn 1 đáp án đúng nhất cho chỗ trống' },
+  order: { icon: '🧩', label: 'Sắp xếp câu', en: 'Sentence Order', desc: 'Chạm từng từ theo đúng trật tự câu' },
+  fill: { icon: '✍️', label: 'Điền từ', en: 'Fill in the Blank', desc: 'Tự gõ dạng từ đúng theo gợi ý' },
+  error: { icon: '🔍', label: 'Tìm lỗi sai', en: 'Error Identification', desc: 'Chọn vị trí sai [A]–[D] trong câu' },
+});
+
+export const DIFF_META_VI = Object.freeze({
+  easy: { label: 'Dễ', cefr: 'A1', cls: 'diff-easy' },
+  medium: { label: 'Vừa', cefr: 'A2', cls: 'diff-medium' },
+  hard: { label: 'Khó', cefr: 'B1', cls: 'diff-hard' },
+});
+
+const POS_VI = Object.freeze({
+  noun: 'noun (danh từ)',
+  verb: 'verb (động từ)',
+  adjective: 'adj (tính từ)',
+  adverb: 'adv (trạng từ)',
+});
+
+export function escapeHtml(value) {
+  return String(value ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+export function formatDuration(seconds) {
+  const safe = Math.max(0, Math.floor(Number(seconds) || 0));
+  const hrs = Math.floor(safe / 3600);
+  const mins = Math.floor((safe % 3600) / 60);
+  const secs = safe % 60;
+  const pad = (n) => String(n).padStart(2, '0');
+  return hrs > 0 ? `${hrs}:${pad(mins)}:${pad(secs)}` : `${pad(mins)}:${pad(secs)}`;
+}
+
+export function formatNumber(n) {
+  return Number(n || 0).toLocaleString('vi-VN');
+}
+
+function formatDateTimeVi(isoStr) {
+  try {
+    const d = new Date(isoStr);
+    if (Number.isNaN(d.getTime())) return '—';
+    return d.toLocaleString('vi-VN', {
+      day: '2-digit',
+      month: '2-digit',
+      year: '2-digit',
+      hour: '2-digit',
+      minute: '2-digit',
+    });
+  } catch {
+    return '—';
+  }
+}
+
+export function estimateTopicModePool(modeMeta, settings, progress, topicId, mode, totalContexts = 10) {
+  if (!modeMeta || modeMeta.available === false) {
+    return { count: 0, isApprox: false };
+  }
+
+  if (settings.poolStrategy === 'mistakes_only') {
+    const wrongMap = (progress && progress.wrong) || {};
+    let count = 0;
+    for (const info of Object.values(wrongMap)) {
+      if (info && info.tag === topicId && info.type === mode) count += 1;
+    }
+    return { count, isApprox: false };
+  }
+
+  const total = Number(modeMeta.count) || 0;
+  if (total === 0) return { count: 0, isApprox: false };
+
+  const activeDiffs =
+    Array.isArray(settings.difficulties) && settings.difficulties.length > 0
+      ? settings.difficulties
+      : ['easy', 'medium', 'hard'];
+  const hasDiffFilter = activeDiffs.length < 3;
+  const diffCount = hasDiffFilter
+    ? activeDiffs.reduce((sum, d) => sum + Number(modeMeta.difficulties?.[d] || 0), 0)
+    : total;
+
+  const selectedCtx = Array.isArray(settings.selectedContexts) ? settings.selectedContexts : [];
+  const hasCtxFilter = selectedCtx.length > 0 && selectedCtx.length < totalContexts;
+  const ctxCount = hasCtxFilter
+    ? selectedCtx.reduce((sum, c) => sum + Number(modeMeta.contexts?.[c] || 0), 0)
+    : total;
+
+  const dlg = settings.dialogueFilter || 'all';
+  let hasDlgFilter = false;
+  let dlgCount = total;
+  if (dlg === 'dialogue') {
+    if (mode === 'order' || mode === 'error') {
+      return { count: 0, isApprox: false };
+    }
+    hasDlgFilter = true;
+    dlgCount = Number(modeMeta.miniDialogues || 0);
+  } else if (dlg === 'single') {
+    if (mode === 'mc' || mode === 'fill') {
+      hasDlgFilter = true;
+      dlgCount = Math.max(0, total - Number(modeMeta.miniDialogues || 0));
+    }
+  }
+
+  const activeFilterCount =
+    (hasDiffFilter ? 1 : 0) + (hasCtxFilter ? 1 : 0) + (hasDlgFilter ? 1 : 0);
+
+  if (activeFilterCount === 0) return { count: total, isApprox: false };
+  if (activeFilterCount === 1) {
+    if (hasDiffFilter) return { count: diffCount, isApprox: false };
+    if (hasCtxFilter) return { count: ctxCount, isApprox: false };
+    return { count: dlgCount, isApprox: false };
+  }
+
+  const minBound = Math.min(diffCount, ctxCount, dlgCount);
+  if (minBound === 0) return { count: 0, isApprox: false };
+  const est = Math.round(total * (diffCount / total) * (ctxCount / total) * (dlgCount / total));
+  return { count: Math.max(0, Math.min(minBound, est)), isApprox: true };
+}
+
+export function computeTopicCoverage(topic, progress) {
+  const seenMap = (progress && progress.seen) || {};
+  let seen = 0;
+  let total = 0;
+  for (const m of MODE_ORDER) {
+    const meta = topic.modes?.[m];
+    if (!meta || meta.available === false) continue;
+    const modeTotal = Number(meta.count) || 0;
+    total += modeTotal;
+    const modeSeen = Array.isArray(seenMap[`${topic.id}:${m}`])
+      ? seenMap[`${topic.id}:${m}`].length
+      : 0;
+    seen += Math.min(modeSeen, modeTotal);
+  }
+  const pct = total === 0 ? 0 : Math.round((seen / total) * 100);
+  return { seen, total, pct };
+}
+
+function htmlToElement(html) {
+  const tpl = document.createElement('template');
+  tpl.innerHTML = html.trim();
+  return tpl.content.firstElementChild;
+}
+
+/* ==================== SETUP VIEW RENDERERS ==================== */
+
+export function renderTopicsByCategory(container, { manifest, settings, progress, searchQuery }) {
+  container.textContent = '';
+  if (!manifest || !Array.isArray(manifest.topics)) return;
+
+  const query = String(searchQuery || '').trim().toLowerCase();
+  const selectedSet = new Set(settings.selectedTopics || []);
+  const enabledModes =
+    Array.isArray(settings.enabledModes) && settings.enabledModes.length > 0
+      ? settings.enabledModes
+      : MODE_ORDER;
+  const totalContexts = Array.isArray(manifest.contexts) ? manifest.contexts.length : 10;
+
+  const frag = document.createDocumentFragment();
+  let visibleCount = 0;
+
+  const categories = Array.isArray(manifest.categories) ? manifest.categories : [];
+  for (const cat of categories) {
+    const catTopics = manifest.topics.filter((t) => t.category === cat.id);
+    const filteredTopics = query
+      ? catTopics.filter((t) => {
+          const hay = `${t.name} ${t.nameVi} ${t.level} ${t.id}`.toLowerCase();
+          return hay.includes(query);
+        })
+      : catTopics;
+
+    if (filteredTopics.length === 0) continue;
+    visibleCount += filteredTopics.length;
+
+    const selectedInCat = catTopics.filter((t) => selectedSet.has(t.id)).length;
+    const allSelectedInCat = selectedInCat === catTopics.length && catTopics.length > 0;
+
+    const section = document.createElement('div');
+    section.className = 'topic-category';
+    section.innerHTML = `
+      <div class="topic-cat-header">
+        <div class="topic-cat-title">
+          <span class="cat-name-vi">${escapeHtml(cat.nameVi)}</span>
+          <span class="cat-name-en">${escapeHtml(cat.name)}</span>
+          <span class="cat-count-pill">${selectedInCat}/${catTopics.length}</span>
+        </div>
+        <button
+          type="button"
+          class="btn-link-sm"
+          data-action="toggle-category"
+          data-category="${escapeHtml(cat.id)}"
+        >${allSelectedInCat ? 'Bỏ chọn nhóm' : 'Chọn cả nhóm'}</button>
+      </div>
+      <div class="topic-grid"></div>
+    `;
+
+    const grid = section.querySelector('.topic-grid');
+    for (const topic of filteredTopics) {
+      const isSelected = selectedSet.has(topic.id);
+      const cov = computeTopicCoverage(topic, progress);
+      const st = progress?.topicStats?.[topic.id];
+      const hasAcc = st && st.total > 0;
+      const accPct = hasAcc ? Math.round((st.correct / st.total) * 100) : null;
+
+      let availSum = 0;
+      let anyApprox = false;
+      for (const m of enabledModes) {
+        const res = estimateTopicModePool(
+          topic.modes?.[m],
+          settings,
+          progress,
+          topic.id,
+          m,
+          totalContexts
+        );
+        availSum += res.count;
+        if (res.isApprox) anyApprox = true;
+      }
+
+      const targetTotal = Number(topic.targetCount) || 2000;
+      const bankTooltip = `Hiện có ${formatNumber(topic.count)} / ${formatNumber(targetTotal)} câu mục tiêu dài hạn`;
+      const availLabel = `${anyApprox ? '~' : ''}${availSum} câu`;
+      const isWeak = accPct !== null && accPct < 60;
+
+      const card = htmlToElement(`
+        <label class="topic-card ${isSelected ? 'is-selected' : ''} ${isWeak ? 'is-weak-topic' : ''}" title="${escapeHtml(bankTooltip)}">
+          <input
+            type="checkbox"
+            class="topic-checkbox"
+            data-action="toggle-topic"
+            data-topic="${escapeHtml(topic.id)}"
+            ${isSelected ? 'checked' : ''}
+          >
+          <div class="topic-card-body">
+            <div class="topic-card-top">
+              <span class="level-pill level-${escapeHtml(String(topic.level || 'A1').toLowerCase())}">${escapeHtml(topic.level)}</span>
+              <span class="avail-pill ${availSum === 0 ? 'is-empty' : ''}">${escapeHtml(availLabel)}</span>
+            </div>
+            <div class="topic-name-en">${escapeHtml(topic.name)}</div>
+            <div class="topic-name-vi">${escapeHtml(topic.nameVi)}</div>
+            <div class="topic-meta-row">
+              <span class="topic-seen-text">Đã làm ${cov.seen}/${cov.total}</span>
+              ${
+                accPct !== null
+                  ? `<span class="topic-acc-pill ${accPct < 60 ? 'is-low' : accPct >= 80 ? 'is-high' : ''}">${accPct}% đúng</span>`
+                  : `<span class="topic-bank-hint">${topic.count}/${formatNumber(targetTotal)}</span>`
+              }
+            </div>
+            <div class="mini-bar" aria-hidden="true">
+              <div class="mini-bar-fill" style="width: ${cov.pct}%"></div>
+            </div>
+          </div>
+        </label>
+      `);
+      grid.appendChild(card);
+    }
+
+    frag.appendChild(section);
+  }
+
+  if (visibleCount === 0) {
+    frag.appendChild(
+      htmlToElement(`
+        <div class="empty-inline">
+          Không tìm thấy chủ đề phù hợp với "<strong>${escapeHtml(searchQuery)}</strong>".
+        </div>
+      `)
+    );
+  }
+
+  container.appendChild(frag);
+}
+
+export function renderModeCards(container, { settings, manifest, progress }) {
+  container.textContent = '';
+  const enabledSet = new Set(settings.enabledModes || []);
+  const selectedTopics = settings.selectedTopics || [];
+  const topicMap = new Map((manifest?.topics || []).map((t) => [t.id, t]));
+  const totalContexts = Array.isArray(manifest?.contexts) ? manifest.contexts.length : 10;
+
+  const frag = document.createDocumentFragment();
+  for (const mode of MODE_ORDER) {
+    const info = MODE_META_VI[mode];
+    const isEnabled = enabledSet.has(mode);
+
+    let modeAvail = 0;
+    let approx = false;
+    for (const tid of selectedTopics) {
+      const t = topicMap.get(tid);
+      if (!t) continue;
+      const est = estimateTopicModePool(t.modes?.[mode], settings, progress, tid, mode, totalContexts);
+      modeAvail += est.count;
+      if (est.isApprox) approx = true;
+    }
+
+    const card = htmlToElement(`
+      <label class="mode-card ${isEnabled ? 'is-selected' : ''}">
+        <input
+          type="checkbox"
+          class="mode-checkbox"
+          data-action="toggle-mode"
+          data-mode="${escapeHtml(mode)}"
+          ${isEnabled ? 'checked' : ''}
+        >
+        <div class="mode-card-icon" aria-hidden="true">${info.icon}</div>
+        <div class="mode-card-content">
+          <div class="mode-card-title">${escapeHtml(info.label)}</div>
+          <div class="mode-card-en">${escapeHtml(info.en)}</div>
+          <div class="mode-card-desc">${escapeHtml(info.desc)}</div>
+          <span class="mode-avail-badge ${modeAvail === 0 && selectedTopics.length > 0 ? 'is-zero' : ''}">
+            ${selectedTopics.length === 0 ? 'Chọn chủ đề' : `${approx ? '~' : ''}${modeAvail} câu sẵn sàng`}
+          </span>
+        </div>
+      </label>
+    `);
+    frag.appendChild(card);
+  }
+
+  container.appendChild(frag);
+}
+
+export function renderCountControls(container, { settings, modeQuotas }) {
+  container.textContent = '';
+  const enabledModes = MODE_ORDER.filter((m) => (settings.enabledModes || []).includes(m));
+  const frag = document.createDocumentFragment();
+
+  if (enabledModes.length === 0) {
+    frag.appendChild(
+      htmlToElement('<div class="empty-inline">Hãy bật ít nhất 1 thể loại bài tập để chỉnh số câu.</div>')
+    );
+    container.appendChild(frag);
+    return;
+  }
+
+  if (settings.countMode === 'per_mode') {
+    const list = document.createElement('div');
+    list.className = 'per-mode-grid';
+    for (const mode of enabledModes) {
+      const info = MODE_META_VI[mode];
+      const val = Number(settings.perModeCounts?.[mode]) || 10;
+      list.appendChild(
+        htmlToElement(`
+          <div class="count-row">
+            <div class="count-row-label">
+              <span>${info.icon} <strong>${escapeHtml(info.label)}</strong></span>
+              <input
+                type="number"
+                class="num-input"
+                min="1"
+                max="200"
+                value="${val}"
+                aria-label="Số câu ${escapeHtml(info.label)}"
+                data-action="per-mode-input"
+                data-mode="${escapeHtml(mode)}"
+              >
+            </div>
+            <input
+              type="range"
+              class="range-slider"
+              min="1"
+              max="50"
+              value="${Math.min(50, val)}"
+              aria-label="Thanh trượt số câu ${escapeHtml(info.label)}"
+              data-action="per-mode-slider"
+              data-mode="${escapeHtml(mode)}"
+            >
+          </div>
+        `)
+      );
+    }
+    frag.appendChild(list);
+  } else {
+    const val = Number(settings.totalCount) || 20;
+    const splitSummary = enabledModes
+      .map((m) => `${MODE_META_VI[m].icon} ${MODE_META_VI[m].label}: ${modeQuotas[m] || 0}`)
+      .join(' · ');
+
+    frag.appendChild(
+      htmlToElement(`
+        <div class="total-count-box">
+          <div class="count-row-label">
+            <span><strong>Tổng số câu tối đa</strong> (tự chia đều cho ${enabledModes.length} dạng)</span>
+            <input
+              type="number"
+              class="num-input"
+              min="1"
+              max="800"
+              value="${val}"
+              aria-label="Tổng số câu tối đa"
+              data-action="total-count-input"
+            >
+          </div>
+          <input
+            type="range"
+            class="range-slider"
+            min="4"
+            max="120"
+            value="${Math.min(120, Math.max(4, val))}"
+            aria-label="Thanh trượt tổng số câu"
+            data-action="total-count-slider"
+          >
+          <div class="split-preview">Phân bổ dự kiến: ${escapeHtml(splitSummary)}</div>
+        </div>
+      `)
+    );
+  }
+
+  container.appendChild(frag);
+}
+
+export function renderContextPills(container, { manifest, settings }) {
+  container.textContent = '';
+  const contexts = Array.isArray(manifest?.contexts) ? manifest.contexts : [];
+  const selectedSet = new Set(settings.selectedContexts || []);
+  const isAll = selectedSet.size === 0;
+
+  const frag = document.createDocumentFragment();
+  frag.appendChild(
+    htmlToElement(`
+      <button
+        type="button"
+        class="filter-pill ${isAll ? 'is-active' : ''}"
+        data-action="clear-contexts"
+      >Tất cả (${contexts.length})</button>
+    `)
+  );
+
+  for (const ctx of contexts) {
+    const active = selectedSet.has(ctx.id);
+    frag.appendChild(
+      htmlToElement(`
+        <button
+          type="button"
+          class="filter-pill ${active ? 'is-active' : ''}"
+          data-action="toggle-context"
+          data-context="${escapeHtml(ctx.id)}"
+          title="${escapeHtml(ctx.name)}"
+        >${escapeHtml(ctx.nameVi)}</button>
+      `)
+    );
+  }
+
+  container.appendChild(frag);
+}
+
+export function renderSummaryBar(container, { summary, settings }) {
+  container.textContent = '';
+  const {
+    topicCount,
+    modeCount,
+    plannedTotal,
+    estimatedPool,
+    isApprox,
+    unseenRemaining,
+    errorMsg,
+    warnings,
+  } = summary;
+
+  const poolStr = `${isApprox ? '~' : ''}${formatNumber(estimatedPool)}`;
+
+  const box = htmlToElement(`
+    <div class="summary-bar-inner">
+      <div class="summary-stats">
+        <div class="summary-stat">
+          <span class="summary-stat-val">${topicCount}</span>
+          <span class="summary-stat-lbl">Chủ đề</span>
+        </div>
+        <div class="summary-stat">
+          <span class="summary-stat-val">${modeCount}</span>
+          <span class="summary-stat-lbl">Thể loại</span>
+        </div>
+        <div class="summary-stat">
+          <span class="summary-stat-val">${plannedTotal}</span>
+          <span class="summary-stat-lbl">Câu dự kiến</span>
+        </div>
+        <div class="summary-stat">
+          <span class="summary-stat-val">${escapeHtml(poolStr)}</span>
+          <span class="summary-stat-lbl">Khả dụng</span>
+        </div>
+        <div class="summary-stat">
+          <span class="summary-stat-val">${formatNumber(unseenRemaining)}</span>
+          <span class="summary-stat-lbl">Câu mới chưa làm</span>
+        </div>
+      </div>
+      ${
+        errorMsg
+          ? `<div class="summary-alert is-error" role="alert">⚠️ ${escapeHtml(errorMsg)}</div>`
+          : ''
+      }
+      ${
+        !errorMsg && warnings.length > 0
+          ? `<div class="summary-alert is-warn">💡 ${warnings.map((w) => escapeHtml(w)).join(' • ')}</div>`
+          : ''
+      }
+      ${
+        !errorMsg && plannedTotal > 40 && settings.viewMode !== 'focus'
+          ? `<div class="summary-alert is-tip">✨ Đề dài (${plannedTotal} câu) — gợi ý bật <strong>Chế độ tập trung (Focus)</strong> trong Tùy chỉnh nâng cao để làm từng câu đỡ mỏi mắt!</div>`
+          : ''
+      }
+    </div>
+  `);
+  container.appendChild(box);
+}
+
+/* ==================== PROMPT & DIALOGUE FORMATTERS ==================== */
+
+function renderTextWithBlank(rawText, blankText = null, mode = 'mc') {
+  const parts = String(rawText || '').split('____');
+  if (parts.length === 1) return escapeHtml(rawText);
+
+  const blankHtml = blankText
+    ? `<span class="inline-blank is-filled">${escapeHtml(blankText)}</span>`
+    : `<span class="inline-blank ${mode === 'fill' ? 'is-fill-blank' : ''}" aria-label="chỗ trống">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>`;
+
+  return parts.map((p) => escapeHtml(p)).join(blankHtml);
+}
+
+function renderDialogueOrPrompt(rawText, blankText = null, mode = 'mc') {
+  const text = String(rawText || '');
+  if (isMiniDialogue({ q: text })) {
+    const lines = text.split(/\r?\n/).filter((l) => l.trim().length > 0);
+    const rows = lines
+      .map((line) => {
+        const m = line.match(/^\s*([AB]):\s*(.*)$/);
+        if (m) {
+          const speaker = m[1];
+          const body = renderTextWithBlank(m[2], blankText, mode);
+          return `
+            <div class="dialogue-line dialogue-${speaker.toLowerCase()}">
+              <span class="speaker-pill speaker-${speaker.toLowerCase()}">${speaker}</span>
+              <span class="dialogue-bubble">${body}</span>
+            </div>
+          `;
+        }
+        return `<div class="dialogue-line"><span class="dialogue-bubble">${renderTextWithBlank(line, blankText, mode)}</span></div>`;
+      })
+      .join('');
+    return `<div class="dialogue-box">${rows}</div>`;
+  }
+  return `<div class="q-prompt-text">${renderTextWithBlank(text, blankText, mode)}</div>`;
+}
+
+function renderMultilineTranslation(trans) {
+  const text = String(trans || '').trim();
+  if (!text) return '';
+  if (/^\s*A:\s+/m.test(text) && /\r?\n\s*B:\s+/m.test(text)) {
+    const lines = text.split(/\r?\n/).filter((l) => l.trim());
+    return lines
+      .map((line) => {
+        const m = line.match(/^\s*([AB]):\s*(.*)$/);
+        if (m) {
+          return `<div class="trans-line"><span class="trans-speaker">${escapeHtml(m[1])}:</span> ${escapeHtml(m[2])}</div>`;
+        }
+        return `<div class="trans-line">${escapeHtml(line)}</div>`;
+      })
+      .join('');
+  }
+  return `<span>${escapeHtml(text)}</span>`;
+}
+
+/**
+ * Safely parses Error Identification `[A:...]...[D:...]` into clickable inline underlined buttons.
+ * Zero raw interpolation of JSON text!
+ */
+function renderErrorSentence(item, selectedIdx, gradeResult, isLocked) {
+  const raw = String(item.q || '');
+  const regex = /\[([A-D]):([^\]]+)\]/g;
+  let lastIdx = 0;
+  let match;
+  const parts = [];
+
+  while ((match = regex.exec(raw)) !== null) {
+    if (match.index > lastIdx) {
+      parts.push(escapeHtml(raw.slice(lastIdx, match.index)));
+    }
+    const letter = match[1];
+    const slotText = match[2];
+    const idx = LETTERS.indexOf(letter);
+
+    let stateCls = '';
+    if (gradeResult) {
+      if (idx === gradeResult.expectedIndex) {
+        stateCls = 'is-correct';
+      } else if (idx === selectedIdx && !gradeResult.correct) {
+        stateCls = 'is-wrong';
+      }
+    } else if (idx === selectedIdx) {
+      stateCls = 'is-selected';
+    }
+
+    parts.push(
+      `<button type="button" class="err-slot ${stateCls}" data-action="select-option" data-qid="${escapeHtml(item.id)}" data-idx="${idx}" ${isLocked ? 'disabled' : ''} aria-pressed="${idx === selectedIdx ? 'true' : 'false'}"><span class="err-slot-tag">(${escapeHtml(letter)})</span><span class="err-slot-text">${escapeHtml(slotText)}</span></button>`
+    );
+    lastIdx = regex.lastIndex;
+  }
+
+  if (lastIdx < raw.length) {
+    parts.push(escapeHtml(raw.slice(lastIdx)));
+  }
+
+  return `<div class="error-sentence">${parts.join('')}</div>`;
+}
+
+/* ==================== QUESTION CARD RENDERER ==================== */
+
+function renderFeedbackHtml(item, gradeResult, settings) {
+  if (!gradeResult) return '';
+
+  let statusCls = 'feedback-wrong';
+  let statusIcon = '❌';
+  let statusTitle = 'Chưa đúng';
+
+  if (gradeResult.correct) {
+    statusCls = 'feedback-correct';
+    statusIcon = '✅';
+    statusTitle = 'Chính xác!';
+  } else if (gradeResult.unanswered) {
+    statusCls = 'feedback-skipped';
+    statusIcon = '⚪';
+    statusTitle = 'Chưa trả lời (bỏ trống)';
+  }
+
+  let answerHtml = '';
+  if (item.type === 'mc') {
+    if (!gradeResult.correct) {
+      const opts = item.displayOpts || item.opts || [];
+      const correctText = opts[gradeResult.expectedIndex] ?? '';
+      answerHtml = `<div class="fb-answer">Đáp án đúng: <strong>${escapeHtml(gradeResult.expectedLetter)}. ${escapeHtml(correctText)}</strong></div>`;
+    }
+  } else if (item.type === 'error') {
+    const opts = item.displayOpts || item.opts || [];
+    const wrongSeg = opts[gradeResult.expectedIndex] ?? '';
+    answerHtml = `
+      <div class="fb-error-fix">
+        <div class="fb-fix-row">
+          <span class="fb-fix-label">Sửa lỗi (${escapeHtml(gradeResult.expectedLetter)}):</span>
+          <span class="err-wrong-strike">${escapeHtml(wrongSeg)}</span>
+          <span class="err-arrow" aria-hidden="true">→</span>
+          <span class="err-right-pill">${escapeHtml(item.correction || '')}</span>
+        </div>
+        ${
+          item.correctedSentence
+            ? `<div class="fb-corrected-sentence"><strong>Câu đúng:</strong> ${escapeHtml(item.correctedSentence)}</div>`
+            : ''
+        }
+      </div>
+    `;
+  } else if (item.type === 'order') {
+    if (!gradeResult.correct) {
+      answerHtml = `<div class="fb-answer">Câu đúng: <strong>${escapeHtml(item.a)}</strong></div>`;
+    }
+    if (Array.isArray(item.altAnswers) && item.altAnswers.length > 0) {
+      answerHtml += `<div class="fb-alt">Cách sắp xếp khác hợp lệ: ${item.altAnswers.map((a) => `<code>${escapeHtml(a)}</code>`).join(' · ')}</div>`;
+    }
+  } else if (item.type === 'fill') {
+    if (!gradeResult.correct) {
+      answerHtml = `<div class="fb-answer">Đáp án đúng: <strong>${escapeHtml(item.a)}</strong></div>`;
+    }
+    if (Array.isArray(item.altAnswers) && item.altAnswers.length > 0) {
+      answerHtml += `<div class="fb-alt">Đáp án tương đương: ${item.altAnswers.map((a) => `<code>${escapeHtml(a)}</code>`).join(' · ')}</div>`;
+    }
+  }
+
+  const expHtml =
+    settings.showExplanation && item.exp
+      ? `<div class="fb-exp"><strong>📖 Giải thích:</strong> ${escapeHtml(item.exp)}</div>`
+      : '';
+
+  const transHtml = item.trans
+    ? `<div class="fb-trans"><strong>🇻🇳 Dịch nghĩa:</strong> ${renderMultilineTranslation(item.trans)}</div>`
+    : '';
+
+  const tipHtml =
+    settings.showSpeakingTip && item.tip
+      ? `<div class="fb-tip"><span class="fb-tip-badge">🗣️ Mẹo nói kiểu Mỹ:</span> ${escapeHtml(item.tip)}</div>`
+      : '';
+
+  return `
+    <div class="feedback-box ${statusCls}" role="status">
+      <div class="fb-header">
+        <span class="fb-icon" aria-hidden="true">${statusIcon}</span>
+        <span class="fb-title">${escapeHtml(statusTitle)}</span>
+      </div>
+      ${answerHtml}
+      ${expHtml}
+      ${transHtml}
+      ${tipHtml}
+    </div>
+  `;
+}
+
+export function buildQuestionCardElement({
+  item,
+  number,
+  total,
+  answer,
+  gradeResult,
+  settings,
+  topicMap,
+  contextMap,
+  isGraded,
+}) {
+  const isRevealed = Boolean(gradeResult);
+  const isLocked = isGraded || isRevealed;
+  const modeInfo = MODE_META_VI[item.type] || { icon: '❓', label: item.type };
+  const diffInfo = DIFF_META_VI[item.difficulty] || DIFF_META_VI.medium;
+  const topicMeta = topicMap.get(item.tag);
+  const ctxMeta = contextMap.get(item.context);
+
+  const showTopic =
+    settings.showTopicTag === 'always' ||
+    (settings.showTopicTag === 'after_grade' && isRevealed);
+  const showCtx =
+    settings.showContextTag === 'always' ||
+    (settings.showContextTag === 'after_grade' && isRevealed);
+
+  const pills = [];
+  pills.push(`<span class="q-badge badge-mode">${modeInfo.icon} ${escapeHtml(modeInfo.label)}</span>`);
+  if (settings.showDifficulty) {
+    pills.push(
+      `<span class="q-badge ${diffInfo.cls}">${escapeHtml(diffInfo.label)} · ${escapeHtml(diffInfo.cefr)}</span>`
+    );
+  }
+  if (isMiniDialogue(item)) {
+    pills.push(`<span class="q-badge badge-dialogue">💬 Hội thoại</span>`);
+  }
+  if (showTopic && topicMeta) {
+    pills.push(`<span class="q-badge badge-topic">${escapeHtml(topicMeta.nameVi)}</span>`);
+  }
+  if (showCtx && ctxMeta) {
+    pills.push(`<span class="q-badge badge-ctx">${escapeHtml(ctxMeta.nameVi)}</span>`);
+  }
+
+  let cardStateCls = '';
+  if (gradeResult) {
+    cardStateCls = gradeResult.correct
+      ? 'card-correct'
+      : gradeResult.unanswered
+      ? 'card-skipped'
+      : 'card-wrong';
+  }
+
+  const transHintHtml =
+    settings.showTranslationHint && !isRevealed && item.trans
+      ? `<div class="q-trans-hint">🇻🇳 <em>Gợi ý nghĩa:</em> ${renderMultilineTranslation(item.trans)}</div>`
+      : '';
+
+  let bodyHtml = '';
+
+  if (item.type === 'mc') {
+    const selectedIdx = typeof answer === 'number' ? answer : null;
+    const opts = item.displayOpts || item.opts || [];
+    const hints = item.displayOptHints || item.optHints || null;
+    const blankPreview = selectedIdx !== null ? opts[selectedIdx] : null;
+    const showHints = Boolean(hints && (settings.showWordTypeHints || isRevealed));
+
+    const optButtons = opts
+      .map((optText, idx) => {
+        let cls = '';
+        if (gradeResult) {
+          if (idx === gradeResult.expectedIndex) cls = 'is-correct';
+          else if (idx === selectedIdx && !gradeResult.correct) cls = 'is-wrong';
+        } else if (idx === selectedIdx) {
+          cls = 'is-selected';
+        }
+        const hintRaw = showHints && hints[idx] ? hints[idx] : '';
+        const hintDisplay = POS_VI[hintRaw.toLowerCase()] || hintRaw;
+        return `
+          <button
+            type="button"
+            class="choice-btn ${cls}"
+            data-action="select-option"
+            data-qid="${escapeHtml(item.id)}"
+            data-idx="${idx}"
+            ${isLocked ? 'disabled' : ''}
+            aria-pressed="${idx === selectedIdx ? 'true' : 'false'}"
+          >
+            <span class="choice-letter">${LETTERS[idx]}</span>
+            <span class="choice-text">${escapeHtml(optText)}</span>
+            ${hintDisplay ? `<span class="pos-pill">${escapeHtml(hintDisplay)}</span>` : ''}
+          </button>
+        `;
+      })
+      .join('');
+
+    bodyHtml = `
+      ${renderDialogueOrPrompt(item.q, blankPreview, 'mc')}
+      ${transHintHtml}
+      <div class="choice-grid">${optButtons}</div>
+    `;
+  } else if (item.type === 'order') {
+    const tokens = item.displayTokens || item.tokens || [];
+    const placedIndices = Array.isArray(answer) ? answer : [];
+    const placedSet = new Set(placedIndices);
+
+    const placedHtml =
+      placedIndices.length === 0
+        ? `<span class="reorder-placeholder">Chạm vào các từ bên dưới theo đúng thứ tự...</span>`
+        : placedIndices
+            .map((tokIdx, pos) => {
+              const word = tokens[tokIdx] ?? '';
+              return `<button type="button" class="word-chip in-answer" data-action="order-remove" data-qid="${escapeHtml(item.id)}" data-pos="${pos}" ${isLocked ? 'disabled' : ''}>${escapeHtml(word)}</button>`;
+            })
+            .join('');
+
+    const bankHtml = tokens
+      .map((word, tokIdx) => {
+        const used = placedSet.has(tokIdx);
+        return `<button type="button" class="word-chip ${used ? 'is-used' : ''}" data-action="order-add" data-qid="${escapeHtml(item.id)}" data-idx="${tokIdx}" ${isLocked || used ? 'disabled' : ''}>${escapeHtml(word)}</button>`;
+      })
+      .join('');
+
+    const instantBtn =
+      settings.feedbackMode === 'instant' && !isLocked
+        ? `<button type="button" class="btn-instant-check" data-action="instant-check" data-qid="${escapeHtml(item.id)}" ${placedIndices.length === 0 ? 'disabled' : ''}>Kiểm tra câu này ✓</button>`
+        : '';
+
+    bodyHtml = `
+      <div class="order-instruction">Sắp xếp các từ thành câu tiếng Anh tự nhiên:</div>
+      ${transHintHtml}
+      <div class="reorder-area ${placedIndices.length > 0 ? 'has-chips' : ''}" aria-label="Câu bạn đang ghép">${placedHtml}</div>
+      <div class="order-toolbar">
+        <button type="button" class="btn-chip-tool" data-action="order-undo" data-qid="${escapeHtml(item.id)}" ${isLocked || placedIndices.length === 0 ? 'disabled' : ''}>↩ Hoàn tác</button>
+        <button type="button" class="btn-chip-tool" data-action="order-clear" data-qid="${escapeHtml(item.id)}" ${isLocked || placedIndices.length === 0 ? 'disabled' : ''}>🗑 Xóa hết</button>
+        <span class="order-count-hint">${placedIndices.length}/${tokens.length} từ</span>
+      </div>
+      <div class="word-bank" aria-label="Kho từ gợi ý">${bankHtml}</div>
+      ${instantBtn}
+    `;
+  } else if (item.type === 'fill') {
+    const val = typeof answer === 'string' ? answer : '';
+    const posRaw = item.posHint || '';
+    const posDisplay = POS_VI[posRaw.toLowerCase()] || posRaw;
+    const showPos = Boolean(posDisplay && (settings.showWordTypeHints || isRevealed));
+
+    const instantBtn =
+      settings.feedbackMode === 'instant' && !isLocked
+        ? `<button type="button" class="btn-instant-check" data-action="instant-check" data-qid="${escapeHtml(item.id)}" ${!val.trim() ? 'disabled' : ''}>Kiểm tra câu này ✓</button>`
+        : '';
+
+    bodyHtml = `
+      ${renderDialogueOrPrompt(item.q, val.trim() ? val.trim() : null, 'fill')}
+      ${transHintHtml}
+      <div class="fill-cues">
+        <span class="hint-badge">Từ gợi ý: <strong>${escapeHtml(item.hint || '')}</strong></span>
+        ${showPos ? `<span class="pos-pill">${escapeHtml(posDisplay)}</span>` : ''}
+      </div>
+      <div class="fill-input-row">
+        <input
+          type="text"
+          class="fill-input ${gradeResult ? (gradeResult.correct ? 'is-correct' : 'is-wrong') : ''}"
+          value="${escapeHtml(val)}"
+          placeholder="Nhập đáp án tiếng Anh..."
+          autocomplete="off"
+          autocorrect="off"
+          autocapitalize="off"
+          spellcheck="false"
+          data-action="fill-input"
+          data-qid="${escapeHtml(item.id)}"
+          ${isLocked ? 'disabled' : ''}
+        >
+        ${instantBtn}
+      </div>
+    `;
+  } else if (item.type === 'error') {
+    const selectedIdx = typeof answer === 'number' ? answer : null;
+    const opts = item.displayOpts || item.opts || [];
+
+    const optButtons = opts
+      .map((optText, idx) => {
+        let cls = '';
+        if (gradeResult) {
+          if (idx === gradeResult.expectedIndex) cls = 'is-correct';
+          else if (idx === selectedIdx && !gradeResult.correct) cls = 'is-wrong';
+        } else if (idx === selectedIdx) {
+          cls = 'is-selected';
+        }
+        return `
+          <button
+            type="button"
+            class="choice-btn choice-error-btn ${cls}"
+            data-action="select-option"
+            data-qid="${escapeHtml(item.id)}"
+            data-idx="${idx}"
+            ${isLocked ? 'disabled' : ''}
+            aria-pressed="${idx === selectedIdx ? 'true' : 'false'}"
+          >
+            <span class="choice-letter">${LETTERS[idx]}</span>
+            <span class="choice-text">${escapeHtml(optText)}</span>
+          </button>
+        `;
+      })
+      .join('');
+
+    bodyHtml = `
+      <div class="order-instruction">Chạm trực tiếp vào phần gạch chân sai hoặc chọn nút A / B / C / D bên dưới:</div>
+      ${renderErrorSentence(item, selectedIdx, gradeResult, isLocked)}
+      ${transHintHtml}
+      <div class="choice-grid">${optButtons}</div>
+    `;
+  }
+
+  return htmlToElement(`
+    <article class="question-card ${cardStateCls}" data-qid="${escapeHtml(item.id)}" data-mode="${escapeHtml(item.type)}">
+      <header class="q-card-header">
+        <span class="q-num">Câu ${number} <span class="q-num-total">/ ${total}</span></span>
+        <div class="q-badges">${pills.join('')}</div>
+      </header>
+      <div class="q-card-body">
+        ${bodyHtml}
+      </div>
+      ${renderFeedbackHtml(item, gradeResult, settings)}
+    </article>
+  `);
+}
+
+export function renderQuizContent(container, state) {
+  container.textContent = '';
+  const {
+    items,
+    answers,
+    itemResults,
+    settings,
+    topicMap,
+    contextMap,
+    isGraded,
+    reviewFilter,
+    focusIndex,
+  } = state;
+
+  if (!items || items.length === 0) {
+    container.appendChild(
+      htmlToElement(`
+        <div class="empty-card">
+          <h3>😕 Không có câu hỏi nào phù hợp</h3>
+          <p>Hãy thử mở rộng bộ lọc độ khó, ngữ cảnh, hoặc tắt chế độ "Chỉ câu từng sai".</p>
+        </div>
+      `)
+    );
+    return;
+  }
+
+  const matchesFilter = (item) => {
+    if (!isGraded || reviewFilter === 'all') return true;
+    const r = itemResults.get(item.id);
+    if (!r) return false;
+    if (reviewFilter === 'correct') return r.correct;
+    if (reviewFilter === 'wrong') return !r.correct && !r.unanswered;
+    if (reviewFilter === 'unanswered') return r.unanswered;
+    return true;
+  };
+
+  const frag = document.createDocumentFragment();
+
+  if (settings.viewMode === 'focus' && !isGraded) {
+    const safeIdx = Math.max(0, Math.min(items.length - 1, focusIndex));
+    const item = items[safeIdx];
+    frag.appendChild(
+      buildQuestionCardElement({
+        item,
+        number: safeIdx + 1,
+        total: items.length,
+        answer: answers.get(item.id),
+        gradeResult: itemResults.get(item.id) || null,
+        settings,
+        topicMap,
+        contextMap,
+        isGraded,
+      })
+    );
+    container.appendChild(frag);
+    return;
+  }
+
+  // In Focus mode AFTER grading, show focus card when 'all' OR show filtered card list smoothly
+  const filteredEntries = items
+    .map((item, idx) => ({ item, idx }))
+    .filter(({ item }) => matchesFilter(item));
+
+  if (filteredEntries.length === 0) {
+    const filterLabels = {
+      wrong: 'câu sai',
+      correct: 'câu đúng',
+      unanswered: 'câu bỏ trống',
+    };
+    frag.appendChild(
+      htmlToElement(`
+        <div class="empty-card">
+          <p>🎉 Không có <strong>${escapeHtml(filterLabels[reviewFilter] || 'câu hỏi')}</strong> nào trong bài này!</p>
+        </div>
+      `)
+    );
+    container.appendChild(frag);
+    return;
+  }
+
+  if (settings.viewMode === 'focus' && isGraded && reviewFilter === 'all') {
+    const safeIdx = Math.max(0, Math.min(items.length - 1, focusIndex));
+    const item = items[safeIdx];
+    frag.appendChild(
+      buildQuestionCardElement({
+        item,
+        number: safeIdx + 1,
+        total: items.length,
+        answer: answers.get(item.id),
+        gradeResult: itemResults.get(item.id) || null,
+        settings,
+        topicMap,
+        contextMap,
+        isGraded,
+      })
+    );
+    container.appendChild(frag);
+    return;
+  }
+
+  // Scroll layout (or filtered review)
+  let lastMode = null;
+  const showGroupHeaders = settings.layoutMode === 'grouped';
+  let partNum = 0;
+
+  for (const { item, idx } of filteredEntries) {
+    if (showGroupHeaders && item.type !== lastMode) {
+      partNum += 1;
+      lastMode = item.type;
+      const mInfo = MODE_META_VI[item.type] || { icon: '📘', label: item.type, desc: '' };
+      const countInSection = filteredEntries.filter((e) => e.item.type === item.type).length;
+      frag.appendChild(
+        htmlToElement(`
+          <div class="quiz-section-header">
+            <h2 class="quiz-section-title">${mInfo.icon} Phần ${partNum}: ${escapeHtml(mInfo.label)} <span class="section-count">(${countInSection} câu)</span></h2>
+            <p class="quiz-section-desc">${escapeHtml(mInfo.desc)}</p>
+          </div>
+        `)
+      );
+    }
+
+    frag.appendChild(
+      buildQuestionCardElement({
+        item,
+        number: idx + 1,
+        total: items.length,
+        answer: answers.get(item.id),
+        gradeResult: itemResults.get(item.id) || null,
+        settings,
+        topicMap,
+        contextMap,
+        isGraded,
+      })
+    );
+  }
+
+  container.appendChild(frag);
+}
+
+export function renderFocusNavigator(container, { items, answers, itemResults, focusIndex, isItemAnswered }) {
+  container.textContent = '';
+  const frag = document.createDocumentFragment();
+  items.forEach((item, idx) => {
+    const r = itemResults.get(item.id);
+    const answered = isItemAnswered(item, answers.get(item.id));
+    let cls = '';
+    if (idx === focusIndex) cls += ' is-current';
+    if (r) {
+      cls += r.correct ? ' is-correct' : r.unanswered ? ' is-skipped' : ' is-wrong';
+    } else if (answered) {
+      cls += ' is-answered';
+    }
+    frag.appendChild(
+      htmlToElement(`
+        <button
+          type="button"
+          class="nav-dot ${cls.trim()}"
+          data-action="focus-jump"
+          data-qindex="${idx}"
+          aria-label="Đi tới câu ${idx + 1}"
+          aria-current="${idx === focusIndex ? 'step' : 'false'}"
+        >${idx + 1}</button>
+      `)
+    );
+  });
+  container.appendChild(frag);
+}
+
+/* ==================== SCORE / REVIEW PANEL ==================== */
+
+function getEncouragementVi(percent, passed) {
+  if (percent === 100) return 'Xuất sắc tuyệt đối! Phong độ đỉnh cao 🌟';
+  if (passed && percent >= 90) return 'Quá ấn tượng! Bạn nắm rất chắc ngữ pháp này 🚀';
+  if (passed) return 'Chúc mừng bạn đã vượt qua mục tiêu đề ra 👏';
+  if (percent >= 60) return 'Khá tốt rồi! Ôn kỹ lại các câu sai là bật lên ngay 💪';
+  return 'Đừng nản nhé! Xem kỹ giải thích & mẹo nói rồi làm lại các câu sai nào 🎯';
+}
+
+function buildBreakdownTableHtml(entries, labelFn, passScore) {
+  if (entries.length === 0) return '<p class="muted">Không có dữ liệu.</p>';
+  const rows = entries
+    .map(([key, st]) => {
+      const pct = st.total === 0 ? 0 : st.percent;
+      let rowCls = '';
+      if (pct < 40) rowCls = 'row-danger';
+      else if (pct < 60) rowCls = 'row-warn';
+      else if (pct >= passScore) rowCls = 'row-pass';
+
+      return `
+        <tr class="${rowCls}">
+          <td class="bd-name">${escapeHtml(labelFn(key))}</td>
+          <td class="bd-score">${st.correct}/${st.total}</td>
+          <td class="bd-bar-cell">
+            <div class="bd-bar"><div class="bd-bar-fill" style="width:${pct}%"></div></div>
+          </td>
+          <td class="bd-pct"><strong>${pct}%</strong></td>
+        </tr>
+      `;
+    })
+    .join('');
+
+  return `
+    <div class="table-scroll">
+      <table class="breakdown-table">
+        <thead>
+          <tr>
+            <th>Mục</th>
+            <th>Đúng</th>
+            <th>Tỉ lệ</th>
+            <th>%</th>
+          </tr>
+        </thead>
+        <tbody>${rows}</tbody>
+      </table>
+    </div>
+  `;
+}
+
+export function renderScorePanel(container, { grade, durationSec, passScore, cycledKeys, topicMap, reviewFilter }) {
+  container.textContent = '';
+  const passed = grade.percent >= passScore;
+  const retryCount = grade.wrong + grade.unanswered;
+
+  const topicEntries = Object.entries(grade.byTopic || {}).sort((a, b) => a[1].percent - b[1].percent);
+  const modeEntries = MODE_ORDER.filter((m) => grade.byMode && grade.byMode[m]).map((m) => [
+    m,
+    grade.byMode[m],
+  ]);
+
+  const cycledHtml =
+    Array.isArray(cycledKeys) && cycledKeys.length > 0
+      ? `<div class="cycled-notice">🔁 Bạn đã hoàn thành hết câu mới ở <strong>${cycledKeys.length}</strong> nhóm chủ đề/thể loại — hệ thống đã tự động xoay vòng lại các câu cũ nhất.</div>`
+      : '';
+
+  const panel = htmlToElement(`
+    <div class="score-wrapper">
+      <div class="score-hero ${passed ? 'is-pass' : 'is-fail'}">
+        <div class="score-status-pill">${passed ? `🏆 Đạt mục tiêu (≥ ${passScore}%)` : `🎯 Chưa đạt mục tiêu (${passScore}%)`}</div>
+        <h2 class="score-heading">Hoàn thành bài luyện tập!</h2>
+        <div class="score-percent-big">${grade.percent}%</div>
+        <div class="score-metrics-row">
+          <span>✅ Đúng: <strong>${grade.correct}/${grade.total}</strong></span>
+          <span>❌ Sai: <strong>${grade.wrong}</strong></span>
+          <span>⚪ Bỏ trống: <strong>${grade.unanswered}</strong></span>
+          <span>⏱️ Thời gian: <strong>${escapeHtml(formatDuration(durationSec))}</strong></span>
+        </div>
+        <p class="score-encouragement">${escapeHtml(getEncouragementVi(grade.percent, passed))}</p>
+      </div>
+
+      ${cycledHtml}
+
+      <div class="score-actions">
+        ${
+          retryCount > 0
+            ? `<button type="button" class="btn btn-retry-wrong" data-action="retry-wrong">🎯 Làm lại câu sai (${retryCount})</button>`
+            : ''
+        }
+        <button type="button" class="btn btn-gold" data-action="new-same-config">🔄 Đề mới cùng cấu hình</button>
+        <button type="button" class="btn btn-outline-primary" data-action="back-to-setup">⚙️ Quay về tùy chỉnh</button>
+      </div>
+
+      <div class="breakdown-grid">
+        <div class="breakdown-card">
+          <h3>📚 Kết quả theo chủ đề</h3>
+          ${buildBreakdownTableHtml(
+            topicEntries,
+            (tid) => {
+              const t = topicMap.get(tid);
+              return t ? `${t.nameVi} (${t.name})` : tid;
+            },
+            passScore
+          )}
+        </div>
+        <div class="breakdown-card">
+          <h3>🎮 Kết quả theo thể loại</h3>
+          ${buildBreakdownTableHtml(
+            modeEntries,
+            (mid) => {
+              const m = MODE_META_VI[mid];
+              return m ? `${m.icon} ${m.label}` : mid;
+            },
+            passScore
+          )}
+        </div>
+      </div>
+
+      <div class="review-tabs" role="tablist" aria-label="Lọc câu hỏi xem lại">
+        <button type="button" role="tab" class="review-tab ${reviewFilter === 'all' ? 'is-active' : ''}" data-action="review-filter" data-filter="all">Tất cả (${grade.total})</button>
+        <button type="button" role="tab" class="review-tab tab-wrong ${reviewFilter === 'wrong' ? 'is-active' : ''}" data-action="review-filter" data-filter="wrong">Câu sai (${grade.wrong})</button>
+        <button type="button" role="tab" class="review-tab tab-correct ${reviewFilter === 'correct' ? 'is-active' : ''}" data-action="review-filter" data-filter="correct">Câu đúng (${grade.correct})</button>
+        <button type="button" role="tab" class="review-tab tab-skipped ${reviewFilter === 'unanswered' ? 'is-active' : ''}" data-action="review-filter" data-filter="unanswered">Bỏ trống (${grade.unanswered})</button>
+      </div>
+    </div>
+  `);
+
+  container.appendChild(panel);
+}
+
+/* ==================== STATS & HISTORY MODAL ==================== */
+
+export function renderStatsModalBody(container, { manifest, progress, history, topicMap }) {
+  container.textContent = '';
+
+  const topics = Array.isArray(manifest?.topics) ? manifest.topics : [];
+  let totalSeen = 0;
+  let totalBank = 0;
+  for (const t of topics) {
+    const cov = computeTopicCoverage(t, progress);
+    totalSeen += cov.seen;
+    totalBank += cov.total;
+  }
+  const coveragePct = totalBank === 0 ? 0 : Math.round((totalSeen / totalBank) * 100);
+
+  let statCorrect = 0;
+  let statTotal = 0;
+  for (const st of Object.values(progress?.topicStats || {})) {
+    statCorrect += Number(st.correct) || 0;
+    statTotal += Number(st.total) || 0;
+  }
+  const accPct = statTotal === 0 ? 0 : Math.round((statCorrect / statTotal) * 100);
+  const wrongCount = Object.keys(progress?.wrong || {}).length;
+  const attemptsCount = Array.isArray(history) ? history.length : 0;
+
+  const topicBarsHtml = topics
+    .map((t) => {
+      const cov = computeTopicCoverage(t, progress);
+      const st = progress?.topicStats?.[t.id];
+      const tAcc = st && st.total > 0 ? `${Math.round((st.correct / st.total) * 100)}% đúng` : 'Chưa làm';
+      const lowCls = st && st.total > 0 && st.correct / st.total < 0.6 ? 'is-low' : '';
+      return `
+        <div class="stat-topic-row" title="Mục tiêu dài hạn: ${formatNumber(t.targetCount || 2000)} câu">
+          <div class="stat-topic-top">
+            <span class="stat-topic-name"><strong>${escapeHtml(t.nameVi)}</strong> <small>(${escapeHtml(t.name)})</small></span>
+            <span class="stat-topic-meta">${cov.seen}/${cov.total} câu · <span class="stat-acc ${lowCls}">${escapeHtml(tAcc)}</span></span>
+          </div>
+          <div class="mini-bar lg"><div class="mini-bar-fill" style="width:${cov.pct}%"></div></div>
+        </div>
+      `;
+    })
+    .join('');
+
+  const recent = (history || []).slice(0, 20);
+  const historyHtml =
+    recent.length === 0
+      ? `<div class="empty-inline">Chưa có bài luyện tập nào được lưu. Hoàn thành bài đầu tiên để xem lịch sử nhé!</div>`
+      : `
+        <div class="table-scroll">
+          <table class="history-table">
+            <thead>
+              <tr>
+                <th>Thời gian</th>
+                <th>Chủ đề</th>
+                <th>Dạng</th>
+                <th>Điểm</th>
+                <th>%</th>
+                <th>Làm trong</th>
+                <th>Kết quả</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${recent
+                .map((h) => {
+                  const topicText =
+                    h.topics.length === topics.length && topics.length > 0
+                      ? `Tất cả (${topics.length})`
+                      : h.topics.length > 2
+                      ? `${h.topics.length} chủ đề`
+                      : h.topics
+                          .map((id) => topicMap.get(id)?.nameVi || id)
+                          .join(', ') || '—';
+                  const modeIcons = (h.modes || [])
+                    .map((m) => MODE_META_VI[m]?.icon || m)
+                    .join(' ');
+                  return `
+                    <tr>
+                      <td>${escapeHtml(formatDateTimeVi(h.date))}</td>
+                      <td>${escapeHtml(topicText)}</td>
+                      <td>${escapeHtml(modeIcons || '—')}</td>
+                      <td>${h.score}/${h.total}</td>
+                      <td><strong>${h.percent}%</strong></td>
+                      <td>${escapeHtml(formatDuration(h.durationSec))}</td>
+                      <td><span class="hist-badge ${h.pass ? 'is-pass' : 'is-fail'}">${h.pass ? 'Đạt' : 'Chưa đạt'}</span></td>
+                    </tr>
+                  `;
+                })
+                .join('')}
+            </tbody>
+          </table>
+        </div>
+      `;
+
+  const el = htmlToElement(`
+    <div class="stats-modal-content">
+      <div class="stats-kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-val">${formatNumber(totalSeen)} / ${formatNumber(totalBank)}</div>
+          <div class="kpi-lbl">Đã phủ ngân hàng (${coveragePct}%)</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-val">${statTotal === 0 ? '—' : `${accPct}%`}</div>
+          <div class="kpi-lbl">Độ chính xác (${formatNumber(statCorrect)}/${formatNumber(statTotal)})</div>
+        </div>
+        <div class="kpi-card kpi-mistakes">
+          <div class="kpi-val">${formatNumber(wrongCount)}</div>
+          <div class="kpi-lbl">Kho câu từng sai</div>
+          <button type="button" class="btn-kpi-action" data-action="practice-mistakes-now" ${wrongCount === 0 ? 'disabled' : ''}>🎯 Ôn ngay</button>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-val">${formatNumber(attemptsCount)}</div>
+          <div class="kpi-lbl">Bài đã hoàn thành</div>
+        </div>
+      </div>
+
+      <section class="stats-section">
+        <h4>📊 Độ phủ theo chủ đề</h4>
+        <div class="stat-topic-list">${topicBarsHtml}</div>
+      </section>
+
+      <section class="stats-section">
+        <h4>🕒 20 lần làm bài gần nhất</h4>
+        ${historyHtml}
+      </section>
+
+      <section class="stats-section stats-data-actions">
+        <h4>💾 Sao lưu & Quản lý dữ liệu</h4>
+        <div class="data-btn-group">
+          <button type="button" class="btn-sec" data-action="export-backup">⬇️ Export JSON</button>
+          <button type="button" class="btn-sec" data-action="trigger-import">⬆️ Import JSON</button>
+          <input type="file" id="import-backup-input" class="hidden" accept=".json,application/json">
+          <button type="button" class="btn-sec btn-sec-warn" data-action="confirm-reset-seen-all">🔁 Đặt lại lịch sử đã làm</button>
+          <button type="button" class="btn-sec btn-sec-danger" data-action="confirm-clear-all">🗑️ Xóa toàn bộ dữ liệu</button>
+        </div>
+      </section>
+    </div>
+  `);
+
+  container.appendChild(el);
+}

@@ -1,0 +1,30 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Temporary, backup, and log files
+*.bak
+*.tmp
+*.log
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Node / frontend tooling
+node_modules/
+
+# Editors / IDEs
+.vscode/
+.idea/
+
+# Generated offline bundles
+*offline-bundle*.js
+
+# Local environment secrets
+.env
+.env.*

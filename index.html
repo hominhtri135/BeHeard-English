@@ -1,0 +1,2061 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Be Heard English — Learning Hub: hệ sinh thái ứng dụng web tương tác luyện tiếng Anh Mỹ giao tiếp tự nhiên (A1–B1).">
+  <meta name="theme-color" content="#031383">
+  <title>Be Heard English | Learning Hub</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23031383'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='system-ui,sans-serif' font-size='28' font-weight='800' fill='%23FFD700'%3EBH%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* ==========================================================================
+       Be Heard English | Root Portal Hub (Self-Contained)
+       Shared visual tokens with EnglishGrammar: Royal Navy (#031383) + Sunny Gold (#FFD700)
+       Strict zero-overflow responsive layout down to 390x844 mobile portrait.
+       ========================================================================== */
+
+    :root {
+      --primary: #031383;
+      --primary-light: #1a2a9e;
+      --primary-deep: #020c57;
+      --primary-soft: #eef2ff;
+      --primary-tint: #f5f8ff;
+
+      --accent: #FFD700;
+      --accent-hover: #ffc400;
+      --accent-shadow: #b28900;
+
+      --success: #16a34a;
+      --success-bg: #ecfdf5;
+      --success-border: #86efac;
+      --success-text: #14532d;
+
+      --warn-bg: #fffbeb;
+      --warn-border: #f59e0b;
+      --warn-text: #78350f;
+
+      --bg: #f0f7ff;
+      --card: #ffffff;
+      --text-main: #031383;
+      --text-body: #1e293b;
+      --text-light: #4b5c7d;
+      --text-muted: #64748b;
+      --border: #cbd5e1;
+      --border-soft: #dbe4f0;
+
+      --radius-xl: 30px;
+      --radius-lg: 22px;
+      --radius-md: 16px;
+      --radius-sm: 10px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      overflow-x: clip;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 22px 16px 40px;
+      font-family: 'Quicksand', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg);
+      background-image: radial-gradient(#cdd8e6 1.8px, transparent 1.8px);
+      background-size: 28px 28px;
+      color: var(--text-body);
+      line-height: 1.55;
+      overflow-x: clip;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    button,
+    input {
+      font-family: inherit;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible {
+      outline: 3px solid var(--accent-hover);
+      outline-offset: 2px;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* ==================== SHELL ==================== */
+
+    .portal-shell {
+      max-width: 1020px;
+      width: 100%;
+      margin: 0 auto;
+      background: var(--card);
+      padding: 26px 32px 26px;
+      border-radius: var(--radius-xl);
+      border: 4px solid var(--primary);
+      box-shadow: 0 18px 0 rgba(3, 19, 131, 0.1), 0 24px 48px rgba(3, 19, 131, 0.08);
+    }
+
+    /* ==================== HERO HEADER ==================== */
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 30px 30px 26px;
+      margin-bottom: 22px;
+      box-shadow: inset 0 -4px 0 rgba(2, 12, 87, 0.35);
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.11) 1.5px, transparent 1.5px);
+      background-size: 24px 24px;
+      pointer-events: none;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      right: -70px;
+      top: -70px;
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 215, 0, 0.2) 0%, rgba(255, 215, 0, 0) 70%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .hero-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .hero-copy {
+      min-width: 0;
+      flex: 1 1 360px;
+    }
+
+    .hero-badges {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .brand-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--accent);
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.78rem;
+      letter-spacing: 0.65px;
+      text-transform: uppercase;
+      padding: 5px 13px;
+      border-radius: 999px;
+      box-shadow: 0 2px 0 var(--accent-shadow);
+    }
+
+    .edition-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.14);
+      color: #eef2ff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      font-weight: 700;
+      font-size: 0.76rem;
+      padding: 4px 11px;
+      border-radius: 999px;
+    }
+
+    .hero-title {
+      margin: 0;
+      font-size: clamp(1.95rem, 4vw, 2.75rem);
+      line-height: 1.12;
+      font-weight: 700;
+      letter-spacing: -0.6px;
+      color: #ffffff;
+    }
+
+    .hero-subtitle {
+      margin: 8px 0 0;
+      max-width: 640px;
+      color: #e2e8ff;
+      font-size: 1.02rem;
+      font-weight: 600;
+    }
+
+    .hero-kpis {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .hero-kpi {
+      min-width: 0;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1.5px solid rgba(255, 255, 255, 0.22);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      backdrop-filter: blur(4px);
+    }
+
+    .hero-kpi-icon {
+      flex: 0 0 auto;
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: rgba(255, 215, 0, 0.18);
+      border: 1px solid rgba(255, 215, 0, 0.38);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.15rem;
+    }
+
+    .hero-kpi-text {
+      min-width: 0;
+    }
+
+    .hero-kpi-value {
+      font-size: 1.38rem;
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--accent);
+      overflow-wrap: anywhere;
+    }
+
+    .hero-kpi-label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #e2e8ff;
+      line-height: 1.25;
+      margin-top: 2px;
+    }
+
+    /* ==================== FILE PROTOCOL NOTICE ==================== */
+
+    .notice-banner {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--warn-bg);
+      border: 2px solid var(--warn-border);
+      color: var(--warn-text);
+      border-radius: var(--radius-md);
+      padding: 13px 16px;
+      margin-bottom: 20px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .notice-body {
+      min-width: 0;
+      flex: 1 1 auto;
+    }
+
+    .notice-body strong {
+      font-weight: 700;
+    }
+
+    .notice-body code {
+      background: rgba(120, 53, 15, 0.1);
+      padding: 1px 6px;
+      border-radius: 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.85em;
+    }
+
+    .notice-body a {
+      color: var(--warn-text);
+      font-weight: 700;
+      text-decoration: underline;
+    }
+
+    .notice-dismiss {
+      flex: 0 0 auto;
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      border: 1.5px solid rgba(120, 53, 15, 0.28);
+      background: rgba(255, 255, 255, 0.65);
+      color: var(--warn-text);
+      font-weight: 700;
+      font-size: 0.95rem;
+      line-height: 1;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.14s ease, border-color 0.14s ease;
+    }
+
+    .notice-dismiss:hover {
+      background: #ffffff;
+      border-color: var(--warn-text);
+    }
+
+    /* ==================== TOOLBAR (SEARCH & FILTERS) ==================== */
+
+    .toolbar {
+      background: var(--primary-tint);
+      border: 2px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 16px 18px;
+      margin-bottom: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .toolbar-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .search-wrap {
+      position: relative;
+      flex: 1 1 280px;
+      min-width: 0;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 13px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 0.95rem;
+      pointer-events: none;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 10px 42px 10px 38px;
+      border-radius: 13px;
+      border: 2px solid var(--border);
+      background: #ffffff;
+      color: var(--text-body);
+      font-size: 0.94rem;
+      font-weight: 600;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .search-input::placeholder {
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .search-input:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(3, 19, 131, 0.1);
+      outline: none;
+    }
+
+    .search-kbd {
+      position: absolute;
+      right: 11px;
+      top: 50%;
+      transform: translateY(-50%);
+      padding: 2px 7px;
+      border-radius: 6px;
+      border: 1.5px solid var(--border);
+      background: var(--primary-tint);
+      color: var(--text-light);
+      font-size: 0.72rem;
+      font-weight: 700;
+      pointer-events: none;
+    }
+
+    .toolbar-meta {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--text-light);
+      white-space: nowrap;
+    }
+
+    .filter-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .filter-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 2px solid var(--border);
+      background: #ffffff;
+      color: var(--text-light);
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease, transform 0.12s ease;
+    }
+
+    .filter-pill:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      transform: translateY(-1px);
+    }
+
+    .filter-pill.is-active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 3px 0 rgba(3, 19, 131, 0.22);
+    }
+
+    .pill-count {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 20px;
+      height: 20px;
+      padding: 0 6px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .filter-pill.is-active .pill-count {
+      background: rgba(255, 215, 0, 0.22);
+      color: var(--accent);
+    }
+
+    /* ==================== SECTIONS ==================== */
+
+    .hub-section {
+      margin-bottom: 26px;
+    }
+
+    .hub-section:last-of-type {
+      margin-bottom: 6px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .section-title-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      min-width: 0;
+    }
+
+    .section-title {
+      margin: 0;
+      color: var(--primary);
+      font-size: 1.24rem;
+      font-weight: 700;
+      letter-spacing: -0.2px;
+    }
+
+    .section-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      background: var(--primary-soft);
+      color: var(--primary);
+      border: 1px solid #c7d2fe;
+    }
+
+    .section-badge-muted {
+      background: #f1f5f9;
+      color: var(--text-muted);
+      border-color: var(--border);
+    }
+
+    .section-hint {
+      margin: 0;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-light);
+    }
+
+    /* ==================== ACTIVE PROJECT CARDS ==================== */
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
+      gap: 18px;
+    }
+
+    .projects-grid.is-single {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .project-card {
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      min-width: 0;
+      background: #ffffff;
+      border: 2.5px solid var(--card-accent, var(--primary));
+      border-radius: var(--radius-lg);
+      padding: 24px 26px;
+      box-shadow: 0 8px 0 rgba(3, 19, 131, 0.08), 0 12px 24px rgba(3, 19, 131, 0.06);
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+    }
+
+    .project-card::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 0;
+      height: 6px;
+      background: linear-gradient(90deg, var(--card-accent, var(--primary)) 0%, var(--accent) 100%);
+      pointer-events: none;
+    }
+
+    .project-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 11px 0 rgba(3, 19, 131, 0.12), 0 18px 34px rgba(3, 19, 131, 0.11);
+    }
+
+    .project-card:focus-within {
+      outline: 3px solid var(--accent-hover);
+      outline-offset: 3px;
+    }
+
+    .project-card.is-featured {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(260px, 0.9fr);
+      gap: 24px;
+      align-items: center;
+    }
+
+    .card-main {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .card-top-meta {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .status-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      background: var(--success-bg);
+      color: var(--success-text);
+      border: 1px solid var(--success-border);
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--success);
+    }
+
+    .meta-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      background: var(--primary-soft);
+      color: var(--primary);
+      border: 1px solid #c7d2fe;
+    }
+
+    .meta-tag-level {
+      background: #fef9c3;
+      color: #713f12;
+      border-color: #fde047;
+    }
+
+    .card-heading-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      margin-bottom: 10px;
+    }
+
+    .card-icon {
+      flex: 0 0 auto;
+      width: 54px;
+      height: 54px;
+      border-radius: 16px;
+      background: var(--primary-soft);
+      border: 2px solid #c7d2fe;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.75rem;
+    }
+
+    .card-titles {
+      min-width: 0;
+    }
+
+    .card-title {
+      margin: 0;
+      font-size: 1.55rem;
+      line-height: 1.18;
+      font-weight: 700;
+      color: var(--primary);
+      letter-spacing: -0.3px;
+    }
+
+    .card-title-vi {
+      margin: 3px 0 0;
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--text-light);
+    }
+
+    .card-desc {
+      margin: 4px 0 14px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text-body);
+    }
+
+    .card-highlights {
+      list-style: none;
+      margin: 4px 0 0;
+      padding: 14px 0 0;
+      border-top: 1.5px dashed var(--border-soft);
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px 14px;
+    }
+
+    .card-highlights li {
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-body);
+      min-width: 0;
+    }
+
+    .hl-check {
+      flex: 0 0 auto;
+      width: 18px;
+      height: 18px;
+      margin-top: 2px;
+      border-radius: 50%;
+      background: var(--success-bg);
+      color: var(--success);
+      border: 1px solid var(--success-border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.7rem;
+      font-weight: 700;
+    }
+
+    /* Card Stats & CTA Side Panel */
+
+    .card-side {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      min-width: 0;
+      background: var(--primary-tint);
+      border: 1.5px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      margin-top: auto;
+    }
+
+    .project-card.is-featured .card-side {
+      margin-top: 0;
+    }
+
+    .stats-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+
+    .stats-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: var(--text-light);
+    }
+
+    .stats-source {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .stats-source.is-live {
+      color: var(--success-text);
+    }
+
+    .stats-source-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+
+    .stats-line {
+      margin: 0 0 12px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1.45;
+      overflow-wrap: anywhere;
+    }
+
+    .stats-mini-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .mini-stat {
+      min-width: 0;
+      background: #ffffff;
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-sm);
+      padding: 8px 6px;
+      text-align: center;
+    }
+
+    .mini-stat-val {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1.15;
+    }
+
+    .mini-stat-lbl {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--text-light);
+      margin-top: 2px;
+    }
+
+    .progress-box {
+      background: #ffffff;
+      border: 1px solid var(--border-soft);
+      border-radius: 12px;
+      padding: 10px 12px;
+    }
+
+    .progress-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 6px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .progress-label {
+      color: var(--text-light);
+    }
+
+    .phase-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: var(--success-bg);
+      color: var(--success-text);
+      border: 1px solid var(--success-border);
+      font-size: 0.7rem;
+      font-weight: 700;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      border-radius: 999px;
+      background: #e2e8f0;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--primary) 0%, var(--primary-light) 65%, var(--accent-hover) 100%);
+      transition: width 0.35s ease;
+      min-width: 8px;
+    }
+
+    .progress-nums {
+      margin-top: 5px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    /* 3D Sunny Gold CTA Button with accessible stretched-link card hit area */
+
+    .card-cta-link {
+      display: block;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .card-cta-link::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: var(--radius-lg);
+    }
+
+    .card-cta-link:focus-visible {
+      outline: none;
+    }
+
+    .btn-gold {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 14px 22px;
+      border: none;
+      border-radius: 15px;
+      background: var(--accent);
+      color: var(--primary);
+      font-size: 1.04rem;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+      box-shadow: 0 6px 0 var(--accent-shadow);
+      transition: transform 0.14s ease, box-shadow 0.14s ease, background 0.14s ease;
+    }
+
+    .project-card:hover .btn-gold,
+    .card-cta-link:hover .btn-gold {
+      background: var(--accent-hover);
+      transform: translateY(2px);
+      box-shadow: 0 4px 0 var(--accent-shadow);
+    }
+
+    .card-cta-link:active .btn-gold {
+      transform: translateY(5px);
+      box-shadow: 0 1px 0 var(--accent-shadow);
+    }
+
+    .btn-arrow {
+      transition: transform 0.14s ease;
+    }
+
+    .project-card:hover .btn-arrow {
+      transform: translateX(3px);
+    }
+
+    .card-folder-hint {
+      text-align: center;
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-top: 12px;
+    }
+
+    .card-folder-hint code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.95em;
+    }
+
+    /* ==================== EMPTY STATE ==================== */
+
+    .empty-state {
+      text-align: center;
+      background: var(--primary-tint);
+      border: 2px dashed var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px 20px;
+      color: var(--text-light);
+    }
+
+    .empty-state-icon {
+      font-size: 1.8rem;
+      margin-bottom: 6px;
+    }
+
+    .empty-state-title {
+      margin: 0 0 6px;
+      color: var(--primary);
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+
+    .empty-state-text {
+      margin: 0 0 14px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .btn-reset {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      border-radius: 12px;
+      border: 2px solid var(--primary);
+      background: #ffffff;
+      color: var(--primary);
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.14s ease, color 0.14s ease;
+    }
+
+    .btn-reset:hover {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    /* ==================== PLANNED ROADMAP SECTION ==================== */
+
+    .roadmap-section {
+      padding-top: 22px;
+      border-top: 2px dashed var(--border-soft);
+    }
+
+    .roadmap-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+      gap: 14px;
+    }
+
+    .roadmap-card {
+      min-width: 0;
+      background: #f8fafc;
+      border: 2px dashed #cbd5e1;
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      cursor: default;
+      opacity: 0.92;
+    }
+
+    .roadmap-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .roadmap-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: #eef2f6;
+      border: 1px solid #dbe4f0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      filter: saturate(0.65);
+    }
+
+    .planned-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: #e2e8f0;
+      color: #475569;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.15px;
+    }
+
+    .roadmap-title {
+      margin: 2px 0 0;
+      font-size: 1.04rem;
+      font-weight: 700;
+      color: #334155;
+      line-height: 1.25;
+    }
+
+    .roadmap-subtitle {
+      margin: 0;
+      font-size: 0.83rem;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .roadmap-desc {
+      margin: 2px 0 0;
+      font-size: 0.84rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      line-height: 1.48;
+    }
+
+    .roadmap-tags {
+      margin-top: auto;
+      padding-top: 6px;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .roadmap-tag {
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #ffffff;
+      border: 1px solid #dbe4f0;
+      color: #64748b;
+      font-size: 0.72rem;
+      font-weight: 700;
+    }
+
+    /* ==================== FOOTER ==================== */
+
+    .portal-footer {
+      margin-top: 26px;
+      padding-top: 16px;
+      border-top: 1.5px solid var(--border-soft);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 20px;
+      flex-wrap: wrap;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-light);
+    }
+
+    .footer-left {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      min-width: 0;
+    }
+
+    .footer-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .footer-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      color: var(--primary);
+      font-weight: 700;
+      text-decoration: none;
+      padding: 5px 11px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border-soft);
+      background: var(--primary-tint);
+      transition: border-color 0.14s ease, background 0.14s ease;
+    }
+
+    .footer-link:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .footer-kbd {
+      font-size: 0.77rem;
+      color: var(--text-muted);
+    }
+
+    .footer-kbd kbd {
+      display: inline-block;
+      padding: 1px 5px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      color: var(--text-body);
+    }
+
+    /* ==================== RESPONSIVE BREAKPOINTS ==================== */
+
+    @media (max-width: 820px) {
+      .project-card.is-featured {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+      }
+
+      .hero-kpis {
+        gap: 10px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 10px 8px 28px;
+        background-size: 22px 22px;
+      }
+
+      .portal-shell {
+        padding: 14px 12px 18px;
+        border-radius: 22px;
+        border-width: 3px;
+        box-shadow: 0 10px 0 rgba(3, 19, 131, 0.1);
+      }
+
+      .hero {
+        padding: 20px 16px 18px;
+        border-radius: 18px;
+        margin-bottom: 16px;
+      }
+
+      .hero-subtitle {
+        font-size: 0.92rem;
+      }
+
+      .hero-kpis {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+      }
+
+      .hero-kpi {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+        padding: 10px 10px;
+        border-radius: 13px;
+      }
+
+      .hero-kpi-icon {
+        width: 30px;
+        height: 30px;
+        font-size: 0.95rem;
+        border-radius: 9px;
+      }
+
+      .hero-kpi-value {
+        font-size: 1.12rem;
+      }
+
+      .hero-kpi-label {
+        font-size: 0.72rem;
+      }
+
+      .toolbar {
+        padding: 13px 12px;
+        border-radius: 18px;
+        margin-bottom: 18px;
+      }
+
+      .search-kbd {
+        display: none;
+      }
+
+      .search-input {
+        padding-right: 12px;
+        font-size: 0.9rem;
+      }
+
+      .filter-pill {
+        padding: 6px 11px;
+        font-size: 0.8rem;
+      }
+
+      .project-card {
+        padding: 20px 16px 18px;
+        border-radius: 18px;
+      }
+
+      .card-icon {
+        width: 46px;
+        height: 46px;
+        font-size: 1.45rem;
+        border-radius: 13px;
+      }
+
+      .card-title {
+        font-size: 1.32rem;
+      }
+
+      .card-highlights {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .card-side {
+        padding: 14px;
+      }
+
+      .btn-gold {
+        padding: 13px 16px;
+        font-size: 0.98rem;
+      }
+
+      .portal-footer {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="portal-shell">
+    <!-- Hero Header -->
+    <header class="hero">
+      <div class="hero-inner">
+        <div class="hero-top">
+          <div class="hero-copy">
+            <div class="hero-badges">
+              <span class="brand-badge">BE HEARD ENGLISH</span>
+              <span class="edition-pill">🇺🇸 American English Speaking Class</span>
+            </div>
+            <h1 class="hero-title">Learning Hub</h1>
+            <p class="hero-subtitle">
+              Cổng ứng dụng tự học &amp; luyện tập tiếng Anh Mỹ giao tiếp tự nhiên — mỗi chuyên mục là một ứng dụng web tĩnh độc lập, nhẹ và dùng ngay trên trình duyệt.
+            </p>
+          </div>
+        </div>
+
+        <div class="hero-kpis" aria-label="Tổng quan hệ thống">
+          <div class="hero-kpi">
+            <span class="hero-kpi-icon" aria-hidden="true">🚀</span>
+            <div class="hero-kpi-text">
+              <div class="hero-kpi-value" id="kpi-active-apps">1</div>
+              <div class="hero-kpi-label">Ứng dụng hoạt động</div>
+            </div>
+          </div>
+          <div class="hero-kpi">
+            <span class="hero-kpi-icon" aria-hidden="true">✅</span>
+            <div class="hero-kpi-text">
+              <div class="hero-kpi-value" id="kpi-total-questions">2.800</div>
+              <div class="hero-kpi-label">Câu hỏi đã kiểm duyệt</div>
+            </div>
+          </div>
+          <div class="hero-kpi">
+            <span class="hero-kpi-icon" aria-hidden="true">🎯</span>
+            <div class="hero-kpi-text">
+              <div class="hero-kpi-value" id="kpi-levels">A1–B1</div>
+              <div class="hero-kpi-label">Trình độ mục tiêu</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Dismissible file:// Notice -->
+    <div id="file-notice" class="notice-banner hidden" role="status">
+      <div class="notice-body">
+        <strong>ℹ️ Đang mở trực tiếp qua <code>file://</code>:</strong>
+        Hub đang dùng dữ liệu dự phòng cục bộ. Để tải số liệu trực tiếp và mở đầy đủ các ứng dụng con, hãy chạy <code>./start.sh</code> tại thư mục gốc hoặc truy cập
+        <a href="https://hominhtri135.github.io/BeHeard-English/" target="_blank" rel="noopener noreferrer">GitHub Pages</a>.
+      </div>
+      <button type="button" class="notice-dismiss" data-action="dismiss-notice" aria-label="Đóng thông báo">✕</button>
+    </div>
+
+    <main>
+      <!-- Search & Dynamic Category Filters -->
+      <section class="toolbar" aria-label="Tìm kiếm và lọc ứng dụng">
+        <div class="toolbar-row">
+          <div class="search-wrap">
+            <span class="search-icon" aria-hidden="true">🔎</span>
+            <input
+              type="search"
+              id="project-search"
+              class="search-input"
+              placeholder="Tìm ứng dụng, kỹ năng, trình độ (vd: Grammar, hội thoại, A1)..."
+              aria-label="Tìm kiếm ứng dụng học tập"
+              autocomplete="off"
+            >
+            <span class="search-kbd" aria-hidden="true">/</span>
+          </div>
+          <div class="toolbar-meta" id="result-status" aria-live="polite"></div>
+        </div>
+        <div class="filter-row" id="category-filters" role="group" aria-label="Lọc theo danh mục"></div>
+      </section>
+
+      <!-- Active Sub-Projects -->
+      <section class="hub-section" aria-labelledby="active-heading">
+        <div class="section-head">
+          <div class="section-title-group">
+            <h2 id="active-heading" class="section-title">⚡ Ứng dụng đang hoạt động</h2>
+            <span class="section-badge" id="active-count-badge">1 sẵn sàng</span>
+          </div>
+          <p class="section-hint">Chạm vào thẻ hoặc nút vàng để bắt đầu luyện ngay</p>
+        </div>
+        <div id="active-projects" class="projects-grid is-single"></div>
+      </section>
+
+      <!-- Planned / Roadmap Sub-Projects (Non-clickable) -->
+      <section id="roadmap-section" class="hub-section roadmap-section" aria-labelledby="roadmap-heading">
+        <div class="section-head">
+          <div class="section-title-group">
+            <h2 id="roadmap-heading" class="section-title">🗺️ Định hướng mở rộng (Sắp ra mắt)</h2>
+            <span class="section-badge section-badge-muted" id="planned-count-badge">3 dự kiến</span>
+          </div>
+          <p class="section-hint">Các ứng dụng đang lên kế hoạch — chưa mở liên kết</p>
+        </div>
+        <div id="planned-projects" class="roadmap-grid"></div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="portal-footer">
+      <div class="footer-left">
+        <span><strong>Be Heard English</strong> · Mỗi thư mục con là một ứng dụng web tĩnh độc lập</span>
+        <span class="footer-kbd">
+          Chạy cục bộ: <code>./start.sh</code> · Phím tắt: <kbd>/</kbd> tìm nhanh, <kbd>Esc</kbd> xóa bộ lọc
+        </span>
+      </div>
+      <div class="footer-right">
+        <a
+          class="footer-link"
+          href="https://github.com/hominhtri135/BeHeard-English"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span aria-hidden="true">↗</span>
+          <span>GitHub Repository</span>
+        </a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (() => {
+      'use strict';
+
+      // Inline fallback matching ./projects.json for file:// or offline viewing
+      const FALLBACK_REGISTRY = {
+        schemaVersion: 1,
+        brand: 'Be Heard English',
+        updatedAt: '2026-12-07',
+        categories: [
+          { id: 'grammar', label: 'Ngữ pháp', labelEn: 'Grammar', icon: '📘' },
+          { id: 'speaking', label: 'Nói & Phát âm', labelEn: 'Speaking', icon: '🎙️' },
+          { id: 'vocabulary', label: 'Từ vựng', labelEn: 'Vocabulary', icon: '🗂️' },
+          { id: 'listening', label: 'Nghe hiểu', labelEn: 'Listening', icon: '🎧' }
+        ],
+        projects: [
+          {
+            id: 'english-grammar',
+            folder: 'EnglishGrammar',
+            name: 'Grammar Master',
+            nameVi: 'Luyện Ngữ Pháp Tiếng Anh Mỹ',
+            category: 'grammar',
+            categoryLabel: 'Ngữ pháp',
+            level: 'A1–B1',
+            icon: '🚀',
+            status: 'active',
+            path: './EnglishGrammar/',
+            manifest: './EnglishGrammar/data/manifest.json',
+            description: '14 chủ đề ngữ pháp trọng tâm với 4 chế độ Trắc nghiệm, Sắp xếp, Điền từ và Tìm lỗi sai — 100% biên soạn tay chuẩn giao tiếp Mỹ.',
+            highlights: [
+              '100% biên soạn tay chuẩn Mỹ',
+              'Hội thoại ngắn A/B thực tế',
+              'Chống lặp câu Unseen-First',
+              'Speaking tips & giải thích tiếng Việt'
+            ],
+            fallbackStats: {
+              totalQuestions: 2800,
+              topics: 14,
+              modes: 4,
+              phase1Target: 2800,
+              longTermTarget: 28000
+            },
+            accentColor: '#031383'
+          },
+          {
+            id: 'speaking-shadowing',
+            folder: 'SpeakingShadowing',
+            name: 'Speaking Shadowing',
+            nameVi: 'Luyện Phản Xạ & Ngữ Điệu Mỹ',
+            category: 'speaking',
+            categoryLabel: 'Nói & Phát âm',
+            level: 'A1–B2',
+            icon: '🎙️',
+            status: 'planned',
+            description: 'Luyện nhịp điệu, trọng âm và nối âm qua mẫu câu giao tiếp đời sống tự nhiên chuẩn tiếng Anh Mỹ.',
+            accentColor: '#0284c7'
+          },
+          {
+            id: 'vocabulary-builder',
+            folder: 'VocabularyBuilder',
+            name: 'Vocabulary Builder',
+            nameVi: 'Từ Vựng & Cụm Động Từ Thực Chiến',
+            category: 'vocabulary',
+            categoryLabel: 'Từ vựng',
+            level: 'A1–B1',
+            icon: '🗂️',
+            status: 'planned',
+            description: 'Hệ thống từ vựng, phrasal verbs và collocations ứng dụng cao cho giao tiếp hằng ngày, công sở và du lịch.',
+            accentColor: '#16a34a'
+          },
+          {
+            id: 'listening-lab',
+            folder: 'ListeningLab',
+            name: 'Listening Lab',
+            nameVi: 'Luyện Nghe Hội Thoại Đời Sống',
+            category: 'listening',
+            categoryLabel: 'Nghe hiểu',
+            level: 'A1–B2',
+            icon: '🎧',
+            status: 'planned',
+            description: 'Bài tập nghe hiểu hội thoại ngắn tốc độ tự nhiên, phân tích rút gọn âm và cách diễn đạt bản xứ.',
+            accentColor: '#7c3aed'
+          }
+        ]
+      };
+
+      const CEFR_ORDER = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+      const numFormatter = new Intl.NumberFormat('vi-VN');
+      const isFileProtocol = Boolean(window.location && window.location.protocol === 'file:');
+
+      const state = {
+        registry: FALLBACK_REGISTRY,
+        statsById: new Map(),
+        activeCategory: 'all',
+        query: ''
+      };
+
+      const dom = {
+        fileNotice: document.getElementById('file-notice'),
+        kpiActiveApps: document.getElementById('kpi-active-apps'),
+        kpiTotalQuestions: document.getElementById('kpi-total-questions'),
+        kpiLevels: document.getElementById('kpi-levels'),
+        searchInput: document.getElementById('project-search'),
+        resultStatus: document.getElementById('result-status'),
+        categoryFilters: document.getElementById('category-filters'),
+        activeProjects: document.getElementById('active-projects'),
+        activeCountBadge: document.getElementById('active-count-badge'),
+        roadmapSection: document.getElementById('roadmap-section'),
+        plannedProjects: document.getElementById('planned-projects'),
+        plannedCountBadge: document.getElementById('planned-count-badge')
+      };
+
+      function escapeHtml(value) {
+        return String(value == null ? '' : value)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function normalizeText(value) {
+        return String(value == null ? '' : value)
+          .normalize('NFD')
+          .replace(/[\u0300-\u036f]/g, '')
+          .replace(/đ/g, 'd')
+          .replace(/Đ/g, 'd')
+          .toLowerCase()
+          .trim();
+      }
+
+      function formatNumber(n) {
+        return numFormatter.format(Number.isFinite(n) ? n : 0);
+      }
+
+      function safeRelativePath(rawPath) {
+        if (typeof rawPath !== 'string') return '#';
+        const trimmed = rawPath.trim();
+        if (!trimmed.startsWith('./') || trimmed.includes('..') || /[\s"'<>\\]/.test(trimmed)) {
+          return '#';
+        }
+        return trimmed;
+      }
+
+      function safeHexColor(rawColor, fallback) {
+        if (typeof rawColor === 'string' && /^#[0-9a-fA-F]{3,8}$/.test(rawColor.trim())) {
+          return rawColor.trim();
+        }
+        return fallback;
+      }
+
+      function getAllProjects() {
+        return Array.isArray(state.registry.projects) ? state.registry.projects : [];
+      }
+
+      function getCategories() {
+        if (Array.isArray(state.registry.categories) && state.registry.categories.length > 0) {
+          return state.registry.categories;
+        }
+        const seen = new Map();
+        getAllProjects().forEach((p) => {
+          if (p.category && !seen.has(p.category)) {
+            seen.set(p.category, {
+              id: p.category,
+              label: p.categoryLabel || p.category,
+              icon: '📁'
+            });
+          }
+        });
+        return Array.from(seen.values());
+      }
+
+      function buildFallbackStats(project) {
+        const fb = project.fallbackStats || {};
+        return {
+          totalQuestions: Number.isFinite(fb.totalQuestions) ? fb.totalQuestions : 0,
+          topics: Number.isFinite(fb.topics) ? fb.topics : 0,
+          modes: Number.isFinite(fb.modes) ? fb.modes : 0,
+          phase1Target: Number.isFinite(fb.phase1Target) ? fb.phase1Target : 0,
+          longTermTarget: Number.isFinite(fb.longTermTarget) ? fb.longTermTarget : 0,
+          updatedAt: typeof project.updatedAt === 'string' && project.updatedAt
+            ? project.updatedAt
+            : (state.registry.updatedAt || ''),
+          isLive: false
+        };
+      }
+
+      function seedFallbackStats() {
+        state.statsById.clear();
+        getAllProjects().forEach((project) => {
+          if (project.status === 'active') {
+            state.statsById.set(project.id, buildFallbackStats(project));
+          }
+        });
+      }
+
+      function computeLevelSummary(activeProjects) {
+        if (activeProjects.length === 0) return '—';
+        const levels = activeProjects.map((p) => String(p.level || '').trim()).filter(Boolean);
+        const unique = Array.from(new Set(levels));
+        if (unique.length === 1) return unique[0];
+        let minIdx = CEFR_ORDER.length;
+        let maxIdx = -1;
+        levels.forEach((lvl) => {
+          CEFR_ORDER.forEach((code, idx) => {
+            if (lvl.toUpperCase().includes(code)) {
+              if (idx < minIdx) minIdx = idx;
+              if (idx > maxIdx) maxIdx = idx;
+            }
+          });
+        });
+        if (maxIdx >= minIdx) {
+          return minIdx === maxIdx
+            ? CEFR_ORDER[minIdx]
+            : `${CEFR_ORDER[minIdx]}–${CEFR_ORDER[maxIdx]}`;
+        }
+        return unique[0] || 'A1–B1';
+      }
+
+      function updateHeroKpis() {
+        const active = getAllProjects().filter((p) => p.status === 'active');
+        let totalQuestions = 0;
+        active.forEach((project) => {
+          const st = state.statsById.get(project.id) || buildFallbackStats(project);
+          totalQuestions += st.totalQuestions;
+        });
+
+        dom.kpiActiveApps.textContent = formatNumber(active.length);
+        dom.kpiTotalQuestions.textContent = formatNumber(totalQuestions);
+        dom.kpiLevels.textContent = computeLevelSummary(active);
+      }
+
+      function matchesFilters(project) {
+        if (state.activeCategory !== 'all' && project.category !== state.activeCategory) {
+          return false;
+        }
+        const q = normalizeText(state.query);
+        if (!q) return true;
+        const haystack = normalizeText([
+          project.name,
+          project.nameVi,
+          project.folder,
+          project.category,
+          project.categoryLabel,
+          project.level,
+          project.description,
+          Array.isArray(project.highlights) ? project.highlights.join(' ') : ''
+        ].join(' '));
+        return haystack.includes(q);
+      }
+
+      function renderCategoryFilters() {
+        const allProjects = getAllProjects();
+        const categories = getCategories();
+        const pills = [
+          {
+            id: 'all',
+            label: 'Tất cả',
+            icon: '✨',
+            count: allProjects.length
+          },
+          ...categories.map((cat) => ({
+            id: cat.id,
+            label: cat.label || cat.id,
+            icon: cat.icon || '📁',
+            count: allProjects.filter((p) => p.category === cat.id).length
+          }))
+        ];
+
+        dom.categoryFilters.innerHTML = pills
+          .map((pill) => {
+            const isActive = state.activeCategory === pill.id;
+            return `
+              <button
+                type="button"
+                class="filter-pill${isActive ? ' is-active' : ''}"
+                data-action="filter-category"
+                data-category="${escapeHtml(pill.id)}"
+                aria-pressed="${isActive ? 'true' : 'false'}"
+              >
+                <span aria-hidden="true">${escapeHtml(pill.icon)}</span>
+                <span>${escapeHtml(pill.label)}</span>
+                <span class="pill-count">${formatNumber(pill.count)}</span>
+              </button>
+            `;
+          })
+          .join('');
+      }
+
+      function formatStatsSummary(stats) {
+        const parts = [];
+        if (stats.totalQuestions > 0) parts.push(`${formatNumber(stats.totalQuestions)} câu`);
+        if (stats.topics > 0) parts.push(`${formatNumber(stats.topics)} chủ đề`);
+        if (stats.modes > 0) parts.push(`${formatNumber(stats.modes)} dạng bài`);
+        if (stats.updatedAt) parts.push(`cập nhật ${stats.updatedAt}`);
+        return parts.join(' · ') || 'Sẵn sàng luyện tập';
+      }
+
+      function renderStatsPanelHtml(project, stats) {
+        const hasTarget = stats.longTermTarget > 0;
+        const rawPct = hasTarget ? (stats.totalQuestions / stats.longTermTarget) * 100 : 0;
+        const clampedPct = Math.max(0, Math.min(100, rawPct));
+        const pctLabel = clampedPct > 0 && clampedPct < 1
+          ? clampedPct.toFixed(1)
+          : String(Math.round(clampedPct));
+        const phase1Reached = stats.phase1Target > 0 && stats.totalQuestions >= stats.phase1Target;
+        const sourceText = stats.isLive
+          ? 'Trực tiếp'
+          : (isFileProtocol ? 'Dự phòng (file://)' : 'Dự phòng');
+        const safePath = safeRelativePath(project.path);
+
+        return `
+          <div>
+            <div class="stats-head">
+              <span class="stats-label">Ngân hàng câu hỏi</span>
+              <span class="stats-source${stats.isLive ? ' is-live' : ''}">
+                <span class="stats-source-dot" aria-hidden="true"></span>
+                ${escapeHtml(sourceText)}
+              </span>
+            </div>
+
+            <div class="stats-mini-grid">
+              <div class="mini-stat">
+                <div class="mini-stat-val">${formatNumber(stats.totalQuestions)}</div>
+                <div class="mini-stat-lbl">Câu hỏi</div>
+              </div>
+              <div class="mini-stat">
+                <div class="mini-stat-val">${formatNumber(stats.topics)}</div>
+                <div class="mini-stat-lbl">Chủ đề</div>
+              </div>
+              <div class="mini-stat">
+                <div class="mini-stat-val">${formatNumber(stats.modes)}</div>
+                <div class="mini-stat-lbl">Dạng bài</div>
+              </div>
+            </div>
+
+            <p class="stats-line">${escapeHtml(formatStatsSummary(stats))}</p>
+
+            ${hasTarget ? `
+              <div class="progress-box">
+                <div class="progress-top">
+                  <span class="progress-label">Tiến độ dài hạn</span>
+                  ${phase1Reached ? `<span class="phase-pill">✓ Đạt Phase 1</span>` : ''}
+                </div>
+                <div
+                  class="progress-track"
+                  role="progressbar"
+                  aria-label="Tiến độ ngân hàng câu hỏi ${escapeHtml(project.name)}"
+                  aria-valuenow="${Math.round(stats.totalQuestions)}"
+                  aria-valuemin="0"
+                  aria-valuemax="${Math.round(stats.longTermTarget)}"
+                >
+                  <div class="progress-fill" style="width: ${clampedPct}%;"></div>
+                </div>
+                <div class="progress-nums">
+                  <span>${formatNumber(stats.totalQuestions)} / ${formatNumber(stats.longTermTarget)}</span>
+                  <span>${escapeHtml(pctLabel)}%</span>
+                </div>
+              </div>
+            ` : ''}
+          </div>
+
+          <div>
+            <a class="card-cta-link" href="${escapeHtml(safePath)}">
+              <span class="btn-gold">
+                <span>Mở ứng dụng</span>
+                <span class="btn-arrow" aria-hidden="true">→</span>
+              </span>
+            </a>
+            <div class="card-folder-hint">Thư mục độc lập: <code>${escapeHtml(project.folder || '')}/</code></div>
+          </div>
+        `;
+      }
+
+      function renderActiveCard(project, isFeatured) {
+        const stats = state.statsById.get(project.id) || buildFallbackStats(project);
+        const accent = safeHexColor(project.accentColor, '#031383');
+        const highlights = Array.isArray(project.highlights) ? project.highlights : [];
+
+        return `
+          <article
+            class="project-card${isFeatured ? ' is-featured' : ''}"
+            data-project-id="${escapeHtml(project.id)}"
+            style="--card-accent: ${escapeHtml(accent)};"
+          >
+            <div class="card-main">
+              <div class="card-top-meta">
+                <span class="status-chip">
+                  <span class="status-dot" aria-hidden="true"></span>
+                  Đang hoạt động
+                </span>
+                ${project.categoryLabel ? `<span class="meta-tag">${escapeHtml(project.categoryLabel)}</span>` : ''}
+                ${project.level ? `<span class="meta-tag meta-tag-level">${escapeHtml(project.level)}</span>` : ''}
+              </div>
+
+              <div class="card-heading-row">
+                <span class="card-icon" aria-hidden="true">${escapeHtml(project.icon || '📘')}</span>
+                <div class="card-titles">
+                  <h3 class="card-title">${escapeHtml(project.name)}</h3>
+                  ${project.nameVi ? `<p class="card-title-vi">${escapeHtml(project.nameVi)}</p>` : ''}
+                </div>
+              </div>
+
+              <p class="card-desc">${escapeHtml(project.description || '')}</p>
+
+              ${highlights.length > 0 ? `
+                <ul class="card-highlights">
+                  ${highlights.map((item) => `
+                    <li>
+                      <span class="hl-check" aria-hidden="true">✓</span>
+                      <span>${escapeHtml(item)}</span>
+                    </li>
+                  `).join('')}
+                </ul>
+              ` : ''}
+            </div>
+
+            <div class="card-side" data-stats-slot="${escapeHtml(project.id)}">
+              ${renderStatsPanelHtml(project, stats)}
+            </div>
+          </article>
+        `;
+      }
+
+      function renderPlannedCard(project) {
+        return `
+          <article class="roadmap-card" aria-disabled="true">
+            <div class="roadmap-top">
+              <span class="roadmap-icon" aria-hidden="true">${escapeHtml(project.icon || '📌')}</span>
+              <span class="planned-pill">⏳ Sắp ra mắt</span>
+            </div>
+            <h3 class="roadmap-title">${escapeHtml(project.name)}</h3>
+            ${project.nameVi ? `<p class="roadmap-subtitle">${escapeHtml(project.nameVi)}</p>` : ''}
+            <p class="roadmap-desc">${escapeHtml(project.description || '')}</p>
+            <div class="roadmap-tags">
+              ${project.categoryLabel ? `<span class="roadmap-tag">${escapeHtml(project.categoryLabel)}</span>` : ''}
+              ${project.level ? `<span class="roadmap-tag">${escapeHtml(project.level)}</span>` : ''}
+            </div>
+          </article>
+        `;
+      }
+
+      function renderProjects() {
+        const allProjects = getAllProjects();
+        const filteredActive = allProjects.filter((p) => p.status === 'active' && matchesFilters(p));
+        const filteredPlanned = allProjects.filter((p) => p.status === 'planned' && matchesFilters(p));
+        const hasFilter = state.activeCategory !== 'all' || state.query.trim().length > 0;
+
+        dom.activeCountBadge.textContent = `${formatNumber(filteredActive.length)} sẵn sàng`;
+        dom.plannedCountBadge.textContent = `${formatNumber(filteredPlanned.length)} dự kiến`;
+
+        const totalMatches = filteredActive.length + filteredPlanned.length;
+        dom.resultStatus.textContent = hasFilter
+          ? `Tìm thấy ${formatNumber(totalMatches)} mục (${formatNumber(filteredActive.length)} hoạt động)`
+          : `${formatNumber(filteredActive.length)} hoạt động · ${formatNumber(filteredPlanned.length)} dự kiến`;
+
+        if (filteredActive.length === 0) {
+          dom.activeProjects.className = 'projects-grid is-single';
+          const hintText = filteredPlanned.length > 0
+            ? 'Danh mục hoặc từ khóa này hiện chưa có ứng dụng mở công khai — xem lộ trình dự kiến bên dưới.'
+            : 'Không tìm thấy ứng dụng phù hợp với từ khóa bạn nhập.';
+          dom.activeProjects.innerHTML = `
+            <div class="empty-state">
+              <div class="empty-state-icon" aria-hidden="true">🔍</div>
+              <h3 class="empty-state-title">Chưa có ứng dụng hoạt động khớp bộ lọc</h3>
+              <p class="empty-state-text">${escapeHtml(hintText)}</p>
+              <button type="button" class="btn-reset" data-action="reset-filters">↺ Xem tất cả ứng dụng</button>
+            </div>
+          `;
+        } else {
+          const isSingle = filteredActive.length === 1;
+          dom.activeProjects.className = `projects-grid${isSingle ? ' is-single' : ''}`;
+          dom.activeProjects.innerHTML = filteredActive
+            .map((project) => renderActiveCard(project, isSingle))
+            .join('');
+        }
+
+        if (filteredPlanned.length === 0) {
+          dom.roadmapSection.classList.add('hidden');
+          dom.plannedProjects.innerHTML = '';
+        } else {
+          dom.roadmapSection.classList.remove('hidden');
+          dom.plannedProjects.innerHTML = filteredPlanned.map(renderPlannedCard).join('');
+        }
+      }
+
+      function hydrateSingleProjectSlot(project) {
+        const stats = state.statsById.get(project.id);
+        if (!stats) return;
+        const slots = dom.activeProjects.querySelectorAll('[data-stats-slot]');
+        slots.forEach((slot) => {
+          if (slot.getAttribute('data-stats-slot') === project.id) {
+            slot.innerHTML = renderStatsPanelHtml(project, stats);
+          }
+        });
+      }
+
+      async function hydrateManifestStats() {
+        if (isFileProtocol) return;
+        const activeProjects = getAllProjects().filter(
+          (p) => p.status === 'active' && typeof p.manifest === 'string' && p.manifest.startsWith('./')
+        );
+
+        await Promise.allSettled(
+          activeProjects.map(async (project) => {
+            const manifestPath = safeRelativePath(project.manifest);
+            if (manifestPath === '#') return;
+            const res = await fetch(manifestPath, { cache: 'no-cache' });
+            if (!res.ok) return;
+            const data = await res.json();
+            if (!data || typeof data !== 'object') return;
+
+            const fb = buildFallbackStats(project);
+            const topics = Array.isArray(data.topics)
+              ? data.topics.length
+              : (Number.isFinite(data.topics) ? data.topics : fb.topics);
+            const modes = Array.isArray(data.modes)
+              ? data.modes.length
+              : (Number.isFinite(data.modes) ? data.modes : fb.modes);
+            const totalQuestions = Number.isFinite(data.totalQuestions)
+              ? data.totalQuestions
+              : fb.totalQuestions;
+            const longTermTarget = Number.isFinite(data.longTermTarget)
+              ? data.longTermTarget
+              : (Number.isFinite(data.targetPerMode) && topics > 0 && modes > 0
+                  ? data.targetPerMode * topics * modes
+                  : fb.longTermTarget);
+            const phase1Target = Number.isFinite(data.phase1TotalTarget)
+              ? data.phase1TotalTarget
+              : (Number.isFinite(data.phase1Target) && topics > 0 && modes > 0 && data.phase1Target < totalQuestions / 2
+                  ? data.phase1Target * topics * modes
+                  : fb.phase1Target);
+            const updatedAt = typeof data.updatedAt === 'string' && data.updatedAt.trim()
+              ? data.updatedAt.trim()
+              : fb.updatedAt;
+
+            state.statsById.set(project.id, {
+              totalQuestions,
+              topics,
+              modes,
+              phase1Target,
+              longTermTarget,
+              updatedAt,
+              isLive: true
+            });
+
+            hydrateSingleProjectSlot(project);
+            updateHeroKpis();
+          })
+        );
+      }
+
+      async function loadRegistry() {
+        if (isFileProtocol) {
+          dom.fileNotice.classList.remove('hidden');
+          return;
+        }
+        try {
+          const res = await fetch('./projects.json', { cache: 'no-cache' });
+          if (!res.ok) return;
+          const data = await res.json();
+          if (data && Array.isArray(data.projects)) {
+            state.registry = data;
+          }
+        } catch (_err) {
+          // Graceful fallback to inline registry copy
+        }
+      }
+
+      function bindEvents() {
+        document.addEventListener('click', (event) => {
+          const target = event.target instanceof Element ? event.target.closest('[data-action]') : null;
+          if (!target) return;
+
+          const action = target.getAttribute('data-action');
+          if (action === 'filter-category') {
+            const cat = target.getAttribute('data-category') || 'all';
+            state.activeCategory = cat;
+            renderCategoryFilters();
+            renderProjects();
+          } else if (action === 'reset-filters') {
+            state.activeCategory = 'all';
+            state.query = '';
+            dom.searchInput.value = '';
+            renderCategoryFilters();
+            renderProjects();
+            dom.searchInput.focus();
+          } else if (action === 'dismiss-notice') {
+            dom.fileNotice.classList.add('hidden');
+          }
+        });
+
+        dom.searchInput.addEventListener('input', (event) => {
+          state.query = event.target.value || '';
+          renderProjects();
+        });
+
+        document.addEventListener('keydown', (event) => {
+          if (event.key === '/' && !event.ctrlKey && !event.metaKey && !event.altKey) {
+            const activeTag = document.activeElement ? document.activeElement.tagName : '';
+            if (activeTag !== 'INPUT' && activeTag !== 'TEXTAREA' && activeTag !== 'SELECT') {
+              event.preventDefault();
+              dom.searchInput.focus();
+            }
+          } else if (event.key === 'Escape') {
+            const hasFilter = state.activeCategory !== 'all' || state.query.trim().length > 0;
+            if (hasFilter) {
+              state.activeCategory = 'all';
+              state.query = '';
+              dom.searchInput.value = '';
+              renderCategoryFilters();
+              renderProjects();
+            } else if (document.activeElement === dom.searchInput) {
+              dom.searchInput.blur();
+            }
+          }
+        });
+      }
+
+      async function init() {
+        bindEvents();
+        seedFallbackStats();
+        updateHeroKpis();
+        renderCategoryFilters();
+        renderProjects();
+
+        await loadRegistry();
+        seedFallbackStats();
+        updateHeroKpis();
+        renderCategoryFilters();
+        renderProjects();
+
+        await hydrateManifestStats();
+      }
+
+      init();
+    })();
+  </script>
+</body>
+</html>

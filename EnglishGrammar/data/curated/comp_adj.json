@@ -1,0 +1,424 @@
+{
+  "topic": "comp_adj",
+  "schemaVersion": 2,
+  "items": [
+    {
+      "id": "cmp_mc_0001",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "short_er",
+      "patternId": "cmp_mc_fast_er",
+      "conceptId": "cmp_car_faster",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Tính từ ngắn (1 âm tiết): Adj + er + than.",
+      "trans": "Xe của tôi chạy nhanh hơn xe của bạn.",
+      "q": "My car is ____ than yours.",
+      "opts": [
+        "fast",
+        "faster",
+        "more fast",
+        "fastest"
+      ],
+      "a": "B"
+    },
+    {
+      "id": "cmp_mc_0002",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "y_to_ier",
+      "patternId": "cmp_mc_easy_ier",
+      "conceptId": "cmp_problem_easier",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Tính từ kết thúc bằng 'y': Đổi 'y' thành 'i' rồi thêm 'er'.",
+      "trans": "Vấn đề này dễ hơn vấn đề kia.",
+      "q": "This problem is ____ than that one.",
+      "opts": [
+        "easy",
+        "easier",
+        "more easy",
+        "easiest"
+      ],
+      "a": "B"
+    },
+    {
+      "id": "cmp_mc_0003",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "long_more",
+      "patternId": "cmp_mc_more_beautiful",
+      "conceptId": "cmp_beautiful_sister",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Tính từ dài (3 âm tiết): more + Adj + than.",
+      "trans": "Cô ấy xinh đẹp hơn chị gái mình.",
+      "q": "She is ____ than her sister.",
+      "opts": [
+        "more beautiful",
+        "beautifuller",
+        "beautifuler",
+        "beautiful"
+      ],
+      "a": "A"
+    },
+    {
+      "id": "cmp_mc_0004",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "short_er",
+      "patternId": "cmp_mc_colder",
+      "conceptId": "cmp_today_colder",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Cold là tính từ ngắn -> colder.",
+      "trans": "Hôm nay lạnh hơn hôm qua.",
+      "q": "Today is ____ than yesterday.",
+      "opts": [
+        "cold",
+        "colder",
+        "coldest",
+        "more cold"
+      ],
+      "a": "B"
+    },
+    {
+      "id": "cmp_mc_0005",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "y_to_ier",
+      "patternId": "cmp_mc_heavier",
+      "conceptId": "cmp_box_heavier",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Heavy (kết thúc bằng y) -> heavier.",
+      "trans": "Cái hộp này nặng hơn cái kia.",
+      "q": "This box is ____ than that one.",
+      "opts": [
+        "heavier",
+        "heavy",
+        "heaviest",
+        "more heavy"
+      ],
+      "a": "A"
+    },
+    {
+      "id": "cmp_mc_0006",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "irregular",
+      "patternId": "cmp_mc_better",
+      "conceptId": "cmp_better_math",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Trường hợp bất quy tắc: Good chuyển thành Better.",
+      "trans": "Anh ấy giỏi toán hơn tôi.",
+      "q": "He is ____ than me at math.",
+      "opts": [
+        "good",
+        "better",
+        "best",
+        "more good"
+      ],
+      "a": "B"
+    },
+    {
+      "id": "cmp_mc_0007",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "long_more",
+      "patternId": "cmp_mc_more_interesting",
+      "conceptId": "cmp_movie_interesting",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Interesting là tính từ dài -> dùng 'more'.",
+      "trans": "Bộ phim thú vị hơn cuốn sách.",
+      "q": "The movie was ____ than the book.",
+      "opts": [
+        "interesting",
+        "more interesting",
+        "interestinger",
+        "most interesting"
+      ],
+      "a": "B"
+    },
+    {
+      "id": "cmp_mc_0008",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "long_more",
+      "patternId": "cmp_mc_more_difficult",
+      "conceptId": "cmp_test_difficult",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Difficult là tính từ dài -> more difficult.",
+      "trans": "Bài kiểm tra này khó hơn bài trước.",
+      "q": "This test is ____ than the last one.",
+      "opts": [
+        "difficult",
+        "difficulter",
+        "more difficult",
+        "most difficult"
+      ],
+      "a": "C"
+    },
+    {
+      "id": "cmp_mc_0009",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "short_er",
+      "patternId": "cmp_mc_taller",
+      "conceptId": "cmp_taller_brother",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Tall là tính từ ngắn -> taller.",
+      "trans": "Cô ấy cao hơn anh trai mình.",
+      "q": "She is ____ than her brother.",
+      "opts": [
+        "tall",
+        "taller",
+        "tallest",
+        "more tall"
+      ],
+      "a": "B"
+    },
+    {
+      "id": "cmp_mc_0010",
+      "type": "mc",
+      "tag": "comp_adj",
+      "subskill": "cvc_double",
+      "patternId": "cmp_mc_bigger",
+      "conceptId": "cmp_room_bigger",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Quy tắc 1 nguyên âm kẹp giữa 2 phụ âm: Gấp đôi phụ âm cuối (bigger).",
+      "trans": "Phòng của tôi lớn hơn phòng của bạn.",
+      "q": "My room is ____ than yours.",
+      "opts": [
+        "big",
+        "bigger",
+        "biggest",
+        "more big"
+      ],
+      "a": "B"
+    },
+    {
+      "id": "cmp_order_0001",
+      "type": "order",
+      "tag": "comp_adj",
+      "subskill": "short_er",
+      "patternId": "cmp_ord_taller_than",
+      "conceptId": "cmp_tom_taller_me",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "So sánh hơn với tính từ ngắn: S + be + adj-er + than + O.",
+      "trans": "Tom cao hơn tôi.",
+      "tokens": [
+        "taller",
+        "is",
+        "Tom",
+        "me",
+        "than"
+      ],
+      "a": "Tom is taller than me."
+    },
+    {
+      "id": "cmp_order_0002",
+      "type": "order",
+      "tag": "comp_adj",
+      "subskill": "long_more",
+      "patternId": "cmp_ord_more_beautiful",
+      "conceptId": "cmp_more_beautiful_sister",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "So sánh hơn với tính từ dài: S + be + more + adj + than + O.",
+      "trans": "Cô ấy xinh hơn chị cô ấy.",
+      "tokens": [
+        "more",
+        "is",
+        "beautiful",
+        "she",
+        "sister",
+        "her",
+        "than"
+      ],
+      "a": "She is more beautiful than her sister."
+    },
+    {
+      "id": "cmp_order_0003",
+      "type": "order",
+      "tag": "comp_adj",
+      "subskill": "y_to_ier",
+      "patternId": "cmp_ord_healthier",
+      "conceptId": "cmp_mom_healthier_dad",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Đổi y thành i rồi thêm er.",
+      "trans": "Mẹ tôi khoẻ mạnh hơn ba tôi.",
+      "tokens": [
+        "than",
+        "healthier",
+        "my",
+        "mom",
+        "is",
+        "my",
+        "dad"
+      ],
+      "a": "My mom is healthier than my dad.",
+      "altAnswers": [
+        "My dad is healthier than my mom."
+      ]
+    },
+    {
+      "id": "cmp_order_0004",
+      "type": "order",
+      "tag": "comp_adj",
+      "subskill": "long_more",
+      "patternId": "cmp_ord_more_expensive",
+      "conceptId": "cmp_car_expensive_yours",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "So sánh hơn với tính từ dài 'expensive': more expensive than.",
+      "trans": "Xe tôi đắt hơn xe bạn.",
+      "tokens": [
+        "expensive",
+        "car",
+        "is",
+        "my",
+        "yours",
+        "than",
+        "more"
+      ],
+      "a": "My car is more expensive than yours."
+    },
+    {
+      "id": "cmp_order_0005",
+      "type": "order",
+      "tag": "comp_adj",
+      "subskill": "irregular",
+      "patternId": "cmp_ord_better_at",
+      "conceptId": "cmp_better_singing",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "So sánh hơn bất quy tắc: 'good' chuyển thành 'better'.",
+      "trans": "Tôi hát hay hơn bạn.",
+      "tokens": [
+        "than",
+        "better",
+        "am",
+        "I",
+        "you",
+        "at",
+        "singing"
+      ],
+      "a": "I am better than you at singing."
+    },
+    {
+      "id": "cmp_order_0006",
+      "type": "order",
+      "tag": "comp_adj",
+      "subskill": "irregular",
+      "patternId": "cmp_ord_worse_than",
+      "conceptId": "cmp_weather_worse_yest",
+      "difficulty": "hard",
+      "source": "curated",
+      "exp": "So sánh hơn bất quy tắc: 'bad' chuyển thành 'worse'.",
+      "trans": "Thời tiết hôm nay tệ hơn hôm qua.",
+      "tokens": [
+        "is",
+        "weather",
+        "today",
+        "the",
+        "than",
+        "worse",
+        "yesterday"
+      ],
+      "a": "The weather today is worse than yesterday."
+    },
+    {
+      "id": "cmp_order_0007",
+      "type": "order",
+      "tag": "comp_adj",
+      "subskill": "short_er",
+      "patternId": "cmp_ord_faster_than",
+      "conceptId": "cmp_train_faster_bus",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "So sánh hơn với tính từ ngắn: 'fast' thêm '-er' thành 'faster'.",
+      "trans": "Tàu nhanh hơn xe buýt.",
+      "tokens": [
+        "than",
+        "faster",
+        "bus",
+        "train",
+        "the",
+        "is",
+        "the"
+      ],
+      "a": "The train is faster than the bus.",
+      "altAnswers": [
+        "The bus is faster than the train."
+      ]
+    },
+    {
+      "id": "cmp_order_0008",
+      "type": "order",
+      "tag": "comp_adj",
+      "subskill": "long_more",
+      "patternId": "cmp_ord_should_be_more",
+      "conceptId": "cmp_should_be_careful",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "So sánh hơn đi kèm động từ khuyết thiếu 'should': should be + more + adj.",
+      "trans": "Bạn nên cẩn thận hơn.",
+      "tokens": [
+        "more",
+        "careful",
+        "be",
+        "you",
+        "should"
+      ],
+      "a": "You should be more careful."
+    },
+    {
+      "id": "cmp_order_0009",
+      "type": "order",
+      "tag": "comp_adj",
+      "subskill": "y_to_ier",
+      "patternId": "cmp_ord_easier_noun",
+      "conceptId": "cmp_want_easier_job",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Tính từ hai âm tiết tận cùng bằng 'y' ('easy'): đổi 'y' thành 'i' rồi thêm '-er' ('easier').",
+      "trans": "Tôi muốn một công việc dễ hơn.",
+      "tokens": [
+        "want",
+        "easier",
+        "job",
+        "I",
+        "an"
+      ],
+      "a": "I want an easier job."
+    },
+    {
+      "id": "cmp_order_0010",
+      "type": "order",
+      "tag": "comp_adj",
+      "subskill": "y_to_ier",
+      "patternId": "cmp_ord_happier",
+      "conceptId": "cmp_happier_than_me",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Tính từ tận cùng bằng 'y' ('happy'): đổi 'y' thành 'i' rồi thêm '-er' ('happier').",
+      "trans": "Cô ấy hạnh phúc hơn tôi.",
+      "tokens": [
+        "than",
+        "happier",
+        "she",
+        "is",
+        "me"
+      ],
+      "a": "She is happier than me."
+    }
+  ]
+}

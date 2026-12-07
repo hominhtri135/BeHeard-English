@@ -1,0 +1,1192 @@
+{
+  "topic": "passive",
+  "mode": "order",
+  "schemaVersion": 2,
+  "items": [
+    {
+      "id": "pasv_order_0001",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_passive",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "pasv_ord_built_1990",
+      "conceptId": "pasv_house_built_1990",
+      "tokens": [
+        "built",
+        "was",
+        "house",
+        "this",
+        "in",
+        "1990"
+      ],
+      "a": "This house was built in 1990.",
+      "altAnswers": [
+        "In 1990, this house was built."
+      ],
+      "exp": "Câu bị động Quá khứ đơn nói về năm xây dựng: Chủ ngữ ('This house') + was + V3 ('built') + 'in 1990'. Người Việt hay quên 'was' hoặc nhầm trật tự thành 'This house built was'. Bạn cũng có thể đưa 'In 1990,' lên đầu câu để nhấn mạnh mốc thời gian.",
+      "trans": "Ngôi nhà này được xây vào năm 1990.",
+      "tip": "Năm '1990' trong tiếng Mỹ đọc tách đôi thành 'nineteen ninety' (/ˌnaɪntiːn ˈnaɪnti/), không đọc từng chữ số."
+    },
+    {
+      "id": "pasv_order_0002",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "future_passive",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "pasv_ord_will_be_done",
+      "conceptId": "pasv_work_done_tmrw",
+      "tokens": [
+        "be",
+        "will",
+        "work",
+        "the",
+        "done",
+        "tomorrow"
+      ],
+      "a": "The work will be done tomorrow.",
+      "altAnswers": [
+        "Tomorrow, the work will be done."
+      ],
+      "exp": "Trật tự bị động Tương lai đơn: Chủ ngữ + will + be + V3 ('done') + trạng từ thời gian ('tomorrow'). Chú ý 'will' luôn đứng trước 'be', rồi mới đến V3 'done' — đừng đảo thành 'be will done'.",
+      "trans": "Công việc sẽ được hoàn thành vào ngày mai.",
+      "tip": "Trong tiếng Mỹ công sở, 'will be done' thường được nói tự nhiên hơn là 'will be finished', ví dụ: 'The report'll be done by noon.'"
+    },
+    {
+      "id": "pasv_order_0003",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "pres_cont_passive",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "pasv_ord_is_being_repaired",
+      "conceptId": "pasv_car_being_repaired",
+      "tokens": [
+        "being",
+        "repaired",
+        "car",
+        "the",
+        "is",
+        "today"
+      ],
+      "a": "The car is being repaired today.",
+      "altAnswers": [
+        "Today, the car is being repaired."
+      ],
+      "exp": "Bị động Hiện tại tiếp diễn có trật tự cố định: S + is/are + being + V3 ('is being repaired'). Nhớ đặt 'being' ngay giữa 'is' và 'repaired' — nếu thiếu 'being' sẽ mất sắc thái 'đang được sửa'.",
+      "trans": "Hôm nay chiếc xe đang được sửa chữa."
+    },
+    {
+      "id": "pasv_order_0004",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_passive",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "pasv_ord_written_by",
+      "conceptId": "pasv_play_shakespeare",
+      "tokens": [
+        "by",
+        "written",
+        "was",
+        "Shakespeare",
+        "play",
+        "the"
+      ],
+      "a": "The play was written by Shakespeare.",
+      "exp": "Khi muốn nhấn mạnh tác giả của một tác phẩm, ta giữ cụm 'by + tác giả' ('by Shakespeare') ở cuối câu bị động: The play + was + written + by Shakespeare. V3 của 'write' là 'written' (chứ không phải 'wrote').",
+      "trans": "Vở kịch này được viết bởi Shakespeare."
+    },
+    {
+      "id": "pasv_order_0005",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "wh_passive",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "pasv_ord_where_grown",
+      "conceptId": "pasv_where_coffee_grown",
+      "tokens": [
+        "is",
+        "coffee",
+        "grown",
+        "where",
+        "?"
+      ],
+      "a": "Where is coffee grown?",
+      "exp": "Câu hỏi Wh- dạng bị động Hiện tại đơn đảo 'is/are' lên trước chủ ngữ: Where + is + coffee + grown? Lỗi hay gặp là giữ nguyên trật tự câu kể ('Where coffee is grown?').",
+      "trans": "Cà phê được trồng ở đâu?",
+      "tip": "Câu hỏi bắt đầu bằng từ để hỏi (Where/When/How) sẽ xuống giọng ở cuối câu: 'Where is coffee GROWN? ↘'."
+    },
+    {
+      "id": "pasv_order_0006",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "pres_cont_passive",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "pasv_ord_being_washed",
+      "conceptId": "pasv_car_being_washed",
+      "tokens": [
+        "being",
+        "washed",
+        "over",
+        "there",
+        "car",
+        "your",
+        "is"
+      ],
+      "a": "Your car is being washed over there.",
+      "altAnswers": [
+        "Your car over there is being washed."
+      ],
+      "exp": "Bị động Hiện tại tiếp diễn kết hợp cụm chỉ vị trí 'over there' (ở đằng kia): Your car + is being washed + over there. Cụm 'over there' thường đứng cuối câu, hoặc đứng ngay sau 'Your car' để chỉ rõ chiếc xe nào.",
+      "trans": "Xe của bạn đang được rửa ở đằng kia."
+    },
+    {
+      "id": "pasv_order_0007",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "future_passive",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "pasv_ord_will_be_delivered",
+      "conceptId": "pasv_package_monday",
+      "tokens": [
+        "will",
+        "be",
+        "delivered",
+        "package",
+        "the",
+        "Monday",
+        "on"
+      ],
+      "a": "The package will be delivered on Monday.",
+      "altAnswers": [
+        "On Monday, the package will be delivered."
+      ],
+      "exp": "Câu thông báo giao hàng dùng bị động Tương lai đơn: S + will + be + V3 ('delivered') + 'on' + thứ trong tuần ('on Monday'). Lưu ý thứ trong tiếng Anh luôn viết hoa chữ cái đầu và đi với giới từ 'on'.",
+      "trans": "Gói hàng sẽ được giao vào thứ Hai."
+    },
+    {
+      "id": "pasv_order_0008",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "passive_prep",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "pasv_ord_made_from",
+      "conceptId": "pasv_cheese_from_milk",
+      "tokens": [
+        "from",
+        "made",
+        "cheese",
+        "milk",
+        "is"
+      ],
+      "a": "Cheese is made from milk.",
+      "exp": "Mẫu câu 'be made from' diễn tả sản phẩm được làm từ nguyên liệu đã biến đổi tính chất (sữa lên men thành phô mai). Đặt sản phẩm làm chủ ngữ ('Cheese') và nguyên liệu sau 'from' ('milk').",
+      "trans": "Phô mai được làm từ sữa.",
+      "tip": "Cẩn thận đừng đảo ngược sản phẩm và nguyên liệu — 'Milk is made from cheese' sẽ bị ngược nghĩa hoàn toàn!"
+    },
+    {
+      "id": "pasv_order_0009",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "wh_passive",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "pasv_ord_when_invented",
+      "conceptId": "pasv_when_telephone_invented",
+      "tokens": [
+        "was",
+        "invented",
+        "telephone",
+        "the",
+        "when",
+        "?"
+      ],
+      "a": "When was the telephone invented?",
+      "exp": "Câu hỏi Wh- bị động Quá khứ đơn: When + was + S ('the telephone') + V3 ('invented')? Dùng 'the' trước phát minh nói chung ('the telephone', 'the internet') khi nói về lịch sử phát minh.",
+      "trans": "Điện thoại được phát minh khi nào?"
+    },
+    {
+      "id": "pasv_order_0010",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "pres_cont_passive",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "pasv_ord_dinner_being",
+      "conceptId": "pasv_dinner_being_cooked",
+      "tokens": [
+        "being",
+        "cooked",
+        "dinner",
+        "is",
+        "right",
+        "now"
+      ],
+      "a": "Dinner is being cooked right now.",
+      "altAnswers": [
+        "Right now, dinner is being cooked."
+      ],
+      "exp": "Bị động Hiện tại tiếp diễn: Dinner + is + being + cooked + right now. Thêm 'right' trước 'now' giúp câu nói tự nhiên theo kiểu tiếng Mỹ hằng ngày hơn, và 'right now' có thể đứng đầu hoặc cuối câu.",
+      "trans": "Bữa tối đang được nấu ngay lúc này.",
+      "tip": "Đuôi '-ed' của 'cooked' đọc là /t/ (/kʊkt/), không đọc thành /kʊk-ɪd/."
+    },
+    {
+      "id": "pasv_order_0011",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "present_passive",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "fresh",
+        "served",
+        "is",
+        "bread",
+        "here"
+      ],
+      "a": "Bread is served fresh here.",
+      "altAnswers": [
+        "Fresh bread is served here.",
+        "Bread here is served fresh.",
+        "Here, fresh bread is served.",
+        "Here, bread is served fresh."
+      ],
+      "exp": "Miêu tả quán ăn bằng bị động Hiện tại đơn: S ('Bread') + is + served + tính từ bổ nghĩa ('fresh') + nơi chốn ('here'). Bạn cũng có thể ghép 'Fresh bread' thành cụm danh từ chủ ngữ: 'Fresh bread is served here.'",
+      "trans": "Ở đây bánh mì được phục vụ nóng mới."
+    },
+    {
+      "id": "pasv_order_0012",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "present_passive",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "checked",
+        "passports",
+        "at",
+        "are",
+        "security"
+      ],
+      "a": "Passports are checked at security.",
+      "altAnswers": [
+        "At security, passports are checked."
+      ],
+      "exp": "Nói về quy trình sân bay ở hiện tại với chủ ngữ số nhiều 'Passports': Passports + are + checked + at security. Lưu ý đuôi '-s' ở 'passports' đi với 'are', không phải 'is'.",
+      "trans": "Hộ chiếu được kiểm tra tại cổng an ninh.",
+      "tip": "Người Mỹ gọi khu kiểm tra an ninh sân bay ngắn gọn là 'security' ('go through security', 'at security'), không cần thêm 'the'."
+    },
+    {
+      "id": "pasv_order_0013",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "present_passive",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "for",
+        "provided",
+        "clean",
+        "are",
+        "towels",
+        "free"
+      ],
+      "a": "Clean towels are provided for free.",
+      "exp": "Thông báo tiện ích phòng gym dùng bị động Hiện tại đơn: Clean towels + are + provided + for free (miễn phí). Đặt tính từ 'clean' trước danh từ số nhiều 'towels' và dùng 'are' thay vì 'is'.",
+      "trans": "Khăn sạch được cung cấp miễn phí."
+    },
+    {
+      "id": "pasv_order_0014",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "present_passive",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "accepted",
+        "cards",
+        "credit",
+        "are",
+        "here"
+      ],
+      "a": "Credit cards are accepted here.",
+      "altAnswers": [
+        "Here, credit cards are accepted."
+      ],
+      "exp": "Cụm danh từ 'credit cards' (thẻ tín dụng — số nhiều) đi với bị động 'are accepted'. Người Việt hay quên 'are' khi nói nhanh câu này ở cửa hàng.",
+      "trans": "Ở đây chấp nhận thẻ tín dụng.",
+      "tip": "Để hỏi ngược lại nhân viên thu ngân, chỉ cần đảo 'Are' lên đầu: 'Are credit cards accepted here?' hoặc thân mật hơn: 'Do you guys take card?'"
+    },
+    {
+      "id": "pasv_order_0015",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "present_passive",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "every",
+        "graded",
+        "quizzes",
+        "Friday",
+        "are"
+      ],
+      "a": "Quizzes are graded every Friday.",
+      "altAnswers": [
+        "Every Friday, quizzes are graded."
+      ],
+      "exp": "Lịch học hằng tuần ('every Friday') dùng bị động Hiện tại đơn với chủ ngữ số nhiều 'Quizzes': Quizzes + are + graded + every Friday. Trong tiếng Mỹ, động từ 'grade' được dùng để nói 'chấm điểm' (thay vì 'mark' của tiếng Anh Anh).",
+      "trans": "Các bài kiểm tra ngắn được chấm điểm vào mỗi thứ Sáu."
+    },
+    {
+      "id": "pasv_order_0016",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_passive",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "canceled",
+        "yesterday",
+        "was",
+        "picnic",
+        "our"
+      ],
+      "a": "Our picnic was canceled yesterday.",
+      "altAnswers": [
+        "Yesterday, our picnic was canceled."
+      ],
+      "exp": "Sự việc đã xảy ra hôm qua ('yesterday') với chủ ngữ số ít 'Our picnic' dùng bị động Quá khứ đơn: Our picnic + was + canceled + yesterday. Chữ 'yesterday' có thể đặt ở cuối hoặc đầu câu.",
+      "trans": "Buổi dã ngoại của chúng tôi đã bị hủy hôm qua."
+    },
+    {
+      "id": "pasv_order_0017",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_passive",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "lost",
+        "bag",
+        "was",
+        "Hanoi",
+        "in",
+        "my"
+      ],
+      "a": "My bag was lost in Hanoi.",
+      "altAnswers": [
+        "In Hanoi, my bag was lost."
+      ],
+      "exp": "Báo mất hành lý trong quá khứ dùng bị động Quá khứ đơn: My bag + was + lost + in Hanoi. V3 của 'lose' là 'lost', không thêm '-ed' thành 'losed'.",
+      "trans": "Túi hành lý của tôi bị thất lạc ở Hà Nội.",
+      "tip": "Trong văn nói Mỹ, bạn sẽ rất hay nghe câu 'My bag got lost at the airport!' (dùng 'got' thay 'was' để nhấn mạnh sự xui xẻo bất ngờ)."
+    },
+    {
+      "id": "pasv_order_0018",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_passive",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "sent",
+        "last",
+        "flowers",
+        "those",
+        "were",
+        "week"
+      ],
+      "a": "Those flowers were sent last week.",
+      "altAnswers": [
+        "Last week, those flowers were sent."
+      ],
+      "exp": "Chủ ngữ số nhiều 'Those flowers' đi với 'were' + V3 ('sent') và cụm thời gian 'last week'. Lưu ý không dùng 'was' cho 'those flowers' và nhớ V3 của 'send' là 'sent' (đuôi 't', không phải 'd').",
+      "trans": "Những bông hoa đó đã được gửi từ tuần trước."
+    },
+    {
+      "id": "pasv_order_0019",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_passive",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "filmed",
+        "in",
+        "movie",
+        "that",
+        "Vietnam",
+        "was"
+      ],
+      "a": "That movie was filmed in Vietnam.",
+      "altAnswers": [
+        "In Vietnam, that movie was filmed."
+      ],
+      "exp": "Nói về địa điểm quay phim trong quá khứ: That movie + was + filmed + in Vietnam. Cụm 'be filmed in' (hoặc 'be shot in') là cách nói chuẩn của người Mỹ khi giới thiệu phim ảnh.",
+      "trans": "Bộ phim đó được quay ở Việt Nam."
+    },
+    {
+      "id": "pasv_order_0020",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "future_passive",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "emailed",
+        "will",
+        "be",
+        "tonight",
+        "notes",
+        "the"
+      ],
+      "a": "The notes will be emailed tonight.",
+      "altAnswers": [
+        "Tonight, the notes will be emailed."
+      ],
+      "exp": "Bị động Tương lai đơn: The notes + will + be + emailed + tonight. Trong tiếng Anh Mỹ hiện đại, 'email' dùng trực tiếp làm động từ ('be emailed') rất gọn và phổ biến thay cho 'be sent by email'.",
+      "trans": "Ghi chú cuộc họp sẽ được gửi qua email tối nay."
+    },
+    {
+      "id": "pasv_order_0021",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "future_passive",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "opened",
+        "soon",
+        "be",
+        "park",
+        "new",
+        "the",
+        "will"
+      ],
+      "a": "The new park will be opened soon.",
+      "altAnswers": [
+        "Soon, the new park will be opened.",
+        "The new park will soon be opened."
+      ],
+      "exp": "Trật tự cụm danh từ 'The new park' (mạo từ + tính từ + danh từ) đứng trước cụm bị động tương lai 'will be opened' + 'soon'. Đừng quên chữ 'be' giữa 'will' và 'opened'.",
+      "trans": "Công viên mới sẽ sớm được mở cửa."
+    },
+    {
+      "id": "pasv_order_0022",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "modal_passive",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "must",
+        "worn",
+        "be",
+        "helmets",
+        "always"
+      ],
+      "a": "Helmets must always be worn.",
+      "altAnswers": [
+        "Helmets always must be worn."
+      ],
+      "exp": "Với động từ khuyết thiếu 'must', trạng từ tần suất 'always' đặt ngay sau 'must' và trước 'be + V3': Helmets + must + always + be + worn. Lưu ý V3 của 'wear' là 'worn' (không phải 'weared').",
+      "trans": "Luôn phải đội mũ bảo hiểm."
+    },
+    {
+      "id": "pasv_order_0023",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "modal_passive",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "kept",
+        "should",
+        "for",
+        "be",
+        "returns",
+        "receipts"
+      ],
+      "a": "Receipts should be kept for returns.",
+      "altAnswers": [
+        "For returns, receipts should be kept."
+      ],
+      "exp": "Cấu trúc bị động với 'should': S ('Receipts') + should + be + V3 ('kept') + 'for returns' (để đổi trả hàng). V3 của 'keep' là 'kept', không thêm '-ed' thành 'keeped'.",
+      "trans": "Nên giữ lại hóa đơn để tiện đổi trả hàng.",
+      "tip": "Chữ 'p' trong 'receipt' hoàn toàn câm! Đọc là /rɪˈsiːt/ (nghe như 'rì-xít'), không đọc âm /p/."
+    },
+    {
+      "id": "pasv_order_0024",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "modal_passive",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "shared",
+        "can",
+        "file",
+        "this",
+        "be",
+        "online"
+      ],
+      "a": "This file can be shared online.",
+      "exp": "Bị động với 'can': S ('This file') + can + be + V3 ('shared') + trạng từ nơi chốn/cách thức ('online'). Người học hay quên 'be' hoặc đặt 'online' xen vào giữa 'can' và 'be'.",
+      "trans": "Tệp này có thể được chia sẻ trực tuyến."
+    },
+    {
+      "id": "pasv_order_0025",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "negative_passive",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "smoking",
+        "allowed",
+        "inside",
+        "isn't"
+      ],
+      "a": "Smoking isn't allowed inside.",
+      "altAnswers": [
+        "Inside, smoking isn't allowed."
+      ],
+      "exp": "Danh động từ 'Smoking' (việc hút thuốc) làm chủ ngữ luôn chia số ít nên đi với 'isn't allowed'. Cụm 'inside' đặt ở cuối câu (hoặc đảo lên đầu để nhấn mạnh).",
+      "trans": "Không được phép hút thuốc ở bên trong."
+    },
+    {
+      "id": "pasv_order_0026",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "negative_passive",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "included",
+        "drinks",
+        "aren't",
+        "combo",
+        "this",
+        "in"
+      ],
+      "a": "Drinks aren't included in this combo.",
+      "altAnswers": [
+        "In this combo, drinks aren't included."
+      ],
+      "exp": "Bị động phủ định Hiện tại đơn với chủ ngữ số nhiều 'Drinks': Drinks + aren't + included + in this combo. Lưu ý: dùng 'included in' cho gói/combo/hóa đơn ('included in this combo', 'in the check'), còn 'included with' dùng khi nói món đi kèm một suất ăn hoặc sản phẩm ('included with the lunch special').",
+      "trans": "Đồ uống không bao gồm trong combo này."
+    },
+    {
+      "id": "pasv_order_0027",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "yn_passive",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "included",
+        "breakfast",
+        "is",
+        "?"
+      ],
+      "a": "Is breakfast included?",
+      "exp": "Câu hỏi Yes/No bị động siêu thông dụng khi nhận phòng khách sạn: Is + breakfast + included? Nhớ đảo 'Is' lên đầu câu thay vì dùng 'Does'.",
+      "trans": "Bữa sáng có được bao gồm không?"
+    },
+    {
+      "id": "pasv_order_0028",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "yn_passive",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "was",
+        "library",
+        "yesterday",
+        "cleaned",
+        "the",
+        "?"
+      ],
+      "a": "Was the library cleaned yesterday?",
+      "exp": "Câu hỏi Yes/No bị động Quá khứ đơn: Was + S ('the library') + V3 ('cleaned') + 'yesterday'? Chủ ngữ số ít 'the library' đi với 'Was' (không dùng 'Did' vì đây là câu bị động).",
+      "trans": "Thư viện hôm qua đã được dọn dẹp chưa?"
+    },
+    {
+      "id": "pasv_order_0029",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "passive_prep",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "Japan",
+        "was",
+        "camera",
+        "this",
+        "made",
+        "in"
+      ],
+      "a": "This camera was made in Japan.",
+      "altAnswers": [
+        "In Japan, this camera was made."
+      ],
+      "exp": "Nói về nơi sản xuất dùng cụm 'be made in + quốc gia/thành phố'. Vì chiếc máy ảnh đã được sản xuất xong trong quá khứ nên dùng 'was made in Japan' (cũng hay thấy rút gọn trên nhãn hàng là 'Made in Japan').",
+      "trans": "Chiếc máy ảnh này được sản xuất tại Nhật Bản.",
+      "tip": "Phân biệt nhanh 3 giới từ sau 'made': 'made in' (nơi sản xuất), 'made of' (chất liệu còn nguyên dạng), 'made from' (nguyên liệu đã biến chất), 'made by' (người/hãng làm ra)."
+    },
+    {
+      "id": "pasv_order_0030",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "passive_prep",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "known",
+        "its",
+        "festival",
+        "is",
+        "live",
+        "for",
+        "this",
+        "music"
+      ],
+      "a": "This festival is known for its live music.",
+      "exp": "Cụm bị động cố định 'be known for + cụm danh từ' (nổi tiếng vì). Trật tự cụm sau 'for': tính từ sở hữu 'its' + tính từ 'live' + danh từ 'music'.",
+      "trans": "Lễ hội này nổi tiếng với nhạc sống.",
+      "tip": "Từ 'live' khi là tính từ ('live music', 'live show') đọc là /laɪv/ (giống 'line'), khác với động từ 'live' (sống) đọc là /lɪv/!"
+    },
+    {
+      "id": "pasv_order_0031",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "pres_perf_passive",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "been",
+        "Zoom",
+        "the",
+        "updated",
+        "link",
+        "has",
+        "already"
+      ],
+      "a": "The Zoom link has already been updated.",
+      "altAnswers": [
+        "The Zoom link has been updated already."
+      ],
+      "exp": "Bị động Hiện tại hoàn thành với 'already': S + has + already + been + V3. Trạng từ 'already' thường đặt ngay sau 'has', hoặc đặt ở cuối câu khi muốn nhấn mạnh là việc đã xong rồi.",
+      "trans": "Đường link Zoom đã được cập nhật rồi.",
+      "tip": "Đặt 'already' ở cuối câu ('It's been updated already') cực kỳ phổ biến trong văn nói Mỹ hằng ngày."
+    },
+    {
+      "id": "pasv_order_0032",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "pres_perf_passive",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "flight",
+        "been",
+        "delayed",
+        "our",
+        "by",
+        "fog",
+        "has"
+      ],
+      "a": "Our flight has been delayed by fog.",
+      "exp": "Bị động Hiện tại hoàn thành nhấn mạnh hậu quả hiện tại (đang kẹt ở sân bay): Our flight + has + been + delayed + by fog. Đừng quên chữ 'been' ở giữa 'has' và 'delayed'.",
+      "trans": "Chuyến bay của chúng tôi đã bị hoãn do sương mù."
+    },
+    {
+      "id": "pasv_order_0033",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "pres_perf_passive",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "have",
+        "shipped",
+        "both",
+        "orders",
+        "been",
+        "just"
+      ],
+      "a": "Both orders have just been shipped.",
+      "exp": "Với trạng từ 'just' (vừa mới), ta luôn đặt 'just' ngay sau 'have/has' và trước 'been + V3': Both orders + have + just + been + shipped. 'Both orders' là số nhiều nên dùng 'have'.",
+      "trans": "Cả hai đơn hàng vừa mới được gửi đi."
+    },
+    {
+      "id": "pasv_order_0034",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "pres_perf_passive",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "fixed",
+        "gym",
+        "the",
+        "has",
+        "finally",
+        "treadmill",
+        "been"
+      ],
+      "a": "The gym treadmill has finally been fixed.",
+      "altAnswers": [
+        "Finally, the gym treadmill has been fixed.",
+        "The gym treadmill has been fixed finally."
+      ],
+      "exp": "Bị động Hiện tại hoàn thành diễn tả niềm vui khi máy tập cuối cùng cũng được sửa: The gym treadmill + has + finally + been + fixed. 'Finally' tự nhiên nhất là đứng ngay sau 'has' hoặc ở đầu câu.",
+      "trans": "Máy chạy bộ ở phòng gym cuối cùng cũng đã được sửa."
+    },
+    {
+      "id": "pasv_order_0035",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "pres_cont_passive",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "trees",
+        "cleared",
+        "the",
+        "street",
+        "along",
+        "are",
+        "being",
+        "fallen"
+      ],
+      "a": "Fallen trees are being cleared along the street.",
+      "altAnswers": [
+        "Along the street, fallen trees are being cleared.",
+        "Fallen trees along the street are being cleared."
+      ],
+      "exp": "Cụm danh từ 'Fallen trees' (cây bị đổ) làm chủ ngữ số nhiều đi với bị động Hiện tại tiếp diễn 'are being cleared' (đang được dọn dẹp — lưu ý cây đổ dùng 'cleared/removed', không dùng 'trimmed' vốn dành cho cành cây đang đứng) + cụm vị trí 'along the street'. Vì chỉ có một 'the' nên phải đi với danh từ đếm được số ít 'street'.",
+      "trans": "Những cây bị đổ dọc theo con đường đang được dọn dẹp."
+    },
+    {
+      "id": "pasv_order_0036",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "modal_passive",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "must",
+        "books",
+        "returned",
+        "by",
+        "library",
+        "be",
+        "Monday"
+      ],
+      "a": "Library books must be returned by Monday.",
+      "altAnswers": [
+        "By Monday, library books must be returned."
+      ],
+      "exp": "Quy định thư viện dùng 'must + be + V3' ('must be returned') và giới từ 'by' mang nghĩa 'trước hoặc chậm nhất vào' thứ Hai ('by Monday'). Chú ý ghép danh từ 'library books' (sách thư viện) chứ không phải 'books library'.",
+      "trans": "Sách thư viện phải được trả muộn nhất vào thứ Hai.",
+      "tip": "Phân biệt 'by Monday' (hạn chót: trước hoặc đúng thứ Hai) với 'on Monday' (đúng vào ngày thứ Hai)."
+    },
+    {
+      "id": "pasv_order_0037",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "modal_passive",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "should",
+        "invited",
+        "also",
+        "be",
+        "cousins",
+        "my"
+      ],
+      "a": "My cousins should also be invited.",
+      "altAnswers": [
+        "Also, my cousins should be invited.",
+        "My cousins also should be invited."
+      ],
+      "exp": "Bị động với 'should' và trạng từ 'also': đặt 'also' ngay sau động từ khuyết thiếu 'should' và trước 'be invited' (hoặc đặt 'Also,' ở đầu câu). Nhớ giữ 'be' trước V3 'invited'.",
+      "trans": "Các anh chị em họ của tôi cũng nên được mời."
+    },
+    {
+      "id": "pasv_order_0038",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "negative_passive",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "won't",
+        "approved",
+        "budget",
+        "be",
+        "Friday",
+        "until",
+        "the"
+      ],
+      "a": "The budget won't be approved until Friday.",
+      "altAnswers": [
+        "Until Friday, the budget won't be approved."
+      ],
+      "exp": "Bị động phủ định Tương lai đơn: S + won't + be + V3 ('approved') + 'until Friday' (cho đến tận thứ Sáu). 'won't' là dạng rút gọn tự nhiên của 'will not' trong văn nói Mỹ.",
+      "trans": "Ngân sách sẽ chưa được phê duyệt cho đến thứ Sáu."
+    },
+    {
+      "id": "pasv_order_0039",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "negative_passive",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "allowed",
+        "flash",
+        "wasn't",
+        "photography",
+        "inside",
+        "museum",
+        "the"
+      ],
+      "a": "Flash photography wasn't allowed inside the museum.",
+      "altAnswers": [
+        "Inside the museum, flash photography wasn't allowed."
+      ],
+      "exp": "Kể lại nội quy trong quá khứ: 'Flash photography' (chụp ảnh có đèn flash — không đếm được, số ít) + wasn't + allowed + inside the museum. Nhớ dùng 'wasn't' chứ không phải 'didn't'.",
+      "trans": "Chụp ảnh có đèn flash không được phép bên trong bảo tàng."
+    },
+    {
+      "id": "pasv_order_0040",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "wh_passive",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "iced",
+        "how",
+        "coffee",
+        "made",
+        "is",
+        "Vietnamese",
+        "?"
+      ],
+      "a": "How is Vietnamese iced coffee made?",
+      "exp": "Câu hỏi Wh- bị động hỏi cách pha chế: How + is + cụm danh từ ('Vietnamese iced coffee') + made? Trật tự tính từ chuẩn: nguồn gốc ('Vietnamese') đứng trước tính từ loại hình gần danh từ hơn ('iced coffee').",
+      "trans": "Cà phê sữa đá/cà phê đá Việt Nam được pha như thế nào?",
+      "tip": "Đây là câu hỏi bạn bè quốc tế cực hay hỏi! Bạn có thể trả lời tiếp bằng bị động: 'It's brewed slowly through a metal filter and poured over ice.'"
+    },
+    {
+      "id": "pasv_order_0041",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "wh_passive",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "why",
+        "match",
+        "soccer",
+        "was",
+        "the",
+        "postponed",
+        "?"
+      ],
+      "a": "Why was the soccer match postponed?",
+      "exp": "Câu hỏi Wh- bị động Quá khứ đơn: Why + was + the soccer match + postponed? Đừng quên đảo 'was' lên trước 'the soccer match' và không dùng 'did'.",
+      "trans": "Tại sao trận bóng đá lại bị hoãn thế?"
+    },
+    {
+      "id": "pasv_order_0042",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "yn_passive",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "everyone",
+        "has",
+        "invited",
+        "been",
+        "to",
+        "dinner",
+        "?"
+      ],
+      "a": "Has everyone been invited to dinner?",
+      "exp": "Câu hỏi Yes/No bị động Hiện tại hoàn thành: Has + S ('everyone') + been + V3 ('invited') + to dinner? Đại từ bất định 'everyone' luôn chia số ít ('Has'), dù nghĩa chỉ nhiều người.",
+      "trans": "Mọi người đã được mời ăn tối hết chưa?",
+      "tip": "Ghi nhớ: 'everyone', 'someone', 'nobody' luôn đi với động từ số ít ('Has everyone been told?', 'Is everyone invited?')."
+    },
+    {
+      "id": "pasv_order_0043",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_cont_passive",
+      "context": "daily_life",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "being",
+        "cleaned",
+        "was",
+        "the",
+        "hallway",
+        "when",
+        "left",
+        "I",
+        "home"
+      ],
+      "a": "The hallway was being cleaned when I left home.",
+      "altAnswers": [
+        "When I left home, the hallway was being cleaned."
+      ],
+      "exp": "Bị động Quá khứ tiếp diễn kết hợp mệnh đề 'when' quá khứ đơn: The hallway + was + being + cleaned + when I left home. Khi đảo mệnh đề 'When' lên đầu câu nhớ thêm dấu phẩy ngăn cách.",
+      "trans": "Hành lang đang được lau dọn lúc tôi rời khỏi nhà."
+    },
+    {
+      "id": "pasv_order_0044",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_cont_passive",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "bags",
+        "loaded",
+        "were",
+        "our",
+        "when",
+        "being",
+        "onto",
+        "boarded",
+        "we",
+        "the",
+        "plane"
+      ],
+      "a": "Our bags were being loaded onto the plane when we boarded.",
+      "altAnswers": [
+        "When we boarded, our bags were being loaded onto the plane."
+      ],
+      "exp": "Hành động hành lý đang được chất lên máy bay (số nhiều 'Our bags' → 'were being loaded onto the plane') diễn ra đồng thời lúc hành khách lên tàu ('when we boarded'). Chú ý giới từ 'onto' luôn đứng trước 'the plane'.",
+      "trans": "Hành lý của chúng tôi đang được chất lên máy bay khi chúng tôi bước lên khoang."
+    },
+    {
+      "id": "pasv_order_0045",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_cont_passive",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "being",
+        "set",
+        "up",
+        "stage",
+        "the",
+        "when",
+        "started",
+        "rain",
+        "was",
+        "the"
+      ],
+      "a": "The stage was being set up when the rain started.",
+      "altAnswers": [
+        "When the rain started, the stage was being set up."
+      ],
+      "exp": "Cụm động từ 'set up' (dựng lên, lắp đặt) giữ nguyên 'up' sau V3 'set' trong câu bị động Quá khứ tiếp diễn: The stage + was being set up + when the rain started. Lưu ý V1–V2–V3 của 'set' đều là 'set'.",
+      "trans": "Sân khấu đang được dựng lên thì trời bắt đầu đổ mưa.",
+      "tip": "Nối âm tự nhiên trong 'set up' (/ˈset ʌp/): chữ 't' kẹp giữa hai nguyên âm trong tiếng Mỹ đọc thành âm vỗ nhẹ như 'đ' (/ˈseɾʌp/)."
+    },
+    {
+      "id": "pasv_order_0046",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "pres_perf_passive",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "yet",
+        "test",
+        "haven't",
+        "posted",
+        "scores",
+        "been",
+        "online",
+        "the"
+      ],
+      "a": "The test scores haven't been posted online yet.",
+      "altAnswers": [
+        "The test scores haven't yet been posted online."
+      ],
+      "exp": "Bị động phủ định Hiện tại hoàn thành với 'yet': The test scores (số nhiều) + haven't + been + posted + online + yet. Trạng từ 'yet' thường đứng cuối câu phủ định hoặc câu hỏi (trong văn phong trang trọng hơn, đôi khi có thể đặt giữa 'haven't' và 'been': 'haven't yet been posted').",
+      "trans": "Điểm kiểm tra vẫn chưa được đăng lên mạng.",
+      "tip": "Sinh viên Mỹ rất hay nói 'grades/scores are posted online' (đã có điểm trên hệ thống) thay vì dùng 'announced'."
+    },
+    {
+      "id": "pasv_order_0047",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "modal_passive",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "before",
+        "checked",
+        "your",
+        "must",
+        "blood",
+        "be",
+        "pressure",
+        "surgery"
+      ],
+      "a": "Your blood pressure must be checked before surgery.",
+      "altAnswers": [
+        "Before surgery, your blood pressure must be checked.",
+        "Blood pressure must be checked before your surgery.",
+        "Before your surgery, blood pressure must be checked."
+      ],
+      "exp": "Cụm danh từ ghép 'blood pressure' (huyết áp) làm chủ ngữ đi với bị động 'must be checked' + cụm thời gian 'before surgery'. Nhớ trật tự 'must + be + V3', không tách 'blood' khỏi 'pressure'.",
+      "trans": "Huyết áp của bạn phải được kiểm tra trước khi phẫu thuật."
+    },
+    {
+      "id": "pasv_order_0048",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "wh_passive",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "will",
+        "be",
+        "when",
+        "broken",
+        "the",
+        "fixed",
+        "bridge",
+        "finally",
+        "?"
+      ],
+      "a": "When will the broken bridge finally be fixed?",
+      "exp": "Câu hỏi Wh- bị động Tương lai đơn có trạng từ 'finally': When + will + S ('the broken bridge') + finally + be + fixed? Lưu ý chỉ đảo 'will' lên trước chủ ngữ, giữ 'be + V3' ở phía sau chủ ngữ.",
+      "trans": "Khi nào cây cầu bị hỏng cuối cùng mới được sửa xong thế?"
+    },
+    {
+      "id": "pasv_order_0049",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "get_passive",
+      "context": "family_friends",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "got",
+        "brother",
+        "last",
+        "older",
+        "my",
+        "promoted",
+        "month",
+        "in",
+        "Saigon"
+      ],
+      "a": "My older brother got promoted in Saigon last month.",
+      "altAnswers": [
+        "Last month, my older brother got promoted in Saigon.",
+        "In Saigon, my older brother got promoted last month.",
+        "My older brother got promoted last month in Saigon.",
+        "Last month in Saigon, my older brother got promoted."
+      ],
+      "exp": "Bị động với 'get' trong văn nói Mỹ ('got promoted' = được thăng chức): My older brother + got promoted + nơi chốn ('in Saigon') + thời gian ('last month'). Theo trật tự chuẩn tiếng Anh, nơi chốn thường đứng trước thời gian (Place before Time).",
+      "trans": "Anh trai tôi đã được thăng chức ở Sài Gòn vào tháng trước.",
+      "tip": "Nhớ quy tắc MPT (Manner – Place – Time) khi sắp câu tiếng Anh: nơi chốn ('in Saigon') thường đặt trước thời gian ('last month')."
+    },
+    {
+      "id": "pasv_order_0050",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "get_passive",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "before",
+        "got",
+        "concert",
+        "all",
+        "booked",
+        "seats",
+        "noon",
+        "the",
+        "best"
+      ],
+      "a": "All the best concert seats got booked before noon.",
+      "altAnswers": [
+        "Before noon, all the best concert seats got booked."
+      ],
+      "exp": "Cụm 'All the best concert seats' (trật tự 'all' + 'the' + 'best' + danh từ ghép 'concert seats') đi với bị động 'get' tự nhiên trong văn nói Mỹ: 'got booked' (bị đặt hết chỗ) + 'before noon'. Lưu ý không dùng 'got sold out' — với 'sell out', người Mỹ chỉ nói 'sold out' hoặc 'were sold out'.",
+      "trans": "Tất cả những chỗ ngồi đẹp nhất của buổi hòa nhạc đều đã được đặt hết trước buổi trưa.",
+      "tip": "Khi nói vé hoặc chỗ đẹp hết cực nhanh, người Mỹ hay nói 'The best seats got booked in minutes!' hoặc 'The concert sold out in minutes!'"
+    }
+  ]
+}

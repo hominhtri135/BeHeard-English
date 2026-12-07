@@ -1,0 +1,330 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://beheard-english.local/grammar/schema-v2.json",
+  "title": "Be Heard Grammar Question Bank v2",
+  "description": "Schema v2 for 100% hand-authored American English grammar question files (data/topics/<topic>/<mode>.json). Script-generated items are strictly forbidden.",
+  "type": "object",
+  "required": ["topic", "mode", "schemaVersion", "items"],
+  "additionalProperties": false,
+  "properties": {
+    "topic": {
+      "$ref": "#/$defs/topicId",
+      "description": "One of the 14 configured grammar topic IDs."
+    },
+    "mode": {
+      "$ref": "#/$defs/modeId",
+      "description": "Practice mode stored in this file: mc, order, fill, or error."
+    },
+    "schemaVersion": {
+      "type": "integer",
+      "const": 2,
+      "description": "Schema version identifier (must be 2)."
+    },
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Ordered list of hand-authored or curated question items for this topic and mode.",
+      "items": {
+        "$ref": "#/$defs/questionItem"
+      }
+    }
+  },
+  "$defs": {
+    "topicId": {
+      "type": "string",
+      "enum": [
+        "present_simple",
+        "past_simple",
+        "future_simple",
+        "present_cont",
+        "present_perf",
+        "past_perf",
+        "cond_3",
+        "wish",
+        "passive",
+        "modal_verbs",
+        "comp_adj",
+        "sup_adj",
+        "possessive",
+        "word_type"
+      ]
+    },
+    "modeId": {
+      "type": "string",
+      "enum": ["mc", "order", "fill", "error"]
+    },
+    "contextCode": {
+      "type": "string",
+      "enum": [
+        "daily_life",
+        "family_friends",
+        "food_cafe",
+        "work_online",
+        "study_campus",
+        "travel_airport",
+        "shopping",
+        "health_sports",
+        "weather_weekend",
+        "entertainment"
+      ]
+    },
+    "difficultyLevel": {
+      "type": "string",
+      "enum": ["easy", "medium", "hard"]
+    },
+    "sourceType": {
+      "type": "string",
+      "enum": ["curated", "authored", "manual"],
+      "description": "Provenance of the item. 'generated' is strictly forbidden."
+    },
+    "answerLetter": {
+      "type": "string",
+      "enum": ["A", "B", "C", "D"]
+    },
+    "nonEmptyString": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "commonFields": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "tag",
+        "subskill",
+        "context",
+        "difficulty",
+        "source",
+        "exp",
+        "trans"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9_]+$",
+          "description": "Globally unique item ID formatted as <prefix>_<mode>_0001 (e.g., ps_mc_0001)."
+        },
+        "type": {
+          "$ref": "#/$defs/modeId"
+        },
+        "tag": {
+          "$ref": "#/$defs/topicId"
+        },
+        "subskill": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9]*(?:_[a-z0-9]+)*$",
+          "description": "Non-empty snake_case grammar subskill label."
+        },
+        "context": {
+          "$ref": "#/$defs/contextCode",
+          "description": "Real-life speaking context category."
+        },
+        "difficulty": {
+          "$ref": "#/$defs/difficultyLevel",
+          "description": "CEFR-aligned difficulty: easy (A1), medium (A2), hard (B1)."
+        },
+        "source": {
+          "$ref": "#/$defs/sourceType"
+        },
+        "exp": {
+          "type": "string",
+          "minLength": 10,
+          "pattern": "\\S",
+          "description": "Vietnamese explanation (2-3 lines explaining real context and common Vietnamese learner pitfalls)."
+        },
+        "trans": {
+          "type": "string",
+          "minLength": 3,
+          "pattern": "\\S",
+          "description": "Natural Vietnamese translation of the completed sentence or mini-dialogue."
+        },
+        "tip": {
+          "type": "string",
+          "minLength": 5,
+          "pattern": "\\S",
+          "description": "Optional American English speaking/pronunciation/usage tip in Vietnamese."
+        },
+        "patternId": {
+          "$ref": "#/$defs/nonEmptyString",
+          "description": "Optional pattern identifier for legacy/editorial tracking."
+        },
+        "conceptId": {
+          "$ref": "#/$defs/nonEmptyString",
+          "description": "Optional concept identifier for legacy/editorial tracking."
+        }
+      }
+    },
+    "mcItem": {
+      "allOf": [
+        { "$ref": "#/$defs/commonFields" },
+        {
+          "type": "object",
+          "required": ["q", "opts", "a"],
+          "properties": {
+            "type": { "const": "mc" },
+            "q": {
+              "type": "string",
+              "minLength": 5,
+              "pattern": "____",
+              "description": "Prompt containing exactly one '____' blank. Mini-dialogues use 'A: ...\\nB: ...'."
+            },
+            "opts": {
+              "type": "array",
+              "minItems": 4,
+              "maxItems": 4,
+              "uniqueItems": true,
+              "items": { "$ref": "#/$defs/nonEmptyString" },
+              "description": "4 distinct non-empty answer choices. No POS tags (noun/verb/adj/adv) or meta-options (e.g., 'B or C')."
+            },
+            "a": {
+              "$ref": "#/$defs/answerLetter"
+            },
+            "optHints": {
+              "type": "array",
+              "minItems": 4,
+              "maxItems": 4,
+              "items": { "$ref": "#/$defs/nonEmptyString" },
+              "description": "Optional per-option hints shown after submission (required for word_type)."
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": { "tag": { "const": "word_type" } },
+            "required": ["tag"]
+          },
+          "then": {
+            "required": ["optHints"]
+          }
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "orderItem": {
+      "allOf": [
+        { "$ref": "#/$defs/commonFields" },
+        {
+          "type": "object",
+          "required": ["tokens", "a"],
+          "properties": {
+            "type": { "const": "order" },
+            "tokens": {
+              "type": "array",
+              "minItems": 4,
+              "maxItems": 13,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^\\S+$"
+              },
+              "description": "4-13 single-word non-empty tokens with NO spaces inside any token. Ordinary first word lowercased; keep capitalization for proper nouns and I/I'm/I'd/I've/I'll; '?' or '!' as separate final token when sentence ends with '?' or '!'."
+            },
+            "a": {
+              "type": "string",
+              "minLength": 5,
+              "pattern": "\\S",
+              "description": "Canonical punctuated American English sentence."
+            },
+            "altAnswers": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "minLength": 5,
+                "pattern": "\\S"
+              },
+              "description": "Optional alternate grammatically valid word-order sentences using the exact same token multiset."
+            }
+          }
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "fillItem": {
+      "allOf": [
+        { "$ref": "#/$defs/commonFields" },
+        {
+          "type": "object",
+          "required": ["q", "hint", "a"],
+          "properties": {
+            "type": { "const": "fill" },
+            "q": {
+              "type": "string",
+              "minLength": 5,
+              "pattern": "____",
+              "description": "Prompt containing exactly one '____' blank. Mini-dialogues use 'A: ...\\nB: ...'."
+            },
+            "hint": {
+              "$ref": "#/$defs/nonEmptyString",
+              "description": "Clear cue shown to the learner (e.g., 'not / go', 'write', 'beauty')."
+            },
+            "posHint": {
+              "$ref": "#/$defs/nonEmptyString",
+              "description": "Optional part-of-speech cue (e.g., 'adverb' for word_type)."
+            },
+            "a": {
+              "$ref": "#/$defs/nonEmptyString",
+              "description": "Primary American English answer."
+            },
+            "altAnswers": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": { "$ref": "#/$defs/nonEmptyString" },
+              "description": "Optional valid alternate answers (contractions, full forms, US/UK spelling variants)."
+            }
+          }
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "errorItem": {
+      "allOf": [
+        { "$ref": "#/$defs/commonFields" },
+        {
+          "type": "object",
+          "required": ["q", "opts", "a", "correction", "correctedSentence"],
+          "properties": {
+            "type": { "const": "error" },
+            "q": {
+              "type": "string",
+              "minLength": 10,
+              "pattern": "\\[A:[^\\]]+\\][\\s\\S]*\\[B:[^\\]]+\\][\\s\\S]*\\[C:[^\\]]+\\][\\s\\S]*\\[D:[^\\]]+\\]",
+              "description": "Sentence containing [A:...], [B:...], [C:...], [D:...] once each in ascending order A->B->C->D."
+            },
+            "opts": {
+              "type": "array",
+              "minItems": 4,
+              "maxItems": 4,
+              "items": { "$ref": "#/$defs/nonEmptyString" },
+              "description": "4 strings matching the exact bracketed text inside [A:...], [B:...], [C:...], [D:...]."
+            },
+            "a": {
+              "$ref": "#/$defs/answerLetter"
+            },
+            "correction": {
+              "$ref": "#/$defs/nonEmptyString",
+              "description": "Replacement text for the erroneous slot (must differ from opts[a])."
+            },
+            "correctedSentence": {
+              "type": "string",
+              "minLength": 5,
+              "pattern": "\\S",
+              "description": "Exact sentence after replacing the wrong slot with correction and unwrapping the other three markers."
+            }
+          }
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "questionItem": {
+      "oneOf": [
+        { "$ref": "#/$defs/mcItem" },
+        { "$ref": "#/$defs/orderItem" },
+        { "$ref": "#/$defs/fillItem" },
+        { "$ref": "#/$defs/errorItem" }
+      ]
+    }
+  }
+}

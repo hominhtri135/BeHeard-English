@@ -1,0 +1,1183 @@
+{
+  "topic": "present_simple",
+  "mode": "order",
+  "schemaVersion": 2,
+  "items": [
+    {
+      "id": "ps_order_0001",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "wh_question",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "ps_ord_how_often",
+      "conceptId": "ps_how_often_exercise",
+      "tokens": [
+        "often",
+        "how",
+        "you",
+        "do",
+        "exercise",
+        "?"
+      ],
+      "a": "How often do you exercise?",
+      "exp": "Câu hỏi về tần suất ở thì hiện tại đơn tuân theo trật tự: How often + do/does + S + V nguyên mẫu? Vì chủ ngữ là 'you' nên dùng 'do'. Người Việt hay đặt 'you' trước 'do' theo kiểu câu kể ('How often you do exercise?') hoặc quên trợ động từ 'do'.",
+      "trans": "Bạn có thường xuyên tập thể dục không?",
+      "tip": "Ở Mỹ, người bản xứ thường đọc 'often' bỏ âm /t/ (/ˈɔː.fən/), dù có âm /t/ (/ˈɔːf.tən/) vẫn hoàn toàn chấp nhận được. Ngoài 'exercise', người Mỹ cũng hay hỏi 'How often do you work out?'."
+    },
+    {
+      "id": "ps_order_0002",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "freq_adverb",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "ps_ord_be_adv",
+      "conceptId": "ps_usually_late",
+      "tokens": [
+        "usually",
+        "is",
+        "for",
+        "late",
+        "school",
+        "he"
+      ],
+      "a": "He is usually late for school.",
+      "altAnswers": [
+        "Usually, he is late for school."
+      ],
+      "exp": "Trạng từ tần suất ('usually') đứng SAU động từ 'to be' ('is') và trước tính từ ('late'). Chú ý cụm cố định 'be late for + sự việc/nơi chốn' (không dùng 'late to school'). 'Usually' cũng có thể đứng đầu câu để nhấn mạnh.",
+      "trans": "Cậu ấy thường xuyên đi học muộn."
+    },
+    {
+      "id": "ps_order_0003",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "negative",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "ps_ord_neg_plural",
+      "conceptId": "ps_not_horror",
+      "tokens": [
+        "not",
+        "watch",
+        "do",
+        "they",
+        "horror",
+        "movies"
+      ],
+      "a": "They do not watch horror movies.",
+      "exp": "Câu phủ định với động từ thường và chủ ngữ số nhiều 'They' có dạng: S + do not + V nguyên mẫu + O. Trong cụm danh từ 'horror movies' (phim kinh dị), từ bổ nghĩa 'horror' đứng trước danh từ chính 'movies' — ngược với thứ tự tiếng Việt.",
+      "trans": "Họ không xem phim kinh dị.",
+      "tip": "Khi nói chuyện hằng ngày, người Mỹ gần như luôn rút gọn 'do not' thành 'don't' ('They don't watch horror movies'). Chỉ đọc tách 'do not' khi muốn nhấn mạnh mạnh mẽ."
+    },
+    {
+      "id": "ps_order_0004",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "freq_adverb",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "ps_ord_adv_verb",
+      "conceptId": "ps_always_on_time",
+      "tokens": [
+        "on",
+        "she",
+        "always",
+        "time",
+        "arrives"
+      ],
+      "a": "She always arrives on time.",
+      "exp": "Trạng từ tần suất 'always' đứng TRƯỚC động từ thường ('arrives'), và 'arrives' có '-s' theo chủ ngữ số ít 'She'. Cụm 'on time' nghĩa là 'đúng giờ theo lịch'. Khác với 'sometimes', 'always' không đứng đầu câu trần thuật thông thường.",
+      "trans": "Cô ấy luôn đến đúng giờ.",
+      "tip": "Phân biệt nhanh: 'on time' (đúng giờ quy định, không trễ) vs. 'in time' (vừa kịp lúc trước khi lỡ việc)."
+    },
+    {
+      "id": "ps_order_0005",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "wh_question",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "ps_ord_wh_3sg",
+      "conceptId": "ps_where_sister_live",
+      "tokens": [
+        "your",
+        "does",
+        "live",
+        "sister",
+        "where",
+        "?"
+      ],
+      "a": "Where does your sister live?",
+      "exp": "Câu hỏi Wh- ở hiện tại đơn với chủ ngữ số ít 'your sister': Where + does + S + V nguyên mẫu? Vì đã có 'does' nên 'live' giữ nguyên, không thêm '-s'. Người Việt hay dịch theo trật tự tiếng Việt thành 'Your sister lives where?' khi mới luyện nói.",
+      "trans": "Chị/em gái bạn sống ở đâu?"
+    },
+    {
+      "id": "ps_order_0006",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "negative",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "ps_ord_neg_3sg",
+      "conceptId": "ps_no_work_sunday",
+      "tokens": [
+        "Sunday",
+        "on",
+        "work",
+        "doesn't",
+        "he"
+      ],
+      "a": "He doesn't work on Sunday.",
+      "altAnswers": [
+        "On Sunday, he doesn't work."
+      ],
+      "exp": "Cấu trúc phủ định ngôi thứ ba số ít: S + doesn't + V nguyên mẫu. Trước các thứ trong tuần luôn dùng giới từ 'on' ('on Sunday'), và tên thứ luôn viết hoa. Cụm thời gian 'on Sunday' có thể đặt ở cuối câu (tự nhiên nhất) hoặc đầu câu.",
+      "trans": "Anh ấy không làm việc vào Chủ Nhật."
+    },
+    {
+      "id": "ps_order_0007",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "freq_adverb",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "ps_ord_adv_sometimes",
+      "conceptId": "ps_walk_park",
+      "tokens": [
+        "in",
+        "we",
+        "sometimes",
+        "the",
+        "park",
+        "walk"
+      ],
+      "a": "We sometimes walk in the park.",
+      "altAnswers": [
+        "Sometimes, we walk in the park.",
+        "We walk in the park sometimes."
+      ],
+      "exp": "'Sometimes' là trạng từ tần suất linh hoạt nhất: có thể đứng trước động từ thường ('We sometimes walk...'), đứng đầu câu ('Sometimes, we walk...'), hoặc cuối câu ('...sometimes.'). Chú ý 'sometimes' luôn có 's' ở cuối khi mang nghĩa 'thỉnh thoảng'.",
+      "trans": "Thỉnh thoảng chúng tôi đi dạo trong công viên.",
+      "tip": "Đừng nhầm 'sometimes' (thỉnh thoảng) với 'sometime' (một lúc nào đó trong tương lai, ví dụ: 'Let's grab coffee sometime!')."
+    },
+    {
+      "id": "ps_order_0008",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "freq_adverb",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "ps_ord_adv_never",
+      "conceptId": "ps_friend_never_tea",
+      "tokens": [
+        "best",
+        "drinks",
+        "my",
+        "friend",
+        "never",
+        "tea"
+      ],
+      "a": "My best friend never drinks tea.",
+      "exp": "Trạng từ 'never' đứng trước động từ thường ('drinks') và đã mang nghĩa phủ định nên KHÔNG dùng thêm 'doesn't'. Vì chủ ngữ 'My best friend' là số ít, 'drink' vẫn phải chia '-s' thành 'drinks'.",
+      "trans": "Bạn thân của tôi không bao giờ uống trà."
+    },
+    {
+      "id": "ps_order_0009",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "wh_question",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "curated",
+      "patternId": "ps_ord_wh_do_job",
+      "conceptId": "ps_parents_job",
+      "tokens": [
+        "parents",
+        "do",
+        "what",
+        "your",
+        "do",
+        "?"
+      ],
+      "a": "What do your parents do?",
+      "exp": "Đây là mẫu câu chuẩn để hỏi nghề nghiệp trong tiếng Anh Mỹ: 'What + do/does + S + do?'. Trong câu có HAI từ 'do': từ thứ nhất là trợ động từ hỏi, từ thứ hai là động từ chính ('làm'). Người Việt hay bỏ mất một từ 'do' thành 'What your parents do?'.",
+      "trans": "Bố mẹ bạn làm nghề gì?",
+      "tip": "Khi giao tiếp thực tế, người Mỹ thích hỏi 'What do you do?' hơn hẳn câu sách giáo khoa 'What is your job?'."
+    },
+    {
+      "id": "ps_order_0010",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "affirm_habit",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "curated",
+      "patternId": "ps_ord_plural_obj",
+      "conceptId": "ps_children_songs",
+      "tokens": [
+        "English",
+        "children",
+        "simple",
+        "learn",
+        "songs"
+      ],
+      "a": "Children learn simple English songs.",
+      "altAnswers": [
+        "English children learn simple songs."
+      ],
+      "exp": "'Children' là danh từ số nhiều bất quy tắc (của 'child') nên động từ 'learn' giữ nguyên mẫu, không thêm '-s'. Trong cụm danh từ 'simple English songs', tính từ đánh giá ('simple') đứng trước tính từ chỉ ngôn ngữ/nguồn gốc ('English') rồi mới đến danh từ 'songs'.",
+      "trans": "Trẻ em học những bài hát tiếng Anh đơn giản."
+    },
+    {
+      "id": "ps_order_0011",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "affirm_habit",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "work",
+        "subway",
+        "I",
+        "to",
+        "take",
+        "the"
+      ],
+      "a": "I take the subway to work.",
+      "exp": "Cụm động từ cố định 'take the subway/bus/train to + nơi chốn' diễn tả việc đi bằng phương tiện công cộng. Với chủ ngữ 'I', 'take' giữ nguyên mẫu, và 'work' không cần mạo từ 'the' trong 'to work'.",
+      "trans": "Tôi đi tàu điện ngầm đi làm.",
+      "tip": "Tiếng Anh Mỹ dùng 'take the subway' (New York, Boston) hoặc 'take the train', thay vì 'underground/tube' của người Anh."
+    },
+    {
+      "id": "ps_order_0012",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "stative_verb",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "hot",
+        "pho",
+        "loves",
+        "Maya",
+        "chicken"
+      ],
+      "a": "Maya loves hot chicken pho.",
+      "exp": "'Love' là động từ chỉ sở thích/trạng thái ở hiện tại đơn, thêm '-s' thành 'loves' theo chủ ngữ 'Maya'. Chú ý thứ tự tính từ trước danh từ 'pho': tính từ nhiệt độ 'hot' đứng trước danh từ chỉ nguyên liệu 'chicken'.",
+      "trans": "Maya rất thích ăn phở gà nóng."
+    },
+    {
+      "id": "ps_order_0013",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "to_be",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "cheap",
+        "store",
+        "this",
+        "is",
+        "very",
+        "grocery"
+      ],
+      "a": "This grocery store is very cheap.",
+      "exp": "Cụm danh từ 'This grocery store' (số ít) đi với động từ 'to be' là 'is', theo sau là trạng từ mức độ 'very' + tính từ 'cheap'. Người Việt hay đặt 'very' sai chỗ hoặc bỏ quên 'is' trước tính từ.",
+      "trans": "Cửa hàng tạp hóa này rất rẻ.",
+      "tip": "Khi muốn khen đồ giá phải chăng một cách lịch sự hơn 'cheap' (đôi khi nghe như hàng kém chất lượng), người Mỹ hay nói 'affordable' hoặc 'reasonably priced'."
+    },
+    {
+      "id": "ps_order_0014",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "timetable",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "at",
+        "leaves",
+        "bus",
+        "6:30",
+        "the",
+        "AM"
+      ],
+      "a": "The bus leaves at 6:30 AM.",
+      "exp": "Lịch chạy xe buýt cố định dùng hiện tại đơn với 'leaves' (số ít theo 'The bus'). Trước giờ giấc cụ thể luôn dùng giới từ 'at', còn 'AM' đứng ngay sau con số để chỉ buổi sáng.",
+      "trans": "Xe buýt rời bến lúc 6 giờ 30 sáng."
+    },
+    {
+      "id": "ps_order_0015",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "yn_question",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "soccer",
+        "you",
+        "here",
+        "do",
+        "play",
+        "?"
+      ],
+      "a": "Do you play soccer here?",
+      "exp": "Câu hỏi Yes/No với động từ thường theo trật tự: Do + you + V nguyên mẫu + tân ngữ + trạng từ nơi chốn? Không dùng 'the' trước tên môn thể thao ('play soccer', không phải 'play the soccer').",
+      "trans": "Bạn có chơi đá bóng ở đây không?",
+      "tip": "Trong tiếng Anh Mỹ, bóng đá là 'soccer', còn 'football' là bóng bầu dục Mỹ (American football)."
+    },
+    {
+      "id": "ps_order_0016",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "affirm_habit",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "on",
+        "home",
+        "works",
+        "Fridays",
+        "Lan",
+        "from"
+      ],
+      "a": "Lan works from home on Fridays.",
+      "altAnswers": [
+        "On Fridays, Lan works from home."
+      ],
+      "exp": "Cụm 'work from home' (làm việc tại nhà) chia 'works' theo chủ ngữ 'Lan'. Thêm 's' vào tên thứ ('on Fridays') để diễn tả việc lặp lại vào MỌI thứ Sáu hằng tuần.",
+      "trans": "Lan làm việc ở nhà vào các ngày thứ Sáu."
+    },
+    {
+      "id": "ps_order_0017",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "spell_es",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "news",
+        "Ben",
+        "every",
+        "watches",
+        "the",
+        "night"
+      ],
+      "a": "Ben watches the news every night.",
+      "altAnswers": [
+        "Every night, Ben watches the news."
+      ],
+      "exp": "Động từ 'watch' tận cùng bằng '-ch' thêm '-es' thành 'watches' theo chủ ngữ 'Ben'. Trật tự chuẩn là S + V + O ('the news') + thời gian ('every night'); cụm thời gian cũng có thể đưa lên đầu câu.",
+      "trans": "Ben xem bản tin thời sự mỗi tối."
+    },
+    {
+      "id": "ps_order_0018",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "to_be",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "in",
+        "parents",
+        "Hanoi",
+        "are",
+        "your",
+        "now",
+        "?"
+      ],
+      "a": "Are your parents in Hanoi now?",
+      "exp": "Câu hỏi Yes/No với 'to be' chỉ cần đảo 'Are' (theo chủ ngữ số nhiều 'your parents') lên đầu câu, không mượn 'do'. Trạng từ nơi chốn ('in Hanoi') đứng trước trạng từ thời gian ('now').",
+      "trans": "Hiện tại bố mẹ bạn có đang ở Hà Nội không?"
+    },
+    {
+      "id": "ps_order_0019",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "spell_ies",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "after",
+        "studies",
+        "dinner",
+        "Noah",
+        "Japanese"
+      ],
+      "a": "Noah studies Japanese after dinner.",
+      "altAnswers": [
+        "After dinner, Noah studies Japanese."
+      ],
+      "exp": "'Study' kết thúc bằng phụ âm 'd' + 'y' nên đổi thành 'studies' khi đi với 'Noah'. Tên ngôn ngữ ('Japanese') luôn viết hoa, và trước bữa ăn nói chung ('after dinner') không dùng mạo từ 'the'.",
+      "trans": "Noah học tiếng Nhật sau bữa tối."
+    },
+    {
+      "id": "ps_order_0020",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "negative",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "at",
+        "soda",
+        "don't",
+        "lunch",
+        "I",
+        "drink"
+      ],
+      "a": "I don't drink soda at lunch.",
+      "altAnswers": [
+        "At lunch, I don't drink soda."
+      ],
+      "exp": "Phủ định thói quen với chủ ngữ 'I': I + don't + V nguyên mẫu ('drink') + O ('soda') + thời gian ('at lunch'). Người Việt hay quen thêm 'a' trước 'soda' không đếm được hoặc nhầm thứ tự 'I drink don't soda'.",
+      "trans": "Tôi không uống nước ngọt có ga vào bữa trưa.",
+      "tip": "Ở phần lớn nước Mỹ, nước ngọt có ga gọi là 'soda' (một số bang miền Trung Tây gọi là 'pop')."
+    },
+    {
+      "id": "ps_order_0021",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "yn_question",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "iced",
+        "cafe",
+        "serve",
+        "this",
+        "does",
+        "tea",
+        "?"
+      ],
+      "a": "Does this cafe serve iced tea?",
+      "exp": "Đặt câu hỏi với chủ ngữ số ít 'this cafe' và động từ thường 'serve': Does + this cafe + serve + iced tea? Lưu ý dùng 'iced tea' (có '-ed', đọc /aɪst tiː/), người Việt hay quên thành 'ice tea'.",
+      "trans": "Quán cà phê này có phục vụ trà đá không?"
+    },
+    {
+      "id": "ps_order_0022",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "affirm_habit",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "bread",
+        "buys",
+        "morning",
+        "fresh",
+        "Emma",
+        "every"
+      ],
+      "a": "Emma buys fresh bread every morning.",
+      "altAnswers": [
+        "Every morning, Emma buys fresh bread."
+      ],
+      "exp": "Chủ ngữ 'Emma' đi với 'buys' (trước 'y' là nguyên âm 'u' nên chỉ thêm '-s', không đổi thành 'ies'). 'Bread' là danh từ không đếm được nên đứng sau 'fresh' mà không có 'a'.",
+      "trans": "Emma mua bánh mì mới nướng mỗi sáng."
+    },
+    {
+      "id": "ps_order_0023",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "to_be",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "beach",
+        "near",
+        "is",
+        "hotel",
+        "the",
+        "our"
+      ],
+      "a": "Our hotel is near the beach.",
+      "altAnswers": [
+        "The beach is near our hotel."
+      ],
+      "exp": "Miêu tả vị trí cố định dùng 'to be': S ('Our hotel' — số ít) + is + cụm giới từ ('near the beach'). Lưu ý 'near' không cần thêm 'to' ở sau trong câu thông thường ('near the beach', khác với 'close to the beach').",
+      "trans": "Khách sạn của chúng tôi ở gần bãi biển."
+    },
+    {
+      "id": "ps_order_0024",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "facts",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "zero",
+        "water",
+        "degrees",
+        "below",
+        "freezes"
+      ],
+      "a": "Water freezes below zero degrees.",
+      "altAnswers": [
+        "Below zero degrees, water freezes."
+      ],
+      "exp": "Sự thật khoa học luôn dùng hiện tại đơn. 'Water' không đếm được nên chia động từ số ít 'freezes' (/ˈfriː.zɪz/). Cụm 'below zero degrees' (dưới 0 độ C) thường đứng cuối câu, hoặc có thể đưa lên đầu câu để nhấn mạnh.",
+      "trans": "Nước đóng băng ở dưới 0 độ C.",
+      "tip": "Mẹo văn hóa Mỹ: Việt Nam và khoa học quốc tế dùng độ C (Celsius — nước đóng băng ở 0°C), nhưng người Mỹ hằng ngày dùng độ F (Fahrenheit — nước đóng băng ở 32°F). Khi nói chuyện với người Mỹ, hãy thêm 'Celsius' ('zero degrees Celsius') để tránh hiểu nhầm!"
+    },
+    {
+      "id": "ps_order_0025",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "stative_verb",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "jazz",
+        "love",
+        "to",
+        "they",
+        "listening",
+        "music"
+      ],
+      "a": "They love listening to jazz music.",
+      "exp": "Cấu trúc 'love + V-ing' diễn tả sở thích. Lưu ý động từ 'listen' luôn đi kèm giới từ 'to' trước tân ngữ ('listening to jazz music') — người Việt rất hay quên chữ 'to' khi nói 'listen music'.",
+      "trans": "Họ rất thích nghe nhạc jazz."
+    },
+    {
+      "id": "ps_order_0026",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "spell_es",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "early",
+        "train",
+        "Chicago",
+        "catches",
+        "the",
+        "to",
+        "David"
+      ],
+      "a": "David catches the early train to Chicago.",
+      "exp": "Cụm 'catch the train to + địa điểm' (bắt chuyến tàu đi đâu). Với 'David' (số ít), 'catch' tận cùng bằng '-ch' thêm '-es' thành 'catches' (/ˈkætʃ.ɪz/).",
+      "trans": "David bắt chuyến tàu sớm đi Chicago.",
+      "tip": "Chú ý dùng 'to' cho điểm đến ('the train to Chicago', 'a flight to Da Nang')."
+    },
+    {
+      "id": "ps_order_0027",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "wh_question",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "for",
+        "usually",
+        "do",
+        "eat",
+        "lunch",
+        "what",
+        "you",
+        "?"
+      ],
+      "a": "What do you usually eat for lunch?",
+      "altAnswers": [
+        "What do you eat for lunch usually?"
+      ],
+      "exp": "Trong câu hỏi hiện tại đơn có trạng từ tần suất, 'usually' đứng giữa chủ ngữ và động từ chính: What + do + you + usually + eat + for lunch? Giới từ cho bữa ăn luôn là 'for' ('for breakfast/lunch/dinner').",
+      "trans": "Bạn thường ăn gì vào bữa trưa?",
+      "tip": "Khi nói nhanh, 'What do you' thường nối gọn thành /wʌdəjə/ ('What do you usually eat...?') — nghe quen nhịp này sẽ giúp bạn nghe tiếng Mỹ tốt hơn nhiều."
+    },
+    {
+      "id": "ps_order_0028",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "negative",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "forms",
+        "anymore",
+        "doesn't",
+        "office",
+        "paper",
+        "our",
+        "use"
+      ],
+      "a": "Our office doesn't use paper forms anymore.",
+      "exp": "'Anymore' (nữa/không còn nữa) dùng trong câu phủ định và đứng ở cuối câu. 'Our office' là số ít nên đi với 'doesn't use' (không thêm '-s' vào 'use'). Trong tiếng Anh Mỹ, 'anymore' thường viết liền một từ.",
+      "trans": "Văn phòng của chúng tôi không còn dùng biểu mẫu giấy nữa."
+    },
+    {
+      "id": "ps_order_0029",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "wh_question",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "Boston",
+        "next",
+        "does",
+        "arrive",
+        "the",
+        "when",
+        "train",
+        "in",
+        "?"
+      ],
+      "a": "When does the next train arrive in Boston?",
+      "exp": "Hỏi giờ đến theo lịch tàu: When + does + the next train + arrive + in Boston? Dùng 'arrive in' cho thành phố/quốc gia lớn (Boston, Hanoi), còn 'arrive at' cho địa điểm nhỏ hơn (the airport, the station).",
+      "trans": "Khi nào chuyến tàu tiếp theo đến Boston?",
+      "tip": "Người Việt hay dịch nhầm 'arrive to Boston' — nhớ tuyệt đối KHÔNG dùng 'to' sau 'arrive'!"
+    },
+    {
+      "id": "ps_order_0030",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "stative_verb",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "winter",
+        "cost",
+        "much",
+        "does",
+        "how",
+        "coat",
+        "this",
+        "?"
+      ],
+      "a": "How much does this winter coat cost?",
+      "exp": "Vì 'cost' là động từ thường (động từ trạng thái chỉ giá trị), ta phải dùng trợ động từ 'does' theo chủ ngữ số ít 'this winter coat': How much + does + S + cost? Đừng trộn hai mẫu thành 'How much is this coat cost?'.",
+      "trans": "Chiếc áo khoác mùa đông này giá bao nhiêu tiền?"
+    },
+    {
+      "id": "ps_order_0031",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "freq_adverb",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "morning",
+        "her",
+        "skips",
+        "Hoa",
+        "rarely",
+        "stretch"
+      ],
+      "a": "Hoa rarely skips her morning stretch.",
+      "exp": "'Rarely' (hiếm khi) đứng trước động từ thường 'skips'. Vì 'rarely' đã mang nghĩa gần như phủ định, không dùng kèm 'doesn't', và động từ chính vẫn phải chia '-s' theo 'Hoa'.",
+      "trans": "Hoa hiếm khi bỏ qua bài giãn cơ buổi sáng của cô ấy."
+    },
+    {
+      "id": "ps_order_0032",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "spell_ies",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "to",
+        "quickly",
+        "messages",
+        "replies",
+        "always",
+        "Sarah",
+        "text"
+      ],
+      "a": "Sarah always replies to text messages quickly.",
+      "altAnswers": [
+        "Sarah always replies quickly to text messages."
+      ],
+      "exp": "'Reply' (phụ âm 'l' + 'y') đổi thành 'replies' theo chủ ngữ 'Sarah' và luôn đi kèm giới từ 'to' ('reply to messages'). 'Always' đứng trước động từ chính, còn trạng từ cách thức 'quickly' đứng cuối câu hoặc ngay sau 'replies'.",
+      "trans": "Sarah luôn trả lời tin nhắn rất nhanh.",
+      "tip": "Nói ngắn gọn hơn kiểu Mỹ: người ta thường gọi 'text messages' đơn giản là 'texts' ('She always texts back right away')."
+    },
+    {
+      "id": "ps_order_0033",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "spell_es",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "speaking",
+        "on",
+        "teaches",
+        "Professor",
+        "Tuesdays",
+        "Clark",
+        "public"
+      ],
+      "a": "Professor Clark teaches public speaking on Tuesdays.",
+      "altAnswers": [
+        "On Tuesdays, Professor Clark teaches public speaking."
+      ],
+      "exp": "Động từ 'teach' tận cùng bằng '-ch' thêm '-es' thành 'teaches' (/ˈtiː.tʃɪz/). Danh xưng 'Professor' đứng ngay trước họ 'Clark', còn 'on Tuesdays' diễn tả lịch dạy lặp lại vào mỗi thứ Ba.",
+      "trans": "Giáo sư Clark dạy môn thuyết trình trước công chúng vào các ngày thứ Ba."
+    },
+    {
+      "id": "ps_order_0034",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "negative",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "very",
+        "in",
+        "snow",
+        "often",
+        "it",
+        "doesn't",
+        "Austin"
+      ],
+      "a": "It doesn't snow in Austin very often.",
+      "altAnswers": [
+        "In Austin, it doesn't snow very often.",
+        "It doesn't snow very often in Austin."
+      ],
+      "exp": "'Snow' ở đây là động từ thường ('tuyết rơi'), nên phủ định với chủ ngữ giả 'It' là 'It doesn't snow'. Cụm 'very often' đứng ở cuối câu phủ định để giảm nhẹ nghĩa ('không thường xuyên lắm').",
+      "trans": "Ở Austin không có tuyết rơi thường xuyên lắm."
+    },
+    {
+      "id": "ps_order_0035",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "freq_adverb",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "always",
+        "shows",
+        "for",
+        "expensive",
+        "are",
+        "weekend",
+        "tickets"
+      ],
+      "a": "Tickets for weekend shows are always expensive.",
+      "exp": "Chủ ngữ chính là 'Tickets' (số nhiều) kèm cụm bổ nghĩa 'for weekend shows', nên dùng 'are'. Trạng từ tần suất 'always' phải đặt SAU động từ 'to be' ('are always expensive').",
+      "trans": "Vé xem các buổi diễn cuối tuần luôn đắt đỏ."
+    },
+    {
+      "id": "ps_order_0036",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "spell_ies",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "pages",
+        "before",
+        "to",
+        "Tom",
+        "bed",
+        "ten",
+        "read",
+        "tries"
+      ],
+      "a": "Tom tries to read ten pages before bed.",
+      "altAnswers": [
+        "Before bed, Tom tries to read ten pages."
+      ],
+      "exp": "'Try' (phụ âm 'r' + 'y') đổi thành 'tries' theo 'Tom', đi với 'to + V nguyên mẫu' ('tries to read' — cố gắng đọc). Cụm 'before bed' không cần mạo từ 'the' hay 'a'.",
+      "trans": "Tom cố gắng đọc mười trang sách trước khi đi ngủ."
+    },
+    {
+      "id": "ps_order_0037",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "timetable",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "11:00",
+        "market",
+        "at",
+        "night",
+        "closes",
+        "the",
+        "PM"
+      ],
+      "a": "The night market closes at 11:00 PM.",
+      "exp": "Giờ đóng cửa cố định của chợ đêm dùng thì hiện tại đơn. 'Close' chia số ít thành 'closes' (/ˈkloʊ.zɪz/ — nhớ bật âm /zɪz/ ở cuối). Cụm 'night market' là từ rất hữu ích khi giới thiệu du lịch Việt Nam cho khách nước ngoài.",
+      "trans": "Chợ đêm đóng cửa lúc 11 giờ đêm.",
+      "tip": "Phân biệt phát âm: động từ 'close' (đóng) đọc âm /z/ (/kloʊz/), nên 'closes' đọc /ˈkloʊ.zɪz/; tính từ 'close' (gần) đọc âm /s/ (/kloʊs/)."
+    },
+    {
+      "id": "ps_order_0038",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "negative",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "race",
+        "before",
+        "doesn't",
+        "coffee",
+        "a",
+        "Khoa",
+        "drink"
+      ],
+      "a": "Khoa doesn't drink coffee before a race.",
+      "altAnswers": [
+        "Before a race, Khoa doesn't drink coffee."
+      ],
+      "exp": "Phủ định thói quen ngôi thứ ba số ít: Khoa + doesn't + drink + coffee. Cụm thời gian 'before a race' có thể đứng cuối câu hoặc đảo lên đầu câu kèm dấu phẩy.",
+      "trans": "Khoa không uống cà phê trước mỗi giải chạy."
+    },
+    {
+      "id": "ps_order_0039",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "yn_question",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "online",
+        "for",
+        "pay",
+        "your",
+        "does",
+        "courses",
+        "company",
+        "?"
+      ],
+      "a": "Does your company pay for online courses?",
+      "altAnswers": [
+        "Does your company pay for courses online?"
+      ],
+      "exp": "Trong tiếng Anh Mỹ, 'company' là danh từ số ít nên câu hỏi dùng 'Does'. Chú ý động từ 'pay' cần giới từ 'for' trước thứ được trả tiền ('pay for online courses'), đừng bỏ quên 'for'.",
+      "trans": "Công ty bạn có chi trả cho các khóa học trực tuyến không?",
+      "tip": "Đây là câu hỏi thực tế rất hay dùng khi phỏng vấn xin việc hoặc trò chuyện với đồng nghiệp nước ngoài."
+    },
+    {
+      "id": "ps_order_0040",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "freq_adverb",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "short",
+        "usually",
+        "light",
+        "trips",
+        "I",
+        "for",
+        "pack"
+      ],
+      "a": "I usually pack light for short trips.",
+      "altAnswers": [
+        "For short trips, I usually pack light.",
+        "Usually, I pack light for short trips."
+      ],
+      "exp": "Trạng từ tần suất 'usually' đứng trước động từ thường 'pack'. Cụm thành ngữ 'pack light' (đóng gói hành lý gọn nhẹ) luôn dùng 'light', không dùng 'lightly'.",
+      "trans": "Tôi thường mang hành lý gọn nhẹ cho những chuyến đi ngắn.",
+      "tip": "'Pack light' là cụm tiếng Anh Mỹ siêu tự nhiên khi nói chuyện du lịch/sân bay, trái nghĩa với 'overpack' (mang quá nhiều đồ)."
+    },
+    {
+      "id": "ps_order_0041",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "affirm_habit",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "downtown",
+        "in",
+        "small",
+        "cousin",
+        "a",
+        "lives",
+        "apartment",
+        "my"
+      ],
+      "a": "My cousin lives in a small apartment downtown.",
+      "altAnswers": [
+        "My cousin lives in a small downtown apartment."
+      ],
+      "exp": "Tình trạng sinh sống lâu dài dùng hiện tại đơn ('lives' theo số ít 'My cousin'). 'Downtown' trong tiếng Anh Mỹ vừa làm trạng từ đứng cuối câu (không cần 'in' trước nó), vừa làm tính từ đứng ngay trước 'apartment'.",
+      "trans": "Anh/chị/em họ của tôi sống trong một căn hộ nhỏ ở khu trung tâm.",
+      "tip": "Người Mỹ nói 'live downtown / go downtown' (KHÔNG nói 'go to downtown') và gọi căn hộ là 'apartment' (không dùng 'flat')."
+    },
+    {
+      "id": "ps_order_0042",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "affirm_habit",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "smoothies",
+        "sells",
+        "cafe",
+        "fruit",
+        "and",
+        "this",
+        "sandwiches"
+      ],
+      "a": "This cafe sells sandwiches and fruit smoothies.",
+      "altAnswers": [
+        "This cafe sells fruit smoothies and sandwiches."
+      ],
+      "exp": "Chủ ngữ số ít 'This cafe' đi với 'sells'. Hai tân ngữ nối bằng 'and' ('sandwiches' và 'fruit smoothies') có thể đổi vị trí cho nhau mà không làm thay đổi ngữ pháp hay ý nghĩa câu.",
+      "trans": "Quán cà phê này bán bánh mì kẹp và sinh tố trái cây."
+    },
+    {
+      "id": "ps_order_0043",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "freq_adverb",
+      "context": "daily_life",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "cook",
+        "busy",
+        "doesn't",
+        "on",
+        "dinner",
+        "roommate",
+        "weeknights",
+        "usually",
+        "my"
+      ],
+      "a": "My roommate doesn't usually cook dinner on busy weeknights.",
+      "altAnswers": [
+        "On busy weeknights, my roommate doesn't usually cook dinner.",
+        "My roommate usually doesn't cook dinner on busy weeknights.",
+        "On busy weeknights, my roommate usually doesn't cook dinner.",
+        "Usually, my roommate doesn't cook dinner on busy weeknights."
+      ],
+      "exp": "Trong câu phủ định hiện tại đơn, trạng từ tần suất 'usually' nằm GIỮA trợ động từ 'doesn't' và động từ nguyên mẫu 'cook' ('doesn't usually cook'). Lưu ý 'weeknights' (các tối trong tuần từ thứ Hai đến thứ Sáu) đi với giới từ 'on'.",
+      "trans": "Bạn cùng phòng của tôi thường không nấu bữa tối vào những tối trong tuần bận rộn.",
+      "tip": "So sánh nhịp nói tự nhiên: 'usually' đứng giữa 'don't/doesn't' và động từ chính ('I don't usually eat late')."
+    },
+    {
+      "id": "ps_order_0044",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "wh_question",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "so",
+        "always",
+        "link",
+        "does",
+        "why",
+        "Zoom",
+        "quickly",
+        "expire",
+        "our",
+        "?"
+      ],
+      "a": "Why does our Zoom link always expire so quickly?",
+      "exp": "Câu hỏi Wh- dài cần giữ vững khung: Why + does + S ('our Zoom link' — số ít) + trạng từ tần suất ('always') + V nguyên mẫu ('expire') + trạng từ cách thức ('so quickly')? Tránh đưa 'always' lên trước chủ ngữ.",
+      "trans": "Tại sao đường link Zoom của chúng ta lúc nào cũng hết hạn nhanh thế?"
+    },
+    {
+      "id": "ps_order_0045",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "uncountable_subj",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "students",
+        "on",
+        "helps",
+        "information",
+        "website",
+        "really",
+        "that",
+        "the",
+        "international"
+      ],
+      "a": "The information on that website really helps international students.",
+      "altAnswers": [
+        "That information on the website really helps international students."
+      ],
+      "exp": "'Information' là danh từ KHÔNG đếm được (không bao giờ viết 'informations') nên động từ chia số ít là 'helps'. Trạng từ nhấn mạnh 'really' đứng trước động từ chính 'helps'. Chú ý dùng giới từ 'on' cho trang web ('on that website').",
+      "trans": "Thông tin trên trang web đó thật sự giúp ích cho sinh viên quốc tế.",
+      "tip": "Nhớ dùng 'on' cho các nền tảng số: 'on a website', 'on Zoom', 'on YouTube', 'on my phone'."
+    },
+    {
+      "id": "ps_order_0046",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "timetable",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "at",
+        "island",
+        "last",
+        "departs",
+        "the",
+        "sunset",
+        "to",
+        "ferry",
+        "the",
+        "right"
+      ],
+      "a": "The last ferry to the island departs right at sunset.",
+      "exp": "Chủ ngữ đầy đủ là 'The last ferry to the island' (số ít theo 'ferry'), nên động từ lịch trình 'depart' (khởi hành) chia 'departs'. Từ 'right' đứng ngay trước 'at sunset' để nhấn mạnh nghĩa 'đúng ngay lúc hoàng hôn'.",
+      "trans": "Chuyến phà cuối cùng ra đảo khởi hành đúng lúc hoàng hôn.",
+      "tip": "Trong văn nói Mỹ, thêm 'right' trước giờ/nơi chốn tạo cảm giác cực tự nhiên: 'right at 5:00', 'right at sunset', 'right across the street'."
+    },
+    {
+      "id": "ps_order_0047",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "stative_verb",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "counter",
+        "belongs",
+        "at",
+        "that",
+        "to",
+        "Olivia",
+        "reusable",
+        "the",
+        "bag",
+        "checkout"
+      ],
+      "a": "That reusable bag at the checkout counter belongs to Olivia.",
+      "altAnswers": [
+        "The reusable bag at that checkout counter belongs to Olivia.",
+        "That reusable bag belongs to Olivia at the checkout counter."
+      ],
+      "exp": "'Belong to' là động từ trạng thái chỉ quyền sở hữu, chia số ít 'belongs' theo chủ ngữ chính 'That reusable bag'. Cụm vị trí 'at the checkout counter' (ở quầy thanh toán) đặt ngay sau 'bag' để làm rõ vị trí chiếc túi một cách tự nhiên nhất.",
+      "trans": "Chiếc túi tái sử dụng ở quầy thanh toán đó là của Olivia."
+    },
+    {
+      "id": "ps_order_0048",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "facts",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "words",
+        "when",
+        "your",
+        "new",
+        "enough",
+        "remembers",
+        "you",
+        "faster",
+        "brain",
+        "sleep"
+      ],
+      "a": "When you sleep enough, your brain remembers new words faster.",
+      "altAnswers": [
+        "Your brain remembers new words faster when you sleep enough."
+      ],
+      "exp": "Câu diễn tả quy luật sinh học/sự thật chung dùng hiện tại đơn ở CẢ hai mệnh đề ('sleep' theo 'you', 'remembers' theo 'your brain'). Khi mệnh đề 'When...' đứng đầu câu, cần có dấu phẩy ngăn cách trước mệnh đề chính.",
+      "trans": "Khi bạn ngủ đủ giấc, não của bạn ghi nhớ từ mới nhanh hơn."
+    },
+    {
+      "id": "ps_order_0049",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "uncountable_subj",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "from",
+        "weather",
+        "my",
+        "never",
+        "camping",
+        "stops",
+        "bad",
+        "friends",
+        "going"
+      ],
+      "a": "Bad weather never stops my friends from going camping.",
+      "exp": "'Weather' là danh từ KHÔNG đếm được (không dùng 'a bad weather') nên động từ chia số ít 'stops'. Chú ý cấu trúc 'stop someone from + V-ing' (ngăn cản ai làm gì) và trạng từ 'never' đứng trước 'stops'.",
+      "trans": "Thời tiết xấu không bao giờ ngăn được bạn bè tôi đi cắm trại.",
+      "tip": "Rất nhiều bạn Việt nói nhầm 'It is a nice weather' — hãy bỏ 'a' đi: 'It is nice weather' hoặc 'The weather is nice'."
+    },
+    {
+      "id": "ps_order_0050",
+      "type": "order",
+      "tag": "present_simple",
+      "subskill": "tricky_singular",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "live",
+        "the",
+        "house",
+        "watches",
+        "during",
+        "nobody",
+        "week",
+        "TV",
+        "our",
+        "in"
+      ],
+      "a": "Nobody in our house watches live TV during the week.",
+      "altAnswers": [
+        "During the week, nobody in our house watches live TV."
+      ],
+      "exp": "'Nobody' là đại từ bất định luôn chia số ít ('watches', thêm '-es' sau '-ch') và tự mang nghĩa phủ định nên không dùng 'doesn't'. Cụm 'during the week' nghĩa là 'trong các ngày làm việc/đi học trong tuần'.",
+      "trans": "Không ai trong nhà tôi xem TV phát trực tiếp vào các ngày trong tuần.",
+      "tip": "Từ 'live' (phát trực tiếp) ở đây là tính từ, đọc là /laɪv/ (vần với 'five'), khác với động từ 'live' (sống) đọc /lɪv/!"
+    }
+  ]
+}

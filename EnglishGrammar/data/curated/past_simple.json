@@ -1,0 +1,408 @@
+{
+  "topic": "past_simple",
+  "schemaVersion": 2,
+  "items": [
+    {
+      "id": "pas_mc_0001",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_v2",
+      "patternId": "pas_mc_yesterday_v2",
+      "conceptId": "pas_buy_car",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Dấu hiệu 'yesterday' -> Quá khứ đơn. Bất quy tắc: buy -> bought.",
+      "trans": "Họ đã mua xe mới hôm qua.",
+      "q": "They ____ a new car yesterday.",
+      "opts": [
+        "buy",
+        "bought",
+        "buying",
+        "buys"
+      ],
+      "a": "B"
+    },
+    {
+      "id": "pas_mc_0002",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "negative",
+      "patternId": "pas_mc_didnt_vinf",
+      "conceptId": "pas_see_party",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Phủ định quá khứ: didn't + V-nguyên mẫu (see).",
+      "trans": "Tôi không thấy anh ấy ở bữa tiệc tối qua.",
+      "q": "I ____ see him at the party last night.",
+      "opts": [
+        "didn't",
+        "don't",
+        "wasn't",
+        "not"
+      ],
+      "a": "A"
+    },
+    {
+      "id": "pas_mc_0003",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "wh_question",
+      "patternId": "pas_mc_wh_did",
+      "conceptId": "pas_where_summer",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Câu hỏi có động từ thường (go) -> dùng trợ động từ 'did'.",
+      "trans": "Bạn đã đi đâu mùa hè trước?",
+      "q": "Where ____ you go last summer?",
+      "opts": [
+        "do",
+        "did",
+        "were",
+        "are"
+      ],
+      "a": "B"
+    },
+    {
+      "id": "pas_mc_0004",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_v2",
+      "patternId": "pas_mc_come_came",
+      "conceptId": "pas_come_home_early",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Bất quy tắc: come -> came.",
+      "trans": "Cô ấy về nhà sớm tối qua.",
+      "q": "She ____ home early last night.",
+      "opts": [
+        "come",
+        "came",
+        "comes",
+        "coming"
+      ],
+      "a": "B"
+    },
+    {
+      "id": "pas_mc_0005",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "patternId": "pas_mc_ago_ed",
+      "conceptId": "pas_travel_paris",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Dấu hiệu 'ago' -> dùng V2/ed.",
+      "trans": "Chúng tôi đã đi du lịch Paris hai năm trước.",
+      "q": "We ____ to Paris two years ago.",
+      "opts": [
+        "travel",
+        "traveled",
+        "travels",
+        "traveling"
+      ],
+      "a": "B"
+    },
+    {
+      "id": "pas_mc_0006",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "to_be",
+      "patternId": "pas_mc_was_were_q",
+      "conceptId": "pas_weather_good",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Câu hỏi với tính từ (good), chủ ngữ số ít -> dùng 'Was'. Không dùng 'Did' vì không có động từ thường.",
+      "trans": "Hôm qua thời tiết có tốt không?",
+      "q": "____ the weather good yesterday?",
+      "opts": [
+        "Did",
+        "Was",
+        "Were",
+        "Is"
+      ],
+      "a": "B"
+    },
+    {
+      "id": "pas_mc_0007",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_v2",
+      "patternId": "pas_mc_leave_left",
+      "conceptId": "pas_leave_phone",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Bất quy tắc: leave -> left.",
+      "trans": "Anh ấy đã để quên điện thoại ở nhà hàng.",
+      "q": "He ____ his phone at the restaurant.",
+      "opts": [
+        "leave",
+        "leaves",
+        "left",
+        "leaved"
+      ],
+      "a": "C"
+    },
+    {
+      "id": "pas_mc_0008",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_v2",
+      "patternId": "pas_mc_in_year",
+      "conceptId": "pas_got_married",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Sự việc đã kết thúc trong quá khứ (2020). Bất quy tắc: get -> got.",
+      "trans": "Họ đã kết hôn năm 2020.",
+      "q": "They ____ married in 2020.",
+      "opts": [
+        "get",
+        "got",
+        "gotten",
+        "getting"
+      ],
+      "a": "B"
+    },
+    {
+      "id": "pas_mc_0009",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "irreg_v2",
+      "patternId": "pas_mc_write_wrote",
+      "conceptId": "pas_write_letter",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Bất quy tắc: write -> wrote.",
+      "trans": "Tôi đã viết thư cho bạn tôi tuần trước.",
+      "q": "I ____ a letter to my friend last week.",
+      "opts": [
+        "write",
+        "wrote",
+        "written",
+        "writing"
+      ],
+      "a": "B"
+    },
+    {
+      "id": "pas_mc_0010",
+      "type": "mc",
+      "tag": "past_simple",
+      "subskill": "sequence",
+      "patternId": "pas_mc_seq_ed",
+      "conceptId": "pas_movie_8_10",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Hành động đã hoàn thành trong quá khứ.",
+      "trans": "Bộ phim đã bắt đầu lúc 8 giờ và kết thúc lúc 10 giờ tối.",
+      "q": "The movie ____ at 8 PM and finished at 10 PM.",
+      "opts": [
+        "start",
+        "starts",
+        "started",
+        "starting"
+      ],
+      "a": "C"
+    },
+    {
+      "id": "pas_order_0001",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "to_be",
+      "patternId": "pas_ord_was_late",
+      "conceptId": "pas_late_work_yesterday",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "To be ở quá khứ: I + was.",
+      "trans": "Hôm qua tôi đã đi làm muộn.",
+      "tokens": [
+        "late",
+        "was",
+        "I",
+        "work",
+        "for",
+        "yesterday"
+      ],
+      "a": "I was late for work yesterday."
+    },
+    {
+      "id": "pas_order_0002",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "yn_question",
+      "patternId": "pas_ord_did_q",
+      "conceptId": "pas_watch_match",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Câu hỏi Yes/No: Did + S + V-inf?",
+      "trans": "Bạn đã xem trận đấu đó chưa?",
+      "tokens": [
+        "did",
+        "watch",
+        "you",
+        "match",
+        "the",
+        "?"
+      ],
+      "a": "Did you watch the match?"
+    },
+    {
+      "id": "pas_order_0003",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "irreg_v2",
+      "patternId": "pas_ord_ate_last_night",
+      "conceptId": "pas_eat_pizza",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Bất quy tắc: eat -> ate.",
+      "trans": "Chúng tôi đã ăn pizza tối qua.",
+      "tokens": [
+        "pizza",
+        "ate",
+        "we",
+        "night",
+        "last"
+      ],
+      "a": "We ate pizza last night."
+    },
+    {
+      "id": "pas_order_0004",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "was_born",
+      "patternId": "pas_ord_was_born",
+      "conceptId": "pas_born_1990",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Cấu trúc 'was born' luôn dùng ở quá khứ đơn.",
+      "trans": "Cô ấy sinh năm 1990.",
+      "tokens": [
+        "born",
+        "was",
+        "she",
+        "1990",
+        "in"
+      ],
+      "a": "She was born in 1990."
+    },
+    {
+      "id": "pas_order_0005",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "negative",
+      "patternId": "pas_ord_didnt_like",
+      "conceptId": "pas_didnt_like_movie",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Phủ định: S + didn't + V-inf.",
+      "trans": "Tôi không thích bộ phim đó.",
+      "tokens": [
+        "didn't",
+        "like",
+        "I",
+        "movie",
+        "the"
+      ],
+      "a": "I didn't like the movie."
+    },
+    {
+      "id": "pas_order_0006",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "wh_question",
+      "patternId": "pas_ord_wh_when",
+      "conceptId": "pas_when_arrive",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Câu hỏi Wh-: Wh-word + did + S + V-inf?",
+      "trans": "Bạn đã đến khi nào?",
+      "tokens": [
+        "when",
+        "arrive",
+        "you",
+        "did",
+        "?"
+      ],
+      "a": "When did you arrive?"
+    },
+    {
+      "id": "pas_order_0007",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "patternId": "pas_ord_walked_from",
+      "conceptId": "pas_walk_from_school",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Hành động đã xảy ra và kết thúc.",
+      "trans": "Họ đã đi bộ về nhà từ trường.",
+      "tokens": [
+        "home",
+        "walked",
+        "they",
+        "school",
+        "from"
+      ],
+      "a": "They walked home from school."
+    },
+    {
+      "id": "pas_order_0008",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "patternId": "pas_ord_rained_adv",
+      "conceptId": "pas_rained_heavily",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Dấu hiệu 'yesterday'.",
+      "trans": "Hôm qua trời mưa rất to.",
+      "tokens": [
+        "it",
+        "rained",
+        "heavily",
+        "yesterday"
+      ],
+      "a": "It rained heavily yesterday."
+    },
+    {
+      "id": "pas_order_0009",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "reg_ed",
+      "patternId": "pas_ord_finished_at",
+      "conceptId": "pas_finish_work_5",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Thêm 'ed' cho động từ có quy tắc.",
+      "trans": "Anh ấy đã xong việc lúc 5 giờ.",
+      "tokens": [
+        "finished",
+        "work",
+        "he",
+        "at",
+        "5"
+      ],
+      "a": "He finished work at 5."
+    },
+    {
+      "id": "pas_order_0010",
+      "type": "order",
+      "tag": "past_simple",
+      "subskill": "wh_question",
+      "patternId": "pas_ord_wh_why",
+      "conceptId": "pas_why_leave_early",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Câu hỏi Wh- ở thì Quá khứ đơn: Wh-word + did + S + V-nguyên mẫu?",
+      "trans": "Tại sao cô ấy lại rời đi sớm?",
+      "tokens": [
+        "did",
+        "why",
+        "leave",
+        "early",
+        "she",
+        "?"
+      ],
+      "a": "Why did she leave early?"
+    }
+  ]
+}

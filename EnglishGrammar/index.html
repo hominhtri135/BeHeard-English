@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Be Heard | Grammar Master — Luyện ngữ pháp tiếng Anh Mỹ thực chiến A1–B1 với 4 dạng bài tập tương tác.">
+  <title>Be Heard | Grammar Master</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Brand Header -->
+    <header class="app-header">
+      <div class="brand-group">
+        <div class="brand-badge-row">
+          <span class="brand-pill">Be Heard Speaking</span>
+          <span class="bank-meta-pill" id="bank-meta-badge">Đang tải ngân hàng...</span>
+        </div>
+        <h1 class="app-title">🚀 Grammar Master</h1>
+        <p class="app-subtitle">Luyện ngữ pháp tiếng Anh Mỹ giao tiếp tự nhiên (A1–B1)</p>
+      </div>
+      <div class="header-actions">
+        <a href="../" class="hdr-btn hdr-btn-home" title="Quay về Be Heard English Learning Hub">
+          <span aria-hidden="true">←</span>
+          <span>Trang chủ</span>
+        </a>
+        <button type="button" class="hdr-btn hdr-btn-stats" data-action="open-stats">
+          <span aria-hidden="true">📊</span>
+          <span>Thống kê &amp; Lịch sử</span>
+        </button>
+        <button type="button" class="hdr-btn hdr-btn-mistakes" id="header-mistake-btn" data-action="practice-mistakes-now">
+          <span aria-hidden="true">🎯</span>
+          <span>Ôn câu sai</span>
+          <span class="mistake-pill is-zero" id="header-mistake-count">0</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Local file:// protocol warning banner (shown via classic inline script below) -->
+    <div id="file-protocol-banner" class="protocol-banner hidden" role="alert">
+      <div class="protocol-banner-title">⚠️ Không thể tải dữ liệu khi mở trực tiếp bằng <code>file://</code></div>
+      <p>
+        Trình duyệt chặn nạp tệp JSON &amp; ES Modules khi mở trực tiếp file HTML.
+        Để sử dụng ứng dụng:
+      </p>
+      <ul>
+        <li><strong>Cách 1 (Khuyên dùng trên máy tính):</strong> Mở terminal tại thư mục <code>EnglishGrammar/</code> và chạy <code>./start.sh</code> (hoặc <code>python3 -m http.server 8080</code>), sau đó truy cập <code>http://localhost:8080</code>.</li>
+        <li><strong>Cách 2 (VS Code):</strong> Cài extension <em>Live Server</em> rồi bấm <strong>Go Live</strong>.</li>
+        <li><strong>Cách 3 (Online):</strong> Đẩy thư mục lên <strong>GitHub Pages</strong> — mọi đường dẫn đều đã tương thích sẵn!</li>
+      </ul>
+    </div>
+    <script>
+      if (window.location && window.location.protocol === 'file:') {
+        var fpBanner = document.getElementById('file-protocol-banner');
+        if (fpBanner) fpBanner.classList.remove('hidden');
+      }
+    </script>
+
+    <!-- Runtime load error box -->
+    <div id="app-load-error" class="protocol-banner hidden" role="alert"></div>
+
+    <!-- ==================== SETUP VIEW ==================== -->
+    <main id="setup-view">
+      <!-- 1-click Presets -->
+      <section class="panel panel-presets" aria-label="Cấu hình nhanh">
+        <div class="panel-head-inline">
+          <h2 class="panel-title-sm">⚡ Chọn nhanh cấu hình</h2>
+          <span class="panel-hint-sm">1 chạm là sẵn sàng luyện tập</span>
+        </div>
+        <div class="preset-bar">
+          <button type="button" class="preset-chip" data-action="apply-preset" data-preset="quick">
+            <span class="preset-icon" aria-hidden="true">⚡</span>
+            <span>Luyện nhanh <strong>(10)</strong></span>
+          </button>
+          <button type="button" class="preset-chip" data-action="apply-preset" data-preset="standard">
+            <span class="preset-icon" aria-hidden="true">📘</span>
+            <span>Chuẩn <strong>(20)</strong></span>
+          </button>
+          <button type="button" class="preset-chip" data-action="apply-preset" data-preset="comprehensive">
+            <span class="preset-icon" aria-hidden="true">🏆</span>
+            <span>Tổng ôn <strong>(40)</strong></span>
+          </button>
+          <button type="button" class="preset-chip" data-action="apply-preset" data-preset="mock_exam">
+            <span class="preset-icon" aria-hidden="true">⏱️</span>
+            <span>Thi thử bấm giờ <strong>(30 / 15p)</strong></span>
+          </button>
+          <button type="button" class="preset-chip preset-chip-mistake" data-action="apply-preset" data-preset="mistakes">
+            <span class="preset-icon" aria-hidden="true">🎯</span>
+            <span>Ôn câu từng sai</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Step 1: Topics (UNLIMITED 1 -> ALL 14+) -->
+      <section class="panel" aria-labelledby="topics-heading">
+        <div class="panel-header">
+          <div>
+            <h2 id="topics-heading" class="panel-title">🎯 1. Chọn chủ đề ngữ pháp</h2>
+            <p class="panel-subtitle">Không giới hạn số lượng — chọn từ 1 đến tất cả chủ đề bạn muốn luyện.</p>
+          </div>
+          <div class="search-wrap">
+            <span class="search-icon" aria-hidden="true">🔎</span>
+            <input
+              type="search"
+              id="topic-search"
+              class="search-input"
+              placeholder="Tìm chủ đề (vd: Present, bị động, A2)..."
+              aria-label="Tìm chủ đề ngữ pháp"
+            >
+          </div>
+        </div>
+
+        <div class="quick-topic-actions">
+          <button type="button" class="btn-tag" data-action="select-all-topics">✓ Chọn tất cả</button>
+          <button type="button" class="btn-tag" data-action="clear-all-topics">✕ Bỏ chọn</button>
+          <button type="button" class="btn-tag" data-action="select-tenses-topics">🕒 Chỉ chọn các thì</button>
+          <button type="button" class="btn-tag btn-tag-warn" data-action="select-weak-topics">📉 Chủ đề yếu</button>
+        </div>
+
+        <div id="topics-container" class="topics-container"></div>
+      </section>
+
+      <!-- Step 2: Modes & Question Counts -->
+      <section class="panel" aria-labelledby="modes-heading">
+        <div class="panel-header">
+          <div>
+            <h2 id="modes-heading" class="panel-title">🎮 2. Thể loại &amp; Số lượng câu</h2>
+            <p class="panel-subtitle">Kết hợp linh hoạt 4 dạng bài tập tương tác chuẩn tiếng Anh Mỹ.</p>
+          </div>
+        </div>
+
+        <div id="modes-container" class="modes-grid"></div>
+
+        <div class="count-panel">
+          <div class="count-mode-tabs" role="tablist" aria-label="Cách đặt số lượng câu">
+            <button
+              type="button"
+              role="tab"
+              class="seg-btn is-active"
+              data-action="set-count-mode"
+              data-value="per_mode"
+            >Theo từng thể loại</button>
+            <button
+              type="button"
+              role="tab"
+              class="seg-btn"
+              data-action="set-count-mode"
+              data-value="total"
+            >Tổng số câu tối đa</button>
+          </div>
+          <div id="count-controls" class="count-controls"></div>
+        </div>
+      </section>
+
+      <!-- Step 3: Collapsible Advanced Settings -->
+      <section class="panel panel-adv" aria-labelledby="adv-toggle-btn">
+        <button
+          type="button"
+          id="adv-toggle-btn"
+          class="adv-toggle-btn"
+          aria-expanded="false"
+          aria-controls="advanced-panel"
+        >
+          <span class="adv-toggle-left">
+            <span aria-hidden="true">⚙️</span>
+            <span>Tùy chỉnh nâng cao</span>
+            <small class="adv-toggle-hint">Độ khó · Ngữ cảnh · Hội thoại · Thời gian · Gợi ý học</small>
+          </span>
+          <span class="adv-chevron" aria-hidden="true">▸</span>
+        </button>
+
+        <div id="advanced-panel" class="advanced-panel hidden">
+          <div class="adv-grid">
+            <!-- Group A: Difficulty & Dialogue -->
+            <div class="adv-card">
+              <h3 class="adv-card-title">📈 Độ khó &amp; Hình thức câu</h3>
+
+              <div class="adv-field">
+                <span class="adv-label">Mức độ khó (CEFR)</span>
+                <div class="pill-row">
+                  <button type="button" class="filter-pill is-active" data-action="toggle-diff" data-diff="easy">Dễ · A1</button>
+                  <button type="button" class="filter-pill is-active" data-action="toggle-diff" data-diff="medium">Vừa · A2</button>
+                  <button type="button" class="filter-pill is-active" data-action="toggle-diff" data-diff="hard">Khó · B1</button>
+                </div>
+              </div>
+
+              <label class="switch-row">
+                <input type="checkbox" data-setting="sortByDifficulty">
+                <span>Sắp xếp câu từ <strong>Dễ → Khó</strong></span>
+              </label>
+
+              <div class="adv-field">
+                <span class="adv-label">Loại câu (áp dụng cho Trắc nghiệm &amp; Điền từ)</span>
+                <div class="seg-group">
+                  <button type="button" class="seg-btn" data-action="set-setting" data-setting="dialogueFilter" data-value="all">Tất cả</button>
+                  <button type="button" class="seg-btn" data-action="set-setting" data-setting="dialogueFilter" data-value="single">Câu đơn</button>
+                  <button type="button" class="seg-btn" data-action="set-setting" data-setting="dialogueFilter" data-value="dialogue">Hội thoại A/B</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Group B: Pool & Topic Distribution -->
+            <div class="adv-card">
+              <h3 class="adv-card-title">🎲 Nguồn câu hỏi &amp; Phân bổ</h3>
+
+              <div class="adv-field">
+                <span class="adv-label">Chiến lược lấy câu</span>
+                <div class="seg-group">
+                  <button type="button" class="seg-btn" data-action="set-setting" data-setting="poolStrategy" data-value="unseen_first">Ưu tiên câu mới</button>
+                  <button type="button" class="seg-btn" data-action="set-setting" data-setting="poolStrategy" data-value="mistakes_only">Chỉ câu sai</button>
+                  <button type="button" class="seg-btn" data-action="set-setting" data-setting="poolStrategy" data-value="all">Toàn bộ</button>
+                </div>
+              </div>
+
+              <div class="adv-field">
+                <span class="adv-label">Phân bổ giữa các chủ đề</span>
+                <div class="seg-group">
+                  <button type="button" class="seg-btn" data-action="set-setting" data-setting="topicDistribution" data-value="balanced">Cân bằng</button>
+                  <button type="button" class="seg-btn" data-action="set-setting" data-setting="topicDistribution" data-value="weak_first">Ưu tiên yếu</button>
+                  <button type="button" class="seg-btn" data-action="set-setting" data-setting="topicDistribution" data-value="random">Ngẫu nhiên</button>
+                </div>
+              </div>
+
+              <div class="adv-inline-action">
+                <button type="button" class="btn-sec btn-sec-sm" data-action="reset-seen-selected">🔁 Đặt lại câu đã làm (nhóm đang chọn)</button>
+              </div>
+            </div>
+
+            <!-- Group C: Speaking Contexts (full width across 2 cols) -->
+            <div class="adv-card adv-card-wide">
+              <h3 class="adv-card-title">💬 Ngữ cảnh giao tiếp (10 chủ đề đời sống)</h3>
+              <p class="adv-note">Bỏ lọc hoặc chọn "Tất cả" để lấy câu đa dạng mọi tình huống thực tế.</p>
+              <div id="context-pills" class="pill-row pill-wrap"></div>
+            </div>
+
+            <!-- Group D: Layout, View, Feedback -->
+            <div class="adv-card">
+              <h3 class="adv-card-title">🖥️ Bố cục &amp; Chế độ chấm điểm</h3>
+
+              <div class="adv-field">
+                <span class="adv-label">Sắp xếp thể loại</span>
+                <div class="seg-group">
+                  <button type="button" class="seg-btn" data-action="set-setting" data-setting="layoutMode" data-value="grouped">Gom theo dạng</button>
+                  <button type="button" class="seg-btn" data-action="set-setting" data-setting="layoutMode" data-value="mixed">Trộn lẫn</button>
+                </div>
+              </div>
+
+              <div class="adv-field">
+                <span class="adv-label">Kiểu hiển thị</span>
+                <div class="seg-group">
+                  <button type="button" class="seg-btn" data-action="set-setting" data-setting="viewMode" data-value="scroll">Cuộn tất cả (Scroll)</button>
+                  <button type="button" class="seg-btn" data-action="set-setting" data-setting="viewMode" data-value="focus">Từng câu (Focus)</button>
+                </div>
+              </div>
+
+              <div class="adv-field">
+                <span class="adv-label">Chấm điểm</span>
+                <div class="seg-group">
+                  <button type="button" class="seg-btn" data-action="set-setting" data-setting="feedbackMode" data-value="exam">Nộp xong mới chấm</button>
+                  <button type="button" class="seg-btn" data-action="set-setting" data-setting="feedbackMode" data-value="instant">Chấm ngay từng câu</button>
+                </div>
+              </div>
+
+              <label class="switch-row">
+                <input type="checkbox" data-setting="shuffleOptions">
+                <span>Xáo trộn đáp án A/B/C/D (Trắc nghiệm)<small class="sub-note">Dạng <em>Tìm lỗi sai</em> luôn giữ nguyên thứ tự A → D theo câu gốc.</small></span>
+              </label>
+            </div>
+
+            <!-- Group E: Timer & Pass Score -->
+            <div class="adv-card">
+              <h3 class="adv-card-title">⏱️ Đồng hồ &amp; Mục tiêu điểm</h3>
+
+              <div class="adv-field">
+                <span class="adv-label">Chế độ bấm giờ</span>
+                <div class="seg-group">
+                  <button type="button" class="seg-btn" data-action="set-setting" data-setting="timerMode" data-value="none">Không bấm</button>
+                  <button type="button" class="seg-btn" data-action="set-setting" data-setting="timerMode" data-value="total">Tổng bài</button>
+                  <button type="button" class="seg-btn" data-action="set-setting" data-setting="timerMode" data-value="per_question">Mỗi câu</button>
+                </div>
+              </div>
+
+              <div id="timer-total-wrap" class="adv-field hidden">
+                <span class="adv-label">Số phút làm bài</span>
+                <div class="timer-row">
+                  <input type="number" id="timer-minutes-input" class="num-input" min="1" max="180" value="15" aria-label="Số phút làm bài">
+                  <div class="quick-mins">
+                    <button type="button" class="mini-chip" data-action="set-timer-mins" data-mins="5">5p</button>
+                    <button type="button" class="mini-chip" data-action="set-timer-mins" data-mins="10">10p</button>
+                    <button type="button" class="mini-chip" data-action="set-timer-mins" data-mins="15">15p</button>
+                    <button type="button" class="mini-chip" data-action="set-timer-mins" data-mins="30">30p</button>
+                    <button type="button" class="mini-chip" data-action="set-timer-mins" data-mins="45">45p</button>
+                  </div>
+                </div>
+              </div>
+
+              <div id="timer-perq-wrap" class="adv-field hidden">
+                <span class="adv-label">Số giây cho mỗi câu (Focus) / nhân tổng câu (Scroll)</span>
+                <div class="timer-row">
+                  <input type="number" id="timer-perq-input" class="num-input" min="5" max="600" value="45" aria-label="Số giây mỗi câu">
+                  <span class="unit-label">giây / câu</span>
+                </div>
+              </div>
+
+              <div id="timer-auto-wrap" class="hidden">
+                <label class="switch-row">
+                  <input type="checkbox" data-setting="autoSubmitOnTimeout">
+                  <span>Tự động nộp bài / chuyển câu khi hết giờ</span>
+                </label>
+              </div>
+
+              <div class="adv-field">
+                <div class="adv-label-row">
+                  <span class="adv-label">Mức điểm đạt (Pass %)</span>
+                  <strong id="pass-score-val" class="pass-val-badge">80%</strong>
+                </div>
+                <input type="range" id="pass-score-input" class="range-slider" min="50" max="100" step="5" value="80" aria-label="Mức điểm đạt">
+              </div>
+            </div>
+
+            <!-- Group F: Study Aids (full width) -->
+            <div class="adv-card adv-card-wide">
+              <h3 class="adv-card-title">💡 Trợ giúp &amp; Hiển thị học tập</h3>
+              <div class="study-aids-grid">
+                <div class="adv-field">
+                  <label class="adv-label" for="sel-topic-tag">Hiện nhãn chủ đề</label>
+                  <select id="sel-topic-tag" class="select-input" data-setting="showTopicTag">
+                    <option value="after_grade">Sau khi chấm (khuyên dùng)</option>
+                    <option value="always">Luôn hiện</option>
+                    <option value="never">Ẩn hoàn toàn</option>
+                  </select>
+                </div>
+
+                <div class="adv-field">
+                  <label class="adv-label" for="sel-ctx-tag">Hiện nhãn ngữ cảnh</label>
+                  <select id="sel-ctx-tag" class="select-input" data-setting="showContextTag">
+                    <option value="after_grade">Sau khi chấm (khuyên dùng)</option>
+                    <option value="always">Luôn hiện</option>
+                    <option value="never">Ẩn hoàn toàn</option>
+                  </select>
+                </div>
+
+                <label class="switch-row">
+                  <input type="checkbox" data-setting="showDifficulty">
+                  <span>Hiện nhãn độ khó (Dễ / Vừa / Khó)</span>
+                </label>
+
+                <label class="switch-row">
+                  <input type="checkbox" data-setting="showTranslationHint">
+                  <span>Gợi ý dịch tiếng Việt <strong>trước khi chấm</strong></span>
+                </label>
+
+                <label class="switch-row">
+                  <input type="checkbox" data-setting="showExplanation">
+                  <span>Hiện giải thích chi tiết sau khi chấm</span>
+                </label>
+
+                <label class="switch-row">
+                  <input type="checkbox" data-setting="showSpeakingTip">
+                  <span>Hiện <strong>🗣️ Mẹo nói kiểu Mỹ</strong></span>
+                </label>
+
+                <label class="switch-row">
+                  <input type="checkbox" data-setting="showWordTypeHints">
+                  <span>Gợi ý từ loại <em>(noun/verb/adj/adv)</em> khi làm bài</span>
+                </label>
+
+                <label class="switch-row">
+                  <input type="checkbox" data-setting="capitalizeOrderHint">
+                  <span>Viết hoa gợi ý từ đầu câu (dạng Sắp xếp)</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="adv-footer">
+            <button type="button" class="btn-sec" data-action="reset-settings">↺ Khôi phục cài đặt mặc định</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Live Summary Bar & Primary CTA -->
+      <section class="launch-zone" aria-label="Tóm tắt bài luyện tập">
+        <div id="live-summary-bar" class="summary-bar"></div>
+        <button type="button" id="start-quiz-btn" class="btn btn-gold btn-hero" data-action="start-quiz">
+          Start Adventure! 🎮
+        </button>
+        <div id="loading-indicator" class="loading-bar hidden" role="status" aria-live="polite">
+          <span class="spinner" aria-hidden="true"></span>
+          <span id="loading-text">Đang tải ngân hàng câu hỏi...</span>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== TEST / REVIEW VIEW ==================== -->
+    <section id="test-view" class="hidden" aria-label="Khu vực làm bài">
+      <!-- Sticky HUD -->
+      <div class="sticky-hud">
+        <div class="hud-top">
+          <div class="hud-progress-info">
+            <span id="hud-progress-text" class="hud-progress-text">Đã làm 0 / 0</span>
+          </div>
+          <div class="hud-controls">
+            <span id="hud-timer" class="hud-timer hidden" aria-live="off">⏱️ 15:00</span>
+            <button type="button" id="hud-pause-btn" class="hud-btn" data-action="toggle-pause">⏸️ Tạm dừng</button>
+            <button type="button" class="hud-btn hud-btn-exit" data-action="exit-quiz">✕ Thoát</button>
+          </div>
+        </div>
+        <div class="hud-bar-track" aria-hidden="true">
+          <div id="hud-progress-bar" class="hud-bar-fill" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <!-- Quiz warnings / cycled notices -->
+      <div id="quiz-warnings" class="quiz-warnings hidden" role="status"></div>
+
+      <!-- Score & Review Panel (shown after grading) -->
+      <div id="score-panel" class="score-panel-host hidden"></div>
+
+      <!-- Focus Mode Top Navigator -->
+      <div id="focus-bar-top" class="focus-nav-panel hidden">
+        <div class="focus-nav-header">
+          <span class="focus-nav-title">🗺️ Điều hướng câu hỏi</span>
+          <span class="focus-legend">
+            <span><i class="dot-key dot-cur"></i>Đang xem</span>
+            <span><i class="dot-key dot-ans"></i>Đã làm</span>
+            <span><i class="dot-key dot-ok"></i>Đúng</span>
+            <span><i class="dot-key dot-bad"></i>Sai</span>
+          </span>
+        </div>
+        <div id="focus-nav-grid" class="focus-nav-grid"></div>
+      </div>
+
+      <!-- Question Cards Container -->
+      <div class="quiz-stage">
+        <div id="quiz-content" class="quiz-content"></div>
+
+        <!-- Pause Mask Overlay -->
+        <div id="pause-overlay" class="pause-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="pause-title">
+          <div class="pause-box">
+            <div class="pause-icon" aria-hidden="true">⏸️</div>
+            <h3 id="pause-title">Đang tạm dừng bài làm</h3>
+            <p>Các câu hỏi đã được che lại và đồng hồ đã dừng.</p>
+            <button type="button" class="btn btn-gold" data-action="resume-quiz">▶️ Tiếp tục làm bài</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Focus Mode Bottom Prev / Next Bar -->
+      <div id="focus-bar-bottom" class="focus-pager hidden">
+        <button type="button" id="focus-prev-btn" class="btn-pager" data-action="focus-prev">← Câu trước</button>
+        <span id="focus-pos-label" class="focus-pos-label">Câu 1 / 1</span>
+        <button type="button" id="focus-next-btn" class="btn-pager" data-action="focus-next">Câu sau →</button>
+      </div>
+
+      <!-- Submit Action -->
+      <div id="submit-wrap" class="submit-wrap">
+        <button type="button" id="submit-quiz-btn" class="btn btn-gold btn-hero" data-action="submit-quiz">
+          Nộp bài &amp; Xem kết quả ✨
+        </button>
+      </div>
+    </section>
+
+    <footer class="app-footer">
+      <span><strong>Be Heard | Grammar Master</strong> v2 · Dữ liệu tiếng Anh Mỹ biên soạn thủ công · Lưu tiến độ cục bộ trên trình duyệt</span>
+    </footer>
+  </div>
+
+  <!-- ==================== STATS & HISTORY MODAL ==================== -->
+  <div id="stats-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="stats-modal-title">
+    <div class="modal-card modal-lg">
+      <div class="modal-header">
+        <h3 id="stats-modal-title">📊 Thống kê &amp; Lịch sử học tập</h3>
+        <button type="button" class="modal-close" data-action="close-stats" aria-label="Đóng">✕</button>
+      </div>
+      <div id="stats-modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- ==================== CONFIRMATION MODAL ==================== -->
+  <div id="confirm-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+    <div class="modal-card modal-sm">
+      <div class="modal-header">
+        <h3 id="confirm-title">Xác nhận</h3>
+        <button type="button" class="modal-close" data-action="close-confirm" aria-label="Đóng">✕</button>
+      </div>
+      <div class="modal-body">
+        <p id="confirm-message" class="confirm-message"></p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn-sec" data-action="close-confirm">Hủy</button>
+        <button type="button" id="confirm-ok-btn" class="btn-modal-ok" data-action="confirm-ok">Xác nhận</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

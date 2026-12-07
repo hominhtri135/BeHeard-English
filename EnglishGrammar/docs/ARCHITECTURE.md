@@ -1,0 +1,196 @@
+# Kiến Trúc & Hợp Đồng Kỹ Thuật — EnglishGrammar (`Grammar Master v2`)
+
+Ứng dụng web tĩnh **Grammar Master (v2)** là dự án con độc lập đầu tiên trong `BeHeard-English`, dùng HTML5 + CSS3 + ES Modules thuần, lazy-load JSON và tương thích trực tiếp với subpath GitHub Pages (`/BeHeard-English/EnglishGrammar/`).
+
+---
+
+## 1. Sơ Đồ Kiến Trúc
+
+```mermaid
+flowchart TD
+    HTML["index.html (ES Module Entry + file:// Banner)"] --> APP["js/app.js (Controller & Event Delegation)"]
+    APP --> STORAGE["js/storage.js (localStorage v2 + Backup JSON)"]
+    APP --> LOADER["js/db-loader.js (Lazy Fetch + Memory Cache)"]
+    APP --> ENGINE["js/quiz-engine.js (Pure Selection & Display Prep)"]
+    APP --> GRADER["js/grader.js (Pure Normalization & Grading)"]
+    APP --> RENDERER["js/renderer.js (XSS-Safe DOM + DocumentFragment)"]
+
+    ENGINE --> STORAGE
+    ENGINE --> LOADER
+    GRADER --> LOADER
+    RENDERER --> ENGINE
+
+    LOADER -->|"fetch no-cache"| MANIFEST["data/manifest.json"]
+    LOADER -->|"fetch ?v=version-updatedAt"| TOPICS["data/topics/{topic}/{mode}.json"]
+
+    BUILD["scripts/build_manifest.py"] -.->|"generates"| MANIFEST
+    VALID["scripts/validate_db.py"] -.->|"validates (read-only)"| TOPICS
+    VALID -.->|"checks against"| SCHEMA["data/schema.json"]
+    TEST["scripts/test_engine.mjs"] -.->|"Node unit tests (no DOM)"| STORAGE
+    TEST -.-> LOADER
+    TEST -.-> ENGINE
+    TEST -.-> GRADER
+```
+
+> **Tách biệt thuần túy:** 4 module `storage.js`, `db-loader.js`, `quiz-engine.js`, `grader.js` **không phụ thuộc DOM**, import và chạy trực tiếp trên Node.js qua `node scripts/test_engine.mjs`.
+
+---
+
+## 2. Cấu Trúc Thư Mục Đầy Đủ
+
+```text
+EnglishGrammar/
+├── index.html                  # Giao diện 2 view (setup-view, test-view), modal thống kê & xác nhận
+├── AGENTS.md                   # Router luật cục bộ (<= 60 dòng)
+├── README.md                   # Hướng dẫn cho người học & biên tập viên
+├── start.sh                    # HTTP server cục bộ python3 (PORT mặc định 8080)
+├── .nojekyll                   # Tắt Jekyll khi deploy GitHub Pages
+├── css/
+│   └── style.css               # Royal Navy (#031383) + Sunny Gold (#FFD700), responsive 390×844
+├── js/
+│   ├── storage.js              # Persistence layer & Export/Import backup v2
+│   ├── db-loader.js            # Lazy-load manifest & topic pools + normalizeItem
+│   ├── quiz-engine.js          # Quota, filter, Unseen-First LRU, anti-collision, shuffle
+│   ├── grader.js               # Chuẩn hóa chuỗi, viết tắt, Anh–Mỹ & chấm 4 mode
+│   ├── renderer.js             # Render DOM an toàn (escapeHtml, không inline on*=)
+│   └── app.js                  # Entry controller (DOM state, timer, event delegation)
+├── data/
+│   ├── manifest.json           # Chỉ mục tổng hợp (TỰ SINH — không sửa tay)
+│   ├── schema.json             # JSON Schema Draft 2020-12 (v2)
+│   ├── curated/                # 14 file gốc (280 câu: 10 mc + 10 order/chủ đề — READ-ONLY)
+│   └── topics/<topic_id>/      # 56 file (14 chủ đề × 4 mode: mc, order, fill, error)
+├── scripts/
+│   ├── validate_db.py          # Kiểm định kỹ thuật & tỷ lệ (read-only)
+│   ├── build_manifest.py       # Sinh lại data/manifest.json
+│   └── test_engine.mjs         # 30 Node.js unit & full-bank integrity tests
+└── docs/
+    ├── ARCHITECTURE.md         # File này
+    ├── DATA_WORKFLOW.md        # Quy trình sửa, mở rộng 50→500 & thêm thì mới
+    └── AUTHORING_GUIDE.md      # Hiến pháp biên soạn tiếng Anh Mỹ & QA 2 lớp
+```
+
+---
+
+## 3. Hợp Đồng 6 Module JavaScript (`js/`)
+
+### 3.1. `js/storage.js` (Pure ES module)
+
+- **`localStorage` keys (`STORAGE_KEYS`):**
+  - `settings`: `'beheard_grammar_v2_settings'`
+  - `progress`: `'beheard_grammar_v2_progress'` — cấu trúc `{ seen: { "<tag>:<type>": string[] }, wrong: { "<id>": { tag, type, count, lastAt } }, topicStats: { "<tag>": { correct, total } } }` (`seen` lưu theo thứ tự **LRU cũ nhất đứng đầu**).
+  - `history`: `'beheard_grammar_v2_history'` — mảng tối đa `MAX_HISTORY = 50` bản ghi, mới nhất đứng đầu.
+  - Key thăm dò tạm: `'__beheard_storage_probe__'` (ghi rồi xóa ngay trong `resolveDefaultAdapter()`).
+- **Named exports:**
+  - Hằng số: `STORAGE_KEYS`, `BACKUP_VERSION` (`2`), `MAX_HISTORY` (`50`), `DEFAULT_SETTINGS`.
+  - Helper / Factory: `cloneDefaultSettings()`, `createMemoryAdapter()`, `createStorage(adapter)`.
+  - Hàm ủy quyền từ `defaultStorage`: `loadSettings`, `saveSettings`, `resetSettings`, `loadProgress`, `markSeen`, `recordGradingResults`, `resetSeen(topicIds, modeIds)`, `clearWrong(ids)`, `loadHistory`, `addHistory`, `clearAll`, `exportBackup`, `importBackup`.
+  - *(Lưu ý: `saveProgress(progress)` nằm trên instance trả về bởi `createStorage()`, không re-export ở top-level.)*
+- **Default export:** `defaultStorage`.
+- **An toàn:** Tự fallback sang `createMemoryAdapter()` khi không có `localStorage` (Node.js / private mode / quota exceeded). `importBackup(rawJson)` kiểm tra chặt `version === 2`, `settings`, `progress.{seen,wrong,topicStats}`, `history` trước khi ghi đè.
+
+### 3.2. `js/db-loader.js` (Pure ES module)
+
+- **Named exports:**
+  - `resolveAnswerIndex(answer)` — chuyển `'A'..'D'`, `0..3`, hoặc `'0'..'3'` thành chỉ số `0..3` (mặc định `0`).
+  - `normalizeItem(raw, topicId, mode)` — chuẩn hóa item 4 mode (`mc`, `order`, `fill`, `error`), hỗ trợ cả legacy `order` dạng `q: "a / b / c"`.
+  - `buildRelativeFileUrl(file, manifest)` — bỏ `./` hoặc `/` thừa ở đầu rồi trả về `./${cleanFile}?v=${version}-${updatedAt}`.
+  - `createDbLoader(fetchImpl)` — trả về `{ loadManifest, loadPools, normalizeItem, clearCache, getCachedKeys }`.
+  - Hàm ủy quyền từ `defaultLoader`: `loadManifest()`, `loadPools(manifest, topicIds, modeIds, onProgress)`, `clearCache()`.
+- **Default export:** `defaultLoader`.
+- **Chiến lược cache:** `loadManifest()` luôn fetch `'./data/manifest.json'` với `{ cache: 'no-cache' }`. `loadPools()` lưu cache `Map` theo key `"${topicId}:${mode}"` và trả về bản sao nông (`[...arr]`).
+
+### 3.3. `js/quiz-engine.js` (Pure ES module)
+
+- **Named exports:**
+  - `MODE_ORDER` — `Object.freeze(['mc', 'order', 'fill', 'error'])`.
+  - `shuffleArray(arr, rng = Math.random)` — Fisher–Yates không mutate mảng gốc.
+  - `isMiniDialogue(item)` — phát hiện hội thoại 2 lượt `A: ...\nB: ...`.
+  - `computeModeQuotas(config)` — chia số câu theo `countMode`: `'per_mode'` (clamp `0..200`) hoặc `'total'` (chia đều + dồn phần dư).
+  - `allocateTopicQuotas({ topicIds, availableByTopic, quota, strategy, topicStats, rng })` — hỗ trợ 3 chiến lược `'balanced'`, `'random'`, `'weak_first'`.
+  - `buildQuiz({ pools, config, progress, rng })` — trả về `{ items, warnings, cycledKeys, requestedTotal, actualTotal, modeQuotas }`.
+- **Tính năng cốt lõi:** Chọn không giới hạn số chủ đề (`1..14+`), lọc `difficulties`, `selectedContexts`, `dialogueFilter` (`'all' | 'single' | 'dialogue'`), ưu tiên `poolStrategy` (`'unseen_first' | 'mistakes_only' | 'all'`), chống trùng `patternId`/`conceptId` 3 tầng, xoay vòng cũ nhất trước (`cycledKeys`), hỗ trợ `layoutMode` (`'grouped' | 'mixed'`), `sortByDifficulty`, `capitalizeOrderHint` (chỉ viết hoa **1** chip khớp từ đầu tiên của `a`).
+
+### 3.4. `js/grader.js` (Pure ES module)
+
+- **Named exports:**
+  - `normalizeText(str, { keepApostrophe = false })` — chuẩn hóa nháy cong `’‘ʼ\`` → `'`, ngoặc kép cong, dấu gạch ngang, lowercase, bỏ dấu câu (giữ `'` cuối từ khi `keepApostrophe: true`).
+  - `expandContractions(str)` — mở rộng viết tắt rõ nghĩa (`won't`, `shan't`, `can't`, `can not`, `*n't`, `*'ll`, `*'re`, `*'ve`, `i'm`).
+  - `normalizeUkUs(str)` — ánh xạ các cặp Anh–Anh / Anh–Mỹ (`gotten↔got`, `travelled↔traveled`, `cancelled↔canceled`, `colour↔color`, `favourite↔favorite`, `further↔farther`, `cheque↔check`...).
+  - `formatOrderTokens(tokens)` — ghép chip thành câu hiển thị sạch (không chèn dấu cách trước `?!.,;:`).
+  - `gradeItem(item, userAnswer)` — chấm 1 câu theo `item.type`.
+  - `gradeQuiz(items, answersMap)` — nhận plain object hoặc `Map`; trả về `{ score, correct, wrong, unanswered, total, percent, byTopic, byMode, results }`.
+
+### 3.5. `js/renderer.js` (Browser DOM module)
+
+- **Named exports:**
+  - Hằng số: `MODE_META_VI`, `DIFF_META_VI`.
+  - Tiện ích: `escapeHtml(value)`, `formatDuration(seconds)`, `formatNumber(n)`, `estimateTopicModePool(modeMeta, settings, progress, topicId, mode, totalContexts = 10)`, `computeTopicCoverage(topic, progress)`.
+  - Setup renderers: `renderTopicsByCategory`, `renderModeCards`, `renderCountControls`, `renderContextPills`, `renderSummaryBar`.
+  - Quiz / Review / Modal renderers: `buildQuestionCardElement`, `renderQuizContent`, `renderFocusNavigator`, `renderScorePanel`, `renderStatsModalBody`.
+- **Vệ sinh DOM:** Mọi văn bản từ JSON đều đi qua `escapeHtml()`; thẻ `[A:...]..[D:...]` ở `error` được parse bằng regex thành `<button type="button" class="err-slot">` thoát chuỗi an toàn; xóa container bằng `container.textContent = ''` và gom chèn bằng `DocumentFragment`.
+
+### 3.6. `js/app.js` (Browser Entry Controller)
+
+- **Không export** — tự gọi `init()` khi `DOMContentLoaded` (hoặc ngay lập tức nếu DOM đã sẵn sàng).
+- Điều phối single-page state (`view: 'setup' | 'test'`), `answers` (`Map`), `itemResults` (`Map`), `recordedIds` (`Set`), 5 preset (`quick`, `standard`, `comprehensive`, `mock_exam`, `mistakes`), đồng hồ bấm giờ (`none` / `total` / `per_question`) kèm lớp phủ tạm dừng (`pause-overlay` che đề), `scroll` ↔ `focus` view, `exam` ↔ `instant` feedback, lọc bài sau khi chấm (`all` / `wrong` / `correct` / `unanswered`), làm lại câu sai & tạo đề mới **không `location.reload()`**, toàn bộ qua event delegation `data-action`.
+
+---
+
+## 4. Cấu Trúc `data/manifest.json`
+
+Sinh tự động bởi `scripts/build_manifest.py` (**không sửa tay**).
+
+- **10 khóa cấp cao nhất:** `schemaVersion` (`2`), `version` (`"2.0.0"`), `updatedAt` (`"YYYY-MM-DD"`), `phase1Target` (`50`), `targetPerMode` (`500`), `totalQuestions` (`2800`), `modes` (4), `categories` (5), `contexts` (10), `topics` (14).
+- **Cảnh báo quan trọng về đường dẫn `file`:**
+  ```json
+  "modes": {
+    "mc": {
+      "file": "data/topics/present_simple/mc.json",
+      "available": true,
+      "count": 50,
+      "phase1Target": 50,
+      "targetCount": 500
+    }
+  }
+  ```
+  Trường `modes.<mode>.file` **ĐÃ bắt đầu bằng `"data/topics/..."`**. Khi dựng URL fetch, **CHỈ** thêm `./` (dùng `buildRelativeFileUrl()`), **KHÔNG** ghép thêm `./data/` (tránh lỗi `./data/data/topics/...` → 404).
+
+---
+
+## 5. Bất Biến Kỹ Thuật & Lưu Ý Đã Biết
+
+### Bất biến bắt buộc giữ
+- **`error` không bao giờ shuffle `opts`:** `prepareDisplayItem()` (`js/quiz-engine.js:307-320`) sao chép nguyên thứ tự `baseOpts` để nút A–D bên dưới luôn khớp vị trí `[A:]..[D:]` trong câu.
+- **Bảo toàn `'s`, `'d` và sở hữu số nhiều `s'` trong `grader.js`:**
+  - `expandContractions()` cố ý **không** mở rộng `'s` (tránh biến `Tom's` thành `Tom is`) và **không** mở rộng `'d` (mơ hồ giữa `had` và `would`).
+  - `normalizeText(..., { keepApostrophe: true })` giữ dấu `'` cuối từ (`parents'`, `teachers'`) — bỏ dấu `'` sẽ bị chấm sai.
+- **Chặn chia cho 0 (`total === 0 → 0%`):** Giữ đúng ở `grader.js`, `storage.js`, `renderer.js` để không bao giờ hiện `NaN%`.
+- **Ẩn nhãn tránh lộ đáp án:** `DEFAULT_SETTINGS.showTopicTag` và `DEFAULT_SETTINGS.showContextTag` mặc định là `'after_grade'` (chỉ hiện sau khi chấm); `showWordTypeHints` mặc định `false` (`optHints` tự hiện sau khi chấm hoặc khi người học chủ động bật).
+- **Liên kết quay về portal root:** Nút `← Trang chủ` trên header dùng đường dẫn tương đối `href="../"` để hoạt động đúng dưới subpath `/BeHeard-English/EnglishGrammar/`.
+- **Đồng bộ `optHints` khi shuffle `mc`:** Khi xáo trộn `opts`, `quiz-engine.js` áp dụng cùng hoán vị `perm` lên `optHints` thành `displayOptHints`.
+- **Lọc hội thoại cho `order`/`error`:** Hai mode này luôn có `0` hội thoại A/B; khi `dialogueFilter === 'dialogue'`, `buildQuiz()` trả về `0` câu kèm cảnh báo rõ ràng.
+
+### 2 lưu ý nhỏ đã biết (non-blocking)
+1. **Leading apostrophe (`js/grader.js:77`):** Regex `/(^|[\s(\["])'(?=[\p{L}\p{N}])/gu` cắt dấu `'` mở đầu từ nhằm loại bỏ dấu nháy đơn bọc kiểu `'stewardess'`. Hệ quả phụ: với `altAnswers` hiếm bắt đầu bằng `'` (VD `'ll pick up`), người dùng gõ thiếu `'` đầu vẫn được chấp nhận. Nếu sửa regex này, cần test kỹ cặp nháy đơn bọc lẫn `'s`/`s'` bằng `test_engine.mjs`.
+2. **Hiển thị động tổng số chủ đề:** Giao diện danh sách chủ đề render 100% động từ `manifest.topics`. Lịch sử trong `js/renderer.js:1292` dùng `${topics.length}` động (trước đây hardcode `'Tất cả (14)'`), và chuỗi toast preset `comprehensive` ở `js/app.js:439` vẫn đang ghi chữ `'Tổng ôn 14 chủ đề'` — khi thêm chủ đề mới (VD 6 thì còn thiếu → 20 chủ đề), hãy đổi chuỗi đó sang `${allTopicIds.length}`.
+
+---
+
+## 6. Bảng 14 Chủ Đề & Tiền Tố ID
+
+| # | `topic.id` | Prefix | Tên tiếng Anh | Tên tiếng Việt | Category | Level |
+| :-: | --- | :-: | --- | --- | --- | :-: |
+| 1 | `present_simple` | `ps` | Present Simple | Hiện tại đơn | `tenses` | A1 |
+| 2 | `past_simple` | `pas` | Past Simple | Quá khứ đơn | `tenses` | A1 |
+| 3 | `future_simple` | `fs` | Future Simple | Tương lai đơn | `tenses` | A1-A2 |
+| 4 | `present_cont` | `pc` | Present Continuous | Hiện tại tiếp diễn | `tenses` | A1 |
+| 5 | `present_perf` | `pp` | Present Perfect | Hiện tại hoàn thành | `tenses` | A2 |
+| 6 | `past_perf` | `pap` | Past Perfect | Quá khứ hoàn thành | `tenses` | B1 |
+| 7 | `cond_3` | `c3` | Conditional Type 3 | Câu điều kiện loại 3 | `clauses` | B1 |
+| 8 | `wish` | `wsh` | Wish Sentences | Câu ước với Wish | `clauses` | A2-B1 |
+| 9 | `passive` | `pasv` | Passive Voice | Câu bị động | `structures` | A2-B1 |
+| 10 | `modal_verbs` | `mod` | Modal Verbs | Động từ khuyết thiếu | `structures` | A1-A2 |
+| 11 | `comp_adj` | `cmp` | Comparative Adjectives | So sánh hơn | `modifiers` | A1-A2 |
+| 12 | `sup_adj` | `sup` | Superlative Adjectives | So sánh nhất | `modifiers` | A1-A2 |
+| 13 | `possessive` | `pos` | Possessive Case | Sở hữu cách & Đại từ sở hữu | `modifiers` | A1 |
+| 14 | `word_type` | `wt` | Word Type | Từ loại | `vocabulary` | A2-B1 |

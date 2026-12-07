@@ -1,0 +1,413 @@
+{
+  "topic": "wish",
+  "schemaVersion": 2,
+  "items": [
+    {
+      "id": "wsh_mc_0001",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_were",
+      "patternId": "wsh_mc_wish_were",
+      "conceptId": "wsh_wish_rich",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Ước trái với hiện tại: to be -> 'were' cho tất cả các ngôi, was có thể được dùng trong văn nói.",
+      "trans": "Tôi ước gì mình giàu có (thực tế là đang nghèo).",
+      "q": "I don't have enough money. I wish I ____ rich.",
+      "opts": [
+        "am",
+        "will be",
+        "were",
+        "been"
+      ],
+      "a": "C"
+    },
+    {
+      "id": "wsh_mc_0002",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_regret",
+      "patternId": "wsh_mc_past_had_v3",
+      "conceptId": "wsh_missed_bus_earlier",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Ước trái với quá khứ (hối tiếc): dùng Quá khứ hoàn thành (Had + V3).",
+      "trans": "Tôi ước gì mình đã dậy sớm hơn.",
+      "q": "I missed the bus this morning. I wish I ____ up earlier.",
+      "opts": [
+        "get",
+        "got",
+        "had got",
+        "have got"
+      ],
+      "a": "C"
+    },
+    {
+      "id": "wsh_mc_0003",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "ability_could",
+      "patternId": "wsh_mc_wish_could",
+      "conceptId": "wsh_speak_french",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Ước về khả năng/năng lực: lùi 'can' thành 'could'.",
+      "trans": "Tôi ước tôi có thể nói tiếng Pháp trôi chảy.",
+      "q": "I wish I ____ speak French fluently.",
+      "opts": [
+        "can",
+        "could",
+        "will",
+        "would"
+      ],
+      "a": "B"
+    },
+    {
+      "id": "wsh_mc_0004",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_were",
+      "patternId": "wsh_mc_wishes_were",
+      "conceptId": "wsh_taller_model",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Ước trái hiện tại với động từ to be -> dùng 'were', was có thể được dùng trong văn nói.",
+      "trans": "Cô ấy ước mình cao hơn để làm người mẫu.",
+      "q": "She wishes she ____ taller to become a model.",
+      "opts": [
+        "is",
+        "will be",
+        "were",
+        "be"
+      ],
+      "a": "C"
+    },
+    {
+      "id": "wsh_mc_0005",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "complaint_would",
+      "patternId": "wsh_mc_would_stop",
+      "conceptId": "wsh_stop_raining",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Ước một sự vật/sự việc thay đổi (thường mang tính phàn nàn) -> dùng 'would'.",
+      "trans": "Ngoài trời ồn quá. Tôi ước gì trời ngừng mưa (cho đỡ ồn).",
+      "q": "It's so noisy outside. I wish it ____ stop raining.",
+      "opts": [
+        "will",
+        "would",
+        "can",
+        "could"
+      ],
+      "a": "B"
+    },
+    {
+      "id": "wsh_mc_0006",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_regret",
+      "patternId": "wsh_mc_had_bought",
+      "conceptId": "wsh_bought_house",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Hối tiếc về một việc đã không làm trong quá khứ -> Had + V3.",
+      "trans": "Họ ước là họ đã mua ngôi nhà đó vào năm ngoái.",
+      "q": "They wish they ____ bought that house last year.",
+      "opts": [
+        "have",
+        "had",
+        "would have",
+        "will have"
+      ],
+      "a": "B"
+    },
+    {
+      "id": "wsh_mc_0007",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "complaint_would",
+      "patternId": "wsh_mc_would_quiet",
+      "conceptId": "wsh_be_quiet",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Yêu cầu ai đó thay đổi hành vi gây khó chịu -> dùng 'would'.",
+      "trans": "Tôi ước gì bạn có thể im lặng một chút.",
+      "q": "You are being too loud! I wish you ____ be quiet.",
+      "opts": [
+        "will",
+        "would",
+        "can",
+        "could"
+      ],
+      "a": "B"
+    },
+    {
+      "id": "wsh_mc_0008",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_verb",
+      "patternId": "wsh_mc_present_had",
+      "conceptId": "wsh_have_supercar",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Ước về sở hữu ở hiện tại: lùi động từ về Quá khứ đơn (had).",
+      "trans": "Anh ấy ước mình có một chiếc siêu xe như bạn anh ấy.",
+      "q": "He wishes he ____ a supercar like his friend.",
+      "opts": [
+        "have",
+        "had",
+        "has",
+        "having"
+      ],
+      "a": "B"
+    },
+    {
+      "id": "wsh_mc_0009",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_regret",
+      "patternId": "wsh_mc_had_known",
+      "conceptId": "wsh_known_answer_test",
+      "difficulty": "hard",
+      "source": "curated",
+      "exp": "Hành động biết đã xảy ra trong quá khứ (lúc làm bài) -> dùng QKHT.",
+      "trans": "Tôi ước gì lúc đó tôi đã biết câu trả lời.",
+      "q": "I wish I ____ known the answer during the test.",
+      "opts": [
+        "know",
+        "knew",
+        "had known",
+        "would know"
+      ],
+      "a": "C"
+    },
+    {
+      "id": "wsh_mc_0010",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_were",
+      "patternId": "wsh_mc_were_vacation",
+      "conceptId": "wsh_on_vacation_now",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Ước về một tình huống hiện tại đang không có thật.",
+      "trans": "Chúng tôi ước gì mình đang đi nghỉ mát.",
+      "q": "We wish we ____ on vacation right now.",
+      "opts": [
+        "are",
+        "were",
+        "will be",
+        "would be"
+      ],
+      "a": "B"
+    },
+    {
+      "id": "wsh_order_0001",
+      "type": "order",
+      "tag": "wish",
+      "subskill": "ability_could",
+      "patternId": "wsh_ord_could_fly",
+      "conceptId": "wsh_could_fly",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Ước về khả năng ở hiện tại: S + wish(es) + S + could + V-nguyên mẫu.",
+      "trans": "Tôi ước tôi có thể bay.",
+      "tokens": [
+        "could",
+        "fly",
+        "I",
+        "wish",
+        "I"
+      ],
+      "a": "I wish I could fly."
+    },
+    {
+      "id": "wsh_order_0002",
+      "type": "order",
+      "tag": "wish",
+      "subskill": "complaint_would",
+      "patternId": "wsh_ord_would_stop_rain",
+      "conceptId": "wsh_stop_raining_ord",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Ước một sự việc/thời tiết thay đổi (dùng 'would'): S + wish + S + would + V.",
+      "trans": "Tôi ước trời ngừng mưa.",
+      "tokens": [
+        "wish",
+        "I",
+        "it",
+        "would",
+        "stop",
+        "raining"
+      ],
+      "a": "I wish it would stop raining."
+    },
+    {
+      "id": "wsh_order_0003",
+      "type": "order",
+      "tag": "wish",
+      "subskill": "present_verb",
+      "patternId": "wsh_ord_knew_answer",
+      "conceptId": "wsh_knew_answer",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Ước điều trái với hiện tại: động từ lùi về Quá khứ đơn (knew).",
+      "trans": "Tôi ước tôi biết câu trả lời.",
+      "tokens": [
+        "wish",
+        "I",
+        "I",
+        "knew",
+        "answer",
+        "the"
+      ],
+      "a": "I wish I knew the answer."
+    },
+    {
+      "id": "wsh_order_0004",
+      "type": "order",
+      "tag": "wish",
+      "subskill": "complaint_would",
+      "patternId": "wsh_ord_would_listen",
+      "conceptId": "wsh_would_listen",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Ước ai đó thay đổi hành vi (thể hiện mong muốn/phàn nàn): wish + S + would + V.",
+      "trans": "Tôi ước bạn sẽ lắng nghe.",
+      "tokens": [
+        "wish",
+        "you",
+        "would",
+        "listen",
+        "I"
+      ],
+      "a": "I wish you would listen."
+    },
+    {
+      "id": "wsh_order_0005",
+      "type": "order",
+      "tag": "wish",
+      "subskill": "past_regret",
+      "patternId": "wsh_ord_had_come",
+      "conceptId": "wsh_had_come",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Hối tiếc một việc đã không xảy ra trong quá khứ: wish + S + had + V3.",
+      "trans": "Họ ước họ đã đến.",
+      "tokens": [
+        "wish",
+        "they",
+        "had",
+        "come",
+        "they"
+      ],
+      "a": "They wish they had come."
+    },
+    {
+      "id": "wsh_order_0006",
+      "type": "order",
+      "tag": "wish",
+      "subskill": "present_were",
+      "patternId": "wsh_ord_were_taller",
+      "conceptId": "wsh_were_taller",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Ước về đặc điểm hiện tại (trái thực tế): dùng 'were' cho mọi ngôi.",
+      "trans": "Tôi ước tôi cao hơn.",
+      "tokens": [
+        "wish",
+        "I",
+        "were",
+        "I",
+        "taller"
+      ],
+      "a": "I wish I were taller."
+    },
+    {
+      "id": "wsh_order_0007",
+      "type": "order",
+      "tag": "wish",
+      "subskill": "ability_could",
+      "patternId": "wsh_ord_could_sing",
+      "conceptId": "wsh_sing_better",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Ước về khả năng (lùi 'can' thành 'could'): She wishes + S + could + V.",
+      "trans": "Cô ấy ước cô ấy có thể hát hay hơn.",
+      "tokens": [
+        "wishes",
+        "she",
+        "could",
+        "she",
+        "sing",
+        "better"
+      ],
+      "a": "She wishes she could sing better."
+    },
+    {
+      "id": "wsh_order_0008",
+      "type": "order",
+      "tag": "wish",
+      "subskill": "present_verb",
+      "patternId": "wsh_ord_had_more_time",
+      "conceptId": "wsh_more_time",
+      "difficulty": "easy",
+      "source": "curated",
+      "exp": "Ước về sự sở hữu ở hiện tại: lùi 'have' thành Quá khứ đơn (had).",
+      "trans": "Tôi ước tôi có nhiều thời gian hơn.",
+      "tokens": [
+        "wish",
+        "had",
+        "I",
+        "more",
+        "time",
+        "I"
+      ],
+      "a": "I wish I had more time."
+    },
+    {
+      "id": "wsh_order_0009",
+      "type": "order",
+      "tag": "wish",
+      "subskill": "present_were",
+      "patternId": "wsh_ord_were_beach",
+      "conceptId": "wsh_on_beach",
+      "difficulty": "medium",
+      "source": "curated",
+      "exp": "Ước về vị trí/tình huống hiện tại trái thực tế: dùng 'were'.",
+      "trans": "Chúng tôi ước chúng tôi đang ở bãi biển.",
+      "tokens": [
+        "wish",
+        "we",
+        "on",
+        "we",
+        "were",
+        "beach",
+        "the"
+      ],
+      "a": "We wish we were on the beach."
+    },
+    {
+      "id": "wsh_order_0010",
+      "type": "order",
+      "tag": "wish",
+      "subskill": "past_regret",
+      "patternId": "wsh_ord_had_studied",
+      "conceptId": "wsh_studied_harder",
+      "difficulty": "hard",
+      "source": "curated",
+      "exp": "Hối tiếc về việc học trong quá khứ: dùng Quá khứ hoàn thành (had + V3).",
+      "trans": "Tôi ước tôi đã học chăm chỉ hơn.",
+      "tokens": [
+        "wish",
+        "had",
+        "studied",
+        "I",
+        "harder",
+        "I"
+      ],
+      "a": "I wish I had studied harder."
+    }
+  ]
+}
