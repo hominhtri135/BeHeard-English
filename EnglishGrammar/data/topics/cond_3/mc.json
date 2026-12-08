@@ -7817,6 +7817,982 @@
       "a": "B",
       "exp": "Đảo ngữ khẳng định điều kiện loại 3 lược 'if' và đưa 'Had' lên trước chủ ngữ: 'Had + S + V3' → 'Had Hanh copied' (không giữ đồng thời cả 'If' lẫn đảo ngữ). Thực tế là tháng trước Hạnh ĐÃ KHÔNG chép các bản gỡ băng phỏng vấn có chú thích sang USB nên sự cố hỏng ổ cứng đột ngột ĐÃ làm chậm tiến độ tốt nghiệp của cô ấy.",
       "trans": "Nếu tháng trước Hạnh sao chép các bản ghi phỏng vấn có chú thích sang USB thì việc ổ cứng hỏng đột ngột đã không làm trễ lễ tốt nghiệp của cô ấy."
+    },
+    {
+      "id": "c3_mc_0401",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "if_pos",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Did you manage to grab floor passes for the indie rock show in Austin?\nB: No luck — resale prices tripled! If I ____ the presale concert tickets on Tuesday morning, I would have paid half as much.",
+      "opts": [
+        "booked",
+        "would book",
+        "had booked",
+        "have booked"
+      ],
+      "a": "C",
+      "exp": "Mệnh đề 'if' của điều kiện loại 3 dùng quá khứ hoàn thành 'had + V3' ('had booked') để giả định hành động trái với quá khứ (không dùng 'booked' hay 'would book'). Thực tế là sáng thứ Ba người nói ĐÃ KHÔNG đặt vé hòa nhạc mở bán sớm nên đã phải đối mặt với giá vé bán lại cao hơn (không trả được nửa giá).",
+      "trans": "A: Cậu có mua kịp vé khu vực đứng cho đêm nhạc indie rock ở Austin không?\nB: Xui lắm — giá vé sang tay tăng gấp ba rồi! Nếu sáng thứ Ba mình đặt vé mở bán sớm thì mình chỉ phải trả một nửa số tiền thôi.",
+      "tip": "Động từ 'booked' (/bʊkt/, 1 âm tiết) phát âm đuôi '-ed' là /t/ sau âm vô thanh /k/; danh từ 'concert' (/ˈkɑːnsərt/, 2 âm tiết) nhấn ở âm đầu với /r/ cong lưỡi."
+    },
+    {
+      "id": "c3_mc_0402",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "if_pos",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Uncle Tuan ____ for cousin Lan's wedding banquet in Da Nang before Friday's cutoff, the planner would have seated him at the front family table.",
+      "opts": [
+        "had RSVPed",
+        "would RSVP",
+        "has RSVPed",
+        "RSVPed"
+      ],
+      "a": "A",
+      "exp": "Trong câu điều kiện loại 3, mệnh đề 'if' chia quá khứ hoàn thành 'had + V3' → 'had RSVPed', kết hợp với vế kết quả 'would have seated'. Thực tế là chú Tuấn ĐÃ KHÔNG xác nhận tham dự tiệc cưới của chị họ Lan trước hạn chót thứ Sáu nên người tổ chức đã không xếp chú ngồi bàn gia đình hàng đầu.",
+      "trans": "Nếu chú Tuấn xác nhận tham dự tiệc cưới của chị họ Lan ở Đà Nẵng trước hạn chót thứ Sáu thì người điều phối đã xếp chú ngồi bàn gia đình phía trước rồi."
+    },
+    {
+      "id": "c3_mc_0403",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "if_pos",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Rachel ____ the Halloween pirate costume sizing chart before checking out online, she would have ordered a medium instead of a tight extra-small.",
+      "opts": [
+        "checked",
+        "would have checked",
+        "checks",
+        "had checked"
+      ],
+      "a": "D",
+      "exp": "Mệnh đề điều kiện loại 3 bắt buộc dùng 'had + V3' ('had checked'), tuyệt đối không lặp 'would have' trong vế 'if'. Thực tế là Rachel ĐÃ KHÔNG xem bảng cỡ trang phục cướp biển Halloween trước khi thanh toán trực tuyến nên cô ấy đã đặt nhầm cỡ XS chật thay vì cỡ M.",
+      "trans": "Nếu Rachel kiểm tra bảng kích cỡ bộ đồ cướp biển Halloween trước khi thanh toán trực tuyến thì cô ấy đã đặt cỡ vừa thay vì cỡ siêu nhỏ bị chật rồi.",
+      "tip": "Danh từ 'costume' (/ˈkɑːstuːm/, 2 âm tiết) nhấn âm đầu (khác 'custom' /ˈkʌstəm/); động từ 'checked' (/tʃɛkt/, 1 âm tiết) dùng nguyên âm ngắn /ɛ/ và đuôi '-ed' đọc /t/."
+    },
+    {
+      "id": "c3_mc_0404",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "if_pos",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Why do you look so bummed out after finishing the client's book cover?\nB: My laptop forced an update! If I ____ my digital illustration every ten minutes, I would have kept all the shading layers.",
+      "opts": [
+        "saved",
+        "had saved",
+        "would save",
+        "was saving"
+      ],
+      "a": "B",
+      "exp": "Giả định trái với sự việc đã xảy ra trong quá khứ dùng điều kiện loại 3: 'If + S + had + V3' → 'had saved'. Thực tế là người nói ĐÃ KHÔNG lưu bản vẽ minh họa kỹ thuật số mỗi mười phút nên đã mất các lớp đổ bóng khi máy tính tự cập nhật.",
+      "trans": "A: Sao hoàn thành bìa sách cho khách rồi mà trông cậu buồn thiu vậy?\nB: Laptop của mình ép cập nhật! Nếu mình lưu bản minh họa kỹ thuật số mỗi mười phút thì mình đã giữ được toàn bộ các lớp đổ bóng rồi."
+    },
+    {
+      "id": "c3_mc_0405",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "if_pos",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Derek ____ his camera battery fully before heading down to the lake, he would have captured the entire Fourth of July fireworks finale.",
+      "opts": [
+        "had charged",
+        "charged",
+        "would charge",
+        "has charged"
+      ],
+      "a": "A",
+      "exp": "Vế kết quả có 'would have captured' nên vế 'if' phải chia quá khứ hoàn thành 'had + V3' → 'had charged'. Thực tế là Derek ĐÃ KHÔNG sạc đầy pin máy ảnh trước khi xuống hồ nên cậu ấy đã không chụp/quay được trọn màn pháo hoa kết thúc ngày Quốc khánh Mỹ.",
+      "trans": "Nếu Derek sạc đầy pin máy ảnh trước khi xuống hồ thì cậu ấy đã quay trọn màn pháo hoa kết thúc ngày Quốc khánh Mỹ rồi.",
+      "tip": "Danh từ 'battery' (/ˈbæɾəri/, 3 âm tiết) vỗ nhẹ âm 'tt' thành /ɾ/ giữa hai nguyên âm theo kiểu Mỹ; động từ 'charged' (/tʃɑːrdʒd/, 1 âm tiết) giữ /r/ cong lưỡi và đuôi /d/."
+    },
+    {
+      "id": "c3_mc_0406",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "if_neg",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Vy ____ those mystery podcast fan-group alerts on yesterday morning, she would have been totally surprised by the killer's identity during her evening walk.",
+      "opts": [
+        "didn't keep",
+        "wouldn't keep",
+        "hadn't kept",
+        "hasn't kept"
+      ],
+      "a": "C",
+      "exp": "Phủ định trong mệnh đề 'if' của điều kiện loại 3 là 'hadn't + V3' ('hadn't kept', từ keep – kept – kept, trong cụm 'keep ... on' = để bật). Thực tế là sáng hôm qua Vy ĐÃ để bật thông báo từ nhóm fan podcast trinh thám nên cô ấy đã bị lộ tình tiết và không còn bất ngờ hoàn toàn khi đi dạo buổi tối.",
+      "trans": "Nếu sáng hôm qua Vy không để bật thông báo từ nhóm người hâm mộ podcast trinh thám thì cô ấy đã hoàn toàn bất ngờ trước danh tính hung thủ trong lúc đi dạo buổi tối rồi."
+    },
+    {
+      "id": "c3_mc_0407",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "if_neg",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: No fresh pecan pie for Thanksgiving this year?\nB: Sorry, folks! If I ____ to confirm our bakery preorder on Monday, we would have served two warm pies after dinner.",
+      "opts": [
+        "didn't forget",
+        "hadn't forgotten",
+        "wouldn't forget",
+        "hadn't forgot"
+      ],
+      "a": "B",
+      "exp": "Điều kiện loại 3 phủ định ở vế 'if' dùng 'hadn't + V3'; phân từ hai chuẩn của 'forget' là 'forgotten' (forget – forgot – forgotten), không dùng 'forgot' sau 'hadn't'. Thực tế là thứ Hai người nói ĐÃ quên xác nhận đơn đặt trước ở tiệm bánh nên cả nhà đã không có hai chiếc bánh nóng sau bữa tối Lễ Tạ ơn.",
+      "trans": "A: Năm nay Lễ Tạ ơn không có bánh hồ đào tươi à?\nB: Xin lỗi cả nhà! Nếu thứ Hai mình không quên xác nhận đơn đặt trước ở tiệm bánh thì tụi mình đã có hai chiếc bánh ấm sau bữa tối rồi.",
+      "tip": "Danh từ 'bakery' (/ˈbeɪkəri/, 3 âm tiết) nhấn ở âm đầu với nguyên âm đôi /eɪ/ và đuôi /-ri/; phân từ hai 'forgotten' (/fərˈɡɑːtən/, 3 âm tiết) nhấn ở âm thứ hai."
+    },
+    {
+      "id": "c3_mc_0408",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "if_neg",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Nate ____ that first-edition jazz vinyl record loose inside his soft duffel bag on the flight to Chicago, the sleeve corners would have stayed crisp.",
+      "opts": [
+        "wouldn't pack",
+        "doesn't pack",
+        "didn't pack",
+        "hadn't packed"
+      ],
+      "a": "D",
+      "exp": "Vế 'if' phủ định của điều kiện loại 3 dùng 'hadn't + V3' → 'hadn't packed', khớp với kết quả giả định quá khứ 'would have stayed'. Thực tế là Nate ĐÃ nhét lỏng đĩa than jazz bản đầu tiên trong túi vải mềm trên chuyến bay tới Chicago nên các góc bìa đĩa đã bị móp/không giữ được sắc nét.",
+      "trans": "Nếu Nate không bỏ lỏng chiếc đĩa than nhạc jazz ấn bản đầu tiên trong túi trống vải mềm trên chuyến bay đến Chicago thì các góc bìa đĩa đã giữ được vuông vắn rồi."
+    },
+    {
+      "id": "c3_mc_0409",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "if_neg",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Linh ____ her open watercolor sketchbook right beside a tall glass of brush water in the painting studio, her campus courtyard draft would have stayed dry.",
+      "opts": [
+        "hadn't set",
+        "didn't set",
+        "wouldn't set",
+        "hadn't setted"
+      ],
+      "a": "A",
+      "exp": "Động từ bất quy tắc 'set' giữ nguyên cả ba cột (set – set – set), tuyệt đối không thêm '-ed' thành 'setted'. Vế 'if' loại 3 phủ định là 'hadn't set'. Thực tế là Linh ĐÃ đặt cuốn sổ phác thảo màu nước đang mở ngay cạnh ly nước rửa cọ cao nên bản vẽ sân trường đã bị ướt.",
+      "trans": "Nếu Linh không đặt cuốn sổ vẽ màu nước đang mở ngay cạnh ly nước rửa cọ cao trong phòng vẽ thì bản phác thảo sân trường của cô ấy đã giữ được khô ráo rồi.",
+      "tip": "Danh từ 'sketchbook' (/ˈskɛtʃbʊk/, 2 âm tiết) ghép từ 'sketch' với nguyên âm ngắn /ɛ/ và 'book' với /ʊ/; động từ 'set' (/sɛt/, 1 âm tiết) bất quy tắc giữ nguyên ba dạng."
+    },
+    {
+      "id": "c3_mc_0410",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "if_neg",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Sam ____ barre chords on steel strings for three hours straight without a break last night, his left fingertips wouldn't have blistered before the holiday sing-along.",
+      "opts": [
+        "didn't practice",
+        "hasn't practiced",
+        "wouldn't have practiced",
+        "hadn't practiced"
+      ],
+      "a": "D",
+      "exp": "Điều kiện loại 3 phủ định dùng 'hadn't + V3' ('hadn't practiced' — lưu ý tiếng Anh Mỹ viết động từ là 'practice' với chữ 'c'). Thực tế là tối qua Sam ĐÃ tập hợp âm chặn trên dây sắt suốt ba tiếng liền không nghỉ nên đầu ngón tay trái của cậu ấy ĐÃ bị phồng rộp trước buổi hát mừng ngày lễ.",
+      "trans": "Nếu tối qua Sam không tập hợp âm chặn trên dây sắt suốt ba tiếng liên tục không nghỉ thì mấy đầu ngón tay trái của cậu ấy đã không bị phồng rộp trước buổi hát tập thể dịp lễ rồi."
+    },
+    {
+      "id": "c3_mc_0411",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "result_pos",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Did a guitar string really snap during your sister's Nashville airport lounge mini-set?\nB: Right on the second song! If she had packed a spare set of strings in her carry-on, she ____ the whole acoustic playlist.",
+      "opts": [
+        "would finish",
+        "would have finished",
+        "will have finished",
+        "had finished"
+      ],
+      "a": "B",
+      "exp": "Vế kết quả khẳng định của điều kiện loại 3 dùng 'would have + V3' → 'would have finished' (không dùng 'would finish' hay 'had finished'). Thực tế là chị gái người nói ĐÃ KHÔNG mang theo bộ dây đàn guitar dự phòng trong hành lý xách tay nên đã không chơi hết danh sách nhạc acoustic.",
+      "trans": "A: Dây đàn guitar thực sự bị đứt giữa buổi diễn ngắn của chị cậu ở sảnh sân bay Nashville luôn à?\nB: Ngay bài thứ hai luôn! Nếu chị ấy mang theo một bộ dây dự phòng trong hành lý xách tay thì chị ấy đã diễn trọn danh sách nhạc acoustic rồi.",
+      "tip": "Danh từ 'guitar' (/ɡɪˈtɑːr/, 2 âm tiết) nhấn mạnh ở âm thứ hai với /r/ cong lưỡi (không vỗ âm /t/); cụm 'would have' khi nói nhanh đọc rút gọn thành /ˈwʊdəv/."
+    },
+    {
+      "id": "c3_mc_0412",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "result_pos",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Khoa had let the gingerbread cookies cool completely on the wire rack before piping icing, the snowman faces ____ sharp for the neighborhood cookie swap.",
+      "opts": [
+        "would stay",
+        "stayed",
+        "would have stayed",
+        "would had stayed"
+      ],
+      "a": "C",
+      "exp": "Sau vế 'If + had let', vế kết quả điều kiện loại 3 là 'would have + V3' ('would have stayed'; tuyệt đối không viết 'would had'). Thực tế là Khoa ĐÃ KHÔNG để bánh quy gừng nguội hẳn trước khi bắt kem nên hình mặt người tuyết đã bị chảy/không giữ được sắc nét.",
+      "trans": "Nếu Khoa để bánh quy gừng nguội hẳn trên vỉ trước khi vẽ kem thì mấy khuôn mặt người tuyết đã giữ nét rõ đẹp cho buổi trao đổi bánh trong khu phố rồi."
+    },
+    {
+      "id": "c3_mc_0413",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "result_pos",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Elena had set a phone alert for seven o'clock on Sunday night, she ____ the live opening monologue of the film awards broadcast.",
+      "opts": [
+        "would have caught",
+        "would catch",
+        "would have catched",
+        "caught"
+      ],
+      "a": "A",
+      "exp": "Phân từ hai của động từ bất quy tắc 'catch' là 'caught' (catch – caught – caught), không có dạng 'catched'. Vế kết quả loại 3 là 'would have caught'. Thực tế là Elena ĐÃ KHÔNG đặt báo thức điện thoại lúc 7 giờ tối Chủ nhật nên cô ấy đã bỏ lỡ màn độc thoại mở màn trực tiếp của lễ trao giải phim.",
+      "trans": "Nếu Elena đặt nhắc nhở trên điện thoại lúc bảy giờ tối Chủ nhật thì cô ấy đã xem kịp màn độc thoại mở màn trực tiếp của lễ trao giải điện ảnh rồi.",
+      "tip": "Phân từ hai 'caught' (/kɔːt/, 1 âm tiết) câm hoàn toàn 'gh'; danh từ 'broadcast' (/ˈbrɔːdkæst/, 2 âm tiết) nhấn ở âm đầu với nguyên âm bẹt /æ/ ở âm hai."
+    },
+    {
+      "id": "c3_mc_0414",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "result_pos",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: The night-sky posters for our photography club exhibit printed way darker than expected.\nB: Yeah, if we had calibrated the lab monitor first, the test print ____ the screen brightness.",
+      "opts": [
+        "would have matched",
+        "would match",
+        "had matched",
+        "will match"
+      ],
+      "a": "A",
+      "exp": "Vế 'if' dùng quá khứ hoàn thành 'had calibrated' nên vế kết quả loại 3 phải dùng 'would have + V3' → 'would have matched'. Thực tế là cả nhóm ĐÃ KHÔNG cân chỉnh màu màn hình phòng máy trước nên bản in thử đã không khớp với độ sáng trên màn hình.",
+      "trans": "A: Mấy tấm áp phích bầu trời đêm cho triển lãm câu lạc bộ nhiếp ảnh in ra tối hơn dự kiến nhiều quá.\nB: Ừ, nếu tụi mình cân chỉnh màn hình phòng máy trước thì bản in thử đã khớp với độ sáng màn hình rồi."
+    },
+    {
+      "id": "c3_mc_0415",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "result_pos",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Ben had tucked cushioned gel insoles inside his cosplay boots before Saturday's eight-hour comic convention, his heels ____ much better by evening.",
+      "opts": [
+        "would feel",
+        "will have felt",
+        "felt",
+        "would have felt"
+      ],
+      "a": "D",
+      "exp": "Kết quả giả định trong quá khứ dùng 'would have + V3'; phân từ hai của 'feel' là 'felt' (feel – felt – felt) → 'would have felt'. Thực tế là Ben ĐÃ KHÔNG lót miếng đệm gel êm vào đôi bốt hóa trang trước hội chợ truyện tranh kéo dài tám tiếng nên đến tối gót chân cậu ấy đã không thấy dễ chịu hơn (rất đau mỏi).",
+      "trans": "Nếu Ben đặt miếng lót gel êm vào trong đôi bốt hóa trang trước hội chợ truyện tranh tám tiếng hôm thứ Bảy thì đến tối gót chân cậu ấy đã dễ chịu hơn nhiều rồi.",
+      "tip": "Tính từ so sánh hơn 'better' (/ˈbɛɾər/, 2 âm tiết) dùng nguyên âm ngắn /ɛ/, vỗ nhẹ 'tt' thành /ɾ/ và kết thúc bằng /-ər/ cong lưỡi; phân từ hai 'felt' (/fɛlt/, 1 âm tiết) cũng chứa /ɛ/."
+    },
+    {
+      "id": "c3_mc_0416",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "result_neg",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Mai had bought the bamboo star-lantern craft kits two weeks before the Moon Festival, she ____ fifteen extra dollars for overnight shipping.",
+      "opts": [
+        "wouldn't pay",
+        "wouldn't have paid",
+        "hadn't paid",
+        "won't have paid"
+      ],
+      "a": "B",
+      "exp": "Vế kết quả phủ định của điều kiện loại 3 dùng 'wouldn't have + V3'; phân từ hai của 'pay' là 'paid' → 'wouldn't have paid'. Thực tế là Mai ĐÃ KHÔNG mua bộ làm đèn ông sao tre trước Tết Trung thu hai tuần nên cô ấy ĐÃ phải trả thêm mười lăm đô phí giao hàng qua đêm.",
+      "trans": "Nếu Mai mua mấy bộ làm đèn ông sao bằng tre trước Tết Trung thu hai tuần thì cô ấy đã không phải trả thêm mười lăm đô phí giao hàng qua đêm rồi."
+    },
+    {
+      "id": "c3_mc_0417",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "result_neg",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Grandma's living room looked a bit bare on New Year's Eve without golden blossoms.\nB: I know! If we had reserved a yellow apricot branch at the nursery earlier, we ____ home empty-handed before Tet.",
+      "opts": [
+        "wouldn't walk",
+        "didn't walk",
+        "wouldn't have walked",
+        "wouldn't have walk"
+      ],
+      "a": "C",
+      "exp": "Phủ định ở vế chính điều kiện loại 3 có dạng 'wouldn't have + V3' → 'wouldn't have walked' (nhớ chia '-ed' sau 'have'). Thực tế là cả nhà ĐÃ KHÔNG đặt trước cành mai vàng ở vườn ươm sớm hơn nên ĐÃ về tay không trước Tết.",
+      "trans": "A: Phòng khách của bà đêm Giao thừa trông hơi trống vì thiếu hoa mai vàng.\nB: Mình biết mà! Nếu tụi mình đặt trước một cành mai vàng ở vườn ươm sớm hơn thì đã không ra về tay không trước Tết rồi.",
+      "tip": "Danh từ 'nursery' (/ˈnɜːrsəri/, 3 âm tiết) nhấn ở âm đầu với nguyên âm cong lưỡi /ɜːr/; động từ 'reserved' (/rɪˈzɜːrvd/, 2 âm tiết) đọc đuôi '-ed' là /d/."
+    },
+    {
+      "id": "c3_mc_0418",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "result_neg",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Devon had uploaded his finished holiday-sale vector icons to the shared folder on Thursday night, the marketing team ____ two hours redrawing snowflakes on Friday.",
+      "opts": [
+        "wouldn't spend",
+        "hadn't spent",
+        "wouldn't have spend",
+        "wouldn't have spent"
+      ],
+      "a": "D",
+      "exp": "Sau 'wouldn't have' cần phân từ hai của 'spend' là 'spent' (spend – spent – spent) → 'wouldn't have spent'. Thực tế là tối thứ Năm Devon ĐÃ KHÔNG tải bộ biểu tượng vector khuyến mãi dịp lễ lên thư mục dùng chung nên thứ Sáu đội tiếp thị ĐÃ mất hai tiếng vẽ lại bông tuyết.",
+      "trans": "Nếu tối thứ Năm Devon tải các biểu tượng vector khuyến mãi dịp lễ đã hoàn thiện lên thư mục chung thì thứ Sáu nhóm tiếp thị đã không tốn hai tiếng vẽ lại bông tuyết rồi."
+    },
+    {
+      "id": "c3_mc_0419",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "result_neg",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Carlos had muted movie-review keywords on social media before Friday's screening, a random comment ____ the sci-fi sequel's final twist.",
+      "opts": [
+        "wouldn't ruin",
+        "wouldn't have ruined",
+        "hadn't ruined",
+        "doesn't ruin"
+      ],
+      "a": "B",
+      "exp": "Điều kiện loại 3 với kết quả phủ định trong quá khứ dùng 'wouldn't have + V3' → 'wouldn't have ruined'. Thực tế là Carlos ĐÃ KHÔNG tắt tiếng các từ khóa bình luận phim trên mạng xã hội trước suất chiếu thứ Sáu nên một bình luận ngẫu nhiên ĐÃ làm hỏng cú ngoặt cuối phim.",
+      "trans": "Nếu Carlos ẩn các từ khóa đánh giá phim trên mạng xã hội trước suất chiếu tối thứ Sáu thì một bình luận tình cờ đã không phá hỏng cú ngoặt cuối của phần phim khoa học viễn tưởng đó rồi.",
+      "tip": "Danh từ 'sequel' (/ˈsiːkwəl/, 2 âm tiết) nhấn ở âm đầu với /iː/ dài; động từ 'muted' (/ˈmjuːɾɪd/, 2 âm tiết) vỗ nhẹ /t/ thành /ɾ/ và đọc đuôi '-ed' là /ɪd/."
+    },
+    {
+      "id": "c3_mc_0420",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "result_neg",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If we had checked the coastal radar before driving to the park symphony on Saturday evening, we ____ soaked halfway through Beethoven's Ninth.",
+      "opts": [
+        "wouldn't have gotten",
+        "wouldn't get",
+        "hadn't gotten",
+        "won't get"
+      ],
+      "a": "A",
+      "exp": "Vế kết quả phủ định loại 3 dùng 'wouldn't have + V3'; tiếng Anh Mỹ ưa chuộng phân từ hai 'gotten' (get – got – gotten) cho trạng thái 'get soaked' → 'wouldn't have gotten'. Thực tế là cả nhóm ĐÃ KHÔNG xem radar ven biển trước khi lái xe đến buổi hòa nhạc công viên nên ĐÃ bị ướt sũng giữa chừng.",
+      "trans": "Nếu tụi mình xem radar thời tiết ven biển trước khi lái xe đến buổi hòa nhạc giao hưởng ngoài công viên tối thứ Bảy thì đã không bị ướt sũng giữa chừng bản Giao hưởng số 9 của Beethoven rồi."
+    },
+    {
+      "id": "c3_mc_0421",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "flipped_clause",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Ugh, every frame of my beach sunset time-lapse wobbled in that ocean breeze!\nB: Your tripod would have stood rock-steady ____ the sandbag counterweight under the center hook.",
+      "opts": [
+        "if you hung",
+        "if you would hang",
+        "would you have hung",
+        "if you had hung"
+      ],
+      "a": "D",
+      "exp": "Khi đảo mệnh đề 'if' ra sau (không cần dấu phẩy), vế 'if' vẫn chia quá khứ hoàn thành 'if + S + had + V3'; phân từ hai của 'hang' (treo đồ vật) là 'hung' → 'if you had hung'. Thực tế là người nói ĐÃ KHÔNG treo túi cát đối trọng dưới móc giữa nên chân máy đã rung lắc theo gió biển.",
+      "trans": "A: Ôi, khung hình nào trong đoạn tua nhanh hoàng hôn biển của mình cũng bị rung vì gió!\nB: Chân máy của cậu đã đứng vững như bàn thạch nếu cậu treo túi cát đối trọng dưới móc giữa rồi.",
+      "tip": "Danh từ 'center' (/ˈsɛntər/, 2 âm tiết) dùng nguyên âm ngắn /ɛ/ và giữ cụm /nt/ rõ (không vỗ nhẹ /t/ sau /n/); danh từ 'tripod' (/ˈtraɪpɑːd/, 2 âm tiết) nhấn ở âm đầu."
+    },
+    {
+      "id": "c3_mc_0422",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "flipped_clause",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Huy's opening solo at the college chamber recital wouldn't have sounded flat ____ his violin right after walking in from the chilly hallway.",
+      "opts": [
+        "if he tuned",
+        "if he had tuned",
+        "if he would have tuned",
+        "if he tunes"
+      ],
+      "a": "B",
+      "exp": "Mệnh đề 'if' đứng sau vế chính 'wouldn't have sounded' vẫn giữ công thức quá khứ hoàn thành 'if + S + had + V3' → 'if he had tuned'. Thực tế là Huy ĐÃ KHÔNG lên dây lại đàn violin ngay sau khi đi từ hành lang lạnh vào nên đoạn độc tấu mở màn ĐÃ bị hơi thấp tông.",
+      "trans": "Đoạn độc tấu mở màn của Huy ở buổi biểu diễn thính phòng đại học đã không bị phô nếu cậu ấy lên dây đàn violin ngay sau khi bước vào từ hành lang lạnh."
+    },
+    {
+      "id": "c3_mc_0423",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "flipped_clause",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Grandma's neck wouldn't have ached on Christmas Eve ____ two short stretch breaks while crocheting that plaid throw blanket.",
+      "opts": [
+        "if she took",
+        "if she has taken",
+        "if she had taken",
+        "if she would take"
+      ],
+      "a": "C",
+      "exp": "Mệnh đề 'if' đặt sau vế chính 'wouldn't have ached' chia quá khứ hoàn thành 'if + S + had + V3' → 'if she had taken' (take – took – taken). Thực tế là đêm Giáng sinh bà ĐÃ KHÔNG nghỉ giãn cơ hai lần ngắn khi móc chăn kẻ sọc nên cổ bà ĐÃ bị đau mỏi.",
+      "trans": "Cổ của bà đã không bị đau mỏi vào đêm Giáng sinh nếu bà nghỉ hai quãng ngắn để giãn người trong lúc móc chiếc chăn kẻ ca-rô đó.",
+      "tip": "Động từ 'ached' (/eɪkt/, 1 âm tiết) đọc 'ch' là /k/ và đuôi '-ed' là /t/; danh từ 'blanket' (/ˈblæŋkɪt/, 2 âm tiết) nhấn ở âm đầu với nguyên âm bẹt /æ/."
+    },
+    {
+      "id": "c3_mc_0424",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "flipped_clause",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Tessa and Jordan would have scored balcony seats for the classic Hitchcock film marathon ____ the indie theater's membership list back in August.",
+      "opts": [
+        "if they joined",
+        "if they would join",
+        "if they had joined",
+        "if they were joining"
+      ],
+      "a": "C",
+      "exp": "Với vế chính đứng trước ở dạng 'would have scored', mệnh đề 'if' theo sau phải dùng quá khứ hoàn thành 'if they had joined' (bỏ dấu phẩy giữa hai vế). Thực tế là hồi tháng Tám Tessa và Jordan ĐÃ KHÔNG tham gia danh sách hội viên rạp phim độc lập nên đã không mua được ghế ban công.",
+      "trans": "Tessa và Jordan đã săn được ghế ban công cho buổi chiếu liên hoàn phim kinh điển của Hitchcock nếu họ đăng ký danh sách thành viên rạp độc lập từ hồi tháng Tám."
+    },
+    {
+      "id": "c3_mc_0425",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "had_been",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Did your friends stop by that seasonal peppermint-mocha pop-up after the holiday light parade?\nB: We tried! If the cafe window ____ open past nine o'clock, we would have ordered a whole tray of hot cocoa.",
+      "opts": [
+        "had been",
+        "were",
+        "would be",
+        "has been"
+      ],
+      "a": "A",
+      "exp": "Động từ 'to be' trong mệnh đề 'if' của điều kiện loại 3 luôn là 'had been' (không dùng 'were' của loại 2 khi sự việc đã khép lại trong quá khứ). Thực tế là quầy cà phê ĐÃ KHÔNG mở cửa sau chín giờ tối nên nhóm bạn đã không gọi được cả khay ca cao nóng.",
+      "trans": "A: Mấy bạn của cậu có ghé quầy mocha bạc hà theo mùa sau lễ diễu hành đèn lễ hội không?\nB: Tụi mình định ghé đấy! Nếu quầy cà phê còn mở cửa sau chín giờ thì tụi mình đã gọi hẳn một khay ca cao nóng rồi.",
+      "tip": "Phân từ hai 'been' trong tiếng Anh Mỹ thường đọc ngắn là /bɪn/ trong cụm 'had been' (/hæd bɪn/); danh từ 'parade' (/pəˈreɪd/, 2 âm tiết) nhấn ở âm thứ hai."
+    },
+    {
+      "id": "c3_mc_0426",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "had_been",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If the signed hardcover graphic novel ____ still on the display shelf at noon, Bao would have bought it for his younger brother's birthday.",
+      "opts": [
+        "was",
+        "would have been",
+        "has been",
+        "had been"
+      ],
+      "a": "D",
+      "exp": "Trong điều kiện loại 3, 'to be' ở vế 'if' chia 'had been' ('had been still' / 'had still been'), tuyệt đối không dùng 'was' hay 'would have been'. Thực tế là lúc trưa cuốn tiểu thuyết đồ họa bìa cứng có chữ ký ĐÃ KHÔNG còn trên kệ trưng bày nên Bảo đã không mua được cho sinh nhật em trai.",
+      "trans": "Nếu lúc giữa trưa cuốn truyện tranh đồ họa bìa cứng có chữ ký vẫn còn trên kệ trưng bày thì Bảo đã mua tặng sinh nhật em trai rồi."
+    },
+    {
+      "id": "c3_mc_0427",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "had_been",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "We wouldn't have paid a forty-dollar surge fare back to our hotel in New Orleans if the jazz festival shuttle ____ out of service after midnight.",
+      "opts": [
+        "wasn't",
+        "hadn't been",
+        "wouldn't be",
+        "hasn't been"
+      ],
+      "a": "B",
+      "exp": "Phủ định của 'to be' ở vế 'if' loại 3 là 'hadn't been' (không dùng 'wasn't'). Thực tế là xe buýt trung chuyển lễ hội nhạc jazz ĐÃ ngừng hoạt động sau nửa đêm nên cả nhóm ĐÃ phải trả 40 đô cước tăng giờ cao điểm để về khách sạn ở New Orleans.",
+      "trans": "Tụi mình đã không phải trả bốn mươi đô tiền cước tăng cao để về khách sạn ở New Orleans nếu xe trung chuyển lễ hội nhạc jazz không ngừng chạy sau nửa đêm.",
+      "tip": "Danh từ 'festival' (/ˈfɛstəvəl/, 3 âm tiết) nhấn ở âm đầu với nguyên âm ngắn /ɛ/; danh từ 'shuttle' (/ˈʃʌɾəl/, 2 âm tiết) vỗ nhẹ 'tt' thành /ɾ/ kiểu Mỹ."
+    },
+    {
+      "id": "c3_mc_0428",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "had_been",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Why did you have to rerecord chapter four of the indie audiobook?\nB: The hallway echo ruined it! If my home booth ____ quieter on Tuesday afternoon, the audio producer would have approved the first take.",
+      "opts": [
+        "had been",
+        "were",
+        "is",
+        "would have been"
+      ],
+      "a": "A",
+      "exp": "Dạng quá khứ hoàn thành của 'to be' trong mệnh đề 'if' loại 3 là 'had been', khớp với vế chính 'would have approved'. Thực tế là chiều thứ Ba phòng thu tại nhà của người nói ĐÃ KHÔNG đủ yên tĩnh (bị vọng tiếng hành lang) nên nhà sản xuất âm thanh đã không duyệt bản thu đầu tiên.",
+      "trans": "A: Sao cậu phải thu âm lại chương bốn của cuốn sách nói độc lập đó vậy?\nB: Tiếng vọng hành lang làm hỏng rồi! Nếu chiều thứ Ba phòng thu tại nhà mình yên tĩnh hơn thì nhà sản xuất âm thanh đã duyệt ngay bản thu đầu tiên rồi."
+    },
+    {
+      "id": "c3_mc_0429",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "had_been",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If the apartment dining table ____ big enough for all sixteen relatives on Thanksgiving, my cousins wouldn't have eaten turkey at a folding card table.",
+      "opts": [
+        "would be",
+        "was",
+        "has been",
+        "had been"
+      ],
+      "a": "D",
+      "exp": "Điều kiện loại 3 giả định trạng thái quá khứ dùng 'had been' trong mệnh đề 'if' (không dùng 'was' hay 'would be'). Thực tế là vào Lễ Tạ ơn chiếc bàn ăn căn hộ ĐÃ KHÔNG đủ lớn cho cả mười sáu người họ hàng nên mấy anh chị em họ ĐÃ phải ăn gà tây ở bàn gấp.",
+      "trans": "Nếu bàn ăn ở căn hộ đủ rộng cho cả mười sáu người họ hàng dịp Lễ Tạ ơn thì mấy anh chị em họ của mình đã không phải ăn gà tây trên chiếc bàn gấp rồi.",
+      "tip": "Danh từ 'relatives' (/ˈrɛləɾɪvz/, 3 âm tiết) mở đầu bằng nguyên âm ngắn /ɛ/ và có thể vỗ nhẹ /t/ thành /ɾ/; danh từ 'turkey' (/ˈtɜːrki/, 2 âm tiết) giữ /ɜːr/ cong lưỡi."
+    },
+    {
+      "id": "c3_mc_0430",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "could_have",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If we had taped clear labels onto each holiday storage bin last January, we ____ the tangled string lights in under five minutes.",
+      "opts": [
+        "could find",
+        "could have found",
+        "can have found",
+        "could had found"
+      ],
+      "a": "B",
+      "exp": "Cấu trúc 'could have + V3' ('could have found', từ find – found – found) diễn tả khả năng/cơ hội có thể đã làm được trong quá khứ giả định (không dùng 'can have' hay 'could had'). Thực tế là tháng Một năm ngoái cả nhà ĐÃ KHÔNG dán nhãn rõ lên từng thùng đồ lễ nên đã không tìm được dây đèn trang trí dưới năm phút (nếu dán nhãn thì đã có thể tìm ra rất nhanh).",
+      "trans": "Nếu tháng Một năm ngoái tụi mình dán nhãn rõ ràng lên từng thùng đựng đồ ngày lễ thì đã có thể tìm ra cuộn đèn dây bị rối chỉ trong chưa đầy năm phút rồi."
+    },
+    {
+      "id": "c3_mc_0431",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "could_have",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Did your animated Lunar New Year banner upload in time for the morning newsletter?\nB: Barely missed it! If I had compressed the GIF dimensions earlier, I ____ the file over hotel Wi-Fi without errors.",
+      "opts": [
+        "could upload",
+        "can have uploaded",
+        "could have uploaded",
+        "could have upload"
+      ],
+      "a": "C",
+      "exp": "Trong điều kiện loại 3, 'could have + V3' ('could have uploaded') nêu khả năng/cơ hội trong quá khứ nếu điều kiện khác đi (phải chia phân từ hai sau 'have'). Thực tế là người nói ĐÃ KHÔNG nén kích thước ảnh GIF sớm hơn nên đã không tải tệp lên qua Wi-Fi khách sạn kịp mà không gặp lỗi (nếu nén sớm thì đã có thể tải lên trơn tru).",
+      "trans": "A: Biểu ngữ động chúc mừng Tết Nguyên Đán của cậu có tải lên kịp bản tin buổi sáng không?\nB: Suýt nữa thì kịp! Nếu mình nén kích thước tệp GIF sớm hơn thì mình đã có thể tải lên qua Wi-Fi khách sạn mà không bị lỗi rồi.",
+      "tip": "Cụm 'could have' khi nói nhanh đọc /ˈkʊdəv/; động từ 'uploaded' (/ʌpˈloʊdɪd/, 3 âm tiết) nhấn ở âm thứ hai với /oʊ/ và đọc đuôi '-ed' là /ɪd/ sau /d/."
+    },
+    {
+      "id": "c3_mc_0432",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "could_have",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If Trang had kept spare triple-A batteries in the living-room drawer, everyone ____ two more rounds of the timed word board game before bedtime.",
+      "opts": [
+        "could have played",
+        "could play",
+        "can have played",
+        "could had played"
+      ],
+      "a": "A",
+      "exp": "Dùng 'could have + V3' ('could have played') để diễn tả cơ hội/khả năng có thể đã thực hiện trong quá khứ giả định. Thực tế là Trang ĐÃ KHÔNG cất pin AAA dự phòng trong ngăn kéo phòng khách nên mọi người đã không chơi thêm được hai vòng trò chơi ghép chữ tính giờ trước giờ ngủ (nếu có pin dự phòng thì đã có thể chơi thêm).",
+      "trans": "Nếu Trang để sẵn pin AAA dự phòng trong ngăn kéo phòng khách thì mọi người đã có thể chơi thêm hai ván trò ghép chữ tính giờ trước khi đi ngủ rồi."
+    },
+    {
+      "id": "c3_mc_0433",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "could_have",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If Marcus had remembered that New York is three hours ahead of Los Angeles, he ____ the director's live film Q&A from his departure gate.",
+      "opts": [
+        "could join",
+        "could have joined",
+        "could had joined",
+        "can have joined"
+      ],
+      "a": "B",
+      "exp": "'Could have + V3' ('could have joined') diễn tả cơ hội có thể đã làm được trong quá khứ (lưu ý New York giờ miền Đông sớm hơn Los Angeles giờ miền Tây 3 tiếng). Thực tế là Marcus ĐÃ KHÔNG nhớ sự chênh lệch 3 tiếng đó nên đã không tham gia kịp buổi hỏi đáp trực tiếp cùng đạo diễn từ cổng khởi hành (nếu nhớ thì cậu ấy đã có thể tham gia).",
+      "trans": "Nếu Marcus nhớ rằng New York nhanh hơn Los Angeles ba tiếng thì cậu ấy đã có thể tham gia buổi hỏi đáp trực tuyến với đạo diễn ngay tại cổng lên máy bay rồi.",
+      "tip": "Danh từ 'director' (/dəˈrɛktər/, 3 âm tiết) nhấn ở âm thứ hai với nguyên âm ngắn /ɛ/ và đuôi /-ər/ cong lưỡi; động từ 'joined' (/dʒɔɪnd/, 1 âm tiết) kết thúc bằng /d/."
+    },
+    {
+      "id": "c3_mc_0434",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "might_have",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Do you think you would have hit that high chorus note during Tet karaoke if you had warmed up?\nB: Hard to say — if I had done five minutes of vocal drills first, my voice ____ so tight.",
+      "opts": [
+        "might not feel",
+        "might not had felt",
+        "might not have feel",
+        "might not have felt"
+      ],
+      "a": "D",
+      "exp": "Cụm phủ định 'might not have + V3' ('might not have felt', từ feel – felt – felt) diễn tả khả năng không chắc chắn trong quá khứ giả định (khớp gợi ý 'Hard to say'). Thực tế là người nói ĐÃ KHÔNG khởi động giọng năm phút và giọng đã bị căng cứng (nếu khởi động trước thì có lẽ — không chắc chắn — giọng đã không bị cứng như vậy).",
+      "trans": "A: Cậu nghĩ nếu khởi động giọng trước thì cậu đã hát tới nốt cao điệp khúc lúc hát karaoke Tết chưa?\nB: Khó nói lắm — nếu mình tập luyện thanh năm phút trước đó thì có lẽ giọng mình đã không bị căng cứng đến thế."
+    },
+    {
+      "id": "c3_mc_0435",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "might_have",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Nobody can tell for sure; still, if Thao and Kevin had mailed their wedding thank-you cards right after the honeymoon, the batch ____ Aunt Hoa before the holiday rush.",
+      "opts": [
+        "might reach",
+        "might had reached",
+        "might have reached",
+        "might have reach"
+      ],
+      "a": "C",
+      "exp": "'Might have + V3' ('might have reached') diễn tả kết quả có thể đã xảy ra nhưng không chắc chắn ('Nobody can tell for sure'). Thực tế là Thảo và Kevin ĐÃ KHÔNG gửi thiệp cảm ơn đám cưới ngay sau tuần trăng mật nên thiệp đã không đến tay cô Hoa trước đợt cao điểm lễ (nếu gửi ngay thì có lẽ — không chắc chắn — thiệp đã tới kịp).",
+      "trans": "Không ai nói chắc được; tuy vậy, nếu Thảo và Kevin gửi thiệp cảm ơn đám cưới ngay sau tuần trăng mật thì có lẽ xấp thiệp đã đến tay cô Hoa trước đợt bưu điện quá tải dịp lễ.",
+      "tip": "Danh từ 'wedding' (/ˈwɛdɪŋ/, 2 âm tiết) dùng nguyên âm ngắn /ɛ/; động từ 'reached' (/riːtʃt/, 1 âm tiết) phát âm đuôi '-ed' là /t/ sau âm vô thanh /tʃ/."
+    },
+    {
+      "id": "c3_mc_0436",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "might_have",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "It wasn't guaranteed; still, if we had walked onto the pier an hour earlier on New Year's Eve, we ____ an unobstructed spot near the railing for the fireworks.",
+      "opts": [
+        "might have snagged",
+        "might snag",
+        "might had snagged",
+        "might have snag"
+      ],
+      "a": "A",
+      "exp": "Sau 'might have' cần phân từ hai (V3) để nêu giả thuyết không chắc chắn trong quá khứ ('It wasn't guaranteed') → 'might have snagged'. Thực tế là cả nhóm ĐÃ KHÔNG ra cầu tàu sớm hơn một tiếng đêm Giao thừa (nếu ra sớm hơn thì có lẽ — không chắc chắn — cả nhóm đã chiếm được chỗ nhìn thoáng sát lan can xem pháo hoa).",
+      "trans": "Không có gì đảm bảo cả; dù vậy, nếu đêm Giao thừa tụi mình ra cầu tàu sớm hơn một tiếng thì có lẽ đã kiếm được chỗ không bị khuất gần lan can để xem pháo hoa."
+    },
+    {
+      "id": "c3_mc_0437",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "might_have",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Nothing was certain; still, if Nhi had entered her linocut crane print in the regional student art show, the judges ____ it with an honorable mention.",
+      "opts": [
+        "might pick",
+        "might have picked",
+        "might had picked",
+        "might have pick"
+      ],
+      "a": "B",
+      "exp": "Cụm 'might have + V3' ('might have picked') phù hợp với dấu hiệu không chắc chắn 'Nothing was certain' trong điều kiện loại 3. Thực tế là Nhi ĐÃ KHÔNG gửi tranh khắc linoleum hình chim hạc dự triển lãm nghệ thuật sinh viên cấp vùng (nếu gửi thì có lẽ — không chắc chắn — ban giám khảo đã trao giải khuyến khích cho tác phẩm đó).",
+      "trans": "Không có gì chắc chắn; tuy thế, nếu Nhi gửi bức tranh khắc hình hạc dự triển lãm nghệ thuật sinh viên cấp vùng thì có lẽ ban giám khảo đã chọn trao giải khuyến khích cho bức tranh.",
+      "tip": "Tính từ 'honorable' (/ˈɑːnərəbəl/, 4 âm tiết) câm hoàn toàn chữ 'h' đầu và viết theo chuẩn Mỹ không có 'u'; động từ 'picked' (/pɪkt/, 1 âm tiết) đọc đuôi '-ed' là /t/."
+    },
+    {
+      "id": "c3_mc_0438",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "question_cond3",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: We ended up seeing the tap-dance musical because the drama matinee sold out first.\nB: Fun backup! Which show ____ if both Sunday matinees had still had orchestra seats?",
+      "opts": [
+        "you would have picked",
+        "would you have picked",
+        "did you pick",
+        "would you pick"
+      ],
+      "a": "B",
+      "exp": "Câu hỏi điều kiện loại 3 đảo 'would' lên trước chủ ngữ: 'Wh- + would + S + have + V3?' → 'would you have picked' (không giữ trật tự câu trần thuật 'you would have picked'). Thực tế là suất diễn kịch chiều Chủ nhật ĐÃ hết vé khu vực tầng trệt nên hai người đã không chọn từ cả hai suất.",
+      "trans": "A: Cuối cùng tụi mình xem vở nhạc kịch nhảy thiết hài vì vở kịch chiều hết vé trước.\nB: Phương án dự phòng vui đấy! Nếu cả hai suất diễn chiều Chủ nhật vẫn còn ghế tầng trệt thì cậu đã chọn vở nào?"
+    },
+    {
+      "id": "c3_mc_0439",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "question_cond3",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "What Halloween outfit ____ from the vintage rental shop if that velvet detective coat had already been taken?",
+      "opts": [
+        "Chloe would have rented",
+        "would Chloe rent",
+        "had Chloe rented",
+        "would Chloe have rented"
+      ],
+      "a": "D",
+      "exp": "Câu hỏi điều kiện loại 3 dùng cấu trúc 'Wh- + would + S + have + V3?' → 'would Chloe have rented'. Thực tế là chiếc áo khoác thám tử bằng nhung ĐÃ KHÔNG bị thuê mất trước đó nên Chloe đã không phải chọn trang phục Halloween thay thế.",
+      "trans": "Nếu chiếc áo khoác thám tử bằng nhung đó đã có người thuê mất rồi thì Chloe đã thuê bộ đồ Halloween nào ở tiệm đồ cổ điển?",
+      "tip": "Từ 'velvet' (/ˈvɛlvɪt/, 2 âm tiết, dùng như danh từ bổ nghĩa) chứa nguyên âm ngắn /ɛ/ ở âm đầu; động từ 'rented' (/ˈrɛntɪd/, 2 âm tiết) giữ cụm /nt/ rõ và đọc đuôi '-ed' là /ɪd/."
+    },
+    {
+      "id": "c3_mc_0440",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "question_cond3",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Where ____ for Thanksgiving Eve pie and coffee if the neighborhood diner had closed early for a private party?",
+      "opts": [
+        "your book club would have met",
+        "would your book club meet",
+        "would your book club have met",
+        "had your book club met"
+      ],
+      "a": "C",
+      "exp": "Đảo trợ động từ 'would' lên trước cụm chủ ngữ 'your book club', theo sau là 'have + V3' ('met', từ meet – met – met) → 'would your book club have met'. Thực tế là quán ăn khu phố ĐÃ KHÔNG đóng cửa sớm cho tiệc riêng nên câu lạc bộ đọc sách đã không phải chuyển địa điểm khác.",
+      "trans": "Nếu quán ăn trong khu phố đóng cửa sớm để tổ chức tiệc riêng thì câu lạc bộ đọc sách của bạn đã hẹn ăn bánh và uống cà phê tối trước Lễ Tạ ơn ở đâu?"
+    },
+    {
+      "id": "c3_mc_0441",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "question_cond3",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Minh saved Christmas morning by neatly wrapping Grandpa's heavy turntable box!\nB: Honestly, who ____ that awkward gift if Minh hadn't stopped by on Friday night?",
+      "opts": [
+        "would have wrapped",
+        "would wrap",
+        "had wrapped",
+        "did wrap"
+      ],
+      "a": "A",
+      "exp": "Khi 'Who' đóng vai trò chủ ngữ của câu hỏi điều kiện loại 3, theo sau là 'would have + V3' (không cần đảo chủ ngữ khác) → 'would have wrapped'. Thực tế là tối thứ Sáu Minh ĐÃ ghé qua và gói gọn gàng hộp máy quay đĩa nặng cho ông nội.",
+      "trans": "A: Minh cứu nguy buổi sáng Giáng sinh khi gói gọn đẹp cái hộp máy quay đĩa nặng cho ông!\nB: Thật tình, nếu tối thứ Sáu Minh không ghé qua thì ai đã gói món quà cồng kềnh đó nhỉ?",
+      "tip": "Động từ 'wrapped' (/ræpt/, 1 âm tiết) câm chữ 'w' đầu và đọc đuôi '-ed' là /t/ sau /p/; danh từ 'turntable' (/ˈtɜːrnteɪbəl/, 3 âm tiết) giữ /ɜːr/ cong lưỡi."
+    },
+    {
+      "id": "c3_mc_0442",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "question_cond3",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "____ the neighborhood Turkey Trot 5K on Thanksgiving morning if he hadn't tweaked his right calf while moving stereo speakers?",
+      "opts": [
+        "Trevor would have run",
+        "Would Trevor run",
+        "Had Trevor run",
+        "Would Trevor have run"
+      ],
+      "a": "D",
+      "exp": "Câu hỏi Yes/No điều kiện loại 3 có công thức 'Would + S + have + V3?'; phân từ hai của 'run' là 'run' (run – ran – run) → 'Would Trevor have run'. Thực tế là Trevor ĐÃ bị căng bắp chân phải lúc bê loa nên cậu ấy đã không chạy giải Turkey Trot 5K sáng Lễ Tạ ơn.",
+      "trans": "Nếu Trevor không bị căng bắp chân phải lúc khiêng loa thì cậu ấy có chạy giải Turkey Trot 5K sáng Lễ Tạ ơn trong khu phố không?"
+    },
+    {
+      "id": "c3_mc_0443",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "had_had",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "If Uncle Dat ____ fresh dong leaves at the San Jose market before Tet, he would have wrapped traditional square sticky-rice cakes from scratch.",
+      "opts": [
+        "had have",
+        "has had",
+        "had had",
+        "would have had"
+      ],
+      "a": "C",
+      "exp": "Khi động từ chính là 'have' (có), quá khứ hoàn thành trong mệnh đề 'if' loại 3 là 'had had' (trợ động từ 'had' + phân từ hai 'had'; không dùng 'had have'). Thực tế là trước Tết chú Đạt ĐÃ KHÔNG có lá dong tươi ở chợ San Jose nên chú đã không tự gói bánh chưng vuông truyền thống.",
+      "trans": "Nếu trước Tết chú Đạt mua được lá dong tươi ở chợ San Jose thì chú đã tự tay gói bánh chưng truyền thống từ đầu rồi.",
+      "tip": "Cụm 'had had' không bị lặp sai: chữ 'had' đầu thường đọc lướt nhẹ (/həd/), còn 'had' thứ hai nhấn rõ hơn (/hæd/); danh từ 'market' (/ˈmɑːrkɪt/, 2 âm tiết) giữ /r/ cong lưỡi."
+    },
+    {
+      "id": "c3_mc_0444",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "had_had",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "If our garage band ____ an extra wireless mic during Saturday's holiday encore, the whole audience would have heard Chau's backup harmonies.",
+      "opts": [
+        "had have",
+        "had had",
+        "would had",
+        "has had"
+      ],
+      "a": "B",
+      "exp": "Quá khứ hoàn thành của động từ 'have' là 'had had' (trợ động từ 'had' + V3 'had'), ghép với vế chính 'would have heard'. Thực tế là ban nhạc ĐÃ KHÔNG có thêm micro không dây trong bài diễn tặng thêm hôm thứ Bảy nên cả khán giả đã không nghe được phần bè của Châu.",
+      "trans": "Nếu ban nhạc của tụi mình có thêm một chiếc micro không dây trong bài hát tặng thêm tối thứ Bảy thì cả khán giả đã nghe rõ giọng hát bè của Châu rồi."
+    },
+    {
+      "id": "c3_mc_0445",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "had_had",
+      "context": "daily_life",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Those store-bought Valentine cards were cute, though I miss your hand-painted ones!\nB: Same here! If I ____ thick cotton paper left in my desk drawer, I would have painted custom floral cards for everyone.",
+      "opts": [
+        "had had",
+        "had have",
+        "would have had",
+        "have had"
+      ],
+      "a": "A",
+      "exp": "Cấu trúc 'had had' là quá khứ hoàn thành hoàn toàn đúng của động từ 'have' trong mệnh đề 'if' loại 3 (trong văn nói có thể rút gọn thành 'If I'd had'). Thực tế là người nói ĐÃ KHÔNG còn giấy cotton dày trong ngăn bàn nên đã mua thiệp có sẵn thay vì tự vẽ thiệp hoa tặng mọi người.",
+      "trans": "A: Mấy tấm thiệp Valentine mua ngoài tiệm cũng dễ thương, nhưng mình vẫn nhớ mấy tấm cậu tự vẽ tay!\nB: Mình cũng thế! Nếu trong ngăn bàn mình còn giấy cotton dày thì mình đã vẽ thiệp hoa riêng cho từng người rồi.",
+      "tip": "Tính từ 'custom' (/ˈkʌstəm/, 2 âm tiết) mở đầu bằng nguyên âm /ʌ/; danh từ 'drawer' trong tiếng Anh Mỹ thường đọc 1 âm tiết cong lưỡi là /drɔːr/."
+    },
+    {
+      "id": "c3_mc_0446",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "passive_cond3",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "If the ceramicist hadn't padded the handmade holiday mug with double foam, the painted handle ____ during cross-country shipping.",
+      "opts": [
+        "would have damaged",
+        "would be damaged",
+        "would have been damaged",
+        "had been damaged"
+      ],
+      "a": "C",
+      "exp": "Chủ ngữ 'the painted handle' (quai cốc sơn tay) chịu tác động nên dùng bị động điều kiện loại 3: 'would have been + V3' → 'would have been damaged' ('damage' là ngoại động từ, không dùng chủ động 'would have damaged' khi không có tân ngữ). Thực tế là nghệ nhân gốm ĐÃ lót hai lớp mút xốp nên quai cốc đã không bị hư hại trong quá trình vận chuyển xuyên bang.",
+      "trans": "Nếu nghệ nhân gốm không chèn hai lớp xốp cho chiếc cốc thủ công dịp lễ thì phần quai vẽ tay đã bị hư hại trong lúc vận chuyển xuyên bang rồi."
+    },
+    {
+      "id": "c3_mc_0447",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "passive_cond3",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "If Quynh had uploaded her short-film file past Friday's noon cutoff, her documentary ____ at the campus spring showcase.",
+      "opts": [
+        "wouldn't screen",
+        "wouldn't have screened",
+        "hadn't been screened",
+        "wouldn't have been screened"
+      ],
+      "a": "D",
+      "exp": "Chủ ngữ 'her documentary' (phim tài liệu của cô ấy) được/không được trình chiếu nên dùng bị động phủ định điều kiện loại 3: 'wouldn't have been + V3' → 'wouldn't have been screened'. Thực tế là Quỳnh ĐÃ KHÔNG nộp trễ hạn trưa thứ Sáu (nộp đúng hạn) nên phim của cô ấy ĐÃ được chiếu tại buổi giới thiệu mùa xuân ở trường.",
+      "trans": "Nếu Quỳnh tải tệp phim ngắn lên trễ quá hạn trưa thứ Sáu thì bộ phim tài liệu của cô ấy đã không được chiếu trong buổi giới thiệu mùa xuân của trường rồi.",
+      "tip": "Danh từ 'documentary' (/ˌdɑːkjəˈmɛntəri/, 5 âm tiết) nhấn chính ở âm thứ ba với nguyên âm ngắn /ɛ/ và giữ cụm /nt/ rõ; phân từ hai 'been' đọc ngắn là /bɪn/."
+    },
+    {
+      "id": "c3_mc_0448",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "passive_cond3",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "If thick marine fog had rolled over San Diego Bay before eight o'clock, the anniversary drone light show ____ until Sunday night.",
+      "opts": [
+        "would have postponed",
+        "would have been postponed",
+        "would be postponed",
+        "will have been postponed"
+      ],
+      "a": "B",
+      "exp": "'The anniversary drone light show' (màn trình diễn ánh sáng drone kỷ niệm) là vật bị hoãn nên phải chia bị động điều kiện loại 3 'would have been + V3' → 'would have been postponed'. Thực tế là sương mù biển dày ĐÃ KHÔNG tràn vào vịnh San Diego trước tám giờ nên buổi diễn đã không bị hoãn sang tối Chủ nhật.",
+      "trans": "Nếu sương mù biển dày đặc tràn vào vịnh San Diego trước tám giờ thì màn trình diễn ánh sáng drone kỷ niệm đã bị hoãn sang tối Chủ nhật rồi."
+    },
+    {
+      "id": "c3_mc_0449",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "inverted_had",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Every window seat on the holiday mountain train out of Denver was sold out by November!\nB: Wild! ____ our glass-dome tickets six weeks ahead, we would have filmed those snowy pines cleanly.",
+      "opts": [
+        "Had we reserved",
+        "If had we reserved",
+        "Did we reserve",
+        "Have we reserved"
+      ],
+      "a": "A",
+      "exp": "Đảo ngữ điều kiện loại 3 lược bỏ 'if' và đưa 'Had' lên trước chủ ngữ: 'Had + S + V3' → 'Had we reserved' (tuyệt đối không viết đồng thời cả 'If' lẫn đảo ngữ). Thực tế là hai người ĐÃ KHÔNG đặt vé toa mái kính trước sáu tuần nên đã không quay được cảnh rừng thông tuyết rõ đẹp.",
+      "trans": "A: Toàn bộ ghế cửa sổ trên chuyến tàu leo núi dịp lễ rời Denver đã bán hết sạch từ tháng Mười Một!\nB: Khủng khiếp thật! Nếu tụi mình đặt vé toa mái kính trước sáu tuần thì đã quay được mấy hàng thông phủ tuyết thật nét rồi.",
+      "tip": "Động từ 'filmed' (/fɪlmd/, 1 âm tiết) kết thúc bằng cụm phụ âm /lmd/ đọc gọn; danh từ 'window' (/ˈwɪndoʊ/, 2 âm tiết) kết thúc bằng nguyên âm đôi /oʊ/."
+    },
+    {
+      "id": "c3_mc_0450",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "inverted_had",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "____ the office TV-club chat channel before wrapping up his evening design shift, Phong would have seen three spoilers for the season finale.",
+      "opts": [
+        "Hadn't Phong muted",
+        "If had Phong not muted",
+        "Had Phong not muted",
+        "Did Phong not mute"
+      ],
+      "a": "C",
+      "exp": "Đảo ngữ phủ định điều kiện loại 3 bỏ 'if', đưa 'Had' lên đầu câu và đặt 'not' ngay sau chủ ngữ (KHÔNG viết tắt 'Hadn't' trước chủ ngữ): 'Had Phong not muted'. Thực tế là Phong ĐÃ tắt tiếng kênh trò chuyện câu lạc bộ phim truyền hình của công ty trước khi xong ca thiết kế tối nên cậu ấy đã không nhìn thấy ba tình tiết tiết lộ tập cuối.",
+      "trans": "Nếu Phong không tắt tiếng kênh trò chuyện câu lạc bộ phim truyền hình ở công ty trước khi kết thúc ca thiết kế tối thì cậu ấy đã thấy ba tin tiết lộ nội dung tập cuối rồi.",
+      "tip": "Danh từ 'finale' (/fəˈnæli/, 3 âm tiết) mượn từ tiếng Ý, nhấn ở âm thứ hai với /æ/ và kết thúc bằng âm /-i/ rõ (không câm 'e'); danh từ 'channel' (/ˈtʃænəl/, 2 âm tiết) nhấn ở âm đầu."
     }
   ]
 }

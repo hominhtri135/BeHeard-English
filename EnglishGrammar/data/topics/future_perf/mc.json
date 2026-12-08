@@ -7846,6 +7846,988 @@
       "a": "A",
       "exp": "Mệnh đề thời gian bắt đầu bằng 'Before' chỉ mốc tương lai luôn dùng thì hiện tại đơn (không dùng 'will'). Chủ ngữ số ít 'the black-box theater director' → 'powers down'.",
       "trans": "Trước khi đạo diễn nhà hát hộp đen tắt bảng điều khiển ánh sáng lúc nửa đêm, mọi sinh viên kỹ thuật sân khấu sẽ đã cuộn xong hai sợi dây điện nối dài và cất gọn an toàn."
+    },
+    {
+      "id": "fp_mc_0401",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "affirmative_by_deadline",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "By Sunday evening, Hannah ____ the final corner of her two-thousand-piece coastal lighthouse jigsaw puzzle on the dining table.",
+      "opts": [
+        "finished",
+        "will have finished",
+        "will has finished",
+        "is finishing"
+      ],
+      "a": "B",
+      "exp": "Mốc thời gian 'By Sunday evening' diễn tả hành động hoàn tất trước một thời điểm tương lai → dùng thì tương lai hoàn thành 'will have finished' (sau 'will' luôn là 'have', không dùng 'has').",
+      "trans": "Đến tối Chủ nhật, Hannah sẽ đã ghép xong góc cuối cùng của bộ tranh ghép ngọn hải đăng ven biển hai nghìn mảnh trên bàn ăn.",
+      "tip": "Danh từ 'puzzle' (trò ghép hình) gồm 2 âm tiết, nhấn âm 1: /ˈpʌzəl/."
+    },
+    {
+      "id": "fp_mc_0402",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "negative_wont_have",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Can I borrow the final novel in that fantasy trilogy tomorrow morning?\nB: Sorry, I ____ the last six chapters before I head to work, so grab it Friday night instead.",
+      "opts": [
+        "don't finish",
+        "didn't finish",
+        "won't have finish",
+        "won't have finished"
+      ],
+      "a": "D",
+      "exp": "Hành động chưa hoàn tất trước mốc tương lai 'before I head to work' dùng phủ định tương lai hoàn thành chủ động: 'won't have finished'.",
+      "trans": "A: Sáng mai mình mượn cuốn tiểu thuyết cuối trong bộ ba kỳ ảo đó được không?\nB: Xin lỗi nhé, mình sẽ chưa đọc xong sáu chương cuối trước khi đi làm đâu, nên tối thứ Sáu hãy lấy nha.",
+      "tip": "Danh từ 'trilogy' (bộ ba tác phẩm) gồm 3 âm tiết, nhấn âm 1: /ˈtrɪlədʒi/."
+    },
+    {
+      "id": "fp_mc_0403",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "duration_by_future",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "By next May, Minh ____ this spruce-top acoustic guitar for ten years without ever needing a neck repair.",
+      "opts": [
+        "will have owned",
+        "has owned",
+        "will be owning",
+        "will owned"
+      ],
+      "a": "A",
+      "exp": "Động từ trạng thái 'own' kết hợp 'for ten years' tính đến mốc tương lai 'By next May' dùng thì tương lai hoàn thành 'will have owned' (không dùng tiếp diễn 'owning').",
+      "trans": "Đến tháng Năm tới, Minh sẽ đã sở hữu cây đàn ghi-ta thùng mặt gỗ vân sam này tròn mười năm mà chưa bao giờ phải sửa cần đàn.",
+      "tip": "Tính từ 'acoustic' (âm thanh mộc, không cắm điện) gồm 3 âm tiết, nhấn âm 2: /əˈkuːstɪk/, còn 'guitar' nhấn âm 2: /ɡɪˈtɑːr/."
+    },
+    {
+      "id": "fp_mc_0404",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "already_yet_placement",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Should we fold the crochet throw blanket together after dinner?\nB: By seven o'clock, I ____ tucked in every loose wool thread and steamed the edges flat.",
+      "opts": [
+        "already will have",
+        "will have yet",
+        "will have already",
+        "have already will"
+      ],
+      "a": "C",
+      "exp": "Trong câu khẳng định thì tương lai hoàn thành, trạng từ 'already' đứng giữa 'have' và V3 ('will have already tucked') hoặc giữa 'will' và 'have'; không dùng 'yet' trong câu khẳng định.",
+      "trans": "A: Sau bữa tối mình gấp chung chiếc chăn móc len nhé?\nB: Đến bảy giờ, mình sẽ đã giấu hết từng sợi len thừa và là hơi phẳng các viền rồi."
+    },
+    {
+      "id": "fp_mc_0405",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "irregular_participle",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Before bedtime tonight, Devon will have ____ twelve ink-wash bamboo sketches in his pocket notebook.",
+      "opts": [
+        "drew",
+        "drawn",
+        "draw",
+        "drawed"
+      ],
+      "a": "B",
+      "exp": "Sau 'will have' cần quá khứ phân từ (V3). Động từ bất quy tắc 'draw' có dạng V1–V2–V3 là 'draw – drew – drawn'.",
+      "trans": "Trước giờ đi ngủ tối nay, Devon sẽ đã vẽ xong mười hai bức ký họa tre bằng mực loãng trong cuốn sổ bỏ túi."
+    },
+    {
+      "id": "fp_mc_0406",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "irregular_participle",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Before our neighbors ring the doorbell for the Tet open house, Dad will have ____ warm white string lights along every balcony railing.",
+      "opts": [
+        "hanged",
+        "hang",
+        "hung",
+        "hanging"
+      ],
+      "a": "C",
+      "exp": "Khi mang nghĩa treo đồ vật (đèn dây, tranh), quá khứ phân từ (V3) của 'hang' là 'hung', không dùng 'hanged'.",
+      "trans": "Trước khi hàng xóm bấm chuông sang chúc Tết, bố sẽ đã giăng xong dây đèn ánh sáng trắng ấm dọc mọi lan can ban công.",
+      "tip": "Danh từ 'balcony' (ban công) gồm 3 âm tiết, nhấn âm 1: /ˈbælkəni/."
+    },
+    {
+      "id": "fp_mc_0407",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "yn_question",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Our parents' ruby anniversary dinner starts at six thirty sharp.\nB: ____ our cousins have glued the Polaroids into the velvet scrapbook before we leave the house?",
+      "opts": [
+        "Will",
+        "Have",
+        "Are",
+        "Do"
+      ],
+      "a": "A",
+      "exp": "Câu hỏi Yes/No ở thì tương lai hoàn thành đảo 'Will' lên đầu câu: 'Will + chủ ngữ + have + V3?'.",
+      "trans": "A: Bữa tối kỷ niệm ngày cưới hồng ngọc của bố mẹ bắt đầu đúng sáu giờ rưỡi.\nB: Mấy anh chị em họ của mình sẽ đã dán xong ảnh chụp lấy liền vào cuốn sổ lưu niệm bọc nhung trước khi mình rời nhà chứ?",
+      "tip": "Danh từ 'scrapbook' (sổ lưu niệm) gồm 2 âm tiết, nhấn âm 1: /ˈskræpbʊk/."
+    },
+    {
+      "id": "fp_mc_0408",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "affirmative_by_deadline",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "By six o'clock on Halloween night, Aunt Tessa ____ three glowing foam jack-o'-lanterns beside the front steps for trick-or-treaters.",
+      "opts": [
+        "placed",
+        "will placed",
+        "will has placed",
+        "will have placed"
+      ],
+      "a": "D",
+      "exp": "Cụm 'By six o'clock on Halloween night' đánh dấu hạn chót tương lai → dùng 'will have placed'.",
+      "trans": "Đến sáu giờ tối lễ Halloween, dì Tessa sẽ đã đặt ba quả bí ngô phát sáng bằng xốp cạnh bậc thềm trước cho bọn trẻ đi xin kẹo.",
+      "tip": "Danh từ 'Halloween' gồm 3 âm tiết, nhấn chính ở âm 3: /ˌhæloʊˈiːn/."
+    },
+    {
+      "id": "fp_mc_0409",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "by_the_time_clause",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "By the time the bride's grandparents ____ under the courtyard pergola, Linh will have taped down every fairy-light extension cord.",
+      "opts": [
+        "will arrive",
+        "arrived",
+        "will have arrived",
+        "arrive"
+      ],
+      "a": "D",
+      "exp": "Mệnh đề 'By the time' chỉ mốc tương lai luôn chia hiện tại đơn (không dùng 'will'). Chủ ngữ số nhiều 'the bride's grandparents' → 'arrive'.",
+      "trans": "Vào lúc ông bà của cô dâu bước tới dưới giàn hoa giữa sân, Linh sẽ đã dán cố định hết mọi sợi dây nối đèn cổ tích."
+    },
+    {
+      "id": "fp_mc_0410",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "passive_future_perf",
+      "context": "family_friends",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: The wedding coordinator confirms that the outdoor photo booth backdrop is still drying.\nB: Don't worry—she notes that every silk ribbon ____ steamed and tied before next Sunday's guests arrive.",
+      "opts": [
+        "will have being",
+        "will have been",
+        "will has been",
+        "will be been"
+      ],
+      "a": "B",
+      "exp": "Thể bị động thì tương lai hoàn thành có cấu trúc 'will have been + V3' ('will have been steamed and tied') diễn tả việc hoàn tất trước mốc 'before next Sunday's guests arrive'.",
+      "trans": "A: Điều phối viên tiệc cưới xác nhận phông nền khu chụp ảnh ngoài trời vẫn đang hong khô.\nB: Đừng lo—cô ấy ghi chú rằng mọi dải ruy-băng lụa sẽ đã được là hơi và thắt gọn trước khi khách Chủ nhật tới đến nơi.",
+      "tip": "Trong tiếng Anh Mỹ tự nhiên, trợ động từ 'been' đọc gọn là /bɪn/."
+    },
+    {
+      "id": "fp_mc_0411",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "affirmative_by_deadline",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "By four this afternoon, Caleb ____ forty spiced gingerbread stars for our neighborhood tree-trimming party.",
+      "opts": [
+        "will have frosted",
+        "frosted",
+        "will has frosted",
+        "will frosting"
+      ],
+      "a": "A",
+      "exp": "Diễn tả hành động phủ kem bánh hoàn tất trước mốc tương lai 'By four this afternoon' → 'will have frosted'.",
+      "trans": "Đến bốn giờ chiều nay, Caleb sẽ đã phủ kem xong bốn mươi chiếc bánh quy gừng hình ngôi sao cho buổi trang trí cây thông khu phố.",
+      "tip": "Danh từ 'neighborhood' (khu phố) gồm 3 âm tiết, nhấn âm 1: /ˈneɪbərhʊd/."
+    },
+    {
+      "id": "fp_mc_0412",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "negative_wont_have",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Is the corner cafe handing out the open-mic poetry menus at six?\nB: Not yet—the barista ____ brewing the first batch of cinnamon cider by then, so doors open at six thirty.",
+      "opts": [
+        "didn't finish",
+        "hasn't finished",
+        "won't have finished",
+        "doesn't finish"
+      ],
+      "a": "C",
+      "exp": "Cụm 'by then' (tính đến 6 giờ tối nay) đòi hỏi thì tương lai hoàn thành phủ định 'won't have finished'.",
+      "trans": "A: Quán cà phê góc phố có phát thực đơn đêm đọc thơ tự do lúc sáu giờ không?\nB: Chưa đâu—nhân viên pha chế sẽ chưa pha xong mẻ nước táo quế đầu tiên vào lúc đó, nên quán mở cửa lúc sáu giờ rưỡi.",
+      "tip": "Danh từ 'poetry' (thơ ca) gồm 3 âm tiết, nhấn âm 1: /ˈpoʊətri/."
+    },
+    {
+      "id": "fp_mc_0413",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "wh_question",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "How many vintage vinyl records ____ the cafe owner have stacked beside the espresso bar before tonight's listening night?",
+      "opts": [
+        "does",
+        "will",
+        "has",
+        "did"
+      ],
+      "a": "B",
+      "exp": "Câu hỏi Wh- ở thì tương lai hoàn thành có dạng 'Wh- + will + chủ ngữ + have + V3?' → điền 'will'.",
+      "trans": "Chủ quán cà phê sẽ đã xếp sẵn bao nhiêu đĩa than cổ điển cạnh quầy espresso trước đêm nghe nhạc tối nay?",
+      "tip": "Danh từ 'vinyl' (đĩa than nhựa vinyl) gồm 2 âm tiết, nhấn âm 1: /ˈvaɪnəl/."
+    },
+    {
+      "id": "fp_mc_0414",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "before_when_clause",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Our Tet potluck starts right after the lion-dance parade passes the bakery.\nB: Great—before the first tray of candied coconut ____, Grandma will have brewed two pots of lotus tea.",
+      "opts": [
+        "will cool",
+        "cooled",
+        "will have cooled",
+        "cools"
+      ],
+      "a": "D",
+      "exp": "Trong mệnh đề thời gian bắt đầu bằng 'before' hướng về tương lai, luôn dùng hiện tại đơn. Chủ ngữ số ít 'the first tray' → 'cools'.",
+      "trans": "A: Bữa tiệc Tết góp món của mình bắt đầu ngay sau khi đoàn múa lân đi qua tiệm bánh.\nB: Tuyệt—trước khi khay mứt dừa đầu tiên nguội đi, bà sẽ đã pha xong hai ấm trà sen."
+    },
+    {
+      "id": "fp_mc_0415",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "passive_future_perf",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "The pastry chef reports that every spooky pumpkin tart for tomorrow's trivia night ____ boxed and ribboned before the pickup counter opens at noon.",
+      "opts": [
+        "will have been",
+        "will have being",
+        "will has been",
+        "will have be"
+      ],
+      "a": "A",
+      "exp": "Câu bị động thì tương lai hoàn thành với động từ tường thuật hiện tại 'reports' và mốc 'before the pickup counter opens at noon' dùng 'will have been' (+ V3 'boxed and ribboned').",
+      "trans": "Đầu bếp bánh ngọt báo rằng mọi chiếc bánh tart bí ngô ma quái cho đêm đố vui ngày mai sẽ đã được đóng hộp và thắt nơ trước khi quầy nhận hàng mở lúc trưa."
+    },
+    {
+      "id": "fp_mc_0416",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "affirmative_by_deadline",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "By this December, Sofia and Khoa ____ fifty full-length episodes of their indie film podcast without missing a single week.",
+      "opts": [
+        "released",
+        "will has released",
+        "will releasing",
+        "will have released"
+      ],
+      "a": "D",
+      "exp": "Mốc hoàn thành trong tương lai 'By this December' kết hợp số lượng đạt được ('fifty full-length episodes') dùng 'will have released'.",
+      "trans": "Đến tháng Mười hai này, Sofia và Khoa sẽ đã phát hành tròn năm mươi tập dài của podcast điện ảnh độc lập mà không lỡ một tuần nào.",
+      "tip": "Danh từ 'episodes' (các tập phát sóng) gồm 3 âm tiết, nhấn âm 1: /ˈɛpəsoʊdz/."
+    },
+    {
+      "id": "fp_mc_0417",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "yn_question",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: The music magazine wants the gallery link for Saturday's rooftop gig early Monday morning.\nB: ____ Marcus have edited all the live concert photos before our nine-o'clock editorial call?",
+      "opts": [
+        "Has",
+        "Will",
+        "Does",
+        "Is"
+      ],
+      "a": "B",
+      "exp": "Câu hỏi Yes/No thì tương lai hoàn thành cần trợ động từ 'Will' đứng đầu câu ('Will Marcus have edited...?').",
+      "trans": "A: Tạp chí âm nhạc muốn có đường dẫn bộ ảnh buổi diễn trên sân thượng thứ Bảy vào sáng sớm thứ Hai.\nB: Marcus sẽ đã chỉnh sửa xong toàn bộ ảnh hòa nhạc trực tiếp trước cuộc họp biên tập chín giờ chứ?",
+      "tip": "Danh từ 'concert' (buổi hòa nhạc) gồm 2 âm tiết, nhấn âm 1: /ˈkɑːnsərt/, và 'magazine' nhấn âm 3: /ˌmæɡəˈziːn/."
+    },
+    {
+      "id": "fp_mc_0418",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "already_yet_placement",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Our graphic designer won't have uploaded the holiday livestream thumbnails ____ when the marketing meeting begins at ten.",
+      "opts": [
+        "already",
+        "yet",
+        "just",
+        "since"
+      ],
+      "a": "B",
+      "exp": "Trong câu phủ định thì tương lai hoàn thành ('won't have uploaded'), dùng 'yet' ở cuối mệnh đề để diễn tả việc vẫn chưa xong tính đến mốc tương lai.",
+      "trans": "Nhà thiết kế đồ họa của nhóm sẽ vẫn chưa tải lên ảnh thu nhỏ cho buổi phát trực tiếp dịp lễ khi cuộc họp tiếp thị bắt đầu lúc mười giờ.",
+      "tip": "Danh từ 'livestream' (buổi phát trực tiếp) gồm 2 âm tiết, nhấn âm 1: /ˈlaɪvstriːm/."
+    },
+    {
+      "id": "fp_mc_0419",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "duration_by_future",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "By next February, Priya ____ her weekend webcomic newsletter for four consecutive years with readers across thirty countries.",
+      "opts": [
+        "wrote",
+        "will written",
+        "will have written",
+        "has written"
+      ],
+      "a": "C",
+      "exp": "Khoảng thời gian 'for four consecutive years' kéo dài tới mốc tương lai 'By next February' dùng 'will have written' (V3 của 'write').",
+      "trans": "Đến tháng Hai tới, Priya sẽ đã viết bản tin truyện tranh trực tuyến cuối tuần tròn bốn năm liên tiếp với độc giả tại ba mươi quốc gia."
+    },
+    {
+      "id": "fp_mc_0420",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "passive_future_perf",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Did the sound engineer check the bilingual subtitles on our documentary trailer?\nB: She says every voiceover clip ____ mixed and balanced before Friday's online premiere goes live.",
+      "opts": [
+        "will have been",
+        "will has been",
+        "will have being",
+        "have been"
+      ],
+      "a": "A",
+      "exp": "Thể bị động thì tương lai hoàn thành dùng 'will have been + V3' ('mixed and balanced') sau động từ tường thuật hiện tại 'says' với mốc 'before Friday's online premiere goes live'.",
+      "trans": "A: Kỹ sư âm thanh đã kiểm tra phụ đề song ngữ cho đoạn giới thiệu phim tài liệu chưa?\nB: Chị ấy nói mọi đoạn thuyết minh sẽ đã được hòa âm và cân bằng xong trước khi buổi công chiếu trực tuyến thứ Sáu lên sóng."
+    },
+    {
+      "id": "fp_mc_0421",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "irregular_participle",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "By the end of the spring semester, the drama club will have ____ forty velvet stage cloaks for its medieval play.",
+      "opts": [
+        "sew",
+        "sewing",
+        "sewn",
+        "saw"
+      ],
+      "a": "C",
+      "exp": "Sau 'will have' cần quá khứ phân từ (V3). Với 'sew' (khâu, may), dạng phân từ chuẩn là 'sewn'.",
+      "trans": "Đến cuối học kỳ mùa xuân, câu lạc bộ kịch sẽ đã may xong bốn mươi chiếc áo choàng sân khấu bằng nhung cho vở kịch thời trung cổ.",
+      "tip": "Danh từ 'drama' (kịch nghệ) gồm 2 âm tiết, nhấn âm 1: /ˈdrɑːmə/."
+    },
+    {
+      "id": "fp_mc_0422",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "negative_wont_have",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Are you submitting your glazed ceramic mug to the student art showcase tomorrow at nine?\nB: No, the kiln ____ down enough by morning, so I'll enter it in the afternoon batch.",
+      "opts": [
+        "won't have cooled",
+        "doesn't cool",
+        "didn't cool",
+        "isn't cooling"
+      ],
+      "a": "A",
+      "exp": "Hành động chưa hoàn tất trước mốc tương lai 'by morning' dùng phủ định tương lai hoàn thành 'won't have cooled'.",
+      "trans": "A: Sáng mai chín giờ cậu có nộp chiếc cốc gốm tráng men cho triển lãm mỹ thuật sinh viên không?\nB: Không, lò nung sẽ chưa nguội đủ vào buổi sáng đâu, nên mình sẽ nộp vào đợt buổi chiều.",
+      "tip": "Tính từ 'ceramic' (bằng gốm) gồm 3 âm tiết, nhấn âm 2: /səˈræmɪk/."
+    },
+    {
+      "id": "fp_mc_0423",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "wh_question",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Which classic sci-fi trilogy volumes ____ our literature seminar have discussed before Thanksgiving break begins?",
+      "opts": [
+        "are",
+        "have",
+        "did",
+        "will"
+      ],
+      "a": "D",
+      "exp": "Câu hỏi Wh- ở thì tương lai hoàn thành dùng 'will' trước chủ ngữ: 'Which ... will our literature seminar have discussed?'.",
+      "trans": "Buổi chuyên đề văn học của chúng ta sẽ đã thảo luận xong những tập nào trong bộ ba khoa học viễn tưởng kinh điển trước khi kỳ nghỉ Lễ Tạ ơn bắt đầu?"
+    },
+    {
+      "id": "fp_mc_0424",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "by_the_time_clause",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "By the time the campus brass band ____ its final march across the quad, Quynh will have printed all sixty origami programs.",
+      "opts": [
+        "will complete",
+        "completes",
+        "completed",
+        "will have completed"
+      ],
+      "a": "B",
+      "exp": "Mệnh đề 'By the time' chỉ tương lai luôn chia hiện tại đơn (không dùng 'will'). Chủ ngữ số ít 'the campus brass band' → 'completes'.",
+      "trans": "Vào lúc ban nhạc kèn đồng của trường hoàn thành khúc diễu hành cuối qua sân trường, Quỳnh sẽ đã in xong cả sáu mươi tờ chương trình gấp giấy origami.",
+      "tip": "Danh từ 'origami' (nghệ thuật gấp giấy Nhật Bản) gồm 4 âm tiết, nhấn chính ở âm 3: /ˌɔːrəˈɡɑːmi/."
+    },
+    {
+      "id": "fp_mc_0425",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "duration_by_future",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "By graduation day next June, Owen ____ the darkroom photography club's film enlarger for eight straight semesters.",
+      "opts": [
+        "will maintain",
+        "maintained",
+        "will have maintained",
+        "will has maintained"
+      ],
+      "a": "C",
+      "exp": "Tính tổng khoảng thời gian 'for eight straight semesters' tính đến mốc tương lai 'By graduation day next June' dùng 'will have maintained'.",
+      "trans": "Đến ngày tốt nghiệp vào tháng Sáu tới, Owen sẽ đã bảo trì máy phóng ảnh phim của câu lạc bộ nhiếp ảnh buồng tối suốt tám học kỳ liên tiếp."
+    },
+    {
+      "id": "fp_mc_0426",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "affirmative_by_deadline",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "By the time our red-eye lands in Seattle, Natalie ____ the entire second book of her favorite mystery audiobook series.",
+      "opts": [
+        "will have finished",
+        "will has finished",
+        "finished",
+        "will finishing"
+      ],
+      "a": "A",
+      "exp": "Hành động hoàn tất trước mốc tương lai 'By the time our red-eye lands in Seattle' dùng thì tương lai hoàn thành 'will have finished'.",
+      "trans": "Vào lúc chuyến bay đêm của chúng tôi hạ cánh xuống Seattle, Natalie sẽ đã nghe xong trọn vẹn cuốn thứ hai trong bộ sách nói trinh thám cô thích nhất.",
+      "tip": "Danh từ 'audiobook' (sách nói) gồm 4 âm tiết, nhấn âm 1: /ˈɔːdioʊˌbʊk/."
+    },
+    {
+      "id": "fp_mc_0427",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "before_when_clause",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Do we have time during our Tokyo layover to upload our Kyoto lantern-festival vlog?\nB: Definitely—before the boarding agent ____ Zone Three, I'll have backed up every memory card.",
+      "opts": [
+        "will call",
+        "called",
+        "will have called",
+        "calls"
+      ],
+      "a": "D",
+      "exp": "Mệnh đề thời gian bắt đầu bằng 'before' diễn tả mốc tương lai chia hiện tại đơn. Chủ ngữ số ít 'the boarding agent' → 'calls'.",
+      "trans": "A: Trong lúc quá cảnh ở Tokyo mình có kịp tải lên vlog lễ hội đèn lồng Kyoto không?\nB: Chắc chắn rồi—trước khi nhân viên cửa ra máy bay gọi nhóm ba, mình sẽ đã sao lưu hết mọi thẻ nhớ.",
+      "tip": "Danh từ 'festival' (lễ hội) gồm 3 âm tiết, nhấn âm 1: /ˈfɛstəvəl/."
+    },
+    {
+      "id": "fp_mc_0428",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "irregular_participle",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "By New Year's Day, Duc will have ____ home to Ho Chi Minh City with his travel ukulele six winters in a row.",
+      "opts": [
+        "flew",
+        "fly",
+        "flown",
+        "flied"
+      ],
+      "a": "C",
+      "exp": "Sau 'will have' cần quá khứ phân từ (V3). Động từ bất quy tắc 'fly' có V3 là 'flown' (không dùng 'flew' hay 'flied').",
+      "trans": "Đến ngày đầu năm mới, Đức sẽ đã bay về Thành phố Hồ Chí Minh cùng cây đàn ukulele du lịch sáu mùa đông liên tiếp.",
+      "tip": "Danh từ 'ukulele' (đàn bốn dây ukulele) gồm 4 âm tiết, nhấn chính ở âm 3: /ˌjuːkəˈleɪli/."
+    },
+    {
+      "id": "fp_mc_0429",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "already_yet_placement",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "When the airport shuttle reaches our hotel in Austin, Jordan and Maya will have ____ downloaded the street-music festival map.",
+      "opts": [
+        "already",
+        "yet",
+        "ago",
+        "ever"
+      ],
+      "a": "A",
+      "exp": "Trong câu khẳng định thì tương lai hoàn thành, dùng 'already' sau 'will have' để nhấn mạnh hành động đã xong trước mốc tương lai.",
+      "trans": "Khi xe trung chuyển sân bay đến khách sạn ở Austin, Jordan và Maya sẽ đã tải sẵn bản đồ lễ hội âm nhạc đường phố rồi."
+    },
+    {
+      "id": "fp_mc_0430",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "passive_future_perf",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "The airline baggage desk notes that every hardshell cello case for the youth symphony ____ tagged and loaded before next Tuesday's charter departs.",
+      "opts": [
+        "will have being",
+        "will have been",
+        "will has been",
+        "will be been"
+      ],
+      "a": "B",
+      "exp": "Bị động thì tương lai hoàn thành sau 'notes' với mốc tương lai 'before next Tuesday's charter departs' dùng 'will have been' (+ V3 'tagged and loaded').",
+      "trans": "Quầy hành lý hãng bay ghi nhận rằng mọi hộp cứng đựng đàn cello của dàn nhạc giao hưởng trẻ sẽ đã được gắn thẻ và chất lên khoang trước khi chuyến bay thuê bao thứ Ba tới khởi hành.",
+      "tip": "Danh từ 'symphony' (dàn nhạc/bản giao hưởng) gồm 3 âm tiết, nhấn âm 1: /ˈsɪmfəni/, và 'been' đọc gọn /bɪn/."
+    },
+    {
+      "id": "fp_mc_0431",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "negative_wont_have",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "We should swing by the comic shop next week because the publisher ____ the collector's manga box set by Friday afternoon.",
+      "opts": [
+        "didn't ship",
+        "doesn't ship",
+        "isn't shipping",
+        "won't have shipped"
+      ],
+      "a": "D",
+      "exp": "Mốc 'by Friday afternoon' diễn tả việc giao hàng chưa hoàn tất trước thời điểm đó trong tương lai → dùng 'won't have shipped'.",
+      "trans": "Chúng ta nên ghé tiệm truyện tranh vào tuần sau vì nhà xuất bản sẽ chưa kịp gửi bộ hộp manga sưu tầm trước chiều thứ Sáu."
+    },
+    {
+      "id": "fp_mc_0432",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "yn_question",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: I need metallic gold pens for our holiday gift tags tonight.\nB: ____ the stationery store have restocked the calligraphy ink sets before we get off the bus at five?",
+      "opts": [
+        "Does",
+        "Will",
+        "Have",
+        "Did"
+      ],
+      "a": "B",
+      "exp": "Câu hỏi Yes/No thì tương lai hoàn thành đảo 'Will' lên đầu câu: 'Will the stationery store have restocked...?'.",
+      "trans": "A: Tối nay mình cần bút ánh vàng để viết thẻ quà dịp lễ.\nB: Tiệm văn phòng phẩm sẽ đã nhập lại các bộ mực thư pháp trước khi mình xuống xe buýt lúc năm giờ chứ?",
+      "tip": "Danh từ 'calligraphy' (thư pháp) gồm 4 âm tiết, nhấn âm 2: /kəˈlɪɡrəfi/."
+    },
+    {
+      "id": "fp_mc_0433",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "wh_question",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "How many rolls of recycled holiday wrapping paper ____ the downtown craft co-op have sold by Christmas Eve?",
+      "opts": [
+        "did",
+        "has",
+        "will",
+        "does"
+      ],
+      "a": "C",
+      "exp": "Câu hỏi Wh- ở thì tương lai hoàn thành với hạn chót 'by Christmas Eve' có cấu trúc 'How many ... + will + chủ ngữ + have + V3?'.",
+      "trans": "Hợp tác xã thủ công trung tâm thành phố sẽ đã bán được bao nhiêu cuộn giấy gói quà tái chế dịp lễ tính đến đêm Giáng sinh?",
+      "tip": "Danh từ 'holiday' (ngày lễ) gồm 3 âm tiết, nhấn âm 1: /ˈhɑːlədeɪ/."
+    },
+    {
+      "id": "fp_mc_0434",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "before_when_clause",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "When the weekend flea market ____ its courtyard gates at three, Phuc will have traded two vintage camera lenses for an enamel pin set.",
+      "opts": [
+        "will lock",
+        "locked",
+        "locks",
+        "will have locked"
+      ],
+      "a": "C",
+      "exp": "Mệnh đề 'When' chỉ mốc tương lai luôn dùng thì hiện tại đơn, không dùng 'will'. Chủ ngữ số ít 'the weekend flea market' → 'locks'.",
+      "trans": "Khi khu chợ trời cuối tuần khóa cổng sân lúc ba giờ, Phúc sẽ đã đổi xong hai ống kính máy ảnh cổ lấy một bộ ghim tráng men."
+    },
+    {
+      "id": "fp_mc_0435",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "already_yet_placement",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Order your Halloween fairy wings tonight, or the boutique will ____ sold out of every pastel shade by Wednesday.",
+      "opts": [
+        "have already",
+        "already had",
+        "has already",
+        "have yet"
+      ],
+      "a": "A",
+      "exp": "Sau 'will' dùng 'have already' + V3 ('sold out') để diễn tả việc đã bán hết trước mốc 'by Wednesday'.",
+      "trans": "Đặt đôi cánh tiên Halloween ngay tối nay đi, không thì cửa tiệm sẽ đã bán hết sạch mọi tông màu pastel trước thứ Tư.",
+      "tip": "Danh từ 'boutique' (cửa tiệm thời trang/phụ kiện nhỏ) gồm 2 âm tiết, nhấn âm 2: /buˈtiːk/."
+    },
+    {
+      "id": "fp_mc_0436",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "affirmative_by_deadline",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "By the time our salsa showcase begins Saturday night, Elena ____ all twelve spin combinations during morning studio warmups.",
+      "opts": [
+        "practiced",
+        "will have practiced",
+        "will has practiced",
+        "is practicing"
+      ],
+      "a": "B",
+      "exp": "Hành động hoàn tất trước mốc tương lai 'By the time our salsa showcase begins Saturday night' dùng 'will have practiced'.",
+      "trans": "Vào lúc buổi trình diễn salsa bắt đầu tối thứ Bảy, Elena sẽ đã tập xong cả mười hai tổ hợp xoay người trong các buổi khởi động sáng ở phòng tập."
+    },
+    {
+      "id": "fp_mc_0437",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "yn_question",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Every dancer in the holiday parade has to hydrate before stepping into those heavy mascot costumes.\nB: ____ the troupe have finished their twenty-minute stretch routine before the floats roll out at nine?",
+      "opts": [
+        "Will",
+        "Do",
+        "Have",
+        "Are"
+      ],
+      "a": "A",
+      "exp": "Câu hỏi Yes/No ở thì tương lai hoàn thành đảo 'Will' lên đầu câu: 'Will the troupe have finished...?'.",
+      "trans": "A: Mọi vũ công trong đoàn diễu hành dịp lễ đều phải uống đủ nước trước khi mặc những bộ trang phục linh vật nặng nề đó.\nB: Cả đoàn sẽ đã tập xong bài giãn cơ hai mươi phút trước khi xe hoa lăn bánh lúc chín giờ chứ?",
+      "tip": "Danh từ 'costumes' (trang phục hóa trang) gồm 2 âm tiết, nhấn âm 1: /ˈkɑːstuːmz/, còn 'parade' nhấn âm 2: /pəˈreɪd/."
+    },
+    {
+      "id": "fp_mc_0438",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "by_the_time_clause",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "By the time the lead turkey-trot runner ____ past the city park bandstand, Thao will have cheered for her cycling friends with a handmade banner.",
+      "opts": [
+        "will jog",
+        "jogged",
+        "will have jogged",
+        "jogs"
+      ],
+      "a": "D",
+      "exp": "Mệnh đề 'By the time' mang nghĩa tương lai dùng hiện tại đơn. Chủ ngữ số ít 'the lead turkey-trot runner' → 'jogs'.",
+      "trans": "Vào lúc vận động viên dẫn đầu giải chạy hóa trang dịp Lễ Tạ ơn chạy qua nhà kèn công viên thành phố, Thảo sẽ đã cổ vũ nhóm bạn đạp xe bằng tấm biểu ngữ tự làm."
+    },
+    {
+      "id": "fp_mc_0439",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "duration_by_future",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "By next September, Andre ____ in the community ballet barre class for five solid years to keep his knees flexible.",
+      "opts": [
+        "trained",
+        "will have trained",
+        "has trained",
+        "will has trained"
+      ],
+      "a": "B",
+      "exp": "Khoảng thời gian 'for five solid years' kéo dài tới mốc tương lai 'By next September' dùng thì tương lai hoàn thành 'will have trained'.",
+      "trans": "Đến tháng Chín tới, Andre sẽ đã tập lớp múa ba-lê thanh gióng cộng đồng suốt năm năm liền để giữ đầu gối dẻo dai.",
+      "tip": "Danh từ 'ballet' (múa ba-lê) gồm 2 âm tiết, nhấn âm 2 trong tiếng Anh Mỹ: /bæˈleɪ/."
+    },
+    {
+      "id": "fp_mc_0440",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "wh_question",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "How many hours of rhythm-game cardio choreography ____ our roller-disco club have logged before November's charity showcase opens?",
+      "opts": [
+        "did",
+        "does",
+        "has",
+        "will"
+      ],
+      "a": "D",
+      "exp": "Câu hỏi Wh- ở thì tương lai hoàn thành dùng 'will' trước chủ ngữ: 'How many hours ... will our roller-disco club have logged?'.",
+      "trans": "Câu lạc bộ trượt patin disco của chúng ta sẽ đã tích lũy bao nhiêu giờ biên đạo vận động theo trò chơi nhịp điệu trước khi buổi diễn từ thiện tháng Mười một khai mạc?",
+      "tip": "Danh từ 'choreography' (biên đạo múa) gồm 5 âm tiết, nhấn chính ở âm 3: /ˌkɔːriˈɑːɡrəfi/."
+    },
+    {
+      "id": "fp_mc_0441",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "irregular_participle",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If it keeps drizzling all Sunday, Gavin will have ____ a matching pine-green tapestry and table runner before the weekend ends.",
+      "opts": [
+        "wove",
+        "weave",
+        "woven",
+        "weaving"
+      ],
+      "a": "C",
+      "exp": "Sau 'will have' cần quá khứ phân từ (V3). Động từ bất quy tắc 'weave' (dệt) có V3 chuẩn là 'woven'.",
+      "trans": "Nếu Chủ nhật cứ mưa phùn cả ngày, Gavin sẽ đã dệt xong một tấm thảm treo tường và khăn trải giữa bàn màu xanh lá thông đồng bộ trước khi hết cuối tuần."
+    },
+    {
+      "id": "fp_mc_0442",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "negative_wont_have",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Ready to start a fresh co-op video-game campaign tonight since the snowstorm canceled our hike?\nB: Let's start tomorrow—my brother ____ the final boss dungeon on his solo save by eight.",
+      "opts": [
+        "doesn't clear",
+        "didn't clear",
+        "isn't clearing",
+        "won't have cleared"
+      ],
+      "a": "D",
+      "exp": "Hành động chưa hoàn tất trước mốc tương lai 'by eight' dùng phủ định tương lai hoàn thành 'won't have cleared'.",
+      "trans": "A: Sẵn sàng mở chiến dịch trò chơi điện tử phối hợp mới tối nay chưa vì bão tuyết làm hủy chuyến đi bộ rồi?\nB: Để mai bắt đầu nhé—anh trai mình sẽ chưa vượt xong hầm ngục trùm cuối trong bản lưu chơi đơn trước tám giờ đâu.",
+      "tip": "Danh từ 'campaign' (chiến dịch, mạch chơi) gồm 2 âm tiết, nhấn âm 2, âm 'g' câm: /kæmˈpeɪn/."
+    },
+    {
+      "id": "fp_mc_0443",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "before_when_clause",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Before the coastal breeze ____ Saturday's harbor kite festival at four, Ngoc will have painted a crescent moon across her nylon kite.",
+      "opts": [
+        "cools",
+        "will cool",
+        "cooled",
+        "will have cooled"
+      ],
+      "a": "A",
+      "exp": "Mệnh đề 'Before' chỉ mốc tương lai luôn dùng thì hiện tại đơn, không dùng 'will'. Chủ ngữ số ít 'the coastal breeze' → 'cools'.",
+      "trans": "Trước khi gió biển làm dịu mát lễ hội thả diều bến cảng thứ Bảy lúc bốn giờ, Ngọc sẽ đã vẽ xong vầng trăng lưỡi liềm lên cánh diều ni-lông của mình."
+    },
+    {
+      "id": "fp_mc_0444",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "already_yet_placement",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: The forecast says the afternoon clouds will break right before the Fourth of July fireworks.\nB: Perfect—by dusk, our neighbors will ____ spread out folding chairs and plaid quilts across the lawn.",
+      "opts": [
+        "yet have",
+        "have already",
+        "has already",
+        "already had"
+      ],
+      "a": "B",
+      "exp": "Cấu trúc khẳng định tương lai hoàn thành với 'already': 'will have already + V3' ('spread'). Không dùng 'has' sau 'will' và không dùng 'yet' trong câu khẳng định.",
+      "trans": "A: Dự báo thời tiết nói mây buổi chiều sẽ tan ngay trước màn pháo hoa Quốc khánh mùng Bốn tháng Bảy.\nB: Hoàn hảo—đến lúc chạng vạng, hàng xóm của mình sẽ đã trải sẵn ghế gấp và chăn chần bông kẻ ca-rô khắp bãi cỏ rồi."
+    },
+    {
+      "id": "fp_mc_0445",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "passive_future_perf",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "The park organizer confirms that every fall-festival mural panel ____ sealed with waterproof varnish before Sunday's rainstorm reaches the valley.",
+      "opts": [
+        "will have been",
+        "will has been",
+        "will have being",
+        "will have be"
+      ],
+      "a": "A",
+      "exp": "Thể bị động thì tương lai hoàn thành sau 'confirms' với mốc tương lai 'before Sunday's rainstorm reaches the valley' dùng 'will have been' (+ V3 'sealed').",
+      "trans": "Người tổ chức công viên xác nhận rằng mọi tấm tranh tường lễ hội mùa thu sẽ đã được phủ lớp sơn bóng chống thấm trước khi cơn mưa bão Chủ nhật tràn tới thung lũng.",
+      "tip": "Danh từ 'mural' (tranh tường) gồm 2 âm tiết, nhấn âm 1: /ˈmjʊrəl/, và 'been' đọc gọn /bɪn/."
+    },
+    {
+      "id": "fp_mc_0446",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "irregular_participle",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "By the encore of tonight's jazz club set, the guest vocalist will have ____ three classic ballads from her grandmother's songbook.",
+      "opts": [
+        "sang",
+        "sing",
+        "singed",
+        "sung"
+      ],
+      "a": "D",
+      "exp": "Sau 'will have' cần quá khứ phân từ (V3). Động từ bất quy tắc 'sing' có dạng V1–V2–V3 là 'sing – sang – sung'.",
+      "trans": "Đến màn hát tặng thêm của đêm nhạc jazz tối nay, nữ ca sĩ khách mời sẽ đã hát ba bản ballad kinh điển từ cuốn tập nhạc của bà cô ấy.",
+      "tip": "Danh từ 'encore' (màn biểu diễn thêm theo yêu cầu) gồm 2 âm tiết, nhấn âm 1: /ˈɑːŋkɔːr/."
+    },
+    {
+      "id": "fp_mc_0447",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "yn_question",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: The comic convention cosplay judges start walking the main hall at two sharp.\nB: ____ Isaac have glued the silver visor onto his cardboard helmet before check-in closes?",
+      "opts": [
+        "Does",
+        "Has",
+        "Will",
+        "Did"
+      ],
+      "a": "C",
+      "exp": "Câu hỏi Yes/No thì tương lai hoàn thành đảo 'Will' lên đầu câu: 'Will Isaac have glued...?'.",
+      "trans": "A: Ban giám khảo hóa trang tại hội chợ truyện tranh bắt đầu đi chấm ở sảnh chính lúc đúng hai giờ.\nB: Isaac sẽ đã dán xong tấm kính bạc lên chiếc mũ giáp bìa cứng trước khi đóng cổng điểm danh chứ?"
+    },
+    {
+      "id": "fp_mc_0448",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "by_the_time_clause",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "By the time the velvet theater curtain ____ for intermission, the puppet crew will have swapped four painted forest backdrops.",
+      "opts": [
+        "drops",
+        "will drop",
+        "dropped",
+        "will have dropped"
+      ],
+      "a": "A",
+      "exp": "Mệnh đề 'By the time' chỉ mốc tương lai chia hiện tại đơn, không dùng 'will'. Chủ ngữ số ít 'the velvet theater curtain' → 'drops'.",
+      "trans": "Vào lúc tấm màn nhung nhà hát hạ xuống nghỉ giải lao, đội múa rối sẽ đã thay xong bốn phông nền rừng vẽ tay.",
+      "tip": "Danh từ 'theater' (nhà hát kiểu Anh Mỹ) gồm 3 âm tiết, nhấn âm 1, âm 't' vỗ thành /ɾ/: /ˈθiːəɾər/."
+    },
+    {
+      "id": "fp_mc_0449",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "wh_question",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "How many stand-up comedy festivals ____ Ruby have headlined by the end of her twenty-city summer tour?",
+      "opts": [
+        "did",
+        "does",
+        "will",
+        "is"
+      ],
+      "a": "C",
+      "exp": "Câu hỏi Wh- ở thì tương lai hoàn thành với 'by the end of her twenty-city summer tour' dùng 'will' trước chủ ngữ: 'will Ruby have headlined'.",
+      "trans": "Ruby sẽ đã diễn chính tại bao nhiêu lễ hội hài độc thoại tính đến cuối chuyến lưu diễn mùa hè qua hai mươi thành phố của cô ấy?",
+      "tip": "Danh từ 'comedy' (hài kịch) gồm 3 âm tiết, nhấn âm 1: /ˈkɑːmədi/."
+    },
+    {
+      "id": "fp_mc_0450",
+      "type": "mc",
+      "tag": "future_perf",
+      "subskill": "duration_by_future",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "By next July, Huy's uncle ____ the neighborhood's single-screen indie movie theater for twenty-five years without raising matinee ticket prices.",
+      "opts": [
+        "operated",
+        "will have operated",
+        "will has operated",
+        "is operating"
+      ],
+      "a": "B",
+      "exp": "Diễn tả khoảng thời gian 'for twenty-five years' kéo dài đến mốc tương lai 'By next July' dùng thì tương lai hoàn thành 'will have operated'.",
+      "trans": "Đến tháng Bảy tới, chú của Huy sẽ đã điều hành rạp phim độc lập một phòng chiếu của khu phố tròn hai mươi lăm năm mà không tăng giá vé suất chiếu ban ngày.",
+      "tip": "Danh từ 'matinee' (suất chiếu/diễn ban ngày) gồm 3 âm tiết, nhấn chính ở âm 3: /ˌmætəˈneɪ/."
     }
   ]
 }

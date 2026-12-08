@@ -10201,6 +10201,1275 @@
       ],
       "exp": "Mệnh đề quá khứ đơn 'The whole audience cheered' cắt ngang hoạt động nền 'while senior musicians were tuning acoustic guitars'. Đảo mệnh đề 'While' lên đầu câu thì nhớ thêm dấu phẩy.",
       "trans": "Cả khán phòng reo hò cổ vũ trong lúc các nhạc công năm cuối đang lên dây đàn guitar acoustic."
+    },
+    {
+      "id": "pac_order_0401",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "specific_past_time",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "lanterns",
+        "hanging",
+        "red",
+        "was",
+        "Grandpa",
+        "silk",
+        "at",
+        "noon"
+      ],
+      "a": "Grandpa was hanging red silk lanterns at noon.",
+      "altAnswers": [
+        "At noon, Grandpa was hanging red silk lanterns."
+      ],
+      "exp": "Trật tự câu khẳng định quá khứ tiếp diễn: 'Grandpa + was hanging + red silk lanterns + at noon'. Tính từ màu sắc ('red') đứng trước chất liệu ('silk'). Có thể đảo 'At noon,' lên đầu câu.",
+      "trans": "Vào buổi trưa, ông nội đang treo những chiếc đèn lồng lụa đỏ.",
+      "tip": "Từ 'lanterns' (những chiếc đèn lồng) trong tiếng Anh Mỹ giữ rõ /t/ sau /n/ (KHÔNG flap), cuộn /ərnz/ và nhấn âm 1: /ˈlæntərnz/ (2 âm tiết)."
+    },
+    {
+      "id": "pac_order_0402",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "yn_question",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "streaming",
+        "concert",
+        "were",
+        "rock",
+        "you",
+        "the",
+        "?"
+      ],
+      "a": "Were you streaming the rock concert?",
+      "exp": "Câu hỏi Yes/No quá khứ tiếp diễn đảo 'Were' lên trước chủ ngữ 'you', tiếp theo là V-ing 'streaming' và tân ngữ 'the rock concert'.",
+      "trans": "Cậu có đang xem phát trực tiếp buổi hòa nhạc rock không?"
+    },
+    {
+      "id": "pac_order_0403",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "negative_form",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "wasn't",
+        "practicing",
+        "evening",
+        "ukulele",
+        "yesterday",
+        "I"
+      ],
+      "a": "I wasn't practicing ukulele yesterday evening.",
+      "altAnswers": [
+        "Yesterday evening, I wasn't practicing ukulele."
+      ],
+      "exp": "Câu phủ định quá khứ tiếp diễn với 'I': 'I wasn't practicing + ukulele + yesterday evening'. Có thể đảo cụm thời gian 'Yesterday evening,' ra đầu câu.",
+      "trans": "Tối hôm qua mình không tập đàn ukulele.",
+      "tip": "Từ 'practicing' (đang luyện tập) trong tiếng Anh Mỹ giữ nguyên âm /æ/ rõ và nhấn âm 1: /ˈpræktɪsɪŋ/ (3 âm tiết)."
+    },
+    {
+      "id": "pac_order_0404",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "background_scene",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "were",
+        "frosted",
+        "decorating",
+        "bakers",
+        "birthday",
+        "cookies"
+      ],
+      "a": "Bakers were decorating frosted birthday cookies.",
+      "exp": "Câu miêu tả cảnh nền quá khứ tiếp diễn: 'Bakers were decorating frosted birthday cookies'. Chú ý 'frosted' là tính từ phân từ đứng trước 'birthday cookies'.",
+      "trans": "Các thợ làm bánh đang trang trí những chiếc bánh quy sinh nhật phủ kem."
+    },
+    {
+      "id": "pac_order_0405",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "specific_past_time",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "clouds",
+        "painting",
+        "was",
+        "pastel",
+        "Sunday",
+        "Mai",
+        "last"
+      ],
+      "a": "Mai was painting pastel clouds last Sunday.",
+      "altAnswers": [
+        "Last Sunday, Mai was painting pastel clouds."
+      ],
+      "exp": "Cấu trúc 'S + was + V-ing + O + thời gian': 'Mai was painting pastel clouds last Sunday'. Cụm 'Last Sunday,' có thể đứng đầu câu kèm dấu phẩy.",
+      "trans": "Chủ nhật tuần trước, Mai đang vẽ những đám mây màu phấn.",
+      "tip": "Từ 'pastel' (màu phấn nhạt) trong tiếng Anh Mỹ có nguyên âm /ɛ/ rõ ở âm hai và nhấn âm 2: /pæˈstɛl/ (2 âm tiết)."
+    },
+    {
+      "id": "pac_order_0406",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "wh_question",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "album",
+        "buying",
+        "vinyl",
+        "was",
+        "which",
+        "Tuan",
+        "?"
+      ],
+      "a": "Which vinyl album was Tuan buying?",
+      "exp": "Câu hỏi Wh- quá khứ tiếp diễn: cụm hỏi 'Which vinyl album' + trợ động từ 'was' + chủ ngữ 'Tuan' + V-ing 'buying'.",
+      "trans": "Tuấn đang mua album đĩa than nào thế?"
+    },
+    {
+      "id": "pac_order_0407",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "yn_question",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "rehearsing",
+        "choir",
+        "carols",
+        "was",
+        "the",
+        "holiday",
+        "?"
+      ],
+      "a": "Was the choir rehearsing holiday carols?",
+      "exp": "Danh từ tập hợp 'the choir' (dàn hợp xướng) chia số ít trong tiếng Anh Mỹ, đảo 'Was' lên đầu câu hỏi Yes/No.",
+      "trans": "Dàn hợp xướng có đang tập các bài hát mừng ngày lễ không?",
+      "tip": "Từ 'carols' (bài hát mừng lễ) trong tiếng Anh Mỹ giữ âm /ær/ rõ và nhấn âm 1: /ˈkærəlz/ (2 âm tiết)."
+    },
+    {
+      "id": "pac_order_0408",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "negative_form",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "weren't",
+        "banners",
+        "printing",
+        "they",
+        "festival",
+        "yet"
+      ],
+      "a": "They weren't printing festival banners yet.",
+      "exp": "Phủ định quá khứ tiếp diễn số nhiều: 'They weren't printing + festival banners + yet' (vẫn chưa in biểu ngữ lễ hội).",
+      "trans": "Lúc đó họ vẫn chưa in các biểu ngữ lễ hội."
+    },
+    {
+      "id": "pac_order_0409",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "wh_question",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "novel",
+        "reading",
+        "mystery",
+        "what",
+        "were",
+        "you",
+        "?"
+      ],
+      "a": "What mystery novel were you reading?",
+      "exp": "Cụm từ hỏi 'What mystery novel' + 'were' + 'you' + 'reading?'. Chủ ngữ 'you' luôn đi với 'were'.",
+      "trans": "Cậu đang đọc cuốn tiểu thuyết trinh thám nào vậy?",
+      "tip": "Từ 'novel' (tiểu thuyết) trong tiếng Anh Mỹ mở nguyên âm /ɑː/ ở âm đầu và nhấn âm 1: /ˈnɑːvəl/ (2 âm tiết)."
+    },
+    {
+      "id": "pac_order_0410",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "background_scene",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "cheering",
+        "dancers",
+        "crowd",
+        "folk",
+        "was",
+        "the",
+        "for"
+      ],
+      "a": "The crowd was cheering for folk dancers.",
+      "exp": "Cụm 'cheer for someone' (cổ vũ cho ai). Danh từ 'The crowd' chia số ít trong tiếng Anh Mỹ → 'The crowd was cheering for folk dancers'.",
+      "trans": "Đám đông đang cổ vũ cho các vũ công múa dân gian."
+    },
+    {
+      "id": "pac_order_0411",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "wh_question",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "filming",
+        "who",
+        "magician",
+        "street",
+        "the",
+        "was",
+        "?"
+      ],
+      "a": "Who was filming the street magician?",
+      "exp": "Khi 'Who' làm chủ ngữ trong câu hỏi quá khứ tiếp diễn, chia động từ số ít 'was filming' ngay sau 'Who' mà không cần đảo ngữ thêm.",
+      "trans": "Ai đã quay phim nhà ảo thuật đường phố lúc đó thế?",
+      "tip": "Từ 'magician' (nhà ảo thuật) có âm /dʒ/ rõ, đuôi /ʃən/ và nhấn âm 2: /məˈdʒɪʃən/ (3 âm tiết)."
+    },
+    {
+      "id": "pac_order_0412",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "negative_form",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "wearing",
+        "wasn't",
+        "parade",
+        "during",
+        "Daniel",
+        "costume",
+        "the",
+        "a"
+      ],
+      "a": "Daniel wasn't wearing a costume during the parade.",
+      "altAnswers": [
+        "During the parade, Daniel wasn't wearing a costume.",
+        "Daniel wasn't wearing the costume during a parade.",
+        "During a parade, Daniel wasn't wearing the costume."
+      ],
+      "exp": "Phủ định số ít 'Daniel wasn't wearing' + 'a costume' + cụm giới từ thời gian 'during the parade' (có thể đảo lên đầu câu kèm dấu phẩy).",
+      "trans": "Daniel không mặc đồ hóa trang trong suốt buổi diễu hành."
+    },
+    {
+      "id": "pac_order_0413",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "yn_question",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "wrapping",
+        "clerks",
+        "presents",
+        "were",
+        "ribboned",
+        "holiday",
+        "?"
+      ],
+      "a": "Were clerks wrapping ribboned holiday presents?",
+      "exp": "Câu hỏi Yes/No quá khứ tiếp diễn: 'Were + clerks + wrapping + ribboned holiday presents?'. Tính từ 'ribboned' đứng trước danh từ ghép 'holiday presents'.",
+      "trans": "Các nhân viên cửa hàng có đang gói những món quà lễ buộc ruy-băng không?",
+      "tip": "Từ 'presents' (món quà — danh từ) có nguyên âm /ɛ/ rõ ở âm đầu và nhấn âm 1: /ˈprɛzənts/ (2 âm tiết)."
+    },
+    {
+      "id": "pac_order_0414",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "specific_past_time",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "playing",
+        "were",
+        "at",
+        "chess",
+        "six",
+        "we",
+        "travel"
+      ],
+      "a": "We were playing travel chess at six.",
+      "altAnswers": [
+        "At six, we were playing travel chess."
+      ],
+      "exp": "Cấu trúc 'We were playing + travel chess + at six'. Khi nói tự nhiên cũng có thể đưa 'At six,' lên đầu câu.",
+      "trans": "Lúc sáu giờ, tụi mình đang chơi cờ vua du lịch."
+    },
+    {
+      "id": "pac_order_0415",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "polite_soft_request",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "was",
+        "borrow",
+        "to",
+        "I",
+        "hoping",
+        "tripod",
+        "your",
+        "camera"
+      ],
+      "a": "I was hoping to borrow your camera tripod.",
+      "exp": "Mẫu câu nhờ vả lịch sự trong tiếng Anh Mỹ: 'I was hoping to + V nguyên mẫu' → 'I was hoping to borrow your camera tripod'.",
+      "trans": "Mình định nhờ mượn chân máy ảnh của cậu một chút.",
+      "tip": "Từ 'tripod' (chân máy ảnh) mở nguyên âm /ɑː/ ở âm hai và nhấn âm 1: /ˈtraɪpɑːd/ (2 âm tiết). Từ 'was' đọc lướt /wəz/."
+    },
+    {
+      "id": "pac_order_0416",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "background_scene",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "testing",
+        "wireless",
+        "sound",
+        "was",
+        "Huy",
+        "mics"
+      ],
+      "a": "Huy was testing wireless sound mics.",
+      "exp": "Câu khẳng định quá khứ tiếp diễn gọn gàng: 'Huy was testing wireless sound mics'. Tính từ 'wireless' đứng trước cụm danh từ 'sound mics'.",
+      "trans": "Huy đang kiểm tra mấy chiếc micro thu âm không dây."
+    },
+    {
+      "id": "pac_order_0417",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "negative_form",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "playing",
+        "cafe",
+        "the",
+        "wasn't",
+        "night",
+        "last",
+        "jazz"
+      ],
+      "a": "The cafe wasn't playing jazz last night.",
+      "altAnswers": [
+        "Last night, the cafe wasn't playing jazz."
+      ],
+      "exp": "Phủ định số ít: 'The cafe wasn't playing jazz last night'. Cụm thời gian 'Last night,' có thể đặt ở đầu hoặc cuối câu.",
+      "trans": "Tối qua quán cà phê không mở nhạc jazz.",
+      "tip": "Từ 'cafe' (quán cà phê) trong tiếng Anh Mỹ giữ âm /eɪ/ ở âm cuối và nhấn âm 2: /kæˈfeɪ/ (2 âm tiết)."
+    },
+    {
+      "id": "pac_order_0418",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "polite_soft_request",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "club",
+        "wondering",
+        "pottery",
+        "about",
+        "were",
+        "joining",
+        "we",
+        "the"
+      ],
+      "a": "We were wondering about joining the pottery club.",
+      "exp": "Mẫu mở lời lịch sự 'We were wondering about + V-ing' dùng để hỏi thăm nhẹ nhàng về việc tham gia câu lạc bộ gốm.",
+      "trans": "Tụi mình đang muốn hỏi thăm về việc tham gia câu lạc bộ làm gốm."
+    },
+    {
+      "id": "pac_order_0419",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "specific_past_time",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "sorting",
+        "stamps",
+        "at",
+        "old",
+        "Dad",
+        "eight",
+        "was",
+        "postage"
+      ],
+      "a": "Dad was sorting old postage stamps at eight.",
+      "altAnswers": [
+        "At eight, Dad was sorting old postage stamps."
+      ],
+      "exp": "Trật tự chuẩn: 'Dad was sorting + old postage stamps + at eight'. Có thể đảo 'At eight,' lên đầu câu để nhấn mạnh mốc giờ.",
+      "trans": "Lúc tám giờ, bố đang phân loại những con tem bưu chính cũ.",
+      "tip": "Từ 'sorting' (đang phân loại) trong tiếng Anh Mỹ có flap-T /ɾ/ sau /r/ trước nguyên âm không nhấn và nhấn âm 1: /ˈsɔːrɾɪŋ/ (2 âm tiết)."
+    },
+    {
+      "id": "pac_order_0420",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "wh_question",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "sketching",
+        "where",
+        "muralists",
+        "were",
+        "Saturday",
+        "on",
+        "local",
+        "?"
+      ],
+      "a": "Where were local muralists sketching on Saturday?",
+      "exp": "Câu hỏi Wh- quá khứ tiếp diễn: 'Where + were + local muralists + sketching + on Saturday?'.",
+      "trans": "Các họa sĩ vẽ tranh tường địa phương đang phác thảo ở đâu vào hôm thứ Bảy thế?"
+    },
+    {
+      "id": "pac_order_0421",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "yn_question",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "filming",
+        "freshmen",
+        "short",
+        "were",
+        "Friday",
+        "comedies",
+        "last",
+        "?"
+      ],
+      "a": "Were freshmen filming short comedies last Friday?",
+      "exp": "Câu hỏi Yes/No với chủ ngữ số nhiều 'freshmen' (sinh viên năm nhất): 'Were freshmen filming short comedies last Friday?'.",
+      "trans": "Thứ Sáu tuần trước các bạn sinh viên năm nhất có đang quay phim hài ngắn không?",
+      "tip": "Từ 'comedies' (các phim/vở hài) trong tiếng Anh Mỹ mở nguyên âm /ɑː/ ở âm đầu, giữ rõ /d/ sau âm nhẹ /ə/ và nhấn âm 1: /ˈkɑːmədiz/ (3 âm tiết)."
+    },
+    {
+      "id": "pac_order_0422",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "background_scene",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "burning",
+        "cinnamon",
+        "were",
+        "two",
+        "candles",
+        "near",
+        "the",
+        "window"
+      ],
+      "a": "Two cinnamon candles were burning near the window.",
+      "altAnswers": [
+        "Near the window, two cinnamon candles were burning."
+      ],
+      "exp": "Cảnh nền ấm cúng ở quá khứ tiếp diễn: 'Two cinnamon candles were burning near the window'. Cụm nơi chốn 'Near the window,' có thể đưa lên đầu câu.",
+      "trans": "Hai cây nến mùi quế đang cháy gần khung cửa sổ."
+    },
+    {
+      "id": "pac_order_0423",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "interrupted_when",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "power",
+        "pie",
+        "when",
+        "Mom",
+        "pumpkin",
+        "was",
+        "flickered",
+        "baking",
+        "the"
+      ],
+      "a": "Mom was baking pumpkin pie when the power flickered.",
+      "altAnswers": [
+        "When the power flickered, Mom was baking pumpkin pie."
+      ],
+      "exp": "Hành động nền 'Mom was baking pumpkin pie' bị sự cố 'when the power flickered' (điện chập chờn) cắt ngang. Đảo mệnh đề 'When' lên đầu câu thì thêm dấu phẩy.",
+      "trans": "Mẹ đang nướng bánh bí ngô thì điện chập chờn.",
+      "tip": "Từ 'flickered' (nhấp nháy/chập chờn) cuộn đuôi /ərd/ và nhấn âm 1: /ˈflɪkərd/ (2 âm tiết)."
+    },
+    {
+      "id": "pac_order_0424",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "interrupted_while",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "we",
+        "started",
+        "while",
+        "were",
+        "picnicking",
+        "rain",
+        "cold",
+        "outside"
+      ],
+      "a": "Cold rain started while we were picnicking outside.",
+      "altAnswers": [
+        "While we were picnicking outside, cold rain started.",
+        "Cold rain started outside while we were picnicking.",
+        "While we were picnicking, cold rain started outside."
+      ],
+      "exp": "Sự việc bất ngờ 'Cold rain started' (quá khứ đơn) xảy ra trong lúc 'while we were picnicking outside' (quá khứ tiếp diễn). Nhớ chính tả 'picnic' thêm 'k' thành 'picnicking'.",
+      "trans": "Trời bắt đầu mưa lạnh trong lúc tụi mình đang dã ngoại ngoài trời."
+    },
+    {
+      "id": "pac_order_0425",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "interrupted_when",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "uploading",
+        "crashed",
+        "was",
+        "photos",
+        "concert",
+        "when",
+        "site",
+        "Vy",
+        "the"
+      ],
+      "a": "Vy was uploading concert photos when the site crashed.",
+      "altAnswers": [
+        "When the site crashed, Vy was uploading concert photos."
+      ],
+      "exp": "Hành động đang tải ảnh buổi hòa nhạc ('Vy was uploading concert photos') bị trang web sập ('when the site crashed') cắt ngang.",
+      "trans": "Vy đang tải ảnh buổi hòa nhạc lên thì trang web bị sập.",
+      "tip": "Từ 'concert' (buổi hòa nhạc) trong tiếng Anh Mỹ mở nguyên âm /ɑː/ ở âm đầu, cuộn /ərt/ và nhấn âm 1: /ˈkɑːnsərt/ (2 âm tiết)."
+    },
+    {
+      "id": "pac_order_0426",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "polite_soft_request",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "wondering",
+        "if",
+        "you",
+        "gold",
+        "was",
+        "carried",
+        "I",
+        "ribbon"
+      ],
+      "a": "I was wondering if you carried gold ribbon.",
+      "exp": "Lời hỏi mua hàng lịch sự dùng quá khứ tiếp diễn kèm lùi thì nhẹ: 'I was wondering if you carried gold ribbon' (không biết tiệm mình có bán ruy-băng vàng không).",
+      "trans": "Mình muốn hỏi không biết bên tiệm có bán dây ruy-băng màu vàng không."
+    },
+    {
+      "id": "pac_order_0427",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "interrupted_while",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "while",
+        "boarded",
+        "watching",
+        "was",
+        "trailers",
+        "passengers",
+        "movie",
+        "Dat"
+      ],
+      "a": "Passengers boarded while Dat was watching movie trailers.",
+      "altAnswers": [
+        "While Dat was watching movie trailers, passengers boarded."
+      ],
+      "exp": "Cấu trúc 'quá khứ đơn + while + quá khứ tiếp diễn': 'Passengers boarded while Dat was watching movie trailers'. Có thể đảo mệnh đề 'While' ra trước kèm dấu phẩy.",
+      "trans": "Hành khách lên máy bay trong lúc Đạt đang xem trailer phim.",
+      "tip": "Từ 'trailers' (đoạn giới thiệu phim) cuộn đuôi /ərz/ và nhấn âm 1: /ˈtreɪlərz/ (2 âm tiết)."
+    },
+    {
+      "id": "pac_order_0428",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "interrupted_when",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "paused",
+        "shuffling",
+        "trivia",
+        "we",
+        "cards",
+        "when",
+        "music",
+        "the",
+        "were"
+      ],
+      "a": "We were shuffling trivia cards when the music paused.",
+      "altAnswers": [
+        "When the music paused, we were shuffling trivia cards."
+      ],
+      "exp": "Hành động nền 'We were shuffling trivia cards' bị tiếng nhạc ngừng đột ngột ('when the music paused') làm gián đoạn.",
+      "trans": "Tụi mình đang xáo thẻ câu hỏi đố vui thì nhạc tạm dừng."
+    },
+    {
+      "id": "pac_order_0429",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "subject_verb_agreement",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "studio",
+        "stretching",
+        "everybody",
+        "before",
+        "was",
+        "class",
+        "dance",
+        "inside",
+        "the"
+      ],
+      "a": "Everybody inside the studio was stretching before dance class.",
+      "altAnswers": [
+        "Before dance class, everybody inside the studio was stretching.",
+        "Everybody was stretching inside the studio before dance class.",
+        "Before dance class, everybody was stretching inside the studio.",
+        "Everybody inside the dance studio was stretching before class.",
+        "Before class, everybody inside the dance studio was stretching.",
+        "Everybody was stretching inside the dance studio before class.",
+        "Before class, everybody was stretching inside the dance studio.",
+        "Inside the studio, everybody was stretching before dance class.",
+        "Inside the dance studio, everybody was stretching before class.",
+        "Everybody was stretching before dance class inside the studio.",
+        "Everybody was stretching before class inside the dance studio."
+      ],
+      "exp": "Đại từ bất định 'Everybody' luôn chia động từ số ít 'was stretching'. Cụm nơi chốn 'inside the studio' và thời gian 'before dance class' có thể đứng ở các vị trí linh hoạt.",
+      "trans": "Mọi người trong phòng tập đều đang giãn cơ trước lớp nhảy.",
+      "tip": "Từ 'studio' (phòng tập/phòng thu) trong tiếng Anh Mỹ đọc /uː/ rõ (không thêm /j/ như Anh Anh) và nhấn âm 1: /ˈstuːdioʊ/ (3 âm tiết)."
+    },
+    {
+      "id": "pac_order_0430",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "parallel_actions",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "while",
+        "was",
+        "roasting",
+        "were",
+        "toddlers",
+        "Uncle",
+        "chestnuts",
+        "chasing",
+        "bubbles",
+        "Nam"
+      ],
+      "a": "Uncle Nam was roasting chestnuts while toddlers were chasing bubbles.",
+      "altAnswers": [
+        "While toddlers were chasing bubbles, Uncle Nam was roasting chestnuts.",
+        "Toddlers were chasing bubbles while Uncle Nam was roasting chestnuts.",
+        "While Uncle Nam was roasting chestnuts, toddlers were chasing bubbles."
+      ],
+      "exp": "Hai hoạt động song song trong bữa sum họp dùng quá khứ tiếp diễn nối bằng 'while'. Chú ý chia số ít 'Uncle Nam was roasting' và số nhiều 'toddlers were chasing'.",
+      "trans": "Chú Nam đang rang hạt dẻ trong lúc các bé nhỏ đang đuổi bắt bong bóng xà phòng."
+    },
+    {
+      "id": "pac_order_0431",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "background_scene",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "glowing",
+        "string",
+        "warm",
+        "were",
+        "lights",
+        "above",
+        "courtyard",
+        "wedding",
+        "the"
+      ],
+      "a": "Warm string lights were glowing above the wedding courtyard.",
+      "altAnswers": [
+        "Above the wedding courtyard, warm string lights were glowing."
+      ],
+      "exp": "Câu tả khung cảnh nền đám cưới: 'Warm string lights were glowing above the wedding courtyard'. Có thể đưa 'Above the wedding courtyard,' lên đầu câu.",
+      "trans": "Những dây đèn ánh sáng ấm áp đang tỏa sáng phía trên sân tổ chức tiệc cưới.",
+      "tip": "Từ 'courtyard' (khoảng sân trong) cuộn rõ cả hai âm /ɔːr/ và /ɑːr/, nhấn âm 1: /ˈkɔːrtjɑːrd/ (2 âm tiết)."
+    },
+    {
+      "id": "pac_order_0432",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "interrupted_when",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "closing",
+        "browsing",
+        "comic",
+        "was",
+        "Lan",
+        "rang",
+        "books",
+        "when",
+        "bell",
+        "the"
+      ],
+      "a": "Lan was browsing comic books when the closing bell rang.",
+      "altAnswers": [
+        "When the closing bell rang, Lan was browsing comic books."
+      ],
+      "exp": "Hành động xem truyện tranh ('Lan was browsing comic books') bị tiếng chuông đóng cửa ('when the closing bell rang') cắt ngang.",
+      "trans": "Lan đang xem truyện tranh thì chuông báo đóng cửa reo lên."
+    },
+    {
+      "id": "pac_order_0433",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "polite_soft_request",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "check",
+        "to",
+        "were",
+        "guitar",
+        "hoping",
+        "we",
+        "our",
+        "case",
+        "free",
+        "for"
+      ],
+      "a": "We were hoping to check our guitar case for free.",
+      "exp": "Mẫu đề nghị lịch sự ở quầy sân bay: 'We were hoping to + V' ('check' là ký gửi hành lý, 'for free' là miễn phí).",
+      "trans": "Tụi mình đang hy vọng có thể ký gửi hộp đàn guitar miễn phí.",
+      "tip": "Từ 'guitar' (đàn guitar) cuộn rõ /ɑːr/ ở âm cuối, KHÔNG flap chữ 't' vì âm hai mang trọng âm: /ɡɪˈtɑːr/ (2 âm tiết)."
+    },
+    {
+      "id": "pac_order_0434",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "subject_verb_agreement",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "nobody",
+        "midnight",
+        "sleeping",
+        "before",
+        "was",
+        "on",
+        "Tet",
+        "Eve"
+      ],
+      "a": "Nobody was sleeping before midnight on Tet Eve.",
+      "altAnswers": [
+        "On Tet Eve, nobody was sleeping before midnight.",
+        "Before midnight on Tet Eve, nobody was sleeping.",
+        "On Tet Eve before midnight, nobody was sleeping.",
+        "Before midnight, nobody was sleeping on Tet Eve.",
+        "Nobody was sleeping on Tet Eve before midnight."
+      ],
+      "exp": "Đại từ phủ định 'Nobody' luôn đi với động từ số ít khẳng định ('was sleeping', KHÔNG dùng 'wasn't').",
+      "trans": "Vào đêm giao thừa Tết, chẳng ai đi ngủ trước nửa đêm cả."
+    },
+    {
+      "id": "pac_order_0435",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "wh_question",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "why",
+        "cheering",
+        "were",
+        "early",
+        "so",
+        "fans",
+        "before",
+        "curtain",
+        "call",
+        "?"
+      ],
+      "a": "Why were fans cheering so early before curtain call?",
+      "exp": "Câu hỏi Wh- quá khứ tiếp diễn: 'Why + were + fans + cheering + so early + before curtain call?'. Cụm 'curtain call' chỉ màn cúi chào khán giả cuối vở diễn.",
+      "trans": "Sao người hâm mộ lại reo hò sớm thế trước màn chào khán giả vậy?",
+      "tip": "Trong câu hỏi 'Why were fans cheering?', từ 'were' đọc lướt dạng nhẹ /wər/. Từ 'early' cuộn nguyên âm /ɜːr/ và nhấn âm 1: /ˈɜːrli/ (2 âm tiết)."
+    },
+    {
+      "id": "pac_order_0436",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "interrupted_while",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "dropped",
+        "spoon",
+        "while",
+        "tasting",
+        "a",
+        "was",
+        "gravy",
+        "Ben",
+        "wooden",
+        "he"
+      ],
+      "a": "Ben dropped a wooden spoon while he was tasting gravy.",
+      "altAnswers": [
+        "While he was tasting gravy, Ben dropped a wooden spoon.",
+        "He dropped a wooden spoon while Ben was tasting gravy.",
+        "While Ben was tasting gravy, he dropped a wooden spoon."
+      ],
+      "exp": "Sự việc bất ngờ 'dropped a wooden spoon' (quá khứ đơn) cắt ngang hành động đang làm 'while he was tasting gravy' (quá khứ tiếp diễn). Nhớ thêm dấu phẩy khi đảo mệnh đề 'While' lên đầu câu.",
+      "trans": "Ben làm rơi chiếc thìa gỗ trong lúc cậu ấy đang nếm thử nước sốt."
+    },
+    {
+      "id": "pac_order_0437",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "negative_form",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "during",
+        "headsets",
+        "weren't",
+        "runners",
+        "using",
+        "holiday",
+        "the",
+        "parade"
+      ],
+      "a": "Runners weren't using headsets during the holiday parade.",
+      "altAnswers": [
+        "During the holiday parade, runners weren't using headsets."
+      ],
+      "exp": "Phủ định số nhiều 'Runners weren't using' + 'headsets' + 'during the holiday parade'.",
+      "trans": "Những người chạy bộ không dùng tai nghe trong buổi diễu hành ngày lễ.",
+      "tip": "Từ 'headsets' (tai nghe chụp đầu) có nguyên âm /ɛ/ rõ ở cả hai âm tiết và nhấn âm 1: /ˈhɛdsɛts/ (2 âm tiết)."
+    },
+    {
+      "id": "pac_order_0438",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "interrupted_when",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "arrived",
+        "watercolor",
+        "when",
+        "Chi",
+        "rinsing",
+        "was",
+        "brushes",
+        "guests",
+        "dinner"
+      ],
+      "a": "Chi was rinsing watercolor brushes when dinner guests arrived.",
+      "altAnswers": [
+        "When dinner guests arrived, Chi was rinsing watercolor brushes."
+      ],
+      "exp": "Hành động nền 'Chi was rinsing watercolor brushes' bị khách ăn tối tới ('when dinner guests arrived') cắt ngang.",
+      "trans": "Chi đang rửa mấy cây cọ màu nước thì khách mời ăn tối tới."
+    },
+    {
+      "id": "pac_order_0439",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "parallel_actions",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "while",
+        "was",
+        "stagehands",
+        "were",
+        "spotlights",
+        "adjusting",
+        "reading",
+        "poetry",
+        "Nina"
+      ],
+      "a": "Nina was reading poetry while stagehands were adjusting spotlights.",
+      "altAnswers": [
+        "While stagehands were adjusting spotlights, Nina was reading poetry.",
+        "Stagehands were adjusting spotlights while Nina was reading poetry.",
+        "While Nina was reading poetry, stagehands were adjusting spotlights."
+      ],
+      "exp": "Hai hành động chuẩn bị sân khấu diễn ra song song nối bằng 'while': 'Nina was reading poetry' (số ít) và 'stagehands were adjusting spotlights' (số nhiều).",
+      "trans": "Nina đang đọc thơ trong lúc các nhân viên hậu đài đang chỉnh đèn sân khấu.",
+      "tip": "Từ 'poetry' (thơ ca) đọc đủ 3 âm tiết trong tiếng Anh Mỹ và nhấn âm 1: /ˈpoʊətri/ (3 âm tiết)."
+    },
+    {
+      "id": "pac_order_0440",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "polite_soft_request",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "reschedule",
+        "podcast",
+        "was",
+        "Friday's",
+        "I",
+        "hoping",
+        "to",
+        "interview"
+      ],
+      "a": "I was hoping to reschedule Friday's podcast interview.",
+      "exp": "Cách đề nghị dời lịch rất lịch sự trong công việc: 'I was hoping to reschedule + Friday's podcast interview'.",
+      "trans": "Mình định xin phép dời lịch buổi phỏng vấn podcast hôm thứ Sáu."
+    },
+    {
+      "id": "pac_order_0441",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "interrupted_when",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "captioning",
+        "we",
+        "when",
+        "were",
+        "froze",
+        "short",
+        "the",
+        "films",
+        "laptop"
+      ],
+      "a": "We were captioning short films when the laptop froze.",
+      "altAnswers": [
+        "When the laptop froze, we were captioning short films."
+      ],
+      "exp": "Hoạt động làm phụ đề ('We were captioning short films') đang diễn ra thì máy tính bị treo ('when the laptop froze').",
+      "trans": "Tụi mình đang làm phụ đề cho mấy bộ phim ngắn thì máy tính xách tay bị treo.",
+      "tip": "Từ 'captioning' (đang làm phụ đề) mở nguyên âm /æ/, âm /ʃən/ nhẹ và nhấn âm 1: /ˈkæpʃənɪŋ/ (3 âm tiết)."
+    },
+    {
+      "id": "pac_order_0442",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "subject_verb_agreement",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "sampling",
+        "line",
+        "tarts",
+        "of",
+        "a",
+        "guests",
+        "pecan",
+        "was",
+        "warm"
+      ],
+      "a": "A line of guests was sampling warm pecan tarts.",
+      "exp": "Chủ ngữ chính là danh từ số ít 'A line' (một hàng), không phải 'guests' sau giới từ 'of', nên chia 'was sampling'.",
+      "trans": "Một hàng khách đang nếm thử bánh tart hồ đào ấm nóng."
+    },
+    {
+      "id": "pac_order_0443",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "annoying_habit_always",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "always",
+        "drummer",
+        "skipping",
+        "the",
+        "during",
+        "was",
+        "rehearsal",
+        "warm-ups",
+        "parade"
+      ],
+      "a": "The parade drummer was always skipping warm-ups during rehearsal.",
+      "altAnswers": [
+        "During rehearsal, the parade drummer was always skipping warm-ups.",
+        "The drummer was always skipping warm-ups during parade rehearsal.",
+        "During parade rehearsal, the drummer was always skipping warm-ups."
+      ],
+      "exp": "Cấu trúc phàn nàn thói quen cũ: 'was always + V-ing' ('always' đứng giữa 'was' và 'skipping'). Từ 'parade' có thể bổ nghĩa cho 'drummer' hoặc 'rehearsal'.",
+      "trans": "Tay trống diễu hành cứ luôn bỏ qua phần khởi động trong lúc tập luyện.",
+      "tip": "Từ 'drummer' (tay trống) có nguyên âm /ʌ/, đuôi cuộn /ər/ và nhấn âm 1: /ˈdrʌmər/ (2 âm tiết)."
+    },
+    {
+      "id": "pac_order_0444",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "parallel_actions",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "were",
+        "sculpting",
+        "funny",
+        "masks",
+        "seniors",
+        "while",
+        "was",
+        "glazing",
+        "our",
+        "bowls",
+        "teacher"
+      ],
+      "a": "Seniors were sculpting funny masks while our teacher was glazing bowls.",
+      "altAnswers": [
+        "While our teacher was glazing bowls, seniors were sculpting funny masks.",
+        "Our teacher was glazing bowls while seniors were sculpting funny masks.",
+        "While seniors were sculpting funny masks, our teacher was glazing bowls."
+      ],
+      "exp": "Hai hành động song song trong xưởng mỹ thuật nối bằng 'while'. Lưu ý 'seniors were sculpting' (số nhiều) và 'our teacher was glazing' (số ít).",
+      "trans": "Các anh chị năm cuối đang nặn những chiếc mặt nạ ngộ nghĩnh trong lúc thầy giáo đang tráng men bát gốm."
+    },
+    {
+      "id": "pac_order_0445",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "annoying_habit_always",
+      "context": "daily_life",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "always",
+        "pausing",
+        "roommate",
+        "was",
+        "my",
+        "scenes",
+        "during",
+        "dramatic",
+        "movies"
+      ],
+      "a": "My roommate was always pausing movies during dramatic scenes.",
+      "altAnswers": [
+        "During dramatic scenes, my roommate was always pausing movies."
+      ],
+      "exp": "Mẫu 'was always + V-ing' bày tỏ sự bực bội về thói quen lặp lại trong quá khứ: 'My roommate was always pausing movies during dramatic scenes'.",
+      "trans": "Bạn cùng phòng cũ của mình cứ luôn bấm tạm dừng phim đúng lúc cảnh gay cấn.",
+      "tip": "Từ 'dramatic' (kịch tính) trong tiếng Anh Mỹ có flap-T /ɾ/ giữa hai nguyên âm và nhấn âm 2: /drəˈmæɾɪk/ (3 âm tiết)."
+    },
+    {
+      "id": "pac_order_0446",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "interrupted_while",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "dropped",
+        "silver",
+        "confetti",
+        "while",
+        "the",
+        "playing",
+        "band",
+        "jazz",
+        "was",
+        "its",
+        "encore"
+      ],
+      "a": "Silver confetti dropped while the jazz band was playing its encore.",
+      "altAnswers": [
+        "While the jazz band was playing its encore, silver confetti dropped."
+      ],
+      "exp": "Sự kiện 'Silver confetti dropped' (pháo giấy bạc rơi xuống — quá khứ đơn) xảy ra trong lúc 'while the jazz band was playing its encore' (quá khứ tiếp diễn).",
+      "trans": "Pháo giấy màu bạc rơi xuống trong lúc ban nhạc jazz đang chơi tiết mục diễn thêm.",
+      "tip": "Từ 'confetti' (pháo giấy) trong tiếng Anh Mỹ có nguyên âm /ɛ/ rõ, flap-T /ɾ/ giữa hai nguyên âm và nhấn âm 2: /kənˈfɛɾi/ (3 âm tiết)."
+    },
+    {
+      "id": "pac_order_0447",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "background_scene",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "drifting",
+        "paper",
+        "downriver",
+        "beneath",
+        "were",
+        "hundreds",
+        "of",
+        "boats",
+        "golden",
+        "lanterns"
+      ],
+      "a": "Hundreds of paper boats were drifting downriver beneath golden lanterns.",
+      "altAnswers": [
+        "Beneath golden lanterns, hundreds of paper boats were drifting downriver.",
+        "Hundreds of golden boats were drifting downriver beneath paper lanterns.",
+        "Beneath paper lanterns, hundreds of golden boats were drifting downriver."
+      ],
+      "exp": "Cụm 'Hundreds of + danh từ số nhiều' chia động từ số nhiều 'were drifting'. Câu tạo bối cảnh lễ hội hoa đăng sống động bên bờ sông.",
+      "trans": "Hàng trăm chiếc thuyền giấy đang trôi xuôi dòng bên dưới những chiếc đèn lồng ánh vàng.",
+      "tip": "Từ 'beneath' (bên dưới) có nguyên âm dài /iː/, âm 'th' vô thanh /θ/ và nhấn âm 2: /bɪˈniːθ/ (2 âm tiết)."
+    },
+    {
+      "id": "pac_order_0448",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "polite_soft_request",
+      "context": "family_friends",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "whether",
+        "I",
+        "wondering",
+        "was",
+        "could",
+        "host",
+        "you",
+        "Sunday's",
+        "birthday",
+        "brunch"
+      ],
+      "a": "I was wondering whether you could host Sunday's birthday brunch.",
+      "exp": "Lời nhờ vả lịch sự gián tiếp dùng 'I was wondering whether + S + could + V' (KHÔNG đảo 'could' lên trước 'you'!).",
+      "trans": "Mình muốn hỏi xem liệu cậu có thể làm chủ nhà cho bữa tiệc sinh nhật sáng muộn Chủ nhật này không."
+    },
+    {
+      "id": "pac_order_0449",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "annoying_habit_always",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "constantly",
+        "checking",
+        "ticket",
+        "our",
+        "guide",
+        "tour",
+        "was",
+        "times",
+        "museum"
+      ],
+      "a": "Our tour guide was constantly checking museum ticket times.",
+      "altAnswers": [
+        "Our museum tour guide was constantly checking ticket times."
+      ],
+      "exp": "Trạng từ 'constantly' đứng giữa 'was' và 'checking' để nhấn mạnh hành động lặp đi lặp lại trong chuyến tham quan ('Our tour guide was constantly checking museum ticket times').",
+      "trans": "Hướng dẫn viên du lịch của tụi mình lúc đó cứ liên tục kiểm tra giờ vé vào bảo tàng.",
+      "tip": "Từ 'museum' (bảo tàng) nhấn âm 2, giữ nguyên âm /iː/ rõ và đọc đủ 3 âm tiết: /mjuːˈziːəm/ (3 âm tiết)."
+    },
+    {
+      "id": "pac_order_0450",
+      "type": "order",
+      "tag": "past_cont",
+      "subskill": "subject_verb_agreement",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "neither",
+        "gift",
+        "downstairs",
+        "was",
+        "of",
+        "counters",
+        "the",
+        "still",
+        "returns",
+        "accepting"
+      ],
+      "a": "Neither of the downstairs counters was still accepting gift returns.",
+      "altAnswers": [
+        "Neither of the counters downstairs was still accepting gift returns.",
+        "Neither of the downstairs gift counters was still accepting returns.",
+        "Neither of the gift counters downstairs was still accepting returns.",
+        "Neither of the counters was still accepting gift returns downstairs.",
+        "Neither of the gift counters was still accepting returns downstairs.",
+        "Downstairs, neither of the counters was still accepting gift returns.",
+        "Downstairs, neither of the gift counters was still accepting returns."
+      ],
+      "exp": "Cụm 'Neither of the + danh từ số nhiều' chia động từ số ít 'was' ở dạng khẳng định (vì 'neither' đã mang nghĩa phủ định). Trạng từ 'still' đứng giữa 'was' và 'accepting'.",
+      "trans": "Cả hai quầy tầng dưới đều không còn nhận đổi trả quà nữa.",
+      "tip": "Từ 'counters' (các quầy) trong tiếng Anh Mỹ giữ rõ /t/ sau /n/ (KHÔNG flap), cuộn đuôi /ərz/ và nhấn âm 1: /ˈkaʊntərz/ (2 âm tiết)."
     }
   ]
 }

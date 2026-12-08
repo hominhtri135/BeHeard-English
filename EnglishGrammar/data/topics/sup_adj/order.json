@@ -10083,6 +10083,1206 @@
       "exp": "Trạng từ 'neatly' (gọn gàng, nắn nót) bổ nghĩa cho động từ 'writes' -> 'the most neatly'. Cụm 'of three roommates' đặt đầu hoặc cuối câu đều tự nhiên.",
       "trans": "Trong ba bạn cùng phòng, Vy viết chữ gọn gàng nhất.",
       "tip": "Từ 'neatly' (/ˈniːtli/, 2 âm tiết, 'gọn gàng') kéo dài nguyên âm /iː/ và chặn nhẹ âm /t/ trước /l/."
+    },
+    {
+      "id": "sup_order_0401",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "short_est",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "baked",
+        "ginger",
+        "the",
+        "Lan",
+        "crispest",
+        "cookies",
+        "yesterday"
+      ],
+      "a": "Lan baked the crispest ginger cookies yesterday.",
+      "altAnswers": [
+        "Yesterday, Lan baked the crispest ginger cookies."
+      ],
+      "exp": "Tính từ 1 âm tiết 'crisp' (giòn rụm) thêm '-est' cùng 'the' -> 'the crispest ginger cookies'. Trạng từ 'yesterday' đứng đầu hoặc cuối câu đều đúng.",
+      "trans": "Hôm qua Lan đã nướng những chiếc bánh quy gừng giòn rụm nhất.",
+      "tip": "Từ 'crispest' (/ˈkrɪspɪst/, 2 âm tiết, 'giòn nhất') bật rõ cụm /kr/ đầu từ và /sp/ trước /ɪst/."
+    },
+    {
+      "id": "sup_order_0402",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "short_est",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "loudest",
+        "encore",
+        "cheered",
+        "fans",
+        "tonight",
+        "for",
+        "the"
+      ],
+      "a": "Fans cheered for the loudest encore tonight.",
+      "altAnswers": [
+        "Tonight, fans cheered for the loudest encore.",
+        "Fans cheered tonight for the loudest encore."
+      ],
+      "exp": "Cấu trúc 'cheer for + N'; tính từ ngắn 'loud' tạo so sánh nhất 'the loudest encore' (màn hát thêm vang dội nhất).",
+      "trans": "Tối nay khán giả đã reo hò cho màn hát thêm vang dội nhất."
+    },
+    {
+      "id": "sup_order_0403",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "short_est",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "took",
+        "shuttle",
+        "Owen",
+        "festival",
+        "quickest",
+        "downtown",
+        "the"
+      ],
+      "a": "Owen took the quickest festival shuttle downtown.",
+      "altAnswers": [
+        "Downtown, Owen took the quickest festival shuttle.",
+        "Owen took the quickest downtown festival shuttle."
+      ],
+      "exp": "Tính từ 1 âm tiết 'quick' (nhanh) tạo so sánh nhất 'the quickest' đứng trước cụm danh từ 'festival shuttle'.",
+      "trans": "Owen đã bắt chuyến xe trung chuyển lễ hội nhanh nhất vào trung tâm.",
+      "tip": "Từ 'quickest' (/ˈkwɪkɪst/, 2 âm tiết, 'nhanh nhất') tròn môi ở âm /kw/ và nối /k/ sang /ɪst/."
+    },
+    {
+      "id": "sup_order_0404",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "short_est",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "Saturday",
+        "brought",
+        "lantern",
+        "brightest",
+        "parade",
+        "the"
+      ],
+      "a": "Saturday brought the brightest lantern parade.",
+      "exp": "Tính từ 1 âm tiết 'bright' (sáng rực) thêm '-est' -> 'the brightest lantern parade'.",
+      "trans": "Ngày thứ Bảy đã mang đến buổi diễu hành đèn lồng sáng rực nhất.",
+      "tip": "Từ 'brightest' (/ˈbraɪɾɪst/, 2 âm tiết, 'sáng nhất') thường vỗ âm 't' thành /ɾ/ trước đuôi /ɪst/."
+    },
+    {
+      "id": "sup_order_0405",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "silent_e_st",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "plays",
+        "purest",
+        "piano",
+        "the",
+        "notes",
+        "Ben"
+      ],
+      "a": "Ben plays the purest piano notes.",
+      "exp": "Tính từ 'pure' (trong trẻo) kết thúc bằng '-e' câm nên chỉ thêm '-st' -> 'the purest'.",
+      "trans": "Ben chơi những nốt piano trong trẻo nhất."
+    },
+    {
+      "id": "sup_order_0406",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "silent_e_st",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "rarest",
+        "bought",
+        "record",
+        "Chloe",
+        "the",
+        "vinyl"
+      ],
+      "a": "Chloe bought the rarest vinyl record.",
+      "exp": "Tính từ 'rare' (hiếm) có '-e' câm cuối từ -> chỉ thêm '-st' thành 'the rarest' trước 'vinyl record'.",
+      "trans": "Chloe đã mua chiếc đĩa than hiếm nhất.",
+      "tip": "Từ 'rarest' (/ˈrɛrɪst/, 2 âm tiết, 'hiếm nhất') đọc nguyên âm ngắn /ɛ/ trước /r/ và đuôi /ɪst/."
+    },
+    {
+      "id": "sup_order_0407",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "silent_e_st",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "cutest",
+        "costume",
+        "sewed",
+        "pumpkin",
+        "Aunt",
+        "Mai",
+        "the"
+      ],
+      "a": "Aunt Mai sewed the cutest pumpkin costume.",
+      "exp": "Tính từ 'cute' (dễ thương) tận cùng bằng '-e' câm -> thêm '-st' thành 'the cutest'.",
+      "trans": "Dì Mai đã may bộ đồ hóa trang bí ngô dễ thương nhất.",
+      "tip": "Từ 'cutest' (/ˈkjuːɾɪst/, 2 âm tiết, 'dễ thương nhất') chèn âm bán nguyên âm /j/ sau /k/ và vỗ 't' thành /ɾ/."
+    },
+    {
+      "id": "sup_order_0408",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "silent_e_st",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "drew",
+        "sketch",
+        "Huy",
+        "strangest",
+        "comic",
+        "the"
+      ],
+      "a": "Huy drew the strangest comic sketch.",
+      "exp": "Tính từ 'strange' (kỳ lạ) có '-e' câm nên chỉ thêm '-st' -> 'the strangest'.",
+      "trans": "Huy đã vẽ bức phác thảo truyện tranh kỳ lạ nhất."
+    },
+    {
+      "id": "sup_order_0409",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "cvc_double",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "designed",
+        "poster",
+        "the",
+        "slimmest",
+        "Nora",
+        "holiday",
+        "frame"
+      ],
+      "a": "Nora designed the slimmest holiday poster frame.",
+      "exp": "Tính từ CVC 1 âm tiết 'slim' (mảnh, gọn) gấp đôi 'm' trước '-est' -> 'the slimmest'.",
+      "trans": "Nora đã thiết kế khung áp phích dịp lễ mảnh gọn nhất.",
+      "tip": "Từ 'slimmest' (/ˈslɪmɪst/, 2 âm tiết, 'mảnh nhất') đọc gọn cụm /sl/ và giữ nguyên âm ngắn /ɪ/."
+    },
+    {
+      "id": "sup_order_0410",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "cvc_double",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "drums",
+        "played",
+        "fittest",
+        "the",
+        "dancer",
+        "during",
+        "Tet"
+      ],
+      "a": "The fittest dancer played drums during Tet.",
+      "altAnswers": [
+        "During Tet, the fittest dancer played drums."
+      ],
+      "exp": "Tính từ CVC 1 âm tiết 'fit' (dẻo dai, khỏe khoắn) gấp đôi 't' -> 'the fittest dancer'. Cụm 'during Tet' đặt đầu hoặc cuối câu đều đúng.",
+      "trans": "Vũ công khỏe khoắn nhất đã đánh trống trong dịp Tết.",
+      "tip": "Từ 'fittest' (/ˈfɪɾɪst/, 2 âm tiết, 'khỏe khoắn nhất') biến 'tt' giữa hai nguyên âm thành âm vỗ /ɾ/."
+    },
+    {
+      "id": "sup_order_0411",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "cvc_double",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "reddest",
+        "photographed",
+        "leaves",
+        "maple",
+        "Noah",
+        "the",
+        "today"
+      ],
+      "a": "Noah photographed the reddest maple leaves today.",
+      "altAnswers": [
+        "Today, Noah photographed the reddest maple leaves."
+      ],
+      "exp": "Tính từ CVC 1 âm tiết 'red' (đỏ) gấp đôi 'd' trước '-est' -> 'the reddest'.",
+      "trans": "Hôm nay Noah đã chụp những chiếc lá phong đỏ rực nhất.",
+      "tip": "Từ 'reddest' (/ˈrɛdɪst/, 2 âm tiết, 'đỏ nhất') dùng nguyên âm ngắn /ɛ/ ở âm đầu 'RE-'."
+    },
+    {
+      "id": "sup_order_0412",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "cvc_double",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "picked",
+        "stage",
+        "the",
+        "dimmest",
+        "for",
+        "poetry",
+        "we",
+        "lights"
+      ],
+      "a": "We picked the dimmest stage lights for poetry.",
+      "altAnswers": [
+        "For poetry, we picked the dimmest stage lights."
+      ],
+      "exp": "Tính từ CVC 1 âm tiết 'dim' (dịu tối, mờ ảo) gấp đôi 'm' trước '-est' -> 'the dimmest stage lights'.",
+      "trans": "Chúng tôi đã chọn ánh đèn sân khấu dịu tối nhất cho buổi đọc thơ."
+    },
+    {
+      "id": "sup_order_0413",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "y_to_iest",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "picked",
+        "comedy",
+        "funniest",
+        "Tyler",
+        "Thanksgiving",
+        "for",
+        "the"
+      ],
+      "a": "Tyler picked the funniest comedy for Thanksgiving.",
+      "altAnswers": [
+        "For Thanksgiving, Tyler picked the funniest comedy."
+      ],
+      "exp": "Tính từ 2 âm tiết 'funny' (hài hước) đổi 'y' thành 'i' rồi thêm '-est' -> 'the funniest comedy'.",
+      "trans": "Tyler đã chọn bộ phim hài buồn cười nhất cho Lễ Tạ ơn.",
+      "tip": "Từ 'funniest' (/ˈfʌniɪst/, 3 âm tiết, 'hài hước nhất') dùng nguyên âm ngắn /ʌ/ và đuôi /ɪst/."
+    },
+    {
+      "id": "sup_order_0414",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "y_to_iest",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "visited",
+        "bookshop",
+        "coziest",
+        "downtown",
+        "Grace",
+        "the"
+      ],
+      "a": "Grace visited the coziest bookshop downtown.",
+      "altAnswers": [
+        "Downtown, Grace visited the coziest bookshop.",
+        "Grace visited the coziest downtown bookshop."
+      ],
+      "exp": "Tính từ 2 âm tiết 'cozy' (ấm cúng) đổi 'y' thành 'i' thêm '-est' -> 'the coziest bookshop'.",
+      "trans": "Grace đã ghé thăm hiệu sách ấm cúng nhất khu trung tâm.",
+      "tip": "Từ 'coziest' (/ˈkoʊziɪst/, 3 âm tiết, 'ấm cúng nhất') giữ âm đôi /oʊ/ rõ ở âm tiết đầu."
+    },
+    {
+      "id": "sup_order_0415",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "y_to_iest",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "that",
+        "plays",
+        "album",
+        "cafe",
+        "catchiest",
+        "jazz",
+        "the"
+      ],
+      "a": "That cafe plays the catchiest jazz album.",
+      "altAnswers": [
+        "That jazz cafe plays the catchiest album."
+      ],
+      "exp": "Tính từ 2 âm tiết 'catchy' (bắt tai) đổi 'y' thành 'i' thêm '-est' -> 'the catchiest'. Danh từ bổ nghĩa 'jazz' có thể đi với 'album' hoặc 'cafe'.",
+      "trans": "Quán cà phê đó mở album nhạc jazz bắt tai nhất."
+    },
+    {
+      "id": "sup_order_0416",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "y_to_iest",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "wittiest",
+        "daily",
+        "writes",
+        "Quynh",
+        "crossword",
+        "the",
+        "clues"
+      ],
+      "a": "Quynh writes the wittiest daily crossword clues.",
+      "altAnswers": [
+        "Quynh writes the wittiest crossword clues daily.",
+        "Daily, Quynh writes the wittiest crossword clues."
+      ],
+      "exp": "Tính từ 2 âm tiết 'witty' (hóm hỉnh) đổi 'y' thành 'i' thêm '-est' -> 'the wittiest'.",
+      "trans": "Quỳnh viết những gợi ý ô chữ hằng ngày hóm hỉnh nhất.",
+      "tip": "Từ 'wittiest' (/ˈwɪɾiɪst/, 3 âm tiết, 'hóm hỉnh nhất') vỗ nhẹ 'tt' thành /ɾ/ theo giọng Mỹ."
+    },
+    {
+      "id": "sup_order_0417",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "long_most",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "read",
+        "gripping",
+        "most",
+        "the",
+        "club",
+        "our",
+        "thriller"
+      ],
+      "a": "Our club read the most gripping thriller.",
+      "altAnswers": [
+        "The club read our most gripping thriller."
+      ],
+      "exp": "Tính từ đuôi '-ing' 'gripping' (lôi cuốn) dùng 'the most gripping'. Có thể đổi vị trí từ hạn định 'our' và 'the'.",
+      "trans": "Câu lạc bộ của chúng tôi đã đọc cuốn truyện giật gân lôi cuốn nhất.",
+      "tip": "Từ 'thriller' (/ˈθrɪlər/, 2 âm tiết, 'truyện/phim giật gân') giữ cụm /θr/ đầu từ và âm /r/ cuối."
+    },
+    {
+      "id": "sup_order_0418",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "long_most",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "the",
+        "creative",
+        "shared",
+        "video",
+        "most",
+        "greeting",
+        "Sam"
+      ],
+      "a": "Sam shared the most creative greeting video.",
+      "altAnswers": [
+        "Sam shared the most creative video greeting."
+      ],
+      "exp": "Tính từ dài 3 âm tiết 'creative' (sáng tạo) tạo so sánh nhất với 'the most' -> 'the most creative'. Cả 'greeting video' và 'video greeting' đều tự nhiên.",
+      "trans": "Sam đã chia sẻ video lời chúc sáng tạo nhất."
+    },
+    {
+      "id": "sup_order_0419",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "long_most",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "band",
+        "performed",
+        "the",
+        "halftime",
+        "colorful",
+        "most",
+        "show",
+        "that"
+      ],
+      "a": "That band performed the most colorful halftime show.",
+      "exp": "Tính từ 3 âm tiết 'colorful' (rực rỡ sắc màu) dùng 'the most colorful' trước cụm 'halftime show'.",
+      "trans": "Ban nhạc đó đã trình diễn tiết mục giữa giờ rực rỡ sắc màu nhất.",
+      "tip": "Từ 'colorful' (/ˈkʌlərfəl/, 3 âm tiết, 'sặc sỡ') giữ âm /ʌ/ ở âm đầu 'CO-' và có âm /r/ kiểu Mỹ."
+    },
+    {
+      "id": "sup_order_0420",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "irregular",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "flight",
+        "had",
+        "holiday",
+        "the",
+        "soundtrack",
+        "best",
+        "that"
+      ],
+      "a": "That holiday flight had the best soundtrack.",
+      "altAnswers": [
+        "That flight had the best holiday soundtrack."
+      ],
+      "exp": "Tính từ bất quy tắc 'good' có dạng so sánh nhất là 'the best' (hay nhất). Danh từ bổ nghĩa 'holiday' có thể đứng trước 'flight' hoặc 'soundtrack'.",
+      "trans": "Chuyến bay dịp lễ đó có danh sách nhạc phim hay nhất."
+    },
+    {
+      "id": "sup_order_0421",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "irregular",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "directed",
+        "indie",
+        "the",
+        "movie",
+        "Sofia",
+        "best"
+      ],
+      "a": "Sofia directed the best indie movie.",
+      "exp": "Tính từ bất quy tắc 'good' chuyển thành 'the best' trước cụm 'indie movie'.",
+      "trans": "Sofia đã đạo diễn bộ phim độc lập hay nhất.",
+      "tip": "Từ 'best' (/bɛst/, 1 âm tiết, 'hay nhất') dùng nguyên âm ngắn /ɛ/ và bật rõ đuôi /st/."
+    },
+    {
+      "id": "sup_order_0422",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "irregular",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "worst",
+        "radio",
+        "bought",
+        "Luke",
+        "vintage",
+        "the"
+      ],
+      "a": "Luke bought the worst vintage radio.",
+      "exp": "Tính từ bất quy tắc 'bad' (tệ) có dạng so sánh nhất là 'the worst'.",
+      "trans": "Luke đã mua chiếc đài cổ tệ nhất.",
+      "tip": "Từ 'worst' (/wɜːrst/, 1 âm tiết, 'tệ nhất') giữ nguyên âm /ɜːr/ kiểu Mỹ rõ trước /st/."
+    },
+    {
+      "id": "sup_order_0423",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "long_most",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "evening",
+        "October",
+        "wore",
+        "Halloween",
+        "Hannah",
+        "the",
+        "creative",
+        "most",
+        "costume",
+        "on",
+        "that"
+      ],
+      "a": "Hannah wore the most creative Halloween costume on that October evening.",
+      "altAnswers": [
+        "On that October evening, Hannah wore the most creative Halloween costume."
+      ],
+      "exp": "Tính từ 3 âm tiết 'creative' dùng 'the most creative'. Cụm giới từ chỉ thời gian 'on that October evening' đứng đầu hoặc cuối câu đều tự nhiên.",
+      "trans": "Hannah đã mặc bộ hóa trang Halloween sáng tạo nhất vào buổi tối tháng Mười đó.",
+      "tip": "Từ 'creative' (/kriˈeɪɾɪv/, 3 âm tiết, 'sáng tạo') nhấn âm hai '-EI-' và vỗ 't' thành /ɾ/."
+    },
+    {
+      "id": "sup_order_0424",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "irregular",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "fireworks",
+        "farthest",
+        "sat",
+        "at",
+        "booth",
+        "from",
+        "the",
+        "we",
+        "the"
+      ],
+      "a": "We sat at the farthest booth from the fireworks.",
+      "altAnswers": [
+        "We sat at the booth farthest from the fireworks."
+      ],
+      "exp": "Tính từ bất quy tắc 'far' -> 'the farthest' (xa nhất về khoảng cách); có thể đặt 'farthest' trước hoặc ngay sau 'booth' khi đi với 'from'.",
+      "trans": "Chúng tôi ngồi ở bàn ăn xa khu bắn pháo hoa nhất.",
+      "tip": "Từ 'farthest' (/ˈfɑːrðɪst/, 2 âm tiết, 'xa nhất') phát âm 'th' hữu thanh /ð/ rồi nối /ɪst/."
+    },
+    {
+      "id": "sup_order_0425",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "in_vs_of",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "in",
+        "Portland",
+        "runs",
+        "newest",
+        "the",
+        "Maya",
+        "bookshop"
+      ],
+      "a": "Maya runs the newest bookshop in Portland.",
+      "altAnswers": [
+        "In Portland, Maya runs the newest bookshop."
+      ],
+      "exp": "Dùng giới từ 'in' sau so sánh nhất trước tên thành phố số ít ('in Portland'). Cụm 'in Portland' có thể đặt đầu hoặc cuối câu.",
+      "trans": "Maya điều hành hiệu sách mới nhất ở Portland."
+    },
+    {
+      "id": "sup_order_0426",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "in_vs_of",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "brightest",
+        "all",
+        "Saturday's",
+        "four",
+        "was",
+        "of",
+        "the",
+        "parades"
+      ],
+      "a": "Of all four parades, Saturday's was the brightest.",
+      "altAnswers": [
+        "Saturday's was the brightest of all four parades.",
+        "The brightest of all four parades was Saturday's.",
+        "Of all four parades, the brightest was Saturday's."
+      ],
+      "exp": "Trước cụm danh từ số nhiều 'all four parades' dùng giới từ 'of' (không dùng 'in'). Sở hữu 'Saturday's' (buổi diễu hành thứ Bảy) khớp cùng loại thực thể và có thể đảo vị trí trong câu đẳng thức.",
+      "trans": "Trong cả bốn buổi diễu hành, buổi ngày thứ Bảy rực rỡ sáng nhất."
+    },
+    {
+      "id": "sup_order_0427",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "in_vs_of",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "oldest",
+        "gallery",
+        "in",
+        "Seattle",
+        "the",
+        "toured",
+        "we"
+      ],
+      "a": "We toured the oldest gallery in Seattle.",
+      "altAnswers": [
+        "In Seattle, we toured the oldest gallery."
+      ],
+      "exp": "Trước địa danh 'Seattle', dùng 'in' sau 'the oldest gallery'. Cụm 'In Seattle' cũng có thể đặt ở đầu câu.",
+      "trans": "Chúng tôi đã tham quan phòng trưng bày lâu đời nhất ở Seattle.",
+      "tip": "Từ 'oldest' (/ˈoʊldɪst/, 2 âm tiết, 'lâu đời nhất') giữ nguyên âm đôi /oʊ/ và nối /d/ sang /ɪst/."
+    },
+    {
+      "id": "sup_order_0428",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "in_vs_of",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "six",
+        "all",
+        "of",
+        "poems",
+        "shortest",
+        "Dat's",
+        "was",
+        "the"
+      ],
+      "a": "Of all six poems, Dat's was the shortest.",
+      "altAnswers": [
+        "Dat's was the shortest of all six poems.",
+        "The shortest of all six poems was Dat's.",
+        "Of all six poems, the shortest was Dat's."
+      ],
+      "exp": "Dùng 'of' trước nhóm số nhiều 'all six poems'. Đại từ sở hữu 'Dat's' (bài thơ của Đạt) có thể đảo vị trí trong câu với động từ 'was'.",
+      "trans": "Trong cả sáu bài thơ, bài của Đạt là ngắn nhất.",
+      "tip": "Từ 'shortest' (/ˈʃɔːrɾɪst/, 2 âm tiết, 'ngắn nhất') giữ âm /r/ kiểu Mỹ rõ và vỗ nhẹ 't' thành /ɾ/."
+    },
+    {
+      "id": "sup_order_0429",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "one_of_the_plural",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "hosted",
+        "festivals",
+        "memorable",
+        "most",
+        "one",
+        "of",
+        "the",
+        "Tuan"
+      ],
+      "a": "Tuan hosted one of the most memorable festivals.",
+      "exp": "Cấu trúc 'one of the + so sánh nhất + danh từ số nhiều' -> 'one of the most memorable festivals'.",
+      "trans": "Tuấn đã dẫn chương trình cho một trong những lễ hội đáng nhớ nhất.",
+      "tip": "Từ 'memorable' (/ˈmɛmərəbəl/, 4 âm tiết, 'đáng nhớ') dùng nguyên âm ngắn /ɛ/ ở âm đầu 'ME-'."
+    },
+    {
+      "id": "sup_order_0430",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "one_of_the_plural",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "one",
+        "most",
+        "the",
+        "races",
+        "exciting",
+        "of",
+        "joined",
+        "Megan"
+      ],
+      "a": "Megan joined one of the most exciting races.",
+      "exp": "Sau 'one of the most exciting' dùng danh từ đếm được số nhiều 'races'.",
+      "trans": "Megan đã tham gia một trong những giải chạy thú vị nhất.",
+      "tip": "Từ 'exciting' (/ɪkˈsaɪɾɪŋ/, 3 âm tiết, 'hào hứng') nhấn âm hai '-CI-' và vỗ 't' thành /ɾ/."
+    },
+    {
+      "id": "sup_order_0431",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "one_of_the_plural",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "of",
+        "musicals",
+        "one",
+        "the",
+        "watched",
+        "we",
+        "sweetest"
+      ],
+      "a": "We watched one of the sweetest musicals.",
+      "exp": "Cấu trúc 'one of the + so sánh nhất + N số nhiều' -> 'one of the sweetest musicals'.",
+      "trans": "Chúng tôi đã xem một trong những vở nhạc kịch ngọt ngào nhất."
+    },
+    {
+      "id": "sup_order_0432",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "one_of_the_plural",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "July",
+        "Fourth",
+        "is",
+        "one",
+        "brightest",
+        "of",
+        "holidays",
+        "the"
+      ],
+      "a": "July Fourth is one of the brightest holidays.",
+      "altAnswers": [
+        "One of the brightest holidays is July Fourth."
+      ],
+      "exp": "Dùng danh từ số nhiều 'holidays' sau 'one of the brightest'. Câu đẳng thức với 'is' có thể đảo hai vế.",
+      "trans": "Ngày mùng 4 tháng 7 là một trong những ngày lễ rực rỡ nhất."
+    },
+    {
+      "id": "sup_order_0433",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "possessive_no_the",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "keeps",
+        "camera",
+        "sharpest",
+        "his",
+        "upstairs",
+        "Daniel"
+      ],
+      "a": "Daniel keeps his sharpest camera upstairs.",
+      "altAnswers": [
+        "Upstairs, Daniel keeps his sharpest camera."
+      ],
+      "exp": "Sau tính từ sở hữu 'his' KHÔNG thêm 'the' -> 'his sharpest camera'.",
+      "trans": "Daniel cất chiếc máy ảnh sắc nét nhất của anh ấy trên gác.",
+      "tip": "Từ 'sharpest' (/ˈʃɑːrpɪst/, 2 âm tiết, 'sắc nét nhất') giữ /r/ rõ trước /p/ và bật gọn đuôi /ɪst/."
+    },
+    {
+      "id": "sup_order_0434",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "possessive_no_the",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "wore",
+        "scarf",
+        "silk",
+        "her",
+        "Rosa",
+        "warmest"
+      ],
+      "a": "Rosa wore her warmest silk scarf.",
+      "exp": "Không dùng 'the' sau tính từ sở hữu 'her' -> 'her warmest silk scarf'.",
+      "trans": "Rosa đã quàng chiếc khăn lụa ấm nhất của cô ấy."
+    },
+    {
+      "id": "sup_order_0435",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "possessive_no_the",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "shared",
+        "my",
+        "richest",
+        "I",
+        "cocoa",
+        "recipe"
+      ],
+      "a": "I shared my richest cocoa recipe.",
+      "exp": "Sau 'my' lược bỏ 'the' trước tính từ so sánh nhất -> 'my richest cocoa recipe'.",
+      "trans": "Tôi đã chia sẻ công thức ca cao đậm đà nhất của mình.",
+      "tip": "Từ 'richest' (/ˈrɪtʃɪst/, 2 âm tiết, 'đậm đà nhất') bật rõ âm /tʃ/ trước đuôi /ɪst/."
+    },
+    {
+      "id": "sup_order_0436",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "possessive_no_the",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "sold",
+        "finest",
+        "brushes",
+        "their",
+        "they",
+        "watercolor"
+      ],
+      "a": "They sold their finest watercolor brushes.",
+      "exp": "Sau tính từ sở hữu 'their' KHÔNG thêm 'the' -> 'their finest watercolor brushes'.",
+      "trans": "Họ đã bán những cây cọ màu nước tinh xảo nhất của họ."
+    },
+    {
+      "id": "sup_order_0437",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "least_sup",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "crowded",
+        "museum",
+        "chose",
+        "least",
+        "morning",
+        "the",
+        "Ngoc",
+        "tour"
+      ],
+      "a": "Ngoc chose the least crowded morning museum tour.",
+      "exp": "So sánh kém nhất dùng 'the least + adj' -> 'the least crowded morning museum tour' (chuyến tham quan bảo tàng buổi sáng ít đông nhất).",
+      "trans": "Ngọc đã chọn chuyến tham quan bảo tàng buổi sáng ít đông nhất."
+    },
+    {
+      "id": "sup_order_0438",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "least_sup",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "expensive",
+        "least",
+        "picked",
+        "the",
+        "pottery",
+        "class",
+        "Kevin"
+      ],
+      "a": "Kevin picked the least expensive pottery class.",
+      "exp": "So sánh kém nhất: 'the least + tính từ dài nguyên mẫu' -> 'the least expensive pottery class'.",
+      "trans": "Kevin đã chọn lớp làm gốm ít tốn kém nhất.",
+      "tip": "Từ 'expensive' (/ɪkˈspɛnsɪv/, 3 âm tiết, 'đắt đỏ') nhấn âm hai '-PEN-' với nguyên âm ngắn /ɛ/."
+    },
+    {
+      "id": "sup_order_0439",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "least_sup",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "tested",
+        "the",
+        "least",
+        "we",
+        "camera",
+        "app",
+        "complex"
+      ],
+      "a": "We tested the least complex camera app.",
+      "exp": "Dùng 'the least complex' (ít phức tạp nhất) trước cụm danh từ 'camera app'.",
+      "trans": "Chúng tôi đã thử nghiệm ứng dụng máy ảnh ít phức tạp nhất."
+    },
+    {
+      "id": "sup_order_0440",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "wh_question",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "playlist",
+        "has",
+        "which",
+        "fastest",
+        "songs",
+        "dance",
+        "the",
+        "?"
+      ],
+      "a": "Which playlist has the fastest dance songs?",
+      "altAnswers": [
+        "Which dance playlist has the fastest songs?"
+      ],
+      "exp": "Câu hỏi 'Which + N + V + the + adj-est + N?' -> 'Which playlist has the fastest dance songs?'. Danh từ bổ nghĩa 'dance' có thể đi với 'songs' hoặc 'playlist'.",
+      "trans": "Danh sách phát nào có những bài nhạc nhảy nhanh nhất?",
+      "tip": "Từ 'fastest' (/ˈfæstɪst/, 2 âm tiết, 'nhanh nhất') giữ nguyên âm /æ/ và KHÔNG vỗ âm 't' sau /s/."
+    },
+    {
+      "id": "sup_order_0441",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "wh_question",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "plays",
+        "indie",
+        "theater",
+        "which",
+        "films",
+        "newest",
+        "the",
+        "?"
+      ],
+      "a": "Which theater plays the newest indie films?",
+      "altAnswers": [
+        "Which indie theater plays the newest films?"
+      ],
+      "exp": "Câu hỏi tìm rạp đứng đầu dùng 'Which theater' + động từ số ít 'plays' + 'the newest indie films' (từ 'indie' cũng có thể bổ nghĩa cho 'theater').",
+      "trans": "Rạp nào chiếu những bộ phim độc lập mới nhất?"
+    },
+    {
+      "id": "sup_order_0442",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "wh_question",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "sells",
+        "brightest",
+        "which",
+        "paper",
+        "lanterns",
+        "stall",
+        "the",
+        "?"
+      ],
+      "a": "Which stall sells the brightest paper lanterns?",
+      "exp": "Cấu trúc câu hỏi với so sánh nhất: 'Which stall sells the brightest paper lanterns?'.",
+      "trans": "Gian hàng nào bán những chiếc đèn lồng giấy sáng rực nhất?"
+    },
+    {
+      "id": "sup_order_0443",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "emphatic_ordinal",
+      "context": "family_friends",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "best",
+        "far",
+        "is",
+        "Tet",
+        "holiday",
+        "by",
+        "our"
+      ],
+      "a": "Tet is by far our best holiday.",
+      "altAnswers": [
+        "Tet is our best holiday by far.",
+        "By far our best holiday is Tet.",
+        "Our best holiday is Tet by far.",
+        "Our best holiday by far is Tet."
+      ],
+      "exp": "Cụm nhấn mạnh 'by far' (hơn hẳn) đứng trước 'our best holiday' hoặc đặt cuối câu; câu đẳng thức có thể đảo hai vế.",
+      "trans": "Tết hơn hẳn là kỳ nghỉ lễ tuyệt nhất của gia đình tôi."
+    },
+    {
+      "id": "sup_order_0444",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "emphatic_ordinal",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "fireworks",
+        "second",
+        "the",
+        "largest",
+        "show",
+        "is",
+        "this"
+      ],
+      "a": "This is the second largest fireworks show.",
+      "altAnswers": [
+        "This fireworks show is the second largest.",
+        "The second largest fireworks show is this.",
+        "The second largest is this fireworks show."
+      ],
+      "exp": "Cấu trúc số thứ tự với so sánh nhất: 'the + second + adj-est + N' -> 'the second largest fireworks show'.",
+      "trans": "Đây là màn trình diễn pháo hoa lớn thứ hai.",
+      "tip": "Từ 'second' (/ˈsɛkənd/, 2 âm tiết, 'thứ hai') dùng nguyên âm ngắn /ɛ/ ở âm đầu 'SE-'."
+    },
+    {
+      "id": "sup_order_0445",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "emphatic_ordinal",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "third",
+        "oldest",
+        "visited",
+        "the",
+        "house",
+        "opera",
+        "we"
+      ],
+      "a": "We visited the third oldest opera house.",
+      "exp": "Đặt 'the' trước số thứ tự 'third' rồi mới tới tính từ so sánh nhất 'oldest' -> 'the third oldest opera house'.",
+      "trans": "Chúng tôi đã tham quan nhà hát opera lâu đời thứ ba.",
+      "tip": "Từ 'third' (/θɜːrd/, 1 âm tiết, 'thứ ba') giữ nguyên âm /ɜːr/ kiểu Mỹ rõ trước âm /d/."
+    },
+    {
+      "id": "sup_order_0446",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "ever_present_perf",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "best",
+        "ever",
+        "was",
+        "pie",
+        "tasted",
+        "the",
+        "that",
+        "I've"
+      ],
+      "a": "That was the best pie I've ever tasted.",
+      "altAnswers": [
+        "That pie was the best I've ever tasted.",
+        "The best I've ever tasted was that pie."
+      ],
+      "exp": "Sau so sánh nhất 'the best pie', dùng hiện tại hoàn thành với 'ever' -> 'I've ever tasted'.",
+      "trans": "Đó là chiếc bánh nướng ngon nhất tôi từng nếm thử.",
+      "tip": "Từ 'tasted' (/ˈteɪstɪd/, 2 âm tiết, 'đã nếm') đọc đuôi '-ed' thành /ɪd/ sau âm /t/."
+    },
+    {
+      "id": "sup_order_0447",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "ever_present_perf",
+      "context": "daily_life",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "brush",
+        "ever",
+        "owned",
+        "the",
+        "this",
+        "is",
+        "calligraphy",
+        "finest",
+        "I've"
+      ],
+      "a": "This is the finest calligraphy brush I've ever owned.",
+      "altAnswers": [
+        "This calligraphy brush is the finest I've ever owned.",
+        "The finest I've ever owned is this calligraphy brush."
+      ],
+      "exp": "Cấu trúc 'This is the + so sánh nhất + N + S + have/has ever + V3' -> 'the finest calligraphy brush I've ever owned'.",
+      "trans": "Đây là cây bút lông thư pháp tinh xảo nhất tôi từng sở hữu.",
+      "tip": "Từ 'finest' (/ˈfaɪnɪst/, 2 âm tiết, 'tinh xảo nhất') giữ nguyên âm đôi /aɪ/ rõ trước đuôi /nɪst/."
+    },
+    {
+      "id": "sup_order_0448",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "ever_present_perf",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "ever",
+        "we've",
+        "play",
+        "funniest",
+        "staged",
+        "that",
+        "was",
+        "the"
+      ],
+      "a": "That was the funniest play we've ever staged.",
+      "altAnswers": [
+        "That play was the funniest we've ever staged.",
+        "The funniest we've ever staged was that play."
+      ],
+      "exp": "Sau 'the funniest play' dùng hiện tại hoàn thành 'we've ever staged' (chúng tôi từng dàn dựng).",
+      "trans": "Đó là vở kịch hài hước nhất chúng tôi từng dàn dựng."
+    },
+    {
+      "id": "sup_order_0449",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "superlative_adv",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "four",
+        "editors",
+        "most",
+        "of",
+        "the",
+        "boldly",
+        "Yen",
+        "mixed",
+        "tracks"
+      ],
+      "a": "Of four editors, Yen mixed tracks the most boldly.",
+      "altAnswers": [
+        "Yen mixed tracks the most boldly of four editors."
+      ],
+      "exp": "Động từ 'mixed' đi với trạng từ đuôi '-ly' 'boldly' (táo bạo) -> 'the most boldly'. Cụm 'of four editors' đứng đầu hoặc cuối câu đều tự nhiên.",
+      "trans": "Trong bốn biên tập viên, Yến phối âm các bản nhạc táo bạo nhất.",
+      "tip": "Từ 'boldly' (/ˈboʊldli/, 2 âm tiết, 'một cách táo bạo') giữ âm đôi /oʊ/ và nối nhẹ /d/ sang /l/."
+    },
+    {
+      "id": "sup_order_0450",
+      "type": "order",
+      "tag": "sup_adj",
+      "subskill": "superlative_adv",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "dancers",
+        "five",
+        "among",
+        "the",
+        "most",
+        "Lauren",
+        "leaped",
+        "lightly"
+      ],
+      "a": "Among five dancers, Lauren leaped the most lightly.",
+      "altAnswers": [
+        "Lauren leaped the most lightly among five dancers."
+      ],
+      "exp": "Động từ 'leaped' (bật nhảy) cần trạng từ đuôi '-ly' 'lightly' (nhẹ nhàng) -> 'the most lightly'.",
+      "trans": "Trong năm vũ công, Lauren bật nhảy nhẹ nhàng nhất.",
+      "tip": "Từ 'lightly' (/ˈlaɪtli/, 2 âm tiết, 'nhẹ nhàng') chặn nhẹ âm /t/ trước /l/ thay vì vỗ thành /ɾ/."
     }
   ]
 }

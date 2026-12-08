@@ -9800,6 +9800,1221 @@
       "exp": "Bị động với 'get' ('got erased' — bị xóa mất) diễn tả tai nạn công nghệ đáng tiếc vào hôm thứ Sáu.",
       "trans": "Bản thu âm dàn nhạc của tụi mình vô tình bị xóa mất vào thứ Sáu.",
       "tip": "'Erased' (bị xóa) có 2 âm tiết /ɪˈreɪst/, nhấn âm 2; vì gốc động từ kết thúc bằng âm vô thanh /s/ nên đuôi '-ed' đọc thành /t/."
+    },
+    {
+      "id": "pasv_order_0401",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "present_passive",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "are",
+        "wedding",
+        "embossed",
+        "invitations",
+        "monthly",
+        "custom"
+      ],
+      "a": "Custom wedding invitations are embossed monthly.",
+      "altAnswers": [
+        "Monthly, custom wedding invitations are embossed.",
+        "Monthly wedding invitations are custom embossed."
+      ],
+      "exp": "Hiện tại đơn bị động ('are + V3') với chủ ngữ số nhiều 'Custom wedding invitations' → 'are embossed' (được dập nổi).",
+      "trans": "Thiệp cưới thiết kế riêng được dập nổi hằng tháng.",
+      "tip": "'Embossed' (được dập nổi) có 2 âm tiết /ɪmˈbɔːst/, nhấn âm 2; sau âm vô thanh /s/, đuôi '-ed' đọc thành /t/."
+    },
+    {
+      "id": "pasv_order_0402",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_passive",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "filmed",
+        "indie",
+        "Portland",
+        "was",
+        "in",
+        "that",
+        "thriller"
+      ],
+      "a": "That indie thriller was filmed in Portland.",
+      "altAnswers": [
+        "In Portland, that indie thriller was filmed."
+      ],
+      "exp": "Quá khứ đơn bị động ('was + V3') với chủ ngữ số ít 'That indie thriller' và nơi quay 'in Portland'.",
+      "trans": "Bộ phim giật gân độc lập đó được quay tại Portland.",
+      "tip": "'Filmed' (được quay phim) chỉ có 1 âm tiết /fɪlmd/; nối gọn chuỗi phụ âm hữu thanh /lmd/ ở cuối."
+    },
+    {
+      "id": "pasv_order_0403",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "future_passive",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "shipped",
+        "be",
+        "will",
+        "Tuesday",
+        "autographed",
+        "by",
+        "novels"
+      ],
+      "a": "Autographed novels will be shipped by Tuesday.",
+      "altAnswers": [
+        "By Tuesday, autographed novels will be shipped."
+      ],
+      "exp": "Tương lai đơn bị động ('will be + V3') với mốc hoàn tất 'by Tuesday'.",
+      "trans": "Những cuốn tiểu thuyết có chữ ký tác giả sẽ được gửi đi trước thứ Ba.",
+      "tip": "'Novels' (tiểu thuyết) có 2 âm tiết /ˈnɑːvəlz/, nhấn âm 1; mở rộng âm /ɑː/ kiểu Mỹ và kết thúc bằng âm /z/."
+    },
+    {
+      "id": "pasv_order_0404",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "modal_passive",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "edited",
+        "be",
+        "podcast",
+        "should",
+        "intros",
+        "neatly"
+      ],
+      "a": "Podcast intros should be edited neatly.",
+      "altAnswers": [
+        "Podcast intros should be neatly edited.",
+        "Podcast intros should neatly be edited."
+      ],
+      "exp": "Bị động với động từ khuyết thiếu 'should': 'should be + V3' → 'should be edited' (nên được biên tập).",
+      "trans": "Phần mở đầu podcast nên được biên tập gọn gàng.",
+      "tip": "'Edited' (được biên tập) có 3 âm tiết /ˈɛɾɪɾɪd/, nhấn âm 1; âm /ɛ/ là nguyên âm nửa mở, hai âm giữa vỗ nhẹ /ɾ/."
+    },
+    {
+      "id": "pasv_order_0405",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "negative_passive",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "aren't",
+        "teacups",
+        "microwaved",
+        "here",
+        "gold-rimmed"
+      ],
+      "a": "Gold-rimmed teacups aren't microwaved here.",
+      "altAnswers": [
+        "Here, gold-rimmed teacups aren't microwaved."
+      ],
+      "exp": "Hiện tại đơn bị động phủ định ('aren't + V3') với chủ ngữ số nhiều 'Gold-rimmed teacups'.",
+      "trans": "Ở đây những chiếc tách trà viền vàng không được cho vào lò vi sóng."
+    },
+    {
+      "id": "pasv_order_0406",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "passive_prep",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "by",
+        "curated",
+        "exhibit",
+        "was",
+        "sophomores",
+        "this"
+      ],
+      "a": "This exhibit was curated by sophomores.",
+      "exp": "Dùng giới từ 'by' trong câu bị động để nêu người thực hiện ('by sophomores' — do sinh viên năm hai giám tuyển).",
+      "trans": "Buổi triển lãm này do các bạn sinh viên năm hai giám tuyển.",
+      "tip": "'Curated' (được giám tuyển) có 3 âm tiết /kjʊˈreɪɾɪd/, nhấn âm 2; âm 't' giữa hai nguyên âm vỗ nhẹ thành /ɾ/."
+    },
+    {
+      "id": "pasv_order_0407",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "present_passive",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "brushes",
+        "watercolor",
+        "rinsed",
+        "are",
+        "nightly",
+        "my"
+      ],
+      "a": "My watercolor brushes are rinsed nightly.",
+      "altAnswers": [
+        "Nightly, my watercolor brushes are rinsed."
+      ],
+      "exp": "Hiện tại đơn bị động diễn tả thói quen mỗi tối ('nightly'), chủ ngữ số nhiều 'My watercolor brushes'.",
+      "trans": "Mấy cây cọ màu nước của mình được rửa sạch mỗi tối.",
+      "tip": "'Rinsed' (được rửa sạch) chỉ có 1 âm tiết /rɪnst/; sau âm vô thanh /s/, đuôi '-ed' đọc thành /t/."
+    },
+    {
+      "id": "pasv_order_0408",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_passive",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "tagged",
+        "violin",
+        "cases",
+        "were",
+        "yesterday",
+        "both"
+      ],
+      "a": "Both violin cases were tagged yesterday.",
+      "altAnswers": [
+        "Yesterday, both violin cases were tagged."
+      ],
+      "exp": "Quá khứ đơn bị động ('were + V3') với trạng từ 'yesterday' và chủ ngữ số nhiều 'Both violin cases'.",
+      "trans": "Cả hai hộp đàn vĩ cầm đã được gắn thẻ hành lý hôm qua.",
+      "tip": "'Violin' (đàn vĩ cầm) có 3 âm tiết /ˌvaɪəˈlɪn/, nhấn chính âm 3; nối mượt /aɪə/ sang /lɪn/."
+    },
+    {
+      "id": "pasv_order_0409",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "future_passive",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "streamed",
+        "ballet",
+        "be",
+        "tonight",
+        "stretches",
+        "will",
+        "our"
+      ],
+      "a": "Our ballet stretches will be streamed tonight.",
+      "altAnswers": [
+        "Tonight, our ballet stretches will be streamed."
+      ],
+      "exp": "Tương lai đơn bị động ('will be + V3') cho lịch phát trực tuyến tối nay ('tonight').",
+      "trans": "Buổi giãn cơ ba-lê của tụi mình sẽ được phát trực tuyến tối nay.",
+      "tip": "'Ballet' (ba-lê) có 2 âm tiết /bæˈleɪ/, nhấn âm 2 trong tiếng Anh Mỹ; chữ 't' cuối hoàn toàn câm."
+    },
+    {
+      "id": "pasv_order_0410",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "modal_passive",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "fastened",
+        "silk",
+        "must",
+        "banners",
+        "be",
+        "tightly"
+      ],
+      "a": "Silk banners must be fastened tightly.",
+      "altAnswers": [
+        "Silk banners must be tightly fastened.",
+        "Silk banners must tightly be fastened."
+      ],
+      "exp": "Bị động với 'must': 'must be + V3' → 'must be fastened' (phải được buộc chặt).",
+      "trans": "Những dải băng rôn lụa phải được buộc thật chặt.",
+      "tip": "'Fastened' (được buộc chặt) có 2 âm tiết /ˈfæsənd/, nhấn âm 1; chữ 't' hoàn toàn câm."
+    },
+    {
+      "id": "pasv_order_0411",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "negative_passive",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "won't",
+        "be",
+        "fireworks",
+        "lit",
+        "tomorrow"
+      ],
+      "a": "Fireworks won't be lit tomorrow.",
+      "altAnswers": [
+        "Tomorrow, fireworks won't be lit."
+      ],
+      "exp": "Tương lai đơn bị động phủ định ('won't be + V3'); phân từ II của 'light' là 'lit'.",
+      "trans": "Ngày mai pháo hoa sẽ không được đốt."
+    },
+    {
+      "id": "pasv_order_0412",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "passive_prep",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "with",
+        "is",
+        "stamped",
+        "wax",
+        "envelope",
+        "every"
+      ],
+      "a": "Every envelope is stamped with wax.",
+      "exp": "Cụm bị động với dụng cụ/chất liệu: 'be stamped with wax' (được đóng dấu bằng sáp).",
+      "trans": "Mỗi chiếc phong bì đều được đóng dấu sáp.",
+      "tip": "'Envelope' (phong bì) có 3 âm tiết /ˈɛnvəloʊp/ (hoặc /ˈɑːnvəloʊp/), nhấn âm 1; âm /ɛ/ là nguyên âm nửa mở."
+    },
+    {
+      "id": "pasv_order_0413",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "present_passive",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "glazed",
+        "handcrafted",
+        "locally",
+        "are",
+        "mugs",
+        "our"
+      ],
+      "a": "Our handcrafted mugs are glazed locally.",
+      "altAnswers": [
+        "Locally, our handcrafted mugs are glazed.",
+        "Our handcrafted mugs are locally glazed.",
+        "Our locally handcrafted mugs are glazed."
+      ],
+      "exp": "Hiện tại đơn bị động ('are + V3') với chủ ngữ số nhiều 'Our handcrafted mugs'.",
+      "trans": "Những chiếc cốc thủ công của tụi mình được tráng men ngay tại địa phương."
+    },
+    {
+      "id": "pasv_order_0414",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_passive",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "was",
+        "painted",
+        "mural",
+        "concourse",
+        "Hanoi",
+        "in",
+        "that"
+      ],
+      "a": "That concourse mural was painted in Hanoi.",
+      "altAnswers": [
+        "In Hanoi, that concourse mural was painted."
+      ],
+      "exp": "Quá khứ đơn bị động ('was + V3') với chủ ngữ số ít 'That concourse mural' (bức tranh tường hành lang nhà ga).",
+      "trans": "Bức tranh tường ở hành lang nhà ga đó được vẽ tại Hà Nội.",
+      "tip": "'Painted' (được vẽ/sơn) có 2 âm tiết /ˈpeɪntɪd/, nhấn âm 1; giữ cụm /nt/ gọn trước đuôi /ɪd/."
+    },
+    {
+      "id": "pasv_order_0415",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "future_passive",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "scanned",
+        "concert",
+        "will",
+        "passes",
+        "outside",
+        "be"
+      ],
+      "a": "Concert passes will be scanned outside.",
+      "altAnswers": [
+        "Outside, concert passes will be scanned."
+      ],
+      "exp": "Tương lai đơn bị động ('will be + V3') với chủ ngữ 'Concert passes' (thẻ vào cửa buổi hòa nhạc).",
+      "trans": "Thẻ vào cửa buổi hòa nhạc sẽ được quét ở bên ngoài."
+    },
+    {
+      "id": "pasv_order_0416",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "modal_passive",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "tuned",
+        "can",
+        "drums",
+        "wooden",
+        "easily",
+        "be"
+      ],
+      "a": "Wooden drums can be tuned easily.",
+      "altAnswers": [
+        "Wooden drums can be easily tuned.",
+        "Wooden drums can easily be tuned."
+      ],
+      "exp": "Bị động với 'can': 'can be + V3' → 'can be tuned' (có thể được chỉnh âm).",
+      "trans": "Trống gỗ có thể được chỉnh âm dễ dàng.",
+      "tip": "'Tuned' (được chỉnh âm) chỉ có 1 âm tiết /tuːnd/; kiểu Mỹ đọc /tuːn/ không chèn /j/, nối sang /d/."
+    },
+    {
+      "id": "pasv_order_0417",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "negative_passive",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "exchanged",
+        "aren't",
+        "posters",
+        "signed",
+        "online"
+      ],
+      "a": "Signed posters aren't exchanged online.",
+      "altAnswers": [
+        "Online, signed posters aren't exchanged."
+      ],
+      "exp": "Hiện tại đơn bị động phủ định ('aren't + V3') với chủ ngữ số nhiều 'Signed posters'.",
+      "trans": "Áp phích có chữ ký không được đổi trả trực tuyến."
+    },
+    {
+      "id": "pasv_order_0418",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "passive_prep",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "on",
+        "zines",
+        "printed",
+        "cardstock",
+        "are",
+        "these"
+      ],
+      "a": "These zines are printed on cardstock.",
+      "exp": "Dùng giới từ 'on' để chỉ bề mặt chất liệu in ('printed on cardstock' — được in trên giấy bìa dày).",
+      "trans": "Những cuốn tạp chí tự in này được in trên giấy bìa dày.",
+      "tip": "'Zines' (tạp chí độc lập tự in) chỉ có 1 âm tiết /ziːnz/; kéo dài nguyên âm /iː/ giữa hai âm hữu thanh /z/."
+    },
+    {
+      "id": "pasv_order_0419",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "future_passive",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "be",
+        "Tet",
+        "hung",
+        "soon",
+        "lanterns",
+        "will",
+        "our"
+      ],
+      "a": "Our Tet lanterns will be hung soon.",
+      "altAnswers": [
+        "Soon, our Tet lanterns will be hung.",
+        "Our Tet lanterns will soon be hung."
+      ],
+      "exp": "Tương lai đơn bị động ('will be + V3'); 'hang' (treo) có phân từ II là 'hung'.",
+      "trans": "Mấy chiếc đèn lồng Tết của nhà mình sẽ sớm được treo lên."
+    },
+    {
+      "id": "pasv_order_0420",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "modal_passive",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "mixed",
+        "tracks",
+        "must",
+        "vocal",
+        "be",
+        "first"
+      ],
+      "a": "Vocal tracks must be mixed first.",
+      "altAnswers": [
+        "First, vocal tracks must be mixed.",
+        "Vocal tracks must first be mixed."
+      ],
+      "exp": "Bị động với 'must': 'must be + V3' → 'must be mixed' (phải được hòa âm).",
+      "trans": "Các bản thu giọng hát phải được hòa âm trước tiên.",
+      "tip": "'Vocal' (thuộc giọng hát) có 2 âm tiết /ˈvoʊkəl/, nhấn âm 1; tròn môi âm /oʊ/ và giảm nhẹ vần cuối /-kəl/."
+    },
+    {
+      "id": "pasv_order_0421",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "negative_passive",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "wasn't",
+        "yesterday",
+        "our",
+        "screened",
+        "documentary"
+      ],
+      "a": "Our documentary wasn't screened yesterday.",
+      "altAnswers": [
+        "Yesterday, our documentary wasn't screened."
+      ],
+      "exp": "Quá khứ đơn bị động phủ định ('wasn't + V3') với chủ ngữ số ít 'Our documentary'.",
+      "trans": "Bộ phim tài liệu của tụi mình đã không được công chiếu hôm qua.",
+      "tip": "'Documentary' (phim tài liệu) có 5 âm tiết /ˌdɑːkjəˈmɛntəri/, nhấn chính âm 3; âm /ɛ/ là nguyên âm nửa mở."
+    },
+    {
+      "id": "pasv_order_0422",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "passive_prep",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "for",
+        "is",
+        "known",
+        "sketches",
+        "studio",
+        "this",
+        "witty"
+      ],
+      "a": "This studio is known for witty sketches.",
+      "exp": "Cụm bị động cố định 'be known for' (nổi tiếng nhờ/vì điều gì).",
+      "trans": "Xưởng sáng tạo này nổi tiếng với những tiểu phẩm dí dỏm.",
+      "tip": "'Witty' (dí dỏm) có 2 âm tiết /ˈwɪɾi/, nhấn âm 1; 'tt' giữa hai nguyên âm vỗ nhẹ thành /ɾ/ kiểu Mỹ."
+    },
+    {
+      "id": "pasv_order_0423",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "pres_cont_passive",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "being",
+        "quilt",
+        "stitched",
+        "now",
+        "is",
+        "Grandma's"
+      ],
+      "a": "Grandma's quilt is being stitched now.",
+      "altAnswers": [
+        "Now, Grandma's quilt is being stitched.",
+        "Grandma's quilt is now being stitched."
+      ],
+      "exp": "Hiện tại tiếp diễn bị động ('is being + V3') diễn tả tấm chăn đang được khâu ngay lúc này.",
+      "trans": "Tấm chăn chần bông của bà hiện đang được khâu.",
+      "tip": "'Stitched' (được khâu) chỉ có 1 âm tiết /stɪtʃt/; bật gọn cụm vô thanh /tʃt/ ở cuối."
+    },
+    {
+      "id": "pasv_order_0424",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "pres_perf_passive",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "been",
+        "already",
+        "venue",
+        "decorated",
+        "has",
+        "Maya's",
+        "wedding"
+      ],
+      "a": "Maya's wedding venue has already been decorated.",
+      "altAnswers": [
+        "Maya's wedding venue has been decorated already.",
+        "Already, Maya's wedding venue has been decorated."
+      ],
+      "exp": "Hiện tại hoàn thành bị động ('has already been + V3') với chủ ngữ số ít 'Maya's wedding venue'.",
+      "trans": "Địa điểm tiệc cưới của Maya đã được trang trí xong rồi.",
+      "tip": "'Been' trong câu bị động đọc nhẹ là /bɪn/ (1 âm tiết, nguyên âm ngắn /ɪ/, không kéo dài như 'bean')."
+    },
+    {
+      "id": "pasv_order_0425",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "yn_passive",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "park",
+        "lit",
+        "garlands",
+        "the",
+        "yet",
+        "been",
+        "have",
+        "?"
+      ],
+      "a": "Have the park garlands been lit yet?",
+      "exp": "Câu hỏi Yes/No Hiện tại hoàn thành bị động ('Have + S + been + V3 + yet?').",
+      "trans": "Mấy dây đèn vòng hoa ngoài công viên đã được thắp sáng chưa?",
+      "tip": "'Garlands' (vòng/dây hoa trang trí) có 2 âm tiết /ˈɡɑːrləndz/, nhấn âm 1; uốn lưỡi rõ âm /ɑːr/."
+    },
+    {
+      "id": "pasv_order_0426",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "wh_passive",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "by",
+        "carved",
+        "was",
+        "who",
+        "mask",
+        "wooden",
+        "that",
+        "?"
+      ],
+      "a": "Who was that wooden mask carved by?",
+      "exp": "Câu hỏi Wh- ở Quá khứ đơn bị động ('Who + was + S + V3 + by?') để hỏi người chạm khắc.",
+      "trans": "Chiếc mặt nạ gỗ đó do ai chạm khắc vậy?"
+    },
+    {
+      "id": "pasv_order_0427",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "be_going_to_passive",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "going",
+        "album",
+        "is",
+        "be",
+        "to",
+        "remixed",
+        "Friday",
+        "on",
+        "their"
+      ],
+      "a": "Their album is going to be remixed on Friday.",
+      "altAnswers": [
+        "On Friday, their album is going to be remixed."
+      ],
+      "exp": "Bị động với 'be going to' ('is going to be + V3') diễn tả kế hoạch phối lại album vào thứ Sáu.",
+      "trans": "Album của họ sẽ được phối khí lại vào thứ Sáu.",
+      "tip": "'Album' (đĩa nhạc) có 2 âm tiết /ˈælbəm/, nhấn âm 1; mở rộng âm /æ/ kiểu Mỹ."
+    },
+    {
+      "id": "pasv_order_0428",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_cont_passive",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "were",
+        "being",
+        "cookie",
+        "tins",
+        "noon",
+        "wrapped",
+        "at",
+        "holiday"
+      ],
+      "a": "Holiday cookie tins were being wrapped at noon.",
+      "altAnswers": [
+        "At noon, holiday cookie tins were being wrapped."
+      ],
+      "exp": "Quá khứ tiếp diễn bị động ('were being + V3') diễn tả việc đang diễn ra đúng lúc trưa ('at noon').",
+      "trans": "Các hộp thiếc bánh quy mùa lễ đang được gói vào buổi trưa."
+    },
+    {
+      "id": "pasv_order_0429",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "pres_cont_passive",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "being",
+        "sculptures",
+        "crated",
+        "currently",
+        "are",
+        "two",
+        "bronze"
+      ],
+      "a": "Two bronze sculptures are currently being crated.",
+      "altAnswers": [
+        "Currently, two bronze sculptures are being crated.",
+        "Two bronze sculptures are being crated currently."
+      ],
+      "exp": "Hiện tại tiếp diễn bị động ('are currently being + V3') với chủ ngữ số nhiều 'Two bronze sculptures'.",
+      "trans": "Hai bức tượng đồng hiện đang được đóng thùng gỗ vận chuyển.",
+      "tip": "'Sculptures' (tác phẩm điêu khắc) có 2 âm tiết /ˈskʌlptʃərz/, nhấn âm 1; giữ âm /r/ cong lưỡi trước /z/."
+    },
+    {
+      "id": "pasv_order_0430",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "pres_perf_passive",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "been",
+        "flutes",
+        "bamboo",
+        "have",
+        "sanitized",
+        "all",
+        "twelve"
+      ],
+      "a": "All twelve bamboo flutes have been sanitized.",
+      "exp": "Hiện tại hoàn thành bị động ('have been + V3') với chủ ngữ số nhiều 'All twelve bamboo flutes'.",
+      "trans": "Cả mười hai cây sáo trúc đều đã được khử khuẩn.",
+      "tip": "'Bamboo' (tre/trúc) có 2 âm tiết /bæmˈbuː/, nhấn âm 2; kéo dài gọn nguyên âm /uː/."
+    },
+    {
+      "id": "pasv_order_0431",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "yn_passive",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "were",
+        "at",
+        "SFO",
+        "customs",
+        "checked",
+        "paintings",
+        "Linh's",
+        "?"
+      ],
+      "a": "Were Linh's paintings checked at SFO customs?",
+      "exp": "Câu hỏi Yes/No Quá khứ đơn bị động ('Were + S + V3...?') với chủ ngữ số nhiều 'Linh's paintings'.",
+      "trans": "Mấy bức tranh của Linh có bị kiểm tra ở hải quan sân bay SFO không?"
+    },
+    {
+      "id": "pasv_order_0432",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "wh_passive",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "stored",
+        "mats",
+        "where",
+        "festival",
+        "are",
+        "extra",
+        "dance",
+        "?"
+      ],
+      "a": "Where are extra dance festival mats stored?",
+      "altAnswers": [
+        "Where are extra festival dance mats stored?"
+      ],
+      "exp": "Câu hỏi Wh- ở Hiện tại đơn bị động ('Where + are + S + V3?').",
+      "trans": "Thảm dự phòng cho lễ hội khiêu vũ được cất ở đâu?"
+    },
+    {
+      "id": "pasv_order_0433",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "be_going_to_passive",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "going",
+        "to",
+        "are",
+        "be",
+        "bowls",
+        "those",
+        "auctioned",
+        "tomorrow"
+      ],
+      "a": "Those bowls are going to be auctioned tomorrow.",
+      "altAnswers": [
+        "Tomorrow, those bowls are going to be auctioned."
+      ],
+      "exp": "Bị động với 'be going to' ('are going to be + V3') với chủ ngữ số nhiều 'Those bowls'.",
+      "trans": "Mấy chiếc bát đó sẽ được mang ra đấu giá vào ngày mai.",
+      "tip": "'Auctioned' (được đấu giá) có 2 âm tiết /ˈɔːkʃənd/, nhấn âm 1; âm cuối là /d/ sau âm mũi /n/."
+    },
+    {
+      "id": "pasv_order_0434",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_cont_passive",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "being",
+        "was",
+        "midnight",
+        "stage",
+        "swept",
+        "at",
+        "our"
+      ],
+      "a": "Our stage was being swept at midnight.",
+      "altAnswers": [
+        "At midnight, our stage was being swept."
+      ],
+      "exp": "Quá khứ tiếp diễn bị động ('was being + V3'); phân từ II của 'sweep' là 'swept'.",
+      "trans": "Sân khấu của tụi mình đang được quét dọn lúc nửa đêm.",
+      "tip": "'Swept' (được quét) chỉ có 1 âm tiết /swɛpt/; âm /ɛ/ là nguyên âm nửa mở, bật gọn đuôi /pt/."
+    },
+    {
+      "id": "pasv_order_0435",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "pres_cont_passive",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "subtitled",
+        "is",
+        "Spanish",
+        "in",
+        "being",
+        "Owen's",
+        "film"
+      ],
+      "a": "Owen's film is being subtitled in Spanish.",
+      "exp": "Hiện tại tiếp diễn bị động ('is being + V3') diễn tả bộ phim của Owen đang được gắn phụ đề tiếng Tây Ban Nha.",
+      "trans": "Bộ phim của Owen đang được làm phụ đề tiếng Tây Ban Nha."
+    },
+    {
+      "id": "pasv_order_0436",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "pres_perf_passive",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "have",
+        "eight",
+        "episodes",
+        "since",
+        "May",
+        "been",
+        "archived"
+      ],
+      "a": "Eight episodes have been archived since May.",
+      "altAnswers": [
+        "Since May, eight episodes have been archived."
+      ],
+      "exp": "Hiện tại hoàn thành bị động ('have been + V3') đi cùng mốc thời gian 'since May'.",
+      "trans": "Tám tập đã được lưu trữ kể từ tháng Năm.",
+      "tip": "'Archived' (được lưu trữ) có 2 âm tiết /ˈɑːrkaɪvd/, nhấn âm 1; 'ch' đọc thành /k/ chứ không phải /tʃ/."
+    },
+    {
+      "id": "pasv_order_0437",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "yn_passive",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "be",
+        "benches",
+        "covered",
+        "will",
+        "tonight",
+        "amphitheater",
+        "?"
+      ],
+      "a": "Will amphitheater benches be covered tonight?",
+      "exp": "Câu hỏi Yes/No Tương lai đơn bị động ('Will + S + be + V3?').",
+      "trans": "Các hàng ghế nhà hát ngoài trời tối nay có được che phủ không?"
+    },
+    {
+      "id": "pasv_order_0438",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "wh_passive",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "when",
+        "framed",
+        "sketch",
+        "was",
+        "watercolor",
+        "your",
+        "?"
+      ],
+      "a": "When was your watercolor sketch framed?",
+      "exp": "Câu hỏi Wh- ở Quá khứ đơn bị động ('When + was + S + V3?').",
+      "trans": "Bức phác họa màu nước của bạn được đóng khung khi nào thế?",
+      "tip": "'Sketch' (bản phác họa) chỉ có 1 âm tiết /skɛtʃ/; âm /ɛ/ là nguyên âm nửa mở, kết thúc bằng âm vô thanh /tʃ/."
+    },
+    {
+      "id": "pasv_order_0439",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "be_going_to_passive",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "going",
+        "to",
+        "be",
+        "is",
+        "holiday",
+        "pistachio",
+        "our",
+        "tart",
+        "garnished"
+      ],
+      "a": "Our holiday pistachio tart is going to be garnished.",
+      "altAnswers": [
+        "Our pistachio holiday tart is going to be garnished."
+      ],
+      "exp": "Bị động với 'be going to' ('is going to be + V3') với chủ ngữ 'Our holiday pistachio tart' (bánh tart hạt dẻ cười mùa lễ).",
+      "trans": "Chiếc bánh tart hạt dẻ cười mùa lễ của tụi mình sắp được trang trí mặt bánh.",
+      "tip": "'Garnished' (được trang trí món ăn) có 2 âm tiết /ˈɡɑːrnɪʃt/, nhấn âm 1; giữ rõ /r/ cong lưỡi và đuôi vô thanh /ʃt/."
+    },
+    {
+      "id": "pasv_order_0440",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "pres_cont_passive",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "are",
+        "being",
+        "envelopes",
+        "red",
+        "sealed",
+        "upstairs",
+        "lucky"
+      ],
+      "a": "Lucky red envelopes are being sealed upstairs.",
+      "altAnswers": [
+        "Red lucky envelopes are being sealed upstairs.",
+        "Upstairs, lucky red envelopes are being sealed.",
+        "Upstairs, red lucky envelopes are being sealed."
+      ],
+      "exp": "Hiện tại tiếp diễn bị động ('are being + V3') với chủ ngữ số nhiều 'Lucky red envelopes' (bao lì xì đỏ).",
+      "trans": "Mấy chiếc bao lì xì đỏ đang được dán kín trên lầu."
+    },
+    {
+      "id": "pasv_order_0441",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "pres_perf_passive",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "has",
+        "chalkboard",
+        "been",
+        "illustrated",
+        "beautifully",
+        "our",
+        "espresso"
+      ],
+      "a": "Our espresso chalkboard has been illustrated beautifully.",
+      "altAnswers": [
+        "Our espresso chalkboard has been beautifully illustrated.",
+        "Our espresso chalkboard has beautifully been illustrated."
+      ],
+      "exp": "Hiện tại hoàn thành bị động ('has been + V3') với chủ ngữ số ít 'Our espresso chalkboard'.",
+      "trans": "Tấm bảng phấn espresso của quán mình đã được vẽ minh họa rất đẹp.",
+      "tip": "'Espresso' (cà phê espresso) có 3 âm tiết /ɛˈsprɛsoʊ/, nhấn âm 2; không đọc thành 'expresso' (/k/), âm /ɛ/ là nguyên âm nửa mở."
+    },
+    {
+      "id": "pasv_order_0442",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "wh_passive",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "why",
+        "encore",
+        "was",
+        "shortened",
+        "the",
+        "acoustic",
+        "?"
+      ],
+      "a": "Why was the acoustic encore shortened?",
+      "exp": "Câu hỏi Wh- ở Quá khứ đơn bị động ('Why + was + S + V3?').",
+      "trans": "Tại sao phần hát tặng thêm acoustic lại bị rút ngắn thế?",
+      "tip": "'Encore' (phần diễn tặng thêm) có 2 âm tiết /ˈɑːŋkɔːr/, nhấn âm 1; âm mũi /ŋ/ trước /k/ và giữ /r/ cong lưỡi."
+    },
+    {
+      "id": "pasv_order_0443",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_cont_passive",
+      "context": "daily_life",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "hung",
+        "being",
+        "murals",
+        "were",
+        "before",
+        "dusk",
+        "hallway",
+        "three"
+      ],
+      "a": "Three hallway murals were being hung before dusk.",
+      "altAnswers": [
+        "Before dusk, three hallway murals were being hung."
+      ],
+      "exp": "Quá khứ tiếp diễn bị động ('were being + V3') với chủ ngữ số nhiều 'Three hallway murals'.",
+      "trans": "Ba bức tranh tường hành lang đang được treo trước lúc chạng vạng."
+    },
+    {
+      "id": "pasv_order_0444",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_perf_passive",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "had",
+        "been",
+        "scripts",
+        "printed",
+        "all",
+        "rehearsal",
+        "before",
+        "Sunday"
+      ],
+      "a": "All rehearsal scripts had been printed before Sunday.",
+      "altAnswers": [
+        "Before Sunday, all rehearsal scripts had been printed."
+      ],
+      "exp": "Quá khứ hoàn thành bị động ('had been + V3') diễn tả việc in kịch bản đã xong trước Chủ nhật.",
+      "trans": "Tất cả kịch bản tập dượt đều đã được in trước Chủ nhật.",
+      "tip": "'Rehearsal' (buổi tập dượt) có 3 âm tiết /rɪˈhɜːrsəl/, nhấn âm 2; giữ rõ âm /ɜːr/ cong lưỡi kiểu Mỹ."
+    },
+    {
+      "id": "pasv_order_0445",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "get_passive",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "got",
+        "tripod",
+        "dented",
+        "accidentally",
+        "Phong's",
+        "bag",
+        "in",
+        "transit"
+      ],
+      "a": "Phong's tripod bag got dented accidentally in transit.",
+      "altAnswers": [
+        "Phong's tripod bag accidentally got dented in transit.",
+        "Phong's tripod bag got accidentally dented in transit.",
+        "Phong's tripod bag got dented in transit accidentally.",
+        "In transit, Phong's tripod bag got dented accidentally.",
+        "In transit, Phong's tripod bag accidentally got dented.",
+        "In transit, Phong's tripod bag got accidentally dented."
+      ],
+      "exp": "Bị động với 'get' ('got dented' — bị móp) diễn tả hư hại bất ngờ trong lúc vận chuyển.",
+      "trans": "Túi chân máy ảnh của Phong vô tình bị móp trong quá trình vận chuyển.",
+      "tip": "'Dented' (bị móp) có 2 âm tiết /ˈdɛntɪd/, nhấn âm 1; âm /ɛ/ là nguyên âm nửa mở, giữ cụm /nt/ gọn trước đuôi /ɪd/."
+    },
+    {
+      "id": "pasv_order_0446",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_perf_passive",
+      "context": "family_friends",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "had",
+        "been",
+        "mailed",
+        "every",
+        "before",
+        "card",
+        "Thanksgiving"
+      ],
+      "a": "Every card had been mailed before Thanksgiving.",
+      "altAnswers": [
+        "Before Thanksgiving, every card had been mailed."
+      ],
+      "exp": "Quá khứ hoàn thành bị động ('had been + V3') nhấn mạnh việc gửi thiệp hoàn tất trước Lễ Tạ ơn.",
+      "trans": "Mọi tấm thiệp đều đã được gửi qua bưu điện trước Lễ Tạ ơn."
+    },
+    {
+      "id": "pasv_order_0447",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "get_passive",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "got",
+        "soaked",
+        "backstage",
+        "Nam's",
+        "costume",
+        "yesterday"
+      ],
+      "a": "Nam's costume got soaked backstage yesterday.",
+      "altAnswers": [
+        "Yesterday, Nam's costume got soaked backstage.",
+        "Backstage, Nam's costume got soaked yesterday.",
+        "Nam's costume got soaked yesterday backstage.",
+        "Yesterday backstage, Nam's costume got soaked.",
+        "Backstage yesterday, Nam's costume got soaked."
+      ],
+      "exp": "Bị động với 'get' ('got soaked' — bị ướt đẫm) diễn tả sự cố ngoài ý muốn ở hậu trường.",
+      "trans": "Trang phục biểu diễn của Nam hôm qua bị ướt đẫm ở hậu trường.",
+      "tip": "'Costume' (trang phục hóa trang/diễn) có 2 âm tiết /ˈkɑːstuːm/, nhấn âm 1; mở rộng âm /ɑː/ kiểu Mỹ."
+    },
+    {
+      "id": "pasv_order_0448",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "past_perf_passive",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "had",
+        "been",
+        "covered",
+        "midnight",
+        "before",
+        "the",
+        "speakers",
+        "outdoor"
+      ],
+      "a": "The outdoor speakers had been covered before midnight.",
+      "altAnswers": [
+        "Before midnight, the outdoor speakers had been covered."
+      ],
+      "exp": "Quá khứ hoàn thành bị động ('had been + V3') với mốc quá khứ 'before midnight'.",
+      "trans": "Hệ thống loa ngoài trời đã được che bạt trước nửa đêm."
+    },
+    {
+      "id": "pasv_order_0449",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "get_passive",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "got",
+        "podcast",
+        "muted",
+        "during",
+        "rehearsal",
+        "Hannah's",
+        "mic"
+      ],
+      "a": "Hannah's podcast mic got muted during rehearsal.",
+      "altAnswers": [
+        "During rehearsal, Hannah's podcast mic got muted.",
+        "Hannah's mic got muted during podcast rehearsal.",
+        "During podcast rehearsal, Hannah's mic got muted."
+      ],
+      "exp": "Bị động với 'get' ('got muted' — bị tắt tiếng) rất tự nhiên khi kể sự cố kỹ thuật.",
+      "trans": "Micro thu podcast của Hannah bị tắt tiếng trong lúc chạy thử.",
+      "tip": "'Muted' (bị tắt tiếng) có 2 âm tiết /ˈmjuːɾɪd/, nhấn âm 1; âm 't' giữa hai nguyên âm vỗ nhẹ thành /ɾ/."
+    },
+    {
+      "id": "pasv_order_0450",
+      "type": "order",
+      "tag": "passive",
+      "subskill": "get_passive",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "got",
+        "scratched",
+        "sleeve",
+        "that",
+        "vinyl",
+        "during",
+        "delivery"
+      ],
+      "a": "That vinyl sleeve got scratched during delivery.",
+      "altAnswers": [
+        "During delivery, that vinyl sleeve got scratched."
+      ],
+      "exp": "Bị động với 'get' ('got scratched' — bị trầy xước) diễn tả hư hại đáng tiếc lúc giao hàng.",
+      "trans": "Chiếc bìa đĩa than đó bị trầy xước trong quá trình giao hàng.",
+      "tip": "'Scratched' (bị trầy xước) chỉ có 1 âm tiết /skrætʃt/; nối chắc cụm /skr/ đầu và /tʃt/ cuối."
     }
   ]
 }
