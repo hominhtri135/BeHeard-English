@@ -29,11 +29,11 @@
 
 | Thư mục | Tên ứng dụng | Trạng thái | Quy mô hiện tại | Router cục bộ |
 | --- | --- | --- | --- | --- |
-| `EnglishGrammar/` | Grammar Master (`A1–B1`) | Active | `40.000` câu (20 chủ đề: 12 thì + 8 trọng tâm × 4 dạng × 500 — 100%) | [`EnglishGrammar/AGENTS.md`](./EnglishGrammar/AGENTS.md) |
+| `EnglishGrammar/` | Grammar Master (`v3.1.0`, `A1–B1`) | Active | `40.000` câu (20 chủ đề: 12 thì + 8 trọng tâm × 4 dạng × 500 — 100%) | [`EnglishGrammar/AGENTS.md`](./EnglishGrammar/AGENTS.md) |
 
 ## Quy Ước Chung Nhanh
 
-- **Portal trang chủ:** Root chỉ giữ `index.html` (tự khép kín, inline Lucide SVG, Light/Dark mode), `projects.json`, `start.sh`, `.nojekyll`, `.gitignore`, `README.md`, `AGENTS.md` và `docs/`.
+- **Portal trang chủ:** Root chỉ giữ `index.html` (tự khép kín, inline Lucide SVG, Light/Dark mode), `projects.json`, `favicon.ico`, `assets/`, `site.webmanifest`, `start.sh`, `.nojekyll`, `.gitignore`, `README.md`, `AGENTS.md` và `docs/`.
 - **Dùng chung root `.nojekyll` & `./start.sh`:** App con không cần nhân bản 2 file này khi ở trong monorepo (chỉ bổ sung riêng nếu tách thành repo độc lập).
 - **Chạy local nhanh:** `./start.sh` → `http://localhost:8080/` (và `http://localhost:8080/EnglishGrammar/`).
 - **UI thân thiện người học:** Dùng inline Lucide SVG (hạn chế emoji), hỗ trợ Light/Dark mode (`prefers-color-scheme` + anti-flash `<script>`), không lộ chỉ số phase nội bộ hay thuật ngữ dev trên UI học viên.

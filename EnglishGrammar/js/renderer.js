@@ -220,11 +220,31 @@ function htmlToElement(html) {
 
 /* ==================== SETUP VIEW RENDERERS ==================== */
 
-export function renderTopicsByCategory(container, { manifest, settings, progress, searchQuery }) {
+export function topicMatchesLevel(topicLevel, levelFilter) {
+  const filter = String(levelFilter || 'all').trim().toLowerCase();
+  if (!filter || filter === 'all') return true;
+  const parts = String(topicLevel || '')
+    .toLowerCase()
+    .split(/[\s/–-]+/)
+    .filter(Boolean);
+  return parts.includes(filter);
+}
+
+const PER_MODE_QUICK_COUNTS = Object.freeze([5, 10, 15, 20, 30]);
+const TOTAL_QUICK_COUNTS = Object.freeze([10, 15, 20, 30, 40, 50, 100]);
+
+export function renderTopicsByCategory(
+  container,
+  { manifest, settings, progress, searchQuery, levelFilter = 'all', expandedCategories = null }
+) {
   container.textContent = '';
-  if (!manifest || !Array.isArray(manifest.topics)) return;
+  if (!manifest || !Array.isArray(manifest.topics)) {
+    return { visibleCount: 0, totalCount: 0 };
+  }
 
   const query = String(searchQuery || '').trim().toLowerCase();
+  const lvl = String(levelFilter || 'all').trim().toLowerCase();
+  const isFiltering = Boolean(query) || lvl !== 'all';
   const selectedSet = new Set(settings.selectedTopics || []);
   const enabledModes =
     Array.isArray(settings.enabledModes) && settings.enabledModes.length > 0
@@ -238,29 +258,43 @@ export function renderTopicsByCategory(container, { manifest, settings, progress
   const categories = Array.isArray(manifest.categories) ? manifest.categories : [];
   for (const cat of categories) {
     const catTopics = manifest.topics.filter((t) => t.category === cat.id);
-    const filteredTopics = query
-      ? catTopics.filter((t) => {
-          const hay = `${t.name} ${t.nameVi} ${t.level} ${t.id}`.toLowerCase();
-          return hay.includes(query);
-        })
-      : catTopics;
+    const filteredTopics = catTopics.filter((t) => {
+      if (!topicMatchesLevel(t.level, lvl)) return false;
+      if (!query) return true;
+      const hay = `${t.name} ${t.nameVi} ${t.level} ${t.id}`.toLowerCase();
+      return hay.includes(query);
+    });
 
     if (filteredTopics.length === 0) continue;
     visibleCount += filteredTopics.length;
 
     const selectedInCat = catTopics.filter((t) => selectedSet.has(t.id)).length;
     const allSelectedInCat = selectedInCat === catTopics.length && catTopics.length > 0;
+    const isOpen = isFiltering
+      ? true
+      : expandedCategories instanceof Set
+      ? expandedCategories.has(cat.id)
+      : true;
+    const gridId = `cat-grid-${cat.id}`;
 
     const section = document.createElement('div');
-    section.className = 'topic-category';
+    section.className = `topic-category ${isOpen ? 'is-open' : 'is-collapsed'}`;
     section.innerHTML = `
-      <div class="topic-cat-header">
-        <div class="topic-cat-title">
+      <div class="topic-cat-header ${isOpen ? 'is-open' : 'is-collapsed'}">
+        <button
+          type="button"
+          class="cat-accordion-btn"
+          data-action="toggle-cat-accordion"
+          data-category="${escapeHtml(cat.id)}"
+          aria-expanded="${isOpen ? 'true' : 'false'}"
+          aria-controls="${escapeHtml(gridId)}"
+        >
+          <span class="cat-chevron" aria-hidden="true">${icon('chevron-down', { size: 16 })}</span>
           <span class="cat-icon" aria-hidden="true">${categoryIcon(cat.id, { size: 15 })}</span>
           <span class="cat-name-vi">${escapeHtml(cat.nameVi)}</span>
           <span class="cat-name-en">${escapeHtml(cat.name)}</span>
-          <span class="cat-count-pill">${selectedInCat}/${catTopics.length}</span>
-        </div>
+          <span class="cat-count-pill ${selectedInCat > 0 ? 'has-selected' : ''}">${selectedInCat}/${catTopics.length}</span>
+        </button>
         <button
           type="button"
           class="btn-link-sm"
@@ -268,7 +302,7 @@ export function renderTopicsByCategory(container, { manifest, settings, progress
           data-category="${escapeHtml(cat.id)}"
         >${allSelectedInCat ? 'Bỏ chọn nhóm' : 'Chọn cả nhóm'}</button>
       </div>
-      <div class="topic-grid"></div>
+      <div id="${escapeHtml(gridId)}" class="topic-grid ${isOpen ? '' : 'hidden'}"></div>
     `;
 
     const grid = section.querySelector('.topic-grid');
@@ -300,11 +334,14 @@ export function renderTopicsByCategory(container, { manifest, settings, progress
       const levelSlug = String(topic.level || 'A1')
         .toLowerCase()
         .replace(/[^a-z0-9-]+/g, '-');
+      const cbId = `topic-cb-${topic.id}`;
 
       const card = htmlToElement(`
-        <label class="topic-card ${isSelected ? 'is-selected' : ''} ${isWeak ? 'is-weak-topic' : ''}" title="${escapeHtml(topicTooltip)}">
+        <label class="topic-card ${isSelected ? 'is-selected' : ''} ${isWeak ? 'is-weak-topic' : ''}" for="${escapeHtml(cbId)}" title="${escapeHtml(topicTooltip)}">
           <input
             type="checkbox"
+            id="${escapeHtml(cbId)}"
+            name="${escapeHtml(cbId)}"
             class="topic-checkbox"
             data-action="toggle-topic"
             data-topic="${escapeHtml(topic.id)}"
@@ -321,7 +358,7 @@ export function renderTopicsByCategory(container, { manifest, settings, progress
             <div class="topic-name-en">${escapeHtml(topic.name)}</div>
             <div class="topic-name-vi">${escapeHtml(topic.nameVi)}</div>
             <div class="topic-meta-row">
-              <span class="topic-seen-text">Đã luyện ${formatNumber(cov.seen)}/${formatNumber(cov.total)}</span>
+              <span class="topic-seen-text"><span class="topic-seen-prefix">Đã luyện </span>${formatNumber(cov.seen)}/${formatNumber(cov.total)}</span>
               ${
                 accPct !== null
                   ? `<span class="topic-acc-pill ${accPct < 60 ? 'is-low' : accPct >= 80 ? 'is-high' : ''}">${accPct}% đúng</span>`
@@ -341,17 +378,31 @@ export function renderTopicsByCategory(container, { manifest, settings, progress
   }
 
   if (visibleCount === 0) {
+    const descParts = [];
+    if (query) descParts.push(`từ khóa "<strong>${escapeHtml(searchQuery)}</strong>"`);
+    if (lvl !== 'all') descParts.push(`trình độ <strong>${escapeHtml(lvl.toUpperCase())}</strong>`);
+    const descHtml =
+      descParts.length > 0
+        ? `Không tìm thấy chủ đề phù hợp với ${descParts.join(' và ')}.`
+        : 'Không tìm thấy chủ đề nào phù hợp.';
     frag.appendChild(
       htmlToElement(`
-        <div class="empty-inline">
-          ${icon('search', { size: 16, className: 'empty-inline-icon' })}
-          <span>Không tìm thấy chủ đề phù hợp với "<strong>${escapeHtml(searchQuery)}</strong>".</span>
+        <div class="empty-inline empty-inline-stack">
+          <div class="empty-inline-msg">
+            ${icon('search', { size: 16, className: 'empty-inline-icon' })}
+            <span>${descHtml}</span>
+          </div>
+          <button type="button" class="btn-sec btn-sec-sm" data-action="clear-topic-filters">
+            ${icon('x', { size: 14 })}
+            <span>Xóa bộ lọc</span>
+          </button>
         </div>
       `)
     );
   }
 
   container.appendChild(frag);
+  return { visibleCount, totalCount: manifest.topics.length };
 }
 
 export function renderModeCards(container, { settings, manifest, progress }) {
@@ -376,10 +427,13 @@ export function renderModeCards(container, { settings, manifest, progress }) {
       if (est.isApprox) approx = true;
     }
 
+    const cbId = `mode-cb-${mode}`;
     const card = htmlToElement(`
-      <label class="mode-card ${isEnabled ? 'is-selected' : ''}">
+      <label class="mode-card ${isEnabled ? 'is-selected' : ''}" for="${escapeHtml(cbId)}">
         <input
           type="checkbox"
+          id="${escapeHtml(cbId)}"
+          name="${escapeHtml(cbId)}"
           class="mode-checkbox"
           data-action="toggle-mode"
           data-mode="${escapeHtml(mode)}"
@@ -422,14 +476,23 @@ export function renderCountControls(container, { settings, modeQuotas, modeAvail
       const info = MODE_META_VI[mode];
       const val = Number(settings.perModeCounts?.[mode]) || 10;
       const rawAvail = modeAvail && Number.isFinite(modeAvail[mode]) ? Number(modeAvail[mode]) : 200;
-      const sliderMax = Math.max(1, Math.min(200, rawAvail));
+      const sliderMax = Math.max(1, Math.min(200, rawAvail || 200));
+      const numId = `per-mode-num-${mode}`;
+      const rngId = `per-mode-rng-${mode}`;
+      const quickChipsHtml = PER_MODE_QUICK_COUNTS.map((n) => {
+        const active = val === n;
+        return `<button type="button" class="quick-count-chip ${active ? 'is-active' : ''}" data-action="quick-count" data-count-scope="per_mode" data-mode="${escapeHtml(mode)}" data-count="${n}" aria-pressed="${active ? 'true' : 'false'}">${n}</button>`;
+      }).join('');
+
       list.appendChild(
         htmlToElement(`
           <div class="count-row">
             <div class="count-row-label">
-              <span class="count-mode-name">${modeIcon(mode, { size: 16 })}<strong>${escapeHtml(info.label)}</strong></span>
+              <label class="count-mode-name" for="${escapeHtml(numId)}">${modeIcon(mode, { size: 16 })}<strong>${escapeHtml(info.label)}</strong></label>
               <input
                 type="number"
+                id="${escapeHtml(numId)}"
+                name="${escapeHtml(numId)}"
                 class="num-input"
                 min="1"
                 max="200"
@@ -439,8 +502,13 @@ export function renderCountControls(container, { settings, modeQuotas, modeAvail
                 data-mode="${escapeHtml(mode)}"
               >
             </div>
+            <div class="quick-count-row" role="group" aria-label="Chọn nhanh số câu ${escapeHtml(info.label)}">
+              ${quickChipsHtml}
+            </div>
             <input
               type="range"
+              id="${escapeHtml(rngId)}"
+              name="${escapeHtml(rngId)}"
               class="range-slider"
               min="1"
               max="${sliderMax}"
@@ -456,13 +524,25 @@ export function renderCountControls(container, { settings, modeQuotas, modeAvail
     frag.appendChild(list);
   } else {
     const val = Number(settings.totalCount) || 20;
+    const totalAvail = enabledModes.reduce(
+      (sum, m) => sum + (modeAvail && Number.isFinite(modeAvail[m]) ? Number(modeAvail[m]) : 0),
+      0
+    );
+    const sliderMax = Math.max(10, Math.min(200, totalAvail || 200));
+    const quickChipsHtml = TOTAL_QUICK_COUNTS.map((n) => {
+      const active = val === n;
+      return `<button type="button" class="quick-count-chip ${active ? 'is-active' : ''}" data-action="quick-count" data-count-scope="total" data-count="${n}" aria-pressed="${active ? 'true' : 'false'}">${n}</button>`;
+    }).join('');
+
     frag.appendChild(
       htmlToElement(`
         <div class="total-count-box">
           <div class="count-row-label">
-            <span><strong>Tổng số câu tối đa</strong> (tự chia đều cho ${enabledModes.length} dạng)</span>
+            <label for="total-count-num"><strong>Tổng số câu tối đa</strong> (tự chia đều cho ${enabledModes.length} dạng)</label>
             <input
               type="number"
+              id="total-count-num"
+              name="total-count-num"
               class="num-input"
               min="1"
               max="800"
@@ -471,12 +551,17 @@ export function renderCountControls(container, { settings, modeQuotas, modeAvail
               data-action="total-count-input"
             >
           </div>
+          <div class="quick-count-row quick-count-row-total" role="group" aria-label="Chọn nhanh tổng số câu">
+            ${quickChipsHtml}
+          </div>
           <input
             type="range"
+            id="total-count-rng"
+            name="total-count-rng"
             class="range-slider"
-            min="4"
-            max="120"
-            value="${Math.min(120, Math.max(4, val))}"
+            min="1"
+            max="${sliderMax}"
+            value="${Math.min(sliderMax, Math.max(1, val))}"
             aria-label="Thanh trượt tổng số câu"
             data-action="total-count-slider"
           >
@@ -502,6 +587,7 @@ export function renderContextPills(container, { manifest, settings }) {
         type="button"
         class="filter-pill ${isAll ? 'is-active' : ''}"
         data-action="clear-contexts"
+        aria-pressed="${isAll ? 'true' : 'false'}"
       >Tất cả (${contexts.length})</button>
     `)
   );
@@ -515,6 +601,7 @@ export function renderContextPills(container, { manifest, settings }) {
           class="filter-pill ${active ? 'is-active' : ''}"
           data-action="toggle-context"
           data-context="${escapeHtml(ctx.id)}"
+          aria-pressed="${active ? 'true' : 'false'}"
           title="${escapeHtml(ctx.name)}"
         >${escapeHtml(ctx.nameVi)}</button>
       `)
@@ -590,8 +677,8 @@ function renderTextWithBlank(rawText, blankText = null, mode = 'mc') {
   if (parts.length === 1) return escapeHtml(rawText);
 
   const blankHtml = blankText
-    ? `<span class="inline-blank is-filled">${escapeHtml(blankText)}</span>`
-    : `<span class="inline-blank ${mode === 'fill' ? 'is-fill-blank' : ''}" aria-label="chỗ trống">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>`;
+    ? `<span class="inline-blank is-filled">${escapeHtml(blankText)}</span><span class="sr-only blank-sr hidden">chỗ trống</span>`
+    : `<span class="inline-blank ${mode === 'fill' ? 'is-fill-blank' : ''}" aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="sr-only blank-sr">chỗ trống</span>`;
 
   return parts.map((p) => escapeHtml(p)).join(blankHtml);
 }
@@ -608,7 +695,7 @@ function renderDialogueOrPrompt(rawText, blankText = null, mode = 'mc') {
           const body = renderTextWithBlank(m[2], blankText, mode);
           return `
             <div class="dialogue-line dialogue-${speaker.toLowerCase()}">
-              <span class="speaker-pill speaker-${speaker.toLowerCase()}" aria-label="Người nói ${speaker}">${speaker}</span>
+              <span class="speaker-pill speaker-${speaker.toLowerCase()}"><span class="sr-only">Người nói </span>${speaker}</span>
               <span class="dialogue-bubble">${body}</span>
             </div>
           `;
@@ -758,7 +845,7 @@ function renderFeedbackHtml(item, gradeResult, settings) {
 
   return `
     <div class="feedback-box ${statusCls}" role="status">
-      <div class="fb-header">
+      <div class="fb-header" tabindex="-1">
         <span class="fb-icon" aria-hidden="true">${statusIconHtml}</span>
         <span class="fb-title">${escapeHtml(statusTitle)}</span>
       </div>
@@ -892,20 +979,21 @@ export function buildQuestionCardElement({
         : placedIndices
             .map((tokIdx, pos) => {
               const word = tokens[tokIdx] ?? '';
-              return `<button type="button" class="word-chip in-answer ${chipStateCls}" data-action="order-remove" data-qid="${escapeHtml(item.id)}" data-pos="${pos}" ${isLocked ? 'disabled' : ''}>${escapeHtml(word)}</button>`;
+              return `<button type="button" class="word-chip in-answer ${chipStateCls}" data-action="order-remove" data-qid="${escapeHtml(item.id)}" data-pos="${pos}" aria-label="Bỏ từ &quot;${escapeHtml(word)}&quot;" ${isLocked ? 'disabled' : ''}>${escapeHtml(word)}</button>`;
             })
             .join('');
 
     const bankHtml = tokens
       .map((word, tokIdx) => {
         const used = placedSet.has(tokIdx);
-        return `<button type="button" class="word-chip ${used ? 'is-used' : ''}" data-action="order-add" data-qid="${escapeHtml(item.id)}" data-idx="${tokIdx}" ${isLocked || used ? 'disabled' : ''}>${escapeHtml(word)}</button>`;
+        return `<button type="button" class="word-chip ${used ? 'is-used' : ''}" data-action="order-add" data-qid="${escapeHtml(item.id)}" data-idx="${tokIdx}" aria-label="Thêm từ &quot;${escapeHtml(word)}&quot;" ${isLocked || used ? 'disabled' : ''}>${escapeHtml(word)}</button>`;
       })
       .join('');
 
+    const isOrderReady = tokens.length > 0 && placedIndices.length === tokens.length;
     const instantBtn =
       settings.feedbackMode === 'instant' && !isLocked
-        ? `<button type="button" class="btn-instant-check" data-action="instant-check" data-qid="${escapeHtml(item.id)}" ${placedIndices.length === 0 ? 'disabled' : ''}>${icon('check', { size: 15, strokeWidth: 2.3 })}<span>Kiểm tra câu này</span></button>`
+        ? `<button type="button" class="btn-instant-check ${isOrderReady ? 'is-ready' : ''}" data-action="instant-check" data-qid="${escapeHtml(item.id)}" ${placedIndices.length === 0 ? 'disabled' : ''}>${icon('check', { size: 15, strokeWidth: 2.3 })}<span>Kiểm tra câu này</span></button>`
         : '';
 
     const areaStateCls = gradeResult
@@ -919,13 +1007,13 @@ export function buildQuestionCardElement({
     bodyHtml = `
       <div class="order-instruction">Sắp xếp các từ thành câu tiếng Anh tự nhiên:</div>
       ${transHintHtml}
-      <div class="reorder-area ${placedIndices.length > 0 ? 'has-chips' : ''} ${areaStateCls}" aria-label="Câu bạn đang ghép">${placedHtml}</div>
+      <div class="reorder-area ${placedIndices.length > 0 ? 'has-chips' : ''} ${areaStateCls}" role="group" aria-label="Câu bạn đang ghép">${placedHtml}</div>
       <div class="order-toolbar">
         <button type="button" class="btn-chip-tool" data-action="order-undo" data-qid="${escapeHtml(item.id)}" ${isLocked || placedIndices.length === 0 ? 'disabled' : ''}>${icon('undo-2', { size: 14 })}<span>Hoàn tác</span></button>
         <button type="button" class="btn-chip-tool" data-action="order-clear" data-qid="${escapeHtml(item.id)}" ${isLocked || placedIndices.length === 0 ? 'disabled' : ''}>${icon('trash-2', { size: 14 })}<span>Xóa hết</span></button>
         <span class="order-count-hint">${placedIndices.length}/${tokens.length} từ</span>
       </div>
-      <div class="word-bank" aria-label="Kho từ gợi ý">${bankHtml}</div>
+      <div class="word-bank" role="group" aria-label="Kho từ gợi ý">${bankHtml}</div>
       ${instantBtn}
     `;
   } else if (item.type === 'fill') {
@@ -933,10 +1021,11 @@ export function buildQuestionCardElement({
     const posRaw = item.posHint || '';
     const posDisplay = POS_VI[posRaw.toLowerCase()] || posRaw;
     const showPos = Boolean(posDisplay && (settings.showWordTypeHints || isRevealed));
+    const inputId = `fill-input-${item.id}`;
 
     const instantBtn =
       settings.feedbackMode === 'instant' && !isLocked
-        ? `<button type="button" class="btn-instant-check" data-action="instant-check" data-qid="${escapeHtml(item.id)}" ${!val.trim() ? 'disabled' : ''}>${icon('check', { size: 15, strokeWidth: 2.3 })}<span>Kiểm tra câu này</span></button>`
+        ? `<button type="button" class="btn-instant-check ${val.trim() ? 'is-ready' : ''}" data-action="instant-check" data-qid="${escapeHtml(item.id)}" ${!val.trim() ? 'disabled' : ''}>${icon('check', { size: 15, strokeWidth: 2.3 })}<span>Kiểm tra câu này</span></button>`
         : '';
 
     bodyHtml = `
@@ -949,9 +1038,12 @@ export function buildQuestionCardElement({
       <div class="fill-input-row">
         <input
           type="text"
+          id="${escapeHtml(inputId)}"
+          name="${escapeHtml(inputId)}"
           class="fill-input ${gradeResult ? (gradeResult.correct ? 'is-correct' : gradeResult.unanswered ? 'is-skipped' : 'is-wrong') : ''}"
           value="${escapeHtml(val)}"
           placeholder="Nhập đáp án tiếng Anh..."
+          aria-label="Đáp án điền từ câu ${number}"
           autocomplete="off"
           autocorrect="off"
           autocapitalize="off"
@@ -1178,6 +1270,7 @@ export function renderFocusNavigator(container, { items, answers, itemResults, f
           class="nav-dot ${cls.trim()}"
           data-action="focus-jump"
           data-qindex="${idx}"
+          data-qid="${escapeHtml(item.id)}"
           aria-label="Đi tới câu ${idx + 1}"
           aria-current="${idx === focusIndex ? 'step' : 'false'}"
         >${idx + 1}</button>
@@ -1291,8 +1384,10 @@ export function renderScorePanel(container, { grade, durationSec, passScore, cyc
             topicEntries,
             (tid) => {
               const t = topicMap.get(tid);
-              const text = t ? `${t.nameVi} (${t.name})` : tid;
-              return `<span class="bd-label">${topicIcon(tid, { size: 14 })}<span>${escapeHtml(text)}</span></span>`;
+              if (!t) {
+                return `<span class="bd-label">${topicIcon(tid, { size: 14 })}<span>${escapeHtml(tid)}</span></span>`;
+              }
+              return `<span class="bd-label">${topicIcon(tid, { size: 14 })}<span class="bd-label-stack"><strong>${escapeHtml(t.nameVi)}</strong><small>${escapeHtml(t.name)}</small></span></span>`;
             },
             passScore
           )}
@@ -1311,10 +1406,10 @@ export function renderScorePanel(container, { grade, durationSec, passScore, cyc
       </div>
 
       <div class="review-tabs" role="tablist" aria-label="Lọc câu hỏi xem lại">
-        <button type="button" role="tab" class="review-tab ${reviewFilter === 'all' ? 'is-active' : ''}" data-action="review-filter" data-filter="all">Tất cả (${grade.total})</button>
-        <button type="button" role="tab" class="review-tab tab-wrong ${reviewFilter === 'wrong' ? 'is-active' : ''}" data-action="review-filter" data-filter="wrong">Câu sai (${grade.wrong})</button>
-        <button type="button" role="tab" class="review-tab tab-correct ${reviewFilter === 'correct' ? 'is-active' : ''}" data-action="review-filter" data-filter="correct">Câu đúng (${grade.correct})</button>
-        <button type="button" role="tab" class="review-tab tab-skipped ${reviewFilter === 'unanswered' ? 'is-active' : ''}" data-action="review-filter" data-filter="unanswered">Bỏ trống (${grade.unanswered})</button>
+        <button type="button" role="tab" aria-controls="quiz-content" aria-selected="${reviewFilter === 'all' ? 'true' : 'false'}" class="review-tab ${reviewFilter === 'all' ? 'is-active' : ''}" data-action="review-filter" data-filter="all">Tất cả (${grade.total})</button>
+        <button type="button" role="tab" aria-controls="quiz-content" aria-selected="${reviewFilter === 'wrong' ? 'true' : 'false'}" class="review-tab tab-wrong ${reviewFilter === 'wrong' ? 'is-active' : ''}" data-action="review-filter" data-filter="wrong">Câu sai (${grade.wrong})</button>
+        <button type="button" role="tab" aria-controls="quiz-content" aria-selected="${reviewFilter === 'correct' ? 'true' : 'false'}" class="review-tab tab-correct ${reviewFilter === 'correct' ? 'is-active' : ''}" data-action="review-filter" data-filter="correct">Câu đúng (${grade.correct})</button>
+        <button type="button" role="tab" aria-controls="quiz-content" aria-selected="${reviewFilter === 'unanswered' ? 'true' : 'false'}" class="review-tab tab-skipped ${reviewFilter === 'unanswered' ? 'is-active' : ''}" data-action="review-filter" data-filter="unanswered">Bỏ trống (${grade.unanswered})</button>
       </div>
     </div>
   `);
@@ -1324,8 +1419,14 @@ export function renderScorePanel(container, { grade, durationSec, passScore, cyc
 
 /* ==================== STATS & HISTORY MODAL ==================== */
 
-export function renderStatsModalBody(container, { manifest, progress, history, topicMap }) {
+export function renderStatsModalBody(
+  container,
+  { manifest, progress, history, topicMap, activeTab = 'topics' }
+) {
   container.textContent = '';
+
+  const safeTab =
+    activeTab === 'history' || activeTab === 'backup' ? activeTab : 'topics';
 
   const topics = Array.isArray(manifest?.topics) ? manifest.topics : [];
   let totalSeen = 0;
@@ -1353,13 +1454,23 @@ export function renderStatsModalBody(container, { manifest, progress, history, t
       const cov = computeTopicCoverage(t, progress);
       const st = progress?.topicStats?.[t.id];
       const tAcc = st && st.total > 0 ? `${Math.round((st.correct / st.total) * 100)}% đúng` : 'Chưa làm';
-      const lowCls = st && st.total > 0 && st.correct / st.total < 0.6 ? 'is-low' : '';
-      const rowTip = `${t.nameVi} — Đã luyện ${formatNumber(cov.seen)} / ${formatNumber(cov.total)} câu (${cov.pct}%)`;
+      const lowCls = st && st.total > 0 && st.correct / st.total < 0.6 ? 'is-low' : st && st.total > 0 && st.correct / st.total >= 0.8 ? 'is-high' : '';
+      const rowTip = `${t.nameVi} (${t.name}) — Đã luyện ${formatNumber(cov.seen)} / ${formatNumber(cov.total)} câu (${cov.pct}%)`;
       return `
         <div class="stat-topic-row" title="${escapeHtml(rowTip)}">
           <div class="stat-topic-top">
-            <span class="stat-topic-name">${topicIcon(t.id, { size: 14 })}<span><strong>${escapeHtml(t.nameVi)}</strong> <small>(${escapeHtml(t.name)})</small></span></span>
-            <span class="stat-topic-meta">${formatNumber(cov.seen)}/${formatNumber(cov.total)} · <span class="stat-acc ${lowCls}">${escapeHtml(tAcc)}</span></span>
+            <span class="stat-topic-name">
+              ${topicIcon(t.id, { size: 15 })}
+              <span class="stat-topic-titles">
+                <strong>${escapeHtml(t.nameVi)}</strong>
+                <small>${escapeHtml(t.name)}</small>
+              </span>
+            </span>
+            <span class="stat-topic-meta">
+              <span class="stat-seen">${formatNumber(cov.seen)}/${formatNumber(cov.total)}</span>
+              <span class="stat-meta-sep" aria-hidden="true">·</span>
+              <span class="stat-acc ${lowCls}">${escapeHtml(tAcc)}</span>
+            </span>
           </div>
           <div class="mini-bar lg"><div class="mini-bar-fill" style="width:${cov.pct}%"></div></div>
         </div>
@@ -1368,11 +1479,28 @@ export function renderStatsModalBody(container, { manifest, progress, history, t
     .join('');
 
   const recent = (history || []).slice(0, 20);
+  const formatHistTopicText = (h) =>
+    h.topics.length === topics.length && topics.length > 0
+      ? `Tất cả (${topics.length})`
+      : h.topics.length > 2
+      ? `${h.topics.length} chủ đề`
+      : h.topics.map((id) => topicMap.get(id)?.nameVi || id).join(', ') || '—';
+
+  const formatHistModesHtml = (h) =>
+    Array.isArray(h.modes) && h.modes.length > 0
+      ? `<span class="hist-mode-icons">${h.modes
+          .map((m) => {
+            const label = MODE_META_VI[m]?.label || m;
+            return `<span class="hist-mode-chip" title="${escapeHtml(label)}">${modeIcon(m, { size: 13, label })}</span>`;
+          })
+          .join('')}</span>`
+      : '—';
+
   const historyHtml =
     recent.length === 0
       ? `<div class="empty-inline">Chưa có bài luyện tập nào được lưu. Hoàn thành bài đầu tiên để xem lịch sử nhé.</div>`
       : `
-        <div class="table-scroll">
+        <div class="hist-desktop-wrap table-scroll">
           <table class="history-table">
             <thead>
               <tr>
@@ -1387,90 +1515,133 @@ export function renderStatsModalBody(container, { manifest, progress, history, t
             </thead>
             <tbody>
               ${recent
-                .map((h) => {
-                  const topicText =
-                    h.topics.length === topics.length && topics.length > 0
-                      ? `Tất cả (${topics.length})`
-                      : h.topics.length > 2
-                      ? `${h.topics.length} chủ đề`
-                      : h.topics
-                          .map((id) => topicMap.get(id)?.nameVi || id)
-                          .join(', ') || '—';
-                  const modeIconsHtml =
-                    Array.isArray(h.modes) && h.modes.length > 0
-                      ? `<span class="hist-mode-icons">${h.modes
-                          .map((m) => {
-                            const label = MODE_META_VI[m]?.label || m;
-                            return `<span class="hist-mode-chip" title="${escapeHtml(label)}">${modeIcon(m, { size: 13, label })}</span>`;
-                          })
-                          .join('')}</span>`
-                      : '—';
-                  return `
+                .map((h) => `
                     <tr>
                       <td>${escapeHtml(formatDateTimeVi(h.date))}</td>
-                      <td>${escapeHtml(topicText)}</td>
-                      <td>${modeIconsHtml}</td>
+                      <td>${escapeHtml(formatHistTopicText(h))}</td>
+                      <td>${formatHistModesHtml(h)}</td>
                       <td>${h.score}/${h.total}</td>
                       <td><strong>${h.percent}%</strong></td>
                       <td>${escapeHtml(formatDuration(h.durationSec))}</td>
                       <td><span class="hist-badge ${h.pass ? 'is-pass' : 'is-fail'}">${h.pass ? 'Đạt' : 'Chưa đạt'}</span></td>
                     </tr>
-                  `;
-                })
+                  `)
                 .join('')}
             </tbody>
           </table>
+        </div>
+        <div class="hist-mobile-list">
+          ${recent
+            .map((h) => `
+              <article class="hist-mobile-card ${h.pass ? 'is-pass' : 'is-fail'}">
+                <div class="hist-mc-top">
+                  <span class="hist-mc-date">${icon('clock', { size: 13 })}<span>${escapeHtml(formatDateTimeVi(h.date))}</span></span>
+                  <span class="hist-badge ${h.pass ? 'is-pass' : 'is-fail'}">${h.pass ? 'Đạt' : 'Chưa đạt'}</span>
+                </div>
+                <div class="hist-mc-mid">
+                  <div class="hist-mc-topics">${escapeHtml(formatHistTopicText(h))}</div>
+                  <div class="hist-mc-score">
+                    <strong>${h.percent}%</strong>
+                    <span>(${h.score}/${h.total})</span>
+                  </div>
+                </div>
+                <div class="hist-mc-bottom">
+                  ${formatHistModesHtml(h)}
+                  <span class="hist-mc-dur">${icon('timer', { size: 13 })}<span>${escapeHtml(formatDuration(h.durationSec))}</span></span>
+                </div>
+              </article>
+            `)
+            .join('')}
         </div>
       `;
 
   const el = htmlToElement(`
     <div class="stats-modal-content">
-      <div class="stats-kpi-grid">
-        <div class="kpi-card">
-          <div class="kpi-val">${formatNumber(totalSeen)} / ${formatNumber(totalBank)}</div>
-          <div class="kpi-lbl">Đã luyện (${coveragePct}%)</div>
-        </div>
-        <div class="kpi-card">
-          <div class="kpi-val">${statTotal === 0 ? '—' : `${accPct}%`}</div>
-          <div class="kpi-lbl">Độ chính xác (${formatNumber(statCorrect)}/${formatNumber(statTotal)})</div>
-        </div>
-        <div class="kpi-card kpi-mistakes">
-          <div class="kpi-val">${formatNumber(wrongCount)}</div>
-          <div class="kpi-lbl">Câu cần ôn lại</div>
-          <button type="button" class="btn-kpi-action" data-action="practice-mistakes-now" ${wrongCount === 0 ? 'disabled' : ''}>${icon('target', { size: 12 })}<span>Ôn ngay</span></button>
-        </div>
-        <div class="kpi-card">
-          <div class="kpi-val">${formatNumber(attemptsCount)}</div>
-          <div class="kpi-lbl">Bài đã hoàn thành</div>
-          ${
-            streakDays > 0
-              ? `<span class="kpi-streak-pill">${icon('flame', { size: 12 })}<span>Chuỗi ${streakDays} ngày</span></span>`
-              : ''
-          }
-        </div>
+      <div class="stats-tabs" role="tablist" aria-label="Mục thống kê học tập">
+        <button
+          type="button"
+          role="tab"
+          id="stats-tab-topics"
+          class="stats-tab-btn ${safeTab === 'topics' ? 'is-active' : ''}"
+          data-action="switch-stats-tab"
+          data-tab="topics"
+          aria-selected="${safeTab === 'topics' ? 'true' : 'false'}"
+          aria-controls="stats-panel-topics"
+        >${icon('bar-chart-3', { size: 15 })}<span>Chủ đề</span></button>
+        <button
+          type="button"
+          role="tab"
+          id="stats-tab-history"
+          class="stats-tab-btn ${safeTab === 'history' ? 'is-active' : ''}"
+          data-action="switch-stats-tab"
+          data-tab="history"
+          aria-selected="${safeTab === 'history' ? 'true' : 'false'}"
+          aria-controls="stats-panel-history"
+        >${icon('clock', { size: 15 })}<span>Lịch sử</span>${attemptsCount > 0 ? `<span class="stats-tab-count">${Math.min(20, attemptsCount)}</span>` : ''}</button>
+        <button
+          type="button"
+          role="tab"
+          id="stats-tab-backup"
+          class="stats-tab-btn ${safeTab === 'backup' ? 'is-active' : ''}"
+          data-action="switch-stats-tab"
+          data-tab="backup"
+          aria-selected="${safeTab === 'backup' ? 'true' : 'false'}"
+          aria-controls="stats-panel-backup"
+        >${icon('save', { size: 15 })}<span>Sao lưu</span></button>
       </div>
 
-      <section class="stats-section">
-        <h4>${icon('bar-chart-3', { size: 16 })}<span>Tiến độ theo chủ đề</span></h4>
-        <div class="stat-topic-list">${topicBarsHtml}</div>
-      </section>
-
-      <section class="stats-section">
-        <h4>${icon('clock', { size: 16 })}<span>20 lần làm bài gần nhất</span></h4>
-        ${historyHtml}
-      </section>
-
-      <section class="stats-section stats-data-actions">
-        <h4>${icon('save', { size: 16 })}<span>Sao lưu &amp; Quản lý tiến độ</span></h4>
-        <p class="data-actions-note">Tự động lưu tiến độ học trên thiết bị này. Tải tệp sao lưu khi muốn chuyển sang máy khác.</p>
-        <div class="data-btn-group">
-          <button type="button" class="btn-sec" data-action="export-backup">${icon('download', { size: 15 })}<span>Sao lưu tiến độ</span></button>
-          <button type="button" class="btn-sec" data-action="trigger-import">${icon('upload', { size: 15 })}<span>Khôi phục tiến độ</span></button>
-          <input type="file" id="import-backup-input" class="hidden" accept=".json,application/json">
-          <button type="button" class="btn-sec btn-sec-warn" data-action="confirm-reset-seen-all">${icon('rotate-ccw', { size: 15 })}<span>Đặt lại câu đã luyện</span></button>
-          <button type="button" class="btn-sec btn-sec-danger" data-action="confirm-clear-all">${icon('trash-2', { size: 15 })}<span>Xóa toàn bộ tiến độ</span></button>
+      <div id="stats-panel-topics" class="stats-tabpanel ${safeTab === 'topics' ? '' : 'hidden'}" role="tabpanel" aria-labelledby="stats-tab-topics">
+        <div class="stats-kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-val">${formatNumber(totalSeen)} / ${formatNumber(totalBank)}</div>
+            <div class="kpi-lbl">Đã luyện (${coveragePct}%)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-val">${statTotal === 0 ? '—' : `${accPct}%`}</div>
+            <div class="kpi-lbl">Độ chính xác (${formatNumber(statCorrect)}/${formatNumber(statTotal)})</div>
+          </div>
+          <div class="kpi-card kpi-mistakes">
+            <div class="kpi-val">${formatNumber(wrongCount)}</div>
+            <div class="kpi-lbl">Câu cần ôn lại</div>
+            <button type="button" class="btn-kpi-action" data-action="practice-mistakes-now" ${wrongCount === 0 ? 'disabled' : ''}>${icon('target', { size: 12 })}<span>Ôn ngay</span></button>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-val">${formatNumber(attemptsCount)}</div>
+            <div class="kpi-lbl">Bài đã hoàn thành</div>
+            ${
+              streakDays > 0
+                ? `<span class="kpi-streak-pill">${icon('flame', { size: 12 })}<span>Chuỗi ${streakDays} ngày</span></span>`
+                : ''
+            }
+          </div>
         </div>
-      </section>
+
+        <section class="stats-section">
+          <h4>${icon('book-open', { size: 16 })}<span>Tiến độ theo chủ đề (${topics.length})</span></h4>
+          <div class="stat-topic-list">${topicBarsHtml}</div>
+        </section>
+      </div>
+
+      <div id="stats-panel-history" class="stats-tabpanel ${safeTab === 'history' ? '' : 'hidden'}" role="tabpanel" aria-labelledby="stats-tab-history">
+        <section class="stats-section">
+          <h4>${icon('clock', { size: 16 })}<span>20 lần làm bài gần nhất</span></h4>
+          ${historyHtml}
+        </section>
+      </div>
+
+      <div id="stats-panel-backup" class="stats-tabpanel ${safeTab === 'backup' ? '' : 'hidden'}" role="tabpanel" aria-labelledby="stats-tab-backup">
+        <section class="stats-section stats-data-actions">
+          <h4>${icon('save', { size: 16 })}<span>Sao lưu &amp; Quản lý tiến độ</span></h4>
+          <p class="data-actions-note">Tiến độ học, câu sai và lịch sử điểm được tự động lưu ngay trên thiết bị này. Hãy tải tệp sao lưu khi bạn muốn chuyển sang máy khác hoặc lưu dự phòng.</p>
+          <div class="data-btn-group">
+            <button type="button" class="btn-sec" data-action="export-backup">${icon('download', { size: 15 })}<span>Sao lưu tiến độ</span></button>
+            <button type="button" class="btn-sec" data-action="trigger-import">${icon('upload', { size: 15 })}<span>Khôi phục tiến độ</span></button>
+            <input type="file" id="import-backup-input" name="importBackupFile" class="hidden" accept=".json,application/json" aria-label="Chọn tệp sao lưu tiến độ">
+            <button type="button" class="btn-sec btn-sec-warn" data-action="confirm-reset-seen-all">${icon('rotate-ccw', { size: 15 })}<span>Đặt lại câu đã luyện</span></button>
+            <button type="button" class="btn-sec btn-sec-danger" data-action="confirm-clear-all">${icon('trash-2', { size: 15 })}<span>Xóa toàn bộ tiến độ</span></button>
+          </div>
+        </section>
+      </div>
     </div>
   `);
 

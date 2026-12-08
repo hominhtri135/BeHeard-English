@@ -1,6 +1,6 @@
-# Kiến Trúc & Hợp Đồng Kỹ Thuật — EnglishGrammar (`Grammar Master v3.0.0`)
+# Kiến Trúc & Hợp Đồng Kỹ Thuật — EnglishGrammar (`Grammar Master v3.1.0`)
 
-Ứng dụng web tĩnh **Grammar Master** (Schema dữ liệu v2, phát hành **`v3.0.0`**, **40.000 câu — 100% hoàn thiện**) là dự án con độc lập đầu tiên trong `BeHeard-English`, dùng HTML5 + CSS3 + ES Modules thuần, inline Lucide SVG, Light/Dark mode, lazy-load JSON và tương thích trực tiếp với subpath GitHub Pages (`/BeHeard-English/EnglishGrammar/`).
+Ứng dụng web tĩnh **Grammar Master** (Schema dữ liệu v2, phát hành **`v3.1.0`**, **40.000 câu — 100% hoàn thiện**) là dự án con độc lập đầu tiên trong `BeHeard-English`, dùng HTML5 + CSS3 + ES Modules thuần, inline Lucide SVG, Light/Dark mode, bộ asset favicon/PWA/OG tự khép kín, lazy-load JSON và tương thích trực tiếp với subpath GitHub Pages (`/BeHeard-English/EnglishGrammar/`).
 
 ---
 
@@ -41,11 +41,13 @@ flowchart TD
 
 ```text
 EnglishGrammar/
-├── index.html                  # Giao diện 2 view (setup-view, test-view), anti-flash theme, modal
+├── index.html                  # Giao diện 2 view (setup-view, test-view), anti-flash theme, CLS skeletons, sticky launch bar, modal
+├── site.webmanifest            # PWA web manifest (đường dẫn tương đối ./assets/...)
 ├── AGENTS.md                   # Router luật cục bộ (<= 60 dòng)
 ├── README.md                   # Hướng dẫn cho người học & biên tập viên
+├── assets/                     # Bộ asset tự khép kín: favicon.{svg,ico}, PNG 16/32/180/192/512, og-cover.png
 ├── css/
-│   └── style.css               # Royal Navy (#031383) + Sunny Gold (#FFD700), Light/Dark, 390×844
+│   └── style.css               # Royal Navy (#031383) + Sunny Gold (#FFD700), Light/Dark, 390×844, safe-area-inset-*
 ├── js/
 │   ├── icons.js                # Self-contained inline Lucide SVG icon registry (không CDN)
 │   ├── storage.js              # Persistence layer, theme & sao lưu/khôi phục JSON v2
@@ -82,7 +84,7 @@ EnglishGrammar/
   - `theme`: `'beheard_grammar_v2_theme'` — `'light'` hoặc `'dark'` (khi chưa lưu, mặc định theo `prefers-color-scheme`).
   - Key thăm dò tạm: `'__beheard_storage_probe__'` (ghi rồi xóa ngay trong `resolveDefaultAdapter()`).
 - **Named exports:**
-  - Hằng số: `STORAGE_KEYS`, `BACKUP_VERSION` (`2`), `MAX_HISTORY` (`50`), `DEFAULT_SETTINGS`.
+  - Hằng số: `STORAGE_KEYS`, `BACKUP_VERSION` (`2`), `MAX_HISTORY` (`50`), `DEFAULT_SETTINGS` (mặc định **`viewMode: 'focus'`** và **`feedbackMode: 'instant'`** tối ưu luyện tập từng câu & phản hồi tức thì).
   - Helper / Factory: `cloneDefaultSettings()`, `createMemoryAdapter()`, `createStorage(adapter)`.
   - Hàm ủy quyền từ `defaultStorage`: `loadSettings`, `saveSettings`, `resetSettings`, `loadProgress`, `markSeen`, `recordGradingResults`, `resetSeen(topicIds, modeIds)`, `clearWrong(ids)`, `loadHistory`, `addHistory`, `loadTheme`, `saveTheme`, `clearTheme`, `clearAll`, `exportBackup`, `importBackup`.
   - *(Lưu ý: `saveProgress(progress)` nằm trên instance trả về bởi `createStorage()`, không re-export ở top-level.)*
@@ -133,25 +135,32 @@ EnglishGrammar/
 
 - **Named exports:**
   - Hằng số: `MODE_META_VI`, `DIFF_META_VI`.
-  - Tiện ích: `escapeHtml(value)`, `formatDuration(seconds)`, `formatNumber(n)`, `estimateTopicModePool(modeMeta, settings, progress, topicId, mode, totalContexts = 10)`, `computeTopicCoverage(topic, progress)`, `renderSplitPreviewHtml(enabledModes, modeQuotas)`.
-  - Setup renderers: `renderTopicsByCategory`, `renderModeCards`, `renderCountControls`, `renderContextPills`, `renderSummaryBar`.
-  - Quiz / Review / Modal renderers: `buildQuestionCardElement`, `renderQuizContent`, `renderFocusNavigator`, `renderScorePanel`, `renderStatsModalBody`.
+  - Tiện ích: `escapeHtml(value)`, `formatDuration(seconds)`, `formatNumber(n)`, `estimateTopicModePool(modeMeta, settings, progress, topicId, mode, totalContexts = 10)`, `computeTopicCoverage(topic, progress)`, `renderSplitPreviewHtml(enabledModes, modeQuotas)`, `topicMatchesLevel(topicLevel, levelFilter)`.
+  - Setup renderers: `renderTopicsByCategory` (hỗ trợ accordion nhóm chủ đề mobile `.cat-accordion-btn` & lọc trình độ CEFR `all`/`a1`/`a2`/`b1`), `renderModeCards`, `renderCountControls` (kèm chip chọn nhanh `.quick-count-chip`), `renderContextPills`, `renderSummaryBar`.
+  - Quiz / Review / Modal renderers: `buildQuestionCardElement`, `renderQuizContent`, `renderFocusNavigator`, `renderScorePanel`, `renderStatsModalBody` (modal dạng bottom-sheet 3 tab `topics` / `history` / `backup`).
 - **Vệ sinh DOM & UI/UX:** Mọi văn bản từ JSON đi qua `escapeHtml()`; thẻ `[A:...]..[D:...]` ở `error` parse bằng regex thành `<button type="button" class="err-slot">` thoát chuỗi an toàn; xóa container bằng `container.textContent = ''` và gom chèn bằng `DocumentFragment`; sử dụng SVG từ `icons.js` và câu chữ thân thiện người học (không hiện thuật ngữ lập trình hay mục tiêu phase nội bộ).
 
 ### 3.7. `js/app.js` (Browser Entry Controller)
 
 - **Không export** — tự gọi `init()` khi `DOMContentLoaded` (hoặc ngay lập tức nếu DOM đã sẵn sàng).
 - Điều phối:
-  - Single-page state (`view: 'setup' | 'test'`), `answers` (`Map`), `itemResults` (`Map`), `recordedIds` (`Set`).
+  - Single-page state (`view: 'setup' | 'test'`), `answers` (`Map`), `itemResults` (`Map`), `recordedIds` (`Set`), `seenIds` (`Set` — **`markSeen` lười (lazy)**: chỉ đánh dấu đã gặp cho các câu thực sự được trả lời hoặc chấm điểm, không đánh dấu sớm toàn bộ đề vừa mở).
   - **Light / Dark mode:** đọc/ghi `beheard_grammar_v2_theme`, gắn `data-theme="light" | "dark"` lên `<html>`, đồng bộ `<meta name="theme-color">`, `aria-pressed` trên `#theme-toggle-btn`, và phối hợp với anti-flash inline `<script>` trong `index.html <head>`.
-  - 5 preset (`quick`, `standard`, `comprehensive`, `mock_exam`, `mistakes`), đồng hồ bấm giờ (`none` / `total` / `per_question`) kèm lớp phủ tạm dừng (`pause-overlay` che đề), `scroll` ↔ `focus` view, `exam` ↔ `instant` feedback, lọc bài sau khi chấm (`all` / `wrong` / `correct` / `unanswered`), làm lại câu sai & tạo đề mới **không `location.reload()`**, toàn bộ qua event delegation `data-action`.
+  - **Tính giờ trừ thời gian tạm dừng:** đồng hồ (`none` / `total` / `per_question`) kèm lớp phủ `pause-overlay` che đề; `durationSec` chỉ cộng dồn mili-giây hoạt động khi **không** ở trạng thái tạm dừng.
+  - **Bảo vệ thoát bài (exit guards):** xác nhận trước khi rời bài đang làm dở tại `go-home`, `startMistakesPracticeNow` và sự kiện `beforeunload`.
+  - **Điều phối UX mobile & bàn phím (`v3.1.0`):** bật/tắt Compact Quiz Header qua class `.is-in-quiz` (trên `document.body` & `appShell`), điều khiển Sticky Bottom Launch Bar (`#sticky-launch-bar`) bằng `IntersectionObserver` theo dõi `#start-btn`, focus trap + điều hướng mũi tên cho 3 tab modal thống kê (`topics` / `history` / `backup`).
+  - 5 preset (`quick`, `standard`, `comprehensive`, `mock_exam`, `mistakes`), `focus` ↔ `scroll` view (mặc định `focus`), `instant` ↔ `exam` feedback (mặc định `instant`), lọc bài sau khi chấm (`all` / `wrong` / `correct` / `unanswered`), làm lại câu sai & tạo đề mới **không `location.reload()`**, toàn bộ qua event delegation `data-action`.
 
 ---
 
-## 4. Chuẩn UI/UX Đã Áp Dụng (`v3.0.0`)
+## 4. Chuẩn UI/UX Đã Áp Dụng (`v3.1.0`)
 
-- **Inline Lucide SVG:** Toàn bộ icon dùng `js/icons.js` (và `LUCIDE_ICONS` / `renderIcon()` ở portal root `index.html`); tránh lạm dụng emoji, không gọi CDN icon ngoài.
+- **Inline Lucide SVG & Bộ asset tự khép kín:** Toàn bộ icon dùng `js/icons.js` (không gọi CDN ngoài, tránh lạm dụng emoji); favicon/PWA/OG vật lý nằm trong `assets/` + `site.webmanifest` (đường dẫn `./`, riêng `og:url`/`og:image` dùng HTTPS tuyệt đối).
 - **Light / Dark Mode:** Portal dùng `beheard_hub_v1_theme`, Grammar Master dùng `beheard_grammar_v2_theme`; mặc định theo `prefers-color-scheme`; chống chớp sáng nhờ inline `<script>` trong `<head>`.
+- **Thiết lập & làm bài gọn cho mobile (`390×844`):**
+  - **Mặc định học tập:** `viewMode: 'focus'` + `feedbackMode: 'instant'`.
+  - **Setup View:** Mobile Setup Accordion (`.cat-accordion-btn`, thu/mở từng nhóm hoặc toàn bộ), bộ lọc CEFR (`all`/`a1`/`a2`/`b1`), quick-count chips (`.quick-count-chip`), placeholder **CLS skeleton** tĩnh khi đang fetch `manifest.json`, và **Sticky Bottom Launch Bar** (`#sticky-launch-bar`, `IntersectionObserver`).
+  - **Test View & Modal:** Compact Quiz Header (`.is-in-quiz`), modal thống kê **bottom-sheet 3 tab** (`topics` / `history` / `backup`) có **focus trap** & phím mũi tên, touch target `>= 44px`, `input`/`select` `font-size >= 16px`, `viewport-fit=cover` + `safe-area-inset-*`.
 - **Câu chữ thân thiện người học:** Không hiển thị mục tiêu/phase biên soạn nội bộ, không dùng thuật ngữ lập trình (`./start.sh`, `Unseen-First`, `localStorage`, `Export/Import JSON`, `cục bộ trên trình duyệt`...) trên UI học viên; banner `file://` viết dễ hiểu cho người học.
 
 ---
@@ -160,7 +169,7 @@ EnglishGrammar/
 
 Sinh tự động bởi `scripts/build_manifest.py` (**không sửa tay**).
 
-- **10 khóa cấp cao nhất** (giữ nguyên toàn bộ key để tương thích `test_engine.mjs` và runtime): `schemaVersion` (`2`), `version` (`"2.12.0"`), `updatedAt` (`"2026-12-08"`), `phase1Target` (`50`), `targetPerMode` (`500`), `totalQuestions` (`40000`), `modes` (4), `categories` (5), `contexts` (10), `topics` (20).
+- **10 khóa cấp cao nhất** (giữ nguyên toàn bộ key để tương thích `test_engine.mjs` và runtime): `schemaVersion` (`2`), `version` (`"3.1.0"`), `updatedAt` (`"2026-12-08"`), `phase1Target` (`50`), `targetPerMode` (`500`), `totalQuestions` (`40000`), `modes` (4), `categories` (5), `contexts` (10), `topics` (20).
   *(Lưu ý: `phase1Target`/`targetPerMode`/`targetCount` chỉ là metadata nội bộ trong `manifest.json`, **không** hiển thị lên UI học viên; còn `fallbackStats` ở `../projects.json` đã bỏ `phase1Target`/`longTermTarget`, chỉ giữ `{ totalQuestions, topics, modes }`.)*
 - **Cảnh báo quan trọng về đường dẫn `file`:**
   ```json

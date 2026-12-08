@@ -7,8 +7,8 @@ Tài liệu này quy định các tiêu chuẩn kỹ thuật, giao diện, bảo
 ## 1. Kiến Trúc Độc Lập Theo Thư Mục Con
 
 - Mỗi thư mục con viết hoa (`PascalCase`, VD `EnglishGrammar/`, `VocabularyBuilder/`) là một **ứng dụng web tĩnh tự khép kín (self-contained)**.
-- **Không chia sẻ code/CSS/JS ràng buộc chéo** giữa các thư mục con (mỗi app có `index.html`, `css/`, `js/`, `data/`, `scripts/`, `docs/`, `README.md`, `AGENTS.md` riêng). Nếu xóa hoặc tách riêng 1 thư mục con, các ứng dụng còn lại vẫn chạy bình thường.
-- **Root repo luôn tinh gọn:** chỉ chứa `index.html` (portal tự khép kín), `projects.json`, `start.sh`, `.nojekyll`, `.gitignore`, `README.md`, `AGENTS.md` và `docs/`.
+- **Không chia sẻ code/CSS/JS ràng buộc chéo** giữa các thư mục con (mỗi app có `index.html`, `assets/`, `site.webmanifest`, `css/`, `js/`, `data/`, `scripts/`, `docs/`, `README.md`, `AGENTS.md` riêng). Nếu xóa hoặc tách riêng 1 thư mục con, các ứng dụng còn lại vẫn chạy bình thường.
+- **Root repo luôn tinh gọn:** chỉ chứa `index.html` (portal tự khép kín), `projects.json`, `favicon.ico`, `assets/`, `site.webmanifest`, `start.sh`, `.nojekyll`, `.gitignore`, `README.md`, `AGENTS.md` và `docs/`.
 - **Dùng chung root `.nojekyll` & `./start.sh`:** Trong monorepo, không nhân bản `.nojekyll` hay `start.sh` vào từng app con; chỉ bổ sung 2 file đó nếu cần tách app con thành repository độc lập.
 - **Thư mục `data/` thuần runtime:** Chỉ chứa các file JSON trình duyệt thực sự `fetch()` khi chạy (VD `manifest.json` và `topics/`); quy tắc kiểm chuẩn schema nằm trực tiếp trong `scripts/validate_db.py`.
 - Mỗi ứng dụng con nên có liên kết quay về trang chủ portal (`href="../"`, nhãn `← Trang chủ` hoặc icon mũi tên SVG + `Trang chủ`).
@@ -28,9 +28,13 @@ Repo được host dưới **subpath**: `https://hominhtri135.github.io/BeHeard-
 
 ## 3. Công Nghệ Ưu Tiên & Tách Bạch Logic
 
-- **HTML5 semantic:** dùng đúng thẻ `<header>`, `<main>`, `<section>`, `<button type="button">`, `<label>`, thuộc tính `aria-*`, `role="alert"`, `role="status"`.
+- **HTML5 semantic & Accessibility (ARIA / Form):**
+  - Dùng đúng thẻ `<header>`, `<main>`, `<section>`, `<button type="button">`, `<label>`, thuộc tính `aria-*`, `role="alert"`, `role="status"`.
+  - **Không dùng ARIA bị cấm:** cấm gắn `aria-label` / `aria-labelledby` lên phần tử generic (`<span>`, `<div>`) không có `role` ngữ nghĩa phù hợp.
+  - **Form controls hợp lệ:** mọi `<input>`, `<select>`, `<textarea>` phải có cặp `id` và `name` duy nhất (kèm `<label for="...">` hoặc tên truy cập rõ ràng).
 - **CSS3 responsive chuẩn mobile:**
-  - Thiết kế mượt từ desktop xuống **`390×844` mobile portrait** với **`0px` tràn ngang**.
+  - Thiết kế mượt từ desktop xuống **`390×844` mobile portrait** với **`0px` tràn ngang**; khai báo `viewport-fit=cover` trong `<meta name="viewport">` và tôn trọng vùng an toàn tai thỏ/thanh điều hướng bằng `env(safe-area-inset-*)`.
+  - Vùng chạm (touch target) cho nút/chip/tab/control tương tác **`>= 44px`** trên mobile; chống iOS Safari tự phóng to (auto-zoom) bằng **`font-size >= 16px`** trên mọi `input` / `select` / `textarea`.
   - Dùng `overflow-x: clip` (tránh làm hỏng `position: sticky`), lưới CSS `minmax(0, 1fr)`, `min-width: 0` cho flex/grid child, và bọc bảng rộng trong container `.table-scroll` (`overflow-x: auto`).
 - **ES Modules thuần (`<script type="module" src="./js/app.js">`):**
   - **Tách module logic thuần không phụ thuộc DOM** (lưu trữ, nạp dữ liệu, chọn đề, chấm điểm) để chạy unit test trực tiếp bằng `node` (`node scripts/test_*.mjs`) mà không cần trình duyệt.
@@ -81,12 +85,17 @@ Tất cả ứng dụng con đồng bộ bảng màu & phong cách trực quan (
 - **Không dùng thuật ngữ kỹ thuật lập trình** trên giao diện học viên — tránh các cụm như `./start.sh`, `Unseen-First`, `localStorage`, `Export/Import JSON`, `cục bộ trên trình duyệt`, `schema`, `manifest`, v.v. Thay bằng cách diễn đạt tự nhiên (VD: *"Ưu tiên câu mới chưa làm"*, *"Sao lưu / Khôi phục tiến độ"*, *"Lưu tự động trên thiết bị này"*).
 - Mọi lệnh terminal / hướng dẫn kỹ thuật giữ gọn trong `README.md` và `docs/`.
 
+### 4.4. Bộ Asset Favicon, PWA & Open Graph Tự Khép Kín
+- Portal root và **mỗi ứng dụng con** duy trì bộ asset vật lý độc lập, tự khép kín (không dùng `data:` URI chắp vá hoặc link chéo giữa các app):
+  - `assets/favicon.svg`, `favicon.ico` (root đặt ở `./favicon.ico`; app con đặt ở `./assets/favicon.ico`), các PNG chuẩn `16`/`32`/`180`/`192`/`512` (`favicon-16x16.png`, `favicon-32x32.png`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`), `assets/og-cover.png` (`1200×630`) và `site.webmanifest`.
+- Mọi tham chiếu trong `index.html` và `site.webmanifest` **bắt buộc dùng đường dẫn tương đối `./`** (cấm leading `/`), **ngoại trừ** thẻ social preview `og:url` và `og:image` dùng URL **HTTPS tuyệt đối** trỏ đúng subpath GitHub Pages (`https://hominhtri135.github.io/BeHeard-English/...`).
+
 ---
 
 ## 5. Lazy-Load JSON, Cache-Busting & Xử Lý `file://`
 
 - **Lazy-load:** Khi mở app, **chỉ fetch `./data/manifest.json`** (`{ cache: 'no-cache' }`). Chỉ tải các file dữ liệu con khi người dùng thực sự chọn chủ đề/chế độ, và cache kết quả trong `Map` (trả về bản sao nông để tránh mutate cache).
-- **Cache-busting:** Khi fetch file JSON dữ liệu, gắn query string `?v=<version>-<updatedAt>` lấy từ `manifest.json` (VD `./data/topics/present_simple/mc.json?v=2.12.0-2026-12-08`).
+- **Cache-busting:** Khi fetch file JSON dữ liệu, gắn query string `?v=<version>-<updatedAt>` lấy từ `manifest.json` (VD `./data/topics/present_simple/mc.json?v=3.1.0-2026-12-08`).
 - **Xử lý mở nhầm bằng `file://`:**
   - Hiển thị **banner hướng dẫn thân thiện, dễ hiểu cho người học** (dùng 1 đoạn classic `<script>` nhỏ kiểm tra `window.location.protocol === 'file:'` để chạy được ngay cả khi ES module bị trình duyệt chặn), tránh nhồi nhét lệnh terminal khó hiểu trên màn hình học viên; hướng dẫn dev chạy `./start.sh` / `python3 -m http.server` đặt trong `README.md`.
   - **CẤM tạo `offline-bundle.js`** hoặc nhúng toàn bộ kho câu hỏi JSON khổng lồ vào HTML/JS.
@@ -130,9 +139,10 @@ Tất cả ứng dụng con đồng bộ bảng màu & phong cách trực quan (
    - Xác nhận `0` đường dẫn leading `/`, `0` thuộc tính inline `on*=`, `0` `location.reload()`, `0` file `.bak` / `offline-bundle*.js`, `0` `speechSynthesis` / `new Audio` (nếu app không dùng audio), không lọt thuật ngữ dev lên UI người học.
 2. **Dữ liệu & manifest:** Chạy validator `--strict` (với `PYTHONDONTWRITEBYTECODE=1`) và script build manifest của dự án con (nếu có).
 3. **Node unit tests:** Chạy bộ test logic thuần (`node scripts/test_*.mjs`).
-4. **Playwright E2E dưới subpath thực tế:**
+4. **E2E & Lighthouse qua MCP `chrome-devtools` (hoặc Playwright) dưới subpath thực tế:**
    - Phục vụ từ root repo để giả lập đúng subpath `/BeHeard-English/<SubProject>/` (hoặc `/<SubProject>/`).
-   - Kiểm tra `0` lỗi console, `0` uncaught page error, `0` HTTP 404/500 cục bộ.
+   - Kiểm tra `0` lỗi console, `0` uncaught page error, `0` HTTP 404/500 cục bộ (bao gồm đầy đủ `favicon.ico`, `assets/*`, `site.webmanifest`).
    - Kiểm tra lazy-load (mở trang chỉ tải `manifest.json`, không tải sẵn toàn bộ gói dữ liệu).
-   - Kiểm tra cả **Light & Dark mode**, desktop và **mobile `390×844`**: `document.documentElement.scrollWidth <= window.innerWidth` (`0px` tràn ngang) trên mọi màn hình & modal.
+   - Kiểm tra cả **Light & Dark mode**, desktop và **mobile `390×844`**: `document.documentElement.scrollWidth <= window.innerWidth` (`0px` tràn ngang) trên mọi màn hình & modal, touch target `>= 44px`, input/select `font-size >= 16px`, `0` lỗi ARIA bị cấm, `id` + `name` form controls duy nhất.
+   - Chạy **Lighthouse audit** (Performance / Accessibility / Best Practices / SEO, chú ý CLS gần `0`) bằng MCP `chrome-devtools`.
    - Dọn sạch server tạm sau khi test.

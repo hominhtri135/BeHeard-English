@@ -2,11 +2,29 @@
 <html lang="vi" id="top">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="description" content="Be Heard English — Cổng tự học và luyện tập tiếng Anh Mỹ giao tiếp tự nhiên dành cho học viên (A1–B1).">
   <meta name="theme-color" content="#031383">
   <title>Be Heard English | Learning Hub</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23031383'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='system-ui,sans-serif' font-size='28' font-weight='800' fill='%23FFD700'%3EBH%3C/text%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon-16x16.png">
+  <link rel="shortcut icon" href="./favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png">
+  <link rel="manifest" href="./site.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:site_name" content="Be Heard English">
+  <meta property="og:title" content="Be Heard English — Learning Hub">
+  <meta property="og:description" content="Không gian tự học và luyện tập tiếng Anh Mỹ giao tiếp tự nhiên (A1–B1) dành cho học viên Be Heard English.">
+  <meta property="og:url" content="https://hominhtri135.github.io/BeHeard-English/">
+  <meta property="og:image" content="https://hominhtri135.github.io/BeHeard-English/assets/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Be Heard English — Learning Hub">
+  <meta name="twitter:description" content="Không gian tự học và luyện tập tiếng Anh Mỹ giao tiếp tự nhiên (A1–B1).">
+  <meta name="twitter:image" content="https://hominhtri135.github.io/BeHeard-English/assets/og-cover.png">
   <script>
     (() => {
       try {
@@ -222,7 +240,10 @@
 
     body {
       margin: 0;
-      padding: 24px 16px 42px;
+      padding: 24px 16px 36px;
+      padding-bottom: calc(36px + env(safe-area-inset-bottom));
+      padding-left: calc(16px + env(safe-area-inset-left));
+      padding-right: calc(16px + env(safe-area-inset-right));
       font-family: 'Quicksand', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
       background-color: var(--bg);
       background-image: radial-gradient(var(--bg-dot) 1.7px, transparent 1.7px);
@@ -238,9 +259,66 @@
       font-family: inherit;
     }
 
+    a,
+    button,
+    input {
+      touch-action: manipulation;
+    }
+
     a:focus-visible,
     button:focus-visible,
     input:focus-visible {
+      outline: 3px solid var(--focus-ring);
+      outline-offset: 2px;
+    }
+
+    #main-content:focus {
+      outline: none;
+    }
+
+    #main-content:focus-visible {
+      outline: 3px solid var(--focus-ring);
+      outline-offset: 4px;
+      border-radius: var(--radius-md);
+    }
+
+    .skip-link {
+      position: fixed;
+      top: calc(12px + env(safe-area-inset-top));
+      left: calc(12px + env(safe-area-inset-left));
+      z-index: 1000;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      clip-path: inset(50%);
+      white-space: nowrap;
+      border: 0;
+      text-decoration: none;
+    }
+
+    .skip-link:focus-visible {
+      width: auto;
+      height: auto;
+      min-height: 44px;
+      margin: 0;
+      padding: 10px 18px;
+      overflow: visible;
+      clip: auto;
+      clip-path: none;
+      white-space: normal;
+      display: inline-flex;
+      align-items: center;
+      border-radius: 999px;
+      background: #FFD700;
+      color: #031383;
+      border: 2px solid #031383;
+      font-size: 0.9rem;
+      font-weight: 700;
+      line-height: 1.2;
+      box-shadow: 0 4px 0 #b28900, 0 10px 24px rgba(3, 19, 131, 0.28);
       outline: 3px solid var(--focus-ring);
       outline-offset: 2px;
     }
@@ -328,10 +406,22 @@
       flex: 1 1 auto;
     }
 
+    .brand-logo-mark {
+      width: 24px;
+      height: 24px;
+      object-fit: contain;
+      border-radius: 6px;
+      display: block;
+      flex-shrink: 0;
+      background: #ffffff;
+      box-shadow: 0 0 0 1.5px rgba(255, 255, 255, 0.35), 0 2px 0 rgba(2, 12, 87, 0.32);
+    }
+
     .brand-badge {
       display: inline-flex;
       align-items: center;
       gap: 6px;
+      max-width: 100%;
       background: var(--accent);
       color: var(--accent-ink);
       font-weight: 700;
@@ -347,6 +437,7 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
+      max-width: 100%;
       background: rgba(255, 255, 255, 0.13);
       color: #eef2ff;
       border: 1px solid rgba(255, 255, 255, 0.24);
@@ -1485,9 +1576,44 @@
       }
     }
 
+    @media (max-width: 768px) {
+      #project-search,
+      input.search-input {
+        font-size: 1rem;
+      }
+    }
+
+    @media (max-width: 768px), (pointer: coarse) {
+      .search-input {
+        min-height: 48px;
+        padding-right: 48px;
+      }
+
+      .search-clear {
+        right: 2px;
+        min-width: 44px;
+        min-height: 44px;
+      }
+
+      .filter-pill,
+      .footer-link,
+      .theme-toggle,
+      .btn-reset,
+      .notice-dismiss {
+        min-height: 44px;
+      }
+
+      .notice-dismiss {
+        min-width: 44px;
+      }
+    }
+
     @media (max-width: 600px) {
       body {
         padding: 10px 8px 28px;
+        padding-bottom: calc(28px + env(safe-area-inset-bottom));
+        padding-left: calc(8px + env(safe-area-inset-left));
+        padding-right: calc(8px + env(safe-area-inset-right));
         background-size: 22px 22px;
       }
 
@@ -1576,13 +1702,13 @@
         display: none;
       }
 
-      .search-input {
-        font-size: 0.9rem;
+      .toolbar-meta {
+        white-space: normal;
       }
 
       .filter-pill {
-        padding: 6px 11px;
-        font-size: 0.8rem;
+        padding: 8px 12px;
+        font-size: 0.82rem;
       }
 
       .section-title {
@@ -1640,6 +1766,20 @@
       }
     }
 
+    @media (max-width: 400px) {
+      .hero-kpi {
+        padding: 9px 7px;
+      }
+
+      .hero-kpi-value {
+        font-size: 0.96rem;
+      }
+
+      .mini-stat-val {
+        font-size: 0.95rem;
+      }
+    }
+
     @media (prefers-reduced-motion: reduce) {
       *,
       *::before,
@@ -1652,12 +1792,14 @@
   </style>
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Bỏ qua tới nội dung chính</a>
   <div class="portal-shell">
     <!-- Hero Header -->
     <header class="hero">
       <div class="hero-inner">
         <div class="hero-bar">
           <div class="hero-badges">
+            <img class="brand-logo-mark" src="./assets/favicon.svg" alt="" width="24" height="24" decoding="async" aria-hidden="true">
             <span class="brand-badge">BE HEARD ENGLISH</span>
             <span class="edition-pill">
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
@@ -1707,7 +1849,7 @@
           </p>
         </div>
 
-        <div class="hero-kpis" aria-label="Tổng quan thư viện học tập">
+        <div class="hero-kpis" role="group" aria-label="Tổng quan thư viện học tập">
           <div class="hero-kpi">
             <span class="hero-kpi-icon" aria-hidden="true">
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
@@ -1772,7 +1914,7 @@
       </button>
     </div>
 
-    <main>
+    <main id="main-content" tabindex="-1">
       <!-- Search & Dynamic Category Filters -->
       <section class="toolbar" aria-label="Tìm kiếm và lọc ứng dụng">
         <div class="toolbar-row">
@@ -1786,8 +1928,9 @@
             <input
               type="search"
               id="project-search"
+              name="project-search"
               class="search-input"
-              placeholder="Tìm ứng dụng, kỹ năng, trình độ..."
+              placeholder="Tìm ứng dụng, kỹ năng..."
               aria-label="Tìm kiếm ứng dụng học tập"
               autocomplete="off"
             >
