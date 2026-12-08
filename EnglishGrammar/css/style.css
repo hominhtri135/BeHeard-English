@@ -367,28 +367,44 @@
 
 ::view-transition-new(root) {
   z-index: 2;
+  will-change: clip-path;
 }
 
-html.is-theme-switching body,
-html.is-theme-switching .app-shell,
-html.is-theme-switching .app-header,
-html.is-theme-switching .panel,
-html.is-theme-switching .topic-card,
-html.is-theme-switching .mode-card,
-html.is-theme-switching .count-panel,
-html.is-theme-switching .quick-play-style,
-html.is-theme-switching .adv-card,
-html.is-theme-switching .summary-bar,
-html.is-theme-switching .sticky-hud,
-html.is-theme-switching .question-card,
-html.is-theme-switching .modal-card,
-html.is-theme-switching .sticky-launch-bar,
-html.is-theme-switching .setup-layout-bar,
-html.is-theme-switching .setup-stepper {
-  transition: background-color 260ms var(--ease-standard),
-    color 260ms var(--ease-standard),
-    border-color 260ms var(--ease-standard),
-    box-shadow 260ms var(--ease-standard);
+/* Freeze non-VT CSS transitions & pause backdrop-filter blur during theme snapshot/wipe */
+html.is-vt-theme {
+  --hud-bg: rgba(255, 255, 255, 0.97);
+}
+
+html.is-vt-theme[data-theme="dark"] {
+  --hud-bg: rgba(15, 23, 51, 0.97);
+}
+
+html.is-vt-theme,
+html.is-vt-theme *,
+html.is-vt-theme *::before,
+html.is-vt-theme *::after {
+  transition-duration: 0s !important;
+  transition-delay: 0s !important;
+}
+
+html.is-vt-theme .sticky-launch-bar,
+html.is-vt-theme .sticky-hud,
+html.is-vt-theme .focus-pager,
+html.is-vt-theme .hdr-btn,
+html.is-vt-theme .modal-backdrop,
+html.is-vt-theme .pause-overlay {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+/* Pure-GPU opacity veil fallback (unsupported browsers & low-power devices) */
+.theme-fade-veil {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  pointer-events: none;
+  opacity: 0.72;
+  will-change: opacity;
 }
 
 /* Shared 60fps Micro-Interaction Keyframes */
@@ -1166,7 +1182,6 @@ select:focus-visible {
   opacity: 0;
   transform: scaleY(0.2) translateZ(0);
   transform-origin: center;
-  will-change: transform, opacity;
   backface-visibility: hidden;
   pointer-events: none;
   transition: transform 260ms var(--ease-out-expo), opacity 200ms ease-out;
@@ -1388,7 +1403,6 @@ select:focus-visible {
   opacity: 0;
   transform: scaleY(0.2) translateZ(0);
   transform-origin: center;
-  will-change: transform, opacity;
   backface-visibility: hidden;
   pointer-events: none;
   transition: transform 260ms var(--ease-out-expo), opacity 200ms ease-out;
@@ -7079,6 +7093,10 @@ body.has-sticky-bar .toast-container {
   #start-quiz-btn.is-pulse::after {
     display: none !important;
     animation: none !important;
+  }
+
+  .theme-fade-veil {
+    display: none !important;
   }
 
   ::view-transition-group(*),

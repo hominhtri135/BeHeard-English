@@ -70,7 +70,13 @@ const state = {
   allowUnload: false,
   presetPulseTimer: null,
   presetPulseCleanups: [],
-  themeFallbackTimer: null,
+  vtThemeTimer: null,
+  themeSaveTimer: null,
+  pendingThemeSave: null,
+  themeVeilEl: null,
+  themeVeilAnim: null,
+  themeVeilTimer: null,
+  themeVeilRaf: null,
   pendingTheme: null,
   themeTransitionAnim: null,
   themeTransitionSeq: 0,
@@ -264,12 +270,13 @@ function applyTheme(theme) {
 function initTheme() {
   const saved = loadTheme();
   applyTheme(saved || getSystemTheme());
+  window.addEventListener('pagehide', flushPendingThemeSave);
 
   try {
     if (window.matchMedia) {
       const mq = window.matchMedia('(prefers-color-scheme: dark)');
       const onSystemChange = (e) => {
-        if (!loadTheme()) {
+        if (!loadTheme() && state.pendingThemeSave === null) {
           applyTheme(e.matches ? 'dark' : 'light');
         }
       };
@@ -284,6 +291,95 @@ function initTheme() {
   }
 }
 
+function shouldUseLowPowerThemeFade() {
+  try {
+    const conn = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+    if (conn && conn.saveData === true) return true;
+    if (typeof navigator.deviceMemory === 'number' && navigator.deviceMemory <= 2) return true;
+    if (typeof navigator.hardwareConcurrency === 'number' && navigator.hardwareConcurrency <= 2) {
+      return true;
+    }
+  } catch {
+    // Ignore restricted navigator properties
+  }
+  return false;
+}
+
+function computeThemeWipeDuration(maxR) {
+  return Math.max(320, Math.min(440, Math.round(220 + maxR * 0.13)));
+}
+
+function flushPendingThemeSave() {
+  if (state.themeSaveTimer !== null) {
+    window.clearTimeout(state.themeSaveTimer);
+    state.themeSaveTimer = null;
+  }
+  if (state.pendingThemeSave !== null) {
+    const themeToSave = state.pendingThemeSave;
+    state.pendingThemeSave = null;
+    saveTheme(themeToSave);
+  }
+}
+
+function scheduleThemeSave(theme, seq) {
+  state.pendingThemeSave = theme;
+  if (state.themeSaveTimer !== null) {
+    window.clearTimeout(state.themeSaveTimer);
+  }
+  state.themeSaveTimer = window.setTimeout(() => {
+    state.themeSaveTimer = null;
+    if (state.themeTransitionSeq !== seq) return;
+    flushPendingThemeSave();
+  }, 0);
+}
+
+function beginVtThemeFreeze(seq, safetyMs = 620) {
+  if (state.vtThemeTimer !== null) {
+    window.clearTimeout(state.vtThemeTimer);
+    state.vtThemeTimer = null;
+  }
+  document.documentElement.classList.add('is-vt-theme');
+  state.vtThemeTimer = window.setTimeout(() => {
+    if (state.themeTransitionSeq === seq) {
+      document.documentElement.classList.remove('is-vt-theme');
+      state.vtThemeTimer = null;
+      flushPendingThemeSave();
+    }
+  }, safetyMs);
+}
+
+function endVtThemeFreeze(seq) {
+  if (seq !== undefined && state.themeTransitionSeq !== seq) return;
+  if (state.vtThemeTimer !== null) {
+    window.clearTimeout(state.vtThemeTimer);
+    state.vtThemeTimer = null;
+  }
+  document.documentElement.classList.remove('is-vt-theme');
+}
+
+function cancelThemeFadeVeil() {
+  if (state.themeVeilRaf !== null) {
+    window.cancelAnimationFrame(state.themeVeilRaf);
+    state.themeVeilRaf = null;
+  }
+  if (state.themeVeilTimer !== null) {
+    window.clearTimeout(state.themeVeilTimer);
+    state.themeVeilTimer = null;
+  }
+  if (state.themeVeilAnim) {
+    try {
+      state.themeVeilAnim.cancel();
+    } catch {
+      // Ignore errors when cancelling finished or detached animations
+    }
+    state.themeVeilAnim = null;
+  }
+  if (state.themeVeilEl) {
+    state.themeVeilEl.remove();
+    state.themeVeilEl = null;
+  }
+}
+
 function cancelThemeTransitionAnim() {
   if (!state.themeTransitionAnim) return;
   try {
@@ -294,26 +390,115 @@ function cancelThemeTransitionAnim() {
   state.themeTransitionAnim = null;
 }
 
+function applyThemeWithGpuFade(prevTheme, next, transitionSeq) {
+  cancelThemeTransitionAnim();
+  cancelThemeFadeVeil();
+  state.pendingTheme = null;
+
+  const fallbackBg = prevTheme === 'dark' ? '#070c1f' : '#f0f7ff';
+  let prevBg = fallbackBg;
+  try {
+    const bodyBg = document.body ? window.getComputedStyle(document.body).backgroundColor : '';
+    if (bodyBg && bodyBg !== 'rgba(0, 0, 0, 0)' && bodyBg !== 'transparent') {
+      prevBg = bodyBg;
+    }
+  } catch {
+    prevBg = fallbackBg;
+  }
+
+  if (!document.body) {
+    endVtThemeFreeze(transitionSeq);
+    applyTheme(next);
+    scheduleThemeSave(next, transitionSeq);
+    return;
+  }
+
+  const veil = document.createElement('div');
+  veil.className = 'theme-fade-veil';
+  veil.setAttribute('aria-hidden', 'true');
+  veil.style.backgroundColor = prevBg;
+  document.body.appendChild(veil);
+  state.themeVeilEl = veil;
+
+  // Freeze CSS transitions while flipping theme so zero heavy box-shadow repaints occur
+  beginVtThemeFreeze(transitionSeq, 360);
+  applyTheme(next);
+  scheduleThemeSave(next, transitionSeq);
+
+  const cleanup = () => {
+    if (state.themeVeilEl === veil) {
+      cancelThemeFadeVeil();
+    } else {
+      veil.remove();
+    }
+    endVtThemeFreeze(transitionSeq);
+  };
+
+  state.themeVeilTimer = window.setTimeout(cleanup, 360);
+
+  const startFade = () => {
+    state.themeVeilRaf = null;
+    if (state.themeTransitionSeq !== transitionSeq || state.themeVeilEl !== veil) return;
+    endVtThemeFreeze(transitionSeq);
+    if (state.themeVeilTimer !== null) {
+      window.clearTimeout(state.themeVeilTimer);
+    }
+    state.themeVeilTimer = window.setTimeout(cleanup, 280);
+    if (typeof veil.animate === 'function') {
+      try {
+        const anim = veil.animate(
+          { opacity: [0.72, 0] },
+          {
+            duration: 200,
+            easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+            fill: 'forwards',
+          }
+        );
+        state.themeVeilAnim = anim;
+        if (anim && anim.finished && typeof anim.finished.then === 'function') {
+          anim.finished.then(cleanup, cleanup);
+        }
+        return;
+      } catch {
+        // Fall back to explicit opacity CSS transition if WAAPI throws
+      }
+    }
+    veil.style.transition = 'opacity 200ms cubic-bezier(0.22, 1, 0.36, 1)';
+    veil.style.opacity = '0';
+  };
+
+  if (typeof window.requestAnimationFrame === 'function') {
+    // Allow 1 painted frame with html.is-vt-theme active before releasing transitions & fading veil
+    state.themeVeilRaf = window.requestAnimationFrame(() => {
+      if (state.themeTransitionSeq !== transitionSeq || state.themeVeilEl !== veil) return;
+      state.themeVeilRaf = window.requestAnimationFrame(startFade);
+    });
+  } else {
+    startFade();
+  }
+}
+
 function toggleTheme() {
   const current = state.pendingTheme || getCurrentTheme();
   const next = current === 'dark' ? 'light' : 'dark';
   const transitionSeq = ++state.themeTransitionSeq;
-  const commit = () => {
-    if (state.themeTransitionSeq === transitionSeq) {
-      state.pendingTheme = null;
-    }
-    saveTheme(next);
-    applyTheme(next);
-  };
 
   if (prefersReducedMotion()) {
     cancelThemeTransitionAnim();
+    cancelThemeFadeVeil();
+    endVtThemeFreeze();
     state.pendingTheme = null;
-    commit();
+    if (state.themeSaveTimer !== null) {
+      window.clearTimeout(state.themeSaveTimer);
+      state.themeSaveTimer = null;
+    }
+    state.pendingThemeSave = null;
+    applyTheme(next);
+    saveTheme(next);
     return;
   }
 
-  if (typeof document.startViewTransition === 'function') {
+  if (typeof document.startViewTransition === 'function' && !shouldUseLowPowerThemeFade()) {
     const rect = dom.themeToggleBtn?.getBoundingClientRect();
     const x =
       rect && (rect.width > 0 || rect.height > 0)
@@ -324,18 +509,23 @@ function toggleTheme() {
         ? rect.top + rect.height / 2
         : 40;
 
-    if (state.themeFallbackTimer !== null) {
-      window.clearTimeout(state.themeFallbackTimer);
-      state.themeFallbackTimer = null;
+    cancelThemeFadeVeil();
+    if (state.themeSaveTimer !== null) {
+      window.clearTimeout(state.themeSaveTimer);
+      state.themeSaveTimer = null;
     }
-    document.documentElement.classList.remove('is-theme-switching');
     state.pendingTheme = next;
+    state.pendingThemeSave = next;
+    beginVtThemeFreeze(transitionSeq, 620);
 
     let applied = false;
     try {
       const vt = document.startViewTransition(() => {
         applied = true;
-        commit();
+        if (state.themeTransitionSeq === transitionSeq) {
+          state.pendingTheme = null;
+          applyTheme(next);
+        }
       });
       if (vt && vt.ready && typeof vt.ready.then === 'function') {
         vt.ready
@@ -353,26 +543,25 @@ function toggleTheme() {
                   return [0, 0];
                 }
               };
-              const [vtW, vtH] = readPseudoSize('::view-transition');
-              const [grpW, grpH] = readPseudoSize('::view-transition-group(root)');
-              const [newW, newH] = readPseudoSize('::view-transition-new(root)');
+              let [snapPseudoW, snapPseudoH] = readPseudoSize('::view-transition-new(root)');
+              if (snapPseudoW <= 0 || snapPseudoH <= 0) {
+                const [vtW, vtH] = readPseudoSize('::view-transition');
+                if (snapPseudoW <= 0) snapPseudoW = vtW;
+                if (snapPseudoH <= 0) snapPseudoH = vtH;
+              }
               const snapX = x + (vv ? vv.offsetLeft : 0);
               const snapY = y + (vv ? vv.offsetTop : 0);
               const snapW = Math.max(
                 window.innerWidth || 0,
                 rootEl.clientWidth || 0,
                 vv ? vv.width + vv.offsetLeft : 0,
-                vtW,
-                grpW,
-                newW
+                snapPseudoW
               );
               const snapH = Math.max(
                 window.innerHeight || 0,
                 rootEl.clientHeight || 0,
                 vv ? vv.height + vv.offsetTop : 0,
-                vtH,
-                grpH,
-                newH
+                snapPseudoH
               );
               const cornerR = Math.hypot(
                 Math.max(snapX, snapW - snapX),
@@ -381,6 +570,8 @@ function toggleTheme() {
               // Slight overshoot past the farthest corner so the arc glides off-screen smoothly
               // without crawling inside the bottom-left wedge or stopping short of mobile safe-areas.
               const maxR = Math.ceil(cornerR * 1.06) + 28;
+              const duration = computeThemeWipeDuration(maxR);
+              beginVtThemeFreeze(transitionSeq, duration + 180);
 
               const anim = rootEl.animate(
                 {
@@ -390,7 +581,7 @@ function toggleTheme() {
                   ],
                 },
                 {
-                  duration: 380,
+                  duration,
                   easing: 'cubic-bezier(0.37, 0, 0.63, 1)',
                   fill: 'both',
                   pseudoElement: '::view-transition-new(root)',
@@ -417,6 +608,9 @@ function toggleTheme() {
           () => {
             if (state.themeTransitionSeq === transitionSeq) {
               state.pendingTheme = null;
+              if (!applied) applyTheme(next);
+              endVtThemeFreeze(transitionSeq);
+              flushPendingThemeSave();
             }
           }
         );
@@ -426,9 +620,13 @@ function toggleTheme() {
           if (state.themeTransitionSeq === transitionSeq) {
             state.pendingTheme = null;
             state.themeTransitionAnim = null;
+            endVtThemeFreeze(transitionSeq);
+            flushPendingThemeSave();
           }
         };
         vt.finished.then(onFinished, onFinished);
+      } else {
+        scheduleThemeSave(next, transitionSeq);
       }
       return;
     } catch {
@@ -436,24 +634,16 @@ function toggleTheme() {
         state.pendingTheme = null;
       }
       cancelThemeTransitionAnim();
-      if (!applied) commit();
-      return;
+      endVtThemeFreeze(transitionSeq);
+      if (applied) {
+        scheduleThemeSave(next, transitionSeq);
+        return;
+      }
+      // Fall through to pure-GPU opacity veil fallback if startViewTransition throws
     }
   }
 
-  // Fallback smooth surface transition when startViewTransition is unavailable
-  cancelThemeTransitionAnim();
-  state.pendingTheme = null;
-  const root = document.documentElement;
-  if (state.themeFallbackTimer !== null) {
-    window.clearTimeout(state.themeFallbackTimer);
-  }
-  root.classList.add('is-theme-switching');
-  commit();
-  state.themeFallbackTimer = window.setTimeout(() => {
-    root.classList.remove('is-theme-switching');
-    state.themeFallbackTimer = null;
-  }, 270);
+  applyThemeWithGpuFade(current, next, transitionSeq);
 }
 
 /* ==================== TOAST & MODALS ==================== */

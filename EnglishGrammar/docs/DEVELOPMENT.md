@@ -88,7 +88,7 @@ Mọi cặp màu chữ/nền phải đạt chuẩn tương phản **WCAG AA** (`
 - **Nút chuyển đổi:** Dạng **chỉ biểu tượng (icon-only)** `#theme-toggle-btn` (`moon` / `sun`), luôn cập nhật `aria-label` và `aria-pressed`.
 - **Hiệu ứng chuyển theme:**
   - Ưu tiên **`document.startViewTransition()`** lan tròn (`clip-path: circle(...)` từ tâm `#theme-toggle-btn` trên `::view-transition-new(root)`).
-  - Fallback sang class **`html.is-theme-switching`** (dọn class sau ~`270ms`) trên trình duyệt chưa hỗ trợ View Transitions API.
+  - Đóng băng chuyển tiếp DOM & tạm tắt `backdrop-filter` qua **`html.is-vt-theme`** (tự dọn ở `vt.finished` + timeout an toàn), thời lượng thích ứng `320–440ms`, trì hoãn `saveTheme()` khỏi callback chụp (flush trên `pagehide`), và fallback thuần GPU **`.theme-fade-veil`** (`opacity` `200ms`) trên trình duyệt chưa hỗ trợ View Transitions API hoặc thiết bị cấu hình thấp (`saveData`, RAM `<= 2 GB`, CPU `<= 2`).
   - Bỏ qua toàn bộ hiệu ứng khi bật **`prefers-reduced-motion: reduce`** (kiểm tra ở cả CSS media query lẫn hàm `prefersReducedMotion()` trong JS).
 
 ---
