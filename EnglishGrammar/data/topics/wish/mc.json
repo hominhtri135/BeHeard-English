@@ -5865,6 +5865,982 @@
       "a": "C",
       "exp": "Điểm bẫy B1: dù mệnh đề sau chia quá khứ đơn ('didn't peel off'), người nói VẪN CHƯA BIẾT kết quả ('haven't mentioned them yet') → bắt buộc dùng 'hope'. Chỉ dùng 'wish the stamps hadn't peeled off' nếu biết chắc tem đã bong.",
       "trans": "Trước khi bay về chúng tôi thả ba tấm bưu thiếp bảo tàng cổ điển vào thùng thư ở Chicago, mà ông bà vẫn chưa nhắc tới. Chúng tôi hy vọng tem đã không bị bong ra!"
+    },
+    {
+      "id": "wsh_mc_0301",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_verb",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Even after eight hours in bed, Minh usually feels groggy at 7 AM. He wishes he ____ more soundly every night.",
+      "opts": [
+        "sleeps",
+        "slept",
+        "will sleep",
+        "has slept"
+      ],
+      "a": "B",
+      "exp": "Dùng 'wish + S + V2' để ước thay đổi một thực tế ở hiện tại ('usually', 'every night' — thực tế hiện tại Minh ngủ không sâu giấc). Động từ bất quy tắc 'sleep – slept – slept' → chọn 'slept'. Lỗi hay gặp là giữ nguyên hiện tại đơn 'sleeps' theo thói quen.",
+      "trans": "Dù đã nằm trên giường tám tiếng, Minh thường vẫn thấy uể oải lúc 7 giờ sáng. Anh ấy ước mình ngủ sâu giấc hơn mỗi đêm.",
+      "tip": "Tính từ 'groggy' (/ˈɡrɑː.ɡi/, 2 âm tiết, nhấn âm đầu) chỉ cảm giác lơ mơ, chưa tỉnh ngủ hẳn sau khi thức dậy; người Mỹ hay nói 'feel groggy in the morning'."
+    },
+    {
+      "id": "wsh_mc_0302",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_were",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Do you get to walk your parents' rescue dog very often these days?\nB: Barely once a month! I wish their house ____ closer to my apartment.",
+      "opts": [
+        "is",
+        "will be",
+        "has been",
+        "were"
+      ],
+      "a": "D",
+      "exp": "Ước trái với thực tế hiện tại ('these days' — nhà bố mẹ ở khá xa) dùng 'wish + S + were' cho mọi chủ ngữ trong tiếng Anh chuẩn. Không dùng hiện tại đơn 'is' hay tương lai 'will be' sau 'wish'. Trong giao tiếp Mỹ thân mật, người bản xứ cũng hay nói 'was'.",
+      "trans": "A: Dạo này bạn có hay dắt chú chó được cứu hộ của bố mẹ đi dạo không?\nB: Hiếm lắm, mỗi tháng chừng một lần thôi! Mình ước nhà bố mẹ gần căn hộ của mình hơn."
+    },
+    {
+      "id": "wsh_mc_0303",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_negative",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Tessa loves the bold flavor of Vietnamese iced coffee, but right now she wishes strong caffeine ____ her hands shake.",
+      "opts": [
+        "didn't make",
+        "doesn't make",
+        "won't make",
+        "isn't making"
+      ],
+      "a": "A",
+      "exp": "Ước phủ định cho sự việc đang đúng ở hiện tại ('loves', 'right now' — thực tế caffeine mạnh làm tay Tessa run) dùng 'wish + S + didn't + V1' → 'didn't make'. Tránh giữ nguyên 'doesn't make' hay 'won't make'.",
+      "trans": "Tessa rất thích vị đậm đà của cà phê sữa đá Việt Nam, nhưng lúc này cô ấy ước lượng caffeine mạnh không làm tay mình bị run.",
+      "tip": "Danh từ 'caffeine' (/kæˈfiːn/, 2 âm tiết, nhấn âm hai) có âm /iː/ kéo dài ở cuối; tránh đọc nhầm sang 3 âm tiết hay nhấn âm đầu."
+    },
+    {
+      "id": "wsh_mc_0304",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "ability_could",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "On busy sprint days, Huy eats lunch right beside his keyboard. He wishes he ____ twenty minutes to stretch in Tao Dan Park.",
+      "opts": [
+        "can take",
+        "will take",
+        "could take",
+        "may take"
+      ],
+      "a": "C",
+      "exp": "Ước có khả năng làm điều gì đó ở hiện tại ('On busy sprint days' — thực tế hiện tại Huy không đi được) dùng 'wish + S + could + V1' → 'could take'. Phải lùi thì từ 'can' sang 'could', không giữ nguyên 'can take'.",
+      "trans": "Vào những ngày chạy nước rút bận rộn, Huy ăn trưa ngay cạnh bàn phím. Anh ấy ước mình có thể dành hai mươi phút để giãn cơ ở Công viên Tao Đàn."
+    },
+    {
+      "id": "wsh_mc_0305",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "wish_vs_hope",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Your physical exam at the student health clinic is tomorrow morning, right?\nB: Yes, I ____ the nurse clears me to join the intramural track team.",
+      "opts": [
+        "wish",
+        "hope",
+        "wished",
+        "am wishing"
+      ],
+      "a": "B",
+      "exp": "Khám sức khỏe diễn ra vào sáng mai và việc được duyệt tham gia hoàn toàn có thể xảy ra ở tương lai (mệnh đề sau chia hiện tại đơn 'clears') → dùng 'hope'. Chỉ dùng 'wish' kèm lùi thì cho mong muốn trái thực tế hoặc khó xảy ra.",
+      "trans": "A: Sáng mai cậu khám sức khỏe ở phòng y tế sinh viên đúng không?\nB: Ừ, mình hy vọng y tá sẽ xác nhận đủ điều kiện để mình vào đội điền kinh nội bộ của trường.",
+      "tip": "Danh từ 'clinic' (/ˈklɪn.ɪk/, 2 âm tiết, nhấn âm đầu) chỉ phòng khám nhỏ (student health clinic, dental clinic); giữ nguyên âm ngắn /ɪ/ ở cả hai âm tiết."
+    },
+    {
+      "id": "wsh_mc_0306",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_verb",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Whenever Owen books budget motels near Colorado hiking trails, he wishes more rooms ____ a mini-fridge for fresh fruit and yogurt.",
+      "opts": [
+        "had",
+        "have",
+        "will have",
+        "are having"
+      ],
+      "a": "A",
+      "exp": "Dùng 'wish + S + V2' cho mong muốn hiện tại trái thực tế ('Whenever Owen books...' — thực tế ít phòng có tủ lạnh mini). Lùi thì 'have' thành quá khứ đơn 'had'. Đừng dùng 'have' hay 'will have' sau 'wish'.",
+      "trans": "Mỗi khi Owen đặt nhà nghỉ bình dân gần các đường mòn leo núi ở Colorado, anh ấy ước nhiều phòng hơn có tủ lạnh mini để đựng trái cây tươi và sữa chua."
+    },
+    {
+      "id": "wsh_mc_0307",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_were",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "My poodle has super sensitive skin, so I wish unscented oatmeal dog shampoos ____ more affordable at the local pet store.",
+      "opts": [
+        "are",
+        "have been",
+        "were",
+        "will be"
+      ],
+      "a": "C",
+      "exp": "Mong muốn trái thực tế hiện tại với động từ 'to be' và chủ ngữ số nhiều 'unscented oatmeal dog shampoos' → bắt buộc dùng 'were' (lùi thì từ 'are'). Không dùng 'are' hay 'will be' trong mệnh đề sau 'wish'.",
+      "trans": "Chú chó poodle của tôi có làn da cực kỳ nhạy cảm, nên tôi ước dầu gội yến mạch không mùi cho chó có giá phải chăng hơn ở tiệm thú cưng gần nhà.",
+      "tip": "Tính từ 'affordable' (/əˈfɔːr.də.bəl/, 4 âm tiết, nhấn âm hai) đọc rõ âm /r/ kiểu Mỹ ở 'fɔːr', nghĩa là 'giá cả phải chăng, hợp túi tiền'."
+    },
+    {
+      "id": "wsh_mc_0308",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_negative",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Every April, seasonal allergies ruin Liam's morning jogs. He wishes oak pollen ____ his sinuses swell up so fast.",
+      "opts": [
+        "doesn't make",
+        "won't make",
+        "hasn't made",
+        "didn't make"
+      ],
+      "a": "D",
+      "exp": "Ước phủ định ở hiện tại ('Every April' — thực tế phấn hoa sồi luôn làm xoang của Liam bị sưng nhanh) dùng 'wish + S + didn't + V1' → 'didn't make'. Nhớ giữ 'make' ở dạng nguyên mẫu sau 'didn't'.",
+      "trans": "Cứ mỗi tháng Tư, dị ứng theo mùa lại phá hỏng những buổi chạy bộ sáng của Liam. Anh ấy ước phấn hoa sồi không làm xoang mũi mình sưng nhanh đến thế."
+    },
+    {
+      "id": "wsh_mc_0309",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "ability_could",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Are you renting a kayak on West Lake this Saturday?\nB: I'm still nervous in deep water. I wish I ____ confidently without panicking.",
+      "opts": [
+        "can swim",
+        "could swim",
+        "will swim",
+        "must swim"
+      ],
+      "a": "B",
+      "exp": "Ước có khả năng bơi tự tin ở hiện tại ('I'm still nervous') dùng 'wish + S + could + V1' → 'could swim'. Không dùng 'can swim' hay 'will swim' sau 'wish'.",
+      "trans": "A: Thứ Bảy này bạn có thuê thuyền kayak chèo ở Hồ Tây không?\nB: Mình vẫn hơi sợ nước sâu. Mình ước mình có thể bơi tự tin mà không hoảng loạn.",
+      "tip": "Danh từ 'kayak' (/ˈkaɪ.æk/, 2 âm tiết, nhấn âm đầu) giữ rõ nguyên âm đôi /aɪ/ rồi chuyển sang /æ/ ở âm hai; rất hay đi cùng động từ 'rent a kayak' hoặc 'go kayaking'."
+    },
+    {
+      "id": "wsh_mc_0310",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "wish_vs_hope",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "I just signed up for tonight's acoustic twilight yoga event at the community lawn. I ____ the cool evening breeze keeps mosquitoes away.",
+      "opts": [
+        "hope",
+        "wish",
+        "wished",
+        "had wished"
+      ],
+      "a": "A",
+      "exp": "Sự kiện yoga buổi tối sắp diễn ra ('tonight') và khả năng gió mát xua muỗi hoàn toàn có thật (động từ sau chia hiện tại đơn 'keeps') → dùng 'hope', không dùng 'wish'.",
+      "trans": "Tôi vừa đăng ký buổi tập yoga hoàng hôn nhạc acoustic tối nay ở bãi cỏ khu dân cư. Tôi hy vọng làn gió tối mát mẻ sẽ xua hết muỗi đi."
+    },
+    {
+      "id": "wsh_mc_0311",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_verb",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Driving twenty minutes just to find clean shade gets tiring. Quynh wishes she ____ within walking distance of a tree-lined park.",
+      "opts": [
+        "lives",
+        "will live",
+        "lived",
+        "has lived"
+      ],
+      "a": "C",
+      "exp": "Ước một hoàn cảnh sống khác ở hiện tại ('gets tiring' — thực tế Quỳnh sống cách xa công viên) dùng 'wish + S + V2' → 'lived'. Tránh dùng hiện tại đơn 'lives' hay hiện tại hoàn thành 'has lived'.",
+      "trans": "Lái xe hai mươi phút chỉ để tìm bóng râm thoáng mát thật mệt mỏi. Quỳnh ước cô ấy sống trong khoảng cách đi bộ tới một công viên nhiều cây xanh.",
+      "tip": "Cụm 'within walking distance' có từ 'distance' (/ˈdɪs.təns/, 2 âm tiết, nhấn âm đầu), nghĩa là 'trong khoảng cách có thể đi bộ tới được', cực kỳ thông dụng khi nói về chỗ ở tại Mỹ."
+    },
+    {
+      "id": "wsh_mc_0312",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_negative",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "My roommate adopted a fluffy white tabby last year, and I adore her, though I wish she ____ quite so much fur on our dark sofa.",
+      "opts": [
+        "didn't shed",
+        "doesn't shed",
+        "won't shed",
+        "isn't shedding"
+      ],
+      "a": "A",
+      "exp": "Thực tế hiện tại con mèo rụng rất nhiều lông lên ghế sofa → ước phủ định hiện tại dùng 'wish + S + didn't + V1' → 'didn't shed'. Động từ 'shed' (rụng lông) không thêm '-ed' và sau 'didn't' luôn là V nguyên mẫu.",
+      "trans": "Bạn cùng phòng của tôi nhận nuôi một cô mèo mướp trắng lông xù năm ngoái, và tôi quý bé lắm, dù tôi ước bé không rụng quá nhiều lông lên chiếc sofa tối màu của tụi tôi."
+    },
+    {
+      "id": "wsh_mc_0313",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_were",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: How's the new chamomile iced tea at the corner bakery?\nB: Pretty fragrant, though I wish their bottled herbal drinks ____ loaded with extra syrup.",
+      "opts": [
+        "aren't",
+        "won't be",
+        "haven't been",
+        "weren't"
+      ],
+      "a": "D",
+      "exp": "Ước phủ định trái thực tế hiện tại với 'to be' và chủ ngữ số nhiều 'their bottled herbal drinks' → dùng 'weren't' (lùi thì từ 'aren't'). Không dùng 'aren't' hay 'won't be' sau 'wish'.",
+      "trans": "A: Trà hoa cúc đá mới ở tiệm bánh góc phố thế nào?\nB: Thơm phết, nhưng mình ước mấy chai trà thảo mộc đóng chai của họ không cho đầy thêm si-rô đường.",
+      "tip": "Tính từ 'herbal' trong tiếng Anh Mỹ có chữ 'h' câm, đọc là /ˈɜːr.bəl/ (2 âm tiết, nhấn âm đầu), rất hay gặp trong cụm 'herbal tea' (trà thảo mộc)."
+    },
+    {
+      "id": "wsh_mc_0314",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "ability_could",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "After six hours of editing spreadsheets, Priya rubs her dry eyes. She wishes she ____ more tasks on paper instead of glowing monitors.",
+      "opts": [
+        "can handle",
+        "could handle",
+        "will handle",
+        "has handled"
+      ],
+      "a": "B",
+      "exp": "Ước về khả năng hiện tại ('rubs her dry eyes' — thực tế Priya phải làm việc trên màn hình) dùng 'wish + S + could + V1' → 'could handle'. Lỗi phổ biến là quên lùi thì và chọn 'can handle'.",
+      "trans": "Sau sáu tiếng chỉnh sửa bảng tính, Priya dụi đôi mắt khô rát. Cô ấy ước mình có thể xử lý nhiều đầu việc hơn trên giấy thay vì màn hình phát sáng."
+    },
+    {
+      "id": "wsh_mc_0315",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_verb",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Early-bird swimmers often line up outside the glass doors before class. They wish the campus lap pool ____ at 5:30 AM instead of 7:00.",
+      "opts": [
+        "opened",
+        "opens",
+        "will open",
+        "is opening"
+      ],
+      "a": "A",
+      "exp": "Ước thay đổi giờ mở cửa hiện tại của hồ bơi ('often line up' — thực tế hồ bơi mở lúc 7 giờ) dùng 'wish + S + V2' → 'opened'. Tránh chọn hiện tại đơn 'opens' hay tương lai 'will open'.",
+      "trans": "Những sinh viên thích bơi sớm thường xếp hàng ngoài cửa kính trước giờ học. Họ ước hồ bơi của trường mở cửa lúc 5 giờ 30 sáng thay vì 7 giờ.",
+      "tip": "Tính từ ghép 'early-bird' có từ 'early' (/ˈɜːr.li/, 2 âm tiết, nhấn âm đầu, rõ âm /r/ kiểu Mỹ), chỉ người có thói quen dậy sớm, ngược với 'night owl' (cú đêm)."
+    },
+    {
+      "id": "wsh_mc_0316",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "wish_vs_hope",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "This is our first time flying from Austin to Seattle with our beagle under the seat. We ____ he stays calm during takeoff.",
+      "opts": [
+        "wish",
+        "wished",
+        "hope",
+        "are wishing"
+      ],
+      "a": "C",
+      "exp": "Chuyến bay chuẩn bị cất cánh và chú chó hoàn toàn có thể giữ bình tĩnh (tình huống có thật trong tương lai, theo sau là hiện tại đơn 'stays') → dùng 'hope', không dùng 'wish'.",
+      "trans": "Đây là lần đầu tiên chúng tôi bay từ Austin đi Seattle mang theo chú chó beagle đặt dưới ghế. Chúng tôi hy vọng bé sẽ giữ bình tĩnh lúc máy bay cất cánh."
+    },
+    {
+      "id": "wsh_mc_0317",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_negative",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Are you picking up those generic allergy tablets at the pharmacy again?\nB: Yeah, they clear my sneezing fast, though I wish they ____ me so drowsy all afternoon.",
+      "opts": [
+        "don't leave",
+        "didn't leave",
+        "won't leave",
+        "haven't left"
+      ],
+      "a": "B",
+      "exp": "Ước phủ định cho tác dụng phụ hiện tại của thuốc ('they clear my sneezing fast' — thực tế thuốc làm người nói buồn ngủ cả chiều) dùng 'wish + S + didn't + V1' → 'didn't leave'.",
+      "trans": "A: Cậu lại ra hiệu thuốc mua mấy viên thuốc dị ứng loại phổ thông đó à?\nB: Ừ, chúng cắt cơn hắt hơi nhanh lắm, nhưng mình ước chúng không làm mình buồn ngủ rũ rượi cả buổi chiều.",
+      "tip": "Danh từ 'pharmacy' (/ˈfɑːr.mə.si/, 3 âm tiết, nhấn âm đầu) là từ chuẩn tiếng Anh Mỹ cho 'hiệu thuốc' (cũng dùng 'drugstore'), khác với 'chemist' bên Anh."
+    },
+    {
+      "id": "wsh_mc_0318",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_were",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Khoi wants to run a local 10K with his coworkers next spring, so he wishes his cardio stamina ____ already much stronger.",
+      "opts": [
+        "is",
+        "will be",
+        "has been",
+        "were"
+      ],
+      "a": "D",
+      "exp": "Ước về thể lực ở hiện tại ('already' — thực tế sức bền tim mạch của Khôi hiện chưa đủ mạnh) dùng 'wish + S + were'. Trong tiếng Anh chuẩn, 'were' được dùng cho cả danh từ không đếm được/số ít như 'stamina'.",
+      "trans": "Khôi muốn chạy giải 10 km ở địa phương cùng đồng nghiệp vào mùa xuân tới, nên anh ấy ước sức bền tim mạch của mình lúc này đã khỏe hơn nhiều rồi."
+    },
+    {
+      "id": "wsh_mc_0319",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_verb",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "In November, sunset comes before 5 PM in Chicago. Dog owners wish winter daylight ____ at least an hour longer for park walks.",
+      "opts": [
+        "lasted",
+        "lasts",
+        "will last",
+        "is lasting"
+      ],
+      "a": "A",
+      "exp": "Thực tế hiện tại vào mùa đông trời tối rất sớm ('sunset comes before 5 PM') → ước trái thực tế hiện tại dùng 'wish + S + V2' → 'lasted'. Lưu ý 'last' ở đây là động từ nghĩa là 'kéo dài'.",
+      "trans": "Vào tháng Mười Một, mặt trời lặn trước 5 giờ chiều ở Chicago. Những người nuôi chó ước ánh nắng mùa đông kéo dài thêm ít nhất một tiếng để dắt chó đi dạo công viên.",
+      "tip": "Động từ quá khứ 'lasted' (/ˈlæs.tɪd/, 2 âm tiết, nhấn âm đầu) kết thúc bằng âm /t/ nên đuôi '-ed' đọc rõ thành /ɪd/."
+    },
+    {
+      "id": "wsh_mc_0320",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "ability_could",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Nora bought a home VR boxing game to stay active indoors. She wishes she ____ a thirty-minute match without gasping for air.",
+      "opts": [
+        "can finish",
+        "will finish",
+        "could finish",
+        "may finish"
+      ],
+      "a": "C",
+      "exp": "Ước có khả năng làm việc gì ở hiện tại (thực tế hiện tại Nora vẫn thở dốc giữa trận) dùng 'wish + S + could + V1' → 'could finish'. Phải lùi 'can' thành 'could' sau 'wish'.",
+      "trans": "Nora mua một trò chơi đấm bốc thực tế ảo tại nhà để vận động trong phòng. Cô ấy ước mình có thể hoàn thành một trận ba mươi phút mà không phải thở hổn hển."
+    },
+    {
+      "id": "wsh_mc_0321",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_were",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "My neck feels stiff every single morning on this sagging foam pad. I wish my mattress ____ firmer for proper spine alignment.",
+      "opts": [
+        "is",
+        "were",
+        "will be",
+        "has been"
+      ],
+      "a": "B",
+      "exp": "Dùng 'wish + S + were' cho ước muốn trái thực tế hiện tại ('every single morning' — thực tế tấm nệm hiện đang bị xẹp mềm). Không dùng 'is', 'will be' hay 'has been'.",
+      "trans": "Sáng nào cổ tôi cũng bị cứng trên tấm nệm mút đã xẹp lún này. Tôi ước chiếc nệm của mình cứng hơn để nâng đỡ cột sống đúng tư thế.",
+      "tip": "Danh từ 'mattress' (/ˈmæt.rəs/, 2 âm tiết, nhấn âm đầu) chỉ tấm nệm giường; âm 'a' đọc mở /æ/ giống 'cat', còn âm hai lướt nhẹ thành /rəs/."
+    },
+    {
+      "id": "wsh_mc_0322",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "wish_vs_hope",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Your grandpa starts physical therapy for his right knee next Monday, doesn't he?\nB: Yes! Our whole family ____ his mobility improves week by week.",
+      "opts": [
+        "wishes",
+        "wished",
+        "is wishing",
+        "hopes"
+      ],
+      "a": "D",
+      "exp": "Việc tập vật lý trị liệu bắt đầu vào tuần sau và sự cải thiện hoàn toàn khả thi ở tương lai (mệnh đề sau chia hiện tại đơn 'improves') → dùng 'hopes' (chia ngôi 3 số ít theo 'Our whole family').",
+      "trans": "A: Thứ Hai tới ông cậu bắt đầu tập vật lý trị liệu cho đầu gối phải đúng không?\nB: Đúng rồi! Cả nhà mình hy vọng khả năng vận động của ông sẽ tiến triển từng tuần."
+    },
+    {
+      "id": "wsh_mc_0323",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_negative",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: You've been yawning since our 9 AM stand-up. Bad night?\nB: The worst! I was wide awake until 3 AM—I really wish I ____ that double espresso after dinner last night.",
+      "opts": [
+        "hadn't drunk",
+        "didn't drink",
+        "wouldn't drink",
+        "haven't drunk"
+      ],
+      "a": "A",
+      "exp": "Tiếc nuối về một việc ĐÃ làm trong quá khứ ('last night' — thực tế tối qua đã uống espresso kép nên mất ngủ) dùng 'wish + S + hadn't + V3'. Bất quy tắc 'drink – drank – drunk' → 'hadn't drunk'. Đừng dùng quá khứ đơn 'didn't drink' cho sự việc đã qua.",
+      "trans": "A: Cậu ngáp suốt từ cuộc họp nhanh lúc 9 giờ sáng. Tối qua ngủ không ngon à?\nB: Tệ hết sức! Mình tỉnh như sáo tới tận 3 giờ sáng—mình thật sự ước tối qua mình đã không uống ly espresso kép đó sau bữa tối.",
+      "tip": "Danh từ 'espresso' (/ɛˈsprɛs.oʊ/, 3 âm tiết, nhấn âm hai) KHÔNG có âm /k/—đừng đọc nhầm thành 'ex-presso'; cả hai nguyên âm 'e' đều đọc /ɛ/."
+    },
+    {
+      "id": "wsh_mc_0324",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "complaint_would",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Our project manager keeps dropping optional check-ins right at noon. Everyone on the team wishes he ____ meetings during our daily walk break.",
+      "opts": [
+        "doesn't book",
+        "won't book",
+        "wouldn't book",
+        "hadn't booked"
+      ],
+      "a": "C",
+      "exp": "Phàn nàn về thói quen lặp đi lặp lại gây khó chịu của NGƯỜI KHÁC ('keeps dropping', chủ ngữ 'Everyone' khác 'he') và mong họ ngừng làm dùng 'wish + S2 + wouldn't + V1' → 'wouldn't book'. Không dùng 'won't book' sau 'wish'.",
+      "trans": "Quản lý dự án của chúng tôi cứ hay chèn các buổi họp ngắn không bắt buộc ngay giữa trưa. Ai trong nhóm cũng ước anh ấy đừng đặt lịch họp vào giờ nghỉ đi bộ hằng ngày của tụi tôi nữa."
+    },
+    {
+      "id": "wsh_mc_0325",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_regret",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Trang kept losing count under the microscope during this morning's lab. She wishes she ____ straight to sleep before midnight.",
+      "opts": [
+        "went",
+        "had gone",
+        "would go",
+        "has gone"
+      ],
+      "a": "B",
+      "exp": "Tiếc nuối một việc ĐÃ KHÔNG làm trong quá khứ ('this morning's lab' — thực tế tối qua Trang không đi ngủ trước nửa đêm) dùng 'wish + S + had + V3'. Bất quy tắc 'go – went – gone' → 'had gone'.",
+      "trans": "Trang cứ đếm nhầm liên tục dưới kính hiển vi trong buổi thực hành sáng nay. Cô ấy ước mình đã đi ngủ thẳng trước nửa đêm.",
+      "tip": "Danh từ 'microscope' (/ˈmaɪ.krə.skoʊp/, 3 âm tiết, nhấn âm đầu) giữ rõ nguyên âm đôi /aɪ/ ở đầu và /oʊ/ ở cuối; âm giữa rút nhẹ thành /krə/."
+    },
+    {
+      "id": "wsh_mc_0326",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_negative",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: How was camping in the Da Lat pine hills last weekend?\nB: Gorgeous sunrise, but my arms are still itchy! I wish I ____ my bug spray on the kitchen counter before leaving.",
+      "opts": [
+        "didn't leave",
+        "wouldn't leave",
+        "haven't left",
+        "hadn't left"
+      ],
+      "a": "D",
+      "exp": "Tiếc nuối việc đã làm sai trong quá khứ ('last weekend', 'before leaving' — thực tế đã để quên bình xịt côn trùng ở nhà) dùng 'wish + S + hadn't + V3'. Bất quy tắc 'leave – left – left' → 'hadn't left'.",
+      "trans": "A: Cuối tuần rồi cắm trại trên đồi thông Đà Lạt thế nào?\nB: Bình minh đẹp mê ly, nhưng tay mình giờ vẫn còn ngứa! Mình ước trước khi đi mình đã không để quên chai xịt chống côn trùng trên bàn bếp."
+    },
+    {
+      "id": "wsh_mc_0327",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_regret",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Just before brushing his teeth tonight, Caleb noticed the empty carton. He wishes he ____ extra dental floss during yesterday's drugstore run.",
+      "opts": [
+        "had grabbed",
+        "grabbed",
+        "would grab",
+        "has grabbed"
+      ],
+      "a": "A",
+      "exp": "Dấu hiệu quá khứ 'yesterday's drugstore run' (thực tế hôm qua Caleb không mua thêm chỉ nha khoa) → ước tiếc nuối quá khứ dùng 'wish + S + had + V3' → 'had grabbed'. Lưu ý gấp đôi phụ âm 'b' trong 'grabbed'.",
+      "trans": "Ngay trước lúc đánh răng tối nay, Caleb mới phát hiện hộp đã hết sạch. Anh ấy ước hôm qua lúc ghé hiệu thuốc mình đã mua thêm chỉ nha khoa.",
+      "tip": "Tính từ 'dental' (/ˈdɛn.təl/, 2 âm tiết, nhấn âm đầu) dùng nguyên âm /ɛ/ rõ ở âm đầu; cụm 'dental floss' nghĩa là 'chỉ nha khoa'."
+    },
+    {
+      "id": "wsh_mc_0328",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_regret",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Why are you limping after yesterday's pickleball doubles match?\nB: I tweaked my left calf! I wish I ____ for ten minutes before stepping onto the court.",
+      "opts": [
+        "warmed up",
+        "had warmed up",
+        "would warm up",
+        "was warming up"
+      ],
+      "a": "B",
+      "exp": "Sự việc xảy ra hôm qua ('yesterday's... match' — thực tế người nói đã không khởi động nên bị căng bắp chân) → dùng 'wish + S + had + V3' → 'had warmed up'. Quá khứ đơn 'warmed up' chỉ dùng cho ước ở hiện tại.",
+      "trans": "A: Sao cậu đi khập khiễng sau trận đánh đôi pickleball hôm qua thế?\nB: Mình bị căng cơ bắp chân trái rồi! Mình ước mình đã khởi động mười phút trước khi bước ra sân."
+    },
+    {
+      "id": "wsh_mc_0329",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "complaint_would",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Every Sunday morning, joggers have to dodge piles along the muddy creek path. Trail runners wish careless dog owners ____ after their pets.",
+      "opts": [
+        "clean up",
+        "will clean up",
+        "would clean up",
+        "have cleaned up"
+      ],
+      "a": "C",
+      "exp": "Bày tỏ sự khó chịu và mong NGƯỜI KHÁC ('careless dog owners', khác chủ ngữ 'Trail runners') thay đổi hành vi → dùng 'wish + S2 + would + V1' → 'would clean up'. Tránh chọn 'will clean up' sau 'wish'.",
+      "trans": "Sáng Chủ nhật nào người chạy bộ cũng phải né phân chó dọc con đường ven suối lầy lội. Dân chạy địa hình ước những chủ nuôi chó bất cẩn chịu dọn sạch sau thú cưng của họ.",
+      "tip": "Danh từ 'joggers' (/ˈdʒɑː.ɡərz/, 2 âm tiết, nhấn âm đầu, số ít 'jogger' /ˈdʒɑː.ɡər/) dùng nguyên âm mở /ɑː/ và rõ âm /r/ trong tiếng Anh Mỹ, chỉ người chạy bộ thong thả rèn sức khỏe."
+    },
+    {
+      "id": "wsh_mc_0330",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "wish_question",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: My eyes are burning because I watched four episodes of that documentary last night.\nB: Do you wish you ____ the TV off after the first one?",
+      "opts": [
+        "turn",
+        "turned",
+        "would turn",
+        "had turned"
+      ],
+      "a": "D",
+      "exp": "Câu hỏi 'Do you wish + S + had + V3?' hỏi về sự tiếc nuối trong quá khứ ('last night' — thực tế đã không tắt TV sau tập đầu). Tránh dùng quá khứ đơn 'turned' hoặc cùng chủ ngữ 'you... would turn'.",
+      "trans": "A: Mắt mình cay xè vì tối qua cày tận bốn tập phim tài liệu đó.\nB: Cậu có ước mình đã tắt TV sau tập đầu tiên không?"
+    },
+    {
+      "id": "wsh_mc_0331",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "complaint_would",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "My next-door neighbor leaves his terrier on the patio before sunrise every single day. I really wish his dog ____ at 5 AM!",
+      "opts": [
+        "wouldn't bark",
+        "won't bark",
+        "doesn't bark",
+        "hasn't barked"
+      ],
+      "a": "A",
+      "exp": "Phàn nàn về tiếng ồn gây phiền lặp đi lặp lại của chủ thể khác ('his dog', khác 'I') và mong nó ngừng lại dùng 'wish + S2 + wouldn't + V1' → 'wouldn't bark'.",
+      "trans": "Hàng xóm sát vách ngày nào cũng thả con chó sục của ông ấy ra hiên trước lúc mặt trời mọc. Tôi thật sự ước con chó của ông ấy đừng sủa lúc 5 giờ sáng nữa!",
+      "tip": "Danh từ 'patio' (/ˈpæɾ.i.oʊ/, 3 âm tiết, nhấn âm đầu) có âm vỗ /ɾ/ ở chữ 't' trong giọng Mỹ, chỉ khoảng sân hiên lát gạch ngoài trời cạnh nhà hoặc căn hộ."
+    },
+    {
+      "id": "wsh_mc_0332",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_regret",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Now that a tiny cavity turned into a painful root canal last week, my dad wishes he ____ the dentist six months earlier.",
+      "opts": [
+        "booked",
+        "would book",
+        "had booked",
+        "has booked"
+      ],
+      "a": "C",
+      "exp": "Mốc quá khứ rõ ràng 'six months earlier' / 'last week' (thực tế bố đã không đặt lịch nha sĩ sớm hơn) → dùng 'wish + S + had + V3' → 'had booked'.",
+      "trans": "Giờ khi một lỗ sâu răng nhỏ đã biến thành ca lấy tủy đau điếng hồi tuần trước, bố tôi ước ông đã đặt lịch khám nha sĩ sớm hơn sáu tháng."
+    },
+    {
+      "id": "wsh_mc_0333",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_negative",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Bao woke up terribly thirsty with heartburn at midnight. He wishes he ____ three spicy grilled skewers right before going to bed.",
+      "opts": [
+        "didn't eat",
+        "hadn't eaten",
+        "hadn't ate",
+        "wouldn't eat"
+      ],
+      "a": "B",
+      "exp": "Tiếc nuối việc đã ăn trong quá khứ ('woke up... at midnight') dùng 'wish + S + hadn't + V3'. Bất quy tắc 'eat – ate – eaten' → 'hadn't eaten' (tránh bẫy dùng nhầm V2 'hadn't ate').",
+      "trans": "Bảo tỉnh giấc lúc nửa đêm vì khát khô cổ và bị ợ nóng. Anh ấy ước mình đã không ăn ba xiên nướng cay ngay trước lúc đi ngủ.",
+      "tip": "Danh từ ghép 'heartburn' (/ˈhɑːrt.bɜːrn/, 2 âm tiết, nhấn âm đầu) giữ rõ cả hai âm /r/ kiểu Mỹ, nghĩa là 'chứng ợ nóng, trào ngược dạ dày' (không liên quan đến bệnh tim)."
+    },
+    {
+      "id": "wsh_mc_0334",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_regret",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "The hotel conference room only served tiny paper cups of lukewarm tea yesterday. Sofia wishes she ____ her insulated water bottle from home.",
+      "opts": [
+        "brought",
+        "brings",
+        "would bring",
+        "had brought"
+      ],
+      "a": "D",
+      "exp": "Sự việc đã kết thúc hôm qua ('yesterday' — thực tế Sofia không mang bình nước giữ nhiệt) → dùng 'wish + S + had + V3'. Bất quy tắc 'bring – brought – brought' → 'had brought'.",
+      "trans": "Phòng hội nghị khách sạn hôm qua chỉ phục vụ mấy ly giấy nhỏ xíu đựng trà âm ấm. Sofia ước cô ấy đã mang theo bình nước giữ nhiệt từ nhà."
+    },
+    {
+      "id": "wsh_mc_0335",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "complaint_would",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Students with 8 AM lectures never have time to lift weights before class. They wish neighborhood gyms ____ their doors an hour earlier.",
+      "opts": [
+        "would unlock",
+        "will unlock",
+        "unlock",
+        "have unlocked"
+      ],
+      "a": "A",
+      "exp": "Mong muốn một bên khác ('neighborhood gyms', khác 'They') thay đổi quy định/thói quen gây bất tiện trong tương lai dùng 'wish + S2 + would + V1' → 'would unlock'. Không dùng 'will unlock' sau 'wish'.",
+      "trans": "Sinh viên có tiết lúc 8 giờ sáng chẳng bao giờ kịp tập tạ trước khi lên lớp. Họ ước các phòng gym quanh khu vực chịu mở cửa sớm hơn một tiếng.",
+      "tip": "Danh từ 'lectures' (/ˈlɛk.tʃərz/, 2 âm tiết, nhấn âm đầu, số ít 'lecture' /ˈlɛk.tʃər/) dùng nguyên âm /ɛ/ ở âm đầu và bật rõ âm /tʃ/ trước đuôi /ərz/."
+    },
+    {
+      "id": "wsh_mc_0336",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "wish_question",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Hoa got a nasty sunburn while snorkeling off Nha Trang yesterday afternoon.\nB: Does she wish she ____ reef-safe SPF 50 sunscreen before getting on the boat?",
+      "opts": [
+        "applied",
+        "had applied",
+        "applies",
+        "would apply"
+      ],
+      "a": "B",
+      "exp": "Câu hỏi tiếc nuối quá khứ ('yesterday afternoon' — thực tế Hoa đã không thoa kem chống nắng trước khi lên tàu) dùng 'Does she wish + S + had + V3?' → 'had applied'.",
+      "trans": "A: Chiều hôm qua Hoa bị cháy nắng khá nặng khi lặn ngắm san hô ở Nha Trang.\nB: Cô ấy có ước mình đã thoa kem chống nắng SPF 50 an toàn cho san hô trước khi lên thuyền không?"
+    },
+    {
+      "id": "wsh_mc_0337",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_negative",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Dylan's arches started aching two miles into his first jog this morning. He wishes he ____ those stiff clearance sneakers without testing the fit first.",
+      "opts": [
+        "didn't buy",
+        "wouldn't buy",
+        "hadn't bought",
+        "haven't bought"
+      ],
+      "a": "C",
+      "exp": "Hành động mua giày đã xảy ra trước buổi chạy sáng nay (quá khứ — thực tế Dylan đã mua đôi giày cứng đó) → dùng 'wish + S + hadn't + V3'. Bất quy tắc 'buy – bought – bought' → 'hadn't bought'.",
+      "trans": "Lòng bàn chân Dylan bắt đầu đau nhức sau khi chạy được hai dặm trong buổi chạy đầu tiên sáng nay. Anh ấy ước mình đã không mua đôi giày thể thao xả hàng cứng ngắc đó mà không thử độ vừa vặn trước.",
+      "tip": "Danh từ 'clearance' (/ˈklɪr.əns/, 2 âm tiết, nhấn âm đầu) chỉ đợt bán xả hàng giảm giá sâu ở Mỹ ('clearance rack', 'clearance sneakers'); đừng bỏ sót âm /r/ sau /ɪ/."
+    },
+    {
+      "id": "wsh_mc_0338",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_negative",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "When the optometrist told Mai her prescription had doubled since last spring, she wished she ____ her routine annual eye exam.",
+      "opts": [
+        "hadn't skipped",
+        "didn't skip",
+        "doesn't skip",
+        "wouldn't skip"
+      ],
+      "a": "A",
+      "exp": "Lưu ý động từ 'wished' ở quá khứ, tiếc nuối việc đã bỏ lỡ TRƯỚC đó ('since last spring' — thực tế Mai đã bỏ qua đợt khám mắt định kỳ) → vẫn dùng quá khứ hoàn thành 'hadn't skipped'.",
+      "trans": "Khi chuyên viên đo thị lực báo độ cận của Mai đã tăng gấp đôi từ mùa xuân năm ngoái, cô ấy ước mình đã không bỏ qua buổi khám mắt định kỳ hằng năm."
+    },
+    {
+      "id": "wsh_mc_0339",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_regret",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Lucas sneezed nonstop through Saturday's picnic at the botanical garden. He wishes he ____ the local pollen forecast before leaving home.",
+      "opts": [
+        "checked",
+        "checks",
+        "would check",
+        "had checked"
+      ],
+      "a": "D",
+      "exp": "Mốc quá khứ rõ ràng 'Saturday's picnic' / 'before leaving home' (thực tế Lucas đã không xem dự báo phấn hoa) → dùng 'wish + S + had + V3' → 'had checked'.",
+      "trans": "Lucas hắt hơi không ngừng suốt buổi dã ngoại thứ Bảy ở vườn bách thảo. Anh ấy ước mình đã kiểm tra dự báo lượng phấn hoa địa phương trước khi rời nhà.",
+      "tip": "Tính từ 'botanical' (/bəˈtæn.ɪ.kəl/, 4 âm tiết, nhấn âm hai) có trọng âm ngay sau chữ 't' nên bật rõ âm /t/ (không đọc âm vỗ /ɾ/); 'botanical garden' là 'vườn bách thảo'."
+    },
+    {
+      "id": "wsh_mc_0340",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "complaint_would",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "I love this guided meditation podcast, yet the host rushes right past the exhale step. Listeners wish she ____ more slowly during breathing cues.",
+      "opts": [
+        "speaks",
+        "would speak",
+        "will speak",
+        "has spoken"
+      ],
+      "a": "B",
+      "exp": "Phàn nàn nhẹ và mong người khác ('she', khác 'Listeners') thay đổi cách nói trong tương lai dùng 'wish + S2 + would + V1' → 'would speak'. Không dùng 'will speak' sau 'wish'.",
+      "trans": "Tôi rất thích kênh podcast thiền dẫn dắt này, nhưng người dẫn cứ lướt vèo qua bước thở ra. Người nghe ước cô ấy nói chậm rãi hơn trong các đoạn hướng dẫn hít thở."
+    },
+    {
+      "id": "wsh_mc_0341",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_negative",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Vy slept straight through her 6 AM stretching alarm today. She wishes she ____ short videos under the blanket past 1 AM.",
+      "opts": [
+        "didn't watch",
+        "wouldn't watch",
+        "hadn't watched",
+        "hasn't watched"
+      ],
+      "a": "C",
+      "exp": "Tiếc nuối thói quen đã làm đêm qua ('slept straight through her 6 AM... alarm today' — thực tế Vy đã xem video quá 1 giờ sáng) → dùng 'wish + S + hadn't + V3' → 'hadn't watched'.",
+      "trans": "Hôm nay Vy ngủ quên luôn qua báo thức giãn cơ lúc 6 giờ sáng. Cô ấy ước mình đã không trùm chăn xem video ngắn quá 1 giờ sáng.",
+      "tip": "Danh từ 'blanket' (/ˈblæŋ.kɪt/, 2 âm tiết, nhấn âm đầu) dùng âm mũi /ŋ/ cho cụm 'nk' (đừng đọc /n/); cụm 'under the blanket' nghĩa là 'dưới chăn / trùm chăn'."
+    },
+    {
+      "id": "wsh_mc_0342",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "wish_question",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: My mom says walking on our narrow street feels stressful because of delivery vans.\nB: Do your parents wish they ____ near a quiet lakeside trail?",
+      "opts": [
+        "lived",
+        "live",
+        "will live",
+        "would live"
+      ],
+      "a": "A",
+      "exp": "Câu hỏi về mong muốn hiện tại trái thực tế ('feels stressful' — hiện bố mẹ không sống gần đường dạo ven hồ) dùng 'Do + S + wish + S + V2?' → 'lived'. Không dùng 'would live' cho cùng chủ ngữ ('they... they') hoặc trạng thái 'live'.",
+      "trans": "A: Mẹ mình bảo đi bộ trên con phố hẹp nhà mình thấy căng thẳng vì xe tải giao hàng.\nB: Bố mẹ cậu có ước họ sống gần một lối đi bộ yên tĩnh ven hồ không?"
+    },
+    {
+      "id": "wsh_mc_0343",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "if_only",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "The catering tray looked harmless until Eli's throat started tingling at yesterday's potluck. If only he ____ that unlabeled dipping sauce without asking about peanuts first!",
+      "opts": [
+        "didn't taste",
+        "wouldn't taste",
+        "hasn't tasted",
+        "hadn't tasted"
+      ],
+      "a": "D",
+      "exp": "Cấu trúc nhấn mạnh 'If only + S + hadn't + V3!' (mạnh hơn 'I wish') bày tỏ sự hối tiếc sâu sắc về hành động đã xảy ra trong quá khứ ('yesterday's potluck' — thực tế Eli đã nếm thử nước chấm không dán nhãn).",
+      "trans": "Khay đồ ăn trông có vẻ vô hại cho tới khi cổ họng Eli bắt đầu ngứa ran ở bữa tiệc góp món hôm qua. Giá mà anh ấy đã không nếm thử loại nước chấm không dán nhãn đó khi chưa hỏi về đậu phộng!",
+      "tip": "Danh từ 'potluck' (/ˈpɑːt.lʌk/, 2 âm tiết, nhấn âm đầu) chỉ buổi tiệc kiểu Mỹ mà mỗi khách mang theo một món ăn tự làm để chia sẻ chung."
+    },
+    {
+      "id": "wsh_mc_0344",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_continuous",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Still stuck troubleshooting that broken printer right now?\nB: Yeah, in a stuffy supply closet! I wish I ____ a brisk walk along the Saigon River with my headphones on.",
+      "opts": [
+        "am taking",
+        "were taking",
+        "took",
+        "would take"
+      ],
+      "a": "B",
+      "exp": "Ước đang làm một hành động khác NGAY TẠI THỜI ĐIỂM NÓI ('right now', 'Still stuck') dùng 'wish + S + were + V-ing' → 'were taking'. Quá khứ đơn 'took' chỉ thói quen chung chứ không nhấn mạnh hành động đang diễn ra ngay lúc này.",
+      "trans": "A: Giờ vẫn đang kẹt sửa cái máy in hỏng đó à?\nB: Ừ, trong phòng kho ngột ngạt luôn! Mình ước ngay lúc này mình đang đi bộ nhanh dọc sông Sài Gòn với tai nghe trên tai."
+    },
+    {
+      "id": "wsh_mc_0345",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_ability_could_have",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Did you stop by the library quad yesterday to pet the campus therapy dogs?\nB: No, my stats midterm ran straight through it! I wish I ____ for at least ten minutes to de-stress.",
+      "opts": [
+        "could drop by",
+        "would drop by",
+        "could have dropped by",
+        "could dropped by"
+      ],
+      "a": "C",
+      "exp": "Tiếc nuối vì ĐÃ KHÔNG THỂ làm được việc gì trong quá khứ ('yesterday', 'ran straight through it') dùng 'wish + S + could have + V3' → 'could have dropped by'. Tránh chọn 'could drop by' (chỉ hiện tại) hay thiếu 'have' ('could dropped by').",
+      "trans": "A: Hôm qua cậu có ghé sân thư viện vuốt ve mấy chú chó trị liệu của trường không?\nB: Không, bài thi giữa kỳ thống kê kéo dài trùng đúng giờ đó! Mình ước mình đã có thể ghé qua ít nhất mười phút để xả căng thẳng.",
+      "tip": "Danh từ 'therapy' (/ˈθɛr.ə.pi/, 3 âm tiết, nhấn âm đầu) bắt đầu bằng âm vô thanh /θ/ (đặt đầu lưỡi giữa hai răng) và nguyên âm /ɛ/ trước /r/; 'therapy dog' là chó trị liệu giúp giảm lo âu."
+    },
+    {
+      "id": "wsh_mc_0346",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "if_only",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "When Jenna scraped her palm on a rocky trail near Da Lat, our rental cabin didn't even have antiseptic wipes. If only outdoor hosts ____ basic first-aid kits inside every cottage!",
+      "opts": [
+        "would stock",
+        "will stock",
+        "stock",
+        "have stocked"
+      ],
+      "a": "A",
+      "exp": "Cảm thán 'If only + S + would + V1!' bày tỏ mong mỏi bức thiết rằng một bên khác ('outdoor hosts') chịu thay đổi hành động/thói quen → 'would stock'. Không dùng 'will stock' sau 'If only'.",
+      "trans": "Khi Jenna bị trầy lòng bàn tay trên đường mòn nhiều đá gần Đà Lạt, căn nhà gỗ thuê của tụi tôi thậm chí chẳng có khăn lau sát khuẩn. Giá mà các chủ nhà nghỉ ngoài trời chịu trang bị hộp sơ cứu cơ bản trong mọi căn hộ nhỏ!"
+    },
+    {
+      "id": "wsh_mc_0347",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "present_continuous",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "While we wait in this slow pharmacy drive-thru lane on a sunny Saturday, I wish we ____ fetch with our golden retriever down at the San Diego dog beach right now.",
+      "opts": [
+        "are playing",
+        "will be playing",
+        "have been playing",
+        "were playing"
+      ],
+      "a": "D",
+      "exp": "Hành động ước trái với việc đang diễn ra ngay lúc nói ('While we wait...', 'right now') dùng 'wish + S + were + V-ing' → 'were playing'. Không dùng 'are playing' hay 'will be playing' sau 'wish'.",
+      "trans": "Trong lúc chờ ở làn mua thuốc lái xe qua chậm rì này vào ngày thứ Bảy nắng đẹp, tôi ước ngay lúc này chúng tôi đang chơi ném bóng bắt mồi với chú chó golden retriever dưới bãi biển dành cho chó ở San Diego.",
+      "tip": "Danh từ 'retriever' (/rɪˈtriː.vər/, 3 âm tiết, nhấn âm hai) giữ âm /iː/ dài ở âm hai và rõ âm /r/ cuối kiểu Mỹ; xuất phát từ động từ 'retrieve' (nhặt mang về)."
+    },
+    {
+      "id": "wsh_mc_0348",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "if_only",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Whenever damp cold fronts roll through Hanoi, Marcus's old shoulder injury aches nonstop. If only his right rotator cuff ____ every single winter!",
+      "opts": [
+        "doesn't flare up",
+        "didn't flare up",
+        "won't flare up",
+        "hasn't flared up"
+      ],
+      "a": "B",
+      "exp": "Cảm thán 'If only + S + didn't + V1!' dùng cho ước muốn phủ định mạnh mẽ trái thực tế hiện tại/lặp lại ('Whenever...', 'every single winter' — thực tế chóp xoay vai cứ tái đau mỗi mùa đông). Tránh chọn 'doesn't' hay 'won't'.",
+      "trans": "Mỗi khi không khí lạnh ẩm tràn về Hà Nội, chấn thương vai cũ của Marcus lại nhức nhối không ngừng. Giá mà nhóm cơ chóp xoay vai phải của anh ấy đừng tái phát cơn đau vào mỗi mùa đông!",
+      "tip": "Cụm động từ 'flare up' có từ 'flare' (/flɛr/, 1 âm tiết) nghĩa là 'bùng phát, tái phát cơn đau/dị ứng đột ngột', rất hay dùng trong tiếng Anh y tế và đời sống Mỹ."
+    },
+    {
+      "id": "wsh_mc_0349",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "past_ability_could_have",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Did your hiking club reach the summit lookout before Saturday's hailstorm rolled in?\nB: Barely missed it! We had to turn back early, and we wish we ____ the steep ridge before noon.",
+      "opts": [
+        "could climb",
+        "could have climb",
+        "would climb",
+        "could have climbed"
+      ],
+      "a": "D",
+      "exp": "Ước lẽ ra đã có thể làm điều gì đó trong quá khứ ('Saturday's hailstorm', 'had to turn back early') dùng 'wish + S + could have + V3' → 'could have climbed'. Lưu ý không thiếu đuôi '-ed' ('could have climb' là sai).",
+      "trans": "A: Câu lạc bộ leo núi của cậu có lên tới điểm ngắm cảnh trên đỉnh trước khi trận mưa đá hôm thứ Bảy ập tới không?\nB: Suýt nữa thì kịp! Tụi mình phải quay đầu sớm, và tụi mình ước đã có thể leo qua sườn núi dốc đó trước buổi trưa.",
+      "tip": "Động từ 'climbed' (/klaɪmd/, 1 âm tiết) có chữ 'b' hoàn toàn câm và đuôi '-ed' đọc thành /d/ sau âm hữu thanh /m/—không đọc thành hai âm tiết."
+    },
+    {
+      "id": "wsh_mc_0350",
+      "type": "mc",
+      "tag": "wish",
+      "subskill": "wish_vs_hope",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "The trainer filmed a short agility audition clip of our rescue puppy at the local dog club yesterday, and the producer hasn't emailed feedback yet. We ____ he stayed focused around all those bright lights!",
+      "opts": [
+        "wish",
+        "wished",
+        "hope",
+        "are wishing"
+      ],
+      "a": "C",
+      "exp": "Điểm bẫy B1: dù mệnh đề sau chia quá khứ đơn ('stayed focused... yesterday'), người nói VẪN CHƯA BIẾT kết quả ('hasn't emailed feedback yet') → bắt buộc dùng 'hope'. Chỉ dùng 'wish he had stayed focused' nếu biết chắc chú chó đã mất tập trung.",
+      "trans": "Hôm qua huấn luyện viên đã quay một đoạn thử vai chạy vượt chướng ngại vật ngắn cho chú cún cứu hộ của chúng tôi ở câu lạc bộ chó địa phương, mà nhà sản xuất vẫn chưa gửi email phản hồi. Chúng tôi hy vọng bé đã giữ được sự tập trung giữa bao nhiêu ánh đèn sáng đó!"
     }
   ]
 }

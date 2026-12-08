@@ -5865,6 +5865,982 @@
       "a": "B",
       "exp": "Đảo ngữ phủ định của điều kiện loại 3 bắt buộc đặt 'not' NGAY SAU chủ ngữ, không viết tắt hay ghép 'Had not' trước chủ ngữ: 'Had + S + not + V3' → 'Had Mom not stored'. Thực tế là mẹ đã cất sẵn tấm nệm mút dự phòng trong tủ hành lang nên mấy anh chị em họ từ Calgary không phải ngủ trên lò xo giường kéo cứng suốt cuối tuần.",
       "trans": "Nếu mẹ không cất sẵn tấm nệm mút dự phòng trong tủ hành lang thì mấy anh chị em họ từ Calgary của mình đã phải ngủ trên lò xo giường kéo cứng suốt cuối tuần."
+    },
+    {
+      "id": "c3_mc_0301",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "if_pos",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Devon ____ his hips with dynamic lunges before Saturday's hill sprints in Denver, he wouldn't have strained his left quad.",
+      "opts": [
+        "warmed up",
+        "would warm up",
+        "had warmed up",
+        "has warmed up"
+      ],
+      "a": "C",
+      "exp": "Câu điều kiện loại 3 diễn tả giả định trái ngược quá khứ: mệnh đề 'If' phải chia quá khứ hoàn thành 'had + V3' ('had warmed up') để khớp với mệnh đề kết quả 'wouldn't have strained'. Thực tế là Devon đã không khởi động phần hông bằng động tác chùng chân động trước buổi chạy nước rút lên dốc ở Denver nên đã bị căng cơ đùi trước bên trái.",
+      "trans": "Nếu Devon khởi động phần hông bằng các động tác chùng chân động trước buổi chạy nước rút lên dốc hôm thứ Bảy ở Denver thì anh ấy đã không bị căng cơ đùi trước bên trái.",
+      "tip": "Cụm 'dynamic lunges' có 'lunges' (/ˈlʌndʒɪz/, 2 âm tiết) nhấn âm đầu với nguyên âm ngắn /ʌ/ và phụ âm /dʒ/ rõ ở giữa."
+    },
+    {
+      "id": "c3_mc_0302",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "if_pos",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Why did you sprint down Maple Street in your slippers this morning?\nB: My beagle Scout slipped outside! If I ____ the backyard gate tighter after taking out the trash, he would have stayed on the porch.",
+      "opts": [
+        "had latched",
+        "latched",
+        "would latch",
+        "was latching"
+      ],
+      "a": "A",
+      "exp": "Trong câu điều kiện loại 3 nói về sự việc đã xảy ra sáng nay, mệnh đề 'If' dùng 'had + V3' ('had latched' — cài chốt cổng), không dùng quá khứ đơn 'latched' hay 'would latch'. Thực tế là người nói đã không cài chặt chốt cổng sân sau sau khi đi đổ rác nên chú chó Scout đã lẻn chạy ra ngoài đường.",
+      "trans": "A: Sao sáng nay bạn lại mang dép lê chạy thục mạng dọc phố Maple thế?\nB: Con chó săn Scout nhà mình lẻn ra ngoài! Giá mà mình cài chốt cổng sân sau chặt hơn sau khi đổ rác thì nó đã ở yên trên hiên rồi.",
+      "tip": "Từ 'slippers' (/ˈslɪpərz/, 2 âm tiết) nhấn âm đầu và kết thúc bằng âm /r/ cong lưỡi + /z/; động từ 'latched' (/lætʃt/, 1 âm tiết) đọc đuôi '-ed' là /t/ vô thanh sau /tʃ/."
+    },
+    {
+      "id": "c3_mc_0303",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "if_pos",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Aunt Mai ____ the emergency vet clinic in Austin right after her terrier ate a dropped grape, the nurse would have seen the pup two hours earlier.",
+      "opts": [
+        "called",
+        "would have called",
+        "has called",
+        "had called"
+      ],
+      "a": "D",
+      "exp": "Mệnh đề 'If' của điều kiện loại 3 dùng quá khứ hoàn thành 'had + V3' ('had called'), tuyệt đối không đưa 'would have' vào ngay sau 'if'. Thực tế là dì Mai đã không gọi ngay cho phòng khám thú y cấp cứu ở Austin sau khi chú chó sục ăn phải quả nho rơi nên y tá đã không thể khám sớm hơn hai tiếng.",
+      "trans": "Nếu dì Mai gọi cho phòng khám thú y cấp cứu ở Austin ngay sau khi chú chó sục ăn phải quả nho rơi thì y tá đã khám cho bé cún sớm hơn hai tiếng rồi.",
+      "tip": "Từ 'vet' (/vɛt/, 1 âm tiết) là cách gọi thông dụng trong tiếng Anh Mỹ cho bác sĩ/phòng khám thú y (viết tắt của 'veterinarian'), dùng nguyên âm ngắn /ɛ/."
+    },
+    {
+      "id": "c3_mc_0304",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "if_pos",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Did that creamy iced matcha upset your stomach again?\nB: Yeah, totally my fault. If I ____ a lactase tablet before sipping my drink at the cafe, I would have felt fine all afternoon.",
+      "opts": [
+        "swallow",
+        "had swallowed",
+        "would swallow",
+        "swallowed"
+      ],
+      "a": "B",
+      "exp": "Vì sự việc uống matcha và đau bụng đã xảy ra rồi (mệnh đề chính dùng 'would have felt'), mệnh đề 'If' cần chia quá khứ hoàn thành 'had + V3' ('had swallowed'). Thực tế là người nói đã không uống viên hỗ trợ tiêu hóa lactose trước khi nhấp đồ uống ở quán nên cả buổi chiều bị khó chịu dạ dày.",
+      "trans": "A: Ly matcha đá béo ngậy đó lại làm bạn đau bụng nữa à?\nB: Ừ, hoàn toàn lỗi tại mình. Giá mà mình uống một viên men tiêu hóa lactose trước khi nhấp ngụm ở quán thì cả buổi chiều mình đã thấy khỏe re rồi."
+    },
+    {
+      "id": "c3_mc_0305",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "if_pos",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Phuong ____ her laptop onto a foldable riser during Tuesday's marathon spreadsheet call, her neck wouldn't have stiffened up afterward.",
+      "opts": [
+        "had propped",
+        "propped",
+        "would prop",
+        "props"
+      ],
+      "a": "A",
+      "exp": "Câu điều kiện loại 3 diễn tả tiếc nuối về thói quen ngồi làm việc hôm thứ Ba: mệnh đề 'If' dùng 'had + V3' ('had propped' — kê/nâng lên, gấp đôi 'p' trước '-ed'). Thực tế là Phương đã không kê laptop lên giá nâng gấp gọn trong cuộc họp bảng tính kéo dài nên sau đó bị cứng cổ.",
+      "trans": "Nếu Phương kê laptop lên chiếc giá nâng gấp gọn trong cuộc họp bảng tính kéo dài hôm thứ Ba thì cổ cô ấy đã không bị cứng đơ sau đó.",
+      "tip": "Từ 'neck' (/nɛk/, 1 âm tiết) giữ nguyên âm mở ngắn /ɛ/ và bật nhẹ /k/; 'foldable' (/ˈfoʊldəbəl/, 3 âm tiết) nhấn ở âm tiết đầu 'fold-'."
+    },
+    {
+      "id": "c3_mc_0306",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "if_neg",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: How did your morning chemistry lab in Boston go?\nB: Rough! If I ____ two sugary energy drinks at midnight while cramming, my hands wouldn't have trembled over the glass beakers.",
+      "opts": [
+        "didn't finish",
+        "wouldn't finish",
+        "hadn't finished",
+        "haven't finished"
+      ],
+      "a": "C",
+      "exp": "Phủ định trong mệnh đề 'If' của điều kiện loại 3 là 'hadn't + V3' ('hadn't finished'), tương ứng với 'wouldn't have trembled'. Thực tế là người nói đã uống hết hai lon nước tăng lực nhiều đường lúc nửa đêm khi ôn thi gấp nên sáng hôm sau tay bị run khi cầm cốc thủy tinh thí nghiệm.",
+      "trans": "A: Buổi thực hành hóa sáng nay ở Boston thế nào?\nB: Tệ lắm! Giá mà nửa đêm lúc ôn thi gấp mình không uống hết hai lon nước tăng lực đầy đường thì tay mình đã không run lẩy bẩy bên mấy cái cốc thủy tinh."
+    },
+    {
+      "id": "c3_mc_0307",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "if_neg",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Caleb ____ his prescription inhaler inside his checked roller bag before boarding in Chicago, he wouldn't have panicked at the delayed baggage desk.",
+      "opts": [
+        "didn't leave",
+        "hadn't left",
+        "wouldn't leave",
+        "hasn't left"
+      ],
+      "a": "B",
+      "exp": "Điều kiện loại 3 phủ định ở vế 'If' dùng 'hadn't + V3' ('hadn't left'; leave – left – left). Thực tế là Caleb đã để quên ống hít kê đơn trong vali ký gửi trước khi lên máy bay ở Chicago nên đã hoảng hốt ở quầy hành lý bị trễ.",
+      "trans": "Nếu Caleb không để ống hít kê đơn bên trong vali ký gửi trước khi lên máy bay ở Chicago thì anh ấy đã không hoảng loạn ở quầy báo hành lý trễ.",
+      "tip": "Từ 'prescription' (/prɪˈskrɪpʃən/, 3 âm tiết) chỉ đơn thuốc/thuốc kê đơn, nhấn mạnh vào âm tiết thứ hai '-scrip-' (/ˈskrɪp/)."
+    },
+    {
+      "id": "c3_mc_0308",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "if_neg",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Nina ____ those zero-cushion canvas sneakers on clearance instead of supportive running shoes, her arches wouldn't have ached after walking downtown.",
+      "opts": [
+        "wouldn't pick",
+        "didn't pick",
+        "doesn't pick",
+        "hadn't picked"
+      ],
+      "a": "D",
+      "exp": "Mệnh đề chính dùng 'wouldn't have ached' cho thấy đây là câu điều kiện loại 3, nên vế 'If' phủ định phải là 'hadn't + V3' ('hadn't picked'). Thực tế là Nina đã mua đôi giày vải đế bệt không đệm giảm giá thay vì giày chạy nâng đỡ bàn chân nên vòm chân bị đau nhức sau khi đi bộ quanh trung tâm.",
+      "trans": "Nếu Nina không chọn đôi giày vải không đệm đang xả hàng đó thay cho giày chạy có nâng đỡ thì vòm bàn chân cô ấy đã không đau nhức sau khi đi bộ quanh khu trung tâm."
+    },
+    {
+      "id": "c3_mc_0309",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "if_neg",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Why is our golden retriever licking his front paws right now?\nB: The sunny sidewalk heated up fast! If we ____ him out along the asphalt trail at noon, his paw pads wouldn't have gotten sore.",
+      "opts": [
+        "hadn't taken",
+        "didn't take",
+        "hadn't took",
+        "wouldn't take"
+      ],
+      "a": "A",
+      "exp": "Phủ định vế 'If' loại 3 cần 'hadn't + V3': động từ bất quy tắc 'take' có V3 là 'taken' (take – took – taken), không dùng V2 'took'. Thực tế là hai người đã dắt chú chó golden retriever ra con đường nhựa lúc giữa trưa nắng gắt nên đệm bàn chân nó bị rát đau.",
+      "trans": "A: Sao chú chó golden retriever nhà mình cứ liếm hai chân trước thế?\nB: Vỉa hè ngoài nắng nóng lên nhanh lắm! Giá mà lúc trưa tụi mình không dắt nó đi dọc đường nhựa thì đệm chân nó đã không bị rát rồi.",
+      "tip": "Từ 'gotten' (/ˈɡɑːɾən/, 2 âm tiết) là phân từ hai chuẩn tiếng Anh Mỹ của 'get'; cặp 'tt' thường đọc thành âm vỗ lưỡi /ɾ/ mềm và tự nhiên."
+    },
+    {
+      "id": "c3_mc_0310",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "if_neg",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Owen ____ right beside the main stage speakers without foam earplugs during Friday's rock show, his ears wouldn't have rung all Saturday morning.",
+      "opts": [
+        "wouldn't stand",
+        "didn't stand",
+        "hadn't stood",
+        "hadn't standed"
+      ],
+      "a": "C",
+      "exp": "Động từ bất quy tắc 'stand' có phân từ hai là 'stood' (stand – stood – stood), không có dạng 'standed'. Do đó phủ định vế 'If' loại 3 là 'hadn't stood'. Thực tế là Owen đã đứng sát loa sân khấu chính mà không đeo nút tai xốp trong buổi nhạc rock tối thứ Sáu nên cả sáng thứ Bảy bị ù tai.",
+      "trans": "Nếu Owen không đứng ngay sát dàn loa sân khấu chính mà chẳng đeo nút bịt tai bằng xốp trong đêm nhạc rock tối thứ Sáu thì tai anh ấy đã không ù suốt sáng thứ Bảy."
+    },
+    {
+      "id": "c3_mc_0311",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "result_pos",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Hanh had booked her six-month dental cleaning last spring, her dentist ____ that tiny molar cavity way before it started throbbing.",
+      "opts": [
+        "would spot",
+        "would have spotted",
+        "had spotted",
+        "will have spotted"
+      ],
+      "a": "B",
+      "exp": "Mệnh đề 'If' đã chia quá khứ hoàn thành 'had booked', nên mệnh đề kết quả điều kiện loại 3 bắt buộc dùng 'would have + V3' ('would have spotted', gấp đôi 't'). Thực tế là Hạnh đã không đặt lịch cạo vôi răng định kỳ 6 tháng vào mùa xuân năm ngoái nên nha sĩ đã không phát hiện lỗ sâu răng hàm nhỏ đó trước khi nó đau nhói.",
+      "trans": "Nếu Hạnh đặt lịch vệ sinh răng định kỳ 6 tháng vào mùa xuân năm ngoái thì nha sĩ đã phát hiện lỗ sâu nhỏ ở răng hàm từ lâu trước khi nó bắt đầu đau nhói rồi.",
+      "tip": "Từ 'dentist' (/ˈdɛntɪst/, 2 âm tiết) nhấn ở âm đầu với nguyên âm ngắn /ɛ/; khi nói nhanh cụm 'would have' rút gọn thành 'would've' (/ˈwʊdəv/)."
+    },
+    {
+      "id": "c3_mc_0312",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "result_pos",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If I had plugged my phone charger in the hallway at ten o'clock last night, I ____ asleep within twenty minutes instead of doomscrolling.",
+      "opts": [
+        "would fall",
+        "will fall",
+        "had fallen",
+        "would have fallen"
+      ],
+      "a": "D",
+      "exp": "Sau vế 'If' quá khứ hoàn thành 'had plugged', vế kết quả loại 3 dùng 'would have + V3' ('would have fallen'; fall – fell – fallen). Thực tế là tối qua lúc 10 giờ tôi đã không cắm sạc điện thoại ngoài hành lang nên đã lướt tin tiêu cực thay vì ngủ thiếp đi trong hai mươi phút.",
+      "trans": "Nếu tối qua lúc 10 giờ mình cắm sạc điện thoại ngoài hành lang thì mình đã chìm vào giấc ngủ trong vòng hai mươi phút thay vì nằm lướt tin mãi."
+    },
+    {
+      "id": "c3_mc_0313",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "result_pos",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Did Grandpa remember his evening blood pressure pill yesterday?\nB: Oops, no. If I had refilled his weekly pill organizer on Sunday, he ____ it right after dinner.",
+      "opts": [
+        "would have taken",
+        "would take",
+        "would have took",
+        "took"
+      ],
+      "a": "A",
+      "exp": "Mệnh đề chính của điều kiện loại 3 dùng 'would have + V3': V3 của 'take' là 'taken' ('would have taken'), không dùng V2 'took' hay loại 2 'would take'. Thực tế là người nói đã không chia sẵn thuốc vào hộp theo tuần hôm Chủ nhật nên ông đã không uống viên huyết áp buổi tối ngay sau bữa ăn.",
+      "trans": "A: Hôm qua ông có nhớ uống viên thuốc huyết áp buổi tối không?\nB: Ôi, không. Giá mà hôm Chủ nhật cháu chia sẵn thuốc vào hộp theo tuần cho ông thì ông đã uống ngay sau bữa tối rồi.",
+      "tip": "Từ 'pressure' (/ˈprɛʃər/, 2 âm tiết) nhấn ở âm đầu với nguyên âm ngắn /ɛ/, âm 'ss' đọc là /ʃ/ và giữ âm /r/ cong lưỡi cuối /-ər/."
+    },
+    {
+      "id": "c3_mc_0314",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "result_pos",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Trang had eaten a warm oatmeal bowl with peanut butter before Saturday's paddleboard lesson in Nha Trang, she ____ energized until lunch.",
+      "opts": [
+        "would stay",
+        "stayed",
+        "would have stayed",
+        "will have stayed"
+      ],
+      "a": "C",
+      "exp": "Vì sự việc đã diễn ra vào thứ Bảy (vế 'If' là 'had eaten'), vế kết quả loại 3 phải dùng 'would have + V3' ('would have stayed'). Thực tế là Trang đã không ăn một bát yến mạch ấm với bơ đậu phộng trước buổi tập chèo ván đứng ở Nha Trang nên đã không giữ được năng lượng tới bữa trưa.",
+      "trans": "Nếu Trang ăn một bát yến mạch ấm với bơ đậu phộng trước buổi tập chèo ván đứng hôm thứ Bảy ở Nha Trang thì cô ấy đã giữ được năng lượng đến tận bữa trưa."
+    },
+    {
+      "id": "c3_mc_0315",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "result_pos",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Sorry my corgi kept barking during our 9 AM client call!\nB: No worries at all! If I had taken my terrier for a brisk walk before that meeting too, he ____ quietly under my desk.",
+      "opts": [
+        "would nap",
+        "had napped",
+        "will have napped",
+        "would have napped"
+      ],
+      "a": "D",
+      "exp": "Câu điều kiện loại 3 cần 'would have + V3' ở mệnh đề chính ('would have napped', gấp đôi 'p' trước '-ed'). Thực tế là người B cũng đã không dắt chú chó sục đi dạo nhanh trước cuộc họp 9 giờ sáng nên nó đã không nằm ngủ ngoan dưới gầm bàn.",
+      "trans": "A: Xin lỗi vì con corgi nhà mình cứ sủa suốt cuộc gọi khách hàng lúc 9 giờ sáng nhé!\nB: Không sao đâu! Giá mà mình cũng dắt con chó sục đi dạo nhanh trước buổi họp đó thì nó đã nằm ngủ ngoan dưới gầm bàn của mình rồi.",
+      "tip": "Tính từ 'brisk' (/brɪsk/, 1 âm tiết) nghĩa là nhanh nhẹn, sảng khoái ('a brisk walk' — đi bộ nhanh rất hay dùng trong tiếng Anh Mỹ về sức khỏe); 'napped' (/næpt/) đọc đuôi '-ed' là /t/."
+    },
+    {
+      "id": "c3_mc_0316",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "result_neg",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Mateo had stopped by the free campus flu-shot clinic in October, he ____ a whole week of midterm review sessions.",
+      "opts": [
+        "wouldn't miss",
+        "wouldn't have missed",
+        "didn't miss",
+        "hadn't missed"
+      ],
+      "a": "B",
+      "exp": "Mệnh đề kết quả phủ định trong điều kiện loại 3 có dạng 'wouldn't have + V3' ('wouldn't have missed'). Thực tế là Mateo đã không ghé trạm tiêm phòng cúm miễn phí trong khuôn viên trường hồi tháng Mười nên đã bỏ lỡ cả một tuần ôn tập giữa kỳ.",
+      "trans": "Nếu Mateo ghé trạm tiêm vắc-xin cúm miễn phí ở trường hồi tháng Mười thì cậu ấy đã không bỏ lỡ cả một tuần ôn thi giữa kỳ."
+    },
+    {
+      "id": "c3_mc_0317",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "result_neg",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Audrey had worn knee-high compression socks on the overnight flight from Seattle to Seoul, her ankles ____ before touchdown.",
+      "opts": [
+        "wouldn't have swollen",
+        "wouldn't swell",
+        "hadn't swollen",
+        "won't have swollen"
+      ],
+      "a": "A",
+      "exp": "Mệnh đề chính phủ định loại 3 dùng 'wouldn't have + V3'. Động từ 'swell' có phân từ hai thông dụng nhất trong tiếng Anh Mỹ khi nói về sưng cổ chân là 'swollen', nên chọn 'wouldn't have swollen' (không dùng 'hadn't swollen' ở vế kết quả). Thực tế là Audrey đã không mang tất nén cao tới gối trên chuyến bay đêm từ Seattle đi Seoul nên cổ chân cô ấy đã bị sưng trước khi hạ cánh.",
+      "trans": "Nếu Audrey mang tất nén cao tới gối trên chuyến bay đêm từ Seattle đến Seoul thì cổ chân cô ấy đã không bị sưng trước lúc máy bay hạ cánh.",
+      "tip": "Từ 'compression' (/kəmˈprɛʃən/, 3 âm tiết) nhấn ở âm thứ hai '-pres-' với nguyên âm ngắn /ɛ/, chỉ tất nén y khoa giúp tuần hoàn máu khi bay đường dài."
+    },
+    {
+      "id": "c3_mc_0318",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "result_neg",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If Khoa had picked up a tube of SPF 50 mineral sunscreen before the pharmacy closed, his shoulders ____ after Sunday's beach trip.",
+      "opts": [
+        "wouldn't peel",
+        "hadn't peeled",
+        "wouldn't have peeled",
+        "didn't peel"
+      ],
+      "a": "C",
+      "exp": "Sau 'If Khoa had picked up...', vế kết quả phủ định điều kiện loại 3 là 'wouldn't have + V3' ('wouldn't have peeled'). Thực tế là Khoa đã không mua tuýp kem chống nắng khoáng SPF 50 trước khi hiệu thuốc đóng cửa nên vai anh ấy đã bị bong tróc da sau chuyến đi biển hôm Chủ nhật.",
+      "trans": "Nếu Khoa mua một tuýp kem chống nắng vật lý SPF 50 trước khi hiệu thuốc đóng cửa thì vai anh ấy đã không bị bong da sau chuyến đi biển hôm Chủ nhật."
+    },
+    {
+      "id": "c3_mc_0319",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "result_neg",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If we had swapped our thin cotton socks for merino wool pairs on that damp Da Lat ridge hike, our toes ____ during the descent.",
+      "opts": [
+        "wouldn't go numb",
+        "hadn't gone numb",
+        "wouldn't have went numb",
+        "wouldn't have gone numb"
+      ],
+      "a": "D",
+      "exp": "Mệnh đề kết quả phủ định loại 3 dùng 'wouldn't have + V3': V3 của 'go' là 'gone' (go – went – gone), không dùng V2 'went'. Thực tế là cả nhóm đã không đổi tất cotton mỏng sang tất len merino trong chuyến leo sườn núi ẩm ướt ở Đà Lạt nên ngón chân đã bị tê cóng lúc đi xuống.",
+      "trans": "Nếu tụi mình đổi tất cotton mỏng sang tất len merino trong chuyến leo sườn núi ẩm ướt ở Đà Lạt đó thì ngón chân đã không bị tê cóng lúc xuống núi.",
+      "tip": "Từ 'descent' (/dɪˈsɛnt/, 2 âm tiết, nghĩa là đoạn xuống dốc) nhấn ở âm thứ hai '-scent' với nguyên âm ngắn /ɛ/; chữ 'c' câm, đọc như /s/."
+    },
+    {
+      "id": "c3_mc_0320",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "result_neg",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Your ankles look pretty red after that park movie night!\nB: Tell me about it. If I had tossed bug spray into our picnic tote, I ____ myself through the whole final act.",
+      "opts": [
+        "wouldn't scratch",
+        "wouldn't have scratched",
+        "didn't scratch",
+        "won't have scratched"
+      ],
+      "a": "B",
+      "exp": "Vế 'If' đã chia 'had tossed' (quá khứ hoàn thành), nên vế kết quả phủ định loại 3 phải là 'wouldn't have + V3' ('wouldn't have scratched'). Thực tế là người B đã không bỏ chai xịt chống muỗi vào túi dã ngoại nên đã gãi suốt đoạn kết bộ phim chiếu ngoài công viên.",
+      "trans": "A: Cổ chân bạn trông đỏ ửng lên sau buổi xem phim ngoài công viên thế!\nB: Đừng nhắc nữa. Giá mà mình bỏ chai xịt chống côn trùng vào túi dã ngoại thì mình đã không phải gãi suốt cả đoạn kết rồi."
+    },
+    {
+      "id": "c3_mc_0321",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "flipped_clause",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Vy wouldn't have limped down her apartment stairs on Monday if she ____ her tight calves on a foam roller after Sunday's 10K around West Lake.",
+      "opts": [
+        "had stretched",
+        "stretched",
+        "would stretch",
+        "has stretched"
+      ],
+      "a": "A",
+      "exp": "Khi đảo mệnh đề 'if' ra phía sau (không cần dấu phẩy trước 'if'), vế 'if' vẫn giữ nguyên cấu trúc quá khứ hoàn thành 'had + V3' ('had stretched'). Thực tế là Vy đã không giãn cơ bắp chân đang căng trên con lăn xốp sau cự ly 10 km quanh Hồ Tây hôm Chủ nhật nên thứ Hai phải đi tập tễnh xuống cầu thang.",
+      "trans": "Vy đã không phải đi tập tễnh xuống cầu thang chung cư hôm thứ Hai nếu cô ấy giãn bắp chân đang căng bằng con lăn xốp sau buổi chạy 10 km quanh Hồ Tây hôm Chủ nhật.",
+      "tip": "Từ 'stretched' (/strɛtʃt/, 1 âm tiết) bắt đầu bằng cụm ba phụ âm /str-/, dùng nguyên âm ngắn /ɛ/ và bật đuôi /t/ sau /tʃ/."
+    },
+    {
+      "id": "c3_mc_0322",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "flipped_clause",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Marcus would have breathed easily during Thursday's commute if he ____ his allergy prescription refill in the pharmacy app two days sooner.",
+      "opts": [
+        "requested",
+        "would have requested",
+        "had requested",
+        "requests"
+      ],
+      "a": "C",
+      "exp": "Dù mệnh đề 'if' đứng ở nửa sau câu, điều kiện loại 3 vẫn đòi hỏi 'had + V3' sau 'if' ('had requested'), khớp với 'would have breathed'. Thực tế là Marcus đã không gửi yêu cầu cấp lại thuốc dị ứng trên ứng dụng hiệu thuốc sớm hơn hai ngày nên sáng thứ Năm đi làm bị nghẹt mũi, khó thở.",
+      "trans": "Marcus đã thở dễ chịu trên đường đi làm hôm thứ Năm nếu anh ấy đặt lấy lại đơn thuốc dị ứng trên ứng dụng hiệu thuốc sớm hơn hai ngày."
+    },
+    {
+      "id": "c3_mc_0323",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "flipped_clause",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "My cousin's indoor tabby cat wouldn't have bolted onto the patio ledge if someone ____ the sliding screen door completely shut.",
+      "opts": [
+        "would slide",
+        "had slid",
+        "had slided",
+        "slid"
+      ],
+      "a": "B",
+      "exp": "Động từ bất quy tắc 'slide' có phân từ hai là 'slid' (slide – slid – slid), không có dạng 'slided'. Trong vế 'if' đứng sau của điều kiện loại 3, ta dùng 'had slid'. Thực tế là không ai kéo khít cửa lưới trượt nên chú mèo mướp nuôi trong nhà của anh họ tôi đã phóng vọt ra mép hiên.",
+      "trans": "Chú mèo mướp nuôi trong nhà của anh họ mình đã không phóng ra mép hiên nếu có ai đó kéo đóng khít cửa lưới trượt lại.",
+      "tip": "Từ 'patio' (/ˈpæɾioʊ/, 3 âm tiết) trong tiếng Anh Mỹ đọc âm 't' thành âm vỗ lưỡi /ɾ/ mềm, nhấn ở âm đầu với nguyên âm bẹt /æ/."
+    },
+    {
+      "id": "c3_mc_0324",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "flipped_clause",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Elena would have woken up refreshed before yoga if she ____ her post-dinner espresso for warm chamomile tea at the bistro.",
+      "opts": [
+        "swapped",
+        "would have swapped",
+        "has swapped",
+        "had swapped"
+      ],
+      "a": "D",
+      "exp": "Cấu trúc điều kiện loại 3 với vế 'if' đứng sau: 'S + would have + V3 + if + S + had + V3' → 'had swapped' (gấp đôi 'p'). Thực tế là Elena đã không đổi ly espresso sau bữa tối sang trà hoa cúc ấm ở quán bistro nên sáng hôm sau không thức dậy tỉnh táo trước giờ yoga.",
+      "trans": "Elena đã thức dậy đầy sảng khoái trước buổi tập yoga nếu cô ấy đổi ly espresso sau bữa tối sang trà hoa cúc ấm ở quán ăn nhỏ."
+    },
+    {
+      "id": "c3_mc_0325",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "flipped_clause",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Kien's eyes wouldn't have burned by 5 PM yesterday if he ____ away from his dual monitors every twenty minutes as his optometrist advised.",
+      "opts": [
+        "looked",
+        "would look",
+        "had looked",
+        "was looking"
+      ],
+      "a": "C",
+      "exp": "Mệnh đề 'if' nằm sau vẫn chia quá khứ hoàn thành 'had + V3' ('had looked') để khớp với mốc 'by 5 PM yesterday' và 'wouldn't have burned'. Thực tế là hôm qua Kiên đã không rời mắt khỏi hai màn hình sau mỗi hai mươi phút như lời bác sĩ nhãn khoa khuyên nên đến 5 giờ chiều mắt đã rát bỏng.",
+      "trans": "Mắt của Kiên đã không rát bỏng vào lúc 5 giờ chiều hôm qua nếu cậu ấy nhìn rời khỏi hai màn hình máy tính sau mỗi hai mươi phút như bác sĩ đo mắt đã dặn.",
+      "tip": "Từ 'optometrist' (/ɑːpˈtɑːmətrɪst/, 4 âm tiết) chỉ bác sĩ đo khám mắt, nhấn ở âm thứ hai '-tom-'; từ 'monitors' (/ˈmɑːnɪɾərz/) có thể đọc 't' thành âm vỗ lưỡi /ɾ/."
+    },
+    {
+      "id": "c3_mc_0326",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "had_been",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If the campus rec center pool ____ open until nine o'clock on Wednesday, Hannah would have swum twenty recovery laps after her seminar.",
+      "opts": [
+        "had been",
+        "were",
+        "would be",
+        "has been"
+      ],
+      "a": "A",
+      "exp": "Với động từ 'be' trong mệnh đề 'If' của điều kiện loại 3, ta luôn dùng 'had been' (không dùng 'were' của loại 2 hay 'would be'). Thực tế là hồ bơi trung tâm thể thao của trường đã không mở cửa tới chín giờ tối thứ Tư nên Hannah đã không bơi hai mươi vòng thả lỏng sau buổi học chuyên đề.",
+      "trans": "Nếu hồ bơi ở trung tâm thể thao trường mở cửa đến chín giờ tối thứ Tư thì Hannah đã bơi hai mươi vòng hồi phục sau buổi hội thảo rồi."
+    },
+    {
+      "id": "c3_mc_0327",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "had_been",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Did your puppy make it onto the morning flight to Portland?\nB: Barely! If his rabies vaccine certificate ____ ready yesterday afternoon, the airline agent would have checked his carrier in right away.",
+      "opts": [
+        "was",
+        "would have been",
+        "had being",
+        "had been"
+      ],
+      "a": "D",
+      "exp": "Động từ 'be' ở vế 'If' loại 3 chia là 'had been' (be – was/were – been), không dùng 'was' hay 'had being'. Thực tế là chiều hôm qua giấy chứng nhận tiêm phòng dại của chú cún đã chưa sẵn sàng nên nhân viên hãng bay không thể làm thủ tục ký gửi lồng ngay lúc đó.",
+      "trans": "A: Bé cún nhà bạn có kịp lên chuyến bay sáng đi Portland không?\nB: Suýt soát! Nếu chiều hôm qua giấy chứng nhận tiêm phòng dại của nó sẵn sàng sớm hơn thì nhân viên hãng bay đã làm thủ tục lồng vận chuyển ngay rồi.",
+      "tip": "Trong tiếng Anh Mỹ tự nhiên, 'been' đọc là /bɪn/ (nguyên âm ngắn /ɪ/, không kéo dài /iː/); 'certificate' (/sərˈtɪfɪkət/, 4 âm tiết) nhấn âm hai '-tif-'."
+    },
+    {
+      "id": "c3_mc_0328",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "had_been",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Why did you walk out of the pet store empty-handed?\nB: Their shelf was picked clean. If the reflective step-in harness ____ in stock in medium, I would have grabbed it for our night walks.",
+      "opts": [
+        "were",
+        "had been",
+        "would be",
+        "was being"
+      ],
+      "a": "B",
+      "exp": "Ngữ cảnh nói về chuyến ghé cửa hàng thú cưng đã qua ('walked out', 'would have grabbed'), nên vế 'If' với 'be' bắt buộc là 'had been'. Thực tế là mẫu đai yếm phản quang cỡ vừa đã hết hàng nên người nói đã không mua được cho những buổi dắt chó đi dạo buổi tối.",
+      "trans": "A: Sao bạn đi ra khỏi tiệm thú cưng tay không thế?\nB: Kệ hàng sạch trơn rồi. Nếu mẫu đai yếm phản quang cỡ vừa còn hàng thì mình đã mua ngay cho mấy buổi đi dạo buổi tối rồi."
+    },
+    {
+      "id": "c3_mc_0329",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "had_been",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If the air quality index in Hanoi ____ so hazardous on Saturday morning, our running club wouldn't have moved our tempo workout onto indoor treadmills.",
+      "opts": [
+        "wasn't",
+        "hadn't been",
+        "wouldn't be",
+        "hadn't be"
+      ],
+      "a": "B",
+      "exp": "Phủ định của 'had been' trong mệnh đề 'If' loại 3 là 'hadn't been' (không dùng 'wasn't' hay 'hadn't be'). Thực tế là sáng thứ Bảy chỉ số chất lượng không khí ở Hà Nội đã ở mức rất độc hại nên câu lạc bộ chạy đã phải chuyển buổi tập nhịp độ vào máy chạy bộ trong nhà.",
+      "trans": "Nếu chỉ số chất lượng không khí ở Hà Nội sáng thứ Bảy không ở mức nguy hại như vậy thì câu lạc bộ chạy của tụi mình đã không dời buổi tập nhịp độ lên máy chạy trong nhà.",
+      "tip": "Từ 'treadmills' (/ˈtrɛdmɪlz/, 2 âm tiết) đọc nguyên âm ngắn /ɛ/ ở 'tread-' (không đọc /iː/), nhấn âm tiết đầu."
+    },
+    {
+      "id": "c3_mc_0330",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "had_been",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If the free refill water stations at Austin's outdoor jazz fest ____ clearly marked near the lawn, fewer fans would have felt dizzy in the afternoon sun.",
+      "opts": [
+        "had been",
+        "would be",
+        "were being",
+        "have been"
+      ],
+      "a": "A",
+      "exp": "Mệnh đề 'If' điều kiện loại 3 mang nghĩa bị động trạng thái dùng 'had been' + tính từ/phân từ ('had been clearly marked'). Thực tế là các trạm tiếp nước miễn phí ở lễ hội nhạc jazz ngoài trời tại Austin đã không được đánh dấu rõ gần bãi cỏ nên nhiều khán giả bị chóng mặt dưới nắng chiều.",
+      "trans": "Nếu các trạm lấy nước miễn phí tại lễ hội nhạc jazz ngoài trời ở Austin được cắm biển chỉ dẫn rõ gần bãi cỏ thì đã có ít khán giả bị chóng mặt dưới nắng chiều hơn."
+    },
+    {
+      "id": "c3_mc_0331",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "could_have",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Did Jordan finish the full 21K trail race in San Diego?\nB: Sadly, he stopped at kilometer sixteen. If he had packed two extra salt chews, he ____ the final steep climb without cramping.",
+      "opts": [
+        "could complete",
+        "had completed",
+        "could had completed",
+        "could have completed"
+      ],
+      "a": "D",
+      "exp": "Để diễn tả khả năng/cơ hội làm được việc gì trong quá khứ nếu điều kiện khác đi, điều kiện loại 3 dùng 'could have + V3' ('could have completed'), không dùng 'could + V0' hay 'could had'. Thực tế là Jordan đã không mang thêm hai viên muối điện giải nên đã không thể hoàn thành con dốc cuối mà không bị chuột rút.",
+      "trans": "A: Jordan có hoàn thành hết giải chạy địa hình 21 km ở San Diego không?\nB: Tiếc là anh ấy dừng ở cây số mười sáu. Nếu mang thêm hai viên muối điện giải thì anh ấy đã có thể hoàn thành con dốc đứng cuối cùng mà không bị chuột rút.",
+      "tip": "Trong lời nói Mỹ tự nhiên, 'could have' nối thành 'could've' (/ˈkʊdəv/, 2 âm tiết); chữ 'l' trong 'could' hoàn toàn câm."
+    },
+    {
+      "id": "c3_mc_0332",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "could_have",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If Linh had put a smart tag on her rescue dog's nylon collar before the fireworks started, she ____ him within ten minutes instead of searching for an hour.",
+      "opts": [
+        "can locate",
+        "could have located",
+        "could locate",
+        "could have locating"
+      ],
+      "a": "B",
+      "exp": "Cấu trúc 'could have + V3' ('could have located') diễn tả khả năng thực hiện được trong quá khứ trái thực tế. Thực tế là Linh đã không gắn thẻ định vị thông minh lên vòng cổ nylon của chú chó cứu hộ trước khi pháo hoa nổ nên cô ấy đã không thể định vị nó trong vòng mười phút mà phải tìm suốt một tiếng.",
+      "trans": "Nếu Linh gắn thẻ định vị lên vòng cổ nylon của chú chó cứu hộ trước lúc pháo hoa bắt đầu thì cô ấy đã có thể tìm ra nó trong vòng mười phút thay vì tìm suốt một tiếng đồng hồ."
+    },
+    {
+      "id": "c3_mc_0333",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "could_have",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If Uncle Tam had started physical therapy right after removing his wrist brace in April, he ____ his grandson easily during the July reunion.",
+      "opts": [
+        "could lift",
+        "could has lifted",
+        "could have lifted",
+        "can have lifted"
+      ],
+      "a": "C",
+      "exp": "Khi diễn tả khả năng thể chất đã có thể đạt được trong quá khứ, dùng 'could have + V3' ('could have lifted'), luôn dùng 'have' nguyên thể sau 'could'. Thực tế là chú Tâm đã không bắt đầu tập vật lý trị liệu ngay sau khi tháo nẹp cổ tay hồi tháng Tư nên đã không thể bế cháu trai dễ dàng trong buổi họp mặt tháng Bảy.",
+      "trans": "Nếu chú Tâm bắt đầu tập vật lý trị liệu ngay sau khi tháo nẹp cổ tay vào tháng Tư thì chú đã có thể bế cháu trai dễ dàng trong buổi sum họp tháng Bảy.",
+      "tip": "Từ 'therapy' (/ˈθɛrəpi/, 3 âm tiết) mở đầu bằng âm /θ/ (đầu lưỡi chạm nhẹ răng), nguyên âm ngắn /ɛ/ và nhấn mạnh vào âm tiết đầu 'ther-'."
+    },
+    {
+      "id": "c3_mc_0334",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "could_have",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Did you enjoy the dog-friendly brunch patio in Saigon's District 2?\nB: Mostly yes, though we left early! If we had checked the pastry ingredient card first, my allergic sister ____ two safe almond muffins.",
+      "opts": [
+        "could have ordered",
+        "could order",
+        "had ordered",
+        "could have order"
+      ],
+      "a": "A",
+      "exp": "Diễn tả cơ hội/khả năng gọi món an toàn trong quá khứ: dùng 'could have + V3' ('could have ordered'), tránh lỗi bỏ '-ed' ('could have order'). Thực tế là họ đã không xem thẻ thành phần bánh trước nên cô em gái bị dị ứng đã không có cơ hội gọi hai chiếc bánh muffin hạnh nhân an toàn.",
+      "trans": "A: Bạn có thích quán brunch sân vườn cho mang thú cưng ở Quận 2, Sài Gòn không?\nB: Nhìn chung là thích, dù tụi mình về sớm! Nếu xem bảng thành phần bánh trước thì em gái bị dị ứng của mình đã có thể gọi hai chiếc bánh muffin hạnh nhân an toàn rồi."
+    },
+    {
+      "id": "c3_mc_0335",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "might_have",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If Ryan had called in sick on Monday instead of powering through a low fever on Zoom, he ____ the rest of the week with a stubborn cough.",
+      "opts": [
+        "might not spend",
+        "might not have spent",
+        "might hadn't spent",
+        "might not spent"
+      ],
+      "a": "B",
+      "exp": "Cấu trúc 'might not have + V3' ('might not have spent'; spend – spent – spent) diễn tả khả năng không chắc chắn 100% rằng kết quả xấu đã không xảy ra trong quá khứ. Thực tế là thứ Hai Ryan đã không xin nghỉ ốm mà cố làm qua Zoom khi sốt nhẹ nên suốt phần còn lại của tuần anh ấy đã bị ho dai dẳng.",
+      "trans": "Nếu thứ Hai Ryan xin nghỉ ốm thay vì gồng mình họp Zoom với cơn sốt nhẹ thì có lẽ anh ấy đã không phải trải qua cả tuần còn lại với cơn ho dai dẳng.",
+      "tip": "Từ 'cough' (/kɔːf/ hoặc /kɑːf/, 1 âm tiết) kết thúc bằng âm /f/ dù viết là '-gh'; 'fever' (/ˈfiːvər/, 2 âm tiết) nhấn âm đầu và giữ đuôi /-ər/ cong lưỡi."
+    },
+    {
+      "id": "c3_mc_0336",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "might_have",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If Sophie had taken a quick twenty-minute power nap before her evening library shift, she ____ fewer careless calculation errors on her lab sheet.",
+      "opts": [
+        "might make",
+        "might have make",
+        "might made",
+        "might have made"
+      ],
+      "a": "D",
+      "exp": "Để diễn tả kết quả có thể đã xảy ra (mức độ phỏng đoán, không khẳng định tuyệt đối) trong điều kiện loại 3, dùng 'might have + V3' ('might have made'; make – made – made). Thực tế là Sophie đã không chợp mắt nhanh hai mươi phút trước ca trực thư viện tối nên đã mắc nhiều lỗi tính toán bất cẩn trên phiếu thực hành.",
+      "trans": "Nếu Sophie chợp mắt nhanh hai mươi phút trước ca làm buổi tối ở thư viện thì có thể cô ấy đã mắc ít lỗi tính toán bất cẩn hơn trên phiếu thí nghiệm."
+    },
+    {
+      "id": "c3_mc_0337",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "might_have",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If Ben had shifted his bedtime thirty minutes earlier each night before flying to London, he ____ over jet lag two days sooner.",
+      "opts": [
+        "might get",
+        "might got",
+        "might have gotten",
+        "might had gotten"
+      ],
+      "a": "C",
+      "exp": "Sau 'might have' luôn là phân từ hai (V3); trong tiếng Anh Mỹ, V3 chuẩn của 'get' là 'gotten' → 'might have gotten'. 'Might have' nhấn mạnh khả năng có thể xảy ra (không đảm bảo 100%). Thực tế là Ben đã không đi ngủ sớm hơn ba mươi phút mỗi tối trước khi bay sang London nên bị lệch múi giờ kéo dài lâu hơn.",
+      "trans": "Nếu mỗi tối trước khi bay đi London Ben dời giờ đi ngủ sớm hơn ba mươi phút thì có lẽ anh ấy đã vượt qua tình trạng lệch múi giờ sớm hơn hai ngày.",
+      "tip": "Từ 'bedtime' (/ˈbɛdtaɪm/, 2 âm tiết) dùng nguyên âm ngắn /ɛ/ ở 'bed-'; khi nói nhanh, âm /d/ giảm nhẹ trước /t/. Cụm 'might have' rút gọn thành 'might've' (/ˈmaɪɾəv/)."
+    },
+    {
+      "id": "c3_mc_0338",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "might_have",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If Thu had read the expiration date stamped on the eye-drop carton at the checkout counter, she ____ returning to the drugstore later that night.",
+      "opts": [
+        "might have avoided",
+        "might avoid",
+        "might avoided",
+        "might has avoided"
+      ],
+      "a": "A",
+      "exp": "Điều kiện loại 3 với sắc thái phỏng đoán khả năng dùng 'might have + V3' ('might have avoided'). Thực tế là Thư đã không đọc hạn sử dụng in trên hộp thuốc nhỏ mắt ở quầy thanh toán nên tối hôm đó đã phải quay lại hiệu thuốc để đổi.",
+      "trans": "Nếu Thư xem hạn sử dụng in trên vỏ hộp thuốc nhỏ mắt ở quầy thu ngân thì có lẽ cô ấy đã tránh được việc phải quay lại hiệu thuốc tối hôm đó."
+    },
+    {
+      "id": "c3_mc_0339",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "question_cond3",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: We packed extra headlamps right before our Ba Vi sunset hike, and thank goodness we did!\nB: Smart move! How ____ down that rocky switchback in the dark if both flashlights had died?",
+      "opts": [
+        "would you climb",
+        "you would have climbed",
+        "would you have climbed",
+        "had you climbed"
+      ],
+      "a": "C",
+      "exp": "Câu hỏi điều kiện loại 3 đảo 'would' lên trước chủ ngữ: 'Wh- + would + S + have + V3?' → 'How would you have climbed...?'. Thực tế là hai chiếc đèn pin đã không hết pin (và nhóm còn mang thêm đèn đội đầu) nên họ đã không phải mò mẫm xuống đoạn đường dốc đá trong bóng tối.",
+      "trans": "A: Tụi mình mang thêm đèn đội đầu ngay trước chuyến leo núi Ba Vì ngắm hoàng hôn, may ghê!\nB: Quá khôn ngoan! Các bạn đã leo xuống đoạn dốc ngoằn ngoèo toàn đá trong bóng tối kiểu gì nếu cả hai chiếc đèn pin đều hết sạch pin?",
+      "tip": "Từ 'headlamps' (/ˈhɛdlæmps/, 2 âm tiết) có nguyên âm ngắn /ɛ/ ở 'head-' và nguyên âm bẹt /æ/ ở '-lamps'; từ 'climbed' (/klaɪmd/) có chữ 'b' câm."
+    },
+    {
+      "id": "c3_mc_0340",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "question_cond3",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "____ that midnight thriller premiere on Thursday night if you had remembered your 6 AM spin class the next morning?",
+      "opts": [
+        "Would you skip",
+        "Did you skip",
+        "Had you skipped",
+        "Would you have skipped"
+      ],
+      "a": "D",
+      "exp": "Câu hỏi Yes/No trong điều kiện loại 3 dùng cấu trúc 'Would + S + have + V3?' → 'Would you have skipped' (gấp đôi 'p'). Thực tế là bạn đã quên buổi đạp xe trong nhà lúc 6 giờ sáng hôm sau nên đã không bỏ suất chiếu ra mắt nửa đêm đó.",
+      "trans": "Bạn có bỏ buổi công chiếu phim kinh dị lúc nửa đêm thứ Năm nếu nhớ ra mình có lớp đạp xe lúc 6 giờ sáng hôm sau không?"
+    },
+    {
+      "id": "c3_mc_0341",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "question_cond3",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Which urgent care clinic ____ to last Sunday if your sprained thumb had gotten even more swollen overnight?",
+      "opts": [
+        "would you go",
+        "would you have gone",
+        "you would have gone",
+        "would you have went"
+      ],
+      "a": "B",
+      "exp": "Câu hỏi có từ để hỏi ở điều kiện loại 3 đảo 'would' trước chủ ngữ và giữ V3 chuẩn 'gone' (go – went – gone), không dùng 'went' → 'would you have gone'. Thực tế là ngón cái bị bong gân đã không sưng to thêm qua đêm nên người nghe không phải đến phòng khám cấp cứu nhanh hôm Chủ nhật.",
+      "trans": "Hôm Chủ nhật vừa rồi bạn sẽ đến phòng khám chăm sóc khẩn cấp nào nếu ngón tay cái bị bong gân sưng to hơn nữa sau một đêm?",
+      "tip": "Cụm 'urgent care' (/ˈɜːrdʒənt kɛr/) là khái niệm quen thuộc ở Mỹ chỉ phòng khám xử lý khẩn cấp (nhẹ hơn phòng cấp cứu ER bệnh viện); giữ nguyên âm cong lưỡi /ɜːr/ ở 'urgent'."
+    },
+    {
+      "id": "c3_mc_0342",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "question_cond3",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Who ____ your diabetic cat's evening insulin shot last Friday if your downstairs neighbor had stayed out of town?",
+      "opts": [
+        "would have given",
+        "would give",
+        "had given",
+        "would have gave"
+      ],
+      "a": "A",
+      "exp": "Khi 'Who' làm chủ ngữ của câu hỏi điều kiện loại 3, không cần đảo chủ ngữ giả: 'Who + would have + V3?' → 'Who would have given' (give – gave – given, không dùng 'gave'). Thực tế là người hàng xóm tầng dưới đã về kịp (không đi vắng) nên đã hỗ trợ tiêm insulin buổi tối cho chú mèo.",
+      "trans": "Thứ Sáu tuần trước ai sẽ tiêm mũi insulin buổi tối cho chú mèo bị tiểu đường của bạn nếu người hàng xóm tầng dưới vẫn đi vắng?"
+    },
+    {
+      "id": "c3_mc_0343",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "had_had",
+      "context": "family_friends",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Did your dad enjoy teaching the cousins to kayak in Phu Quoc?\nB: Yeah, once his headache faded! If he ____ an electrolyte bottle handy in the dry bag, he wouldn't have cut the first paddle short.",
+      "opts": [
+        "has had",
+        "would have had",
+        "had",
+        "had had"
+      ],
+      "a": "D",
+      "exp": "Với động từ chính 'have' (có) ở vế 'If' loại 3, ta ghép trợ động từ quá khứ hoàn thành 'had' + phân từ hai 'had' → 'had had' (hoàn toàn đúng ngữ pháp, không phải lặp từ thừa). Thực tế là bố đã không có sẵn chai nước điện giải trong túi chống nước nên đã phải rút ngắn lượt chèo đầu tiên.",
+      "trans": "A: Bố bạn có thích hướng dẫn mấy đứa em họ chèo kayak ở Phú Quốc không?\nB: Có chứ, sau khi hết đau đầu! Giá mà bố có sẵn một chai nước điện giải trong túi chống nước thì bố đã không phải rút ngắn lượt chèo đầu tiên rồi.",
+      "tip": "Từ 'bottle' (/ˈbɑːɾəl/, 2 âm tiết) trong tiếng Anh Mỹ đọc cặp 'tt' thành âm vỗ lưỡi /ɾ/ mềm; cụm 'had had' thường đọc nhẹ từ đầu (/həd ˈhæd/) hoặc rút gọn 'he'd had' (/hid ˈhæd/)."
+    },
+    {
+      "id": "c3_mc_0344",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "had_had",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "If I ____ a proper Greek yogurt parfait before stepping onto the tennis court yesterday morning, my blood sugar wouldn't have dipped during the second set.",
+      "opts": [
+        "had",
+        "would have",
+        "had had",
+        "have had"
+      ],
+      "a": "C",
+      "exp": "Động từ 'have' (mang nghĩa 'ăn') chia ở quá khứ hoàn thành trong vế 'If' loại 3 là 'had had' ('had' trợ động từ + 'had' là V3 của 'have'). Thực tế là sáng hôm qua tôi đã không ăn một ly sữa chua Hy Lạp đàng hoàng trước khi ra sân quần vợt nên đã bị tụt đường huyết ở set thứ hai.",
+      "trans": "Nếu sáng hôm qua tôi ăn một phần sữa chua Hy Lạp đàng hoàng trước khi bước ra sân quần vợt thì đường huyết của tôi đã không bị tụt trong set đấu thứ hai."
+    },
+    {
+      "id": "c3_mc_0345",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "had_had",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "If our remote team ____ a firmer no-messages-after-seven habit during last month's product launch, everyone would have slept far more deeply.",
+      "opts": [
+        "had had",
+        "had",
+        "would have had",
+        "was having"
+      ],
+      "a": "A",
+      "exp": "Trong mệnh đề 'If' của câu điều kiện loại 3, động từ 'have' (có thói quen) phải chia quá khứ hoàn thành thành 'had had' để khớp với mốc 'last month's product launch' và 'would have slept'. Thực tế là tháng trước nhóm làm từ xa đã không có thói quen nghiêm ngặt ngừng nhắn tin sau bảy giờ tối nên mọi người đều ngủ không sâu giấc.",
+      "trans": "Nếu nhóm làm việc từ xa của tụi mình có thói quen dứt khoát không nhắn tin sau bảy giờ tối trong đợt ra mắt sản phẩm tháng trước thì ai cũng đã ngủ sâu giấc hơn nhiều.",
+      "tip": "Từ 'habit' (/ˈhæbɪt/, 2 âm tiết) nhấn ở âm đầu với nguyên âm bẹt /æ/ và giữ âm /h/ rõ; 'slept' (/slɛpt/, 1 âm tiết) dùng nguyên âm ngắn /ɛ/."
+    },
+    {
+      "id": "c3_mc_0346",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "passive_cond3",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Look how dusty our dorm running track was after the construction!\nB: Luckily maintenance washed it down; otherwise, two dozen student runners ____ straight to the infirmary for allergy flare-ups.",
+      "opts": [
+        "would have sent",
+        "would have been sent",
+        "had been sent",
+        "would be sent"
+      ],
+      "a": "B",
+      "exp": "Ở đây 'otherwise' ẩn ý mệnh đề 'If maintenance hadn't washed it down'. Chủ ngữ 'two dozen student runners' chịu tác động (được đưa đến phòng y tế), nên cần dạng bị động điều kiện loại 3: 'would have been + V3' → 'would have been sent'. Thực tế là bộ phận bảo trì đã rửa sạch đường chạy nên không có sinh viên chạy bộ nào bị đưa tới phòng y tế.",
+      "trans": "A: Nhìn đường chạy ký túc xá hồi thi công xong bụi mù ghê!\nB: May mà bên bảo trì đã xịt rửa sạch sẽ; nếu không thì cả hai tá sinh viên chạy bộ đã bị đưa thẳng tới phòng y tế vì bùng phát dị ứng rồi."
+    },
+    {
+      "id": "c3_mc_0347",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "passive_cond3",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "If Sam's refrigerated insulin pen had lacked its pharmacy label at airport security, it ____ during the extra bag inspection.",
+      "opts": [
+        "might have been held",
+        "might have held",
+        "might be held",
+        "had been held"
+      ],
+      "a": "A",
+      "exp": "Chủ ngữ 'it' (bút tiêm insulin giữ lạnh) chịu hành động 'bị giữ lại', nên dùng bị động điều kiện loại 3 với sắc thái khả năng không chắc chắn 100%: 'might have been + V3' → 'might have been held' (hold – held – held). Thực tế là bút tiêm insulin của Sam có dán nhãn hiệu thuốc đầy đủ nên đã không bị giữ lại lúc kiểm tra túi bổ sung.",
+      "trans": "Nếu bút tiêm insulin giữ lạnh của Sam thiếu nhãn hiệu thuốc ở cửa an ninh sân bay thì có lẽ nó đã bị giữ lại trong lần kiểm tra hành lý bổ sung.",
+      "tip": "Từ 'refrigerated' (/rɪˈfrɪdʒəreɪɾəd/, 5 âm tiết) nhấn âm thứ hai '-fri-' và đọc 't' thành âm vỗ lưỡi /ɾ/; 'been' trong 'might have been' đọc ngắn là /bɪn/."
+    },
+    {
+      "id": "c3_mc_0348",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "inverted_had",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "____ for a proper gait scan at the running specialty store in Portland, she wouldn't have returned three pairs of ill-fitting trail shoes.",
+      "opts": [
+        "If had Tessa asked",
+        "Did Tessa ask",
+        "Would Tessa have asked",
+        "Had Tessa asked"
+      ],
+      "a": "D",
+      "exp": "Đảo ngữ điều kiện loại 3 bỏ 'if' và đưa 'Had' lên đầu câu: 'Had + S + V3' → 'Had Tessa asked' (= If Tessa had asked). Tuyệt đối không giữ cả 'If' lẫn đảo ngữ ('If had Tessa...'). Thực tế là Tessa đã không yêu cầu đo dáng chạy tại cửa hàng chuyên đồ chạy ở Portland nên đã phải trả lại ba đôi giày địa hình không vừa chân.",
+      "trans": "Nếu Tessa nhờ đo dáng chạy bài bản tại cửa hàng chuyên đồ chạy bộ ở Portland thì cô ấy đã không phải đổi trả ba đôi giày chạy địa hình không vừa."
+    },
+    {
+      "id": "c3_mc_0349",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "inverted_had",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "____ our refillable water bladders at the trailhead fountain before noon, our group would have dehydrated under Phoenix's dry glare.",
+      "opts": [
+        "Had not we topped off",
+        "If hadn't we topped off",
+        "Had we not topped off",
+        "Hadn't we topped off"
+      ],
+      "a": "C",
+      "exp": "Trong đảo ngữ phủ định của điều kiện loại 3, bắt buộc tách 'not' và đặt NGAY SAU chủ ngữ: 'Had + S + not + V3' → 'Had we not topped off' (không viết tắt 'Hadn't we...' hay ghép 'Had not we...' trong đảo ngữ loại 3). Thực tế là cả nhóm đã châm đầy túi nước ở vòi đầu đường mòn trước buổi trưa nên đã không bị mất nước dưới nắng hanh ở Phoenix.",
+      "trans": "Nếu trước trưa tụi mình không châm đầy mấy túi nước tái sử dụng tại vòi đầu đường mòn thì cả nhóm đã bị mất nước dưới cái nắng gay gắt ở Phoenix rồi.",
+      "tip": "Từ 'water' (/ˈwɔːɾər/ hoặc /ˈwɑːɾər/, 2 âm tiết) nổi tiếng với âm vỗ lưỡi /ɾ/ đặc trưng tiếng Anh Mỹ; 'fountain' (/ˈfaʊntən/) nhấn ở âm đầu."
+    },
+    {
+      "id": "c3_mc_0350",
+      "type": "mc",
+      "tag": "cond_3",
+      "subskill": "inverted_had",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: I'm amazed our puppy stayed so calm at Saturday's outdoor street fair!\nB: Right? ____ his collapsible silicone bowl and chew stick, we would have headed home before the acoustic band even started.",
+      "opts": [
+        "Hadn't we brought",
+        "Had we not brought",
+        "Didn't we bring",
+        "If we hadn't not brought"
+      ],
+      "a": "B",
+      "exp": "Đảo ngữ phủ định loại 3 chuẩn mực không viết tắt 'Hadn't' ở đầu câu mà đặt 'not' ngay sau chủ ngữ: 'Had we not brought' (bring – brought – brought). Thực tế là hai người đã mang theo bát silicon gấp gọn và que gặm cho chú cún nên đã không phải về nhà trước khi ban nhạc acoustic bắt đầu chơi.",
+      "trans": "A: Mình bất ngờ ghê vì bé cún nhà mình ngoan thế ở hội chợ đường phố hôm thứ Bảy!\nB: Đúng không? Nếu tụi mình không mang bát silicon gấp gọn và que gặm của nó theo thì chắc đã phải quay về trước cả khi ban nhạc acoustic kịp diễn."
     }
   ]
 }

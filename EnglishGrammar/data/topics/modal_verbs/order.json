@@ -7160,6 +7160,1279 @@
       "exp": "Suy luận phủ định chắc chắn ở hiện tại: 'Those gallery gates are locked, so + the statue courtyard + can't be + open'. Dùng 'can't' chứ KHÔNG dùng 'mustn't' để suy luận!",
       "trans": "Những cánh cổng phòng trưng bày đó đã khóa rồi, nên sân tượng không thể nào đang mở cửa được.",
       "tip": "Từ 'statue' (/ˈstætʃuː/, 2 âm tiết, bức tượng) đọc 'tu' thành /tʃuː/ với nguyên âm /æ/ mở ở âm đầu 'sta-'."
+    },
+    {
+      "id": "mod_order_0301",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "ability_can",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "plank",
+        "can",
+        "ninety",
+        "Owen",
+        "a",
+        "seconds",
+        "hold",
+        "for"
+      ],
+      "a": "Owen can hold a plank for ninety seconds.",
+      "altAnswers": [
+        "For ninety seconds, Owen can hold a plank."
+      ],
+      "exp": "Câu khẳng định diễn tả khả năng thể chất với 'can': Chủ ngữ ('Owen') + 'can' + V nguyên mẫu ('hold') + tân ngữ ('a plank') + cụm thời lượng ('for ninety seconds').",
+      "trans": "Owen có thể giữ tư thế plank trong chín mươi giây.",
+      "tip": "Từ 'seconds' (/ˈsɛkəndz/, 2 âm tiết, giây) dùng nguyên âm /ɛ/ gọn ở âm đầu và bật nhẹ cụm '-ndz' ở cuối."
+    },
+    {
+      "id": "mod_order_0302",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "inability_cant",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "sofa",
+        "beagle",
+        "can't",
+        "older",
+        "the",
+        "our",
+        "onto",
+        "jump"
+      ],
+      "a": "Our older beagle can't jump onto the sofa.",
+      "altAnswers": [
+        "The older beagle can't jump onto our sofa."
+      ],
+      "exp": "Trật tự câu phủ định khả năng: Cụm chủ ngữ ('Our older beagle') + 'can't' + V nguyên mẫu ('jump') + cụm giới từ chỉ hướng ('onto the sofa').",
+      "trans": "Chú chó beagle lớn tuổi nhà mình không thể nhảy lên ghế sô-pha được nữa."
+    },
+    {
+      "id": "mod_order_0303",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "advice_should",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "herbal",
+        "after",
+        "you",
+        "sip",
+        "dinners",
+        "should",
+        "heavy",
+        "tea"
+      ],
+      "a": "You should sip herbal tea after heavy dinners.",
+      "altAnswers": [
+        "After heavy dinners, you should sip herbal tea."
+      ],
+      "exp": "Câu khuyên với 'should': 'You should + sip + herbal tea + after heavy dinners'. Có thể đảo cụm thời gian 'After heavy dinners,' lên đầu câu.",
+      "trans": "Bạn nên nhấp trà thảo mộc sau những bữa tối nhiều đạm/nặng bụng.",
+      "tip": "Từ 'herbal' (/ˈɜːrbəl/, 2 âm tiết, thảo mộc) trong tiếng Anh Mỹ đọc CÂM chữ 'h' đầu tiên và giữ âm /ɜːr/ cong lưỡi rõ (khác Anh-Anh có bật /h/)."
+    },
+    {
+      "id": "mod_order_0304",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "advice_shouldnt",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "breaks",
+        "shouldn't",
+        "workers",
+        "lunch",
+        "remote",
+        "skip"
+      ],
+      "a": "Remote workers shouldn't skip lunch breaks.",
+      "exp": "Cụm chủ ngữ 'Remote workers' (tính từ 'remote' trước 'workers') + 'shouldn't' + V nguyên mẫu ('skip') + danh từ ghép 'lunch breaks'.",
+      "trans": "Nhân viên làm việc từ xa không nên bỏ giờ nghỉ trưa."
+    },
+    {
+      "id": "mod_order_0305",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "request_can",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "yoga",
+        "borrow",
+        "can",
+        "mat",
+        "I",
+        "spare",
+        "your",
+        "?"
+      ],
+      "a": "Can I borrow your spare yoga mat?",
+      "exp": "Câu hỏi xin phép với 'can': đảo 'Can' lên trước 'I' + V nguyên mẫu ('borrow') + cụm danh từ 'your spare yoga mat' (từ hạn định 'your' → tính từ 'spare' → 'yoga mat').",
+      "trans": "Mình có thể mượn tấm thảm yoga dự phòng của cậu không?",
+      "tip": "Từ 'borrow' (/ˈbɑːroʊ/, 2 âm tiết, mượn) nhấn âm đầu với nguyên âm /ɑː/ mở kiểu Mỹ và giữ âm /r/ cong lưỡi mềm."
+    },
+    {
+      "id": "mod_order_0306",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "obligation_must",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "carriers",
+        "small",
+        "must",
+        "inside",
+        "passengers",
+        "dogs",
+        "zipped",
+        "keep"
+      ],
+      "a": "Passengers must keep small dogs inside zipped carriers.",
+      "altAnswers": [
+        "Passengers must keep dogs inside small zipped carriers."
+      ],
+      "exp": "Quy định bắt buộc với 'must': 'Passengers + must keep + small dogs + inside zipped carriers'. Tính từ 'zipped' đứng ngay trước 'carriers'.",
+      "trans": "Hành khách phải giữ chó nhỏ bên trong túi vận chuyển đã kéo khóa."
+    },
+    {
+      "id": "mod_order_0307",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "polite_request",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "vitamin",
+        "unlock",
+        "could",
+        "the",
+        "cabinet",
+        "you",
+        "?"
+      ],
+      "a": "Could you unlock the vitamin cabinet?",
+      "exp": "Lời nhờ lịch sự tại hiệu thuốc: 'Could you + V nguyên mẫu (unlock) + tân ngữ (the vitamin cabinet)?'.",
+      "trans": "Bạn có thể mở khóa tủ vitamin giúp mình không?",
+      "tip": "Từ 'vitamin' (/ˈvaɪɾəmɪn/, 3 âm tiết) trong tiếng Anh Mỹ mở đầu bằng /vaɪ/ (khác Anh-Anh /ˈvɪt-/) và đọc 't' thành âm vỗ /ɾ/ mềm."
+    },
+    {
+      "id": "mod_order_0308",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "prohibition_mustnt",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "wet",
+        "run",
+        "pool",
+        "mustn't",
+        "near",
+        "swimmers",
+        "tiles"
+      ],
+      "a": "Swimmers mustn't run near wet pool tiles.",
+      "exp": "Nội quy cấm đoán ở hồ bơi: 'Swimmers + mustn't run + near wet pool tiles'. Danh từ phụ 'pool' đứng giữa tính từ 'wet' và danh từ chính 'tiles'.",
+      "trans": "Người bơi không được chạy gần gạch hồ bơi đang ướt."
+    },
+    {
+      "id": "mod_order_0309",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "possibility_may",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "high",
+        "may",
+        "afternoon",
+        "pollen",
+        "climb",
+        "this",
+        "counts"
+      ],
+      "a": "Pollen counts may climb high this afternoon.",
+      "altAnswers": [
+        "This afternoon, pollen counts may climb high."
+      ],
+      "exp": "Dự đoán khả năng với 'may': 'Pollen counts + may climb high + this afternoon'. Cụm thời gian 'This afternoon' có thể đặt đầu hoặc cuối câu.",
+      "trans": "Chỉ số phấn hoa có thể tăng cao vào chiều nay.",
+      "tip": "Từ 'climb' (/klaɪm/, 1 âm tiết, leo/tăng lên) có chữ 'b' cuối hoàn toàn câm—kết thúc bằng âm mũi /m/."
+    },
+    {
+      "id": "mod_order_0310",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "promise_will",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "earplugs",
+        "show",
+        "will",
+        "the",
+        "I",
+        "stadium",
+        "bring",
+        "for"
+      ],
+      "a": "I will bring earplugs for the stadium show.",
+      "altAnswers": [
+        "For the stadium show, I will bring earplugs."
+      ],
+      "exp": "Lời hứa với 'will': 'I + will bring + earplugs + for the stadium show'.",
+      "trans": "Mình sẽ mang nút tai cho buổi biểu diễn ở sân vận động."
+    },
+    {
+      "id": "mod_order_0311",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "teeth",
+        "brush",
+        "twice",
+        "have",
+        "we",
+        "weekly",
+        "Milo's",
+        "to"
+      ],
+      "a": "We have to brush Milo's teeth twice weekly.",
+      "altAnswers": [
+        "Twice weekly, we have to brush Milo's teeth."
+      ],
+      "exp": "Cấu trúc 'have to + V nguyên mẫu': 'We + have to brush + Milo's teeth + twice weekly'. Cụm tần suất 'twice weekly' có thể đặt cuối hoặc đầu câu.",
+      "trans": "Tụi mình phải đánh răng cho Milo hai lần mỗi tuần.",
+      "tip": "Từ 'teeth' (/tiːθ/, 1 âm tiết, hàm răng) giữ nguyên âm /iː/ dài và đặt đầu lưỡi nhẹ giữa hai hàm răng cho âm /θ/ vô thanh ở cuối."
+    },
+    {
+      "id": "mod_order_0312",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "permission_may",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "wheelchair",
+        "aunt",
+        "may",
+        "clinic",
+        "my",
+        "the",
+        "use",
+        "?"
+      ],
+      "a": "May my aunt use the clinic wheelchair?",
+      "exp": "Câu hỏi xin phép trang trọng: 'May + chủ ngữ (my aunt) + V nguyên mẫu (use) + tân ngữ (the clinic wheelchair)?'.",
+      "trans": "Dì của em có thể dùng xe lăn của phòng khám được không ạ?"
+    },
+    {
+      "id": "mod_order_0313",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "prohibition_mustnt",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "bones",
+        "cooked",
+        "toss",
+        "mustn't",
+        "dogs",
+        "guests",
+        "chicken",
+        "to"
+      ],
+      "a": "Guests mustn't toss cooked chicken bones to dogs.",
+      "exp": "Cảnh báo an toàn thú cưng dùng 'mustn't': 'Guests + mustn't toss + cooked chicken bones + to dogs' (xương gà nấu chín dễ vỡ mảnh gây hóc cho chó).",
+      "trans": "Khách không được ném xương gà đã nấu chín cho chó ăn.",
+      "tip": "Từ 'mustn't' (/ˈmʌsənt/, 2 âm tiết) đọc câm chữ 't' đầu tiên—lướt mượt từ /s/ sang /ənt/."
+    },
+    {
+      "id": "mod_order_0314",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "advice_should",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "wrists",
+        "video",
+        "should",
+        "calls",
+        "Nora",
+        "her",
+        "between",
+        "stretch"
+      ],
+      "a": "Nora should stretch her wrists between video calls.",
+      "altAnswers": [
+        "Between video calls, Nora should stretch her wrists."
+      ],
+      "exp": "Lời khuyên với 'should': 'Nora + should stretch + her wrists + between video calls'. Có thể đưa 'Between video calls,' lên đầu để nhấn mạnh thời điểm.",
+      "trans": "Nora nên giãn cổ tay giữa các cuộc gọi video."
+    },
+    {
+      "id": "mod_order_0315",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "helmets",
+        "dorm",
+        "wear",
+        "have",
+        "lanes",
+        "cyclists",
+        "to",
+        "near"
+      ],
+      "a": "Cyclists have to wear helmets near dorm lanes.",
+      "altAnswers": [
+        "Near dorm lanes, cyclists have to wear helmets."
+      ],
+      "exp": "Quy định đi xe đạp trong trường: 'Cyclists + have to wear + helmets + near dorm lanes'.",
+      "trans": "Người đi xe đạp phải đội mũ bảo hiểm gần các làn đường ký túc xá.",
+      "tip": "Từ 'helmets' (/ˈhɛlməts/, 2 âm tiết, mũ bảo hiểm) nhấn âm đầu 'hel-' với nguyên âm /ɛ/ gọn và giữ rõ cụm '-ts' ở cuối."
+    },
+    {
+      "id": "mod_order_0316",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "advice_should",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "carry-on",
+        "prescription",
+        "should",
+        "bags",
+        "travelers",
+        "in",
+        "medicine",
+        "pack"
+      ],
+      "a": "Travelers should pack prescription medicine in carry-on bags.",
+      "exp": "Lời khuyên khi bay: 'Travelers + should pack + prescription medicine + in carry-on bags' để tránh thất lạc thuốc nếu hành lý ký gửi đến trễ.",
+      "trans": "Hành khách nên để thuốc kê đơn trong hành lý xách tay."
+    },
+    {
+      "id": "mod_order_0317",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "padlocks",
+        "have",
+        "buy",
+        "don't",
+        "members",
+        "locker",
+        "to"
+      ],
+      "a": "Members don't have to buy locker padlocks.",
+      "exp": "Diễn tả không bắt buộc: 'Members + don't have to + buy + locker padlocks' (danh từ 'locker' bổ nghĩa cho 'padlocks').",
+      "trans": "Hội viên không cần phải mua ổ khóa tủ đồ.",
+      "tip": "Từ 'locker' (/ˈlɑːkər/, 2 âm tiết, tủ khóa) dùng nguyên âm /ɑː/ mở kiểu Mỹ ở âm đầu và kết thúc bằng /ər/ cong lưỡi."
+    },
+    {
+      "id": "mod_order_0318",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "ability_can",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "laps",
+        "without",
+        "can",
+        "freestyle",
+        "Linh",
+        "resting",
+        "ten",
+        "swim"
+      ],
+      "a": "Linh can swim ten freestyle laps without resting.",
+      "altAnswers": [
+        "Without resting, Linh can swim ten freestyle laps."
+      ],
+      "exp": "Khả năng hiện tại với 'can': 'Linh + can swim + ten freestyle laps + without resting' (sau giới từ 'without' là V-ing).",
+      "trans": "Linh có thể bơi mười vòng sải mà không cần nghỉ."
+    },
+    {
+      "id": "mod_order_0319",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "advice_shouldnt",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "creek",
+        "shouldn't",
+        "untreated",
+        "hikers",
+        "water",
+        "drink"
+      ],
+      "a": "Hikers shouldn't drink untreated creek water.",
+      "exp": "Lời khuyên phủ định: 'Hikers + shouldn't drink + untreated creek water' (tính từ 'untreated' đứng trước cụm danh từ 'creek water').",
+      "trans": "Người đi bộ đường dài không nên uống nước suối chưa qua xử lý.",
+      "tip": "Từ 'water' (/ˈwɔːɾər/ hoặc /ˈwɑːɾər/, 2 âm tiết) trong tiếng Anh Mỹ biến 't' thành âm vỗ /ɾ/ mềm và giữ /r/ cong lưỡi ở cuối."
+    },
+    {
+      "id": "mod_order_0320",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "wh_question",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "reusable",
+        "fill",
+        "where",
+        "bottles",
+        "can",
+        "water",
+        "fans",
+        "?"
+      ],
+      "a": "Where can fans fill reusable water bottles?",
+      "exp": "Câu hỏi Wh- với 'can': 'Where + can + chủ ngữ (fans) + V nguyên mẫu (fill) + tân ngữ (reusable water bottles)?'.",
+      "trans": "Người hâm mộ có thể rót đầy bình nước tái sử dụng ở đâu?"
+    },
+    {
+      "id": "mod_order_0321",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "inability_cant",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "bedroom",
+        "well",
+        "can't",
+        "cool",
+        "Huy",
+        "air",
+        "without",
+        "sleep"
+      ],
+      "a": "Huy can't sleep well without cool bedroom air.",
+      "altAnswers": [
+        "Without cool bedroom air, Huy can't sleep well."
+      ],
+      "exp": "Trạng từ 'well' đứng ngay sau động từ 'sleep': 'Huy + can't sleep well + without cool bedroom air'.",
+      "trans": "Huy không thể ngủ ngon nếu không có không khí phòng ngủ mát mẻ.",
+      "tip": "Từ 'can't' (/kænt/) giữ nguyên âm /æ/ mở và trọng âm mạnh; từ 'bedroom' (/ˈbɛdruːm/) đọc âm đầu 'bed-' với /ɛ/ gọn."
+    },
+    {
+      "id": "mod_order_0322",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "promise_will",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "pharmacy",
+        "up",
+        "refill",
+        "I'll",
+        "from",
+        "the",
+        "my",
+        "grandma's",
+        "pick"
+      ],
+      "a": "I'll pick up my grandma's refill from the pharmacy.",
+      "altAnswers": [
+        "I'll pick my grandma's refill up from the pharmacy."
+      ],
+      "exp": "Cụm động từ tách được 'pick up' có thể đứng liền ('pick up my grandma's refill') hoặc kẹp tân ngữ ở giữa ('pick my grandma's refill up').",
+      "trans": "Cháu sẽ đi lấy thuốc cấp lại cho bà ở hiệu thuốc."
+    },
+    {
+      "id": "mod_order_0323",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "past_ability_could",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "almonds",
+        "surgery",
+        "couldn't",
+        "crunchy",
+        "after",
+        "Mai",
+        "chew",
+        "wisdom-tooth"
+      ],
+      "a": "After wisdom-tooth surgery, Mai couldn't chew crunchy almonds.",
+      "altAnswers": [
+        "Mai couldn't chew crunchy almonds after wisdom-tooth surgery."
+      ],
+      "exp": "Khả năng phủ định trong quá khứ dùng 'couldn't + V nguyên mẫu': 'Mai couldn't chew crunchy almonds'. Cụm 'After wisdom-tooth surgery' đặt đầu hoặc cuối đều đúng.",
+      "trans": "Sau ca nhổ răng khôn, Mai không thể nhai hạt hạnh nhân giòn.",
+      "tip": "Từ 'couldn't' (/ˈkʊdənt/, 2 âm tiết) có chữ 'l' hoàn toàn câm; từ 'surgery' (/ˈsɜːrdʒəri/) giữ hai âm /r/ cong lưỡi."
+    },
+    {
+      "id": "mod_order_0324",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "desk",
+        "ergonomic",
+        "have",
+        "an",
+        "did",
+        "check",
+        "Omar",
+        "to",
+        "schedule",
+        "?"
+      ],
+      "a": "Did Omar have to schedule an ergonomic desk check?",
+      "exp": "Câu hỏi quá khứ với 'have to': 'Did + Omar + have to (giữ nguyên mẫu!) + schedule + an ergonomic desk check?'.",
+      "trans": "Omar có phải đặt lịch kiểm tra bàn làm việc công thái học không?"
+    },
+    {
+      "id": "mod_order_0325",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "had_better",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "screens",
+        "better",
+        "turn",
+        "midnight",
+        "you",
+        "off",
+        "had",
+        "before",
+        "bright"
+      ],
+      "a": "You had better turn off bright screens before midnight.",
+      "altAnswers": [
+        "You had better turn bright screens off before midnight.",
+        "Before midnight, you had better turn off bright screens.",
+        "Before midnight, you had better turn bright screens off."
+      ],
+      "exp": "Cấu trúc 'had better + V nguyên mẫu': 'You had better turn off bright screens before midnight'. Cụm 'turn off' tách được và 'before midnight' có thể đảo lên đầu câu.",
+      "trans": "Cậu nên tắt các màn hình sáng trước nửa đêm.",
+      "tip": "Từ 'better' (/ˈbɛɾər/, 2 âm tiết) dùng nguyên âm /ɛ/ gọn ở âm đầu, biến 'tt' thành âm vỗ /ɾ/ mềm và giữ /r/ cong lưỡi ở cuối."
+    },
+    {
+      "id": "mod_order_0326",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "be_able_to",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "kennel",
+        "able",
+        "rest",
+        "will",
+        "quiet",
+        "Luna",
+        "to",
+        "the",
+        "be",
+        "inside",
+        "?"
+      ],
+      "a": "Will Luna be able to rest inside the quiet kennel?",
+      "exp": "Câu hỏi khả năng ở tương lai: 'Will + chủ ngữ (Luna) + be able to + V nguyên mẫu (rest) + inside the quiet kennel?'.",
+      "trans": "Bé Luna sẽ có thể nghỉ ngơi bên trong chuồng yên tĩnh chứ?"
+    },
+    {
+      "id": "mod_order_0327",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "polite_request",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "probiotics",
+        "expiration",
+        "mind",
+        "these",
+        "would",
+        "on",
+        "the",
+        "date",
+        "checking",
+        "you",
+        "?"
+      ],
+      "a": "Would you mind checking the expiration date on these probiotics?",
+      "exp": "Lời nhờ lịch sự 'Would you mind + V-ing...?': 'Would you mind + checking + the expiration date + on these probiotics?'.",
+      "trans": "Bạn có phiền kiểm tra hạn sử dụng trên hộp men vi sinh này giúp mình không?",
+      "tip": "Từ 'checking' (/ˈtʃɛkɪŋ/, 2 âm tiết) dùng nguyên âm /ɛ/ gọn ở âm đầu và bật rõ âm /tʃ/."
+    },
+    {
+      "id": "mod_order_0328",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "had_better",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "rowing",
+        "shoulders",
+        "up",
+        "had",
+        "warm",
+        "we",
+        "our",
+        "before",
+        "better"
+      ],
+      "a": "We had better warm up our shoulders before rowing.",
+      "altAnswers": [
+        "We had better warm our shoulders up before rowing.",
+        "Before rowing, we had better warm up our shoulders.",
+        "Before rowing, we had better warm our shoulders up."
+      ],
+      "exp": "Cảnh báo/khuyên mạnh trước khi tập: 'We had better + warm up + our shoulders + before rowing'. Cụm động từ 'warm up' có thể tách tân ngữ và 'before rowing' có thể đưa lên đầu.",
+      "trans": "Tụi mình nên khởi động kỹ vai trước khi chèo thuyền."
+    },
+    {
+      "id": "mod_order_0329",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "prohibition_mustnt",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "tents",
+        "scented",
+        "mustn't",
+        "unlocked",
+        "overnight",
+        "campers",
+        "toothpaste",
+        "inside",
+        "leave"
+      ],
+      "a": "Campers mustn't leave scented toothpaste inside unlocked tents overnight.",
+      "altAnswers": [
+        "Overnight, campers mustn't leave scented toothpaste inside unlocked tents.",
+        "Campers mustn't leave scented toothpaste overnight inside unlocked tents."
+      ],
+      "exp": "Quy tắc an toàn cắm trại tránh thú hoang: 'Campers + mustn't leave + scented toothpaste + inside unlocked tents + overnight'.",
+      "trans": "Người cắm trại không được để kem đánh răng có mùi thơm trong lều không khóa qua đêm.",
+      "tip": "Từ 'scented' (/ˈsɛntɪd/, 2 âm tiết, có mùi thơm) dùng nguyên âm /ɛ/ gọn; khi nói nhanh người Mỹ thường lướt 't' sau 'n' rất nhẹ (/ˈsɛnɪd/)."
+    },
+    {
+      "id": "mod_order_0330",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "would_rather",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "midnight",
+        "loud",
+        "not",
+        "series",
+        "Chloe",
+        "past",
+        "action",
+        "binge",
+        "would",
+        "rather"
+      ],
+      "a": "Chloe would rather not binge loud action series past midnight.",
+      "altAnswers": [
+        "Past midnight, Chloe would rather not binge loud action series."
+      ],
+      "exp": "Phủ định của 'would rather' đặt 'not' ngay SAU 'rather' và trước V nguyên mẫu ('would rather not binge').",
+      "trans": "Chloe thà không cày phim hành động ồn ào quá nửa đêm."
+    },
+    {
+      "id": "mod_order_0331",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "deduction_must_cant",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "allergies",
+        "morning",
+        "sneezed",
+        "so",
+        "Tuan",
+        "have",
+        "must",
+        "he",
+        "all",
+        "has"
+      ],
+      "a": "Tuan has sneezed all morning, so he must have allergies.",
+      "exp": "Suy luận logic chắc chắn ở hiện tại: mệnh đề bằng chứng 'Tuan has sneezed all morning,' + 'so + he must have allergies'.",
+      "trans": "Tuấn đã hắt hơi cả buổi sáng, nên chắc hẳn cậu ấy bị dị ứng.",
+      "tip": "Từ 'allergies' (/ˈælərdʒiz/, 3 âm tiết, bệnh dị ứng) nhấn âm đầu với /æ/ mở, giữ /ər/ cong lưỡi ở giữa và kết thúc bằng /z/ rung."
+    },
+    {
+      "id": "mod_order_0332",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "driving",
+        "take",
+        "have",
+        "doesn't",
+        "pills",
+        "dad",
+        "before",
+        "allergy",
+        "to",
+        "my"
+      ],
+      "a": "My dad doesn't have to take allergy pills before driving.",
+      "altAnswers": [
+        "Before driving, my dad doesn't have to take allergy pills."
+      ],
+      "exp": "Phủ định ngôi ba số ít của 'have to': 'My dad + doesn't have to + take + allergy pills + before driving' (sau 'doesn't' giữ 'have' nguyên mẫu).",
+      "trans": "Bố mình không cần phải uống thuốc dị ứng trước khi lái xe."
+    },
+    {
+      "id": "mod_order_0333",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "possibility_may",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "cravings",
+        "curb",
+        "coconut",
+        "your",
+        "chilled",
+        "might",
+        "sugar",
+        "water",
+        "afternoon"
+      ],
+      "a": "Chilled coconut water might curb your afternoon sugar cravings.",
+      "exp": "Khả năng nhẹ nhàng với 'might': 'Chilled coconut water + might curb + your afternoon sugar cravings'.",
+      "trans": "Nước dừa ướp lạnh có thể làm dịu cơn thèm đường buổi chiều của bạn.",
+      "tip": "Từ 'curb' (/kɜːrb/, 1 âm tiết, kiềm chế/làm dịu) giữ nguyên âm /ɜːr/ cong lưỡi rõ và khép môi nhẹ ở âm cuối /b/."
+    },
+    {
+      "id": "mod_order_0334",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "had_better",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "evening",
+        "dim",
+        "not",
+        "at",
+        "you",
+        "spreadsheets",
+        "better",
+        "all",
+        "squint",
+        "had"
+      ],
+      "a": "You had better not squint at dim spreadsheets all evening.",
+      "exp": "Phủ định của 'had better': 'You + had better not + squint at + dim spreadsheets + all evening'.",
+      "trans": "Bạn tốt nhất đừng nheo mắt nhìn bảng tính tối mờ cả buổi tối."
+    },
+    {
+      "id": "mod_order_0335",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "past_ability_could",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "field",
+        "sprint",
+        "school",
+        "could",
+        "back",
+        "the",
+        "Phuc",
+        "high",
+        "across",
+        "in"
+      ],
+      "a": "Back in high school, Phuc could sprint across the field.",
+      "altAnswers": [
+        "Phuc could sprint across the field back in high school."
+      ],
+      "exp": "Khả năng trong quá khứ: cụm thời gian 'Back in high school,' + 'Phuc could sprint across the field' (có thể đảo vị trí cụm thời gian).",
+      "trans": "Hồi cấp ba, Phúc có thể chạy nước rút băng qua sân vận động.",
+      "tip": "Từ 'could' (/kʊd/, 1 âm tiết) có chữ 'l' hoàn toàn câm và nguyên âm /ʊ/ ngắn gọn (KHÔNG kéo dài thành /kuːd/)."
+    },
+    {
+      "id": "mod_order_0336",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "vaccine",
+        "terrier",
+        "have",
+        "rabies",
+        "did",
+        "check",
+        "your",
+        "a",
+        "pass",
+        "to",
+        "?"
+      ],
+      "a": "Did your terrier have to pass a rabies vaccine check?",
+      "exp": "Câu hỏi quá khứ với 'have to': 'Did + your terrier + have to + pass + a rabies vaccine check?'.",
+      "trans": "Chú chó sục nhà cậu có phải vượt qua bước kiểm tra vắc-xin phòng dại không?"
+    },
+    {
+      "id": "mod_order_0337",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "be_able_to",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "shampoo",
+        "able",
+        "refill",
+        "will",
+        "pet",
+        "shoppers",
+        "to",
+        "biodegradable",
+        "soon",
+        "be"
+      ],
+      "a": "Soon shoppers will be able to refill biodegradable pet shampoo.",
+      "altAnswers": [
+        "Shoppers will soon be able to refill biodegradable pet shampoo.",
+        "Shoppers will be able to refill biodegradable pet shampoo soon."
+      ],
+      "exp": "Khả năng ở tương lai dùng 'will be able to + V nguyên mẫu'. Trạng từ 'soon' có thể đứng đầu câu, ngay sau 'will', hoặc ở cuối câu.",
+      "trans": "Chẳng bao lâu nữa khách mua hàng sẽ có thể chiết thêm sữa tắm thú cưng phân hủy sinh học.",
+      "tip": "Từ 'pet' (/pɛt/, 1 âm tiết, thú cưng) đọc nguyên âm /ɛ/ gọn (khác 'pat' /pæt/ mở rộng miệng)."
+    },
+    {
+      "id": "mod_order_0338",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "polite_request",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "stretch",
+        "therapist",
+        "demonstrate",
+        "again",
+        "could",
+        "hip",
+        "the",
+        "daily",
+        "that",
+        "physical",
+        "?"
+      ],
+      "a": "Could the physical therapist demonstrate that daily hip stretch again?",
+      "altAnswers": [
+        "Could that physical therapist demonstrate the daily hip stretch again?"
+      ],
+      "exp": "Câu nhờ lịch sự ở phòng trị liệu: 'Could + the physical therapist + demonstrate + that daily hip stretch + again?'.",
+      "trans": "Chuyên viên vật lý trị liệu có thể làm mẫu lại động tác giãn hông hằng ngày đó không?"
+    },
+    {
+      "id": "mod_order_0339",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "wh_question",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "heatwave",
+        "leave",
+        "early",
+        "a",
+        "how",
+        "humid",
+        "joggers",
+        "during",
+        "should",
+        "?"
+      ],
+      "a": "How early should joggers leave during a humid heatwave?",
+      "exp": "Câu hỏi 'How + trạng từ' với 'should': 'How early + should + joggers + leave + during a humid heatwave?'.",
+      "trans": "Người chạy bộ nên xuất phát sớm cỡ nào trong đợt nắng nóng ẩm?",
+      "tip": "Từ 'early' (/ˈɜːrli/, 2 âm tiết, sớm) giữ nguyên âm /ɜːr/ cong lưỡi ở âm đầu nhấn trọng âm."
+    },
+    {
+      "id": "mod_order_0340",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "ability_can",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "stretching",
+        "audiobooks",
+        "while",
+        "can",
+        "wireless",
+        "Naomi",
+        "enjoy",
+        "headphones",
+        "with"
+      ],
+      "a": "With wireless headphones, Naomi can enjoy audiobooks while stretching.",
+      "altAnswers": [
+        "Naomi can enjoy audiobooks while stretching with wireless headphones.",
+        "Naomi can enjoy audiobooks with wireless headphones while stretching.",
+        "While stretching, Naomi can enjoy audiobooks with wireless headphones."
+      ],
+      "exp": "Khả năng kết hợp hai hoạt động: 'Naomi can enjoy audiobooks' cùng hai cụm bổ ngữ 'with wireless headphones' và 'while stretching' có thể đổi vị trí linh hoạt.",
+      "trans": "Với tai nghe không dây, Naomi có thể thưởng thức sách nói trong lúc giãn cơ."
+    },
+    {
+      "id": "mod_order_0341",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "box",
+        "have",
+        "litter",
+        "didn't",
+        "clean",
+        "Amber",
+        "cat",
+        "the",
+        "to",
+        "yesterday"
+      ],
+      "a": "Yesterday Amber didn't have to clean the cat litter box.",
+      "altAnswers": [
+        "Amber didn't have to clean the cat litter box yesterday."
+      ],
+      "exp": "Không cần làm gì trong quá khứ: 'Amber + didn't have to + clean + the cat litter box' kèm 'yesterday' ở đầu hoặc cuối câu.",
+      "trans": "Hôm qua Amber không phải dọn khay cát vệ sinh cho mèo.",
+      "tip": "Từ 'litter' (/ˈlɪɾər/, 2 âm tiết, cát vệ sinh/rác nhỏ) biến 'tt' thành âm vỗ /ɾ/ mềm kiểu Mỹ và giữ /r/ cong lưỡi ở cuối."
+    },
+    {
+      "id": "mod_order_0342",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "deduction_must_cant",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "nauseous",
+        "dinner",
+        "devoured",
+        "so",
+        "puppy",
+        "be",
+        "can't",
+        "he",
+        "his",
+        "our",
+        "just"
+      ],
+      "a": "Our puppy just devoured his dinner, so he can't be nauseous.",
+      "altAnswers": [
+        "His puppy just devoured our dinner, so he can't be nauseous."
+      ],
+      "exp": "Suy luận phủ định chắc chắn ở hiện tại: 'Our puppy just devoured his dinner,' + 'so + he can't be nauseous'.",
+      "trans": "Chú cún nhà mình vừa ăn sạch bữa tối rồi, nên bé không thể nào đang buồn nôn được."
+    },
+    {
+      "id": "mod_order_0343",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "should_have",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "bed",
+        "ordered",
+        "have",
+        "before",
+        "we",
+        "salty",
+        "shouldn't",
+        "right",
+        "nachos"
+      ],
+      "a": "We shouldn't have ordered salty nachos right before bed.",
+      "altAnswers": [
+        "Right before bed, we shouldn't have ordered salty nachos."
+      ],
+      "exp": "Tiếc nuối việc đã làm trong quá khứ: 'We + shouldn't have + V3/ed (ordered) + salty nachos + right before bed'.",
+      "trans": "Đáng lẽ tụi mình không nên gọi bánh nachos mặn ngay trước giờ đi ngủ.",
+      "tip": "Từ 'bed' (/bɛd/, 1 âm tiết) dùng nguyên âm /ɛ/ gọn (khác 'bad' /bæd/); 'shouldn't' (/ˈʃʊdənt/) có chữ 'l' câm."
+    },
+    {
+      "id": "mod_order_0344",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "should_have",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "ago",
+        "adjusted",
+        "have",
+        "chair",
+        "Kevin",
+        "weeks",
+        "should",
+        "office",
+        "his"
+      ],
+      "a": "Kevin should have adjusted his office chair weeks ago.",
+      "altAnswers": [
+        "Weeks ago, Kevin should have adjusted his office chair."
+      ],
+      "exp": "Tiếc nuối việc đáng lẽ nên làm sớm hơn: 'Kevin + should have + adjusted + his office chair + weeks ago'.",
+      "trans": "Đáng lẽ Kevin nên chỉnh lại ghế văn phòng của anh ấy từ nhiều tuần trước."
+    },
+    {
+      "id": "mod_order_0345",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "deduction_must_cant",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "asleep",
+        "stays",
+        "light",
+        "fallen",
+        "so",
+        "dorm",
+        "must",
+        "Quynh's",
+        "she",
+        "off",
+        "have"
+      ],
+      "a": "Quynh's dorm light stays off, so she must have fallen asleep.",
+      "exp": "Suy luận khẳng định chắc chắn về chuyện đã xảy ra: 'Quynh's dorm light stays off, so + she must have + V3 (fallen) + asleep'.",
+      "trans": "Đèn phòng ký túc xá của Quỳnh vẫn tắt, nên chắc hẳn cậu ấy đã ngủ rồi.",
+      "tip": "Cụm 'must have' khi nói nhanh kiểu Mỹ thường nối gọn thành /ˈmʌstəv/ ('must've fallen'), lướt nhẹ chữ 'h'."
+    },
+    {
+      "id": "mod_order_0346",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "should_have",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "flight",
+        "packed",
+        "have",
+        "compression",
+        "you",
+        "red-eye",
+        "should",
+        "that",
+        "for",
+        "socks"
+      ],
+      "a": "You should have packed compression socks for that red-eye flight.",
+      "altAnswers": [
+        "For that red-eye flight, you should have packed compression socks."
+      ],
+      "exp": "Khuyên muộn/tiếc nuối: 'You + should have + packed + compression socks + for that red-eye flight' (chuyến bay đêm).",
+      "trans": "Đáng lẽ cậu nên mang theo tất nén y khoa cho chuyến bay đêm đó."
+    },
+    {
+      "id": "mod_order_0347",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "be_able_to",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "comfortably",
+        "insoles",
+        "been",
+        "has",
+        "since",
+        "to",
+        "Vy",
+        "stand",
+        "switching",
+        "able"
+      ],
+      "a": "Since switching insoles, Vy has been able to stand comfortably.",
+      "altAnswers": [
+        "Vy has been able to stand comfortably since switching insoles."
+      ],
+      "exp": "Khả năng ở hiện tại hoàn thành dùng 'has been able to + V nguyên mẫu' (không dùng 'has could'). Cụm 'Since switching insoles' có thể đặt đầu hoặc cuối câu.",
+      "trans": "Từ khi đổi miếng lót giày, Vy đã có thể đứng một cách thoải mái.",
+      "tip": "Từ 'comfortably' (/ˈkʌmftərbli/ hoặc /ˈkʌmfərtəbli/) trong tiếng Anh Mỹ thường được nuốt gọn còn 3 âm tiết nhấn ở 'com-' (/kʌm/)."
+    },
+    {
+      "id": "mod_order_0348",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "deduction_must_cant",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "aching",
+        "half",
+        "yesterday",
+        "ran",
+        "so",
+        "Ethan",
+        "calves",
+        "must",
+        "his",
+        "marathon",
+        "a",
+        "be"
+      ],
+      "a": "Ethan ran a half marathon yesterday, so his calves must be aching.",
+      "altAnswers": [
+        "Yesterday Ethan ran a half marathon, so his calves must be aching."
+      ],
+      "exp": "Suy luận chắc chắn đang diễn ra ở hiện tại dùng 'must be + V-ing' ('must be aching') sau vế nguyên nhân 'Ethan ran a half marathon yesterday, so...'.",
+      "trans": "Hôm qua Ethan đã chạy bán marathon, nên hẳn bây giờ bắp chân anh ấy đang đau nhức lắm."
+    },
+    {
+      "id": "mod_order_0349",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "had_better",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "rim",
+        "wild",
+        "not",
+        "along",
+        "hikers",
+        "canyon",
+        "better",
+        "the",
+        "squirrels",
+        "feed",
+        "had"
+      ],
+      "a": "Hikers had better not feed wild squirrels along the canyon rim.",
+      "altAnswers": [
+        "Along the canyon rim, hikers had better not feed wild squirrels."
+      ],
+      "exp": "Cảnh báo mạnh phủ định: 'Hikers + had better not + feed + wild squirrels + along the canyon rim'.",
+      "trans": "Người leo núi tốt nhất không được cho sóc hoang ăn dọc theo mép hẻm núi.",
+      "tip": "Từ 'squirrels' (/skwɜːrəlz/, loài sóc) trong tiếng Anh Mỹ đọc gọn với nguyên âm /ɜːr/ cong lưỡi sâu, nghe gần như 1 âm tiết kéo dài."
+    },
+    {
+      "id": "mod_order_0350",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "should_have",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "limits",
+        "cranked",
+        "have",
+        "volume",
+        "Megan",
+        "safe",
+        "shouldn't",
+        "past",
+        "earbuds",
+        "her"
+      ],
+      "a": "Megan shouldn't have cranked her earbuds past safe volume limits.",
+      "exp": "Phê bình/tiếc nuối hành động quá khứ: 'Megan + shouldn't have + cranked + her earbuds + past safe volume limits'.",
+      "trans": "Đáng lẽ Megan không nên vặn tai nghe vượt quá mức âm lượng an toàn.",
+      "tip": "Từ 'earbuds' (/ˈɪrbʌdz/, 2 âm tiết, tai nghe nhét tai) giữ âm /ɪr/ cong lưỡi rõ ở âm đầu và bật nhẹ /dz/ ở cuối."
     }
   ]
 }

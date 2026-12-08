@@ -7165,6 +7165,1207 @@
       "exp": "Đại từ quan hệ sở hữu 'whose' nối 'photographer' với danh từ 'walking tours' (nhiếp ảnh gia CÓ các tour đi bộ khám phá những con hẻm ẩn mình). Tính từ 'local' có thể bổ nghĩa cho 'photographer', 'walking tours' hoặc 'alleys'.",
       "trans": "Tụi mình thuê một nhiếp ảnh gia địa phương có các tour đi bộ khám phá những con hẻm ẩn mình.",
       "tip": "Từ 'photographer' (nhiếp ảnh gia) đọc /fəˈtɑːɡrəfər/ (4 âm tiết, nhấn âm hai, giữ rõ hai âm /r/ kiểu Mỹ)."
+    },
+    {
+      "id": "pos_order_0301",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_adj",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "checklist",
+        "and",
+        "sunlight",
+        "my",
+        "includes",
+        "flossing",
+        "morning"
+      ],
+      "a": "My morning checklist includes flossing and sunlight.",
+      "altAnswers": [
+        "My morning checklist includes sunlight and flossing.",
+        "My checklist includes flossing and morning sunlight.",
+        "My checklist includes morning sunlight and flossing.",
+        "My checklist includes morning flossing and sunlight.",
+        "My checklist includes sunlight and morning flossing."
+      ],
+      "exp": "Tính từ sở hữu 'my' đứng đầu cụm danh từ chủ ngữ 'My morning checklist'. Hai danh từ nối bằng 'and' ('flossing' và 'sunlight') có thể đổi chỗ cho nhau, và 'morning' có thể bổ nghĩa cho 'checklist', 'flossing' hoặc 'sunlight'.",
+      "trans": "Danh sách việc làm buổi sáng của tôi gồm dùng chỉ nha khoa và đón nắng.",
+      "tip": "Từ 'checklist' (danh sách kiểm tra) đọc /ˈtʃɛklɪst/ (2 âm tiết, nhấn âm đầu, nguyên âm /ɛ/ ngắn rõ)."
+    },
+    {
+      "id": "pos_order_0302",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_pronoun",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "theirs",
+        "canvas",
+        "that",
+        "hammock",
+        "is",
+        "striped"
+      ],
+      "a": "That striped canvas hammock is theirs.",
+      "exp": "Đại từ sở hữu 'theirs' (của họ) đứng độc lập sau động từ 'is' cuối câu (không có danh từ theo sau). Trong cụm danh từ, tính từ hoa văn 'striped' đứng trước chất liệu 'canvas'.",
+      "trans": "Chiếc võng vải bạt kẻ sọc kia là của họ.",
+      "tip": "Từ 'theirs' (của họ) đọc /ðɛrz/ (1 âm tiết, nguyên âm /ɛ/, giữ rõ âm /r/ Mỹ rồi nối sang /z/)."
+    },
+    {
+      "id": "pos_order_0303",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "singular_s",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "water",
+        "saucer",
+        "holds",
+        "our",
+        "cool",
+        "poodle's",
+        "steel"
+      ],
+      "a": "Our poodle's steel saucer holds cool water.",
+      "altAnswers": [
+        "Our poodle's cool steel saucer holds water."
+      ],
+      "exp": "Sở hữu cách số ít 'Our poodle's' đứng trước cụm danh từ 'steel saucer' (đĩa thép của chú chó poodle nhà mình). Tính từ 'cool' có thể bổ nghĩa cho 'water' hoặc cho 'steel saucer'.",
+      "trans": "Chiếc đĩa thép của chú chó poodle nhà mình đựng nước mát.",
+      "tip": "Từ 'water' theo giọng Mỹ đọc /ˈwɔːɾər/ (chữ 't' bật âm vỗ flap /ɾ/ nhẹ và giữ rõ âm /r/ cuối)."
+    },
+    {
+      "id": "pos_order_0304",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "homophone_trap",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "streak",
+        "app",
+        "its",
+        "posture",
+        "tracks",
+        "the",
+        "weekly"
+      ],
+      "a": "The posture app tracks its weekly streak.",
+      "exp": "Tính từ sở hữu 'its' (không có dấu nháy đơn) đứng trước cụm danh từ 'weekly streak' (chuỗi ngày duy trì theo tuần của ứng dụng nhắc tư thế).",
+      "trans": "Ứng dụng nhắc tư thế theo dõi chuỗi thành tích hằng tuần của nó."
+    },
+    {
+      "id": "pos_order_0305",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "whose_q",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "rope",
+        "gray",
+        "is",
+        "whose",
+        "missing",
+        "jump",
+        "?"
+      ],
+      "a": "Whose gray jump rope is missing?",
+      "exp": "Câu hỏi sở hữu mở đầu bằng 'Whose' đi thẳng với cụm danh từ 'gray jump rope' (dây nhảy màu xám của ai), theo sau là 'is missing?'.",
+      "trans": "Sợi dây nhảy màu xám của ai đang bị thất lạc vậy?",
+      "tip": "Từ 'whose' (của ai) đọc /huːz/ (âm 'w' câm, khép bằng âm /z/ rung nhẹ)."
+    },
+    {
+      "id": "pos_order_0306",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_adj",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "motion",
+        "herbal",
+        "holds",
+        "our",
+        "drops",
+        "carry-on"
+      ],
+      "a": "Our carry-on holds herbal motion drops.",
+      "exp": "Tính từ sở hữu 'Our' đứng trước danh từ 'carry-on' (hành lý xách tay của chúng tôi). Sau động từ 'holds' là cụm tân ngữ 'herbal motion drops' (thuốc nhỏ thảo dược chống say tàu xe).",
+      "trans": "Hành lý xách tay của tụi mình có đựng lọ thuốc nhỏ thảo dược chống say xe.",
+      "tip": "Trong tiếng Mỹ, 'herbal' (thảo dược) có chữ 'h' câm và đọc /ˈɜːrbəl/ (nhấn âm đầu, âm rhotic /ɜːr/ rõ)."
+    },
+    {
+      "id": "pos_order_0307",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "irreg_plural_s",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "sunscreen",
+        "gentle",
+        "pharmacy",
+        "sells",
+        "children's",
+        "this"
+      ],
+      "a": "This pharmacy sells gentle children's sunscreen.",
+      "altAnswers": [
+        "This pharmacy sells children's gentle sunscreen."
+      ],
+      "exp": "Danh từ số nhiều bất quy tắc 'children' thêm ''s' tạo thành 'children's' (kem chống nắng dịu nhẹ cho trẻ em). Tính từ 'gentle' có thể đứng trước hoặc sau 'children's'.",
+      "trans": "Hiệu thuốc này bán kem chống nắng dịu nhẹ dành cho trẻ em.",
+      "tip": "Từ 'gentle' (dịu nhẹ) đọc /ˈdʒɛntəl/ (2 âm tiết, nhấn âm đầu, nguyên âm /ɛ/ rõ)."
+    },
+    {
+      "id": "pos_order_0308",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_pronoun",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "hers",
+        "foam",
+        "that",
+        "roller",
+        "lavender",
+        "is",
+        "heavy"
+      ],
+      "a": "That heavy lavender foam roller is hers.",
+      "exp": "Đại từ sở hữu 'hers' (của cô ấy, không có dấu nháy đơn) đứng cuối câu sau 'is'. Trật tự tính từ tự nhiên là trọng lượng 'heavy' trước màu sắc 'lavender', rồi đến danh từ ghép 'foam roller' (ống lăn giãn cơ).",
+      "trans": "Ống lăn giãn cơ màu tím oải hương nặng kia là của cô ấy.",
+      "tip": "Từ 'heavy' (nặng) đọc /ˈhɛvi/ (nguyên âm /ɛ/ ngắn, nhấn âm đầu), còn 'hers' đọc /hɜːrz/."
+    },
+    {
+      "id": "pos_order_0309",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "singular_s",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "leaves",
+        "chasing",
+        "husky",
+        "Duc's",
+        "fall",
+        "loves"
+      ],
+      "a": "Duc's husky loves chasing fall leaves.",
+      "exp": "Tên riêng số ít 'Duc' thêm ''s' đứng trước 'husky' làm chủ ngữ ('chú chó husky của Đức'), theo sau là cấu trúc 'love + V-ing' ('loves chasing fall leaves').",
+      "trans": "Chú chó husky của Đức rất thích đuổi theo lá mùa thu."
+    },
+    {
+      "id": "pos_order_0310",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_adj",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "calves",
+        "before",
+        "stretched",
+        "dancers",
+        "rehearsal",
+        "their"
+      ],
+      "a": "Dancers stretched their calves before rehearsal.",
+      "altAnswers": [
+        "Before rehearsal, dancers stretched their calves."
+      ],
+      "exp": "Tính từ sở hữu 'their' đứng trước 'calves' (bắp chân của họ). Cụm thời gian 'before rehearsal' có thể đặt ở cuối câu hoặc đảo lên đầu câu.",
+      "trans": "Các vũ công giãn cơ bắp chân của họ trước buổi tổng duyệt.",
+      "tip": "Từ 'stretched' (đã giãn cơ) đọc /strɛtʃt/ (1 âm tiết, nguyên âm /ɛ/, đuôi '-ed' đọc /t/ vô thanh sau /tʃ/)."
+    },
+    {
+      "id": "pos_order_0311",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_own",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "carafe",
+        "own",
+        "refill",
+        "I",
+        "glass",
+        "my"
+      ],
+      "a": "I refill my own glass carafe.",
+      "exp": "Cấu trúc nhấn mạnh sở hữu riêng là 'my + own + cụm danh từ' → 'my own glass carafe' (bình nước thủy tinh của riêng tôi).",
+      "trans": "Tôi tự châm đầy bình nước thủy tinh của riêng mình."
+    },
+    {
+      "id": "pos_order_0312",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "whose_q",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "yard",
+        "spotted",
+        "whose",
+        "into",
+        "escaped",
+        "our",
+        "rabbit",
+        "?"
+      ],
+      "a": "Whose spotted rabbit escaped into our yard?",
+      "exp": "Câu hỏi sở hữu mở đầu bằng 'Whose' + cụm danh từ 'spotted rabbit' (chú thỏ đốm của ai), làm chủ ngữ trực tiếp trước động từ 'escaped into our yard?'.",
+      "trans": "Chú thỏ đốm của ai đã sổng vào sân nhà mình thế?"
+    },
+    {
+      "id": "pos_order_0313",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_pronoun",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "ours",
+        "bowls",
+        "those",
+        "protein",
+        "are",
+        "matcha",
+        "cold"
+      ],
+      "a": "Those cold matcha protein bowls are ours.",
+      "exp": "Đại từ sở hữu 'ours' (của chúng tôi, không có dấu nháy đơn) đứng độc lập cuối câu sau 'are'. Trật tự tính từ chuẩn: nhiệt độ 'cold' đứng trước vị 'matcha' và danh từ ghép 'protein bowls'.",
+      "trans": "Những tô protein vị matcha lạnh kia là của tụi mình.",
+      "tip": "Từ 'ours' đọc /aʊərz/ (hoặc gọn /ɑːrz/ trong giọng Mỹ nhanh), luôn giữ âm /r/ trước /z/."
+    },
+    {
+      "id": "pos_order_0314",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_adj",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "pillow",
+        "adjusts",
+        "hourly",
+        "Elena",
+        "lumbar",
+        "her"
+      ],
+      "a": "Elena adjusts her lumbar pillow hourly.",
+      "altAnswers": [
+        "Hourly, Elena adjusts her lumbar pillow."
+      ],
+      "exp": "Tính từ sở hữu 'her' đứng trước 'lumbar pillow' (gối tựa thắt lưng của cô ấy). Trạng từ tần suất 'hourly' thường đặt cuối câu và cũng có thể đặt đầu câu để nhấn mạnh.",
+      "trans": "Elena chỉnh lại gối tựa thắt lưng của cô ấy mỗi giờ."
+    },
+    {
+      "id": "pos_order_0315",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "homophone_trap",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "card",
+        "inside",
+        "your",
+        "please",
+        "clinic",
+        "bring"
+      ],
+      "a": "Please bring your clinic card inside.",
+      "altAnswers": [
+        "Bring your clinic card inside, please."
+      ],
+      "exp": "Câu mệnh lệnh lịch sự bắt đầu bằng 'Please' (hoặc đặt 'please' ở cuối câu). Tính từ sở hữu 'your' đứng ngay trước cụm danh từ 'clinic card' (thẻ phòng khám của bạn).",
+      "trans": "Vui lòng mang thẻ phòng khám của bạn vào bên trong."
+    },
+    {
+      "id": "pos_order_0316",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "plural_s_apos",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "strapped",
+        "poles",
+        "both",
+        "trekking",
+        "hikers'",
+        "keep"
+      ],
+      "a": "Keep both hikers' trekking poles strapped.",
+      "exp": "'Both hikers'' là sở hữu cách số nhiều (của cả hai người đi bộ đường dài), đứng trước tân ngữ 'trekking poles' trong mẫu 'keep + O + tính từ/phân từ' ('strapped' = buộc chặt).",
+      "trans": "Hãy giữ gậy leo núi của cả hai người đi bộ đường dài được buộc chặt.",
+      "tip": "Từ 'trekking' (đi bộ đường dài) đọc /ˈtrɛkɪŋ/ (2 âm tiết, nhấn âm đầu, nguyên âm /ɛ/ ngắn)."
+    },
+    {
+      "id": "pos_order_0317",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_pronoun",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "yours",
+        "cycling",
+        "padded",
+        "are",
+        "gloves",
+        "those",
+        "?"
+      ],
+      "a": "Are those padded cycling gloves yours?",
+      "exp": "Câu hỏi Yes/No đảo động từ 'Are' lên đầu trước chủ ngữ 'those padded cycling gloves', và đại từ sở hữu 'yours' (của bạn) đứng độc lập ở cuối câu.",
+      "trans": "Đôi găng tay đạp xe có đệm kia có phải của bạn không?"
+    },
+    {
+      "id": "pos_order_0318",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "irreg_plural_s",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "sauna",
+        "six",
+        "men's",
+        "at",
+        "the",
+        "opens",
+        "steam"
+      ],
+      "a": "The men's steam sauna opens at six.",
+      "altAnswers": [
+        "At six, the men's steam sauna opens."
+      ],
+      "exp": "Danh từ số nhiều bất quy tắc 'men' thêm ''s' tạo thành 'men's' (phòng xông hơi ướt nam). Cụm giờ 'at six' có thể đứng cuối câu hoặc đảo lên đầu câu.",
+      "trans": "Phòng xông hơi ướt nam mở cửa lúc sáu giờ.",
+      "tip": "Từ 'men's' đọc /mɛnz/ (nguyên âm /ɛ/ ngắn, đuôi '-s' đọc thành âm /z/ rung nhẹ)."
+    },
+    {
+      "id": "pos_order_0319",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "homophone_trap",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "shut",
+        "tents",
+        "their",
+        "campers",
+        "insulated",
+        "zipped"
+      ],
+      "a": "Campers zipped their insulated tents shut.",
+      "exp": "Tính từ sở hữu 'their' đứng trước cụm danh từ 'insulated tents' (những chiếc lều cách nhiệt của họ) trong cấu trúc 'zip + O + shut' (kéo khóa kín lại).",
+      "trans": "Những người cắm trại kéo khóa kín những chiếc lều cách nhiệt của họ.",
+      "tip": "Từ 'tents' (những chiếc lều) đọc /tɛnts/ (nguyên âm /ɛ/, kết thúc gọn bằng cụm /nts/)."
+    },
+    {
+      "id": "pos_order_0320",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "singular_s",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "prize",
+        "spaniel",
+        "my",
+        "agility",
+        "won",
+        "the",
+        "cousin's"
+      ],
+      "a": "My cousin's spaniel won the agility prize.",
+      "exp": "Sở hữu cách số ít 'My cousin's' đứng trước 'spaniel' (chú chó spaniel của anh/chị họ tôi), theo sau là động từ 'won' và tân ngữ 'the agility prize'.",
+      "trans": "Chú chó spaniel của anh họ tôi đã giành giải vượt chướng ngại vật.",
+      "tip": "Từ 'cousin's' đọc /ˈkʌzɪnz/ (2 âm tiết, nhấn âm đầu, hai âm /z/ rung rõ ở giữa và cuối)."
+    },
+    {
+      "id": "pos_order_0321",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "whose_q",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "sink",
+        "floss",
+        "near",
+        "is",
+        "the",
+        "whose",
+        "dental",
+        "?"
+      ],
+      "a": "Whose dental floss is near the sink?",
+      "exp": "Từ để hỏi sở hữu 'Whose' gắn trực tiếp với cụm danh từ 'dental floss' (chỉ nha khoa của ai), theo sau là 'is near the sink?'.",
+      "trans": "Cuộn chỉ nha khoa của ai ở gần bồn rửa mặt thế?",
+      "tip": "Từ 'dental' (nha khoa) đọc /ˈdɛntəl/ (2 âm tiết, nhấn âm đầu, nguyên âm /ɛ/ ngắn rõ)."
+    },
+    {
+      "id": "pos_order_0322",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_own",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "patch",
+        "own",
+        "herb",
+        "Grandpa",
+        "medicinal",
+        "tends",
+        "his"
+      ],
+      "a": "Grandpa tends his own medicinal herb patch.",
+      "exp": "Cụm sở hữu nhấn mạnh 'his own' đứng ngay trước cụm danh từ 'medicinal herb patch' (luống thảo dược chữa bệnh của riêng ông).",
+      "trans": "Ông nội chăm sóc luống thảo dược của riêng ông."
+    },
+    {
+      "id": "pos_order_0323",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "plural_s_apos",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "cups",
+        "cyclists'",
+        "stacked",
+        "reusable",
+        "the",
+        "both",
+        "cafe",
+        "smoothie"
+      ],
+      "a": "The cafe stacked both cyclists' reusable smoothie cups.",
+      "exp": "Sở hữu cách số nhiều 'both cyclists'' (của cả hai người đi xe đạp) đứng trước cụm danh từ 'reusable smoothie cups' (ly sinh tố tái sử dụng).",
+      "trans": "Quán cà phê đã xếp chồng ly sinh tố tái sử dụng của cả hai người đi xe đạp.",
+      "tip": "Từ 'cyclists'' đọc /ˈsaɪklɪsts/ (2 âm tiết, nhấn âm đầu, đuôi '-s' vô thanh sau /t/)."
+    },
+    {
+      "id": "pos_order_0324",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "ending_s_name",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "calls",
+        "concrete",
+        "Travis's",
+        "during",
+        "softens",
+        "mat",
+        "afternoon",
+        "standing"
+      ],
+      "a": "During afternoon calls, Travis's standing mat softens concrete.",
+      "altAnswers": [
+        "Travis's standing mat softens concrete during afternoon calls."
+      ],
+      "exp": "Tên riêng tận cùng bằng '-s' ('Travis') thêm ''s' thành 'Travis's', đứng trước 'standing mat' (thảm đứng chống mỏi của Travis). Cụm 'during afternoon calls' có thể đặt cuối hoặc đầu câu.",
+      "trans": "Tấm thảm đứng của Travis giúp nền bê tông êm chân hơn trong các cuộc gọi buổi chiều.",
+      "tip": "Dạng sở hữu 'Travis's' đọc /ˈtrævɪsɪz/ (3 âm tiết, nhấn âm đầu, bật thêm vần /ɪz/ ở cuối)."
+    },
+    {
+      "id": "pos_order_0325",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "standalone_place",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "doctor's",
+        "shuttle",
+        "straight",
+        "the",
+        "Vy",
+        "to",
+        "the",
+        "rode"
+      ],
+      "a": "Vy rode the shuttle straight to the doctor's.",
+      "exp": "Sở hữu cách đứng độc lập 'the doctor's' (= the doctor's office — phòng khám bác sĩ) đi sau giới từ 'to' ('straight to the doctor's' = đi thẳng tới phòng khám).",
+      "trans": "Vy bắt xe trung chuyển đi thẳng tới phòng khám bác sĩ."
+    },
+    {
+      "id": "pos_order_0326",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "time_duration",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "sickness",
+        "rest",
+        "three",
+        "Huy",
+        "after",
+        "days'",
+        "altitude",
+        "took"
+      ],
+      "a": "Huy took three days' rest after altitude sickness.",
+      "altAnswers": [
+        "After altitude sickness, Huy took three days' rest."
+      ],
+      "exp": "Cụm sở hữu chỉ khoảng thời gian số nhiều 'three days' rest' (ba ngày nghỉ ngơi) làm tân ngữ của 'took'. Cụm 'after altitude sickness' có thể đảo lên đầu câu.",
+      "trans": "Huy nghỉ ngơi ba ngày sau khi bị say độ cao.",
+      "tip": "Từ 'rest' (nghỉ ngơi) đọc /rɛst/ (nguyên âm /ɛ/ ngắn, kết thúc bằng cụm /st/), còn 'days'' đọc /deɪz/."
+    },
+    {
+      "id": "pos_order_0327",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "double_poss",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "sweaters",
+        "of",
+        "teammate",
+        "mine",
+        "hand-knitted",
+        "sells",
+        "a",
+        "dog"
+      ],
+      "a": "A teammate of mine sells hand-knitted dog sweaters.",
+      "exp": "Cấu trúc sở hữu kép 'A teammate of mine' (một đồng đội của tôi) làm chủ ngữ, theo sau là động từ 'sells' và tân ngữ 'hand-knitted dog sweaters'.",
+      "trans": "Một đồng đội của tôi bán áo len đan tay cho chó.",
+      "tip": "Từ 'sweaters' (những chiếc áo len) đọc /ˈswɛɾərz/ (nguyên âm /ɛ/, chữ 't' bật flap /ɾ/, giữ rõ /r/ rồi nối sang /z/)."
+    },
+    {
+      "id": "pos_order_0328",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "plural_s_apos",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "schedules",
+        "all",
+        "receptionist",
+        "five",
+        "morning",
+        "the",
+        "organized",
+        "instructors'"
+      ],
+      "a": "The receptionist organized all five instructors' morning schedules.",
+      "altAnswers": [
+        "The morning receptionist organized all five instructors' schedules.",
+        "The receptionist organized all five morning instructors' schedules."
+      ],
+      "exp": "Sở hữu cách số nhiều 'all five instructors'' (của cả năm huấn luyện viên) đứng trước 'schedules'. Danh từ định ngữ 'morning' có thể bổ nghĩa cho 'schedules', 'receptionist' hoặc 'instructors'.",
+      "trans": "Nhân viên lễ tân đã sắp xếp lịch buổi sáng của cả năm huấn luyện viên.",
+      "tip": "Từ 'schedules' theo giọng Mỹ đọc /ˈskɛdʒuːlz/ (mở đầu bằng /sk/ chứ không phải /ʃ/ kiểu Anh, nguyên âm /ɛ/ rõ)."
+    },
+    {
+      "id": "pos_order_0329",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "singular_s",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "moss",
+        "map",
+        "about",
+        "ranger's",
+        "this",
+        "warns",
+        "slippery",
+        "park",
+        "trail"
+      ],
+      "a": "This park ranger's trail map warns about slippery moss.",
+      "exp": "Sở hữu cách số ít 'This park ranger's' đứng trước cụm danh từ 'trail map' (bản đồ đường mòn của nhân viên kiểm lâm này), theo sau là 'warns about slippery moss'.",
+      "trans": "Bản đồ đường mòn của nhân viên kiểm lâm này cảnh báo về rêu trơn trượt."
+    },
+    {
+      "id": "pos_order_0330",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "inanimate_of",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "lawn",
+        "the",
+        "marked",
+        "yoga",
+        "volunteers",
+        "of",
+        "center",
+        "the"
+      ],
+      "a": "Volunteers marked the center of the yoga lawn.",
+      "exp": "Dùng cấu trúc 'the + bộ phận/vị trí + of + the + vật' cho danh từ vô tri: 'the center of the yoga lawn' (trung tâm của bãi cỏ tập yoga).",
+      "trans": "Các tình nguyện viên đã đánh dấu khu vực trung tâm của bãi cỏ tập yoga.",
+      "tip": "Từ 'center' (trung tâm — chính tả Mỹ) đọc /ˈsɛntər/ (hoặc gọn /ˈsɛnər/, nhấn âm đầu, nguyên âm /ɛ/ và âm /r/ cuối)."
+    },
+    {
+      "id": "pos_order_0331",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "ending_s_name",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "caffeine",
+        "o'clock",
+        "habit",
+        "Tess's",
+        "two",
+        "avoids",
+        "after",
+        "bedtime"
+      ],
+      "a": "After two o'clock, Tess's bedtime habit avoids caffeine.",
+      "altAnswers": [
+        "Tess's bedtime habit avoids caffeine after two o'clock."
+      ],
+      "exp": "Tên riêng tận cùng bằng '-ss' ('Tess') giữ nguyên rồi thêm ''s': 'Tess's bedtime habit' (thói quen ngủ của Tess). Cụm thời gian 'after two o'clock' có thể đặt đầu hoặc cuối câu.",
+      "trans": "Thói quen chuẩn bị đi ngủ của Tess là tránh caffeine sau hai giờ chiều.",
+      "tip": "Dạng sở hữu 'Tess's' đọc /ˈtɛsɪz/ (2 âm tiết, nguyên âm /ɛ/ ngắn, bật thêm vần /ɪz/ rõ sau âm /s/)."
+    },
+    {
+      "id": "pos_order_0332",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "joint_separate",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "baskets",
+        "adopted",
+        "Nora",
+        "sleeps",
+        "Bao's",
+        "wicker",
+        "and",
+        "inside",
+        "kitten"
+      ],
+      "a": "Nora and Bao's adopted kitten sleeps inside wicker baskets.",
+      "exp": "Sở hữu chung một chú mèo con ('adopted kitten' số ít): chỉ gắn ''s' vào tên đứng sau trong cặp 'Nora and Bao's'. Động từ 'sleeps' chia số ít khớp với 'kitten'.",
+      "trans": "Chú mèo con nhận nuôi chung của Nora và Bảo thích ngủ trong những chiếc giỏ mây."
+    },
+    {
+      "id": "pos_order_0333",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_adj",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "bottles",
+        "electrolyte",
+        "their",
+        "refill",
+        "with",
+        "joggers",
+        "local",
+        "water",
+        "insulated"
+      ],
+      "a": "Local joggers refill their insulated bottles with electrolyte water.",
+      "exp": "Tính từ sở hữu 'their' đứng trước cụm danh từ 'insulated bottles' khớp với chủ ngữ số nhiều 'Local joggers', theo sau là 'with electrolyte water' (bằng nước điện giải).",
+      "trans": "Những người chạy bộ địa phương châm đầy bình giữ nhiệt của họ bằng nước điện giải.",
+      "tip": "Từ 'bottles' (những chiếc bình) trong tiếng Mỹ đọc /ˈbɑːɾəlz/ (chữ 'tt' bật flap /ɾ/, đuôi '-s' đọc /z/ rung)."
+    },
+    {
+      "id": "pos_order_0334",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "poss_pronoun",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "theirs",
+        "logged",
+        "minutes",
+        "team",
+        "than",
+        "fewer",
+        "my",
+        "wellness"
+      ],
+      "a": "My team logged fewer wellness minutes than theirs.",
+      "exp": "Trong phép so sánh 'fewer wellness minutes than theirs', đại từ sở hữu 'theirs' thay cho 'their team' để tránh lặp từ, đứng độc lập cuối câu.",
+      "trans": "Nhóm của tôi ghi nhận ít phút vận động sức khỏe hơn nhóm của họ.",
+      "tip": "Từ 'wellness' đọc /ˈwɛlnəs/ (2 âm tiết, nhấn âm đầu, nguyên âm /ɛ/ ngắn rõ)."
+    },
+    {
+      "id": "pos_order_0335",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "double_poss",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "puppies",
+        "of",
+        "fosters",
+        "shelter",
+        "a",
+        "ours",
+        "roommate",
+        "timid"
+      ],
+      "a": "A roommate of ours fosters timid shelter puppies.",
+      "exp": "Cấu trúc sở hữu kép 'A roommate of ours' (một bạn cùng phòng của chúng tôi) làm chủ ngữ số ít, theo sau là động từ 'fosters' và tân ngữ 'timid shelter puppies'.",
+      "trans": "Một bạn cùng phòng của tụi mình nhận chăm sóc tạm những chú cún nhút nhát ở trạm cứu hộ.",
+      "tip": "Từ 'shelter' (trạm cứu hộ) đọc /ˈʃɛltər/ (2 âm tiết, nhấn âm đầu, nguyên âm /ɛ/ và âm /r/ cuối rõ)."
+    },
+    {
+      "id": "pos_order_0336",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "whose_q",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "outside",
+        "pillow",
+        "did",
+        "whose",
+        "staff",
+        "fell",
+        "neck",
+        "check",
+        "?"
+      ],
+      "a": "Did staff check whose neck pillow fell outside?",
+      "exp": "Trong câu hỏi gián tiếp lồng sau 'Did staff check', mệnh đề sở hữu giữ trật tự xuôi: 'whose neck pillow + fell outside?'.",
+      "trans": "Nhân viên đã kiểm tra xem gối kê cổ của ai bị rơi bên ngoài chưa?",
+      "tip": "Từ 'check' đọc /tʃɛk/ và 'neck' đọc /nɛk/ — cả hai đều mang nguyên âm /ɛ/ ngắn, gọn kiểu Mỹ."
+    },
+    {
+      "id": "pos_order_0337",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "irreg_plural_s",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "joggers",
+        "pairs",
+        "hemmed",
+        "women's",
+        "the",
+        "two",
+        "of",
+        "tailor"
+      ],
+      "a": "The tailor hemmed two pairs of women's joggers.",
+      "exp": "Danh từ số nhiều bất quy tắc 'women' thêm ''s' thành 'women's' (quần jogger nữ), đứng trong cụm định lượng 'two pairs of women's joggers'.",
+      "trans": "Thợ may đã lên gấu cho hai chiếc quần jogger nữ.",
+      "tip": "Từ 'hemmed' (lên gấu quần) đọc /hɛmd/ (1 âm tiết, nguyên âm /ɛ/, đuôi '-ed' đọc /d/ sau âm mũi /m/)."
+    },
+    {
+      "id": "pos_order_0338",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "standalone_place",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "vet's",
+        "tablets",
+        "Nga",
+        "at",
+        "chewable",
+        "bought",
+        "the",
+        "heartworm"
+      ],
+      "a": "Nga bought chewable heartworm tablets at the vet's.",
+      "altAnswers": [
+        "At the vet's, Nga bought chewable heartworm tablets."
+      ],
+      "exp": "Sở hữu cách độc lập 'at the vet's' (= tại phòng khám thú y) có thể đặt cuối câu hoặc đảo lên đầu câu để nhấn mạnh địa điểm.",
+      "trans": "Nga đã mua viên nhai phòng giun tim cho thú cưng ở phòng khám thú y.",
+      "tip": "Từ 'vet's' đọc /vɛts/ (1 âm tiết, nguyên âm /ɛ/ ngắn, kết thúc bằng cụm /ts/ vô thanh)."
+    },
+    {
+      "id": "pos_order_0339",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "plural_s_apos",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "layers",
+        "four",
+        "soaked",
+        "campers'",
+        "rain",
+        "base",
+        "all",
+        "wool"
+      ],
+      "a": "Rain soaked all four campers' wool base layers.",
+      "exp": "Sở hữu cách số nhiều 'all four campers'' (của cả bốn người cắm trại) bổ nghĩa cho cụm danh từ 'wool base layers' (áo quần giữ nhiệt lớp trong bằng len).",
+      "trans": "Mưa làm ướt sũng lớp đồ giữ nhiệt bằng len của cả bốn người cắm trại."
+    },
+    {
+      "id": "pos_order_0340",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "ending_s_name",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "Oregon",
+        "runners",
+        "follows",
+        "Miles's",
+        "across",
+        "marathon",
+        "trail",
+        "documentary"
+      ],
+      "a": "Across Oregon, Miles's trail documentary follows marathon runners.",
+      "altAnswers": [
+        "Miles's trail documentary follows marathon runners across Oregon.",
+        "Across Oregon, Miles's marathon documentary follows trail runners.",
+        "Miles's marathon documentary follows trail runners across Oregon."
+      ],
+      "exp": "Tên riêng tận cùng bằng '-s' ('Miles') thêm ''s' thành 'Miles's'. Hai danh từ định ngữ 'trail' và 'marathon' có thể hoán đổi vị trí giữa 'documentary' và 'runners'; cụm 'across Oregon' cũng có thể đảo lên đầu câu.",
+      "trans": "Phim tài liệu đường mòn của Miles theo chân các vận động viên marathon khắp bang Oregon.",
+      "tip": "Dạng sở hữu 'Miles's' đọc /ˈmaɪlzɪz/ (2 âm tiết, nhấn âm đầu, bật thêm vần /ɪz/ sau âm /z/)."
+    },
+    {
+      "id": "pos_order_0341",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "time_duration",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "fatigue",
+        "walking",
+        "minutes'",
+        "even",
+        "lifts",
+        "twenty",
+        "stubborn",
+        "brisk"
+      ],
+      "a": "Even twenty minutes' brisk walking lifts stubborn fatigue.",
+      "exp": "Cụm sở hữu chỉ thời lượng số nhiều 'twenty minutes' brisk walking' (hai mươi phút đi bộ nhanh) làm chủ ngữ số ít nên động từ chia 'lifts'.",
+      "trans": "Ngay cả hai mươi phút đi bộ nhanh cũng xua tan cơn mệt mỏi dai dẳng."
+    },
+    {
+      "id": "pos_order_0342",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "homophone_trap",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "cushions",
+        "mouse",
+        "buried",
+        "its",
+        "the",
+        "under",
+        "favorite",
+        "tabby",
+        "catnip"
+      ],
+      "a": "The tabby buried its favorite catnip mouse under cushions.",
+      "altAnswers": [
+        "Under cushions, the tabby buried its favorite catnip mouse."
+      ],
+      "exp": "Tính từ sở hữu 'its' (không có dấu nháy đơn) đi trước 'favorite catnip mouse' (chuột đồ chơi cỏ bạc hà yêu thích của chú mèo mướp). Cụm vị trí 'under cushions' có thể đặt đầu hoặc cuối câu.",
+      "trans": "Chú mèo mướp giấu con chuột cỏ bạc hà yêu thích của nó dưới những chiếc gối tựa.",
+      "tip": "Từ 'buried' (đã giấu/chôn) đọc /ˈbɛrid/ (nhấn âm đầu, chữ 'u' đọc thành /ɛ/ chứ không phải /ʌ/ hay /uː/!)."
+    },
+    {
+      "id": "pos_order_0343",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "inanimate_of",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "protein",
+        "bottle",
+        "of",
+        "before",
+        "tighten",
+        "the",
+        "shaker",
+        "mixing",
+        "spout",
+        "the"
+      ],
+      "a": "Tighten the spout of the shaker bottle before mixing protein.",
+      "altAnswers": [
+        "Before mixing protein, tighten the spout of the shaker bottle.",
+        "Tighten the spout of the protein shaker bottle before mixing.",
+        "Before mixing, tighten the spout of the protein shaker bottle."
+      ],
+      "exp": "Với bộ phận của đồ vật vô tri, dùng 'the + bộ phận + of + the + vật' → 'the spout of the shaker bottle' (vòi nắp của bình lắc). Danh từ 'protein' có thể làm tân ngữ của 'mixing' hoặc bổ nghĩa cho 'shaker bottle', và cụm 'before mixing...' có thể đặt đầu hoặc cuối câu.",
+      "trans": "Hãy vặn chặt vòi nắp của bình lắc trước khi pha bột protein."
+    },
+    {
+      "id": "pos_order_0344",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "compound_poss",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "workday",
+        "pills",
+        "else's",
+        "never",
+        "during",
+        "someone",
+        "hectic",
+        "a",
+        "allergy",
+        "swallow"
+      ],
+      "a": "Never swallow someone else's allergy pills during a hectic workday.",
+      "altAnswers": [
+        "During a hectic workday, never swallow someone else's allergy pills."
+      ],
+      "exp": "Trong cụm đại từ ghép sở hữu, ''s' luôn đặt ở cuối: 'someone else's' (của người khác), đứng trước 'allergy pills'. Cụm thời gian 'during a hectic workday' có thể đặt đầu hoặc cuối câu.",
+      "trans": "Đừng bao giờ uống thuốc dị ứng của người khác trong một ngày làm việc bận rộn.",
+      "tip": "Từ 'hectic' (bận rộn/cuồng quay) đọc /ˈhɛktɪk/ (2 âm tiết, nhấn âm đầu, nguyên âm /ɛ/ rõ)."
+    },
+    {
+      "id": "pos_order_0345",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "double_poss",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "downtown",
+        "drills",
+        "of",
+        "Lam's",
+        "a",
+        "teaches",
+        "breathing",
+        "Professor",
+        "outdoor",
+        "colleague"
+      ],
+      "a": "A colleague of Professor Lam's teaches outdoor breathing drills downtown.",
+      "altAnswers": [
+        "Downtown, a colleague of Professor Lam's teaches outdoor breathing drills."
+      ],
+      "exp": "Cấu trúc sở hữu kép dùng với tên riêng: 'A colleague of Professor Lam's' (một đồng nghiệp của Giáo sư Lâm), bắt buộc có ''s' ở tên riêng sau 'of'.",
+      "trans": "Một đồng nghiệp của Giáo sư Lâm dạy các bài tập hít thở ngoài trời ở khu trung tâm.",
+      "tip": "Từ 'Professor' đọc /prəˈfɛsər/ (3 âm tiết, nhấn âm hai, nguyên âm /ɛ/ và hai âm /r/ kiểu Mỹ rõ)."
+    },
+    {
+      "id": "pos_order_0346",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "time_duration",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "overseas",
+        "rehab",
+        "weeks'",
+        "surgeons",
+        "before",
+        "four",
+        "flew",
+        "gentle",
+        "required",
+        "Kiet"
+      ],
+      "a": "Surgeons required four weeks' gentle rehab before Kiet flew overseas.",
+      "altAnswers": [
+        "Before Kiet flew overseas, surgeons required four weeks' gentle rehab."
+      ],
+      "exp": "Cụm thời lượng sở hữu số nhiều 'four weeks' gentle rehab' (bốn tuần phục hồi chức năng nhẹ nhàng) dùng dấu nháy đơn sau '-s'. Mệnh đề 'before Kiet flew overseas' có thể đảo lên đầu câu.",
+      "trans": "Các bác sĩ phẫu thuật yêu cầu bốn tuần phục hồi nhẹ nhàng trước khi Kiệt bay ra nước ngoài."
+    },
+    {
+      "id": "pos_order_0347",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "joint_separate",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "bottles",
+        "separate",
+        "Chi's",
+        "labeled",
+        "clinic",
+        "Owen's",
+        "the",
+        "two",
+        "vitamin",
+        "and"
+      ],
+      "a": "The clinic labeled Owen's and Chi's two separate vitamin bottles.",
+      "altAnswers": [
+        "The clinic labeled Chi's and Owen's two separate vitamin bottles."
+      ],
+      "exp": "Sở hữu riêng hai lọ vitamin ('two separate vitamin bottles'): CẢ HAI tên riêng đều gắn ''s' ('Owen's and Chi's'), và thứ tự hai tên có thể hoán đổi.",
+      "trans": "Phòng khám đã dán nhãn cho hai lọ vitamin riêng biệt của Owen và của Chi.",
+      "tip": "Từ 'vitamin' trong tiếng Anh Mỹ thường đọc /ˈvaɪɾəmɪn/ (âm đầu /vaɪ/, chữ 't' bật flap /ɾ/ nhẹ)."
+    },
+    {
+      "id": "pos_order_0348",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "compound_poss",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "workout",
+        "kettlebell",
+        "my",
+        "after",
+        "sister-in-law's",
+        "I",
+        "patio",
+        "copper",
+        "washed",
+        "Thursday's"
+      ],
+      "a": "I washed my sister-in-law's copper kettlebell after Thursday's patio workout.",
+      "altAnswers": [
+        "After Thursday's patio workout, I washed my sister-in-law's copper kettlebell."
+      ],
+      "exp": "Danh từ ghép có gạch nối gắn ''s' ở từ cuối cùng: 'my sister-in-law's copper kettlebell' (tạ ấm bằng đồng của chị dâu tôi). Cụm thời gian 'after Thursday's patio workout' có thể đặt đầu hoặc cuối câu.",
+      "trans": "Tôi đã rửa sạch quả tạ ấm bằng đồng của chị dâu sau buổi tập ngoài hiên hôm thứ Năm.",
+      "tip": "Từ 'kettlebell' (tạ ấm) theo giọng Mỹ đọc /ˈkɛɾəlbɛl/ (3 âm tiết, hai nguyên âm /ɛ/ và cụm 'tt' bật flap /ɾ/)."
+    },
+    {
+      "id": "pos_order_0349",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "joint_separate",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "pads",
+        "separate",
+        "Thao's",
+        "dampened",
+        "fog",
+        "Gabe's",
+        "nylon",
+        "two",
+        "sleeping",
+        "and"
+      ],
+      "a": "Fog dampened Gabe's and Thao's two separate nylon sleeping pads.",
+      "altAnswers": [
+        "Fog dampened Thao's and Gabe's two separate nylon sleeping pads."
+      ],
+      "exp": "Hai tấm đệm ngủ riêng biệt ('two separate nylon sleeping pads') nên CẢ HAI tên đều mang ''s': 'Gabe's and Thao's' (có thể đảo vị trí hai tên).",
+      "trans": "Sương mù làm ẩm hai tấm đệm ngủ ni-lông riêng biệt của Gabe và của Thảo."
+    },
+    {
+      "id": "pos_order_0350",
+      "type": "order",
+      "tag": "possessive",
+      "subskill": "homophone_trap",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "viral",
+        "songs",
+        "coach",
+        "went",
+        "whose",
+        "we",
+        "quirky",
+        "marathon",
+        "a",
+        "recovery",
+        "cheered"
+      ],
+      "a": "We cheered a marathon coach whose quirky recovery songs went viral.",
+      "altAnswers": [
+        "We cheered a quirky marathon coach whose recovery songs went viral."
+      ],
+      "exp": "Đại từ quan hệ sở hữu 'whose' nối 'marathon coach' với 'recovery songs' (huấn luyện viên marathon CÓ những bài hát hồi phục độc đáo gây sốt). Tính từ 'quirky' có thể bổ nghĩa cho 'recovery songs' hoặc 'marathon coach'.",
+      "trans": "Tụi mình cổ vũ một huấn luyện viên marathon có những bài hát hồi phục độc đáo đang gây sốt trên mạng.",
+      "tip": "Từ 'cheered' (đã cổ vũ) đọc /tʃɪrd/ (1 âm tiết, giữ rõ âm /r/ Mỹ rồi nối sang /d/, không tách thành hai âm)."
     }
   ]
 }

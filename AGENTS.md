@@ -29,7 +29,7 @@
 
 | Thư mục | Tên ứng dụng | Trạng thái | Quy mô hiện tại | Router cục bộ |
 | --- | --- | --- | --- | --- |
-| `EnglishGrammar/` | Grammar Master (`A1–B1`) | Active | `24.000` câu (20 chủ đề × 4 dạng × 300 — 60%) | [`EnglishGrammar/AGENTS.md`](./EnglishGrammar/AGENTS.md) |
+| `EnglishGrammar/` | Grammar Master (`A1–B1`) | Active | `28.000` câu (20 chủ đề × 4 dạng × 350 — 70%) | [`EnglishGrammar/AGENTS.md`](./EnglishGrammar/AGENTS.md) |
 
 ## Quy Ước Chung Nhanh
 
