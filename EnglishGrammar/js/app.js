@@ -71,6 +71,9 @@ const state = {
   presetPulseTimer: null,
   presetPulseCleanups: [],
   themeFallbackTimer: null,
+  pendingTheme: null,
+  themeTransitionAnim: null,
+  themeTransitionSeq: 0,
   lastWrongCount: -1,
   lastStreak: 0,
 
@@ -281,26 +284,52 @@ function initTheme() {
   }
 }
 
+function cancelThemeTransitionAnim() {
+  if (!state.themeTransitionAnim) return;
+  try {
+    state.themeTransitionAnim.cancel();
+  } catch {
+    // Ignore errors when cancelling finished or detached animations
+  }
+  state.themeTransitionAnim = null;
+}
+
 function toggleTheme() {
-  const next = getCurrentTheme() === 'dark' ? 'light' : 'dark';
+  const current = state.pendingTheme || getCurrentTheme();
+  const next = current === 'dark' ? 'light' : 'dark';
+  const transitionSeq = ++state.themeTransitionSeq;
   const commit = () => {
+    if (state.themeTransitionSeq === transitionSeq) {
+      state.pendingTheme = null;
+    }
     saveTheme(next);
     applyTheme(next);
   };
 
   if (prefersReducedMotion()) {
+    cancelThemeTransitionAnim();
+    state.pendingTheme = null;
     commit();
     return;
   }
 
   if (typeof document.startViewTransition === 'function') {
     const rect = dom.themeToggleBtn?.getBoundingClientRect();
-    const x = rect && rect.width > 0 ? rect.left + rect.width / 2 : window.innerWidth - 40;
-    const y = rect && rect.height > 0 ? rect.top + rect.height / 2 : 40;
-    const maxR = Math.hypot(
-      Math.max(x, window.innerWidth - x),
-      Math.max(y, window.innerHeight - y)
-    );
+    const x =
+      rect && (rect.width > 0 || rect.height > 0)
+        ? rect.left + rect.width / 2
+        : window.innerWidth - 40;
+    const y =
+      rect && (rect.width > 0 || rect.height > 0)
+        ? rect.top + rect.height / 2
+        : 40;
+
+    if (state.themeFallbackTimer !== null) {
+      window.clearTimeout(state.themeFallbackTimer);
+      state.themeFallbackTimer = null;
+    }
+    document.documentElement.classList.remove('is-theme-switching');
+    state.pendingTheme = next;
 
     let applied = false;
     try {
@@ -311,37 +340,110 @@ function toggleTheme() {
       if (vt && vt.ready && typeof vt.ready.then === 'function') {
         vt.ready
           .then(() => {
+            if (state.themeTransitionSeq !== transitionSeq) return;
+            cancelThemeTransitionAnim();
             try {
-              document.documentElement.animate(
+              const rootEl = document.documentElement;
+              const vv = window.visualViewport;
+              const readPseudoSize = (pseudo) => {
+                try {
+                  const cs = window.getComputedStyle(rootEl, pseudo);
+                  return [parseFloat(cs.width) || 0, parseFloat(cs.height) || 0];
+                } catch {
+                  return [0, 0];
+                }
+              };
+              const [vtW, vtH] = readPseudoSize('::view-transition');
+              const [grpW, grpH] = readPseudoSize('::view-transition-group(root)');
+              const [newW, newH] = readPseudoSize('::view-transition-new(root)');
+              const snapX = x + (vv ? vv.offsetLeft : 0);
+              const snapY = y + (vv ? vv.offsetTop : 0);
+              const snapW = Math.max(
+                window.innerWidth || 0,
+                rootEl.clientWidth || 0,
+                vv ? vv.width + vv.offsetLeft : 0,
+                vtW,
+                grpW,
+                newW
+              );
+              const snapH = Math.max(
+                window.innerHeight || 0,
+                rootEl.clientHeight || 0,
+                vv ? vv.height + vv.offsetTop : 0,
+                vtH,
+                grpH,
+                newH
+              );
+              const cornerR = Math.hypot(
+                Math.max(snapX, snapW - snapX),
+                Math.max(snapY, snapH - snapY)
+              );
+              // Slight overshoot past the farthest corner so the arc glides off-screen smoothly
+              // without crawling inside the bottom-left wedge or stopping short of mobile safe-areas.
+              const maxR = Math.ceil(cornerR * 1.06) + 28;
+
+              const anim = rootEl.animate(
                 {
                   clipPath: [
-                    `circle(0px at ${x}px ${y}px)`,
-                    `circle(${maxR}px at ${x}px ${y}px)`,
+                    `circle(0px at ${snapX}px ${snapY}px)`,
+                    `circle(${maxR}px at ${snapX}px ${snapY}px)`,
                   ],
                 },
                 {
-                  duration: 360,
-                  easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+                  duration: 380,
+                  easing: 'cubic-bezier(0.37, 0, 0.63, 1)',
+                  fill: 'both',
                   pseudoElement: '::view-transition-new(root)',
                 }
               );
+              state.themeTransitionAnim = anim;
+              const clearAnim = () => {
+                if (state.themeTransitionAnim === anim) {
+                  state.themeTransitionAnim = null;
+                }
+              };
+              if (anim && anim.finished && typeof anim.finished.then === 'function') {
+                anim.finished.then(clearAnim, clearAnim);
+              }
             } catch {
               // Ignore animation errors on rapid toggles or partial pseudo-element support
             }
           })
           .catch(() => {});
       }
-      if (vt && vt.finished && typeof vt.finished.catch === 'function') {
-        vt.finished.catch(() => {});
+      if (vt && vt.updateCallbackDone && typeof vt.updateCallbackDone.then === 'function') {
+        vt.updateCallbackDone.then(
+          () => {},
+          () => {
+            if (state.themeTransitionSeq === transitionSeq) {
+              state.pendingTheme = null;
+            }
+          }
+        );
+      }
+      if (vt && vt.finished && typeof vt.finished.then === 'function') {
+        const onFinished = () => {
+          if (state.themeTransitionSeq === transitionSeq) {
+            state.pendingTheme = null;
+            state.themeTransitionAnim = null;
+          }
+        };
+        vt.finished.then(onFinished, onFinished);
       }
       return;
     } catch {
+      if (state.themeTransitionSeq === transitionSeq) {
+        state.pendingTheme = null;
+      }
+      cancelThemeTransitionAnim();
       if (!applied) commit();
       return;
     }
   }
 
   // Fallback smooth surface transition when startViewTransition is unavailable
+  cancelThemeTransitionAnim();
+  state.pendingTheme = null;
   const root = document.documentElement;
   if (state.themeFallbackTimer !== null) {
     window.clearTimeout(state.themeFallbackTimer);
