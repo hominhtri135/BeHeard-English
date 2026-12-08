@@ -230,9 +230,6 @@ export function topicMatchesLevel(topicLevel, levelFilter) {
   return parts.includes(filter);
 }
 
-const PER_MODE_QUICK_COUNTS = Object.freeze([5, 10, 15, 20, 30]);
-const TOTAL_QUICK_COUNTS = Object.freeze([10, 15, 20, 30, 40, 50, 100]);
-
 export function renderTopicsByCategory(
   container,
   { manifest, settings, progress, searchQuery, levelFilter = 'all', expandedCategories = null }
@@ -246,11 +243,6 @@ export function renderTopicsByCategory(
   const lvl = String(levelFilter || 'all').trim().toLowerCase();
   const isFiltering = Boolean(query) || lvl !== 'all';
   const selectedSet = new Set(settings.selectedTopics || []);
-  const enabledModes =
-    Array.isArray(settings.enabledModes) && settings.enabledModes.length > 0
-      ? settings.enabledModes
-      : MODE_ORDER;
-  const totalContexts = Array.isArray(manifest.contexts) ? manifest.contexts.length : 10;
 
   const frag = document.createDocumentFragment();
   let visibleCount = 0;
@@ -313,28 +305,21 @@ export function renderTopicsByCategory(
       const hasAcc = st && st.total > 0;
       const accPct = hasAcc ? Math.round((st.correct / st.total) * 100) : null;
 
-      let availSum = 0;
-      let anyApprox = false;
-      for (const m of enabledModes) {
-        const res = estimateTopicModePool(
-          topic.modes?.[m],
-          settings,
-          progress,
-          topic.id,
-          m,
-          totalContexts
-        );
-        availSum += res.count;
-        if (res.isApprox) anyApprox = true;
-      }
-
-      const topicTooltip = `${topic.nameVi} (${topic.name}) — Đã luyện ${formatNumber(cov.seen)} / ${formatNumber(cov.total)} câu`;
-      const availLabel = `${anyApprox ? '~' : ''}${formatNumber(availSum)} câu`;
+      const topicTooltip = `${topic.nameVi} (${topic.name}) — Đã luyện ${formatNumber(cov.seen)}/${formatNumber(cov.total)} câu`;
       const isWeak = accPct !== null && accPct < 60;
       const levelSlug = String(topic.level || 'A1')
         .toLowerCase()
         .replace(/[^a-z0-9-]+/g, '-');
       const cbId = `topic-cb-${topic.id}`;
+
+      const metaHtml =
+        cov.seen === 0
+          ? `<span class="topic-bank-hint">Mới</span>`
+          : `<span class="topic-seen-text">Đã làm ${formatNumber(cov.seen)}</span>${
+              accPct !== null
+                ? `<span class="topic-acc-pill ${accPct < 60 ? 'is-low' : accPct >= 80 ? 'is-high' : ''}">${accPct}% đúng</span>`
+                : `<span class="topic-bank-hint">${cov.pct}%</span>`
+            }`;
 
       const card = htmlToElement(`
         <label class="topic-card ${isSelected ? 'is-selected' : ''} ${isWeak ? 'is-weak-topic' : ''}" for="${escapeHtml(cbId)}" title="${escapeHtml(topicTooltip)}">
@@ -342,31 +327,24 @@ export function renderTopicsByCategory(
             type="checkbox"
             id="${escapeHtml(cbId)}"
             name="${escapeHtml(cbId)}"
-            class="topic-checkbox"
+            class="topic-checkbox sr-only"
             data-action="toggle-topic"
             data-topic="${escapeHtml(topic.id)}"
             ${isSelected ? 'checked' : ''}
           >
           <div class="topic-card-body">
             <div class="topic-card-top">
-              <span class="topic-top-left">
-                <span class="topic-icon-badge" aria-hidden="true">${topicIcon(topic.id, { size: 15 })}</span>
-                <span class="level-pill level-${escapeHtml(levelSlug)}">${escapeHtml(topic.level)}</span>
-              </span>
-              <span class="avail-pill ${availSum === 0 ? 'is-empty' : ''}">${escapeHtml(availLabel)}</span>
+              <div class="topic-name-en">${escapeHtml(topic.name)}</div>
+              <span class="level-pill level-${escapeHtml(levelSlug)}">${escapeHtml(topic.level)}</span>
             </div>
-            <div class="topic-name-en">${escapeHtml(topic.name)}</div>
             <div class="topic-name-vi">${escapeHtml(topic.nameVi)}</div>
-            <div class="topic-meta-row">
-              <span class="topic-seen-text"><span class="topic-seen-prefix">Đã luyện </span>${formatNumber(cov.seen)}/${formatNumber(cov.total)}</span>
-              ${
-                accPct !== null
-                  ? `<span class="topic-acc-pill ${accPct < 60 ? 'is-low' : accPct >= 80 ? 'is-high' : ''}">${accPct}% đúng</span>`
-                  : `<span class="topic-bank-hint">${cov.pct > 0 ? `${cov.pct}%` : 'Mới'}</span>`
-              }
-            </div>
-            <div class="mini-bar" aria-hidden="true">
-              <div class="mini-bar-fill" style="width: ${cov.pct}%"></div>
+            <div class="topic-card-footer">
+              <div class="mini-bar" aria-hidden="true">
+                <div class="mini-bar-fill" style="width: ${cov.pct}%"></div>
+              </div>
+              <div class="topic-meta-row">
+                ${metaHtml}
+              </div>
             </div>
           </div>
         </label>
@@ -434,7 +412,7 @@ export function renderModeCards(container, { settings, manifest, progress }) {
           type="checkbox"
           id="${escapeHtml(cbId)}"
           name="${escapeHtml(cbId)}"
-          class="mode-checkbox"
+          class="mode-checkbox sr-only"
           data-action="toggle-mode"
           data-mode="${escapeHtml(mode)}"
           ${isEnabled ? 'checked' : ''}
@@ -456,7 +434,7 @@ export function renderModeCards(container, { settings, manifest, progress }) {
   container.appendChild(frag);
 }
 
-export function renderCountControls(container, { settings, modeQuotas, modeAvail }) {
+export function renderCountControls(container, { settings, modeQuotas }) {
   container.textContent = '';
   const enabledModes = MODE_ORDER.filter((m) => (settings.enabledModes || []).includes(m));
   const frag = document.createDocumentFragment();
@@ -474,102 +452,113 @@ export function renderCountControls(container, { settings, modeQuotas, modeAvail
     list.className = 'per-mode-grid';
     for (const mode of enabledModes) {
       const info = MODE_META_VI[mode];
-      const val = Number(settings.perModeCounts?.[mode]) || 10;
-      const rawAvail = modeAvail && Number.isFinite(modeAvail[mode]) ? Number(modeAvail[mode]) : 200;
-      const sliderMax = Math.max(1, Math.min(200, rawAvail || 200));
+      const val = Math.max(1, Math.min(200, Math.round(Number(settings.perModeCounts?.[mode]) || 10)));
       const numId = `per-mode-num-${mode}`;
-      const rngId = `per-mode-rng-${mode}`;
-      const quickChipsHtml = PER_MODE_QUICK_COUNTS.map((n) => {
-        const active = val === n;
-        return `<button type="button" class="quick-count-chip ${active ? 'is-active' : ''}" data-action="quick-count" data-count-scope="per_mode" data-mode="${escapeHtml(mode)}" data-count="${n}" aria-pressed="${active ? 'true' : 'false'}">${n}</button>`;
-      }).join('');
 
       list.appendChild(
         htmlToElement(`
           <div class="count-row">
-            <div class="count-row-label">
-              <label class="count-mode-name" for="${escapeHtml(numId)}">${modeIcon(mode, { size: 16 })}<strong>${escapeHtml(info.label)}</strong></label>
+            <label class="count-mode-name" for="${escapeHtml(numId)}">
+              <span class="count-mode-icon" aria-hidden="true">${modeIcon(mode, { size: 16 })}</span>
+              <strong>${escapeHtml(info.label)}</strong>
+            </label>
+            <div class="count-stepper" role="group" aria-label="Điều chỉnh số câu ${escapeHtml(info.label)}">
+              <button
+                type="button"
+                class="stepper-btn stepper-dec"
+                data-action="count-step"
+                data-count-scope="per_mode"
+                data-mode="${escapeHtml(mode)}"
+                data-delta="-5"
+                aria-label="Giảm 5 câu ${escapeHtml(info.label)}"
+                ${val <= 1 ? 'disabled' : ''}
+              >${icon('minus', { size: 16, strokeWidth: 2.3 })}</button>
               <input
                 type="number"
+                inputmode="numeric"
                 id="${escapeHtml(numId)}"
                 name="${escapeHtml(numId)}"
-                class="num-input"
+                class="num-input stepper-input"
                 min="1"
                 max="200"
+                step="1"
                 value="${val}"
                 aria-label="Số câu ${escapeHtml(info.label)}"
                 data-action="per-mode-input"
                 data-mode="${escapeHtml(mode)}"
               >
+              <button
+                type="button"
+                class="stepper-btn stepper-inc"
+                data-action="count-step"
+                data-count-scope="per_mode"
+                data-mode="${escapeHtml(mode)}"
+                data-delta="5"
+                aria-label="Tăng 5 câu ${escapeHtml(info.label)}"
+                ${val >= 200 ? 'disabled' : ''}
+              >${icon('plus', { size: 16, strokeWidth: 2.3 })}</button>
             </div>
-            <div class="quick-count-row" role="group" aria-label="Chọn nhanh số câu ${escapeHtml(info.label)}">
-              ${quickChipsHtml}
-            </div>
-            <input
-              type="range"
-              id="${escapeHtml(rngId)}"
-              name="${escapeHtml(rngId)}"
-              class="range-slider"
-              min="1"
-              max="${sliderMax}"
-              value="${Math.min(sliderMax, val)}"
-              aria-label="Thanh trượt số câu ${escapeHtml(info.label)}"
-              data-action="per-mode-slider"
-              data-mode="${escapeHtml(mode)}"
-            >
           </div>
         `)
       );
     }
     frag.appendChild(list);
   } else {
-    const val = Number(settings.totalCount) || 20;
-    const totalAvail = enabledModes.reduce(
-      (sum, m) => sum + (modeAvail && Number.isFinite(modeAvail[m]) ? Number(modeAvail[m]) : 0),
-      0
-    );
-    const sliderMax = Math.max(10, Math.min(200, totalAvail || 200));
-    const quickChipsHtml = TOTAL_QUICK_COUNTS.map((n) => {
-      const active = val === n;
-      return `<button type="button" class="quick-count-chip ${active ? 'is-active' : ''}" data-action="quick-count" data-count-scope="total" data-count="${n}" aria-pressed="${active ? 'true' : 'false'}">${n}</button>`;
-    }).join('');
+    const val = Math.max(1, Math.min(800, Math.round(Number(settings.totalCount) || 20)));
 
     frag.appendChild(
       htmlToElement(`
         <div class="total-count-box">
-          <div class="count-row-label">
-            <label for="total-count-num"><strong>Tổng số câu tối đa</strong> (tự chia đều cho ${enabledModes.length} dạng)</label>
-            <input
-              type="number"
-              id="total-count-num"
-              name="total-count-num"
-              class="num-input"
-              min="1"
-              max="800"
-              value="${val}"
-              aria-label="Tổng số câu tối đa"
-              data-action="total-count-input"
-            >
+          <div class="count-row count-row-total">
+            <label class="count-mode-name count-total-label" for="total-count-num">
+              <strong>Tổng số câu tối đa</strong>
+              <small class="count-total-sub">Chia đều cho ${enabledModes.length} dạng</small>
+            </label>
+            <div class="count-stepper" role="group" aria-label="Điều chỉnh tổng số câu tối đa">
+              <button
+                type="button"
+                class="stepper-btn stepper-dec"
+                data-action="count-step"
+                data-count-scope="total"
+                data-delta="-5"
+                aria-label="Giảm 5 câu tổng số"
+                ${val <= 1 ? 'disabled' : ''}
+              >${icon('minus', { size: 16, strokeWidth: 2.3 })}</button>
+              <input
+                type="number"
+                inputmode="numeric"
+                id="total-count-num"
+                name="total-count-num"
+                class="num-input stepper-input"
+                min="1"
+                max="800"
+                step="1"
+                value="${val}"
+                aria-label="Tổng số câu tối đa"
+                data-action="total-count-input"
+              >
+              <button
+                type="button"
+                class="stepper-btn stepper-inc"
+                data-action="count-step"
+                data-count-scope="total"
+                data-delta="5"
+                aria-label="Tăng 5 câu tổng số"
+                ${val >= 800 ? 'disabled' : ''}
+              >${icon('plus', { size: 16, strokeWidth: 2.3 })}</button>
+            </div>
           </div>
-          <div class="quick-count-row quick-count-row-total" role="group" aria-label="Chọn nhanh tổng số câu">
-            ${quickChipsHtml}
-          </div>
-          <input
-            type="range"
-            id="total-count-rng"
-            name="total-count-rng"
-            class="range-slider"
-            min="1"
-            max="${sliderMax}"
-            value="${Math.min(sliderMax, Math.max(1, val))}"
-            aria-label="Thanh trượt tổng số câu"
-            data-action="total-count-slider"
-          >
           <div class="split-preview">${renderSplitPreviewHtml(enabledModes, modeQuotas)}</div>
         </div>
       `)
     );
   }
+
+  frag.appendChild(
+    htmlToElement(
+      '<p class="count-stepper-hint">Nhấn − / + để tăng giảm 5 câu, hoặc chạm vào số để nhập trực tiếp.</p>'
+    )
+  );
 
   container.appendChild(frag);
 }
@@ -617,14 +606,10 @@ export function renderSummaryBar(container, { summary, settings }) {
     topicCount,
     modeCount,
     plannedTotal,
-    estimatedPool,
-    isApprox,
     unseenRemaining,
     errorMsg,
     warnings,
   } = summary;
-
-  const poolStr = `${isApprox ? '~' : ''}${formatNumber(estimatedPool)}`;
 
   const box = htmlToElement(`
     <div class="summary-bar-inner">
@@ -639,15 +624,11 @@ export function renderSummaryBar(container, { summary, settings }) {
         </div>
         <div class="summary-stat">
           <span class="summary-stat-val">${formatNumber(plannedTotal)}</span>
-          <span class="summary-stat-lbl">Câu dự kiến</span>
-        </div>
-        <div class="summary-stat">
-          <span class="summary-stat-val">${escapeHtml(poolStr)}</span>
-          <span class="summary-stat-lbl">Khả dụng</span>
+          <span class="summary-stat-lbl">Số câu</span>
         </div>
         <div class="summary-stat">
           <span class="summary-stat-val">${formatNumber(unseenRemaining)}</span>
-          <span class="summary-stat-lbl">Câu mới chưa làm</span>
+          <span class="summary-stat-lbl">Câu mới</span>
         </div>
       </div>
       ${
@@ -662,7 +643,7 @@ export function renderSummaryBar(container, { summary, settings }) {
       }
       ${
         !errorMsg && plannedTotal > 40 && settings.viewMode !== 'focus'
-          ? `<div class="summary-alert is-tip">${icon('sparkles', { size: 16 })}<span>Đề dài (${plannedTotal} câu) — gợi ý bật <strong>Từng câu tập trung</strong> trong Tùy chỉnh nâng cao để làm bài đỡ mỏi mắt.</span></div>`
+          ? `<div class="summary-alert is-tip">${icon('sparkles', { size: 16 })}<span>Đề dài (${plannedTotal} câu) — gợi ý chọn hiển thị <strong>Từng câu</strong> ở Bước 2 để làm bài đỡ mỏi mắt.</span></div>`
           : ''
       }
     </div>
@@ -840,7 +821,7 @@ function renderFeedbackHtml(item, gradeResult, settings) {
 
   const tipHtml =
     settings.showSpeakingTip && item.tip
-      ? `<div class="fb-tip"><span class="fb-tip-badge">${icon('mic', { size: 14 })}<span>Mẹo nói kiểu Mỹ:</span></span> ${escapeHtml(item.tip)}</div>`
+      ? `<div class="fb-tip"><span class="fb-tip-badge">${icon('lightbulb', { size: 14 })}<span>Mẹo phát âm &amp; sử dụng:</span></span> ${escapeHtml(item.tip)}</div>`
       : '';
 
   return `
@@ -1287,7 +1268,7 @@ function getEncouragementVi(percent, passed) {
   if (passed && percent >= 90) return 'Rất ấn tượng! Bạn nắm rất chắc các cấu trúc này.';
   if (passed) return 'Chúc mừng bạn đã vượt qua mức điểm đạt.';
   if (percent >= 60) return 'Khá tốt rồi! Ôn kỹ lại các câu sai là bật lên ngay.';
-  return 'Đừng nản nhé! Xem kỹ giải thích và mẹo nói rồi thử làm lại các câu sai.';
+  return 'Đừng nản nhé! Xem kỹ giải thích và mẹo phát âm & sử dụng rồi thử làm lại các câu sai.';
 }
 
 function buildBreakdownTableHtml(entries, renderLabelHtml, passScore) {

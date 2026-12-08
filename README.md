@@ -1,9 +1,9 @@
 # Be Heard English — Learning Hub
 
-Monorepo chứa các **ứng dụng web tĩnh độc lập** phục vụ lớp học **Be Heard Speaking** (luyện tiếng Anh Mỹ giao tiếp tự nhiên cho sinh viên & người đi làm Việt Nam). Hỗ trợ giao diện **Light / Dark mode** (tự nhận diện `prefers-color-scheme`) và bộ biểu tượng **inline Lucide SVG** tự khép kín.
+Monorepo chứa các **ứng dụng web tĩnh độc lập** phục vụ học viên **Be Heard English** (tự học và luyện tập tiếng Anh Mỹ chuẩn mực, tự nhiên cho sinh viên & người đi làm Việt Nam). Hỗ trợ giao diện **Light / Dark mode** (tự nhận diện `prefers-color-scheme`), bộ biểu tượng **inline Lucide SVG** tự khép kín và logo `Be Heard` đồng bộ.
 
-- **Trang chủ (GitHub Pages):** https://hominhtri135.github.io/BeHeard-English/
-- **Grammar Master (Live):** https://hominhtri135.github.io/BeHeard-English/EnglishGrammar/
+- **Trang chủ (GitHub Pages):** https://beheard-english.github.io/
+- **Grammar Master (Live):** https://beheard-english.github.io/EnglishGrammar/
 - **Kho mã nguồn:** https://github.com/hominhtri135/BeHeard-English
 
 ---
@@ -14,7 +14,7 @@ Mỗi thư mục con viết hoa (`PascalCase`) là một ứng dụng độc l�
 
 | Ứng dụng | Thư mục | Trình độ | Trạng thái | Mô tả & Quy mô | Link trực tiếp |
 | --- | --- | :-: | :-: | --- | --- |
-| **Grammar Master** | `EnglishGrammar/` | A1–B1 | **Active** (`v3.0.0`) | **40.000 câu (100%)** = 20 chủ đề (đủ 12 thì chuẩn + 8 chủ đề ngữ pháp trọng tâm) × 4 dạng bài (`mc`, `order`, `fill`, `error`) × 500 câu · `280 curated + 39.720 authored` · `14.907 altAnswers` (~`38M`) | [Mở app](https://hominhtri135.github.io/BeHeard-English/EnglishGrammar/) · [README](./EnglishGrammar/README.md) |
+| **Grammar Master** | `EnglishGrammar/` | A1–B1 | **Active** (`v3.2.0`) | **40.000 câu (100%)** = 20 chủ đề (đủ 12 thì chuẩn + 8 chủ đề ngữ pháp trọng tâm) × 4 dạng bài (`mc`, `order`, `fill`, `error`) × 500 câu · `280 curated + 39.720 authored` · `14.907 altAnswers` (~`38M`) | [Mở app](https://beheard-english.github.io/EnglishGrammar/) · [README](./EnglishGrammar/README.md) |
 | **Speaking Shadowing** | — | A1–B2 | *Planned* | Luyện nhịp điệu, trọng âm và nối âm qua mẫu câu giao tiếp đời sống tự nhiên chuẩn Anh–Mỹ | *Sắp ra mắt* |
 | **Vocabulary Builder** | — | A1–B1 | *Planned* | Hệ thống từ vựng, cụm động từ và cách kết hợp từ theo ngữ cảnh đời thực | *Sắp ra mắt* |
 | **Listening Lab** | — | A1–B2 | *Planned* | Bài tập nghe hiểu hội thoại ngắn tốc độ tự nhiên của người Mỹ | *Sắp ra mắt* |
@@ -38,7 +38,7 @@ BeHeard-English/
 │   ├── ENGLISH_STANDARDS.md    # Chuẩn tiếng Anh Mỹ giao tiếp, CEFR, QA 2 lớp
 │   ├── ADDING_NEW_PROJECT.md   # Hướng dẫn tạo & đăng ký dự án con mới
 │   └── GIT_AND_DEPLOY.md       # Quy trình Git, /mnt/DATA fileMode & GitHub Pages
-└── EnglishGrammar/             # Dự án con độc lập #1 — Grammar Master (40.000 câu, v3.0.0)
+└── EnglishGrammar/             # Dự án con độc lập #1 — Grammar Master (40.000 câu, v3.2.0)
     ├── AGENTS.md               # Router luật cục bộ cho EnglishGrammar
     ├── README.md               # Hướng dẫn chi tiết Grammar Master
     ├── index.html              # Điểm vào chính (anti-flash theme script + ES module)

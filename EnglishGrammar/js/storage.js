@@ -26,10 +26,12 @@ const VALID_VIEW = new Set(['scroll', 'focus']);
 const VALID_FEEDBACK = new Set(['exam', 'instant']);
 const VALID_TIMER = new Set(['none', 'total', 'per_question']);
 const VALID_TAG_VIS = new Set(['after_grade', 'always', 'never']);
+const VALID_SETUP_LAYOUT = new Set(['auto', 'wizard', 'full']);
 
 export const DEFAULT_SETTINGS = Object.freeze({
   selectedTopics: Object.freeze(['present_simple']),
   enabledModes: Object.freeze(['mc', 'order']),
+  setupLayout: 'auto',
   countMode: 'per_mode',
   perModeCounts: Object.freeze({ mc: 10, order: 10, fill: 10, error: 10 }),
   totalCount: 20,
@@ -106,6 +108,10 @@ function sanitizeSettings(raw, base = null) {
 
   const enabledModes = uniqueStringArray(raw.enabledModes, modeSet);
   if (enabledModes !== null) seed.enabledModes = enabledModes;
+
+  if (VALID_SETUP_LAYOUT.has(raw.setupLayout)) {
+    seed.setupLayout = raw.setupLayout;
+  }
 
   if (VALID_COUNT_MODES.has(raw.countMode)) seed.countMode = raw.countMode;
 

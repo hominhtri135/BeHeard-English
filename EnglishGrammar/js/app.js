@@ -60,6 +60,9 @@ const state = {
   statsTab: 'topics', // 'topics' | 'history' | 'backup'
   isLoadingQuiz: false,
   view: 'setup', // 'setup' | 'test'
+  wizardStep: 1, // 1 | 2 | 3 (used when resolvedSetupLayout === 'wizard')
+  resolvedSetupLayout: 'full', // 'wizard' | 'full'
+  advCustomCount: 0,
   startBtnVisible: true,
   allowUnload: false,
   presetPulseTimer: null,
@@ -104,6 +107,10 @@ function cacheDom() {
   dom.themeColorMeta = document.querySelector('meta[name="theme-color"]');
 
   dom.setupView = document.getElementById('setup-view');
+  dom.setupStepper = document.getElementById('setup-stepper');
+  dom.stepperAdvDot = document.getElementById('stepper-adv-dot');
+  dom.presetBar = document.querySelector('.preset-bar');
+  dom.quickTopicActions = document.querySelector('.quick-topic-actions');
   dom.topicSearch = document.getElementById('topic-search');
   dom.topicSearchClear = document.getElementById('topic-search-clear');
   dom.topicSearchKbd = document.querySelector('.search-kbd');
@@ -119,10 +126,20 @@ function cacheDom() {
   dom.stickyLaunchSummary = document.getElementById('sticky-launch-summary');
   dom.stickyStartBtn = document.getElementById('sticky-start-btn');
   dom.stickyStartLabel = document.getElementById('sticky-start-label');
+  dom.wizS1Status = document.getElementById('wiz-s1-status');
+  dom.wizQuickStartBtn = document.getElementById('wiz-quick-start-btn');
+  dom.wizNextBtn = document.getElementById('wiz-next-btn');
+  dom.wizAdvBtn = document.getElementById('wiz-adv-btn');
+  dom.wizAdvPill = document.getElementById('wiz-adv-pill');
+  dom.wizS2StartBtn = document.getElementById('wiz-s2-start-btn');
+  dom.wizS2StartLabel = document.getElementById('wiz-s2-start-label');
+  dom.wizS3StartBtn = document.getElementById('wiz-s3-start-btn');
+  dom.wizS3StartLabel = document.getElementById('wiz-s3-start-label');
   dom.loadingOverlay = document.getElementById('loading-indicator');
   dom.loadingText = document.getElementById('loading-text');
   dom.advToggleBtn = document.getElementById('adv-toggle-btn');
   dom.advActiveBadge = document.getElementById('adv-active-badge');
+  dom.advActiveBadgeWizard = document.getElementById('adv-active-badge-wizard');
   dom.advToggleHint = document.getElementById('adv-toggle-hint');
   dom.advPanel = document.getElementById('advanced-panel');
 
@@ -592,7 +609,13 @@ function syncPresetChips() {
 }
 
 function pulseStartButtons() {
-  const targets = [dom.stickyStartBtn, dom.startBtn].filter(Boolean);
+  const targets = [
+    dom.stickyStartBtn,
+    dom.wizQuickStartBtn,
+    dom.wizS2StartBtn,
+    dom.wizS3StartBtn,
+    dom.startBtn,
+  ].filter(Boolean);
   if (state.presetPulseTimer !== null) {
     window.clearTimeout(state.presetPulseTimer);
     state.presetPulseTimer = null;
@@ -609,8 +632,183 @@ function pulseStartButtons() {
   });
 }
 
-function syncAdvancedBadge() {
-  const s = state.settings;
+/* ==================== HYBRID SETUP LAYOUT & SCROLL FADES ==================== */
+
+function resolveSetupLayout(pref = state.settings.setupLayout) {
+  if (pref === 'wizard' || pref === 'full') return pref;
+  try {
+    if (window.matchMedia && window.matchMedia('(max-width: 600px)').matches) {
+      return 'wizard';
+    }
+  } catch {
+    // Fallback to full layout
+  }
+  return 'full';
+}
+
+function syncWizardStepper(summary = null) {
+  if (!dom.setupStepper) return;
+  const s = summary || (state.manifest ? computeSetupSummary() : null);
+  const topicCount = s ? s.topicCount : (state.settings.selectedTopics || []).length;
+  const modeCount = s ? s.modeCount : (state.settings.enabledModes || []).length;
+  const plannedTotal = s ? s.plannedTotal : 0;
+
+  dom.setupStepper.querySelectorAll('[data-action="wizard-goto"]').forEach((btn) => {
+    const step = Number(btn.getAttribute('data-step'));
+    const isActive = step === state.wizardStep;
+    const isDone =
+      (step === 1 && state.wizardStep > 1 && topicCount > 0) ||
+      (step === 2 && state.wizardStep > 2 && modeCount > 0 && plannedTotal > 0);
+
+    btn.classList.toggle('is-active', isActive);
+    btn.classList.toggle('is-done', isDone);
+    if (isActive) {
+      btn.setAttribute('aria-current', 'step');
+    } else {
+      btn.removeAttribute('aria-current');
+    }
+
+    const numEl = btn.querySelector('.stepper-num');
+    if (numEl) {
+      numEl.innerHTML = isDone
+        ? icon('check', { size: 13, strokeWidth: 2.8 })
+        : String(step);
+    }
+  });
+
+  if (dom.stepperAdvDot) {
+    dom.stepperAdvDot.classList.toggle('hidden', state.advCustomCount === 0);
+  }
+}
+
+function applySetupLayout() {
+  const pref = state.settings.setupLayout;
+  const attrLayout = pref === 'wizard' || pref === 'full' ? pref : 'auto';
+  const resolved = resolveSetupLayout(pref);
+  state.resolvedSetupLayout = resolved;
+  document.documentElement.setAttribute('data-setup-layout', attrLayout);
+
+  if (dom.setupView) {
+    dom.setupView.setAttribute('data-wizard-step', String(state.wizardStep));
+  }
+
+  document.querySelectorAll('[data-action="set-setup-layout"]').forEach((btn) => {
+    const active = btn.getAttribute('data-layout') === resolved;
+    btn.classList.toggle('is-active', active);
+    btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+  });
+
+  syncWizardStepper();
+  updateStickyLaunchBarVisibility();
+  updateAllScrollFades();
+}
+
+function initSetupLayoutListener() {
+  applySetupLayout();
+  try {
+    if (window.matchMedia) {
+      const mq = window.matchMedia('(max-width: 600px)');
+      const onLayoutMediaChange = () => {
+        if (state.settings.setupLayout === 'auto') {
+          applySetupLayout();
+        }
+      };
+      if (typeof mq.addEventListener === 'function') {
+        mq.addEventListener('change', onLayoutMediaChange);
+      } else if (typeof mq.addListener === 'function') {
+        mq.addListener(onLayoutMediaChange);
+      }
+    }
+  } catch {
+    // Ignore unsupported matchMedia listener APIs
+  }
+}
+
+function setSetupLayoutMode(mode) {
+  if (mode !== 'wizard' && mode !== 'full') return;
+  state.settings = saveSettings({ setupLayout: mode });
+  applySetupLayout();
+  syncStickyLaunchBar();
+}
+
+function goToWizardStep(step, { scroll = true } = {}) {
+  const clamped = Math.max(1, Math.min(3, Math.round(Number(step) || 1)));
+  state.wizardStep = clamped;
+  if (dom.setupView) {
+    dom.setupView.setAttribute('data-wizard-step', String(clamped));
+  }
+  const summary = state.manifest ? computeSetupSummary() : null;
+  syncWizardStepper(summary);
+  syncStickyLaunchBar(summary);
+  updateAllScrollFades();
+
+  if (scroll && state.resolvedSetupLayout === 'wizard' && dom.setupStepper) {
+    const rect = dom.setupStepper.getBoundingClientRect();
+    if (rect.top < 8) {
+      const targetY = Math.max(0, window.scrollY + rect.top - 10);
+      window.scrollTo({ top: targetY, behavior: 'smooth' });
+    }
+  }
+}
+
+function syncScrollFade(el) {
+  if (!el) return;
+  if (el.id === 'focus-nav-grid' && el.classList.contains('is-expanded')) {
+    el.classList.remove('has-scroll-right');
+    return;
+  }
+  const overflow = el.scrollWidth - el.clientWidth;
+  const hasRight = overflow > 2 && el.scrollLeft < overflow - 2;
+  el.classList.toggle('has-scroll-right', hasRight);
+}
+
+let scrollFadeRaf = false;
+function updateAllScrollFades() {
+  if (scrollFadeRaf) return;
+  scrollFadeRaf = true;
+  window.requestAnimationFrame(() => {
+    scrollFadeRaf = false;
+    syncScrollFade(dom.presetBar);
+    syncScrollFade(dom.quickTopicActions);
+    syncScrollFade(dom.focusNavGrid);
+  });
+}
+
+function initScrollFades() {
+  [dom.presetBar, dom.quickTopicActions, dom.focusNavGrid].forEach((el) => {
+    if (!el) return;
+    el.addEventListener(
+      'scroll',
+      () => {
+        syncScrollFade(el);
+      },
+      { passive: true }
+    );
+  });
+  window.addEventListener('resize', updateAllScrollFades, { passive: true });
+  updateAllScrollFades();
+}
+
+function computeSteppedCount(current, delta, min, max) {
+  const cur = Number.isFinite(current) ? Math.round(current) : min;
+  if (delta < 0) {
+    return Math.max(min, cur + delta);
+  }
+  if (cur === 1 && min === 1 && delta === 5) {
+    return Math.min(max, 5);
+  }
+  return Math.min(max, cur + delta);
+}
+
+function syncStepperButtons(container, value, min, max) {
+  if (!container) return;
+  const decBtn = container.querySelector('.stepper-dec');
+  const incBtn = container.querySelector('.stepper-inc');
+  if (decBtn) decBtn.disabled = value <= min;
+  if (incBtn) incBtn.disabled = value >= max;
+}
+
+function countCustomAdvancedSettings(s = state.settings) {
   const d = DEFAULT_SETTINGS;
   const tags = [];
   let count = 0;
@@ -644,14 +842,6 @@ function syncAdvancedBadge() {
     count += 1;
     tags.push('Trộn dạng');
   }
-  if (s.viewMode !== d.viewMode) {
-    count += 1;
-    tags.push(s.viewMode === 'scroll' ? 'Cuộn hết' : 'Từng câu');
-  }
-  if (s.feedbackMode !== d.feedbackMode) {
-    count += 1;
-    tags.push(s.feedbackMode === 'exam' ? 'Thi thử' : 'Chấm ngay');
-  }
   if (s.shuffleOptions !== d.shuffleOptions) count += 1;
   if (s.timerMode !== d.timerMode) {
     count += 1;
@@ -677,21 +867,41 @@ function syncAdvancedBadge() {
   if (s.showWordTypeHints !== d.showWordTypeHints) count += 1;
   if (s.capitalizeOrderHint !== d.capitalizeOrderHint) count += 1;
 
-  if (dom.advActiveBadge) {
+  return { count, tags };
+}
+
+function syncAdvancedBadge() {
+  const { count, tags } = countCustomAdvancedSettings(state.settings);
+  state.advCustomCount = count;
+
+  [dom.advActiveBadge, dom.advActiveBadgeWizard].forEach((badge) => {
+    if (!badge) return;
     if (count > 0) {
-      dom.advActiveBadge.textContent = `${count} tùy chỉnh đang bật`;
-      dom.advActiveBadge.classList.remove('hidden');
+      badge.textContent = `${count} tùy chỉnh đang bật`;
+      badge.classList.remove('hidden');
     } else {
-      dom.advActiveBadge.classList.add('hidden');
-      dom.advActiveBadge.textContent = '';
+      badge.classList.add('hidden');
+      badge.textContent = '';
     }
-  }
+  });
   if (dom.advToggleHint) {
     if (count > 0 && tags.length > 0) {
       const preview = tags.slice(0, 3).join(' · ');
       dom.advToggleHint.textContent = tags.length > 3 ? `${preview} · +${tags.length - 3}` : preview;
     } else {
       dom.advToggleHint.textContent = 'Độ khó · Ngữ cảnh · Hội thoại · Thời gian · Gợi ý học';
+    }
+  }
+  if (dom.stepperAdvDot) {
+    dom.stepperAdvDot.classList.toggle('hidden', count === 0);
+  }
+  if (dom.wizAdvPill) {
+    if (count > 0) {
+      dom.wizAdvPill.textContent = String(count);
+      dom.wizAdvPill.classList.remove('hidden');
+    } else {
+      dom.wizAdvPill.textContent = '';
+      dom.wizAdvPill.classList.add('hidden');
     }
   }
 }
@@ -707,8 +917,21 @@ function updateStickyLaunchBarVisibility() {
   if (!dom.stickyLaunchBar) return;
   const startVisible = isStartBtnInViewport();
   state.startBtnVisible = startVisible;
-  const shouldShow =
-    state.view === 'setup' && Boolean(state.manifest) && !startVisible;
+
+  const isSetupReady = state.view === 'setup' && Boolean(state.manifest);
+  const isWizard = state.resolvedSetupLayout === 'wizard';
+  const barMode = isWizard ? `w${state.wizardStep}` : 'full';
+  dom.stickyLaunchBar.setAttribute('data-bar-mode', barMode);
+
+  let shouldShow = false;
+  if (isSetupReady) {
+    if (isWizard) {
+      shouldShow = state.wizardStep < 3 || !startVisible;
+    } else {
+      shouldShow = !startVisible;
+    }
+  }
+
   dom.stickyLaunchBar.classList.toggle('hidden', !shouldShow);
   document.body.classList.toggle('has-sticky-bar', shouldShow);
 }
@@ -720,6 +943,11 @@ function syncStickyLaunchBar(summary = null) {
   if (!state.manifest) return;
   const s = summary || computeSetupSummary();
   const isDisabled = Boolean(s.errorMsg) || state.isLoadingQuiz;
+  const startLabel = state.isLoadingQuiz
+    ? 'Đang tải...'
+    : s.errorMsg
+    ? 'Bắt đầu'
+    : `Bắt đầu (${formatNumber(s.plannedTotal)} câu)`;
 
   if (dom.stickyLaunchSummary) {
     if (s.errorMsg) {
@@ -735,16 +963,38 @@ function syncStickyLaunchBar(summary = null) {
       dom.stickyLaunchSummary.classList.remove('is-error');
     }
   }
-  if (dom.stickyStartBtn) {
-    dom.stickyStartBtn.disabled = isDisabled;
+  if (dom.stickyStartBtn) dom.stickyStartBtn.disabled = isDisabled;
+  if (dom.stickyStartLabel) dom.stickyStartLabel.textContent = startLabel;
+
+  // Wizard Step 1 bar
+  if (dom.wizS1Status) {
+    if (s.topicCount === 0) {
+      dom.wizS1Status.textContent = 'Chưa chọn chủ đề';
+      dom.wizS1Status.classList.add('is-error');
+    } else {
+      dom.wizS1Status.textContent = `Đã chọn ${s.topicCount} chủ đề`;
+      dom.wizS1Status.classList.remove('is-error');
+    }
   }
-  if (dom.stickyStartLabel) {
-    dom.stickyStartLabel.textContent = state.isLoadingQuiz
-      ? 'Đang tải...'
-      : s.errorMsg
-      ? 'Bắt đầu'
-      : `Bắt đầu (${formatNumber(s.plannedTotal)} câu)`;
+  if (dom.wizQuickStartBtn) dom.wizQuickStartBtn.disabled = isDisabled;
+  if (dom.wizNextBtn) dom.wizNextBtn.disabled = s.topicCount === 0 || state.isLoadingQuiz;
+
+  // Wizard Step 2 bar
+  if (dom.wizS2StartBtn) dom.wizS2StartBtn.disabled = isDisabled;
+  if (dom.wizS2StartLabel) dom.wizS2StartLabel.textContent = startLabel;
+  if (dom.wizAdvPill) {
+    if (state.advCustomCount > 0) {
+      dom.wizAdvPill.textContent = String(state.advCustomCount);
+      dom.wizAdvPill.classList.remove('hidden');
+    } else {
+      dom.wizAdvPill.textContent = '';
+      dom.wizAdvPill.classList.add('hidden');
+    }
   }
+
+  // Wizard Step 3 bar
+  if (dom.wizS3StartBtn) dom.wizS3StartBtn.disabled = isDisabled;
+  if (dom.wizS3StartLabel) dom.wizS3StartLabel.textContent = startLabel;
 }
 
 function initStickyBarObserver() {
@@ -984,7 +1234,6 @@ function renderSetup() {
   renderCountControls(dom.countControls, {
     settings: state.settings,
     modeQuotas: summary.modeQuotas,
-    modeAvail: summary.modeAvail,
   });
 
   renderContextPills(dom.contextPills, {
@@ -994,6 +1243,7 @@ function renderSetup() {
 
   syncAdvancedControlStates();
   syncPresetChips();
+  syncWizardStepper(summary);
 
   renderSummaryBar(dom.summaryBar, {
     summary,
@@ -1004,6 +1254,7 @@ function renderSetup() {
     dom.startBtn.disabled = Boolean(summary.errorMsg) || state.isLoadingQuiz;
   }
   syncStickyLaunchBar(summary);
+  updateAllScrollFades();
 }
 
 /* ==================== PRESETS ==================== */
@@ -1041,7 +1292,7 @@ function applyPreset(presetName) {
       timerMode: 'none',
     });
     pulseStartButtons();
-    showToast('Đã áp dụng: Chuẩn (20 câu · nộp xong mới chấm).', 'success');
+    showToast('Đã áp dụng: Chuẩn (20 câu · chấm khi nộp bài).', 'success');
   } else if (presetName === 'comprehensive') {
     updateSettings({
       selectedTopics: allTopicIds,
@@ -1399,6 +1650,7 @@ function syncFocusNavExpandUi(total) {
       curDot.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'auto' });
     }
   }
+  syncScrollFade(dom.focusNavGrid);
 }
 
 function updateHudNumbersOnly(changedQid = null) {
@@ -1795,6 +2047,7 @@ function handleImportFile(file) {
       state.settings = restored.settings;
       state.progress = restored.progress;
       state.history = restored.history;
+      applySetupLayout();
       renderSetup();
       openStatsModal();
       showToast('Khôi phục tiến độ học tập thành công!', 'success');
@@ -1897,6 +2150,18 @@ function bindEvents() {
       }
       case 'practice-mistakes-now':
         startMistakesPracticeNow();
+        break;
+      case 'set-setup-layout':
+        setSetupLayoutMode(target.getAttribute('data-layout'));
+        break;
+      case 'wizard-goto':
+        goToWizardStep(Number(target.getAttribute('data-step')));
+        break;
+      case 'wizard-next':
+        goToWizardStep(state.wizardStep + 1);
+        break;
+      case 'wizard-prev':
+        goToWizardStep(state.wizardStep - 1);
         break;
       case 'apply-preset':
         applyPreset(target.getAttribute('data-preset'));
@@ -2002,22 +2267,54 @@ function bindEvents() {
         }
         break;
       }
-      case 'quick-count': {
+      case 'count-step': {
         const scope = target.getAttribute('data-count-scope');
-        const n = Number(target.getAttribute('data-count'));
-        if (!Number.isFinite(n) || n < 1) break;
+        const delta = Number(target.getAttribute('data-delta'));
+        if (!Number.isFinite(delta) || delta === 0) break;
+        const stepper = target.closest('.count-stepper');
+
         if (scope === 'per_mode') {
           const mode = target.getAttribute('data-mode');
           if (!mode) break;
-          updateSettings({
+          const cur = Number(state.settings.perModeCounts?.[mode]) || 10;
+          const next = computeSteppedCount(cur, delta, 1, 200);
+          state.settings = saveSettings({
             perModeCounts: {
               ...state.settings.perModeCounts,
-              [mode]: Math.max(1, Math.min(200, Math.round(n))),
+              [mode]: next,
             },
           });
+          const numEl = stepper?.querySelector('[data-action="per-mode-input"]');
+          if (numEl) numEl.value = String(next);
+          syncStepperButtons(stepper, next, 1, 200);
         } else if (scope === 'total') {
-          updateSettings({ totalCount: Math.max(1, Math.min(800, Math.round(n))) });
+          const cur = Number(state.settings.totalCount) || 20;
+          const next = computeSteppedCount(cur, delta, 1, 800);
+          state.settings = saveSettings({ totalCount: next });
+          const numEl = stepper?.querySelector('[data-action="total-count-input"]');
+          if (numEl) numEl.value = String(next);
+          syncStepperButtons(stepper, next, 1, 800);
+          const box = target.closest('.total-count-box');
+          const preview = box?.querySelector('.split-preview');
+          if (preview) {
+            const q = computeModeQuotas(state.settings);
+            const enabledModes = MODE_ORDER.filter((m) =>
+              (state.settings.enabledModes || []).includes(m)
+            );
+            preview.innerHTML = renderSplitPreviewHtml(enabledModes, q);
+          }
+        } else {
+          break;
         }
+
+        const summary = computeSetupSummary();
+        renderSummaryBar(dom.summaryBar, { summary, settings: state.settings });
+        if (dom.startBtn) {
+          dom.startBtn.disabled = Boolean(summary.errorMsg) || state.isLoadingQuiz;
+        }
+        syncPresetChips();
+        syncWizardStepper(summary);
+        syncStickyLaunchBar(summary);
         break;
       }
       case 'toggle-diff': {
@@ -2080,6 +2377,7 @@ function bindEvents() {
       }
       case 'reset-settings':
         state.settings = resetSettings();
+        applySetupLayout();
         renderSetup();
         showToast('Đã khôi phục cài đặt mặc định.', 'info');
         break;
@@ -2264,6 +2562,7 @@ function bindEvents() {
             state.settings = loadSettings();
             state.progress = loadProgress();
             state.history = loadHistory();
+            applySetupLayout();
             renderSetup();
             openStatsModal();
             showToast('Đã xóa toàn bộ tiến độ đã lưu.', 'info');
@@ -2304,6 +2603,54 @@ function bindEvents() {
       return;
     }
 
+    if (action === 'per-mode-input') {
+      const mode = el.getAttribute('data-mode');
+      if (!mode) return;
+      const fallback = Number(state.settings.perModeCounts?.[mode]) || 10;
+      const raw = el.value.trim();
+      const parsed = raw === '' ? NaN : Number(raw);
+      const n = Number.isFinite(parsed)
+        ? Math.max(1, Math.min(200, Math.round(parsed)))
+        : fallback;
+      el.value = String(n);
+      state.settings = saveSettings({
+        perModeCounts: { ...state.settings.perModeCounts, [mode]: n },
+      });
+      syncStepperButtons(el.closest('.count-stepper'), n, 1, 200);
+      const summary = computeSetupSummary();
+      renderSummaryBar(dom.summaryBar, { summary, settings: state.settings });
+      if (dom.startBtn) dom.startBtn.disabled = Boolean(summary.errorMsg) || state.isLoadingQuiz;
+      syncPresetChips();
+      syncWizardStepper(summary);
+      syncStickyLaunchBar(summary);
+      return;
+    }
+
+    if (action === 'total-count-input') {
+      const fallback = Number(state.settings.totalCount) || 20;
+      const raw = el.value.trim();
+      const parsed = raw === '' ? NaN : Number(raw);
+      const n = Number.isFinite(parsed)
+        ? Math.max(1, Math.min(800, Math.round(parsed)))
+        : fallback;
+      el.value = String(n);
+      state.settings = saveSettings({ totalCount: n });
+      syncStepperButtons(el.closest('.count-stepper'), n, 1, 800);
+      const preview = el.closest('.total-count-box')?.querySelector('.split-preview');
+      if (preview) {
+        const q = computeModeQuotas(state.settings);
+        const enabledModes = MODE_ORDER.filter((m) => (state.settings.enabledModes || []).includes(m));
+        preview.innerHTML = renderSplitPreviewHtml(enabledModes, q);
+      }
+      const summary = computeSetupSummary();
+      renderSummaryBar(dom.summaryBar, { summary, settings: state.settings });
+      if (dom.startBtn) dom.startBtn.disabled = Boolean(summary.errorMsg) || state.isLoadingQuiz;
+      syncPresetChips();
+      syncWizardStepper(summary);
+      syncStickyLaunchBar(summary);
+      return;
+    }
+
     const settingKey = el.getAttribute('data-setting');
     if (settingKey) {
       if (el.type === 'checkbox') {
@@ -2314,7 +2661,39 @@ function bindEvents() {
     }
   });
 
-  // Input events (fill-in-the-blank typing, sliders, numeric inputs)
+  // Restore clamped numeric input values safely if left blank/invalid on blur
+  document.addEventListener('focusout', (e) => {
+    const el = e.target;
+    if (!(el instanceof HTMLInputElement)) return;
+    const action = el.getAttribute('data-action');
+    if (action === 'per-mode-input') {
+      const mode = el.getAttribute('data-mode');
+      if (!mode) return;
+      const saved = Number(state.settings.perModeCounts?.[mode]) || 10;
+      const raw = el.value.trim();
+      const parsed = raw === '' ? NaN : Number(raw);
+      const n = Number.isFinite(parsed)
+        ? Math.max(1, Math.min(200, Math.round(parsed)))
+        : saved;
+      el.value = String(n);
+      syncStepperButtons(el.closest('.count-stepper'), n, 1, 200);
+    } else if (action === 'total-count-input') {
+      const saved = Number(state.settings.totalCount) || 20;
+      const raw = el.value.trim();
+      const parsed = raw === '' ? NaN : Number(raw);
+      const n = Number.isFinite(parsed)
+        ? Math.max(1, Math.min(800, Math.round(parsed)))
+        : saved;
+      el.value = String(n);
+      syncStepperButtons(el.closest('.count-stepper'), n, 1, 800);
+    } else if (el.id === 'timer-minutes-input' && el.value.trim() === '') {
+      el.value = String(state.settings.timerMinutes || 15);
+    } else if (el.id === 'timer-perq-input' && el.value.trim() === '') {
+      el.value = String(state.settings.timerSecondsPerQ || 45);
+    }
+  });
+
+  // Input events (fill-in-the-blank typing, numeric steppers, pass-score slider)
   document.addEventListener('input', (e) => {
     const el = e.target;
     if (!(el instanceof Element)) return;
@@ -2357,55 +2736,34 @@ function bindEvents() {
       return;
     }
 
-    if (action === 'per-mode-slider' || action === 'per-mode-input') {
+    if (action === 'per-mode-input') {
       const mode = el.getAttribute('data-mode');
-      const n = Math.max(1, Math.min(200, Math.round(Number(el.value) || 1)));
-      if (action === 'per-mode-input' && el.value === '') return;
+      if (!mode || el.value.trim() === '') return;
+      const parsed = Number(el.value);
+      if (!Number.isFinite(parsed)) return;
+      const n = Math.max(1, Math.min(200, Math.round(parsed)));
       state.settings = saveSettings({
         perModeCounts: { ...state.settings.perModeCounts, [mode]: n },
       });
-      // Sync sibling input/slider & quick-count chips cleanly without stealing focus
-      const row = el.closest('.count-row');
-      if (row) {
-        const numEl = row.querySelector('[data-action="per-mode-input"]');
-        const rngEl = row.querySelector('[data-action="per-mode-slider"]');
-        if (numEl && numEl !== el) numEl.value = String(n);
-        if (rngEl && rngEl !== el) {
-          const sliderMax = Number(rngEl.max) || 200;
-          rngEl.value = String(Math.min(sliderMax, n));
-        }
-        row.querySelectorAll('[data-action="quick-count"]').forEach((chip) => {
-          const match = Number(chip.getAttribute('data-count')) === n;
-          chip.classList.toggle('is-active', match);
-          chip.setAttribute('aria-pressed', match ? 'true' : 'false');
-        });
-      }
+      syncStepperButtons(el.closest('.count-stepper'), n, 1, 200);
       const summary = computeSetupSummary();
       renderSummaryBar(dom.summaryBar, { summary, settings: state.settings });
-      dom.startBtn.disabled = Boolean(summary.errorMsg) || state.isLoadingQuiz;
+      if (dom.startBtn) dom.startBtn.disabled = Boolean(summary.errorMsg) || state.isLoadingQuiz;
       syncPresetChips();
+      syncWizardStepper(summary);
       syncStickyLaunchBar(summary);
       return;
     }
 
-    if (action === 'total-count-slider' || action === 'total-count-input') {
-      if (action === 'total-count-input' && el.value === '') return;
-      const n = Math.max(1, Math.min(800, Math.round(Number(el.value) || 1)));
+    if (action === 'total-count-input') {
+      if (el.value.trim() === '') return;
+      const parsed = Number(el.value);
+      if (!Number.isFinite(parsed)) return;
+      const n = Math.max(1, Math.min(800, Math.round(parsed)));
       state.settings = saveSettings({ totalCount: n });
+      syncStepperButtons(el.closest('.count-stepper'), n, 1, 800);
       const box = el.closest('.total-count-box');
       if (box) {
-        const numEl = box.querySelector('[data-action="total-count-input"]');
-        const rngEl = box.querySelector('[data-action="total-count-slider"]');
-        if (numEl && numEl !== el) numEl.value = String(n);
-        if (rngEl && rngEl !== el) {
-          const sliderMax = Number(rngEl.max) || 200;
-          rngEl.value = String(Math.min(sliderMax, Math.max(1, n)));
-        }
-        box.querySelectorAll('[data-action="quick-count"]').forEach((chip) => {
-          const match = Number(chip.getAttribute('data-count')) === n;
-          chip.classList.toggle('is-active', match);
-          chip.setAttribute('aria-pressed', match ? 'true' : 'false');
-        });
         const preview = box.querySelector('.split-preview');
         const q = computeModeQuotas(state.settings);
         const enabledModes = MODE_ORDER.filter((m) => (state.settings.enabledModes || []).includes(m));
@@ -2415,8 +2773,9 @@ function bindEvents() {
       }
       const summary = computeSetupSummary();
       renderSummaryBar(dom.summaryBar, { summary, settings: state.settings });
-      dom.startBtn.disabled = Boolean(summary.errorMsg) || state.isLoadingQuiz;
+      if (dom.startBtn) dom.startBtn.disabled = Boolean(summary.errorMsg) || state.isLoadingQuiz;
       syncPresetChips();
+      syncWizardStepper(summary);
       syncStickyLaunchBar(summary);
       return;
     }
@@ -2524,6 +2883,9 @@ function bindEvents() {
     if (e.key === '/' && !isTyping && !hasModifier && !modalOpen && state.view === 'setup') {
       if (dom.topicSearch) {
         e.preventDefault();
+        if (state.resolvedSetupLayout === 'wizard' && state.wizardStep !== 1) {
+          goToWizardStep(1, { scroll: false });
+        }
         dom.topicSearch.focus();
       }
       return;
@@ -2599,6 +2961,8 @@ function bindEvents() {
 async function init() {
   cacheDom();
   initTheme();
+  initSetupLayoutListener();
+  initScrollFades();
   bindEvents();
 
   if (window.location.protocol === 'file:') {

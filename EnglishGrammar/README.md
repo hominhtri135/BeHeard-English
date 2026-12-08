@@ -1,6 +1,6 @@
-# Be Heard | Grammar Master (`v3.0.0`)
+# Be Heard | Grammar Master (`v3.2.0`)
 
-Ứng dụng web luyện ngữ pháp tiếng Anh Mỹ giao tiếp tự nhiên (trình độ **A1–B1**) dành cho người học Việt Nam. Ứng dụng hoàn toàn tĩnh (HTML + CSS + ES Modules thuần), tải lười (lazy-load) từng gói JSON theo chủ đề/thể loại và tương thích trực tiếp với **GitHub Pages** (kể cả chạy dưới subpath `/BeHeard-English/EnglishGrammar/`).
+Ứng dụng web luyện tập và củng cố **ngữ pháp tiếng Anh** (chuẩn Anh–Mỹ, trình độ **A1–B1**) dành cho người học Việt Nam. Ứng dụng hoàn toàn tĩnh (HTML + CSS + ES Modules thuần), tải lười (lazy-load) từng gói JSON theo chủ đề/thể loại và tương thích trực tiếp với **GitHub Pages** (URL chính thức: https://beheard-english.github.io/EnglishGrammar/, đồng thời hỗ trợ subpath `/BeHeard-English/EnglishGrammar/`).
 
 ## Tính năng nổi bật
 
@@ -16,7 +16,8 @@
   - Giao diện **Light / Dark mode** (mặc định theo `prefers-color-scheme`, anti-flash inline `<script>` trong `<head>`, lưu tại `beheard_grammar_v2_theme`).
   - Bộ biểu tượng **inline Lucide SVG** tự khép kín (`js/icons.js`, không phụ thuộc CDN icon ngoài, hạn chế emoji).
   - Câu chữ thân thiện người học (không hiện thuật ngữ kỹ thuật hay chỉ số phase nội bộ trên UI).
-  - Chế độ **Thi (`exam`)** & **Chấm ngay (`instant`)**, hiển thị **Cuộn (`scroll`)** & **Từng câu (`focus`)**, đồng hồ bấm giờ (có **Tạm dừng** che đề), **Mẹo nói kiểu Mỹ**, kho **Ôn câu sai**, thống kê độ phủ & sao lưu/khôi phục tệp JSON.
+  - Thiết lập bài tập lai tự động (**`Từng bước`** 3 bước gọn nhẹ trên mobile `≤ 600px` / **`Đầy đủ`** trên desktop `> 600px`), thẻ chủ đề tối giản (`2` cột mobile / `3` cột desktop), lưới dạng bài `2×2` và bộ tăng/giảm số câu `[−][số][+]` (`±5`).
+  - Chế độ **Chấm khi nộp bài (`exam`)** & **Chấm ngay (`instant`)**, hiển thị **Cuộn (`scroll`)** & **Từng câu (`focus`)**, đồng hồ bấm giờ (có **Tạm dừng** che đề), **Mẹo phát âm & sử dụng**, kho **Ôn câu sai**, thống kê độ phủ & sao lưu/khôi phục tệp JSON.
 - Thuần nhẹ, **không âm thanh / TTS**, không cần build step hay backend.
 
 ---
@@ -98,7 +99,7 @@ Mọi đường dẫn trong ứng dụng đều dùng đường dẫn tương đ
 
 1. Đẩy mã nguồn lên GitHub repository (nhánh `main`).
 2. Vào **Settings → Pages** trên GitHub → chọn **Deploy from a branch** → nhánh `main` và `/ (root)`.
-3. Truy cập `https://<username>.github.io/BeHeard-English/EnglishGrammar/`.
+3. Truy cập URL chính thức `https://beheard-english.github.io/EnglishGrammar/` (hoặc `https://<username>.github.io/BeHeard-English/EnglishGrammar/` nếu host dưới subpath).
 
 *(Nếu tách riêng `EnglishGrammar/` thành một repository độc lập, chỉ cần thêm tệp rỗng `.nojekyll` và `start.sh` vào root repo mới.)*
 

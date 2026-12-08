@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="vi" data-setup-layout="auto">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="description" content="Be Heard | Grammar Master — Luyện ngữ pháp tiếng Anh Mỹ giao tiếp tự nhiên (A1–B1) với 40.000 câu hỏi, 20 chủ đề và 4 dạng bài tập tương tác.">
+  <meta name="description" content="Luyện tập và củng cố ngữ pháp tiếng Anh (A1–B1) với 40.000 câu hỏi, 20 chủ đề và 4 dạng bài tập tương tác.">
   <meta name="theme-color" content="#031383">
   <title>Be Heard | Grammar Master</title>
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
@@ -15,16 +15,16 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="vi_VN">
   <meta property="og:site_name" content="Be Heard English">
-  <meta property="og:title" content="Be Heard | Grammar Master">
-  <meta property="og:description" content="Luyện ngữ pháp tiếng Anh Mỹ giao tiếp tự nhiên (A1–B1) với 40.000 câu hỏi, 20 chủ đề và 4 dạng bài tập tương tác.">
-  <meta property="og:url" content="https://hominhtri135.github.io/BeHeard-English/EnglishGrammar/">
-  <meta property="og:image" content="https://hominhtri135.github.io/BeHeard-English/EnglishGrammar/assets/og-cover.png">
+  <meta property="og:title" content="Be Heard | Grammar Master — 40.000 câu luyện ngữ pháp tiếng Anh">
+  <meta property="og:description" content="Luyện tập và củng cố ngữ pháp tiếng Anh (A1–B1) với 40.000 câu hỏi, 20 chủ đề và 4 dạng bài tập tương tác.">
+  <meta property="og:url" content="https://beheard-english.github.io/EnglishGrammar/">
+  <meta property="og:image" content="https://beheard-english.github.io/EnglishGrammar/assets/og-cover.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Be Heard | Grammar Master">
-  <meta name="twitter:description" content="Luyện ngữ pháp tiếng Anh Mỹ giao tiếp tự nhiên (A1–B1) với 40.000 câu hỏi, 20 chủ đề và 4 dạng bài tập tương tác.">
-  <meta name="twitter:image" content="https://hominhtri135.github.io/BeHeard-English/EnglishGrammar/assets/og-cover.png">
+  <meta name="twitter:title" content="Be Heard | Grammar Master — 40.000 câu luyện ngữ pháp tiếng Anh">
+  <meta name="twitter:description" content="Luyện tập và củng cố ngữ pháp tiếng Anh (A1–B1) với 40.000 câu hỏi, 20 chủ đề và 4 dạng bài tập tương tác.">
+  <meta name="twitter:image" content="https://beheard-english.github.io/EnglishGrammar/assets/og-cover.png">
   <script>
     (function () {
       var theme = 'light';
@@ -45,6 +45,21 @@
       document.documentElement.setAttribute('data-theme', theme);
       var meta = document.querySelector('meta[name="theme-color"]');
       if (meta) meta.setAttribute('content', theme === 'dark' ? '#070c1f' : '#031383');
+
+      var setupLayout = 'auto';
+      try {
+        var rawSettings = window.localStorage.getItem('beheard_grammar_v2_settings');
+        if (rawSettings) {
+          var parsedSettings = JSON.parse(rawSettings);
+          if (
+            parsedSettings &&
+            (parsedSettings.setupLayout === 'wizard' || parsedSettings.setupLayout === 'full')
+          ) {
+            setupLayout = parsedSettings.setupLayout;
+          }
+        }
+      } catch (e2) {}
+      document.documentElement.setAttribute('data-setup-layout', setupLayout);
     })();
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -101,18 +116,18 @@
         <div class="brand-group">
           <div class="brand-badge-row">
             <span class="brand-pill">
-              <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg>
-              <span>Be Heard Speaking</span>
+              <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
+              <span>BE HEARD ENGLISH</span>
             </span>
             <span class="bank-meta-pill" id="bank-meta-badge">40.000 câu hỏi · 20 chủ đề · 4 dạng bài</span>
           </div>
           <div class="title-row">
             <span class="brand-emblem" aria-hidden="true">
-              <img class="brand-emblem-img" src="./assets/favicon.svg" alt="" width="44" height="44" decoding="async">
+              <img class="brand-emblem-img" src="./assets/favicon.svg" alt="" width="48" height="48" decoding="async">
             </span>
             <div class="title-copy">
               <h1 class="app-title">Grammar Master</h1>
-              <p class="app-subtitle">Luyện ngữ pháp tiếng Anh Mỹ giao tiếp tự nhiên (A1–B1)</p>
+              <p class="app-subtitle">Luyện tập và củng cố ngữ pháp tiếng Anh <span class="nowrap">(A1–B1)</span></p>
             </div>
           </div>
         </div>
@@ -142,7 +157,31 @@
     <!-- Single Persistent Main Landmark (covers both Setup & Active Quiz views) -->
     <main id="app-main" tabindex="-1">
       <!-- ==================== SETUP VIEW ==================== -->
-      <section id="setup-view" aria-label="Tùy chỉnh bài luyện tập">
+      <section id="setup-view" data-wizard-step="1" aria-label="Tùy chỉnh bài luyện tập">
+        <!-- Hybrid Setup Layout Switcher -->
+        <div class="setup-layout-bar" role="group" aria-label="Chế độ thiết lập bài luyện tập">
+          <span class="setup-layout-label">
+            <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>
+            <span>Chế độ thiết lập</span>
+          </span>
+          <div class="seg-group setup-layout-switch">
+            <button
+              type="button"
+              class="seg-btn"
+              data-action="set-setup-layout"
+              data-layout="wizard"
+              aria-pressed="false"
+            >Từng bước</button>
+            <button
+              type="button"
+              class="seg-btn"
+              data-action="set-setup-layout"
+              data-layout="full"
+              aria-pressed="false"
+            >Đầy đủ</button>
+          </div>
+        </div>
+
         <!-- 1-click Presets -->
         <section class="panel panel-presets" aria-label="Cấu hình nhanh">
           <div class="panel-head-inline">
@@ -176,8 +215,43 @@
           </div>
         </section>
 
+        <!-- Clickable 3-Step Wizard Stepper (shown in wizard mode) -->
+        <nav id="setup-stepper" class="setup-stepper" aria-label="Các bước thiết lập bài luyện tập">
+          <button
+            type="button"
+            class="stepper-tab is-active"
+            data-action="wizard-goto"
+            data-step="1"
+            aria-current="step"
+          >
+            <span class="stepper-num" aria-hidden="true">1</span>
+            <span class="stepper-label">Chủ đề</span>
+          </button>
+          <span class="stepper-connector" aria-hidden="true"></span>
+          <button
+            type="button"
+            class="stepper-tab"
+            data-action="wizard-goto"
+            data-step="2"
+          >
+            <span class="stepper-num" aria-hidden="true">2</span>
+            <span class="stepper-label">Bài tập</span>
+          </button>
+          <span class="stepper-connector" aria-hidden="true"></span>
+          <button
+            type="button"
+            class="stepper-tab"
+            data-action="wizard-goto"
+            data-step="3"
+          >
+            <span class="stepper-num" aria-hidden="true">3</span>
+            <span class="stepper-label">Nâng cao</span>
+            <span id="stepper-adv-dot" class="stepper-adv-dot hidden" aria-hidden="true"></span>
+          </button>
+        </nav>
+
         <!-- Step 1: Topics -->
-        <section class="panel" aria-labelledby="topics-heading">
+        <section class="panel" data-setup-step="1" aria-labelledby="topics-heading">
           <div class="panel-header">
             <div>
               <h2 id="topics-heading" class="panel-title">
@@ -272,14 +346,14 @@
         </section>
 
         <!-- Step 2: Modes & Question Counts -->
-        <section class="panel" aria-labelledby="modes-heading">
+        <section class="panel" data-setup-step="2" aria-labelledby="modes-heading">
           <div class="panel-header">
             <div>
               <h2 id="modes-heading" class="panel-title">
                 <span class="step-num" aria-hidden="true">2</span>
                 <span>Thể loại &amp; Số lượng câu</span>
               </h2>
-              <p class="panel-subtitle">Kết hợp linh hoạt 4 dạng bài tập tương tác tiếng Anh Mỹ giao tiếp tự nhiên.</p>
+              <p class="panel-subtitle">Kết hợp linh hoạt 4 dạng bài tập tương tác đa dạng.</p>
             </div>
           </div>
 
@@ -321,27 +395,38 @@
             </div>
           </div>
 
-          <!-- Quick Play-Style Row (2-way synced with Step 3) -->
-          <div class="quick-play-style" role="group" aria-label="Kiểu luyện tập nhanh">
+          <!-- Play-Style Row (single source of truth for viewMode & feedbackMode) -->
+          <div class="quick-play-style" role="group" aria-label="Kiểu hiển thị và cách chấm điểm">
             <div class="qps-item">
-              <span class="qps-label">Hiển thị</span>
+              <span class="qps-label">Kiểu hiển thị</span>
               <div class="seg-group">
                 <button type="button" class="seg-btn is-active" data-action="set-setting" data-setting="viewMode" data-value="focus" aria-pressed="true">Từng câu</button>
-                <button type="button" class="seg-btn" data-action="set-setting" data-setting="viewMode" data-value="scroll" aria-pressed="false">Cuộn hết</button>
+                <button type="button" class="seg-btn" data-action="set-setting" data-setting="viewMode" data-value="scroll" aria-pressed="false">Tất cả câu</button>
               </div>
             </div>
             <div class="qps-item">
-              <span class="qps-label">Chấm điểm</span>
+              <span class="qps-label">Cách chấm điểm</span>
               <div class="seg-group">
-                <button type="button" class="seg-btn is-active" data-action="set-setting" data-setting="feedbackMode" data-value="instant" aria-pressed="true">Chấm ngay</button>
-                <button type="button" class="seg-btn" data-action="set-setting" data-setting="feedbackMode" data-value="exam" aria-pressed="false">Thi thử</button>
+                <button type="button" class="seg-btn is-active" data-action="set-setting" data-setting="feedbackMode" data-value="instant" aria-pressed="true">Chấm ngay từng câu</button>
+                <button type="button" class="seg-btn" data-action="set-setting" data-setting="feedbackMode" data-value="exam" aria-pressed="false">Chấm khi nộp bài</button>
               </div>
             </div>
           </div>
         </section>
 
         <!-- Step 3: Collapsible Advanced Settings -->
-        <section class="panel panel-adv" aria-labelledby="adv-toggle-btn">
+        <section class="panel panel-adv" data-setup-step="3" aria-label="Tùy chỉnh nâng cao">
+          <div class="panel-header adv-wizard-head">
+            <div>
+              <h2 id="adv-wizard-heading" class="panel-title">
+                <span class="step-num" aria-hidden="true">3</span>
+                <span>Tùy chỉnh nâng cao</span>
+                <span class="adv-opt-pill">Tùy chọn</span>
+                <span id="adv-active-badge-wizard" class="adv-active-badge hidden"></span>
+              </h2>
+              <p class="panel-subtitle">Độ khó, ngữ cảnh, thời gian làm bài và gợi ý học tập.</p>
+            </div>
+          </div>
           <button
             type="button"
             id="adv-toggle-btn"
@@ -426,21 +511,21 @@
                 </div>
               </div>
 
-              <!-- Group C: Speaking Contexts (full width across 2 cols) -->
+              <!-- Group C: Everyday Contexts (full width across 2 cols) -->
               <div class="adv-card adv-card-wide">
                 <h3 class="adv-card-title">
                   <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
-                  <span>Ngữ cảnh giao tiếp đời sống</span>
+                  <span>Ngữ cảnh đời sống</span>
                 </h3>
-                <p class="adv-note">Chọn "Tất cả" để luyện đa dạng mọi tình huống trò chuyện hằng ngày.</p>
+                <p class="adv-note">Chọn "Tất cả" để luyện đa dạng mọi tình huống hằng ngày.</p>
                 <div id="context-pills" class="pill-row pill-wrap"></div>
               </div>
 
-              <!-- Group D: Layout, View, Feedback -->
+              <!-- Group D: Question & Option Order -->
               <div class="adv-card">
                 <h3 class="adv-card-title">
                   <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/><path d="M14 4h7"/><path d="M14 9h7"/><path d="M14 15h7"/><path d="M14 20h7"/></svg>
-                  <span>Bố cục &amp; Chế độ chấm điểm</span>
+                  <span>Trật tự câu &amp; đáp án</span>
                 </h3>
 
                 <div class="adv-field">
@@ -448,22 +533,6 @@
                   <div class="seg-group">
                     <button type="button" class="seg-btn" data-action="set-setting" data-setting="layoutMode" data-value="grouped" aria-pressed="false">Gom theo dạng</button>
                     <button type="button" class="seg-btn" data-action="set-setting" data-setting="layoutMode" data-value="mixed" aria-pressed="false">Trộn lẫn</button>
-                  </div>
-                </div>
-
-                <div class="adv-field">
-                  <span class="adv-label">Kiểu hiển thị</span>
-                  <div class="seg-group">
-                    <button type="button" class="seg-btn" data-action="set-setting" data-setting="viewMode" data-value="focus" aria-pressed="false">Từng câu tập trung</button>
-                    <button type="button" class="seg-btn" data-action="set-setting" data-setting="viewMode" data-value="scroll" aria-pressed="false">Cuộn tất cả</button>
-                  </div>
-                </div>
-
-                <div class="adv-field">
-                  <span class="adv-label">Chấm điểm</span>
-                  <div class="seg-group">
-                    <button type="button" class="seg-btn" data-action="set-setting" data-setting="feedbackMode" data-value="instant" aria-pressed="false">Chấm ngay từng câu</button>
-                    <button type="button" class="seg-btn" data-action="set-setting" data-setting="feedbackMode" data-value="exam" aria-pressed="false">Nộp xong mới chấm</button>
                   </div>
                 </div>
 
@@ -569,7 +638,7 @@
 
                   <label class="switch-row" for="set-showSpeakingTip">
                     <input type="checkbox" id="set-showSpeakingTip" name="showSpeakingTip" data-setting="showSpeakingTip">
-                    <span class="inline-label">Hiện <strong>Mẹo nói kiểu Mỹ</strong> sau khi chấm</span>
+                    <span class="inline-label">Hiện <strong>Mẹo phát âm &amp; sử dụng</strong> sau khi chấm</span>
                   </label>
 
                   <label class="switch-row" for="set-showWordTypeHints">
@@ -598,7 +667,6 @@
         <section class="launch-zone" aria-label="Tóm tắt bài luyện tập">
           <div id="live-summary-bar" class="summary-bar">
             <div class="summary-stats" aria-hidden="true">
-              <div class="skel-stat skel-shimmer"></div>
               <div class="skel-stat skel-shimmer"></div>
               <div class="skel-stat skel-shimmer"></div>
               <div class="skel-stat skel-shimmer"></div>
@@ -725,20 +793,69 @@
     </main>
 
     <footer class="app-footer">
-      <span><strong>Be Heard | Grammar Master</strong> · Tiếng Anh Mỹ giao tiếp tự nhiên · Tự động lưu tiến độ học</span>
+      <span><strong>Be Heard | Grammar Master</strong> · Luyện tập ngữ pháp tiếng Anh · Tự động lưu tiến độ học</span>
     </footer>
   </div>
 
-  <!-- ==================== STICKY BOTTOM LAUNCH BAR (SETUP) ==================== -->
-  <div id="sticky-launch-bar" class="sticky-launch-bar hidden" role="region" aria-label="Bắt đầu nhanh bài luyện tập">
+  <!-- ==================== STICKY BOTTOM LAUNCH / WIZARD BAR (SETUP) ==================== -->
+  <div id="sticky-launch-bar" class="sticky-launch-bar hidden" data-bar-mode="full" role="region" aria-label="Điều hướng và bắt đầu bài luyện tập">
     <div class="sticky-launch-inner">
-      <div class="sticky-launch-meta">
-        <span id="sticky-launch-summary" class="sticky-launch-summary">1 chủ đề · 2 dạng · 20 câu</span>
+      <!-- Full mode row -->
+      <div class="sticky-bar-row sticky-mode-full">
+        <div class="sticky-launch-meta">
+          <span id="sticky-launch-summary" class="sticky-launch-summary">1 chủ đề · 2 dạng · 20 câu</span>
+        </div>
+        <button type="button" id="sticky-start-btn" class="btn btn-gold sticky-start-btn" data-action="start-quiz">
+          <span id="sticky-start-label">Bắt đầu (20 câu)</span>
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </button>
       </div>
-      <button type="button" id="sticky-start-btn" class="btn btn-gold sticky-start-btn" data-action="start-quiz">
-        <span id="sticky-start-label">Bắt đầu (20 câu)</span>
-        <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-      </button>
+
+      <!-- Wizard Step 1 row -->
+      <div class="sticky-bar-row sticky-mode-w1">
+        <div class="sticky-launch-meta">
+          <span id="wiz-s1-status" class="sticky-launch-summary">Đã chọn 1 chủ đề</span>
+        </div>
+        <div class="sticky-wiz-actions">
+          <button type="button" id="wiz-quick-start-btn" class="btn-sticky-sec" data-action="start-quiz" title="Bắt đầu ngay với cấu hình hiện tại">
+            <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+            <span>Chạy ngay</span>
+          </button>
+          <button type="button" id="wiz-next-btn" class="btn btn-gold sticky-start-btn" data-action="wizard-next">
+            <span>Tiếp theo</span>
+            <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Wizard Step 2 row -->
+      <div class="sticky-bar-row sticky-mode-w2">
+        <button type="button" class="btn-sticky-sec btn-sticky-back" data-action="wizard-prev" aria-label="Quay lại bước 1: Chọn chủ đề">
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+          <span>Trước</span>
+        </button>
+        <button type="button" id="wiz-adv-btn" class="btn-sticky-sec btn-sticky-adv" data-action="wizard-goto" data-step="3" aria-label="Tới bước 3: Tùy chỉnh nâng cao">
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="21" x2="14" y1="4" y2="4"/><line x1="10" x2="3" y1="4" y2="4"/><line x1="21" x2="12" y1="12" y2="12"/><line x1="8" x2="3" y1="12" y2="12"/><line x1="21" x2="16" y1="20" y2="20"/><line x1="12" x2="3" y1="20" y2="20"/><line x1="14" x2="14" y1="2" y2="6"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="16" x2="16" y1="18" y2="22"/></svg>
+          <span>Nâng cao</span>
+          <span id="wiz-adv-pill" class="wiz-adv-pill hidden"></span>
+        </button>
+        <button type="button" id="wiz-s2-start-btn" class="btn btn-gold sticky-start-btn sticky-start-grow" data-action="start-quiz">
+          <span id="wiz-s2-start-label">Bắt đầu (20 câu)</span>
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </button>
+      </div>
+
+      <!-- Wizard Step 3 row -->
+      <div class="sticky-bar-row sticky-mode-w3">
+        <button type="button" class="btn-sticky-sec btn-sticky-back" data-action="wizard-prev" aria-label="Quay lại bước 2: Thể loại và số câu">
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+          <span>Trước</span>
+        </button>
+        <button type="button" id="wiz-s3-start-btn" class="btn btn-gold sticky-start-btn sticky-start-grow" data-action="start-quiz">
+          <span id="wiz-s3-start-label">Bắt đầu (20 câu)</span>
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </button>
+      </div>
     </div>
   </div>
 
