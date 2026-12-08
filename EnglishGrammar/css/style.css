@@ -21,6 +21,17 @@
   --hero-bg: linear-gradient(135deg, #031383 0%, #1a2a9e 100%);
   --hero-shadow-inset: rgba(2, 12, 87, 0.35);
 
+  /* Pre-composited frosted glass tokens for static hero header controls (zero backdrop-filter) */
+  --hdr-btn-bg: linear-gradient(180deg, rgba(50, 64, 166, 0.94) 0%, rgba(36, 50, 152, 0.94) 100%);
+  --hdr-btn-bg-hover: linear-gradient(180deg, rgba(68, 84, 186, 0.96) 0%, rgba(50, 66, 170, 0.96) 100%);
+  --hdr-btn-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.24), 0 1px 2px rgba(2, 12, 87, 0.18);
+  --hdr-btn-install-bg: linear-gradient(180deg, rgba(64, 74, 152, 0.93) 0%, rgba(46, 57, 140, 0.94) 100%);
+  --hdr-btn-install-bg-hover: linear-gradient(180deg, rgba(84, 92, 162, 0.96) 0%, rgba(62, 72, 148, 0.96) 100%);
+  --hdr-btn-install-shadow: inset 0 1px 0 rgba(255, 232, 130, 0.24), 0 1px 2px rgba(2, 12, 87, 0.18);
+  --hdr-btn-theme-bg: linear-gradient(180deg, rgba(72, 76, 138, 0.94) 0%, rgba(52, 57, 124, 0.95) 100%);
+  --hdr-btn-theme-bg-hover: linear-gradient(180deg, rgba(94, 96, 148, 0.96) 0%, rgba(70, 74, 134, 0.96) 100%);
+  --hdr-btn-theme-shadow: inset 0 1px 0 rgba(255, 232, 130, 0.28), 0 1px 2px rgba(2, 12, 87, 0.18);
+
   --primary-soft: #eef2ff;
   --primary-tint: #f5f8ff;
   --primary-pill-bg: #e0e7ff;
@@ -203,6 +214,17 @@
   --hero-bg: linear-gradient(135deg, #0b1648 0%, #152672 100%);
   --hero-shadow-inset: rgba(4, 8, 28, 0.55);
 
+  /* Pre-composited frosted glass tokens for static hero header controls (zero backdrop-filter) */
+  --hdr-btn-bg: linear-gradient(180deg, rgba(44, 57, 114, 0.95) 0%, rgba(30, 42, 94, 0.96) 100%);
+  --hdr-btn-bg-hover: linear-gradient(180deg, rgba(58, 74, 140, 0.97) 0%, rgba(42, 56, 116, 0.97) 100%);
+  --hdr-btn-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14), 0 1px 3px rgba(2, 6, 23, 0.32);
+  --hdr-btn-install-bg: linear-gradient(180deg, rgba(56, 65, 112, 0.94) 0%, rgba(39, 49, 94, 0.96) 100%);
+  --hdr-btn-install-bg-hover: linear-gradient(180deg, rgba(74, 82, 124, 0.96) 0%, rgba(54, 64, 108, 0.97) 100%);
+  --hdr-btn-install-shadow: inset 0 1px 0 rgba(255, 232, 130, 0.16), 0 1px 3px rgba(2, 6, 23, 0.32);
+  --hdr-btn-theme-bg: linear-gradient(180deg, rgba(64, 68, 96, 0.95) 0%, rgba(46, 51, 80, 0.96) 100%);
+  --hdr-btn-theme-bg-hover: linear-gradient(180deg, rgba(84, 86, 112, 0.97) 0%, rgba(62, 66, 94, 0.97) 100%);
+  --hdr-btn-theme-shadow: inset 0 1px 0 rgba(255, 232, 130, 0.2), 0 1px 3px rgba(2, 6, 23, 0.32);
+
   --primary-soft: rgba(99, 132, 255, 0.14);
   --primary-tint: #131d3f;
   --primary-pill-bg: rgba(99, 132, 255, 0.22);
@@ -370,13 +392,35 @@
   will-change: clip-path;
 }
 
-/* Freeze non-VT CSS transitions during theme snapshot/wipe (preserve backdrop-filter glass) */
+/* Freeze non-VT CSS transitions during theme snapshot/wipe */
 html.is-vt-theme,
 html.is-vt-theme *,
 html.is-vt-theme *::before,
 html.is-vt-theme *::after {
   transition-duration: 0s !important;
   transition-delay: 0s !important;
+}
+
+/* Pause backdrop-filter strictly on scrolling/full-screen overlays during VT wipe */
+html.is-vt-theme {
+  --hud-bg: rgba(255, 255, 255, 0.985);
+  --pause-bg: rgba(240, 247, 255, 0.985);
+  --scrim-bg: rgba(3, 19, 131, 0.56);
+}
+
+html.is-vt-theme[data-theme="dark"] {
+  --hud-bg: rgba(15, 23, 51, 0.985);
+  --pause-bg: rgba(7, 12, 31, 0.985);
+  --scrim-bg: rgba(3, 6, 18, 0.82);
+}
+
+html.is-vt-theme .sticky-launch-bar,
+html.is-vt-theme .sticky-hud,
+html.is-vt-theme .focus-pager,
+html.is-vt-theme .modal-backdrop,
+html.is-vt-theme .pause-overlay {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
 }
 
 /* Pure-GPU opacity veil fallback (unsupported browsers & low-power devices) */
@@ -694,7 +738,8 @@ select:focus-visible {
   padding: 0 13px;
   border-radius: 12px;
   border: 1.5px solid rgba(255, 255, 255, 0.24);
-  background: rgba(255, 255, 255, 0.12);
+  background: var(--hdr-btn-bg);
+  box-shadow: var(--hdr-btn-shadow);
   color: #ffffff;
   font-weight: 700;
   font-size: 0.86rem;
@@ -702,15 +747,14 @@ select:focus-visible {
   text-decoration: none;
   white-space: nowrap;
   cursor: pointer;
-  backdrop-filter: blur(6px);
   transition: transform var(--dur-fast) var(--ease-standard),
     border-color 180ms var(--ease-standard),
-    background-color 180ms var(--ease-standard),
-    color 180ms var(--ease-standard);
+    color 180ms var(--ease-standard),
+    box-shadow 180ms var(--ease-standard);
 }
 
 .hdr-btn:hover {
-  background: rgba(255, 255, 255, 0.22);
+  background: var(--hdr-btn-bg-hover);
   border-color: rgba(255, 255, 255, 0.45);
   transform: translateY(-1px);
 }
@@ -731,14 +775,15 @@ select:focus-visible {
   min-height: 42px;
   flex: 0 0 42px;
   padding: 0;
-  border-color: rgba(255, 215, 0, 0.42);
-  background: rgba(255, 215, 0, 0.14);
+  border-color: rgba(255, 215, 0, 0.44);
+  background: var(--hdr-btn-theme-bg);
+  box-shadow: var(--hdr-btn-theme-shadow);
   color: #fff8cc;
 }
 
 .hdr-btn-theme:hover {
   border-color: var(--accent);
-  background: rgba(255, 215, 0, 0.24);
+  background: var(--hdr-btn-theme-bg-hover);
   color: #ffffff;
 }
 
@@ -779,31 +824,43 @@ select:focus-visible {
 .hdr-btn-install {
   display: none;
   border-color: rgba(255, 215, 0, 0.36);
-  background: rgba(255, 255, 255, 0.12);
+  background: var(--hdr-btn-install-bg);
+  box-shadow: var(--hdr-btn-install-shadow);
   color: #ffe45e;
-  -webkit-backdrop-filter: blur(6px);
-  backdrop-filter: blur(6px);
 }
 
 .hdr-btn-install:active {
   transform: scale(0.95);
-  background: rgba(255, 215, 0, 0.22);
+  background: var(--hdr-btn-install-bg-hover);
   border-color: rgba(255, 215, 0, 0.72);
 }
 
 @media (hover: hover) and (pointer: fine) {
   .hdr-btn-install:hover {
     border-color: var(--accent);
-    background: rgba(255, 215, 0, 0.22);
+    background: var(--hdr-btn-install-bg-hover);
     color: #fff6b3;
     transform: translateY(-1px);
   }
 }
 
 @media (hover: none) {
+  .hdr-btn:hover {
+    border-color: rgba(255, 255, 255, 0.24);
+    background: var(--hdr-btn-bg);
+    transform: none;
+  }
+
+  .hdr-btn-theme:hover {
+    border-color: rgba(255, 215, 0, 0.44);
+    background: var(--hdr-btn-theme-bg);
+    color: #fff8cc;
+    transform: none;
+  }
+
   .hdr-btn-install:hover {
     border-color: rgba(255, 215, 0, 0.36);
-    background: rgba(255, 255, 255, 0.12);
+    background: var(--hdr-btn-install-bg);
     color: #ffe45e;
     transform: none;
   }
@@ -2805,6 +2862,7 @@ html[data-app-installed="true"] .hdr-btn-install,
   z-index: 30;
   background: var(--hud-bg);
   backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
   border: 2px solid var(--brand-border);
   border-radius: 18px;
   padding: 11px 16px;
@@ -3125,6 +3183,7 @@ html[data-app-installed="true"] .hdr-btn-install,
   min-height: 290px;
   background: var(--pause-bg);
   backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   border: 2.5px dashed var(--brand-border);
   border-radius: 22px;
   z-index: 20;
@@ -4385,6 +4444,7 @@ tr.row-danger .bd-pct { color: var(--error); }
   z-index: 100;
   background: var(--scrim-bg);
   backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
   display: flex;
   align-items: center;
   justify-content: center;

@@ -88,7 +88,7 @@ Mọi cặp màu chữ/nền phải đạt chuẩn tương phản **WCAG AA** (`
 - **Nút chuyển đổi:** Dạng **chỉ biểu tượng (icon-only)** `#theme-toggle-btn` (`moon` / `sun`), luôn cập nhật `aria-label` và `aria-pressed`.
 - **Hiệu ứng chuyển theme:**
   - Ưu tiên **`document.startViewTransition()`** lan tròn (`clip-path: circle(...)` từ tâm `#theme-toggle-btn` trên `::view-transition-new(root)`).
-  - Đóng băng chuyển tiếp DOM về `0` qua **`html.is-vt-theme`** (**giữ nguyên `backdrop-filter`** để không chớp mất hiệu ứng kính mờ trên nút/thanh nổi; tự dọn ở `vt.finished` + timeout an toàn), thời lượng thích ứng `320–440ms`, trì hoãn `saveTheme()` khỏi callback chụp (flush trên `pagehide`), và fallback thuần GPU **`.theme-fade-veil`** (`opacity` `200ms`) trên trình duyệt chưa hỗ trợ View Transitions API hoặc thiết bị cấu hình thấp (`saveData`, RAM `<= 2 GB`, CPU `<= 2`).
+  - Dùng **bề mặt kính mờ tiền kết hợp (`0` `backdrop-filter`)** cho các nút header tĩnh (chống tụt blur khi WebKit chụp snapshot & bỏ shader blur trên Android), đồng thời qua **`html.is-vt-theme`** đóng băng chuyển tiếp DOM về `0` và chỉ tạm tắt `backdrop-filter` trên lớp phủ cuộn/toàn màn hình (`.sticky-launch-bar`, `.sticky-hud`, `.focus-pager`, `.modal-backdrop`, `.pause-overlay`) kèm `--hud-bg` `0.985` đục mượt (tự dọn ở `vt.finished` + timeout an toàn), thời lượng thích ứng `320–440ms`, trì hoãn `saveTheme()` khỏi callback chụp (flush trên `pagehide`), và fallback thuần GPU **`.theme-fade-veil`** (`opacity` `200ms`) trên trình duyệt chưa hỗ trợ View Transitions API hoặc thiết bị cấu hình thấp (`saveData`, RAM `<= 2 GB`, CPU `<= 2`).
   - Bỏ qua toàn bộ hiệu ứng khi bật **`prefers-reduced-motion: reduce`** (kiểm tra ở cả CSS media query lẫn hàm `prefersReducedMotion()` trong JS).
 
 ---

@@ -88,6 +88,13 @@
       --hero-dot: rgba(255, 255, 255, 0.11);
       --hero-inset: inset 0 -4px 0 rgba(2, 12, 87, 0.35);
 
+      /* Pre-composited frosted glass tokens for static hero controls (zero backdrop-filter) */
+      --portal-glass-btn-bg: linear-gradient(180deg, rgba(42, 52, 118, 0.94) 0%, rgba(28, 38, 102, 0.95) 100%);
+      --portal-glass-btn-bg-hover: linear-gradient(180deg, rgba(64, 78, 166, 0.96) 0%, rgba(46, 60, 146, 0.96) 100%);
+      --portal-glass-btn-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 1px 2px rgba(2, 12, 87, 0.2);
+      --portal-kpi-bg: linear-gradient(180deg, rgba(50, 64, 164, 0.92) 0%, rgba(36, 51, 152, 0.93) 100%);
+      --portal-kpi-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18), 0 1px 3px rgba(2, 12, 87, 0.16);
+
       --text-main: #031383;
       --text-body: #1e293b;
       --text-light: #4b5c7d;
@@ -184,6 +191,13 @@
       --hero-dot: rgba(255, 255, 255, 0.08);
       --hero-inset: inset 0 -4px 0 rgba(4, 8, 28, 0.58);
 
+      /* Pre-composited frosted glass tokens for static hero controls (zero backdrop-filter) */
+      --portal-glass-btn-bg: linear-gradient(180deg, rgba(42, 49, 86, 0.94) 0%, rgba(28, 35, 70, 0.95) 100%);
+      --portal-glass-btn-bg-hover: linear-gradient(180deg, rgba(58, 68, 114, 0.96) 0%, rgba(42, 52, 96, 0.96) 100%);
+      --portal-glass-btn-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14), 0 1px 3px rgba(2, 6, 23, 0.34);
+      --portal-kpi-bg: linear-gradient(180deg, rgba(46, 58, 118, 0.93) 0%, rgba(34, 46, 102, 0.94) 100%);
+      --portal-kpi-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14), 0 1px 3px rgba(2, 6, 23, 0.28);
+
       --text-main: #e8eeff;
       --text-body: #dce4f9;
       --text-light: #a8b7de;
@@ -264,7 +278,7 @@
       will-change: clip-path;
     }
 
-    /* Freeze non-VT CSS transitions during theme snapshot/wipe (preserve backdrop-filter glass) */
+    /* Freeze non-VT CSS transitions during theme snapshot/wipe */
     html.is-vt-theme,
     html.is-vt-theme *,
     html.is-vt-theme *::before,
@@ -512,24 +526,30 @@
       padding: 0;
       border-radius: 12px;
       border: 1.5px solid rgba(255, 255, 255, 0.3);
-      background-color: rgba(10, 20, 74, 0.32);
+      background: var(--portal-glass-btn-bg);
+      box-shadow: var(--portal-glass-btn-shadow);
       color: #ffffff;
       line-height: 1;
       cursor: pointer;
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
       overflow: hidden;
       transition:
-        background-color var(--dur-fast) var(--ease-standard),
         border-color var(--dur-fast) var(--ease-standard),
         box-shadow var(--dur-fast) var(--ease-standard),
         transform var(--dur-fast) var(--ease-out-expo);
     }
 
     .theme-toggle:hover {
-      background-color: rgba(255, 255, 255, 0.22);
+      background: var(--portal-glass-btn-bg-hover);
       border-color: rgba(255, 255, 255, 0.5);
       transform: translateY(-1px);
+    }
+
+    @media (hover: none) {
+      .theme-toggle:hover {
+        background: var(--portal-glass-btn-bg);
+        border-color: rgba(255, 255, 255, 0.3);
+        transform: none;
+      }
     }
 
     .theme-toggle:active {
@@ -600,14 +620,14 @@
 
     .hero-kpi {
       min-width: 0;
-      background: rgba(255, 255, 255, 0.11);
+      background: var(--portal-kpi-bg);
+      box-shadow: var(--portal-kpi-shadow);
       border: 1.5px solid rgba(255, 255, 255, 0.2);
       border-radius: var(--radius-md);
       padding: 13px 16px;
       display: flex;
       align-items: center;
       gap: 13px;
-      backdrop-filter: blur(4px);
     }
 
     .hero-kpi-icon {
