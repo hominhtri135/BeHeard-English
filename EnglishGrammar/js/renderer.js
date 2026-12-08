@@ -1623,7 +1623,11 @@ export function renderStatsModalBody(
             <button type="button" class="btn-sec" data-action="export-backup">${icon('download', { size: 15 })}<span>Sao lưu tiến độ</span></button>
             <button type="button" class="btn-sec" data-action="trigger-import">${icon('upload', { size: 15 })}<span>Khôi phục tiến độ</span></button>
             <input type="file" id="import-backup-input" name="importBackupFile" class="hidden" accept=".json,application/json" aria-label="Chọn tệp sao lưu tiến độ">
-            <button type="button" class="btn-sec btn-sec-warn" data-action="confirm-reset-seen-all">${icon('rotate-ccw', { size: 15 })}<span>Đặt lại câu đã luyện</span></button>
+            ${
+              totalSeen > 0
+                ? `<button type="button" class="btn-sec btn-sec-warn" data-action="confirm-reset-seen-all">${icon('rotate-ccw', { size: 15 })}<span>Đặt lại ${formatNumber(totalSeen)} câu đã luyện</span></button>`
+                : ''
+            }
             <button type="button" class="btn-sec btn-sec-danger" data-action="confirm-clear-all">${icon('trash-2', { size: 15 })}<span>Xóa toàn bộ tiến độ</span></button>
           </div>
         </section>

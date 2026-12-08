@@ -4,7 +4,7 @@
  * for Be Heard | Grammar Master (storage, db-loader, quiz-engine, grader).
  *
  * Run:
- *   node /mnt/DATA/Workspace/English/BeHeard-English/EnglishGrammar/scripts/test_engine.mjs
+ *   node scripts/test_engine.mjs
  */
 
 import assert from 'node:assert/strict';

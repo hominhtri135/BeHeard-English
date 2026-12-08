@@ -88,12 +88,7 @@
         <div class="header-actions">
           <button type="button" class="hdr-btn hdr-btn-stats" data-action="open-stats" title="Thống kê &amp; Lịch sử học tập">
             <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
-            <span class="hdr-stats-label">Thống kê</span>
-          </button>
-          <button type="button" class="hdr-btn hdr-btn-mistakes" id="header-mistake-btn" data-action="practice-mistakes-now" title="Ôn lại các câu từng làm sai">
-            <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
-            <span class="hdr-mistakes-label">Ôn sai</span>
-            <span class="mistake-pill is-zero" id="header-mistake-count">0</span>
+            <span class="hdr-stats-label">Thống kê<span class="hdr-stats-extra"> &amp; Lịch sử</span></span>
           </button>
           <button
             type="button"
@@ -188,6 +183,7 @@
             <button type="button" class="preset-chip preset-chip-mistake" data-action="apply-preset" data-preset="mistakes" aria-pressed="false">
               <svg class="icon preset-icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
               <span>Ôn câu từng sai</span>
+              <span class="preset-mistake-pill hidden" id="preset-mistake-count">0</span>
             </button>
           </div>
         </section>
@@ -372,8 +368,16 @@
             </div>
           </div>
 
-          <!-- Play-Style Row (single source of truth for viewMode & feedbackMode) -->
-          <div class="quick-play-style" role="group" aria-label="Kiểu hiển thị và cách chấm điểm">
+          <!-- Difficulty & Play-Style Row (single source of truth for difficulties, viewMode & feedbackMode) -->
+          <div class="quick-play-style" role="group" aria-label="Mức độ khó, kiểu hiển thị và cách chấm điểm">
+            <div class="qps-item qps-item-wide">
+              <span class="qps-label">Mức độ khó (CEFR)</span>
+              <div class="pill-row qps-diff-pills" role="group" aria-label="Mức độ khó CEFR">
+                <button type="button" class="filter-pill is-active" data-action="toggle-diff" data-diff="easy" aria-pressed="true">Dễ · A1</button>
+                <button type="button" class="filter-pill is-active" data-action="toggle-diff" data-diff="medium" aria-pressed="true">Vừa · A2</button>
+                <button type="button" class="filter-pill is-active" data-action="toggle-diff" data-diff="hard" aria-pressed="true">Khó · B1</button>
+              </div>
+            </div>
             <div class="qps-item">
               <span class="qps-label">Kiểu hiển thị</span>
               <div class="seg-group">
@@ -401,7 +405,7 @@
                 <span class="adv-opt-pill">Tùy chọn</span>
                 <span id="adv-active-badge-wizard" class="adv-active-badge hidden"></span>
               </h2>
-              <p class="panel-subtitle">Độ khó, ngữ cảnh, thời gian làm bài và gợi ý học tập.</p>
+              <p class="panel-subtitle">Hình thức câu, ngữ cảnh, thời gian làm bài và gợi ý học tập.</p>
             </div>
           </div>
           <button
@@ -415,7 +419,7 @@
               <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="21" x2="14" y1="4" y2="4"/><line x1="10" x2="3" y1="4" y2="4"/><line x1="21" x2="12" y1="12" y2="12"/><line x1="8" x2="3" y1="12" y2="12"/><line x1="21" x2="16" y1="20" y2="20"/><line x1="12" x2="3" y1="20" y2="20"/><line x1="14" x2="14" y1="2" y2="6"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="16" x2="16" y1="18" y2="22"/></svg>
               <span>Tùy chỉnh nâng cao</span>
               <span id="adv-active-badge" class="adv-active-badge hidden"></span>
-              <small id="adv-toggle-hint" class="adv-toggle-hint">Độ khó · Ngữ cảnh · Hội thoại · Thời gian · Gợi ý học</small>
+              <small id="adv-toggle-hint" class="adv-toggle-hint">Hình thức câu · Ngữ cảnh · Thời gian · Gợi ý học</small>
             </span>
             <span class="adv-chevron" aria-hidden="true">
               <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>
@@ -426,26 +430,13 @@
             <div class="advanced-panel-inner">
               <div class="advanced-panel-content">
             <div class="adv-grid">
-              <!-- Group A: Difficulty & Dialogue -->
+              <!-- Group A: Question Format (Single vs A/B Dialogue) -->
               <div class="adv-card">
                 <h3 class="adv-card-title">
-                  <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></svg>
-                  <span>Độ khó &amp; Hình thức câu</span>
+                  <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2z"/><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"/></svg>
+                  <span>Hình thức câu</span>
                 </h3>
-
-                <div class="adv-field">
-                  <span class="adv-label">Mức độ khó (CEFR)</span>
-                  <div class="pill-row">
-                    <button type="button" class="filter-pill is-active" data-action="toggle-diff" data-diff="easy" aria-pressed="true">Dễ · A1</button>
-                    <button type="button" class="filter-pill is-active" data-action="toggle-diff" data-diff="medium" aria-pressed="true">Vừa · A2</button>
-                    <button type="button" class="filter-pill is-active" data-action="toggle-diff" data-diff="hard" aria-pressed="true">Khó · B1</button>
-                  </div>
-                </div>
-
-                <label class="switch-row" for="set-sortByDifficulty">
-                  <input type="checkbox" id="set-sortByDifficulty" name="sortByDifficulty" data-setting="sortByDifficulty">
-                  <span>Sắp xếp câu từ <strong>Dễ → Khó</strong></span>
-                </label>
+                <p class="adv-note">Chọn luyện câu đơn hoặc hội thoại 2 lượt A/B.</p>
 
                 <div class="adv-field">
                   <span class="adv-label">Loại câu (áp dụng cho Trắc nghiệm &amp; Điền từ)</span>
@@ -482,11 +473,15 @@
                   </div>
                 </div>
 
-                <div class="adv-inline-action">
-                  <button type="button" class="btn-sec btn-sec-sm" data-action="reset-seen-selected">
-                    <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
-                    <span>Đặt lại câu đã luyện (nhóm đang chọn)</span>
-                  </button>
+                <div id="reset-seen-collapse" class="adv-inline-collapse" aria-hidden="true" inert>
+                  <div class="adv-inline-collapse-inner">
+                    <div class="adv-inline-action">
+                      <button type="button" id="reset-seen-selected-btn" class="btn-sec btn-sec-sm" data-action="reset-seen-selected">
+                        <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+                        <span id="reset-seen-selected-label">Đặt lại câu đã luyện (nhóm đang chọn)</span>
+                      </button>
+                    </div>
+                  </div>
                 </div>
               </div>
 
@@ -514,6 +509,11 @@
                     <button type="button" class="seg-btn" data-action="set-setting" data-setting="layoutMode" data-value="mixed" aria-pressed="false">Trộn lẫn</button>
                   </div>
                 </div>
+
+                <label class="switch-row" for="set-sortByDifficulty">
+                  <input type="checkbox" id="set-sortByDifficulty" name="sortByDifficulty" data-setting="sortByDifficulty">
+                  <span>Sắp xếp câu từ <strong>Dễ → Khó</strong></span>
+                </label>
 
                 <label class="switch-row" for="set-shuffleOptions">
                   <input type="checkbox" id="set-shuffleOptions" name="shuffleOptions" data-setting="shuffleOptions">

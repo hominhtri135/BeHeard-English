@@ -4,7 +4,7 @@ Be Heard Grammar Question Bank (v2) — Technical QA Validator.
 
 STRICTLY VALIDATION ONLY: this script NEVER generates, mutates, or auto-fills
 questions. All questions must be hand-authored directly in JSON according to
-EnglishGrammar/docs/AUTHORING_GUIDE.md.
+docs/AUTHORING_GUIDE.md.
 
 Usage examples:
   python3 scripts/validate_db.py --progress
@@ -56,7 +56,7 @@ TOPIC_PREFIXES: dict[str, str] = {
 }
 
 # Original 14 legacy topics whose 280 curated items (10 mc + 10 order each, IDs 0001..0010)
-# are preserved with source="curated" inside data/topics/ (original snapshots archived in Git f37b271).
+# are preserved with source="curated" inside data/topics/.
 # The 6 newly added tenses are 100% hand-authored (curated_n == 0).
 LEGACY_TOPICS: frozenset[str] = frozenset({
     "present_simple",
@@ -1593,7 +1593,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         "--data-dir",
         type=Path,
         default=default_data_dir,
-        help="Path to EnglishGrammar/data directory (default: auto-detected).",
+        help="Path to data directory (default: auto-detected).",
     )
     return parser.parse_args(argv)
 

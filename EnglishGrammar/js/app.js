@@ -52,6 +52,8 @@ const state = {
   topicMap: new Map(),
   contextMap: new Map(),
   settings: loadSettings(),
+  userBase: null,
+  activePreset: null,
   progress: loadProgress(),
   history: loadHistory(),
   searchQuery: '',
@@ -67,6 +69,7 @@ const state = {
   startBtnVisible: true,
   allowUnload: false,
   presetPulseTimer: null,
+  presetPulseCleanups: [],
   themeFallbackTimer: null,
   lastWrongCount: -1,
   lastStreak: 0,
@@ -103,8 +106,7 @@ function cacheDom() {
   dom.appShell = document.querySelector('.app-shell');
   dom.appMain = document.getElementById('app-main');
   dom.appError = document.getElementById('app-load-error');
-  dom.mistakeCountPill = document.getElementById('header-mistake-count');
-  dom.headerMistakeBtn = document.getElementById('header-mistake-btn');
+  dom.presetMistakeCount = document.getElementById('preset-mistake-count');
   dom.themeToggleBtn = document.getElementById('theme-toggle-btn');
   dom.themeColorMeta = document.querySelector('meta[name="theme-color"]');
 
@@ -144,6 +146,8 @@ function cacheDom() {
   dom.advActiveBadgeWizard = document.getElementById('adv-active-badge-wizard');
   dom.advToggleHint = document.getElementById('adv-toggle-hint');
   dom.advPanel = document.getElementById('advanced-panel');
+  dom.resetSeenCollapse = document.getElementById('reset-seen-collapse');
+  dom.resetSeenSelectedLabel = document.getElementById('reset-seen-selected-label');
 
   dom.timerTotalWrap = document.getElementById('timer-total-wrap');
   dom.timerPerQWrap = document.getElementById('timer-perq-wrap');
@@ -762,72 +766,160 @@ function syncAdvancedPanelState() {
   }
 }
 
-function detectActivePreset() {
-  if (!state.manifest) return null;
-  const s = state.settings;
-  const allTopics = state.manifest.topics || [];
-  const allTopicsSelected =
-    allTopics.length > 0 &&
-    allTopics.every((t) => (s.selectedTopics || []).includes(t.id));
-  const all4Modes = MODE_ORDER.every((m) => (s.enabledModes || []).includes(m));
+const PRESET_OWNED_KEYS = Object.freeze({
+  quick: new Set(['countMode', 'totalCount', 'poolStrategy', 'feedbackMode', 'timerMode']),
+  standard: new Set(['countMode', 'totalCount', 'poolStrategy', 'feedbackMode', 'timerMode']),
+  comprehensive: new Set([
+    'selectedTopics',
+    'enabledModes',
+    'countMode',
+    'perModeCounts',
+    'topicDistribution',
+    'poolStrategy',
+    'feedbackMode',
+    'timerMode',
+  ]),
+  mock_exam: new Set([
+    'enabledModes',
+    'countMode',
+    'totalCount',
+    'poolStrategy',
+    'feedbackMode',
+    'timerMode',
+    'timerMinutes',
+    'autoSubmitOnTimeout',
+    'showTopicTag',
+    'showContextTag',
+    'showTranslationHint',
+  ]),
+  mistakes: new Set([
+    'selectedTopics',
+    'enabledModes',
+    'countMode',
+    'totalCount',
+    'poolStrategy',
+    'feedbackMode',
+    'selectedContexts',
+    'difficulties',
+    'dialogueFilter',
+    'timerMode',
+  ]),
+});
 
-  if (s.poolStrategy === 'mistakes_only' && s.timerMode === 'none') {
-    return 'mistakes';
+const USER_BASE_KEYS = new Set([
+  'selectedTopics',
+  'enabledModes',
+  'countMode',
+  'totalCount',
+  'perModeCounts',
+  'difficulties',
+  'selectedContexts',
+  'dialogueFilter',
+  'topicDistribution',
+  'poolStrategy',
+  'feedbackMode',
+  'timerMode',
+  'timerMinutes',
+  'autoSubmitOnTimeout',
+  'showTopicTag',
+  'showContextTag',
+  'showTranslationHint',
+]);
+
+function cloneUserBase(src = state.settings) {
+  const s = src || DEFAULT_SETTINGS;
+  return {
+    selectedTopics: [...(s.selectedTopics || [])],
+    enabledModes: [...(s.enabledModes || [])],
+    countMode: s.countMode ?? DEFAULT_SETTINGS.countMode,
+    totalCount: Number(s.totalCount) || DEFAULT_SETTINGS.totalCount,
+    perModeCounts: {
+      ...DEFAULT_SETTINGS.perModeCounts,
+      ...(s.perModeCounts || {}),
+    },
+    difficulties: [...(s.difficulties || DEFAULT_SETTINGS.difficulties)],
+    selectedContexts: [...(s.selectedContexts || [])],
+    dialogueFilter: s.dialogueFilter ?? DEFAULT_SETTINGS.dialogueFilter,
+    topicDistribution: s.topicDistribution ?? DEFAULT_SETTINGS.topicDistribution,
+    poolStrategy: s.poolStrategy ?? DEFAULT_SETTINGS.poolStrategy,
+    feedbackMode: s.feedbackMode ?? DEFAULT_SETTINGS.feedbackMode,
+    timerMode: s.timerMode ?? DEFAULT_SETTINGS.timerMode,
+    timerMinutes: Number(s.timerMinutes) || DEFAULT_SETTINGS.timerMinutes,
+    autoSubmitOnTimeout: Boolean(s.autoSubmitOnTimeout),
+    showTopicTag: s.showTopicTag ?? DEFAULT_SETTINGS.showTopicTag,
+    showContextTag: s.showContextTag ?? DEFAULT_SETTINGS.showContextTag,
+    showTranslationHint: Boolean(s.showTranslationHint),
+  };
+}
+
+function captureUserBase(fromSettings = state.settings) {
+  state.userBase = cloneUserBase(fromSettings);
+  return state.userBase;
+}
+
+function didSettingValueChange(prev, next, key) {
+  const a = prev?.[key];
+  const b = next?.[key];
+  if (Array.isArray(a) && Array.isArray(b)) {
+    return a.length !== b.length || a.some((v, i) => v !== b[i]);
   }
-  if (
-    s.poolStrategy === 'unseen_first' &&
-    all4Modes &&
-    s.countMode === 'total' &&
-    s.totalCount === 30 &&
-    s.feedbackMode === 'exam' &&
-    s.timerMode === 'total' &&
-    s.timerMinutes === 15
-  ) {
-    return 'mock_exam';
+  if (a && b && typeof a === 'object' && typeof b === 'object') {
+    const keys = new Set([...Object.keys(a), ...Object.keys(b)]);
+    for (const k of keys) {
+      if (a[k] !== b[k]) return true;
+    }
+    return false;
   }
-  if (
-    s.poolStrategy === 'unseen_first' &&
-    allTopicsSelected &&
-    all4Modes &&
-    s.countMode === 'per_mode' &&
-    s.perModeCounts?.mc === 10 &&
-    s.perModeCounts?.order === 10 &&
-    s.perModeCounts?.fill === 10 &&
-    s.perModeCounts?.error === 10 &&
-    s.topicDistribution === 'balanced' &&
-    s.feedbackMode === 'exam' &&
-    s.timerMode === 'none'
-  ) {
-    return 'comprehensive';
+  return a !== b;
+}
+
+function handleManualSettingsMutation(prevSettings, changedKeys) {
+  const mutated = changedKeys.filter((k) => didSettingValueChange(prevSettings, state.settings, k));
+  if (mutated.length === 0) return;
+
+  if (!state.activePreset) {
+    captureUserBase(state.settings);
+    return;
   }
-  if (
-    s.poolStrategy === 'unseen_first' &&
-    s.countMode === 'total' &&
-    s.totalCount === 10 &&
-    s.feedbackMode === 'instant' &&
-    s.timerMode === 'none'
-  ) {
-    return 'quick';
+
+  const owned = PRESET_OWNED_KEYS[state.activePreset];
+  const brokePreset = owned ? mutated.some((k) => owned.has(k)) : true;
+  if (brokePreset) {
+    state.activePreset = null;
+    captureUserBase(state.settings);
+    return;
   }
-  if (
-    s.poolStrategy === 'unseen_first' &&
-    s.countMode === 'total' &&
-    s.totalCount === 20 &&
-    s.feedbackMode === 'exam' &&
-    s.timerMode === 'none'
-  ) {
-    return 'standard';
+
+  if (!state.userBase) {
+    captureUserBase(state.settings);
+    return;
   }
-  return null;
+  const latest = cloneUserBase(state.settings);
+  for (const k of mutated) {
+    if (USER_BASE_KEYS.has(k)) {
+      state.userBase[k] = latest[k];
+    }
+  }
 }
 
 function syncPresetChips() {
-  const activePreset = detectActivePreset();
+  const activePreset = state.activePreset;
   document.querySelectorAll('[data-action="apply-preset"]').forEach((btn) => {
     const match = activePreset !== null && btn.getAttribute('data-preset') === activePreset;
     btn.classList.toggle('is-active', match);
     btn.setAttribute('aria-pressed', match ? 'true' : 'false');
   });
+}
+
+function clearStartButtonPulseListeners() {
+  if (state.presetPulseTimer !== null) {
+    window.clearTimeout(state.presetPulseTimer);
+    state.presetPulseTimer = null;
+  }
+  if (state.presetPulseCleanups.length > 0) {
+    state.presetPulseCleanups.forEach((fn) => fn());
+    state.presetPulseCleanups = [];
+  }
 }
 
 function pulseStartButtons() {
@@ -838,19 +930,33 @@ function pulseStartButtons() {
     dom.wizS3StartBtn,
     dom.startBtn,
   ].filter(Boolean);
-  if (state.presetPulseTimer !== null) {
-    window.clearTimeout(state.presetPulseTimer);
-    state.presetPulseTimer = null;
-  }
+  clearStartButtonPulseListeners();
   targets.forEach((btn) => btn.classList.remove('is-pulse'));
+
+  if (
+    window.matchMedia &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  ) {
+    return;
+  }
+
   requestAnimationFrame(() => {
     targets.forEach((btn) => {
-      if (!btn.disabled) btn.classList.add('is-pulse');
+      if (btn.disabled) return;
+      const onAnimEnd = (e) => {
+        if (e.animationName === 'ctaHaloGold' || e.animationName === 'ctaHaloBrand') {
+          btn.classList.remove('is-pulse');
+          btn.removeEventListener('animationend', onAnimEnd);
+        }
+      };
+      btn.addEventListener('animationend', onAnimEnd);
+      state.presetPulseCleanups.push(() => btn.removeEventListener('animationend', onAnimEnd));
+      btn.classList.add('is-pulse');
     });
     state.presetPulseTimer = window.setTimeout(() => {
       targets.forEach((btn) => btn.classList.remove('is-pulse'));
-      state.presetPulseTimer = null;
-    }, 720);
+      clearStartButtonPulseListeners();
+    }, 760);
   });
 }
 
@@ -1047,11 +1153,6 @@ function countCustomAdvancedSettings(s = state.settings) {
   const tags = [];
   let count = 0;
 
-  if ((s.difficulties || []).length !== d.difficulties.length) {
-    count += 1;
-    const labels = { easy: 'A1', medium: 'A2', hard: 'B1' };
-    tags.push((s.difficulties || []).map((x) => labels[x] || x).join('/') || 'Chưa chọn độ khó');
-  }
   if (s.sortByDifficulty !== d.sortByDifficulty) {
     count += 1;
     tags.push('Dễ → Khó');
@@ -1123,7 +1224,7 @@ function syncAdvancedBadge() {
       const preview = tags.slice(0, 3).join(' · ');
       dom.advToggleHint.textContent = tags.length > 3 ? `${preview} · +${tags.length - 3}` : preview;
     } else {
-      dom.advToggleHint.textContent = 'Độ khó · Ngữ cảnh · Hội thoại · Thời gian · Gợi ý học';
+      dom.advToggleHint.textContent = 'Hình thức câu · Ngữ cảnh · Thời gian · Gợi ý học';
     }
   }
   if (dom.stepperAdvDot) {
@@ -1280,6 +1381,7 @@ function syncSummaryAndLaunch(summaryOverride = null) {
     dom.startBtn.disabled = Boolean(summary.errorMsg) || state.isLoadingQuiz;
   }
   syncPresetChips();
+  syncResetSeenButton();
   syncWizardStepper(summary);
   syncStickyLaunchBar(summary);
   return summary;
@@ -1433,14 +1535,20 @@ function syncContextPillsInPlace() {
 }
 
 function updateTopicSelection(selectedTopics) {
+  const prev = state.settings;
   state.settings = saveSettings({ selectedTopics });
+  handleManualSettingsMutation(prev, ['selectedTopics']);
   if (!syncTopicSelectionInPlace()) {
     renderSetup();
   }
 }
 
-function updateSettings(patch, { rebuildCounts = true } = {}) {
+function updateSettings(patch, { rebuildCounts = true, fromPreset = false } = {}) {
+  const prev = state.settings;
   state.settings = saveSettings(patch);
+  if (!fromPreset) {
+    handleManualSettingsMutation(prev, Object.keys(patch || {}));
+  }
   if (!state.manifest) return;
   const patchedTopics = syncTopicSelectionInPlace({ syncSummary: false });
   if (!patchedTopics) {
@@ -1574,15 +1682,54 @@ function syncHeaderBadges() {
   const wrongCount = Object.keys(state.progress?.wrong || {}).length;
   const increased = state.lastWrongCount >= 0 && wrongCount > state.lastWrongCount;
   state.lastWrongCount = wrongCount;
-  if (dom.mistakeCountPill) {
-    dom.mistakeCountPill.textContent = String(wrongCount);
-    dom.mistakeCountPill.classList.toggle('is-zero', wrongCount === 0);
-    if (increased) {
-      triggerPopAnimation(dom.mistakeCountPill, 'is-pop', 260);
+  if (dom.presetMistakeCount) {
+    if (wrongCount > 0) {
+      dom.presetMistakeCount.textContent = String(wrongCount);
+      dom.presetMistakeCount.classList.remove('hidden');
+      if (increased) {
+        triggerPopAnimation(dom.presetMistakeCount, 'is-pop', 260);
+      }
+    } else {
+      dom.presetMistakeCount.textContent = '0';
+      dom.presetMistakeCount.classList.add('hidden');
+      dom.presetMistakeCount.classList.remove('is-pop');
     }
   }
-  if (dom.headerMistakeBtn) {
-    dom.headerMistakeBtn.classList.toggle('has-mistakes', wrongCount > 0);
+}
+
+function countSeenInSelection(s = state.settings, progress = state.progress) {
+  const topics = (s.selectedTopics || []).filter((id) => state.topicMap.has(id));
+  if (topics.length === 0) return 0;
+  const modes =
+    Array.isArray(s.enabledModes) && s.enabledModes.length > 0
+      ? MODE_ORDER.filter((m) => s.enabledModes.includes(m))
+      : MODE_ORDER;
+  const uniqueIds = new Set();
+  const seenMap = progress?.seen || {};
+  for (const tid of topics) {
+    for (const m of modes) {
+      const list = seenMap[`${tid}:${m}`];
+      if (Array.isArray(list)) {
+        for (const id of list) uniqueIds.add(id);
+      }
+    }
+  }
+  return uniqueIds.size;
+}
+
+function syncResetSeenButton() {
+  if (!dom.resetSeenCollapse) return;
+  const topics = (state.settings.selectedTopics || []).filter((id) => state.topicMap.has(id));
+  const seenCount = countSeenInSelection();
+  const shouldShow =
+    seenCount > 0 &&
+    topics.length > 0 &&
+    state.settings.poolStrategy !== 'mistakes_only';
+  dom.resetSeenCollapse.classList.toggle('is-open', shouldShow);
+  dom.resetSeenCollapse.toggleAttribute('inert', !shouldShow);
+  dom.resetSeenCollapse.setAttribute('aria-hidden', shouldShow ? 'false' : 'true');
+  if (dom.resetSeenSelectedLabel && seenCount > 0) {
+    dom.resetSeenSelectedLabel.textContent = `Đặt lại ${formatNumber(seenCount)} câu đã luyện (nhóm đang chọn)`;
   }
 }
 
@@ -1647,6 +1794,7 @@ function syncAdvancedControlStates() {
   }
 
   syncAdvancedBadge();
+  syncResetSeenButton();
 }
 
 function renderSetup() {
@@ -1692,41 +1840,74 @@ function renderSetup() {
 
 function applyPreset(presetName) {
   if (!state.manifest) return;
+  const validPresets = new Set(['quick', 'standard', 'comprehensive', 'mock_exam', 'mistakes']);
+  if (!validPresets.has(presetName)) return;
+
+  // Toggle-off: clicking the already-active preset restores userBase cleanly
+  if (state.activePreset === presetName) {
+    const restored = cloneUserBase(state.userBase || state.settings);
+    state.activePreset = null;
+    updateSettings(restored, { fromPreset: true });
+    showToast('Đã tắt cấu hình nhanh — khôi phục lựa chọn trước đó.', 'info');
+    return;
+  }
+
+  // Validate mistakes availability BEFORE touching userBase or activePreset
+  let wrongEntries = null;
+  if (presetName === 'mistakes') {
+    wrongEntries = Object.values(state.progress?.wrong || {});
+    if (wrongEntries.length === 0) {
+      showToast('Chưa có câu sai nào — hoàn thành 1 bài luyện tập trước nhé.', 'warn');
+      return;
+    }
+  }
+
+  // Snapshot manual baseline only when entering preset mode from manual setup
+  if (state.activePreset === null || !state.userBase) {
+    captureUserBase(state.settings);
+  }
+
+  const base = cloneUserBase(state.userBase);
   const allTopicIds = state.manifest.topics.map((t) => t.id);
-  const currentTopics =
-    state.settings.selectedTopics.length > 0
-      ? state.settings.selectedTopics
-      : ['present_simple'];
-  const currentModes =
-    state.settings.enabledModes.length > 0 ? state.settings.enabledModes : ['mc', 'order'];
+  const fallbackTopic = state.topicMap.has('present_simple')
+    ? ['present_simple']
+    : allTopicIds.slice(0, 1);
+  const validBaseTopics = (base.selectedTopics || []).filter((id) => state.topicMap.has(id));
+  const baseTopics = validBaseTopics.length > 0 ? validBaseTopics : fallbackTopic;
+  const validBaseModes = MODE_ORDER.filter((m) => (base.enabledModes || []).includes(m));
+  const baseModes = validBaseModes.length > 0 ? validBaseModes : ['mc', 'order'];
+
+  let nextPatch = null;
+  let toastMsg = '';
 
   if (presetName === 'quick') {
-    updateSettings({
-      selectedTopics: currentTopics,
-      enabledModes: currentModes,
+    nextPatch = {
+      ...base,
+      selectedTopics: [...baseTopics],
+      enabledModes: [...baseModes],
       countMode: 'total',
       totalCount: 10,
       poolStrategy: 'unseen_first',
       feedbackMode: 'instant',
       timerMode: 'none',
-    });
-    pulseStartButtons();
-    showToast('Đã áp dụng: Luyện nhanh (10 câu · chấm ngay).', 'success');
+    };
+    toastMsg = `Đã áp dụng Luyện nhanh: 10 câu · ${nextPatch.selectedTopics.length} chủ đề · ${nextPatch.enabledModes.length} dạng · chấm ngay.`;
   } else if (presetName === 'standard') {
-    updateSettings({
-      selectedTopics: currentTopics,
-      enabledModes: currentModes,
+    nextPatch = {
+      ...base,
+      selectedTopics: [...baseTopics],
+      enabledModes: [...baseModes],
       countMode: 'total',
       totalCount: 20,
       poolStrategy: 'unseen_first',
       feedbackMode: 'exam',
       timerMode: 'none',
-    });
-    pulseStartButtons();
-    showToast('Đã áp dụng: Chuẩn (20 câu · chấm khi nộp bài).', 'success');
+    };
+    toastMsg = `Đã áp dụng Chuẩn: 20 câu · ${nextPatch.selectedTopics.length} chủ đề · ${nextPatch.enabledModes.length} dạng · chấm khi nộp.`;
   } else if (presetName === 'comprehensive') {
-    updateSettings({
-      selectedTopics: allTopicIds,
+    nextPatch = {
+      ...base,
+      selectedTopics: [...allTopicIds],
       enabledModes: [...MODE_ORDER],
       countMode: 'per_mode',
       perModeCounts: { mc: 10, order: 10, fill: 10, error: 10 },
@@ -1734,12 +1915,12 @@ function applyPreset(presetName) {
       poolStrategy: 'unseen_first',
       feedbackMode: 'exam',
       timerMode: 'none',
-    });
-    pulseStartButtons();
-    showToast(`Đã áp dụng: Tổng ôn ${allTopicIds.length} chủ đề · 40 câu (10 câu/dạng).`, 'success');
+    };
+    toastMsg = `Đã áp dụng Tổng ôn: 40 câu · ${nextPatch.selectedTopics.length} chủ đề · ${nextPatch.enabledModes.length} dạng (10 câu/dạng).`;
   } else if (presetName === 'mock_exam') {
-    updateSettings({
-      selectedTopics: currentTopics,
+    nextPatch = {
+      ...base,
+      selectedTopics: [...baseTopics],
       enabledModes: [...MODE_ORDER],
       countMode: 'total',
       totalCount: 30,
@@ -1751,31 +1932,34 @@ function applyPreset(presetName) {
       showTopicTag: 'after_grade',
       showContextTag: 'after_grade',
       showTranslationHint: false,
-    });
-    pulseStartButtons();
-    showToast('Đã áp dụng: Thi thử bấm giờ (30 câu / 15 phút).', 'success');
+    };
+    toastMsg = `Đã áp dụng Thi thử: 30 câu / 15 phút · ${nextPatch.selectedTopics.length} chủ đề · ${nextPatch.enabledModes.length} dạng.`;
   } else if (presetName === 'mistakes') {
-    const wrongEntries = Object.values(state.progress?.wrong || {});
-    if (wrongEntries.length === 0) {
-      showToast('Chưa có câu sai nào — hoàn thành 1 bài luyện tập trước nhé.', 'warn');
-      return;
-    }
     const wTopics = [...new Set(wrongEntries.map((e) => e.tag).filter((t) => state.topicMap.has(t)))];
     const wModes = MODE_ORDER.filter((m) => wrongEntries.some((e) => e.type === m));
-    updateSettings({
-      selectedTopics: wTopics.length > 0 ? wTopics : allTopicIds,
-      enabledModes: wModes.length > 0 ? wModes : [...MODE_ORDER],
+    const targetTopics = wTopics.length > 0 ? wTopics : [...allTopicIds];
+    const targetModes = wModes.length > 0 ? wModes : [...MODE_ORDER];
+    const mistakeTotal = Math.max(1, Math.min(40, wrongEntries.length));
+    nextPatch = {
+      ...base,
+      selectedTopics: targetTopics,
+      enabledModes: targetModes,
       countMode: 'total',
-      totalCount: Math.max(1, Math.min(40, wrongEntries.length)),
+      totalCount: mistakeTotal,
       poolStrategy: 'mistakes_only',
+      feedbackMode: 'instant',
       selectedContexts: [],
       difficulties: ['easy', 'medium', 'hard'],
       dialogueFilter: 'all',
       timerMode: 'none',
-    });
-    pulseStartButtons();
-    showToast(`Đã chọn ${wrongEntries.length} câu cần ôn lại.`, 'success');
+    };
+    toastMsg = `Đã áp dụng Ôn câu sai: ${mistakeTotal} câu · ${targetTopics.length} chủ đề · ${targetModes.length} dạng · chấm ngay.`;
   }
+
+  state.activePreset = presetName;
+  updateSettings(nextPatch, { fromPreset: true });
+  pulseStartButtons();
+  showToast(toastMsg, 'success');
 }
 
 /* ==================== TIMER ==================== */
@@ -2529,6 +2713,8 @@ function handleImportFile(file) {
     try {
       const restored = importBackup(String(reader.result || ''));
       state.settings = restored.settings;
+      state.activePreset = null;
+      captureUserBase(state.settings);
       state.progress = restored.progress;
       state.history = restored.history;
       applySetupLayout();
@@ -2748,12 +2934,14 @@ function bindEvents() {
           if (!mode) break;
           const cur = Number(state.settings.perModeCounts?.[mode]) || 10;
           const next = computeSteppedCount(cur, delta, 1, 200);
+          const prev = state.settings;
           state.settings = saveSettings({
             perModeCounts: {
               ...state.settings.perModeCounts,
               [mode]: next,
             },
           });
+          handleManualSettingsMutation(prev, ['perModeCounts']);
           const numEl = stepper?.querySelector('[data-action="per-mode-input"]');
           if (numEl) {
             numEl.value = String(next);
@@ -2763,7 +2951,9 @@ function bindEvents() {
         } else if (scope === 'total') {
           const cur = Number(state.settings.totalCount) || 20;
           const next = computeSteppedCount(cur, delta, 1, 800);
+          const prev = state.settings;
           state.settings = saveSettings({ totalCount: next });
+          handleManualSettingsMutation(prev, ['totalCount']);
           const numEl = stepper?.querySelector('[data-action="total-count-input"]');
           if (numEl) {
             numEl.value = String(next);
@@ -2795,9 +2985,17 @@ function bindEvents() {
       }
       case 'toggle-diff': {
         const d = target.getAttribute('data-diff');
+        if (!d) break;
         const cur = new Set(state.settings.difficulties || []);
-        if (cur.has(d)) cur.delete(d);
-        else cur.add(d);
+        if (cur.has(d)) {
+          if (cur.size <= 1) {
+            showToast('Cần giữ ít nhất 1 mức độ khó.', 'warn');
+            break;
+          }
+          cur.delete(d);
+        } else {
+          cur.add(d);
+        }
         updateSettings(
           { difficulties: ['easy', 'medium', 'hard'].filter((x) => cur.has(x)) },
           { rebuildCounts: false }
@@ -2837,10 +3035,9 @@ function bindEvents() {
       case 'reset-seen-selected': {
         const topics = state.settings.selectedTopics || [];
         const modes = state.settings.enabledModes || [];
-        const scopeLabel =
-          topics.length > 0
-            ? `${topics.length} chủ đề & ${modes.length || 4} dạng đang chọn`
-            : 'toàn bộ kho bài tập';
+        const seenCount = countSeenInSelection();
+        if (seenCount === 0 || topics.length === 0) break;
+        const scopeLabel = `${formatNumber(seenCount)} câu đã luyện trong ${topics.length} chủ đề & ${modes.length || 4} dạng đang chọn`;
         openConfirmModal({
           title: 'Đặt lại câu đã luyện?',
           message: `Đặt lại trạng thái "đã luyện" cho ${scopeLabel}? Điểm thống kê và lịch sử làm bài vẫn được giữ nguyên.`,
@@ -2859,6 +3056,8 @@ function bindEvents() {
       }
       case 'reset-settings':
         state.settings = resetSettings();
+        state.activePreset = null;
+        captureUserBase(state.settings);
         applySetupLayout();
         renderSetup();
         showToast('Đã khôi phục cài đặt mặc định.', 'info');
@@ -3050,6 +3249,8 @@ function bindEvents() {
           onConfirm: () => {
             clearAll();
             state.settings = loadSettings();
+            state.activePreset = null;
+            captureUserBase(state.settings);
             state.progress = loadProgress();
             state.history = loadHistory();
             applySetupLayout();
@@ -3090,9 +3291,11 @@ function bindEvents() {
       const wasAdded = Boolean(el.checked) && !cur.has(m);
       if (el.checked) cur.add(m);
       else cur.delete(m);
+      const prev = state.settings;
       state.settings = saveSettings({
         enabledModes: MODE_ORDER.filter((x) => cur.has(x)),
       });
+      handleManualSettingsMutation(prev, ['enabledModes']);
       if (!syncModeSelectionInPlace(m, wasAdded)) {
         renderSetup();
       }
@@ -3109,9 +3312,11 @@ function bindEvents() {
         ? Math.max(1, Math.min(200, Math.round(parsed)))
         : fallback;
       el.value = String(n);
+      const prev = state.settings;
       state.settings = saveSettings({
         perModeCounts: { ...state.settings.perModeCounts, [mode]: n },
       });
+      handleManualSettingsMutation(prev, ['perModeCounts']);
       syncStepperButtons(el.closest('.count-stepper'), n, 1, 200);
       const summary = computeSetupSummary();
       renderSummaryBar(dom.summaryBar, { summary, settings: state.settings });
@@ -3130,7 +3335,9 @@ function bindEvents() {
         ? Math.max(1, Math.min(800, Math.round(parsed)))
         : fallback;
       el.value = String(n);
+      const prev = state.settings;
       state.settings = saveSettings({ totalCount: n });
+      handleManualSettingsMutation(prev, ['totalCount']);
       syncStepperButtons(el.closest('.count-stepper'), n, 1, 800);
       const preview = el.closest('.total-count-box')?.querySelector('.split-preview');
       if (preview) {
@@ -3238,9 +3445,11 @@ function bindEvents() {
       const parsed = Number(el.value);
       if (!Number.isFinite(parsed)) return;
       const n = Math.max(1, Math.min(200, Math.round(parsed)));
+      const prev = state.settings;
       state.settings = saveSettings({
         perModeCounts: { ...state.settings.perModeCounts, [mode]: n },
       });
+      handleManualSettingsMutation(prev, ['perModeCounts']);
       syncStepperButtons(el.closest('.count-stepper'), n, 1, 200);
       const summary = computeSetupSummary();
       renderSummaryBar(dom.summaryBar, { summary, settings: state.settings });
@@ -3256,7 +3465,9 @@ function bindEvents() {
       const parsed = Number(el.value);
       if (!Number.isFinite(parsed)) return;
       const n = Math.max(1, Math.min(800, Math.round(parsed)));
+      const prev = state.settings;
       state.settings = saveSettings({ totalCount: n });
+      handleManualSettingsMutation(prev, ['totalCount']);
       syncStepperButtons(el.closest('.count-stepper'), n, 1, 800);
       const box = el.closest('.total-count-box');
       if (box) {
@@ -3279,7 +3490,9 @@ function bindEvents() {
     if (el.id === 'timer-minutes-input') {
       if (el.value === '') return;
       const mins = Math.max(1, Math.min(180, Math.round(Number(el.value) || 15)));
+      const prev = state.settings;
       state.settings = saveSettings({ timerMinutes: mins });
+      handleManualSettingsMutation(prev, ['timerMinutes']);
       syncAdvancedControlStates();
       syncPresetChips();
       return;
@@ -3494,6 +3707,8 @@ async function init() {
       });
     }
 
+    captureUserBase(state.settings);
+    state.activePreset = null;
     initDefaultExpandedCategories();
     dom.appError?.classList.add('hidden');
     renderSetup();

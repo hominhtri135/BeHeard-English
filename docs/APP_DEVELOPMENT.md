@@ -11,7 +11,7 @@ Tài liệu này quy định các tiêu chuẩn kỹ thuật, giao diện, bảo
 - **Root repo luôn tinh gọn:** chỉ chứa `index.html` (portal tự khép kín), `projects.json`, `favicon.ico`, `assets/`, `site.webmanifest`, `start.sh`, `.nojekyll`, `.gitignore`, `README.md`, `AGENTS.md` và `docs/`.
 - **Dùng chung root `.nojekyll` & `./start.sh`:** Trong monorepo, không nhân bản `.nojekyll` hay `start.sh` vào từng app con; chỉ bổ sung 2 file đó nếu cần tách app con thành repository độc lập.
 - **Thư mục `data/` thuần runtime:** Chỉ chứa các file JSON trình duyệt thực sự `fetch()` khi chạy (VD `manifest.json` và `topics/`); quy tắc kiểm chuẩn schema nằm trực tiếp trong `scripts/validate_db.py`.
-- **Dự án độc lập chính `EnglishGrammar/`:** Hướng tới repository độc lập `https://github.com/BeHeard-English/EnglishGrammar` (canonical `https://beheard-english.github.io/EnglishGrammar/`), nên **không** đặt nút `← Trang chủ`, `href="../"` hay liên kết parent-hub bên trong `EnglishGrammar/`. Các ứng dụng con khác trong monorepo chỉ thêm liên kết `href="../"` khi được thiết kế đi kèm portal.
+- **Dự án độc lập chính `EnglishGrammar/`:** Hướng tới repository độc lập `https://github.com/BeHeard-English/EnglishGrammar` (canonical `https://beheard-english.github.io/EnglishGrammar/`), mang sẵn **`.nojekyll`**, **`.gitignore`** và **[`docs/DEVELOPMENT.md`](../EnglishGrammar/docs/DEVELOPMENT.md)** riêng để có thể sao chép/deploy độc lập mà không cần nút `← Trang chủ`, `href="../"` hay liên kết parent-hub. Các ứng dụng con khác trong monorepo chỉ thêm liên kết `href="../"` khi được thiết kế đi kèm portal.
 
 ---
 

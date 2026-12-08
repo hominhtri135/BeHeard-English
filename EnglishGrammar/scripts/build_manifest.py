@@ -2,8 +2,8 @@
 """
 Be Heard Grammar Question Bank (v2) — Manifest Builder.
 
-Scans EnglishGrammar/data/topics/<topic>/<mode>.json and generates
-EnglishGrammar/data/manifest.json for lazy-loaded GitHub Pages hosting.
+Scans data/topics/<topic>/<mode>.json and generates
+data/manifest.json for lazy-loaded GitHub Pages hosting.
 Gracefully skips missing topic files during partial authoring waves unless
 --require-all is specified.
 
@@ -28,7 +28,7 @@ from typing import Any
 # ---------------------------------------------------------------------------
 
 SCHEMA_VERSION = 2
-MANIFEST_VERSION = "3.3.0"
+MANIFEST_VERSION = "3.4.0"
 PHASE1_TARGET_PER_MODE = 50
 TARGET_PER_MODE = 500
 
@@ -429,7 +429,7 @@ def build_manifest(
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     default_data_dir = Path(__file__).resolve().parent.parent / "data"
     parser = argparse.ArgumentParser(
-        description="Build EnglishGrammar/data/manifest.json from data/topics/<topic>/<mode>.json."
+        description="Build data/manifest.json from data/topics/<topic>/<mode>.json."
     )
     parser.add_argument(
         "--require-all",
@@ -440,7 +440,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         "--data-dir",
         type=Path,
         default=default_data_dir,
-        help="Path to EnglishGrammar/data directory (default: auto-detected).",
+        help="Path to data directory (default: auto-detected).",
     )
     parser.add_argument(
         "--output",

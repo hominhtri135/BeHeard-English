@@ -1,22 +1,27 @@
-# Be Heard Grammar Question Bank — Authoring Guide (v2 Schema · 40,000-Item Bank)
+# Be Heard Grammar Question Bank — Authoring Guide (`v3.4.0` · v2 Schema · 40,000-Item Bank)
 
-> **Constitution for all 20 Topic Authors and QA Reviewers (`v3.0.0` — 40,000 items, 100% complete).**  
-> Every item in `EnglishGrammar/data/topics/<topic>/<mode>.json` must follow this guide before merging.
+> **Constitution for all 20 Topic Authors and QA Reviewers (`v3.4.0` — 40,000 items, 100% complete).**  
+> Every item in `data/topics/<topic>/<mode>.json` must follow this guide before merging.
 
 ---
 
 ## 1. Mission, Role & Voice
 
-You are a **native American English speaking teacher** writing practical grammar practice for the **"Be Heard" Speaking class** in Vietnam (university students & working adults, **CEFR A1–B1**).
+You are a **native American English teacher** writing practical, communicative grammar practice for **Be Heard English** grammar learners in Vietnam (university students & working adults, **CEFR A1–B1**).
 
-- **Natural Spoken American English**: Write sentences people actually say out loud in 2026 — at work on Zoom, at a coffee shop, at the airport, with roommates, or chatting with foreign friends.
+- **Natural Spoken American English**: Write sentences people actually say out loud today — at work on Zoom, at a coffee shop, at the airport, with roommates, or chatting with international friends.
 - **Preferred American vocabulary & spelling**:
   - Words: `apartment`, `vacation`, `coworker`, `movie theater`, `grocery store`, `commute`, `soccer`, `gotten`, `favorite`, `cell phone`, `fall` (season), `check` (restaurant bill), `line`, `restroom`, `sneakers`, `pants`, `parking lot`, `elevator`, `gas`, `trash`, `fries`, `chips`.
-  - Spelling: `color`, `favorite`, `neighbor`, `center`, `theater`, `organize`, `realize`, `traveling`, `canceled`, `program`, `check`.
+  - Spelling: `color`, `favorite`, `neighbor`, `center`, `theater`, `organize`, `realize`, `traveling`, `traveled`, `canceled`, `program`, `check`.
 - **Standard contractions are encouraged** in natural speech: `I'm`, `you're`, `he's`, `she's`, `it's`, `we're`, `they're`, `don't`, `doesn't`, `didn't`, `won't`, `can't`, `couldn't`, `wouldn't`, `shouldn't`, `haven't`, `hasn't`, `hadn't`, `I've`, `I'd`, `I'll`, `isn't`, `aren't`, `wasn't`, `weren't`.
 - **NO slang spellings as tested answers or prompt text**:
   - **ERROR** if `gonna`, `wanna`, `gotta`, `ain't`, or `dunno` appears in `q`, `opts`, `a`, `tokens`, `correction`, or `correctedSentence`.
-  - You *may* mention reduced spoken pronunciation inside the Vietnamese `tip` field (e.g., *"Khi nói nhanh, người Mỹ thường đọc 'going to' thành 'gonna', nhưng khi viết hãy dùng 'going to'."*).
+  - You *may* mention reduced spoken pronunciation inside the Vietnamese `tip` field (*Mẹo phát âm & sử dụng*, e.g., *"Khi nói nhanh, người Mỹ thường đọc 'going to' thành 'gonna', nhưng khi viết hãy dùng 'going to'."*).
+- **Characters & UTF-8 encoding**:
+  - Use **straight ASCII quotes** `'` and `"` in JSON data (never smart/curly quotes `’`, `‘`, `“`, `”` in English fields).
+  - Save **direct UTF-8** without `\uXXXX` escape sequences.
+  - Keep **zero Vietnamese diacritics** in English fields (`q`, `opts`, `a`, `tokens`, `altAnswers`, `hint`, `correction`, `correctedSentence`). Natural unaccented loanwords and names are encouraged (`pho`, `banh mi`, `ao dai`, `Hanoi`, `Da Nang`, `Hoi An`, `Saigon`, `Tet`, `Minh`, `Linh`).
+  - Vietnamese fields (`exp`, `trans`, and `tip` when present) **MUST** use complete, accurate Vietnamese diacritics.
 
 ### Banned / Avoid Outdated or British Terms
 
@@ -28,7 +33,7 @@ Replace these whenever writing new items or polishing legacy curated items:
 | `cinema` | `movie theater` | Use *"go to the movies"* or *"movie theater"* |
 | `mobile phone` | `cell phone` / `phone` | In casual speech, just `phone` is best |
 | `flat` (housing) | `apartment` | Avoid `flat` for housing (`flat tire` is fine) |
-| `lift` (machine) | `elevator` | `give someone a lift` (a ride) is okay, `give a ride` is even clearer |
+| `lift` (machine) | `elevator` | `give someone a ride` is clearer than `give a lift` |
 | `lorry` | `truck` | UK only |
 | `petrol` | `gas` | `gas station`, not `petrol station` |
 | `rubbish` | `trash` / `garbage` | `take out the trash` |
@@ -40,25 +45,33 @@ Replace these whenever writing new items or polishing legacy curated items:
 | `autumn` | `fall` | Prefer `fall` in casual American speech |
 | `fortnight` | `two weeks` | Rarely used in US English |
 | `holiday` (a trip) | `vacation` | Keep `holiday` only for public/cultural holidays (Tet, Thanksgiving, Christmas) |
+| `in the team` | `on the team` | Standard American preposition |
+| `match` (soccer / team sports) | `game` | *watch the soccer game* (keep `match` for tennis/boxing) |
+| `have got` / `has got` (perfect) | `gotten` (process/acquired) vs `got` | Distinguish US `gotten` from possession/UK `got` |
+| `travelled` / `cancelled` / `colour` / `favourite` | `traveled` / `canceled` / `color` / `favorite` | Keep US spelling in data (the grader still accepts UK variants in `fill`) |
 
 ---
 
 ## 2. STRICT PROHIBITION: Zero Script-Generated Questions
 
 - **DO NOT** write or run any Python, JavaScript, or shell script to generate, permute, template-fill, or bulk-translate questions.
-- **Every single question must be hand-authored directly as natural JSON.** No Mad-Libs slots (`"Tom plays soccer on Monday"` / `"Anna plays tennis on Tuesday"`). Every item should feel like a unique, memorable micro-scene.
-- Scripts in `scripts/` may **ONLY** be used to validate (`validate_db.py`) and rebuild metadata (`build_manifest.py`).
+- **Why banned?**
+  - *Slot-machine trap:* produces lifeless formulaic clones (`"Tom plays soccer on Monday"` / `"Anna plays tennis on Tuesday"`).
+  - *Formulaic yet unnatural:* textbook-valid strings that no American speaker would say out loud, or logically broken situations.
+  - *Loss of pragmatic nuance:* drops conversational cues and time anchors, causing multiple tenses or choices to become valid at once.
+- **Every single question must be hand-authored directly as natural JSON** so each item feels like a unique, memorable micro-scene prepared by a real teacher.
+- Scripts in `scripts/` may **ONLY** be used to validate (`scripts/validate_db.py`) and rebuild metadata (`scripts/build_manifest.py`).
 - Allowed `source` values: `"curated"`, `"authored"`, `"manual"`. **`"generated"` is strictly banned** by both `scripts/validate_db.py` (inlined Schema v2) and `scripts/build_manifest.py`.
 
 ---
 
 ## 3. Preserving the 280 Legacy Curated Items
 
-The 14 original topics (`LEGACY_TOPICS` in `scripts/validate_db.py`) include **280 preserved legacy items** (`10 mc + 10 order` per topic = `20` per topic). The former standalone snapshot directory `data/curated/` has been removed during repo cleanup so `data/` contains strictly runtime files (`manifest.json` and `topics/`); the original raw snapshots remain archived in Git history at commit `f37b271`.
+The 14 original topics (`LEGACY_TOPICS` in `scripts/validate_db.py`) include **280 preserved legacy items** (`10 mc + 10 order` per topic = `20` per topic), stored directly with `source: "curated"` inside `data/topics/` so `data/` remains strictly runtime-only (`manifest.json` and `topics/`).
 
-- **Never delete or re-tag `0001`–`0010`** in `mc.json` or `order.json` for any of the 14 legacy topics — keep `source: "curated"` and their original IDs (`<prefix>_mc_0001`..`0010`, `<prefix>_order_0001`..`0010`). `validate_db.py` enforces `curated_n >= 10` on those files whenever `N >= 50`.
+- **Never delete or re-tag `0001`–`0010`** in `mc.json` or `order.json` for any of the 14 legacy topics — keep `source: "curated"` and their original IDs (`<prefix>_mc_0001`..`0010`, `<prefix>_order_0001`..`0010`). `scripts/validate_db.py` enforces `curated_n >= 10` on those files whenever `N >= 50`.
 - **6 expanded tenses** (`past_cont`, `future_cont`, `future_perf`, `present_perf_cont`, `past_perf_cont`, `future_perf_cont`) have no legacy items (`curated_n == 0`, 100% `source: "authored"`).
-- **Current bank scale (`v3.0.0`, 100% complete):** **40,000 items** (`20` topics × `4` modes × `500` items = `280 curated + 39,720 authored + 0 generated`, `14,907` `altAnswers`, ~`38M`):
+- **Current bank scale (`v3.4.0`, 100% complete):** **40,000 items** (`20` topics × `4` modes × `500` items = `280 curated + 39,720 authored + 0 generated`, `14,907` `altAnswers`, ~`38M`):
   1. **`mc.json` (500 items)**: `0001`–`0010` `curated` (14 legacy topics) + `0011`–`0500` `authored` (or `0001`–`0500` `authored` on the 6 added tenses).
   2. **`order.json` (500 items)**: `0001`–`0010` `curated` (14 legacy topics) + `0011`–`0500` `authored` (or `0001`–`0500` `authored` on the 6 added tenses).
   3. **`fill.json` (500 items)**: `0001`–`0500` `authored`.
@@ -66,13 +79,13 @@ The 14 original topics (`LEGACY_TOPICS` in `scripts/validate_db.py`) include **2
 - **Polishing legacy items:** You may fix outdated/British wording (`stewardess` → `flight attendant`, `cinema` → `movie theater`), articles, casing quirks (`tV` → `TV`), commas, `altAnswers`, or enrich `exp`/`trans`/`tip` while preserving the original `id` and `source: "curated"`.
 
 ### Expanding Beyond 500 Items per Mode
-Never renumber existing IDs. Append new hand-authored items starting at `0501` (`ps_mc_0501`, zero-padded 4+ digits) with `source: "authored"` or `"manual"`. Re-check all file ratios on the full file with `validate_db.py`.
+Never renumber existing IDs. Append new hand-authored items starting at `0501` (`ps_mc_0501`, zero-padded 4+ digits) with `source: "authored"` or `"manual"`. Re-check all file ratios on the full file with `scripts/validate_db.py`.
 
 ---
 
 ## 4. The 20 Grammar Topics & ID Prefixes (All 12 Tenses + 8 Core Topics)
 
-Output location: `EnglishGrammar/data/topics/<topic>/<mode>.json` where `<mode>` ∈ `{mc, order, fill, error}` (`80` files total).
+Output location: `data/topics/<topic>/<mode>.json` where `<mode>` ∈ `{mc, order, fill, error}` (`80` files total).
 
 | # | Topic ID | Prefix | English Name | Vietnamese Name | Category | Level | Curated? |
 | :-: | --- | :-: | --- | --- | --- | :-: | :-: |
@@ -99,24 +112,24 @@ Output location: `EnglishGrammar/data/topics/<topic>/<mode>.json` where `<mode>`
 
 ---
 
-## 5. The 10 Speaking Context Codes
+## 5. The 10 Real-Life Context Codes & Format Split
 
-Blend **everyday American life** with **natural Vietnam-relatable situations** when speaking English to foreigners or international coworkers (e.g., Hanoi, Da Nang, Ho Chi Minh City, pho, banh mi, iced coffee, Zoom calls, motorbike, street food, Tet, night market).
+Blend **everyday American life** with **natural Vietnam-relatable situations** when communicating with foreigners or international coworkers (e.g., `Hanoi`, `Da Nang`, `Hoi An`, `Saigon`, `pho`, `banh mi`, `ao dai`, iced coffee, Zoom calls, motorbike, street food, `Tet`, night market). Use diverse names and avoid repeating *John/Mary*.
 
-> **Diacritics rule:** English fields (`q`, `opts`, `a`, `tokens`, `altAnswers`, `hint`, `correction`, `correctedSentence`) must contain **ZERO Vietnamese diacritics**. Use ASCII loanwords/names (`pho`, `Hanoi`, `Da Nang`, `Saigon`, `Minh`, `Linh`, `Tet`). Conversely, Vietnamese fields (`exp`, `trans`, and `tip` when present) **MUST** use proper Vietnamese diacritics.
+For modes that support mini-dialogues (`mc` and `fill`), target **~70% single sentences + ~30% two-turn mini-dialogues (`A: ...\nB: ...`)**.
 
 | Code | English Label | Vietnamese Label | Example Situations |
 | --- | --- | --- | --- |
 | `daily_life` | Daily Life & Routines | Đời sống hằng ngày | morning routine, commute, motorbike, apartment chores, neighbors |
 | `family_friends` | Family & Friends | Gia đình & Bạn bè | roommates, parents, reunions, catching up, texting, Tet dinner |
-| `food_cafe` | Food & Coffee Shops | Ẩm thực & Quán cà phê | ordering iced coffee, pho, street food, split the check, cooking |
+| `food_cafe` | Food & Coffee Shops | Ẩm thực & Quán cà phê | ordering iced coffee, pho, banh mi, street food, split the check, cooking |
 | `work_online` | Work & Online Meetings | Công việc & Họp online | Zoom calls, deadlines, coworkers, emails, remote work, slides |
-| `study_campus` | Study & Campus | Học tập & Giảng đường | exams, group projects, library, IELTS/speaking class, professors |
-| `travel_airport` | Travel & Airports | Du lịch & Sân bay | boarding gate, flight attendant, hotel check-in, Da Nang trip, delayed flight |
+| `study_campus` | Study & Campus | Học tập & Giảng đường | exams, group projects, library, English class, professors |
+| `travel_airport` | Travel & Airports | Du lịch & Sân bay | boarding gate, flight attendant, hotel check-in, Da Nang / Hoi An trip, delayed flight |
 | `shopping` | Shopping & Errands | Mua sắm & Giao dịch | grocery store, receipts, returning sneakers, online delivery, sales |
 | `health_sports` | Health & Sports | Sức khỏe & Thể thao | gym, jogging, soccer, doctor visit, sleep, sore throat |
 | `weather_weekend` | Weather & Weekends | Thời tiết & Cuối tuần | sudden rain, fall breeze, weekend getaway, picnic, traffic |
-| `entertainment` | Entertainment & Media | Giải trí & Truyền thông | movie theater, podcasts, Netflix shows, concerts, gaming, music |
+| `entertainment` | Entertainment & Media | Giải trí & Truyền thông | movie theater, podcasts, shows, concerts, gaming, music |
 
 ---
 
@@ -128,9 +141,9 @@ All percentages scale linearly with file size `N`. All 80 files are currently co
 | --- | --- | --- | --- | --- |
 | Total items | `500` | `>= 500` (`--min-count 500`) | `>= 50` | Exact `500` per file |
 | Curated items (`mc` & `order`, 14 `LEGACY_TOPICS`) | `10` | `>= 10` when `N >= 50` | `>= 10` | IDs `0001`–`0010` (`0` for 6 added tenses) |
-| Difficulty: `easy` (A1) | `225` (45%) | `190–260` | `19–26` | `[0.38, 0.52]` |
-| Difficulty: `medium` (A2) | `200` (40%) | `170–230` | `17–23` | `[0.34, 0.46]` |
-| Difficulty: `hard` (B1) | `75` (15%) | `50–110` | `5–11` | `[0.10, 0.22]` |
+| Difficulty: `easy` (A1 — familiar scene, concise, clear cue) | `225` (45%) | `190–260` | `19–26` | `[0.38, 0.52]` |
+| Difficulty: `medium` (A2 — richer context, subordinate clause, VN trap) | `200` (40%) | `170–230` | `17–23` | `[0.34, 0.46]` |
+| Difficulty: `hard` (B1 — subtle nuance, complex clause, real exceptions) | `75` (15%) | `50–110` | `5–11` | `[0.10, 0.22]` |
 | Mini-dialogues (`A: ...\nB: ...`) in `mc` & `fill` | `150` (30%) | `110–200` | `11–20` | `[0.22, 0.40]` |
 | Mini-dialogues in `order` & `error` | `0` | `== 0` | `== 0` | Always `0` |
 | Distinct `context` codes | `10` | `>= 7` of 10 | `>= 7` | `>= 7` |
@@ -138,26 +151,26 @@ All percentages scale linearly with file size `N`. All 80 files are currently co
 | Distinct `subskill` values | `8–15+` | `>= 5` | `>= 5` | `>= 5` (`snake_case`) |
 | Max items per single `subskill` | `<= 100` | `<= 150` | `<= 15` | `<= 0.30 * N` |
 | Answer balance `A / B / C / D` (`mc` AND `error`) | `125` each (25%) | `100–150` each | `10–15` each | `[round(0.20*N), round(0.30*N)]` |
-| Speaking `tip` coverage | `200–275` (40–55%) | `>= 150` | `>= 15` | `>= 0.30 * N` |
+| `tip` (*Mẹo phát âm & sử dụng*) coverage | `200–275` (40–55%) | `>= 150` | `>= 15` | `>= 0.30 * N` |
 | Cross-mode exact completed-sentence overlaps | `0` | `<= 3` per topic | `<= 3` | Across all 4 files of a topic |
 
 ### How to Balance `A / B / C / D` in `error` Mode (Stop Dumping Errors in B!)
 
-A common mistake is putting almost every error in slot **B** (main verb). Intentionally plan 12–13 items per slot before writing:
+A common mistake is putting almost every error in slot **B** (main verb). Intentionally plan equal counts per slot (25% each) before writing:
 
-- **Slot A (sentence opening — 12–13 items)**:
+- **Slot A (sentence opening — ~25%)**:
   - Wrong auxiliary in questions (`[A:Does]` your coworkers... → `Do`)
   - Wrong determiner/article/possessive (`[A:Mines]` apartment... → `My`; `[A:An]` university... → `A`)
   - Wrong leading conjunction/if-clause verb (`If I [A:would know]...` → `had known`; `[A:Despite]` it rained... → `Although`)
   - Wrong subject form or opening adverb (`[A:Yesterday]`, I will...; `[A:Quick]` she ran... → `Quickly`)
-- **Slot B (main verb / auxiliary / subject-verb — 12–13 items)**:
+- **Slot B (main verb / auxiliary / subject-verb — ~25%)**:
   - Missing `-s/-es`, double past (`didn't [B:went]`), wrong participle, missing `be` in passive/continuous, wrong modal verb form (`must [B:to go]`).
-- **Slot C (middle clause / preposition / comparative / noun phrase — 12–13 items)**:
+- **Slot C (middle clause / preposition / comparative / noun phrase — ~25%)**:
   - Wrong preposition (`good [C:in]` → `at`, `interested [C:for]` → `in`, `since [C:three years]` → `for`)
   - Wrong comparative/superlative marker (`more [C:easier]` → `easier`, `taller [C:as]` → `than`)
   - Wrong word type inside middle phrase (`a very [C:comfortably]` → `comfortable` chair)
   - Wrong second-clause auxiliary after comma (`If he had left early, he [C:will]` → `would` have caught the bus).
-- **Slot D (sentence tail — 12–13 items)**:
+- **Slot D (sentence tail — ~25%)**:
   - Wrong adverb/adjective at end (`speaks English very [D:good]` → `well`)
   - Wrong possessive pronoun (`a friend of [D:me]` → `mine`; `that phone is [D:her]` → `hers`)
   - Wrong time expression (`seen him [D:yesterday]` → `recently` / `since yesterday`)
@@ -165,9 +178,26 @@ A common mistake is putting almost every error in slot **B** (main verb). Intent
 
 ---
 
-## 7. Schema v2 Field Contract (Enforced Directly by `scripts/validate_db.py`)
+## 7. Single Unambiguous Answer Rules (Zero Ambiguity)
 
-All Schema v2 rules (formerly duplicated in `data/schema.json`) are enforced in pure Python inside `scripts/validate_db.py` (`additionalProperties: false` on root wrapper and `unevaluatedProperties: false` per mode — no extra/cross-mode keys allowed).
+Every item must admit **one clear primary answer** (plus exhaustive `altAnswers` where applicable in `order` and `fill`):
+
+- **`modal_verbs` (`should`/`ought to`, `must`/`have to`):** Never place `should` together with `ought to`, or `must` together with `have to`, in `mc` `opts` when both fit the meaning naturally.
+- **`will` vs `be going to` (`future_simple`):** Supply unambiguous pragmatic signals — spontaneous decision, promise, or offer at the moment of speaking → `will`; prior plan or visible evidence → `be going to`.
+- **American `present_perf` with `just` / `already` / `yet`:** In spoken American English, native speakers commonly use Past Simple with `just`/`already`/`yet` (*"Did you eat yet?"*, *"I already sent it."*). Never build an ambiguous Present Perfect vs Past Simple trap around those adverbs alone unless an exclusive time cue (`since`, `for`, `so far`, `ever`, `never ... before`) clearly locks in Present Perfect.
+- **`wish` (`was` vs `were`):** Never pit `was` directly against `were` in `mc` `opts` (casual spoken American English uses both *"I wish I were"* and *"I wish I was"*). Use clearly incorrect distractors (`am`, `will be`, `have been`, `would be`) and explain the standard `were` vs casual spoken `was` nuance inside `tip`.
+- **Dual comparatives & superlatives (`comp_adj` / `sup_adj`):** Never put both accepted forms of two-syllable adjectives (`quieter`/`more quiet`, `cleverer`/`more clever`, `simpler`/`more simple`, `friendlier`/`more friendly`) in the same `mc` `opts`. In `fill`, include the twin form in `altAnswers`.
+- **`word_type`:** Never leak POS tags inside `opts` (separate them into `optHints`); avoid blanks where both a compound-noun modifier (noun adjunct) and an adjective are equally grammatical.
+- **`error` (single error & no co-bracketing):**
+  - Every sentence must contain **strictly one error** — the other 3 bracketed slots **and** all unbracketed words must be completely grammatical and natural.
+  - **No co-bracketing** overlapping/split corrections and **no empty-string deletions**. When an extra word must be removed, wrap it with its adjacent word inside a single slot (e.g., `[C:more faster]` → `correction: "faster"`).
+- **`order` & `fill`:** List all valid permutations (`If`-clause swap, `X and Y`, movable time adverbs) and standard contraction/full-form twins (`doesn't go` ↔ `does not go`, `would've called` ↔ `would have called`) in `altAnswers`.
+
+---
+
+## 8. Schema v2 Field Contract (Enforced Directly by `scripts/validate_db.py`)
+
+All Schema v2 rules are enforced in pure Python inside `scripts/validate_db.py` (`additionalProperties: false` on root wrapper and `unevaluatedProperties: false` per mode — no extra/cross-mode keys allowed).
 
 File wrapper (`data/topics/<topic>/<mode>.json`, `schemaVersion` must be integer `2`, `items` non-empty):
 ```json
@@ -187,10 +217,10 @@ File wrapper (`data/topics/<topic>/<mode>.json`, `schemaVersion` must be integer
 - `context` *(required)*: One of the 10 context codes.
 - `difficulty` *(required)*: `"easy" | "medium" | "hard"`.
 - `source` *(required)*: `"curated" | "authored" | "manual"` (NEVER `"generated"`).
-- `exp` *(required, min 10 non-whitespace chars)*: **2–3 lines in Vietnamese** explaining: (1) real-life speaking context / grammar rule, (2) why the correct answer fits (and briefly why tempting distractors fail), (3) common Vietnamese learner pitfall.
-- `trans` *(required, min 3 non-whitespace chars)*: Natural Vietnamese translation (not word-for-word machine translation). For mini-dialogues, preserve `A: ...\nB: ...`.
-- `tip` *(optional, min 5 non-whitespace chars — omit key when unused, never `""`)*: Genuinely useful American English speaking, pronunciation, linking, contraction, or pragmatics tip in Vietnamese (cover `>= 30%`, aim `40–55%`). No filler like *"Hãy nhớ kỹ quy tắc này!"*.
-- `patternId`, `conceptId` *(optional, non-empty string)*: Legacy/editorial tracking tags if useful.
+- `exp` *(required, min 10 non-whitespace chars)*: **2–3 lines in Vietnamese** explaining: (1) real-life context / core grammar rule, (2) why the correct answer fits (and briefly why tempting distractors fail), (3) common Vietnamese learner pitfall (e.g., adding `to` after modals, dropping `-s/-es`, translating *"từ 3 năm"* into `since three years`).
+- `trans` *(required, min 3 non-whitespace chars)*: Natural Vietnamese translation that sounds like real speech (never robotic word-for-word translation). For mini-dialogues, preserve `A: ...\nB: ...`.
+- `tip` *(optional, UI label `"Mẹo phát âm & sử dụng"`, min 5 non-whitespace chars — omit key when unused, never `""`)*: Genuinely useful American English pronunciation, linking, stress, contraction, or pragmatic usage advice in Vietnamese (cover `>= 30%`, aim `40–55%`). **Verify IPA transcription accuracy** using standard American English notation (rhotic `/r/`, alveolar flap `/ɾ/`, schwa `/ə/`). No filler like *"Hãy nhớ kỹ quy tắc này!"*.
+- `patternId`, `conceptId` *(optional, non-empty string)*: Editorial anti-collision tracking tags if useful.
 
 *(Note: minimum lengths for English fields — `mc.q` ≥ 5, `fill.q` ≥ 5, `error.q` ≥ 10, `order.a` ≥ 5, `order.altAnswers[*]` ≥ 5, `error.correctedSentence` ≥ 5.)*
 
@@ -202,7 +232,7 @@ File wrapper (`data/topics/<topic>/<mode>.json`, `schemaVersion` must be integer
      - **NO POS tags inside `opts`** (never `"beauty (noun)"` — put `"noun"` in `optHints`!).
      - **NO meta-options** (never `"B or C"`, `"Both A and B"`, `"All of the above"`, `"None of the above"`).
    - `a`: `"A" | "B" | "C" | "D"`.
-   - `optHints` *(optional; **REQUIRED for `word_type`**)*: Array of 4 short strings (e.g., `["noun", "adjective", "adverb", "verb"]`) shown only after the learner answers.
+   - `optHints` *(optional; **REQUIRED for `word_type`**)*: Array of 4 short strings (e.g., `["noun", "adjective", "adverb", "verb"]`) shown after the learner answers (or when hints are enabled).
 
 2. **`order` (Sentence Reordering)**:
    - `tokens`: **4–13 single-word** non-empty strings with **NO spaces inside any token**.
@@ -230,12 +260,12 @@ File wrapper (`data/topics/<topic>/<mode>.json`, `schemaVersion` must be integer
    - `q`: Single sentence (NO mini-dialogues) containing `[A:...]`, `[B:...]`, `[C:...]`, `[D:...]` **exactly once each in ascending order A → B → C → D**.
    - `opts`: Array of 4 strings matching the **exact text** inside `[A:...]`, `[B:...]`, `[C:...]`, `[D:...]`.
    - `a`: `"A" | "B" | "C" | "D"`.
-   - `correction`: Distinct replacement string for slot `a` (`correction.lower() != opts[idx].lower()`). Note: write a real replacement (avoid deleting a word to empty string; instead include the neighboring word inside the bracket, e.g., `[C:more faster]` → `correction: "faster"`).
+   - `correction`: Distinct replacement string for slot `a` (`correction.lower() != opts[idx].lower()`). Write a real replacement (avoid deleting a word to empty string; include the neighboring word inside the bracket, e.g., `[C:more faster]` → `correction: "faster"`).
    - `correctedSentence`: **Exact sentence** produced by replacing the erroneous `[X:...]` with `correction` and unwrapping the other three markers (leaving punctuation and spacing clean).
 
 ---
 
-## 8. Concrete PASS vs FAIL Examples
+## 9. Concrete PASS vs FAIL Examples
 
 ### Mode 1: `mc`
 
@@ -258,7 +288,7 @@ File wrapper (`data/topics/<topic>/<mode>.json`, `schemaVersion` must be integer
   "a": "C"
 }
 ```
-*Why it fails:* In real spoken American English, native speakers say both *"I wish I were"* (standard/tested) and *"I wish I was"* (informal speech). Never pit `was` directly against `were` in `mc` unless explicitly testing formal writing — instead use `["am", "were", "would be", "have been"]` and explain the spoken `was` nuance in `tip`!
+*Why it fails:* In real spoken American English, native speakers say both *"I wish I were"* (standard/tested) and *"I wish I was"* (informal speech). Never pit `was` directly against `were` in `mc` — instead use `["am", "were", "would be", "have been"]` and explain the spoken `was` nuance in `tip`!
 
 **FAIL — POS tag leaked inside `opts` (`word_type`):**
 ```json
@@ -394,42 +424,42 @@ File wrapper (`data/topics/<topic>/<mode>.json`, `schemaVersion` must be integer
 
 ---
 
-## 9. Two-Layer QA Rubric
+## 10. Two-Layer QA Rubric
 
-Every topic must pass **both** layers before it is marked done.
+Every new or edited batch must pass **both** layers before rebuilding the manifest or merging. Keep the author and the Layer-2 reviewer independent whenever possible.
 
-### Layer 1: Automated Technical Validation (`validate_db.py`)
-Run on your topic (or the full 40,000-item bank) before updating the manifest:
+### Layer 1: Automated Technical Validation (`scripts/validate_db.py`)
+Run from the project root before updating `data/manifest.json`:
 ```bash
-PYTHONDONTWRITEBYTECODE=1 python3 EnglishGrammar/scripts/validate_db.py --topic <topic_id> --strict --min-count 500 --report
-PYTHONDONTWRITEBYTECODE=1 python3 EnglishGrammar/scripts/validate_db.py --all --strict --min-count 500 --report
+PYTHONDONTWRITEBYTECODE=1 python3 scripts/validate_db.py --topic <topic_id> --strict --min-count 500 --report
+PYTHONDONTWRITEBYTECODE=1 python3 scripts/validate_db.py --all --strict --min-count 500 --report
 ```
 - **Must exit with code `0` (zero errors).**
 - Review every `WARNING` too (British/outdated terms, unexpected capitalization in `order` tokens, etc.) and fix unless intentionally justified.
 - Check overall progress across all 20 topics:
   ```bash
-  PYTHONDONTWRITEBYTECODE=1 python3 EnglishGrammar/scripts/validate_db.py --progress --min-count 500 --target-count 500
+  PYTHONDONTWRITEBYTECODE=1 python3 scripts/validate_db.py --progress --min-count 500 --target-count 500
   ```
 - Pull a random audit sample for human review:
   ```bash
-  PYTHONDONTWRITEBYTECODE=1 python3 EnglishGrammar/scripts/validate_db.py --topic <topic_id> --sample 12 --seed 42
+  PYTHONDONTWRITEBYTECODE=1 python3 scripts/validate_db.py --topic <topic_id> --sample 12 --seed 42
   ```
 
 ### Layer 2: Native American ESL Reviewer Checklist (PASS / FAIL)
 
-A reviewer inspects at least 20% of items (plus all `hard` items and any flagged warnings) against these 10 gates:
+An independent reviewer inspects new/modified items (at least 20% for spot checks, 100% for new waves, plus all `hard` items and any flagged warnings) against these 10 gates:
 
 | # | Gate | FAIL Trigger |
 | :-: | --- | --- |
 | 1 | **Spoken Naturalness** | Stiff textbook English no native American speaker would say out loud. |
-| 2 | **Single Unambiguous Answer** | Two `opts` could reasonably be accepted in `mc` (e.g., `must`/`have to`, `was`/`were`, `should`/`ought to`), or `fill` allows a different unlisted tense. |
-| 3 | **Plausible Distractors** | Joke options, impossible gibberish, or leaked POS/meta labels. |
-| 4 | **Single Error Only (`error`)** | A second unflagged grammar/article/preposition mistake exists outside the answer slot. |
-| 5 | **American English Fidelity** | Outdated or UK terms (`stewardess`, `cinema`, `petrol`, `mobile phone`, `lorry`, `autumn`, `fortnight`) or slang spellings (`gonna`, `wanna`) in tested fields. |
+| 2 | **Single Unambiguous Answer** | Two `opts` could reasonably be accepted in `mc` (`should`/`ought to`, `must`/`have to`, `was`/`were`, dual comparatives, unclear `will`/`going to`, ambiguous US `just/already/yet`), or `fill` allows an unlisted tense. |
+| 3 | **Plausible Distractors** | Joke options, impossible gibberish, or leaked POS/meta labels inside `opts`. |
+| 4 | **Single Error Only (`error`)** | A second unflagged grammar/article/preposition mistake exists outside the answer slot, co-bracketing occurs, or an empty deletion is required. |
+| 5 | **American English Fidelity** | Outdated or UK terms (`stewardess`, `cinema`, `petrol`, `mobile phone`, `lorry`, `autumn`, `fortnight`, `in the team`) or slang spellings (`gonna`, `wanna`) in tested fields. |
 | 6 | **Authentic Contexts** | Repetitive subjects (`John`/`Mary`), childish scenarios, or missing Vietnam-relatable/adult scenes. |
 | 7 | **Zero Template Smell** | Pairs of items that look copy-pasted with only one noun/name swapped. |
-| 8 | **`altAnswers` Completeness** | `order` omits obvious valid swaps (`If`-clause order, `X and Y`); `fill` omits standard contraction/full-form twin. |
+| 8 | **`altAnswers` Completeness** | `order` omits obvious valid swaps (`If`-clause order, `X and Y`); `fill` omits standard contraction/full-form or dual-comparative twin. |
 | 9 | **Vietnamese `exp` & `trans`** | Robotic translation, factually wrong grammar explanation, fewer than 2 meaningful points, or missing diacritics. |
-| 10 | **High-Value `tip`** | Generic filler instead of real US speaking, linking, stress, or pragmatic advice. |
+| 10 | **High-Value `tip` & IPA** | Generic filler instead of real US pronunciation, linking, stress, or pragmatic advice, or inaccurate American IPA (`/r/`, `/ɾ/`, `/ə/`). |
 
 **Verdict:** `PASS` only when **all 10 gates pass** and Layer 1 exits `0`. Any FAIL returns exact item IDs + suggested fixes to the topic author.
