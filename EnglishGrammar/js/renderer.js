@@ -271,6 +271,7 @@ export function renderTopicsByCategory(
 
     const section = document.createElement('div');
     section.className = `topic-category ${isOpen ? 'is-open' : 'is-collapsed'}`;
+    section.setAttribute('data-category', cat.id);
     section.innerHTML = `
       <div class="topic-cat-header ${isOpen ? 'is-open' : 'is-collapsed'}">
         <button
@@ -294,7 +295,11 @@ export function renderTopicsByCategory(
           data-category="${escapeHtml(cat.id)}"
         >${allSelectedInCat ? 'Bỏ chọn nhóm' : 'Chọn cả nhóm'}</button>
       </div>
-      <div id="${escapeHtml(gridId)}" class="topic-grid ${isOpen ? '' : 'hidden'}"></div>
+      <div id="${escapeHtml(gridId)}" class="topic-grid-collapse ${isOpen ? 'is-open' : ''}" ${isOpen ? '' : 'inert'}>
+        <div class="topic-grid-inner">
+          <div class="topic-grid"></div>
+        </div>
+      </div>
     `;
 
     const grid = section.querySelector('.topic-grid');
@@ -322,7 +327,7 @@ export function renderTopicsByCategory(
             }`;
 
       const card = htmlToElement(`
-        <label class="topic-card ${isSelected ? 'is-selected' : ''} ${isWeak ? 'is-weak-topic' : ''}" for="${escapeHtml(cbId)}" title="${escapeHtml(topicTooltip)}">
+        <label class="topic-card ${isSelected ? 'is-selected' : ''} ${isWeak ? 'is-weak-topic' : ''}" data-topic="${escapeHtml(topic.id)}" for="${escapeHtml(cbId)}" title="${escapeHtml(topicTooltip)}">
           <input
             type="checkbox"
             id="${escapeHtml(cbId)}"
@@ -407,7 +412,7 @@ export function renderModeCards(container, { settings, manifest, progress }) {
 
     const cbId = `mode-cb-${mode}`;
     const card = htmlToElement(`
-      <label class="mode-card ${isEnabled ? 'is-selected' : ''}" for="${escapeHtml(cbId)}">
+      <label class="mode-card ${isEnabled ? 'is-selected' : ''}" data-mode="${escapeHtml(mode)}" for="${escapeHtml(cbId)}">
         <input
           type="checkbox"
           id="${escapeHtml(cbId)}"
@@ -457,7 +462,7 @@ export function renderCountControls(container, { settings, modeQuotas }) {
 
       list.appendChild(
         htmlToElement(`
-          <div class="count-row">
+          <div class="count-row" data-mode="${escapeHtml(mode)}">
             <label class="count-mode-name" for="${escapeHtml(numId)}">
               <span class="count-mode-icon" aria-hidden="true">${modeIcon(mode, { size: 16 })}</span>
               <strong>${escapeHtml(info.label)}</strong>

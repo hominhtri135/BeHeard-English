@@ -1,6 +1,6 @@
 # AGENTS.md — EnglishGrammar (`Grammar Master`)
 
-> **Phạm vi:** Dự án con độc lập **Grammar Master (`v3.2.0`)** — luyện ngữ pháp tiếng Anh Mỹ giao tiếp (`A1–B1`), **20 chủ đề (đủ 12 thì chuẩn + 8 trọng tâm) × 4 chế độ** (`mc`, `order`, `fill`, `error`) × **500 câu** = **40.000 câu (100%)** (`280 curated + 39.720 authored`, `14.907 altAnswers`, ~`38M`).
+> **Phạm vi:** Dự án con độc lập **Grammar Master (`v3.3.0`)** — luyện ngữ pháp tiếng Anh Mỹ giao tiếp (`A1–B1`), **20 chủ đề (đủ 12 thì chuẩn + 8 trọng tâm) × 4 chế độ** (`mc`, `order`, `fill`, `error`) × **500 câu** = **40.000 câu (100%)** (`280 curated + 39.720 authored`, `14.907 altAnswers`, ~`38M`).
 > **Kế thừa:** Tuân thủ toàn bộ 6 luật gốc trong [`../AGENTS.md`](../AGENTS.md).
 
 ## Bảng Định Tuyến Đọc Tài Liệu

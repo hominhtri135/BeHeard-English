@@ -140,6 +140,12 @@
       --radius-lg: 22px;
       --radius-md: 16px;
       --radius-sm: 11px;
+
+      --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+      --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+      --dur-fast: 140ms;
+      --dur-med: 220ms;
+      --dur-slow: 280ms;
     }
 
     :root[data-theme="dark"] {
@@ -236,6 +242,50 @@
     html {
       overflow-x: clip;
       scroll-behavior: smooth;
+    }
+
+    /* Smooth View Transitions (circular radial theme reveal) */
+    ::view-transition-old(root),
+    ::view-transition-new(root) {
+      animation: none;
+      mix-blend-mode: normal;
+    }
+
+    ::view-transition-old(root) {
+      z-index: 1;
+    }
+
+    ::view-transition-new(root) {
+      z-index: 9999;
+    }
+
+    /* Fallback theme transition for browsers without startViewTransition */
+    html.is-theme-switching body,
+    html.is-theme-switching .portal-shell,
+    html.is-theme-switching .hero,
+    html.is-theme-switching .notice-banner,
+    html.is-theme-switching .toolbar,
+    html.is-theme-switching .project-card,
+    html.is-theme-switching .card-side,
+    html.is-theme-switching .mini-stat,
+    html.is-theme-switching .card-icon,
+    html.is-theme-switching .meta-tag,
+    html.is-theme-switching .section-badge,
+    html.is-theme-switching .empty-state,
+    html.is-theme-switching .btn-reset,
+    html.is-theme-switching .roadmap-card,
+    html.is-theme-switching .roadmap-icon,
+    html.is-theme-switching .roadmap-tag,
+    html.is-theme-switching .planned-pill,
+    html.is-theme-switching .filter-pill,
+    html.is-theme-switching .pill-count,
+    html.is-theme-switching .search-input,
+    html.is-theme-switching .search-kbd,
+    html.is-theme-switching .portal-footer,
+    html.is-theme-switching .footer-link {
+      transition-property: background-color, color, border-color, box-shadow;
+      transition-duration: 240ms;
+      transition-timing-function: var(--ease-standard);
     }
 
     body {
@@ -454,63 +504,75 @@
       color: var(--accent);
     }
 
-    /* Theme Toggle */
+    /* Theme Toggle (icon-only, stacked Moon <-> Sun animated swap) */
 
     .theme-toggle {
+      position: relative;
       flex: 0 0 auto;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 7px;
-      min-width: 88px;
-      min-height: 38px;
-      padding: 7px 14px;
-      border-radius: 999px;
+      width: 42px;
+      height: 42px;
+      padding: 0;
+      border-radius: 12px;
       border: 1.5px solid rgba(255, 255, 255, 0.3);
-      background: rgba(10, 20, 74, 0.32);
+      background-color: rgba(10, 20, 74, 0.32);
       color: #ffffff;
-      font-size: 0.81rem;
-      font-weight: 700;
       line-height: 1;
       cursor: pointer;
       backdrop-filter: blur(8px);
-      transition: background 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+      -webkit-backdrop-filter: blur(8px);
+      overflow: hidden;
+      transition:
+        background-color var(--dur-fast) var(--ease-standard),
+        border-color var(--dur-fast) var(--ease-standard),
+        box-shadow var(--dur-fast) var(--ease-standard),
+        transform var(--dur-fast) var(--ease-out-expo);
     }
 
     .theme-toggle:hover {
-      background: rgba(255, 255, 255, 0.22);
+      background-color: rgba(255, 255, 255, 0.22);
       border-color: rgba(255, 255, 255, 0.5);
       transform: translateY(-1px);
     }
 
     .theme-toggle:active {
-      transform: translateY(0);
+      transform: scale(0.97);
     }
 
-    .theme-toggle .icon {
-      width: 16px;
-      height: 16px;
+    .theme-toggle .theme-icon {
+      position: absolute;
+      inset: 0;
+      margin: auto;
+      width: 19px;
+      height: 19px;
       color: var(--accent);
+      pointer-events: none;
+      transform-origin: center;
+      transition:
+        transform 240ms var(--ease-out-expo),
+        opacity 240ms var(--ease-out-expo);
     }
 
-    .theme-item-dark {
-      display: none;
+    .theme-icon-moon {
+      opacity: 1;
+      transform: rotate(0deg) scale(1);
     }
 
-    :root[data-theme="dark"] .theme-item-light {
-      display: none;
+    .theme-icon-sun {
+      opacity: 0;
+      transform: rotate(90deg) scale(0.45);
     }
 
-    :root[data-theme="dark"] .theme-item-dark {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
+    :root[data-theme="dark"] .theme-icon-moon {
+      opacity: 0;
+      transform: rotate(-90deg) scale(0.45);
     }
 
-    .theme-item-light {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
+    :root[data-theme="dark"] .theme-icon-sun {
+      opacity: 1;
+      transform: rotate(0deg) scale(1);
     }
 
     .hero-copy {
@@ -648,7 +710,10 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      transition: background 0.14s ease, border-color 0.14s ease;
+      transition:
+        background-color var(--dur-fast) var(--ease-standard),
+        border-color var(--dur-fast) var(--ease-standard),
+        transform var(--dur-fast) var(--ease-out-expo);
     }
 
     .notice-dismiss .icon {
@@ -659,6 +724,10 @@
     .notice-dismiss:hover {
       background: var(--warn-btn-hover);
       border-color: var(--warn-text);
+    }
+
+    .notice-dismiss:active {
+      transform: scale(0.97);
     }
 
     /* ==================== TOOLBAR (SEARCH & FILTERS) ==================== */
@@ -714,7 +783,11 @@
       color: var(--text-body);
       font-size: 0.94rem;
       font-weight: 600;
-      transition: border-color 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+      transition:
+        border-color var(--dur-fast) var(--ease-standard),
+        box-shadow var(--dur-med) var(--ease-standard),
+        background-color var(--dur-fast) var(--ease-standard),
+        color var(--dur-fast) var(--ease-standard);
     }
 
     .search-input::-webkit-search-cancel-button {
@@ -763,7 +836,23 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      transition: background 0.14s ease, color 0.14s ease;
+      transition:
+        background-color var(--dur-fast) var(--ease-standard),
+        color var(--dur-fast) var(--ease-standard),
+        opacity var(--dur-fast) var(--ease-standard),
+        transform var(--dur-fast) var(--ease-out-expo);
+      animation: searchClearIn var(--dur-fast) var(--ease-out-expo) backwards;
+    }
+
+    @keyframes searchClearIn {
+      from {
+        opacity: 0;
+        transform: translateY(-50%) scale(0.85);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(-50%) scale(1);
+      }
     }
 
     .search-clear .icon {
@@ -774,6 +863,10 @@
     .search-clear:hover {
       background: var(--primary-soft);
       color: var(--text-main);
+    }
+
+    .search-clear:active {
+      transform: translateY(-50%) scale(0.94);
     }
 
     .toolbar-meta {
@@ -803,13 +896,19 @@
       font-size: 0.85rem;
       font-weight: 700;
       cursor: pointer;
-      transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease, transform 0.12s ease;
+      transition:
+        background-color var(--dur-fast) var(--ease-standard),
+        border-color var(--dur-fast) var(--ease-standard),
+        color var(--dur-fast) var(--ease-standard),
+        box-shadow var(--dur-fast) var(--ease-standard),
+        transform var(--dur-fast) var(--ease-out-expo);
     }
 
     .filter-pill .icon {
       width: 15px;
       height: 15px;
       opacity: 0.9;
+      transition: opacity var(--dur-fast) var(--ease-standard), color var(--dur-fast) var(--ease-standard);
     }
 
     .filter-pill:hover {
@@ -817,6 +916,10 @@
       border-color: var(--input-focus-border);
       color: var(--text-main);
       transform: translateY(-1px);
+    }
+
+    .filter-pill:active {
+      transform: scale(0.97);
     }
 
     .filter-pill.is-active {
@@ -844,6 +947,9 @@
       font-variant-numeric: tabular-nums;
       background: var(--pill-count-bg);
       color: var(--pill-count-text);
+      transition:
+        background-color var(--dur-fast) var(--ease-standard),
+        color var(--dur-fast) var(--ease-standard);
     }
 
     .filter-pill.is-active .pill-count {
@@ -945,7 +1051,27 @@
       border-radius: var(--radius-lg);
       padding: 26px 28px;
       box-shadow: var(--card-shadow);
-      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+      transition:
+        transform var(--dur-med) var(--ease-out-expo),
+        box-shadow var(--dur-med) var(--ease-out-expo),
+        border-color var(--dur-fast) var(--ease-standard),
+        background-color var(--dur-fast) var(--ease-standard),
+        opacity var(--dur-med) var(--ease-standard);
+    }
+
+    @keyframes cardFilterReveal {
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .card-reveal {
+      animation: cardFilterReveal 180ms var(--ease-out-expo) backwards;
     }
 
     .project-card::before {
@@ -1260,7 +1386,10 @@
       font-weight: 700;
       letter-spacing: 0.15px;
       box-shadow: 0 6px 0 var(--accent-shadow);
-      transition: transform 0.14s ease, box-shadow 0.14s ease, background 0.14s ease;
+      transition:
+        transform var(--dur-fast) var(--ease-out-expo),
+        box-shadow var(--dur-fast) var(--ease-out-expo),
+        background-color var(--dur-fast) var(--ease-standard);
     }
 
     .btn-gold .icon {
@@ -1283,7 +1412,7 @@
 
     .btn-arrow {
       display: inline-flex;
-      transition: transform 0.14s ease;
+      transition: transform var(--dur-fast) var(--ease-out-expo);
     }
 
     .project-card:hover .btn-arrow {
@@ -1363,7 +1492,12 @@
       font-size: 0.86rem;
       font-weight: 700;
       cursor: pointer;
-      transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+      transition:
+        background-color var(--dur-fast) var(--ease-standard),
+        color var(--dur-fast) var(--ease-standard),
+        border-color var(--dur-fast) var(--ease-standard),
+        box-shadow var(--dur-fast) var(--ease-standard),
+        transform var(--dur-fast) var(--ease-out-expo);
     }
 
     .btn-reset .icon {
@@ -1375,6 +1509,10 @@
       background: var(--pill-active-bg);
       border-color: var(--pill-active-border);
       color: var(--pill-active-text);
+    }
+
+    .btn-reset:active {
+      transform: scale(0.97);
     }
 
     /* ==================== UPCOMING / PLANNED SECTION ==================== */
@@ -1400,6 +1538,12 @@
       flex-direction: column;
       gap: 8px;
       cursor: default;
+      transition:
+        border-color var(--dur-fast) var(--ease-standard),
+        background-color var(--dur-fast) var(--ease-standard),
+        box-shadow var(--dur-med) var(--ease-out-expo),
+        transform var(--dur-med) var(--ease-out-expo),
+        opacity var(--dur-med) var(--ease-standard);
     }
 
     .roadmap-top {
@@ -1551,7 +1695,12 @@
       border-radius: 10px;
       border: 1.5px solid var(--border-soft);
       background: var(--primary-tint);
-      transition: border-color 0.14s ease, background 0.14s ease, color 0.14s ease;
+      transition:
+        border-color var(--dur-fast) var(--ease-standard),
+        background-color var(--dur-fast) var(--ease-standard),
+        color var(--dur-fast) var(--ease-standard),
+        box-shadow var(--dur-fast) var(--ease-standard),
+        transform var(--dur-fast) var(--ease-out-expo);
     }
 
     .footer-link .icon {
@@ -1562,6 +1711,11 @@
     .footer-link:hover {
       border-color: var(--input-focus-border);
       background: var(--primary-soft);
+      transform: translateY(-1px);
+    }
+
+    .footer-link:active {
+      transform: scale(0.97);
     }
 
     /* ==================== RESPONSIVE BREAKPOINTS ==================== */
@@ -1598,9 +1752,15 @@
 
       .filter-pill,
       .footer-link,
-      .theme-toggle,
       .btn-reset,
       .notice-dismiss {
+        min-height: 44px;
+      }
+
+      .theme-toggle {
+        width: 44px;
+        height: 44px;
+        min-width: 44px;
         min-height: 44px;
       }
 
@@ -1637,19 +1797,6 @@
 
       .hero-bar {
         align-items: flex-start;
-      }
-
-      .theme-toggle {
-        width: 44px;
-        height: 44px;
-        min-width: 44px;
-        min-height: 44px;
-        padding: 0;
-        border-radius: 13px;
-      }
-
-      .theme-toggle-label {
-        display: none;
       }
 
       .edition-pill {
@@ -1786,8 +1933,22 @@
       *::before,
       *::after {
         transition-duration: 0.01ms !important;
+        transition-delay: 0ms !important;
         animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
         scroll-behavior: auto !important;
+      }
+
+      .card-reveal,
+      .search-clear {
+        animation: none !important;
+      }
+
+      ::view-transition-group(*),
+      ::view-transition-old(*),
+      ::view-transition-new(*) {
+        animation: none !important;
+        transition: none !important;
       }
     }
   </style>
@@ -1800,7 +1961,7 @@
       <div class="hero-inner">
         <div class="hero-bar">
           <div class="hero-badges">
-            <img class="brand-logo-mark" src="./assets/favicon.svg" alt="" width="30" height="30" decoding="async" aria-hidden="true">
+            <img class="brand-logo-mark" src="./assets/logo.svg" alt="" width="30" height="30" decoding="async" aria-hidden="true">
             <span class="brand-badge">BE HEARD ENGLISH</span>
             <span class="edition-pill">
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
@@ -1819,27 +1980,22 @@
             data-action="toggle-theme"
             aria-label="Chuyển sang giao diện tối"
             aria-pressed="false"
+            title="Chuyển sang giao diện tối"
           >
-            <span class="theme-item-light">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-                <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
-              </svg>
-              <span class="theme-toggle-label">Tối</span>
-            </span>
-            <span class="theme-item-dark">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-                <circle cx="12" cy="12" r="4"/>
-                <path d="M12 2v2"/>
-                <path d="M12 20v2"/>
-                <path d="m4.93 4.93 1.41 1.41"/>
-                <path d="m17.66 17.66 1.41 1.41"/>
-                <path d="M2 12h2"/>
-                <path d="M20 12h2"/>
-                <path d="m6.34 17.66-1.41 1.41"/>
-                <path d="m19.07 4.93-1.41 1.41"/>
-              </svg>
-              <span class="theme-toggle-label">Sáng</span>
-            </span>
+            <svg class="icon theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+            </svg>
+            <svg class="icon theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2"/>
+              <path d="M12 20v2"/>
+              <path d="m4.93 4.93 1.41 1.41"/>
+              <path d="m17.66 17.66 1.41 1.41"/>
+              <path d="M2 12h2"/>
+              <path d="M20 12h2"/>
+              <path d="m6.34 17.66-1.41 1.41"/>
+              <path d="m19.07 4.93-1.41 1.41"/>
+            </svg>
           </button>
         </div>
 
@@ -2132,8 +2288,12 @@
         statsById: new Map(),
         activeCategory: 'all',
         query: '',
-        theme: 'light'
+        theme: 'light',
+        lastRenderKey: ''
       };
+
+      let themeSwitchTimer = null;
+      let pendingTheme = null;
 
       const dom = {
         themeToggle: document.getElementById('theme-toggle'),
@@ -2236,18 +2396,130 @@
       function applyTheme(theme) {
         const next = theme === 'dark' ? 'dark' : 'light';
         state.theme = next;
+        if (pendingTheme === next) {
+          pendingTheme = null;
+        }
         document.documentElement.setAttribute('data-theme', next);
         if (dom.themeMeta) {
           dom.themeMeta.setAttribute('content', THEME_COLORS[next]);
         }
         if (dom.themeToggle) {
           const isDark = next === 'dark';
+          const toggleLabel = isDark ? 'Chuyển sang giao diện sáng' : 'Chuyển sang giao diện tối';
           dom.themeToggle.setAttribute('aria-pressed', isDark ? 'true' : 'false');
-          dom.themeToggle.setAttribute(
-            'aria-label',
-            isDark ? 'Chuyển sang giao diện sáng' : 'Chuyển sang giao diện tối'
-          );
+          dom.themeToggle.setAttribute('aria-label', toggleLabel);
+          dom.themeToggle.setAttribute('title', toggleLabel);
         }
+      }
+
+      function prefersReducedMotion() {
+        try {
+          return Boolean(
+            window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches
+          );
+        } catch (_err) {
+          return false;
+        }
+      }
+
+      function clearThemeSwitchingClass() {
+        if (themeSwitchTimer !== null) {
+          window.clearTimeout(themeSwitchTimer);
+          themeSwitchTimer = null;
+        }
+        document.documentElement.classList.remove('is-theme-switching');
+      }
+
+      function applyThemeWithFallback(next) {
+        const root = document.documentElement;
+        if (themeSwitchTimer !== null) {
+          window.clearTimeout(themeSwitchTimer);
+        }
+        root.classList.add('is-theme-switching');
+        saveTheme(next);
+        applyTheme(next);
+        themeSwitchTimer = window.setTimeout(() => {
+          root.classList.remove('is-theme-switching');
+          themeSwitchTimer = null;
+        }, 270);
+      }
+
+      function toggleTheme() {
+        const current = pendingTheme || state.theme;
+        const next = current === 'dark' ? 'light' : 'dark';
+        const reducedMotion = prefersReducedMotion();
+
+        if (reducedMotion) {
+          pendingTheme = null;
+          clearThemeSwitchingClass();
+          saveTheme(next);
+          applyTheme(next);
+          return;
+        }
+
+        if (typeof document.startViewTransition === 'function') {
+          let x = Math.max(0, window.innerWidth - 36);
+          let y = 36;
+          if (dom.themeToggle) {
+            const rect = dom.themeToggle.getBoundingClientRect();
+            if (rect.width > 0 || rect.height > 0) {
+              x = rect.left + rect.width / 2;
+              y = rect.top + rect.height / 2;
+            }
+          }
+          const maxR = Math.hypot(
+            Math.max(x, window.innerWidth - x),
+            Math.max(y, window.innerHeight - y)
+          );
+
+          clearThemeSwitchingClass();
+          pendingTheme = next;
+          try {
+            const vt = document.startViewTransition(() => {
+              saveTheme(next);
+              applyTheme(next);
+            });
+            if (vt && vt.ready && typeof vt.ready.then === 'function') {
+              vt.ready
+                .then(() => {
+                  try {
+                    const anim = document.documentElement.animate(
+                      {
+                        clipPath: [
+                          `circle(0px at ${x}px ${y}px)`,
+                          `circle(${maxR}px at ${x}px ${y}px)`
+                        ]
+                      },
+                      {
+                        duration: 360,
+                        easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+                        pseudoElement: '::view-transition-new(root)'
+                      }
+                    );
+                    if (anim && anim.finished && typeof anim.finished.catch === 'function') {
+                      anim.finished.catch(() => {});
+                    }
+                  } catch (_animErr) {
+                    // Pseudo-element WAAPI unavailable; theme switch already applied
+                  }
+                })
+                .catch(() => {});
+            }
+            if (vt && vt.finished && typeof vt.finished.catch === 'function') {
+              vt.finished.catch(() => {});
+            }
+            if (vt && vt.updateCallbackDone && typeof vt.updateCallbackDone.catch === 'function') {
+              vt.updateCallbackDone.catch(() => {});
+            }
+            return;
+          } catch (_vtErr) {
+            pendingTheme = null;
+            // Fall back to explicit CSS property transition if startViewTransition throws
+          }
+        }
+
+        pendingTheme = null;
+        applyThemeWithFallback(next);
       }
 
       function initTheme() {
@@ -2469,13 +2741,18 @@
         `;
       }
 
-      function renderActiveCard(project, isFeatured) {
+      function renderActiveCard(project, isFeatured, reveal) {
         const stats = state.statsById.get(project.id) || buildFallbackStats(project);
         const highlights = Array.isArray(project.highlights) ? project.highlights : [];
+        const cardClasses = [
+          'project-card',
+          isFeatured ? 'is-featured' : '',
+          reveal ? 'card-reveal' : ''
+        ].filter(Boolean).join(' ');
 
         return `
           <article
-            class="project-card${isFeatured ? ' is-featured' : ''}"
+            class="${cardClasses}"
             data-project-id="${escapeHtml(project.id)}"
           >
             <div class="card-main">
@@ -2517,9 +2794,9 @@
         `;
       }
 
-      function renderPlannedCard(project) {
+      function renderPlannedCard(project, reveal) {
         return `
-          <article class="roadmap-card" aria-disabled="true">
+          <article class="roadmap-card${reveal ? ' card-reveal' : ''}" aria-disabled="true">
             <div class="roadmap-top">
               <span class="roadmap-icon" aria-hidden="true">${renderIcon(project.icon, 'sparkles')}</span>
               <span class="planned-pill">
@@ -2538,11 +2815,14 @@
         `;
       }
 
-      function renderProjects() {
+      function renderProjects(animate = false) {
         const allProjects = getAllProjects();
         const filteredActive = allProjects.filter((p) => p.status === 'active' && matchesFilters(p));
         const filteredPlanned = allProjects.filter((p) => p.status === 'planned' && matchesFilters(p));
         const hasFilter = state.activeCategory !== 'all' || state.query.trim().length > 0;
+        const renderKey = `${filteredActive.map((p) => p.id).join(',')}|${filteredPlanned.map((p) => p.id).join(',')}`;
+        const shouldReveal = Boolean(animate) && renderKey !== state.lastRenderKey;
+        state.lastRenderKey = renderKey;
 
         dom.activeCountBadge.textContent = `${formatNumber(filteredActive.length)} sẵn sàng`;
         dom.plannedCountBadge.textContent = `${formatNumber(filteredPlanned.length)} sắp ra mắt`;
@@ -2559,7 +2839,7 @@
             ? 'Kỹ năng này hiện chưa có ứng dụng đang mở — bạn có thể xem trước các chuyên mục sắp ra mắt bên dưới.'
             : 'Không tìm thấy ứng dụng phù hợp với từ khóa bạn nhập.';
           dom.activeProjects.innerHTML = `
-            <div class="empty-state">
+            <div class="empty-state${shouldReveal ? ' card-reveal' : ''}">
               <div class="empty-state-icon" aria-hidden="true">${renderIcon('search-x')}</div>
               <h3 class="empty-state-title">Chưa có ứng dụng đang mở khớp bộ lọc</h3>
               <p class="empty-state-text">${escapeHtml(hintText)}</p>
@@ -2573,7 +2853,7 @@
           const isSingle = filteredActive.length === 1;
           dom.activeProjects.className = `projects-grid${isSingle ? ' is-single' : ''}`;
           dom.activeProjects.innerHTML = filteredActive
-            .map((project) => renderActiveCard(project, isSingle))
+            .map((project) => renderActiveCard(project, isSingle, shouldReveal))
             .join('');
         }
 
@@ -2582,7 +2862,9 @@
           dom.roadmapSection.classList.add('hidden');
         } else {
           dom.roadmapSection.classList.remove('hidden');
-          dom.plannedProjects.innerHTML = filteredPlanned.map(renderPlannedCard).join('');
+          dom.plannedProjects.innerHTML = filteredPlanned
+            .map((project) => renderPlannedCard(project, shouldReveal))
+            .join('');
         }
       }
 
@@ -2667,7 +2949,7 @@
         dom.searchInput.value = '';
         syncSearchControls();
         renderCategoryFilters();
-        renderProjects();
+        renderProjects(true);
         if (focusSearch) {
           dom.searchInput.focus();
         }
@@ -2680,18 +2962,16 @@
 
           const action = target.getAttribute('data-action');
           if (action === 'toggle-theme') {
-            const next = state.theme === 'dark' ? 'light' : 'dark';
-            saveTheme(next);
-            applyTheme(next);
+            toggleTheme();
           } else if (action === 'filter-category') {
             state.activeCategory = target.getAttribute('data-category') || 'all';
             renderCategoryFilters();
-            renderProjects();
+            renderProjects(true);
           } else if (action === 'clear-search') {
             state.query = '';
             dom.searchInput.value = '';
             syncSearchControls();
-            renderProjects();
+            renderProjects(true);
             dom.searchInput.focus();
           } else if (action === 'reset-filters') {
             resetAllFilters(true);
@@ -2703,7 +2983,7 @@
         dom.searchInput.addEventListener('input', (event) => {
           state.query = event.target.value || '';
           syncSearchControls();
-          renderProjects();
+          renderProjects(true);
         });
 
         document.addEventListener('keydown', (event) => {

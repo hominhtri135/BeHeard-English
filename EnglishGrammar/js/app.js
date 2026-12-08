@@ -62,10 +62,14 @@ const state = {
   view: 'setup', // 'setup' | 'test'
   wizardStep: 1, // 1 | 2 | 3 (used when resolvedSetupLayout === 'wizard')
   resolvedSetupLayout: 'full', // 'wizard' | 'full'
+  advPanelOpen: false,
   advCustomCount: 0,
   startBtnVisible: true,
   allowUnload: false,
   presetPulseTimer: null,
+  themeFallbackTimer: null,
+  lastWrongCount: -1,
+  lastStreak: 0,
 
   // Active quiz state
   quiz: null, // { items, warnings, cycledKeys, requestedTotal, actualTotal, modeQuotas }
@@ -101,9 +105,7 @@ function cacheDom() {
   dom.appError = document.getElementById('app-load-error');
   dom.mistakeCountPill = document.getElementById('header-mistake-count');
   dom.headerMistakeBtn = document.getElementById('header-mistake-btn');
-  dom.bankMetaBadge = document.getElementById('bank-meta-badge');
   dom.themeToggleBtn = document.getElementById('theme-toggle-btn');
-  dom.themeToggleLabel = document.getElementById('theme-toggle-label');
   dom.themeColorMeta = document.querySelector('meta[name="theme-color"]');
 
   dom.setupView = document.getElementById('setup-view');
@@ -184,7 +186,36 @@ function cacheDom() {
   dom.toastContainer = document.getElementById('toast-container');
 }
 
-/* ==================== THEME (LIGHT / DARK) ==================== */
+/* ==================== MOTION HELPERS & THEME (LIGHT / DARK) ==================== */
+
+const popTimers = new WeakMap();
+const modalCloseTimers = new WeakMap();
+const modalCloseHandlers = new WeakMap();
+const modalOpenRafs = new WeakMap();
+
+function prefersReducedMotion() {
+  try {
+    return Boolean(
+      window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    );
+  } catch {
+    return false;
+  }
+}
+
+function triggerPopAnimation(el, cls = 'is-pop', durationMs = 260) {
+  if (!el || prefersReducedMotion()) return;
+  const prevTimer = popTimers.get(el);
+  if (prevTimer) window.clearTimeout(prevTimer);
+  el.classList.remove(cls);
+  void el.offsetWidth;
+  el.classList.add(cls);
+  const tid = window.setTimeout(() => {
+    el.classList.remove(cls);
+    popTimers.delete(el);
+  }, durationMs);
+  popTimers.set(el, tid);
+}
 
 function getSystemTheme() {
   try {
@@ -221,9 +252,6 @@ function applyTheme(theme) {
       isDark ? 'Chuyển sang chế độ sáng' : 'Chuyển sang chế độ tối'
     );
   }
-  if (dom.themeToggleLabel) {
-    dom.themeToggleLabel.textContent = resolved === 'dark' ? 'Sáng' : 'Tối';
-  }
 }
 
 function initTheme() {
@@ -251,8 +279,75 @@ function initTheme() {
 
 function toggleTheme() {
   const next = getCurrentTheme() === 'dark' ? 'light' : 'dark';
-  saveTheme(next);
-  applyTheme(next);
+  const commit = () => {
+    saveTheme(next);
+    applyTheme(next);
+  };
+
+  if (prefersReducedMotion()) {
+    commit();
+    return;
+  }
+
+  if (typeof document.startViewTransition === 'function') {
+    const rect = dom.themeToggleBtn?.getBoundingClientRect();
+    const x = rect && rect.width > 0 ? rect.left + rect.width / 2 : window.innerWidth - 40;
+    const y = rect && rect.height > 0 ? rect.top + rect.height / 2 : 40;
+    const maxR = Math.hypot(
+      Math.max(x, window.innerWidth - x),
+      Math.max(y, window.innerHeight - y)
+    );
+
+    let applied = false;
+    try {
+      const vt = document.startViewTransition(() => {
+        applied = true;
+        commit();
+      });
+      if (vt && vt.ready && typeof vt.ready.then === 'function') {
+        vt.ready
+          .then(() => {
+            try {
+              document.documentElement.animate(
+                {
+                  clipPath: [
+                    `circle(0px at ${x}px ${y}px)`,
+                    `circle(${maxR}px at ${x}px ${y}px)`,
+                  ],
+                },
+                {
+                  duration: 360,
+                  easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+                  pseudoElement: '::view-transition-new(root)',
+                }
+              );
+            } catch {
+              // Ignore animation errors on rapid toggles or partial pseudo-element support
+            }
+          })
+          .catch(() => {});
+      }
+      if (vt && vt.finished && typeof vt.finished.catch === 'function') {
+        vt.finished.catch(() => {});
+      }
+      return;
+    } catch {
+      if (!applied) commit();
+      return;
+    }
+  }
+
+  // Fallback smooth surface transition when startViewTransition is unavailable
+  const root = document.documentElement;
+  if (state.themeFallbackTimer !== null) {
+    window.clearTimeout(state.themeFallbackTimer);
+  }
+  root.classList.add('is-theme-switching');
+  commit();
+  state.themeFallbackTimer = window.setTimeout(() => {
+    root.classList.remove('is-theme-switching');
+    state.themeFallbackTimer = null;
+  }, 270);
 }
 
 /* ==================== TOAST & MODALS ==================== */
@@ -297,10 +392,36 @@ function getFocusableElements(container) {
   });
 }
 
+function isModalEffectivelyOpen(el) {
+  return Boolean(
+    el && !el.classList.contains('hidden') && !el.classList.contains('is-closing')
+  );
+}
+
+function cancelModalPending(el) {
+  if (!el) return;
+  const openRaf = modalOpenRafs.get(el);
+  if (openRaf !== undefined) {
+    window.cancelAnimationFrame(openRaf);
+    modalOpenRafs.delete(el);
+  }
+  const closeTid = modalCloseTimers.get(el);
+  if (closeTid !== undefined) {
+    window.clearTimeout(closeTid);
+    modalCloseTimers.delete(el);
+  }
+  const closeHandler = modalCloseHandlers.get(el);
+  if (closeHandler) {
+    el.removeEventListener('transitionend', closeHandler);
+    modalCloseHandlers.delete(el);
+  }
+  el.classList.remove('is-closing');
+}
+
 function getTopActiveDialog() {
   for (let i = state.modalStack.length - 1; i >= 0; i -= 1) {
     const entry = state.modalStack[i];
-    if (entry?.el && !entry.el.classList.contains('hidden')) {
+    if (isModalEffectivelyOpen(entry?.el)) {
       return entry.el;
     }
   }
@@ -308,10 +429,7 @@ function getTopActiveDialog() {
 }
 
 function hasBlockingModalOpen() {
-  return (
-    (dom.statsModal && !dom.statsModal.classList.contains('hidden')) ||
-    (dom.confirmModal && !dom.confirmModal.classList.contains('hidden'))
-  );
+  return isModalEffectivelyOpen(dom.statsModal) || isModalEffectivelyOpen(dom.confirmModal);
 }
 
 function syncBodyModalLock() {
@@ -320,9 +438,11 @@ function syncBodyModalLock() {
 
 function openModal(el, initialFocusEl = null, { lockScroll = true } = {}) {
   if (!el) return;
+  cancelModalPending(el);
   const alreadyOpen = state.modalStack.some((item) => item.el === el);
   const previousFocus = document.activeElement instanceof HTMLElement ? document.activeElement : null;
-  el.classList.remove('hidden');
+  el.classList.remove('hidden', 'is-closing');
+  el.removeAttribute('inert');
   if (!alreadyOpen) {
     state.modalStack.push({ el, previousFocus });
   }
@@ -333,24 +453,78 @@ function openModal(el, initialFocusEl = null, { lockScroll = true } = {}) {
     initialFocusEl && !initialFocusEl.disabled
       ? initialFocusEl
       : getFocusableElements(el)[0] || el;
-  requestAnimationFrame(() => {
+
+  if (prefersReducedMotion()) {
+    el.classList.add('is-open');
+    if (target && typeof target.focus === 'function') {
+      target.focus({ preventScroll: true });
+    }
+    return;
+  }
+
+  void el.offsetWidth;
+  const rafId = window.requestAnimationFrame(() => {
+    modalOpenRafs.delete(el);
+    if (!isModalEffectivelyOpen(el)) return;
+    el.classList.add('is-open');
     if (target && typeof target.focus === 'function') {
       target.focus({ preventScroll: true });
     }
   });
+  modalOpenRafs.set(el, rafId);
 }
 
-function closeModal(el, { restoreFocus = true } = {}) {
+function closeModal(el, { restoreFocus = true, immediate = false } = {}) {
   if (!el) return;
-  el.classList.add('hidden');
   const idx = state.modalStack.findIndex((item) => item.el === el);
   let prev = null;
   if (idx !== -1) {
     prev = state.modalStack[idx].previousFocus;
     state.modalStack.splice(idx, 1);
   }
-  syncBodyModalLock();
-  if (restoreFocus && prev && prev.isConnected && !prev.closest('.hidden')) {
+
+  const wasHidden = el.classList.contains('hidden');
+  if (!immediate && (wasHidden || el.classList.contains('is-closing'))) {
+    syncBodyModalLock();
+    return;
+  }
+  cancelModalPending(el);
+  el.classList.remove('is-open');
+  el.setAttribute('inert', '');
+
+  if (immediate || wasHidden || prefersReducedMotion()) {
+    el.classList.add('hidden');
+    el.classList.remove('is-closing');
+    syncBodyModalLock();
+  } else {
+    el.classList.add('is-closing');
+    // Release body scroll lock immediately so rapid Esc spam never leaves modal-open stuck
+    syncBodyModalLock();
+
+    const panelEl = el.querySelector('.modal-card, .pause-box');
+    const finishClose = () => {
+      cancelModalPending(el);
+      el.classList.add('hidden');
+      syncBodyModalLock();
+    };
+    const onEnd = (ev) => {
+      if (ev.target === panelEl || ev.target === el) {
+        finishClose();
+      }
+    };
+    modalCloseHandlers.set(el, onEnd);
+    el.addEventListener('transitionend', onEnd);
+    const tid = window.setTimeout(finishClose, 280);
+    modalCloseTimers.set(el, tid);
+  }
+
+  if (
+    restoreFocus &&
+    prev &&
+    prev.isConnected &&
+    !prev.closest('.hidden') &&
+    !prev.closest('[inert]')
+  ) {
     prev.focus({ preventScroll: true });
   }
 }
@@ -400,7 +574,7 @@ function openStatsModal(tabOverride = null) {
   }
   state.progress = loadProgress();
   state.history = loadHistory();
-  const wasOpen = !dom.statsModal.classList.contains('hidden');
+  const wasOpen = isModalEffectivelyOpen(dom.statsModal);
   renderStatsModalBody(dom.statsModalBody, {
     manifest: state.manifest,
     progress: state.progress,
@@ -540,6 +714,54 @@ function renderTopicsOnly() {
   syncTopicFilterUi(counts);
 }
 
+function syncCategoryAccordionInPlace() {
+  if (!state.manifest || !dom.topicsContainer) return false;
+  const sections = dom.topicsContainer.querySelectorAll('.topic-category[data-category]');
+  if (sections.length === 0) return false;
+
+  const isFiltering =
+    String(state.searchQuery || '').trim().length > 0 || state.levelFilter !== 'all';
+
+  sections.forEach((section) => {
+    const catId = section.getAttribute('data-category');
+    const isOpen = isFiltering ? true : state.expandedCategories.has(catId);
+    section.classList.toggle('is-open', isOpen);
+    section.classList.toggle('is-collapsed', !isOpen);
+
+    const header = section.querySelector('.topic-cat-header');
+    if (header) {
+      header.classList.toggle('is-open', isOpen);
+      header.classList.toggle('is-collapsed', !isOpen);
+    }
+
+    const btn = section.querySelector('.cat-accordion-btn');
+    if (btn) {
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    }
+
+    const collapse = section.querySelector('.topic-grid-collapse');
+    if (collapse) {
+      collapse.classList.toggle('is-open', isOpen);
+      collapse.toggleAttribute('inert', !isOpen);
+    }
+  });
+
+  syncTopicFilterUi();
+  return true;
+}
+
+function syncAdvancedPanelState() {
+  if (!dom.advPanel) return;
+  const isWizard = state.resolvedSetupLayout === 'wizard';
+  const isExpanded = isWizard || state.advPanelOpen;
+  dom.advPanel.classList.toggle('is-open', state.advPanelOpen);
+  dom.advPanel.toggleAttribute('inert', !isExpanded);
+  dom.advPanel.setAttribute('aria-hidden', isExpanded ? 'false' : 'true');
+  if (dom.advToggleBtn) {
+    dom.advToggleBtn.setAttribute('aria-expanded', state.advPanelOpen ? 'true' : 'false');
+  }
+}
+
 function detectActivePreset() {
   if (!state.manifest) return null;
   const s = state.settings;
@@ -656,6 +878,7 @@ function syncWizardStepper(summary = null) {
   dom.setupStepper.querySelectorAll('[data-action="wizard-goto"]').forEach((btn) => {
     const step = Number(btn.getAttribute('data-step'));
     const isActive = step === state.wizardStep;
+    const wasDone = btn.classList.contains('is-done');
     const isDone =
       (step === 1 && state.wizardStep > 1 && topicCount > 0) ||
       (step === 2 && state.wizardStep > 2 && modeCount > 0 && plannedTotal > 0);
@@ -670,9 +893,14 @@ function syncWizardStepper(summary = null) {
 
     const numEl = btn.querySelector('.stepper-num');
     if (numEl) {
-      numEl.innerHTML = isDone
-        ? icon('check', { size: 13, strokeWidth: 2.8 })
-        : String(step);
+      if (isDone !== wasDone || numEl.childNodes.length === 0) {
+        numEl.innerHTML = isDone
+          ? icon('check', { size: 13, strokeWidth: 2.8 })
+          : String(step);
+      }
+      if (!wasDone && isDone) {
+        triggerPopAnimation(numEl, 'is-pop', 240);
+      }
     }
   });
 
@@ -698,6 +926,7 @@ function applySetupLayout() {
     btn.setAttribute('aria-pressed', active ? 'true' : 'false');
   });
 
+  syncAdvancedPanelState();
   syncWizardStepper();
   updateStickyLaunchBarVisibility();
   updateAllScrollFades();
@@ -732,11 +961,16 @@ function setSetupLayoutMode(mode) {
 }
 
 function goToWizardStep(step, { scroll = true } = {}) {
+  const prevStep = state.wizardStep;
   const clamped = Math.max(1, Math.min(3, Math.round(Number(step) || 1)));
   state.wizardStep = clamped;
   if (dom.setupView) {
+    if (clamped !== prevStep) {
+      dom.setupView.setAttribute('data-step-dir', clamped > prevStep ? 'next' : 'prev');
+    }
     dom.setupView.setAttribute('data-wizard-step', String(clamped));
   }
+  syncAdvancedPanelState();
   const summary = state.manifest ? computeSetupSummary() : null;
   syncWizardStepper(summary);
   syncStickyLaunchBar(summary);
@@ -932,7 +1166,11 @@ function updateStickyLaunchBarVisibility() {
     }
   }
 
-  dom.stickyLaunchBar.classList.toggle('hidden', !shouldShow);
+  dom.stickyLaunchBar.classList.remove('hidden');
+  dom.stickyLaunchBar.classList.toggle('is-visible', shouldShow);
+  dom.stickyLaunchBar.classList.toggle('is-hidden', !shouldShow);
+  dom.stickyLaunchBar.setAttribute('aria-hidden', shouldShow ? 'false' : 'true');
+  dom.stickyLaunchBar.toggleAttribute('inert', !shouldShow);
   document.body.classList.toggle('has-sticky-bar', shouldShow);
 }
 
@@ -1031,9 +1269,200 @@ function syncViewClasses() {
   syncStickyLaunchBar();
 }
 
-function updateSettings(patch) {
+function syncSummaryAndLaunch(summaryOverride = null) {
+  if (!state.manifest) return null;
+  const summary = summaryOverride || computeSetupSummary();
+  renderSummaryBar(dom.summaryBar, {
+    summary,
+    settings: state.settings,
+  });
+  if (dom.startBtn) {
+    dom.startBtn.disabled = Boolean(summary.errorMsg) || state.isLoadingQuiz;
+  }
+  syncPresetChips();
+  syncWizardStepper(summary);
+  syncStickyLaunchBar(summary);
+  return summary;
+}
+
+function syncModeAvailInPlace() {
+  if (!state.manifest || !dom.modesContainer) return false;
+  const cards = dom.modesContainer.querySelectorAll('.mode-card[data-mode]');
+  if (cards.length !== MODE_ORDER.length) return false;
+
+  const enabledSet = new Set(state.settings.enabledModes || []);
+  const selectedTopics = state.settings.selectedTopics || [];
+  const totalContexts = Array.isArray(state.manifest.contexts)
+    ? state.manifest.contexts.length
+    : 10;
+
+  cards.forEach((card) => {
+    const mode = card.getAttribute('data-mode');
+    if (!mode) return;
+    const isEnabled = enabledSet.has(mode);
+    card.classList.toggle('is-selected', isEnabled);
+    const cb = card.querySelector('.mode-checkbox');
+    if (cb) cb.checked = isEnabled;
+
+    let modeAvail = 0;
+    let approx = false;
+    for (const tid of selectedTopics) {
+      const t = state.topicMap.get(tid);
+      if (!t) continue;
+      const est = estimateTopicModePool(
+        t.modes?.[mode],
+        state.settings,
+        state.progress,
+        tid,
+        mode,
+        totalContexts
+      );
+      modeAvail += est.count;
+      if (est.isApprox) approx = true;
+    }
+
+    const badge = card.querySelector('.mode-avail-badge');
+    if (badge) {
+      badge.classList.toggle('is-zero', modeAvail === 0 && selectedTopics.length > 0);
+      badge.textContent =
+        selectedTopics.length === 0
+          ? 'Chọn chủ đề'
+          : `${approx ? '~' : ''}${formatNumber(modeAvail)} câu sẵn sàng`;
+    }
+  });
+
+  return true;
+}
+
+function syncTopicSelectionInPlace({ syncSummary = true } = {}) {
+  if (!state.manifest || !dom.topicsContainer) return false;
+  if (dom.topicsContainer.querySelector('.skel-topics-wrap')) return false;
+
+  const hasCards = dom.topicsContainer.querySelector('.topic-card[data-topic]') !== null;
+  const hasEmptyNotice = dom.topicsContainer.querySelector('.empty-inline') !== null;
+  if (!hasCards && !hasEmptyNotice) return false;
+
+  const selectedSet = new Set(state.settings.selectedTopics || []);
+
+  dom.topicsContainer.querySelectorAll('.topic-card[data-topic]').forEach((card) => {
+    const tid = card.getAttribute('data-topic');
+    const isSelected = selectedSet.has(tid);
+    card.classList.toggle('is-selected', isSelected);
+    const cb = card.querySelector('.topic-checkbox');
+    if (cb) cb.checked = isSelected;
+  });
+
+  const topics = Array.isArray(state.manifest.topics) ? state.manifest.topics : [];
+  dom.topicsContainer.querySelectorAll('.topic-category[data-category]').forEach((section) => {
+    const catId = section.getAttribute('data-category');
+    const catTopics = topics.filter((t) => t.category === catId);
+    const selectedInCat = catTopics.filter((t) => selectedSet.has(t.id)).length;
+    const allSelectedInCat = selectedInCat === catTopics.length && catTopics.length > 0;
+
+    const pill = section.querySelector('.cat-count-pill');
+    if (pill) {
+      pill.textContent = `${selectedInCat}/${catTopics.length}`;
+      pill.classList.toggle('has-selected', selectedInCat > 0);
+    }
+    const toggleBtn = section.querySelector('[data-action="toggle-category"]');
+    if (toggleBtn) {
+      toggleBtn.textContent = allSelectedInCat ? 'Bỏ chọn nhóm' : 'Chọn cả nhóm';
+    }
+  });
+
+  if (!syncModeAvailInPlace()) {
+    renderModeCards(dom.modesContainer, {
+      settings: state.settings,
+      manifest: state.manifest,
+      progress: state.progress,
+    });
+  }
+
+  if (syncSummary) {
+    syncSummaryAndLaunch();
+  }
+  return true;
+}
+
+function syncModeSelectionInPlace(toggledMode = null, wasAdded = false) {
+  if (!state.manifest || !dom.modesContainer) return false;
+  const cards = dom.modesContainer.querySelectorAll('.mode-card[data-mode]');
+  if (cards.length !== MODE_ORDER.length) return false;
+
+  const enabledSet = new Set(state.settings.enabledModes || []);
+  cards.forEach((card) => {
+    const mode = card.getAttribute('data-mode');
+    const isEnabled = enabledSet.has(mode);
+    card.classList.toggle('is-selected', isEnabled);
+    const cb = card.querySelector('.mode-checkbox');
+    if (cb) cb.checked = isEnabled;
+  });
+
+  const summary = computeSetupSummary();
+  renderCountControls(dom.countControls, {
+    settings: state.settings,
+    modeQuotas: summary.modeQuotas,
+  });
+
+  if (wasAdded && toggledMode && state.settings.countMode === 'per_mode' && dom.countControls) {
+    const newRow = dom.countControls.querySelector(
+      `.count-row[data-mode="${CSS.escape(toggledMode)}"]`
+    );
+    if (newRow) triggerPopAnimation(newRow, 'is-row-enter', 220);
+  }
+
+  syncSummaryAndLaunch(summary);
+  return true;
+}
+
+function syncContextPillsInPlace() {
+  if (!dom.contextPills) return false;
+  const allBtn = dom.contextPills.querySelector('[data-action="clear-contexts"]');
+  if (!allBtn) return false;
+  const selectedSet = new Set(state.settings.selectedContexts || []);
+  const isAll = selectedSet.size === 0;
+  allBtn.classList.toggle('is-active', isAll);
+  allBtn.setAttribute('aria-pressed', isAll ? 'true' : 'false');
+
+  dom.contextPills.querySelectorAll('[data-action="toggle-context"]').forEach((btn) => {
+    const active = selectedSet.has(btn.getAttribute('data-context'));
+    btn.classList.toggle('is-active', active);
+    btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+  });
+  return true;
+}
+
+function updateTopicSelection(selectedTopics) {
+  state.settings = saveSettings({ selectedTopics });
+  if (!syncTopicSelectionInPlace()) {
+    renderSetup();
+  }
+}
+
+function updateSettings(patch, { rebuildCounts = true } = {}) {
   state.settings = saveSettings(patch);
-  renderSetup();
+  if (!state.manifest) return;
+  const patchedTopics = syncTopicSelectionInPlace({ syncSummary: false });
+  if (!patchedTopics) {
+    renderSetup();
+    return;
+  }
+  const summary = computeSetupSummary();
+  if (rebuildCounts) {
+    renderCountControls(dom.countControls, {
+      settings: state.settings,
+      modeQuotas: summary.modeQuotas,
+    });
+  }
+  if (!syncContextPillsInPlace()) {
+    renderContextPills(dom.contextPills, {
+      manifest: state.manifest,
+      settings: state.settings,
+    });
+  }
+  syncAdvancedControlStates();
+  syncSummaryAndLaunch(summary);
+  updateAllScrollFades();
 }
 
 function isItemAnswered(item, rawAnswer) {
@@ -1143,15 +1572,17 @@ function computeSetupSummary() {
 
 function syncHeaderBadges() {
   const wrongCount = Object.keys(state.progress?.wrong || {}).length;
+  const increased = state.lastWrongCount >= 0 && wrongCount > state.lastWrongCount;
+  state.lastWrongCount = wrongCount;
   if (dom.mistakeCountPill) {
     dom.mistakeCountPill.textContent = String(wrongCount);
     dom.mistakeCountPill.classList.toggle('is-zero', wrongCount === 0);
+    if (increased) {
+      triggerPopAnimation(dom.mistakeCountPill, 'is-pop', 260);
+    }
   }
-  if (dom.bankMetaBadge && state.manifest) {
-    const total = formatNumber(state.manifest.totalQuestions || 0);
-    const topicCount = state.manifest.topics?.length || 0;
-    const modeCount = Array.isArray(state.manifest.modes) ? state.manifest.modes.length : 4;
-    dom.bankMetaBadge.textContent = `${total} câu hỏi · ${topicCount} chủ đề · ${modeCount} dạng bài`;
+  if (dom.headerMistakeBtn) {
+    dom.headerMistakeBtn.classList.toggle('has-mistakes', wrongCount > 0);
   }
 }
 
@@ -1470,9 +1901,15 @@ function setPaused(paused, { restoreFocus = true } = {}) {
 
 function updateStreakPill() {
   if (!dom.hudStreak) return;
-  if (state.settings.feedbackMode === 'instant' && !state.isGraded && state.instantStreak >= 2) {
-    dom.hudStreak.innerHTML = `${icon('flame', { size: 14 })}<span>${state.instantStreak} đúng liên tiếp</span>`;
+  const cur = state.instantStreak;
+  const increased = cur >= 2 && cur > state.lastStreak;
+  state.lastStreak = cur;
+  if (state.settings.feedbackMode === 'instant' && !state.isGraded && cur >= 2) {
+    dom.hudStreak.innerHTML = `${icon('flame', { size: 14 })}<span>${cur} đúng liên tiếp</span>`;
     dom.hudStreak.classList.remove('hidden');
+    if (increased) {
+      triggerPopAnimation(dom.hudStreak, 'is-pop', 260);
+    }
   } else {
     dom.hudStreak.classList.add('hidden');
     dom.hudStreak.textContent = '';
@@ -1564,7 +2001,7 @@ async function startQuizWithConfig(customConfig = null, customItems = null) {
   }
 
   stopTimer();
-  closeModal(dom.pauseOverlay, { restoreFocus: false });
+  closeModal(dom.pauseOverlay, { restoreFocus: false, immediate: true });
   state.allowUnload = false;
   state.view = 'test';
   state.quiz = built;
@@ -1573,6 +2010,7 @@ async function startQuizWithConfig(customConfig = null, customItems = null) {
   state.recordedIds = new Set();
   state.seenIds = new Set();
   state.instantStreak = 0;
+  state.lastStreak = 0;
   state.isGraded = false;
   state.gradeSummary = null;
   state.reviewFilter = 'all';
@@ -1779,13 +2217,58 @@ function scrollFocusCardBelowHud() {
   }
 }
 
+function patchExamOptionSelectionInPlace(qid, selectedIdx) {
+  const card = dom.quizContent?.querySelector(
+    `.question-card[data-qid="${CSS.escape(qid)}"]`
+  );
+  if (!card) return false;
+  const item = state.quiz?.items?.find((it) => it.id === qid);
+  if (!item) return false;
+
+  card.querySelectorAll('.choice-btn[data-idx]').forEach((btn) => {
+    const isSel = Number(btn.getAttribute('data-idx')) === selectedIdx;
+    btn.classList.toggle('is-selected', isSel);
+    btn.setAttribute('aria-pressed', isSel ? 'true' : 'false');
+  });
+
+  if (item.type === 'error') {
+    card.querySelectorAll('.err-slot[data-idx]').forEach((slot) => {
+      const isSel = Number(slot.getAttribute('data-idx')) === selectedIdx;
+      slot.classList.toggle('is-selected', isSel);
+      slot.setAttribute('aria-pressed', isSel ? 'true' : 'false');
+    });
+  } else if (item.type === 'mc') {
+    const opts = item.displayOpts || item.opts || [];
+    const blankText = opts[selectedIdx] ?? '';
+    card.querySelectorAll('.inline-blank').forEach((blank) => {
+      const srSibling =
+        blank.nextElementSibling && blank.nextElementSibling.classList.contains('blank-sr')
+          ? blank.nextElementSibling
+          : null;
+      blank.textContent = blankText;
+      blank.classList.add('is-filled');
+      blank.removeAttribute('aria-hidden');
+      srSibling?.classList.add('hidden');
+    });
+  }
+
+  updateHudNumbersOnly(qid);
+  return true;
+}
+
 function goToFocusIndex(newIndex) {
   const total = state.quiz?.items?.length || 0;
   if (total === 0) return;
+  const prevIndex = state.focusIndex;
   const clamped = Math.max(0, Math.min(total - 1, newIndex));
-  if (clamped === state.focusIndex) return;
+  if (clamped === prevIndex) return;
+  const dir = clamped > prevIndex ? 'next' : 'prev';
   state.focusIndex = clamped;
   renderTestWorkspace();
+  const activeCard = dom.quizContent?.querySelector('.question-card');
+  if (activeCard) {
+    triggerPopAnimation(activeCard, dir === 'next' ? 'is-slide-next' : 'is-slide-prev', 230);
+  }
   scrollFocusCardBelowHud();
   if (
     state.settings.timerMode === 'per_question' &&
@@ -1858,7 +2341,7 @@ function finalizeQuiz() {
   if (state.isPaused) {
     state.isPaused = false;
     dom.quizContent.setAttribute('aria-hidden', 'false');
-    closeModal(dom.pauseOverlay, { restoreFocus: false });
+    closeModal(dom.pauseOverlay, { restoreFocus: false, immediate: true });
   }
 
   const items = state.quiz.items;
@@ -1938,9 +2421,10 @@ function returnToSetup() {
   state.activeMs = 0;
   state.lastResumeMs = null;
   state.instantStreak = 0;
+  state.lastStreak = 0;
   state.focusNavExpanded = false;
   state.allowUnload = false;
-  closeModal(dom.pauseOverlay, { restoreFocus: false });
+  closeModal(dom.pauseOverlay, { restoreFocus: false, immediate: true });
   dom.quizContent.setAttribute('aria-hidden', 'false');
   state.view = 'setup';
   state.quiz = null;
@@ -2083,10 +2567,10 @@ function bindEvents() {
     }
   });
 
-  // Advanced panel toggle (chevron rotated smoothly via CSS on aria-expanded)
+  // Advanced panel toggle (smooth CSS Grid 0fr -> 1fr collapse + inert)
   dom.advToggleBtn?.addEventListener('click', () => {
-    const isHidden = dom.advPanel.classList.toggle('hidden');
-    dom.advToggleBtn.setAttribute('aria-expanded', isHidden ? 'false' : 'true');
+    state.advPanelOpen = !state.advPanelOpen;
+    syncAdvancedPanelState();
   });
 
   // Global click delegation
@@ -2102,24 +2586,6 @@ function bindEvents() {
     const action = target.getAttribute('data-action');
 
     switch (action) {
-      case 'go-home': {
-        if (state.view === 'test' && !state.isGraded) {
-          e.preventDefault();
-          const dest = target.getAttribute('href') || '../';
-          openConfirmModal({
-            title: 'Thoát bài làm hiện tại?',
-            message:
-              'Các câu trả lời chưa nộp sẽ không được lưu vào lịch sử điểm. Bạn có chắc muốn quay về trang chủ?',
-            okLabel: 'Về trang chủ',
-            danger: true,
-            onConfirm: () => {
-              state.allowUnload = true;
-              window.location.href = dest;
-            },
-          });
-        }
-        break;
-      }
       case 'toggle-theme':
         toggleTheme();
         break;
@@ -2137,10 +2603,10 @@ function bindEvents() {
         break;
       case 'confirm-ok': {
         const cb = state.confirmCallback;
-        const statsWasOpen = dom.statsModal && !dom.statsModal.classList.contains('hidden');
+        const statsWasOpen = isModalEffectivelyOpen(dom.statsModal);
         closeConfirmModal({ restoreFocus: false });
         if (typeof cb === 'function') cb();
-        if (statsWasOpen && !dom.statsModal.classList.contains('hidden')) {
+        if (statsWasOpen && isModalEffectivelyOpen(dom.statsModal)) {
           const fallbackFocus =
             dom.statsModalBody.querySelector('.stats-tab-btn.is-active') ||
             dom.statsModal.querySelector('[data-action="close-stats"]');
@@ -2196,11 +2662,13 @@ function bindEvents() {
         } else {
           state.expandedCategories.add(catId);
         }
-        renderTopicsOnly();
-        const freshBtn = dom.topicsContainer?.querySelector(
-          `.cat-accordion-btn[data-category="${CSS.escape(catId)}"]`
-        );
-        freshBtn?.focus({ preventScroll: true });
+        if (!syncCategoryAccordionInPlace()) {
+          renderTopicsOnly();
+          const freshBtn = dom.topicsContainer?.querySelector(
+            `.cat-accordion-btn[data-category="${CSS.escape(catId)}"]`
+          );
+          freshBtn?.focus({ preventScroll: true });
+        }
         break;
       }
       case 'toggle-all-categories': {
@@ -2209,23 +2677,25 @@ function bindEvents() {
         const allOpen =
           allCatIds.length > 0 && allCatIds.every((id) => state.expandedCategories.has(id));
         state.expandedCategories = allOpen ? new Set() : new Set(allCatIds);
-        renderTopicsOnly();
+        if (!syncCategoryAccordionInPlace()) {
+          renderTopicsOnly();
+        }
         break;
       }
       case 'select-all-topics':
         if (state.manifest) {
-          updateSettings({ selectedTopics: state.manifest.topics.map((t) => t.id) });
+          updateTopicSelection(state.manifest.topics.map((t) => t.id));
         }
         break;
       case 'clear-all-topics':
-        updateSettings({ selectedTopics: [] });
+        updateTopicSelection([]);
         break;
       case 'select-tenses-topics':
         if (state.manifest) {
           const tenses = state.manifest.topics
             .filter((t) => t.category === 'tenses')
             .map((t) => t.id);
-          updateSettings({ selectedTopics: tenses });
+          updateTopicSelection(tenses);
         }
         break;
       case 'select-weak-topics': {
@@ -2239,7 +2709,7 @@ function bindEvents() {
         if (weak.length === 0) {
           showToast('Chưa có chủ đề yếu (<75% đúng). Làm thêm bài để nhận gợi ý nhé.', 'info');
         } else {
-          updateSettings({ selectedTopics: weak });
+          updateTopicSelection(weak);
           showToast(`Đã chọn ${weak.length} chủ đề cần cải thiện.`, 'success');
         }
         break;
@@ -2257,7 +2727,7 @@ function bindEvents() {
         } else {
           catTopics.forEach((id) => cur.add(id));
         }
-        updateSettings({ selectedTopics: [...cur] });
+        updateTopicSelection([...cur]);
         break;
       }
       case 'set-count-mode': {
@@ -2285,14 +2755,20 @@ function bindEvents() {
             },
           });
           const numEl = stepper?.querySelector('[data-action="per-mode-input"]');
-          if (numEl) numEl.value = String(next);
+          if (numEl) {
+            numEl.value = String(next);
+            if (next !== cur) triggerPopAnimation(numEl, 'is-bumped', 180);
+          }
           syncStepperButtons(stepper, next, 1, 200);
         } else if (scope === 'total') {
           const cur = Number(state.settings.totalCount) || 20;
           const next = computeSteppedCount(cur, delta, 1, 800);
           state.settings = saveSettings({ totalCount: next });
           const numEl = stepper?.querySelector('[data-action="total-count-input"]');
-          if (numEl) numEl.value = String(next);
+          if (numEl) {
+            numEl.value = String(next);
+            if (next !== cur) triggerPopAnimation(numEl, 'is-bumped', 180);
+          }
           syncStepperButtons(stepper, next, 1, 800);
           const box = target.closest('.total-count-box');
           const preview = box?.querySelector('.split-preview');
@@ -2322,11 +2798,14 @@ function bindEvents() {
         const cur = new Set(state.settings.difficulties || []);
         if (cur.has(d)) cur.delete(d);
         else cur.add(d);
-        updateSettings({ difficulties: ['easy', 'medium', 'hard'].filter((x) => cur.has(x)) });
+        updateSettings(
+          { difficulties: ['easy', 'medium', 'hard'].filter((x) => cur.has(x)) },
+          { rebuildCounts: false }
+        );
         break;
       }
       case 'clear-contexts':
-        updateSettings({ selectedContexts: [] });
+        updateSettings({ selectedContexts: [] }, { rebuildCounts: false });
         break;
       case 'toggle-context': {
         const ctxId = target.getAttribute('data-context');
@@ -2334,21 +2813,24 @@ function bindEvents() {
         if (cur.has(ctxId)) cur.delete(ctxId);
         else cur.add(ctxId);
         const totalCtx = state.manifest?.contexts?.length || 10;
-        updateSettings({ selectedContexts: cur.size >= totalCtx ? [] : [...cur] });
+        updateSettings(
+          { selectedContexts: cur.size >= totalCtx ? [] : [...cur] },
+          { rebuildCounts: false }
+        );
         break;
       }
       case 'set-setting': {
         const key = target.getAttribute('data-setting');
         const val = target.getAttribute('data-value');
         if (key && val !== null) {
-          updateSettings({ [key]: val });
+          updateSettings({ [key]: val }, { rebuildCounts: false });
         }
         break;
       }
       case 'set-timer-mins': {
         const mins = Number(target.getAttribute('data-mins'));
         if (Number.isFinite(mins) && mins >= 1) {
-          updateSettings({ timerMinutes: mins });
+          updateSettings({ timerMinutes: mins }, { rebuildCounts: false });
         }
         break;
       }
@@ -2397,7 +2879,7 @@ function bindEvents() {
         state.answers.set(qid, idx);
         if (state.settings.feedbackMode === 'instant') {
           instantCheckItem(qid);
-        } else {
+        } else if (!patchExamOptionSelectionInPlace(qid, idx)) {
           const sel = isErrSlot
             ? `.err-slot[data-idx="${idx}"]`
             : `.choice-btn[data-idx="${idx}"]`;
@@ -2415,6 +2897,14 @@ function bindEvents() {
           cur.push(tokIdx);
           state.answers.set(qid, cur);
           rerenderSingleCard(qid, { kind: 'order-add' });
+          const card = dom.quizContent?.querySelector(
+            `.question-card[data-qid="${CSS.escape(qid)}"]`
+          );
+          const placedChips = card?.querySelectorAll('.word-chip.in-answer');
+          const lastChip = placedChips && placedChips.length > 0
+            ? placedChips[placedChips.length - 1]
+            : null;
+          if (lastChip) triggerPopAnimation(lastChip, 'is-chip-new', 200);
         }
         break;
       }
@@ -2590,16 +3080,22 @@ function bindEvents() {
       const cur = new Set(state.settings.selectedTopics || []);
       if (el.checked) cur.add(tid);
       else cur.delete(tid);
-      updateSettings({ selectedTopics: [...cur] });
+      updateTopicSelection([...cur]);
       return;
     }
 
     if (action === 'toggle-mode') {
       const m = el.getAttribute('data-mode');
       const cur = new Set(state.settings.enabledModes || []);
+      const wasAdded = Boolean(el.checked) && !cur.has(m);
       if (el.checked) cur.add(m);
       else cur.delete(m);
-      updateSettings({ enabledModes: MODE_ORDER.filter((x) => cur.has(x)) });
+      state.settings = saveSettings({
+        enabledModes: MODE_ORDER.filter((x) => cur.has(x)),
+      });
+      if (!syncModeSelectionInPlace(m, wasAdded)) {
+        renderSetup();
+      }
       return;
     }
 
@@ -2813,11 +3309,11 @@ function bindEvents() {
     }
 
     if (e.key === 'Escape') {
-      if (!dom.confirmModal.classList.contains('hidden')) {
+      if (isModalEffectivelyOpen(dom.confirmModal)) {
         closeConfirmModal();
         return;
       }
-      if (!dom.statsModal.classList.contains('hidden')) {
+      if (isModalEffectivelyOpen(dom.statsModal)) {
         closeStatsModal();
         return;
       }
@@ -2929,6 +3425,13 @@ function bindEvents() {
               state.answers.set(curItem.id, optIdx);
               if (state.settings.feedbackMode === 'instant') {
                 instantCheckItem(curItem.id);
+              } else if (patchExamOptionSelectionInPlace(curItem.id, optIdx)) {
+                const card = dom.quizContent?.querySelector(
+                  `.question-card[data-qid="${CSS.escape(curItem.id)}"]`
+                );
+                card?.querySelector(`.choice-btn[data-idx="${optIdx}"]`)?.focus({
+                  preventScroll: true,
+                });
               } else {
                 rerenderSingleCard(curItem.id, `.choice-btn[data-idx="${optIdx}"]`);
               }

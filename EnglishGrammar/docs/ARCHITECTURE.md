@@ -1,6 +1,6 @@
-# Kiến Trúc & Hợp Đồng Kỹ Thuật — EnglishGrammar (`Grammar Master v3.2.0`)
+# Kiến Trúc & Hợp Đồng Kỹ Thuật — EnglishGrammar (`Grammar Master v3.3.0`)
 
-Ứng dụng web tĩnh **Grammar Master** (Schema dữ liệu v2, phát hành **`v3.2.0`**, **40.000 câu — 100% hoàn thiện**) là dự án con độc lập đầu tiên trong `BeHeard-English`, dùng HTML5 + CSS3 + ES Modules thuần, inline Lucide SVG, Light/Dark mode, bộ asset favicon/PWA/OG đồng bộ logo đầy đủ `Be Heard` tự khép kín, lazy-load JSON, canonical URL `https://beheard-english.github.io/EnglishGrammar/` và tương thích trực tiếp với subpath GitHub Pages (`/BeHeard-English/EnglishGrammar/`).
+Ứng dụng web tĩnh **Grammar Master** (Schema dữ liệu v2, phát hành **`v3.3.0`**, **40.000 câu — 100% hoàn thiện**) là dự án độc lập chính hướng tới `https://github.com/BeHeard-English/EnglishGrammar`, dùng HTML5 + CSS3 + ES Modules thuần, inline Lucide SVG, header độc lập 2 vùng (không liên kết `../` parent-hub), hệ thống chuyển động 60fps (`0` `transition: all`), Light/Dark mode lan tròn `startViewTransition()`, logo đầy đủ `./assets/logo.svg` tách biệt bộ favicon tab trình duyệt thuần vector PA 3, lazy-load JSON, canonical URL `https://beheard-english.github.io/EnglishGrammar/` và tương thích trực tiếp với subpath GitHub Pages (`/BeHeard-English/EnglishGrammar/`).
 
 ---
 
@@ -45,9 +45,9 @@ EnglishGrammar/
 ├── site.webmanifest            # PWA web manifest (đường dẫn tương đối ./assets/...)
 ├── AGENTS.md                   # Router luật cục bộ (<= 60 dòng)
 ├── README.md                   # Hướng dẫn cho người học & biên tập viên
-├── assets/                     # Bộ asset logo đầy đủ Be Heard: favicon.{svg,ico}, PNG 16/32/180/192/512, og-cover.png
+├── assets/                     # Tách logo in-app đầy đủ (logo.svg) khỏi favicon PA 3 thuần vector (favicon.{svg,ico}, favicon-16x16.png, favicon-32x32.png) + PNG PWA 180/192/512 & og-cover.png
 ├── css/
-│   └── style.css               # Royal Navy (#031383) + Sunny Gold (#FFD700), Light/Dark, 390×844, safe-area-inset-*
+│   └── style.css               # Royal Navy (#031383) + Sunny Gold (#FFD700), Light/Dark, motion tokens (0 transition: all), 390×844, safe-area-inset-*
 ├── js/
 │   ├── icons.js                # Self-contained inline Lucide SVG icon registry (không CDN)
 │   ├── storage.js              # Persistence layer, theme & sao lưu/khôi phục JSON v2
@@ -145,17 +145,33 @@ EnglishGrammar/
 - **Không export** — tự gọi `init()` khi `DOMContentLoaded` (hoặc ngay lập tức nếu DOM đã sẵn sàng).
 - Điều phối:
   - Single-page state (`view: 'setup' | 'test'`), `answers` (`Map`), `itemResults` (`Map`), `recordedIds` (`Set`), `seenIds` (`Set` — **`markSeen` lười (lazy)**: chỉ đánh dấu đã gặp cho các câu thực sự được trả lời hoặc chấm điểm, không đánh dấu sớm toàn bộ đề vừa mở).
-  - **Light / Dark mode:** đọc/ghi `beheard_grammar_v2_theme`, gắn `data-theme="light" | "dark"` lên `<html>`, đồng bộ `<meta name="theme-color">`, `aria-pressed` trên `#theme-toggle-btn`, và phối hợp với anti-flash inline `<script>` trong `index.html <head>`.
+  - **Light / Dark mode & theme reveal (`v3.3.0`):** đọc/ghi `beheard_grammar_v2_theme`, gắn `data-theme="light" | "dark"` lên `<html>`, đồng bộ `<meta name="theme-color">`, `aria-label` & `aria-pressed` trên nút chỉ biểu tượng `#theme-toggle-btn`, và phối hợp anti-flash inline `<script>` trong `index.html <head>`. Khi đổi theme, chạy hiệu ứng lan tròn `document.startViewTransition()` (`clipPath: circle(...)` `360ms` từ tâm `#theme-toggle-btn` trên `::view-transition-new(root)`), fallback sang class `html.is-theme-switching` (`270ms`), và bỏ qua animation khi `prefersReducedMotion()` bật.
   - **Tính giờ trừ thời gian tạm dừng:** đồng hồ (`none` / `total` / `per_question`) kèm lớp phủ `pause-overlay` che đề; `durationSec` chỉ cộng dồn mili-giây hoạt động khi **không** ở trạng thái tạm dừng.
-  - **Bảo vệ thoát bài (exit guards):** xác nhận trước khi rời bài đang làm dở tại `go-home`, `startMistakesPracticeNow` và sự kiện `beforeunload`.
-  - **Điều phối UX mobile, wizard lai & bàn phím (`v3.2.0`):** chế độ thiết lập lai `setupLayout: 'auto'` (`wizard` `<= 600px` / `full` `> 600px`) trên **single-DOM 3 bước** (`#setup-stepper`, `data-wizard-step`, `data-setup-step="1..3"`, tự mở `#advanced-panel` ở Bước 3) phối hợp inline anti-flash `data-setup-layout` trong `<head>`; bật/tắt Compact Quiz Header qua class `.is-in-quiz` (trên `document.body` & `appShell`); điều khiển Sticky Bottom Bar (`#sticky-launch-bar`, nút theo ngữ cảnh từng bước hoặc `IntersectionObserver` theo dõi `#start-btn` ở chế độ `full`); focus trap + điều hướng mũi tên cho 3 tab modal thống kê (`topics` / `history` / `backup`).
+  - **Bảo vệ thoát bài (exit guards):** xác nhận trước khi rời bài đang làm dở tại `exit-quiz` (`requestExitQuiz()`), `startMistakesPracticeNow()` và sự kiện `beforeunload` *(đã gỡ action `go-home` khi tách header độc lập)*.
+  - **Điều phối UX mobile, wizard lai, in-place patching & chuyển động (`v3.3.0`):** chế độ thiết lập lai `setupLayout: 'auto'` (`wizard` `<= 600px` / `full` `> 600px`) trên **single-DOM 3 bước** (`#setup-stepper`, `data-wizard-step`, `data-setup-step="1..3"`, `data-step-dir="next|prev"`, tự mở `#advanced-panel` ở Bước 3) phối hợp inline anti-flash `data-setup-layout` trong `<head>`; **in-place DOM patching** (`syncTopicSelectionInPlace`, `syncModeSelectionInPlace`, `syncModeAvailInPlace`, `syncTopicFilterUi`, `patchExamOptionSelectionInPlace`) giữ nguyên node để CSS transition chạy mượt; đóng/mở CSS Grid `0fr → 1fr` + `inert` cho accordion nhóm & `#advanced-panel`; bật/tắt Compact Quiz Header qua `.is-in-quiz` (trên `document.body` & `appShell`); **race-safe open/close** cho modal/bottom-sheet/pause-overlay (`openModal`/`closeModal` hủy rAF/timer/listener qua `cancelModalPending`, `is-open`/`is-closing` + `inert`, giải phóng `modal-open` ngay khi bắt đầu đóng) và `#sticky-launch-bar` (`is-visible`/`is-hidden` + `inert`, theo dõi `#start-quiz-btn` bằng `IntersectionObserver` ở chế độ `full`); focus trap + điều hướng mũi tên cho 3 tab modal thống kê (`topics` / `history` / `backup`).
   - 5 preset (`quick`, `standard`, `comprehensive`, `mock_exam`, `mistakes`), `focus` ↔ `scroll` view (mặc định `focus`), `instant` ↔ `exam` (`"Chấm khi nộp bài"`) feedback (mặc định `instant`), lọc bài sau khi chấm (`all` / `wrong` / `correct` / `unanswered`), làm lại câu sai & tạo đề mới **không `location.reload()`**, toàn bộ qua event delegation `data-action`.
 
 ---
 
-## 4. Chuẩn UI/UX Đã Áp Dụng (`v3.2.0`)
+## 4. Chuẩn UI/UX Đã Áp Dụng (`v3.3.0`)
 
-- **Inline Lucide SVG, logo `Be Heard` đồng bộ & OG canonical:** Toàn bộ icon dùng `js/icons.js` (không gọi CDN ngoài, tránh lạm dụng emoji); bộ favicon/PWA/OG vật lý trong `assets/` + `site.webmanifest` dùng logo đầy đủ `Be Heard` đồng bộ với portal (đường dẫn `./`, riêng `og:url`/`og:image`/`twitter:image` trỏ canonical HTTPS `https://beheard-english.github.io/EnglishGrammar/`).
+- **Header độc lập 2 vùng (`v3.3.0`):** Đã gỡ `a.hdr-btn-home`, `href="../"`, action `go-home` và `#bank-meta-badge` để `EnglishGrammar/` vận hành hoàn toàn độc lập (`https://github.com/BeHeard-English/EnglishGrammar`):
+  - *Trái (`.brand-block`):* biểu tượng **không click** `./assets/logo.svg` (`68×68` trong `.brand-emblem`) + 3 dòng chữ (`BE HEARD ENGLISH`, `Grammar Master`, `Luyện tập ngữ pháp tiếng Anh`).
+  - *Phải (`.header-actions`):* 3 nút gọn `Thống kê` (`.hdr-btn-stats`), `Ôn sai` kèm `#header-mistake-count` (`.hdr-btn-mistakes`) và nút đổi giao diện **chỉ biểu tượng (icon-only)** `#theme-toggle-btn` (`moon`/`sun`).
+  - *Mobile & Compact Quiz:* xếp dọc 2 vùng có **đường kẻ mảnh (hairline divider)** trên mobile portrait; khi vào bài thi (`.is-in-quiz`), thu gọn thành 1 hàng mảnh cao **`54–56px`**.
+- **Hệ thống chuyển động & vi tương tác 60fps (`v3.3.0`):**
+  - Token chuyển động tại `:root` (`--ease-standard`, `--ease-out-expo`, `--ease-spring`, `--dur-fast: 140ms`, `--dur-med: 220ms`, `--dur-slow: 280ms`); **`0` `transition: all`** (chỉ transition thuộc tính tường minh như `transform`, `opacity`, `background-color`, `border-color`, `color`, `box-shadow`, `grid-template-rows`).
+  - Đổi theme mượt bằng hiệu ứng lan tròn `document.startViewTransition()` từ tâm `#theme-toggle-btn` (`::view-transition-new(root)`) + fallback `html.is-theme-switching` (`260ms` CSS / `270ms` JS cleanup).
+  - **In-place DOM patching** cho chọn chủ đề, dạng bài, accordion và đáp án `exam` (`syncTopicSelectionInPlace`, `syncModeSelectionInPlace`, `syncModeAvailInPlace`, `patchExamOptionSelectionInPlace`) để CSS transition chạy mà không mất định danh node DOM.
+  - Đóng/mở mượt bằng **CSS Grid `0fr → 1fr` + `inert`** cho accordion nhóm chủ đề & `#advanced-panel`.
+  - Trượt có hướng cho **Wizard** (`#setup-view[data-step-dir="next|prev"]`) và **Focus** (`.question-card.is-slide-next` / `.is-slide-prev`), kèm `triggerPopAnimation` (`is-pop`, `is-bumped`, `is-row-enter`, `is-chip-new`).
+  - **Race-safe open + close** cho modal / bottom-sheet / pause-overlay (`openModal`/`closeModal` với `cancelModalPending`, `is-open`/`is-closing` + `inert`, giải phóng scroll lock ngay khi đóng) và `#sticky-launch-bar` (`is-visible`/`is-hidden` + `inert`).
+  - Tôn trọng đầy đủ **`prefers-reduced-motion: reduce`** (cả CSS media query lẫn `prefersReducedMotion()` trong JS).
+- **Tách biệt favicon tab trình duyệt PA 3 & logo in-app đầy đủ (`v3.3.0`):**
+  - Toàn bộ icon giao diện dùng inline Lucide SVG từ `js/icons.js` (không CDN ngoài, tránh lạm dụng emoji).
+  - Bảo toàn **`assets/logo.svg`** đầy đủ nhận diện `Be Heard` cho hiển thị trong app (`.brand-emblem-img`).
+  - Tách riêng bộ **favicon tab trình duyệt PA 3 thuần vector** tối giản (`assets/favicon.svg`, `assets/favicon.ico`, `assets/favicon-16x16.png`, `assets/favicon-32x32.png` — 3 chấm màu `#558be5` / `#003fc0` / `#011083` + dải vàng đáy `#FFD700` trong khung bo góc viền `#031383`) giúp hiển thị sắc nét ở `16×16` / `32×32`.
+  - Giữ nguyên bộ PWA/OG `assets/apple-touch-icon.png`, `assets/icon-192.png`, `assets/icon-512.png`, `assets/og-cover.png` + `site.webmanifest` (đường dẫn `./`; riêng `og:url`/`og:image`/`twitter:image` trỏ canonical HTTPS `https://beheard-english.github.io/EnglishGrammar/`).
 - **Light / Dark Mode & Anti-Flash Layout:** Portal dùng `beheard_hub_v1_theme`, Grammar Master dùng `beheard_grammar_v2_theme`; mặc định theo `prefers-color-scheme`; inline `<script>` trong `<head>` đồng thời gán `data-theme` và `data-setup-layout` (`wizard` `<= 600px` / `full` `> 600px`) chống chớp sáng/nhảy bố cục.
 - **Thiết lập & làm bài gọn cho mobile (`360px–390×844`):**
   - **Mặc định học tập:** `setupLayout: 'auto'` (`wizard` `<= 600px` / `full` `> 600px`), `viewMode: 'focus'` + `feedbackMode: 'instant'`.
@@ -173,7 +189,7 @@ EnglishGrammar/
 
 Sinh tự động bởi `scripts/build_manifest.py` (**không sửa tay**).
 
-- **10 khóa cấp cao nhất** (giữ nguyên toàn bộ key để tương thích `test_engine.mjs` và runtime): `schemaVersion` (`2`), `version` (`"3.2.0"`), `updatedAt` (`"2026-12-08"`), `phase1Target` (`50`), `targetPerMode` (`500`), `totalQuestions` (`40000`), `modes` (4), `categories` (5), `contexts` (10), `topics` (20).
+- **10 khóa cấp cao nhất** (giữ nguyên toàn bộ key để tương thích `test_engine.mjs` và runtime): `schemaVersion` (`2`), `version` (`"3.3.0"`), `updatedAt` (`"2026-12-08"`), `phase1Target` (`50`), `targetPerMode` (`500`), `totalQuestions` (`40000`), `modes` (4), `categories` (5), `contexts` (10), `topics` (20).
   *(Lưu ý: `phase1Target`/`targetPerMode`/`targetCount` chỉ là metadata nội bộ trong `manifest.json`, **không** hiển thị lên UI học viên; còn `fallbackStats` ở `../projects.json` đã bỏ `phase1Target`/`longTermTarget`, chỉ giữ `{ totalQuestions, topics, modes }`.)*
 - **Cảnh báo quan trọng về đường dẫn `file`:**
   ```json
@@ -200,7 +216,7 @@ Sinh tự động bởi `scripts/build_manifest.py` (**không sửa tay**).
   - `normalizeText(..., { keepApostrophe: true })` giữ dấu `'` cuối từ (`parents'`, `teachers'`) — bỏ dấu `'` sẽ bị chấm sai.
 - **Chặn chia cho 0 (`total === 0 → 0%`):** Giữ đúng ở `grader.js`, `storage.js`, `renderer.js` để không bao giờ hiện `NaN%`.
 - **Ẩn nhãn tránh lộ đáp án:** `DEFAULT_SETTINGS.showTopicTag` và `DEFAULT_SETTINGS.showContextTag` mặc định là `'after_grade'` (chỉ hiện sau khi chấm); `showWordTypeHints` mặc định `false` (`optHints` tự hiện sau khi chấm hoặc khi người học chủ động bật).
-- **Liên kết quay về portal root:** Nút quay về trang chủ trên header dùng đường dẫn tương đối `href="../"` để hoạt động đúng dưới subpath `/BeHeard-English/EnglishGrammar/`.
+- **Header độc lập (không trỏ parent-hub `../`):** `EnglishGrammar/` là dự án độc lập hướng tới `https://github.com/BeHeard-English/EnglishGrammar`; không đặt `a.hdr-btn-home`, `href="../"`, action `go-home` hay `#bank-meta-badge` trên header.
 - **Đồng bộ `optHints` khi shuffle `mc`:** Khi xáo trộn `opts`, `quiz-engine.js` áp dụng cùng hoán vị `perm` lên `optHints` thành `displayOptHints`.
 - **Lọc hội thoại cho `order`/`error`:** Hai mode này luôn có `0` hội thoại A/B; khi `dialogueFilter === 'dialogue'`, `buildQuiz()` trả về `0` câu kèm cảnh báo rõ ràng.
 - **`data/` thuần runtime & bảo toàn `curated`:** `data/` chỉ chứa `manifest.json` và `topics/`; 280 câu `source: "curated"` (`0001..0010` ở `mc`/`order` của 14 `LEGACY_TOPICS`) được bảo vệ bởi `validate_db.py`.

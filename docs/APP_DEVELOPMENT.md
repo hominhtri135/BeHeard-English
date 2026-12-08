@@ -11,7 +11,7 @@ Tài liệu này quy định các tiêu chuẩn kỹ thuật, giao diện, bảo
 - **Root repo luôn tinh gọn:** chỉ chứa `index.html` (portal tự khép kín), `projects.json`, `favicon.ico`, `assets/`, `site.webmanifest`, `start.sh`, `.nojekyll`, `.gitignore`, `README.md`, `AGENTS.md` và `docs/`.
 - **Dùng chung root `.nojekyll` & `./start.sh`:** Trong monorepo, không nhân bản `.nojekyll` hay `start.sh` vào từng app con; chỉ bổ sung 2 file đó nếu cần tách app con thành repository độc lập.
 - **Thư mục `data/` thuần runtime:** Chỉ chứa các file JSON trình duyệt thực sự `fetch()` khi chạy (VD `manifest.json` và `topics/`); quy tắc kiểm chuẩn schema nằm trực tiếp trong `scripts/validate_db.py`.
-- Mỗi ứng dụng con nên có liên kết quay về trang chủ portal (`href="../"`, nhãn `← Trang chủ` hoặc icon mũi tên SVG + `Trang chủ`).
+- **Dự án độc lập chính `EnglishGrammar/`:** Hướng tới repository độc lập `https://github.com/BeHeard-English/EnglishGrammar` (canonical `https://beheard-english.github.io/EnglishGrammar/`), nên **không** đặt nút `← Trang chủ`, `href="../"` hay liên kết parent-hub bên trong `EnglishGrammar/`. Các ứng dụng con khác trong monorepo chỉ thêm liên kết `href="../"` khi được thiết kế đi kèm portal.
 
 ---
 
@@ -78,17 +78,20 @@ Tất cả ứng dụng con đồng bộ bảng màu & phong cách trực quan (
   - Grammar Master: `beheard_grammar_v2_theme`
   - Ứng dụng con mới: `beheard_<project>_v<N>_theme`
 - Gắn thuộc tính `data-theme="light" | "dark"` lên `document.documentElement` (`<html>`) bằng **một đoạn anti-flash inline `<script>` đặt ngay trong `<head>`** (chạy đồng bộ trước khi paint CSS để không bị chớp trắng khi mở ở Dark mode), đồng thời cập nhật `<meta name="theme-color">` tương ứng.
-- Nút chuyển đổi theme dùng `aria-pressed` rõ ràng và biểu tượng SVG `sun` / `moon`.
+- Nút chuyển đổi theme dạng **chỉ biểu tượng (icon-only)** với `aria-label`, `aria-pressed` rõ ràng và cặp SVG `sun` / `moon`.
+- Khi đổi theme, ưu tiên hiệu ứng lan tròn mượt `document.startViewTransition()` (animate `clip-path: circle(...)` từ tâm nút trên `::view-transition-new(root)`), fallback sang class `html.is-theme-switching` cho trình duyệt chưa hỗ trợ, và tôn trọng `prefers-reduced-motion: reduce`. **Cấm `transition: all` (`0` lần xuất hiện)** — chỉ transition các thuộc tính tường minh (`transform`, `opacity`, `background-color`, `color`, `border-color`, `box-shadow`).
 
 ### 4.3. Câu Chữ Thân Thiện Người Học (Learner-Friendly Copy)
 - **Không hiển thị chỉ số mục tiêu/phase biên soạn nội bộ** trên UI học viên (đã bỏ `phase1Target`/`longTermTarget` khỏi `projects.json` `fallbackStats`, chỉ còn `{ totalQuestions, topics, modes }`).
 - **Không dùng thuật ngữ kỹ thuật lập trình** trên giao diện học viên — tránh các cụm như `./start.sh`, `Unseen-First`, `localStorage`, `Export/Import JSON`, `cục bộ trên trình duyệt`, `schema`, `manifest`, v.v. Thay bằng cách diễn đạt tự nhiên (VD: *"Ưu tiên câu mới chưa làm"*, *"Sao lưu / Khôi phục tiến độ"*, *"Lưu tự động trên thiết bị này"*).
 - Mọi lệnh terminal / hướng dẫn kỹ thuật giữ gọn trong `README.md` và `docs/`.
 
-### 4.4. Bộ Asset Favicon, PWA & Open Graph Tự Khép Kín
-- Portal root và **mỗi ứng dụng con** duy trì bộ asset vật lý độc lập, tự khép kín (không dùng `data:` URI chắp vá hoặc link chéo giữa các app):
-  - `assets/favicon.svg`, `favicon.ico` (root đặt ở `./favicon.ico`; app con đặt ở `./assets/favicon.ico`), các PNG chuẩn `16`/`32`/`180`/`192`/`512` (`favicon-16x16.png`, `favicon-32x32.png`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`), `assets/og-cover.png` (`1200×630`) và `site.webmanifest`.
-- Mọi tham chiếu trong `index.html` và `site.webmanifest` **bắt buộc dùng đường dẫn tương đối `./`** (cấm leading `/`), **ngoại trừ** thẻ social preview `og:url` và `og:image` dùng URL **HTTPS tuyệt đối** trỏ đúng subpath GitHub Pages (`https://hominhtri135.github.io/BeHeard-English/...`).
+### 4.4. Bộ Asset Logo, Favicon (PA 3), PWA & Open Graph Tự Khép Kín
+- Portal root và **mỗi ứng dụng con** duy trì bộ asset vật lý độc lập, tự khép kín (không dùng `data:` URI chắp vá hoặc link chéo giữa các app), đồng thời **tách biệt logo đầy đủ trong ứng dụng khỏi favicon tab trình duyệt tối giản**:
+  - **Logo đầy đủ trong app (`./assets/logo.svg`):** Giữ trọn nhận diện `Be Heard` để hiển thị trên header/emblem trong giao diện.
+  - **Favicon tab trình duyệt tối giản (PA 3 — icon 3 chấm thuần vector):** `assets/favicon.svg`, `favicon.ico` (root đặt ở `./favicon.ico`; app con đặt ở `./assets/favicon.ico`), `assets/favicon-16x16.png` và `assets/favicon-32x32.png` dùng 3 chấm màu nhận diện Be Heard (`#558be5` / `#003fc0` / `#011083`) trong khung bo góc viền `#031383` (app con như `EnglishGrammar` có thể thêm dải nhấn đáy `#FFD700` để phân biệt nhanh) nhằm đảm bảo sắc nét ở kích thước `16×16` / `32×32`.
+  - **PWA & Social preview:** `assets/apple-touch-icon.png` (`180`), `assets/icon-192.png`, `assets/icon-512.png`, `assets/og-cover.png` (`1200×630`) và `site.webmanifest`.
+- Mọi tham chiếu trong `index.html` và `site.webmanifest` **bắt buộc dùng đường dẫn tương đối `./`** (cấm leading `/`), **ngoại trừ** thẻ social preview `og:url`, `og:image` và `twitter:image` dùng URL **HTTPS tuyệt đối** theo domain canonical của từng trang (`https://beheard-english.github.io/...` hoặc subpath GitHub Pages preview tương ứng).
 
 ---
 
