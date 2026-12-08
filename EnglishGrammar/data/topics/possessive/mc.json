@@ -8823,6 +8823,997 @@
       "exp": "Mệnh đề quan hệ sở hữu (nhà soạn nhạc độc lập CÓ giai điệu cello dịu dàng nâng đỡ phần giới thiệu cuối phim) -> bắt buộc dùng 'whose' trước 'gentle cello melody'.",
       "trans": "Giữa tràng pháo tay đứng dậy chúc mừng, người dẫn chương trình giới thiệu một nhà soạn nhạc indie có giai điệu cello dịu dàng làm điểm tựa cho phần danh đề cuối phim.",
       "tip": "Từ 'melody' (giai điệu) trong tiếng Anh Mỹ đọc /ˈmɛləɾi/ (nguyên âm /ɛ/ ngắn, âm /d/ giữa hai nguyên âm vỗ nhẹ thành flap /ɾ/)."
+    },
+    {
+      "id": "pos_mc_0451",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "poss_adj",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "On the first morning of every month, I review ____ electric bill online before auto-pay withdraws the rent.",
+      "opts": [
+        "mine",
+        "my",
+        "me",
+        "I"
+      ],
+      "a": "B",
+      "exp": "Trước cụm danh từ 'electric bill' cần tính từ sở hữu tương ứng với chủ ngữ 'I' -> dùng 'my', không dùng đại từ sở hữu 'mine' hay tân ngữ 'me'.",
+      "trans": "Vào sáng mùng một hàng tháng, tôi kiểm tra hóa đơn tiền điện trực tuyến của mình trước khi hệ thống tự động trừ tiền thuê nhà.",
+      "tip": "Từ 'electric' (thuộc về điện) đọc /ɪˈlɛktrɪk/ (nhấn âm hai, nguyên âm /ɛ/ ngắn rõ)."
+    },
+    {
+      "id": "pos_mc_0452",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "poss_pronoun",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Which stack of folded canvas grocery totes beside the front door belongs to you?\nB: The navy ones with the yellow handles are ____—I keep them ready for Saturday market runs.",
+      "opts": [
+        "my",
+        "me",
+        "mines",
+        "mine"
+      ],
+      "a": "D",
+      "exp": "Không có danh từ theo sau ở cuối mệnh đề -> dùng đại từ sở hữu 'mine' (= my totes). Lưu ý 'mine' tuyệt đối không thêm '-s' ('mines' sai).",
+      "trans": "A: Chồng túi vải đi chợ gấp gọn nào cạnh cửa trước là của bạn vậy?\nB: Mấy chiếc màu xanh navy có quai vàng là của mình—mình để sẵn cho buổi đi chợ thứ Bảy.",
+      "tip": "Từ 'handles' (quai túi) đọc /ˈhændəlz/ (âm /æ/ mở, đuôi '-s' đọc /z/ hữu thanh sau âm /l/)."
+    },
+    {
+      "id": "pos_mc_0453",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "singular_s",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "At the weekend farmers market, we bought two glass jugs of one family ____ crisp apple cider.",
+      "opts": [
+        "orchard's",
+        "orchards",
+        "orchards'",
+        "orchard"
+      ],
+      "a": "A",
+      "exp": "Từ định lượng 'one' xác định rõ danh từ số ít 'family orchard' -> thêm ''s' để tạo sở hữu cách số ít: 'one family orchard's crisp apple cider'.",
+      "trans": "Tại phiên chợ nông sản cuối tuần, tụi mình mua hai bình thủy tinh nước táo ép thanh mát của một vườn táo gia đình.",
+      "tip": "Từ 'cider' (nước táo ép) trong tiếng Anh Mỹ đọc /ˈsaɪɾər/ (âm /d/ giữa hai nguyên âm vỗ nhẹ thành flap /ɾ/, âm /r/ uốn lưỡi cuối)."
+    },
+    {
+      "id": "pos_mc_0454",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "whose_q",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: ____ spare toolkit is sitting on top of our hallway radiator after the housewarming?\nB: That's Phong's—he brought it to tighten the wobbly dining chairs.",
+      "opts": [
+        "Who's",
+        "Who",
+        "Whose",
+        "Whom"
+      ],
+      "a": "C",
+      "exp": "Hỏi quyền sở hữu trước danh từ 'spare toolkit' (bộ dụng cụ dự phòng của ai) -> dùng 'Whose'. 'Who's' là viết tắt của 'who is / who has'.",
+      "trans": "A: Bộ dụng cụ dự phòng của ai đang đặt trên lò sưởi hành lang nhà mình sau tiệc tân gia vậy?\nB: Của Phong đấy—anh ấy mang tới để siết lại mấy chiếc ghế ăn bị lung lay.",
+      "tip": "Từ 'Whose' (của ai) đọc /huːz/ (âm 'w' câm, nguyên âm /uː/ dài, kết thúc bằng âm /z/ hữu thanh)."
+    },
+    {
+      "id": "pos_mc_0455",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "homophone_trap",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Even after three cloudy days in October, our porch solar floodlight still held ____ full charge overnight.",
+      "opts": [
+        "it's",
+        "its'",
+        "its",
+        "it"
+      ],
+      "a": "C",
+      "exp": "Trước cụm danh từ 'full charge' cần tính từ sở hữu của 'solar floodlight' -> dùng 'its' (KHÔNG có dấu nháy đơn). 'it's' = 'it is / it has', còn 'its'' không tồn tại.",
+      "trans": "Ngay cả sau ba ngày nhiều mây trong tháng Mười, chiếc đèn pha năng lượng mặt trời trước hiên nhà tôi vẫn giữ nguyên mức pin đầy suốt đêm."
+    },
+    {
+      "id": "pos_mc_0456",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "poss_adj",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Right after payday, Tuan downloaded ____ paycheck stub to verify the health-insurance deduction.",
+      "opts": [
+        "his",
+        "him",
+        "he",
+        "he's"
+      ],
+      "a": "A",
+      "exp": "Trước danh từ 'paycheck stub' cần tính từ sở hữu chỉ Tuấn (nam giới) -> dùng 'his'. 'he's' = 'he is / he has'.",
+      "trans": "Ngay sau ngày nhận lương, Tuấn tải phiếu lương của anh ấy xuống để kiểm tra khoản khấu trừ bảo hiểm y tế.",
+      "tip": "Từ 'paycheck' (phiếu lương/séc lương) đọc /ˈpeɪtʃɛk/ (nguyên âm đôi /eɪ/ ở âm đầu, /ɛ/ ngắn ở âm sau)."
+    },
+    {
+      "id": "pos_mc_0457",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "poss_pronoun",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Did Mai accidentally turn in my dorm key deposit slip with her checkout folder?\nB: No, I just checked the desk stamp—this signed yellow copy is ____.",
+      "opts": [
+        "her",
+        "she",
+        "her's",
+        "hers"
+      ],
+      "a": "D",
+      "exp": "Đứng độc lập sau 'is' để thay cho 'her signed yellow copy' -> dùng đại từ sở hữu 'hers' (KHÔNG có dấu nháy đơn; 'her's' sai).",
+      "trans": "A: Mai có lỡ nộp nhầm phiếu đặt cọc chìa khóa ký túc xá của mình cùng bìa hồ sơ trả phòng của cô ấy không?\nB: Không đâu, mình vừa xem dấu đóng tại quầy—bản màu vàng có chữ ký này là của cô ấy.",
+      "tip": "Đại từ sở hữu 'hers' đọc /hɜːrz/ (nguyên âm rhotic /ɜːr/ uốn lưỡi rõ, đuôi '-s' đọc /z/ hữu thanh)."
+    },
+    {
+      "id": "pos_mc_0458",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "singular_s",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Before leaving the rental lot in Denver, I photographed this rented ____ toll-pass number inside the windshield.",
+      "opts": [
+        "sedans",
+        "sedan's",
+        "sedans'",
+        "sedan"
+      ],
+      "a": "B",
+      "exp": "Từ chỉ định số ít 'this rented' xác định rõ một chiếc xe thuê duy nhất -> dùng sở hữu cách số ít 'sedan's'.",
+      "trans": "Trước khi rời bãi thuê xe ở Denver, tôi chụp lại mã thẻ thu phí tự động của chiếc sedan thuê này gắn bên trong kính chắn gió."
+    },
+    {
+      "id": "pos_mc_0459",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "whose_q",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: ____ green gym-pass key tag fell beneath the front bench near the water fountain?\nB: Oh, that's Emily's—she just stepped into the stretching studio.",
+      "opts": [
+        "Who's",
+        "Who",
+        "Which's",
+        "Whose"
+      ],
+      "a": "D",
+      "exp": "Đứng trước cụm danh từ 'green gym-pass key tag' để hỏi vật đó thuộc về ai -> dùng 'Whose'.",
+      "trans": "A: Thẻ móc khóa tập gym màu xanh lá của ai rơi dưới ghế dài gần vòi nước uống thế?\nB: Ồ, của Emily đấy—cô ấy vừa bước vào phòng giãn cơ.",
+      "tip": "Từ 'water' (nước) trong tiếng Anh Mỹ đọc /ˈwɔːɾər/ (âm /t/ giữa hai nguyên âm vỗ nhẹ thành flap /ɾ/, kết thúc bằng /ər/)."
+    },
+    {
+      "id": "pos_mc_0460",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "irreg_plural_s",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Before tonight's charity concert starts, volunteers are sorting warm ____ winter coats in the lobby.",
+      "opts": [
+        "children's",
+        "childrens'",
+        "childrens",
+        "children"
+      ],
+      "a": "A",
+      "exp": "'children' là danh từ số nhiều bất quy tắc không kết thúc bằng '-s' -> tạo sở hữu cách bằng cách thêm ''s': 'children's', tuyệt đối không viết 'childrens''.",
+      "trans": "Trước khi buổi hòa nhạc từ thiện tối nay bắt đầu, các tình nguyện viên đang phân loại áo khoác mùa đông trẻ em ở sảnh.",
+      "tip": "Từ 'coats' (áo khoác) đọc /koʊts/ (nguyên âm đôi /oʊ/, đuôi '-s' đọc /s/ vô thanh sau âm /t/)."
+    },
+    {
+      "id": "pos_mc_0461",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "poss_adj",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "When the hallway smoke detector began chirping at dawn, Rachel grabbed ____ spare nine-volt battery from the utility drawer.",
+      "opts": [
+        "hers",
+        "she",
+        "her",
+        "his"
+      ],
+      "a": "C",
+      "exp": "Chủ ngữ là 'Rachel' (nữ giới), trước cụm danh từ 'spare nine-volt battery' dùng tính từ sở hữu 'her' (pin dự phòng của cô ấy). Lưu ý không dùng đại từ 'hers' trước danh từ.",
+      "trans": "Khi đầu báo khói ngoài hành lang bắt đầu kêu bíp lúc rạng sáng, Rachel lấy viên pin chín vôn dự phòng của cô ấy từ ngăn kéo đựng đồ.",
+      "tip": "Từ 'battery' (viên pin) trong tiếng Anh Mỹ đọc /ˈbæɾəri/ (âm /t/ giữa nguyên âm vỗ nhẹ thành flap /ɾ/)."
+    },
+    {
+      "id": "pos_mc_0462",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "poss_pronoun",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: I left my itemized hardware receipt right next to the cash register tray.\nB: Wait—mine is in my wallet already, so this folded tape next to the paint swatches must be ____.",
+      "opts": [
+        "your",
+        "yours",
+        "your's",
+        "you're"
+      ],
+      "a": "B",
+      "exp": "Đứng độc lập cuối câu (không có danh từ theo sau) -> dùng đại từ sở hữu 'yours' (= your receipt), KHÔNG thêm dấu nháy đơn ('your's' sai).",
+      "trans": "A: Mình để hóa đơn chi tiết ở tiệm đồ kim khí ngay cạnh khay máy tính tiền.\nB: Khoan đã—tờ của mình đã ở trong ví rồi, vậy cuộn hóa đơn gấp cạnh bảng màu sơn này chắc chắn là của bạn.",
+      "tip": "Từ 'receipt' (hóa đơn) đọc /rɪˈsiːt/ (chữ 'p' hoàn toàn câm, nhấn âm hai, nguyên âm /iː/ căng)."
+    },
+    {
+      "id": "pos_mc_0463",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "singular_s",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "We weighed our empty mason jars on this zero-waste ____ digital scale before scooping rolled oats.",
+      "opts": [
+        "grocers",
+        "grocers'",
+        "grocer",
+        "grocer's"
+      ],
+      "a": "D",
+      "exp": "Từ chỉ định số ít 'this zero-waste' xác định rõ MỘT tiệm tạp hóa không rác thải ('grocer' số ít) -> dùng sở hữu cách số ít 'grocer's' trước 'digital scale'.",
+      "trans": "Tụi mình cân sẵn mấy hũ thủy tinh rỗng trên cân điện tử của tiệm tạp hóa không rác thải này trước khi múc yến mạch cán dẹt."
+    },
+    {
+      "id": "pos_mc_0464",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "whose_q",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: ____ signature is still missing on Grandpa's eightieth-birthday greeting card?\nB: Only Khoa's—he promised to sign it right after dropping off his kids.",
+      "opts": [
+        "Whose",
+        "Who's",
+        "Who",
+        "Whom"
+      ],
+      "a": "A",
+      "exp": "Đứng trước danh từ 'signature' để hỏi chữ ký của ai -> dùng 'Whose'.",
+      "trans": "A: Chữ ký của ai vẫn còn thiếu trên tấm thiệp mừng thọ tám mươi tuổi của ông nội thế?\nB: Chỉ thiếu của Khoa thôi—anh ấy hứa sẽ ký ngay sau khi đưa các con đi học."
+    },
+    {
+      "id": "pos_mc_0465",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "homophone_trap",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Before Friday's wind advisory hits the valley, please latch ____ patio umbrella tightly to its steel base.",
+      "opts": [
+        "you're",
+        "yours",
+        "your",
+        "you"
+      ],
+      "a": "C",
+      "exp": "Trước cụm danh từ 'patio umbrella' cần tính từ sở hữu 'your', không dùng 'you're' (= you are) hay 'yours' (đại từ sở hữu).",
+      "trans": "Trước khi đợt cảnh báo gió mạnh hôm thứ Sáu ập vào thung lũng, bạn nhớ khóa chặt chiếc ô che sân hiên vào đế thép nhé.",
+      "tip": "Từ 'patio' (sân hiên) trong tiếng Anh Mỹ đọc /ˈpæɾioʊ/ (âm /t/ giữa hai nguyên âm vỗ nhẹ thành flap /ɾ/)."
+    },
+    {
+      "id": "pos_mc_0466",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "poss_adj",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Every Friday afternoon, the remote accountants upload ____ client tax folders to the encrypted drive.",
+      "opts": [
+        "theirs",
+        "them",
+        "they",
+        "their"
+      ],
+      "a": "D",
+      "exp": "Chủ ngữ số nhiều 'the remote accountants' + cụm danh từ 'client tax folders' -> dùng tính từ sở hữu 'their'.",
+      "trans": "Mỗi chiều thứ Sáu, các kế toán làm việc từ xa tải thư mục thuế khách hàng của họ lên ổ lưu trữ mã hóa.",
+      "tip": "Từ 'folders' (thư mục) đọc /ˈfoʊldərz/ (âm /ər/ uốn lưỡi, đuôi '-s' đọc /z/ hữu thanh sau âm /r/)."
+    },
+    {
+      "id": "pos_mc_0467",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "poss_pronoun",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Are those blue plastic recycling crates stacked by the library stairwell for the robotics club?\nB: No, the green ones belong to robotics—these blue ones with the eco stickers are ____.",
+      "opts": [
+        "our",
+        "ours",
+        "our's",
+        "us"
+      ],
+      "a": "B",
+      "exp": "Đứng độc lập cuối câu thay cho 'our blue recycling crates' -> dùng đại từ sở hữu 'ours' (KHÔNG có dấu nháy đơn).",
+      "trans": "A: Mấy thùng nhựa tái chế màu xanh dương xếp cạnh cầu thang thư viện có phải của câu lạc bộ robot không?\nB: Không, thùng màu xanh lá mới là của bên robot—mấy thùng xanh dương dán nhãn sinh thái này là của tụi mình.",
+      "tip": "Từ 'crates' (thùng đựng) đọc /kreɪts/ (nguyên âm đôi /eɪ/, đuôi '-s' đọc /s/ vô thanh sau /t/)."
+    },
+    {
+      "id": "pos_mc_0468",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "singular_s",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "While we fly to Chicago for a wedding, our ____ emergency phone number sits taped inside the pantry door in case she needs help.",
+      "opts": [
+        "house-sitter's",
+        "house-sitters",
+        "house-sitters'",
+        "house-sitter"
+      ],
+      "a": "A",
+      "exp": "Đại từ số ít 'she' xác định rõ chỉ có MỘT người trông nhà ('house-sitter' số ít) -> dùng sở hữu cách số ít 'house-sitter's', loại số nhiều 'house-sitters''.",
+      "trans": "Trong lúc tụi mình bay đi Chicago dự đám cưới, số điện thoại khẩn cấp của cô trông nhà được dán sẵn bên trong cánh cửa tủ bếp phòng khi cô ấy cần hỗ trợ.",
+      "tip": "Từ 'wedding' (đám cưới) trong tiếng Anh Mỹ đọc /ˈwɛɾɪŋ/ (nguyên âm /ɛ/ ngắn, âm /d/ vỗ nhẹ thành flap /ɾ/)."
+    },
+    {
+      "id": "pos_mc_0469",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "whose_q",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: ____ dental copay receipt came in today's mail addressed to Apartment 4B?\nB: That's Ben's—he had his routine cleaning done last Tuesday morning.",
+      "opts": [
+        "Who's",
+        "Whom",
+        "Whose",
+        "Who"
+      ],
+      "a": "C",
+      "exp": "Đứng trước cụm danh từ 'dental copay receipt' để hỏi hóa đơn đồng chi trả nha khoa của ai -> dùng 'Whose'.",
+      "trans": "A: Hóa đơn đồng chi trả nha khoa của ai gửi tới hộp thư hôm nay đề căn hộ 4B vậy?\nB: Của Ben đấy—cậu ấy vừa đi lấy cao răng định kỳ sáng thứ Ba tuần trước."
+    },
+    {
+      "id": "pos_mc_0470",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "irreg_plural_s",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "After the community book swap, donors filled three extra boxes with gently used ____ wool sweaters.",
+      "opts": [
+        "womens",
+        "womens'",
+        "woman's",
+        "women's"
+      ],
+      "a": "D",
+      "exp": "'three extra boxes' đựng áo len nữ nói chung -> cần dạng sở hữu cách số nhiều bất quy tắc 'women's' (KHÔNG viết 'womens'').",
+      "trans": "Sau buổi trao đổi sách cộng đồng, các nhà hảo tâm xếp đầy thêm ba thùng áo len nữ đã qua sử dụng còn rất mới.",
+      "tip": "Từ 'sweaters' (áo len chui đầu) trong tiếng Anh Mỹ đọc /ˈswɛɾərz/ (nguyên âm /ɛ/, flap /ɾ/, đuôi '-s' đọc /z/ sau /r/)."
+    },
+    {
+      "id": "pos_mc_0471",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "poss_adj",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Because garbage pickup shifts on holidays, Linh and I wheel ____ compost bin out early on Tuesday nights.",
+      "opts": [
+        "ours",
+        "we",
+        "us",
+        "our"
+      ],
+      "a": "D",
+      "exp": "Chủ ngữ 'Linh and I' (= we) đi trước cụm danh từ 'compost bin' -> dùng tính từ sở hữu 'our'.",
+      "trans": "Vì lịch thu gom rác đổi vào ngày lễ, Linh và tôi đẩy thùng rác ủ hữu cơ của tụi mình ra sớm vào tối thứ Ba.",
+      "tip": "Từ 'holidays' (ngày lễ) đọc /ˈhɑːlədeɪz/ (nhấn âm đầu, nguyên âm đôi /eɪ/ có trọng âm phụ nên giữ rõ /d/, đuôi '-s' đọc /z/)."
+    },
+    {
+      "id": "pos_mc_0472",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "poss_pronoun",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Did Dan and Sarah mix up their bulk paper-towel receipt with ours at Costco?\nB: No, ours totals forty-two dollars, so the longer receipt with the olive oil is ____.",
+      "opts": [
+        "their",
+        "theirs",
+        "their's",
+        "they're"
+      ],
+      "a": "B",
+      "exp": "Đứng độc lập cuối câu thay cho 'their receipt' -> dùng đại từ sở hữu 'theirs' (KHÔNG có dấu nháy đơn).",
+      "trans": "A: Dan và Sarah có để lẫn hóa đơn mua sỉ khăn giấy của họ với của tụi mình ở Costco không?\nB: Không, tờ của tụi mình tổng 42 đô la, nên tờ hóa đơn dài hơn có dầu ô liu là của họ.",
+      "tip": "Đại từ sở hữu 'theirs' đọc /ðɛrz/ (nguyên âm /ɛ/, âm /r/ uốn lưỡi, đuôi '-s' đọc /z/ hữu thanh)."
+    },
+    {
+      "id": "pos_mc_0473",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "homophone_trap",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Before splitting the weekend grocery total, both roommates highlight ____ separate snack items in pink marker.",
+      "opts": [
+        "they're",
+        "there",
+        "their",
+        "theirs"
+      ],
+      "a": "C",
+      "exp": "Trước cụm danh từ 'separate snack items' cần tính từ sở hữu 'their', không dùng 'they're' (= they are) hay 'there' (trạng từ chỉ nơi chốn).",
+      "trans": "Trước khi chia tổng tiền đi chợ cuối tuần, cả hai bạn cùng phòng dùng bút dạ hồng đánh dấu các món ăn vặt riêng của họ.",
+      "tip": "Từ 'total' (tổng số tiền) trong tiếng Anh Mỹ đọc /ˈtoʊɾəl/ (nguyên âm đôi /oʊ/, âm /t/ vỗ nhẹ thành flap /ɾ/)."
+    },
+    {
+      "id": "pos_mc_0474",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "plural_s_apos",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Last spring, the utility crew connected all six ____ rooftop solar panels to the neighborhood grid.",
+      "opts": [
+        "neighbors'",
+        "neighbor's",
+        "neighbors",
+        "neighbor"
+      ],
+      "a": "A",
+      "exp": "'all six' chỉ rõ số nhiều ('neighbors' tận cùng bằng '-s') -> chỉ đặt dấu nháy đơn SAU '-s': 'neighbors''.",
+      "trans": "Mùa xuân năm ngoái, đội điện lực đã đấu nối các tấm pin mặt trời áp mái của cả sáu nhà hàng xóm vào lưới điện khu phố.",
+      "tip": "Từ 'panels' (tấm pin) đọc /ˈpænəlz/ (âm /æ/ mở, đuôi '-s' đọc /z/ hữu thanh sau âm /l/)."
+    },
+    {
+      "id": "pos_mc_0475",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "standalone_place",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Are your navy dress pants ready for Friday's job interview downtown?\nB: Almost—I'm picking them up at ____ right after work.",
+      "opts": [
+        "the tailor",
+        "the tailor's",
+        "tailors",
+        "a tailors'"
+      ],
+      "a": "B",
+      "exp": "Sở hữu cách rút gọn chỉ cửa tiệm may/sửa quần áo đi với giới từ 'at': 'at the tailor's' (= at the tailor's shop).",
+      "trans": "A: Chiếc quần tây xanh navy của bạn đã xong cho buổi phỏng vấn xin việc thứ Sáu ở trung tâm chưa?\nB: Sắp rồi—ngay sau giờ làm mình sẽ ghé tiệm may để lấy.",
+      "tip": "Từ 'tailor's' (tiệm may) đọc /ˈteɪlərz/ (nguyên âm đôi /eɪ/, âm /ər/ uốn lưỡi, đuôi ''s' đọc /z/ sau /r/)."
+    },
+    {
+      "id": "pos_mc_0476",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "time_duration",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Before the snowstorm forecast arrived, Quang stocked the freezer with two ____ groceries in one trip.",
+      "opts": [
+        "week's",
+        "week",
+        "weeks",
+        "weeks'"
+      ],
+      "a": "D",
+      "exp": "Khoảng thời gian số nhiều ('two weeks') làm định ngữ sở hữu cho 'groceries' -> thêm dấu nháy đơn sau '-s': 'two weeks' groceries'.",
+      "trans": "Trước khi có dự báo bão tuyết, Quang đã mua trữ sẵn hai tuần thực phẩm trong tủ đông chỉ trong một chuyến đi chợ.",
+      "tip": "Từ 'groceries' (thực phẩm/đồ tạp hóa) đọc /ˈɡroʊsəriz/ (nhấn âm đầu, đuôi '-es' đọc /z/ sau nguyên âm /i/)."
+    },
+    {
+      "id": "pos_mc_0477",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "joint_separate",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "The property manager emailed a PDF of ____ signed twelve-month lease for their sunny corner apartment.",
+      "opts": [
+        "Nora's and Hai's",
+        "Nora and Hai",
+        "Nora and Hai's",
+        "Nora's and Hai"
+      ],
+      "a": "C",
+      "exp": "Cả hai cùng đứng tên MỘT bản hợp đồng thuê nhà chung ('signed twelve-month lease' số ít) -> sở hữu chung chỉ thêm ''s' vào tên thứ hai: 'Nora and Hai's'.",
+      "trans": "Quản lý tòa nhà đã gửi email bản PDF hợp đồng thuê mười hai tháng đã ký của Nora và Hải cho căn hộ góc nhiều nắng của họ.",
+      "tip": "Từ 'lease' (hợp đồng thuê nhà) đọc /liːs/ (nguyên âm /iː/ căng, kết thúc bằng âm /s/ vô thanh, không đọc /z/)."
+    },
+    {
+      "id": "pos_mc_0478",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "plural_s_apos",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Overnight rainfall filled both ____ cedar rain barrels nearly to the top before breakfast.",
+      "opts": [
+        "homeowners'",
+        "homeowner's",
+        "homeowners",
+        "homeowner"
+      ],
+      "a": "A",
+      "exp": "'both' xác định rõ hai chủ nhà (số nhiều 'homeowners') -> dùng 'homeowners'' (dấu nháy đơn sau '-s').",
+      "trans": "Trận mưa qua đêm đã đổ gần đầy thùng gỗ tuyết tùng hứng nước mưa của cả hai gia chủ trước bữa sáng.",
+      "tip": "Từ 'barrels' (thùng hứng nước) đọc /ˈbærəlz/ (âm /æ/, đuôi '-s' đọc /z/ hữu thanh sau âm /l/)."
+    },
+    {
+      "id": "pos_mc_0479",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "ending_s_name",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Which freelance billing sheet should I approve first in the accounting app?\nB: Please clear ____ itemized invoice from April—he fixed our whole checkout page.",
+      "opts": [
+        "Curtis",
+        "Curtis's",
+        "Curtiss'",
+        "Curtises'"
+      ],
+      "a": "B",
+      "exp": "Tên riêng số ít kết thúc bằng '-s' ('Curtis') theo chuẩn tiếng Anh Mỹ phổ biến thêm ''s': 'Curtis's'. (Không viết 'Curtiss'' hay số nhiều 'Curtises''.)",
+      "trans": "A: Mình nên duyệt bảng kê thanh toán tự do nào trước trong ứng dụng kế toán đây?\nB: Vui lòng duyệt hóa đơn chi tiết tháng Tư của Curtis—anh ấy đã sửa toàn bộ trang thanh toán cho tụi mình.",
+      "tip": "Tên sở hữu 'Curtis's' đọc /ˈkɜːrɾɪsɪz/ (thêm âm tiết /ɪz/ sau /s/, âm /t/ vỗ nhẹ thành flap /ɾ/)."
+    },
+    {
+      "id": "pos_mc_0480",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "poss_own",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "By tutoring math twice a week, Vy finally built a modest emergency fund of ____ before graduation.",
+      "opts": [
+        "herself",
+        "hers own",
+        "her own",
+        "she own"
+      ],
+      "a": "C",
+      "exp": "Cấu trúc nhấn mạnh sở hữu riêng 'of + tính từ sở hữu + own' -> với 'Vy' dùng 'of her own' (quỹ dự phòng của riêng cô ấy), không dùng 'hers own'.",
+      "trans": "Nhờ dạy kèm toán hai buổi mỗi tuần, Vy cuối cùng cũng gây dựng được một quỹ dự phòng khiêm tốn của riêng mình trước khi tốt nghiệp.",
+      "tip": "Từ 'modest' (khiêm tốn/vừa phải) đọc /ˈmɑːɾɪst/ (nguyên âm /ɑː/, âm /d/ giữa hai nguyên âm vỗ nhẹ thành flap /ɾ/)."
+    },
+    {
+      "id": "pos_mc_0481",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "double_poss",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Did you really avoid paying sixty dollars for an airport ride at 5 a.m.?\nB: Yeah, a kind neighbor of ____ drives past the terminal on his morning shift and dropped me off.",
+      "opts": [
+        "mine",
+        "me",
+        "my",
+        "I"
+      ],
+      "a": "A",
+      "exp": "Cấu trúc sở hữu kép 'a/an + danh từ + of + đại từ sở hữu' -> dùng 'a kind neighbor of mine', không dùng 'of me' hay 'of my'.",
+      "trans": "A: Bạn thật sự đỡ được sáu mươi đô tiền xe ra sân bay lúc 5 giờ sáng luôn à?\nB: Ừ, một người hàng xóm tốt bụng của mình lái xe ngang qua nhà ga trên đường đi làm ca sáng nên cho mình đi nhờ."
+    },
+    {
+      "id": "pos_mc_0482",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "irreg_plural_s",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Our running club collected fourteen insulated ____ jackets to donate to the downtown cold-weather shelter.",
+      "opts": [
+        "mens",
+        "mens'",
+        "man's",
+        "men's"
+      ],
+      "a": "D",
+      "exp": "'fourteen insulated jackets' dành cho nam giới nói chung -> dùng sở hữu cách số nhiều bất quy tắc 'men's' (thêm ''s' vào 'men').",
+      "trans": "Câu lạc bộ chạy bộ của tụi mình gom được mười bốn chiếc áo khoác nam giữ nhiệt để tặng trạm trú ấm mùa lạnh ở trung tâm.",
+      "tip": "Từ 'jackets' (áo khoác) đọc /ˈdʒækɪts/ (nhấn âm đầu, đuôi '-s' đọc /s/ vô thanh sau /t/)."
+    },
+    {
+      "id": "pos_mc_0483",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "inanimate_of",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Before tossing the mailer, scan the twenty-dollar museum rebate code printed on ____.",
+      "opts": [
+        "the rebate voucher's front",
+        "the front of the rebate voucher",
+        "rebate voucher front",
+        "front of voucher's"
+      ],
+      "a": "B",
+      "exp": "Với vị trí/bộ phận của vật vô tri ('front' của 'rebate voucher'), tiếng Anh Mỹ tự nhiên dùng cấu trúc 'of': 'the front of the rebate voucher'.",
+      "trans": "Trước khi bỏ tờ thư quảng cáo, nhớ quét mã hoàn tiền bảo tàng trị giá hai mươi đô in ở mặt trước phiếu ưu đãi nhé."
+    },
+    {
+      "id": "pos_mc_0484",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "standalone_place",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Where did you leave your wool overcoat before the rainy weekend forecast?\nB: It's still hanging on the pickup rack at ____ down on Oak Avenue.",
+      "opts": [
+        "the dry cleaner",
+        "dry cleaners",
+        "the dry cleaner's",
+        "a dry cleaners'"
+      ],
+      "a": "C",
+      "exp": "Sở hữu cách rút gọn chỉ tiệm giặt khô đi sau giới từ 'at': 'at the dry cleaner's' (= at the dry cleaner's shop).",
+      "trans": "A: Bạn để chiếc áo choàng len ở đâu trước đợt dự báo cuối tuần có mưa vậy?\nB: Nó vẫn đang treo trên giá chờ lấy ở tiệm giặt khô dưới đại lộ Oak."
+    },
+    {
+      "id": "pos_mc_0485",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "ending_s_name",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Because the toaster oven was still covered, the clerk honored ____ three-year warranty card without a fee.",
+      "opts": [
+        "Agnes",
+        "Agness'",
+        "Agneses'",
+        "Agnes's"
+      ],
+      "a": "D",
+      "exp": "Tên riêng số ít kết thúc bằng '-s' ('Agnes') -> thêm ''s': 'Agnes's'.",
+      "trans": "Vì lò nướng mini vẫn còn trong thời hạn bảo hành, nhân viên đã áp dụng thẻ bảo hành ba năm của Agnes mà không thu phí.",
+      "tip": "Từ 'warranty' (bảo hành) trong tiếng Anh Mỹ đọc /ˈwɔːrənti/ (âm /r/ uốn lưỡi, giữ rõ âm /t/ sau /n/)."
+    },
+    {
+      "id": "pos_mc_0486",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "double_poss",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Who donated those sturdy glass syrup dispensers to the community coffee bar?\nB: A longtime regular of ____ owns a small diner and passed along her spare set.",
+      "opts": [
+        "ours",
+        "us",
+        "our",
+        "we"
+      ],
+      "a": "A",
+      "exp": "Sở hữu kép 'a longtime regular of + đại từ sở hữu' -> dùng 'ours' (= một vị khách quen lâu năm của chúng tôi), không dùng 'of us' hay 'of our'.",
+      "trans": "A: Ai đã tặng mấy bình thủy tinh rót si-rô chắc chắn đó cho quầy cà phê cộng đồng vậy?\nB: Một vị khách quen lâu năm của tụi mình mở quán ăn nhỏ và nhường lại bộ dự phòng của cô ấy.",
+      "tip": "Đại từ sở hữu 'ours' đọc /aʊərz/ (nguyên âm đôi /aʊ/ nối /ər/, đuôi '-s' đọc /z/ hữu thanh)."
+    },
+    {
+      "id": "pos_mc_0487",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "time_duration",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "To move into the sunlit duplex on Oak Lane, Hai wired a refundable damage deposit equal to one ____ rent.",
+      "opts": [
+        "months'",
+        "months",
+        "month's",
+        "month"
+      ],
+      "a": "C",
+      "exp": "Khoảng thời gian số ít 'one month' dùng làm sở hữu bổ nghĩa cho 'rent' -> thêm ''s': 'one month's rent' (tiền thuê của một tháng).",
+      "trans": "Để dọn vào căn nhà đôi tràn ngập ánh nắng trên đường Oak Lane, Hải đã chuyển khoản khoản đặt cọc bảo đảm hoàn lại tương đương một tháng tiền thuê.",
+      "tip": "Từ 'deposit' (tiền đặt cọc) đọc /dɪˈpɑːzɪt/ (nhấn âm hai, chữ 's' đọc /z/ hữu thanh)."
+    },
+    {
+      "id": "pos_mc_0488",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "homophone_trap",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "With leaves clogging the corner storm drain, we texted the block group to ask ____ bringing the metal rake.",
+      "opts": [
+        "whose",
+        "who's",
+        "whom",
+        "who"
+      ],
+      "a": "B",
+      "exp": "Trước V-ing 'bringing' cần chủ ngữ + trợ động từ 'is' -> dùng 'who's' (= who is), KHÔNG dùng tính từ sở hữu 'whose'.",
+      "trans": "Khi lá cây làm tắc cống thoát nước mưa ở góc phố, tụi mình nhắn vào nhóm khu phố hỏi xem ai đang mang chiếc cào sắt tới.",
+      "tip": "Từ 'metal' (kim loại) trong tiếng Anh Mỹ đọc /ˈmɛɾəl/ (nguyên âm /ɛ/ ngắn, âm /t/ vỗ nhẹ thành flap /ɾ/)."
+    },
+    {
+      "id": "pos_mc_0489",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "plural_s_apos",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Our office coordinator keeps both licensed ____ after-hours phone numbers pinned above the supply sink.",
+      "opts": [
+        "plumber's",
+        "plumbers",
+        "plumber",
+        "plumbers'"
+      ],
+      "a": "D",
+      "exp": "'both licensed' chỉ rõ hai thợ sửa ống nước (số nhiều 'plumbers') -> đặt dấu nháy đơn sau '-s': 'plumbers''.",
+      "trans": "Điều phối viên văn phòng ghim số điện thoại ngoài giờ của cả hai thợ sửa ống nước có chứng chỉ ngay phía trên bồn rửa phòng vật tư.",
+      "tip": "Từ 'plumbers'' (của các thợ ống nước) đọc /ˈplʌmərz/ (chữ 'b' hoàn toàn câm, âm /ər/ uốn lưỡi, đuôi '-s' đọc /z/)."
+    },
+    {
+      "id": "pos_mc_0490",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "time_duration",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Under the off-campus housing rules, students must submit thirty ____ written notice before ending a sublease.",
+      "opts": [
+        "day's",
+        "days'",
+        "days",
+        "day"
+      ],
+      "a": "B",
+      "exp": "'thirty days' là khoảng thời gian số nhiều tận cùng bằng '-s' -> đặt dấu nháy đơn sau '-s': 'thirty days' written notice'.",
+      "trans": "Theo quy định thuê nhà ngoài khuôn viên trường, sinh viên phải nộp thông báo bằng văn bản trước ba mươi ngày trước khi chấm dứt hợp đồng thuê lại.",
+      "tip": "Từ 'notice' (thông báo) trong tiếng Anh Mỹ đọc /ˈnoʊɾɪs/ (âm /t/ giữa hai nguyên âm vỗ nhẹ thành flap /ɾ/)."
+    },
+    {
+      "id": "pos_mc_0491",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "ending_s_name",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "At the currency counter in Seattle, the teller stapled ____ exchange receipt right inside her passport sleeve.",
+      "opts": [
+        "Doris",
+        "Doriss'",
+        "Doris's",
+        "Dorises'"
+      ],
+      "a": "C",
+      "exp": "Tên riêng số ít kết thúc bằng '-s' ('Doris') -> thêm ''s': 'Doris's'.",
+      "trans": "Tại quầy đổi ngoại tệ ở Seattle, giao dịch viên bấm ghim biên lai đổi tiền của Doris ngay bên trong vỏ bọc hộ chiếu của cô ấy.",
+      "tip": "Tên sở hữu 'Doris's' đọc /ˈdɔːrɪsɪz/ (thêm âm tiết /ɪz/ sau âm /s/ cuối của 'Doris')."
+    },
+    {
+      "id": "pos_mc_0492",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "poss_own",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "To cut down on takeout plastic, Hieu packs salad in a leakproof steel lunchbox of ____ every weekday.",
+      "opts": [
+        "his own",
+        "him own",
+        "himself",
+        "he own"
+      ],
+      "a": "A",
+      "exp": "Cấu trúc 'of + tính từ sở hữu + own' với chủ ngữ 'Hieu' (nam giới) -> dùng 'of his own' (của riêng anh ấy).",
+      "trans": "Để giảm nhựa đồ ăn mang đi, Hiếu mang salad trong hộp cơm thép chống rò rỉ của riêng mình vào mỗi ngày trong tuần."
+    },
+    {
+      "id": "pos_mc_0493",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "plural_s_apos",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "During the grand reopening, the mayor unveiled all nine ____ brass plaques beside the neighborhood stage.",
+      "opts": [
+        "donor's",
+        "donors",
+        "donor",
+        "donors'"
+      ],
+      "a": "D",
+      "exp": "'all nine' xác định số nhiều ('donors') -> dùng sở hữu cách số nhiều 'donors'' (dấu nháy đơn sau '-s').",
+      "trans": "Trong lễ khai trương trở lại, thị trưởng đã khánh thành bảng đồng vinh danh của cả chín nhà tài trợ cạnh sân khấu khu phố.",
+      "tip": "Từ 'plaques' (bảng vinh danh) đọc /plæks/ (đuôi '-que' đọc /k/, thêm '-s' đọc /s/ vô thanh)."
+    },
+    {
+      "id": "pos_mc_0494",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "joint_separate",
+      "context": "family_friends",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Even after marrying in May, the couple kept ____ individual savings accounts at two separate credit unions.",
+      "opts": [
+        "Nora and Hai's",
+        "Nora's and Hai's",
+        "Nora's and Hai",
+        "Nora and Hais'"
+      ],
+      "a": "B",
+      "exp": "Cụm 'individual savings accounts at two separate credit unions' khẳng định sở hữu RIÊNG -> bắt buộc thêm ''s' vào CẢ HAI tên: 'Nora's and Hai's'.",
+      "trans": "Ngay cả sau khi kết hôn vào tháng Năm, cặp đôi vẫn giữ hai tài khoản tiết kiệm riêng của Nora và của Hải tại hai quỹ tín dụng khác nhau.",
+      "tip": "Từ 'credit' (tín dụng) trong tiếng Anh Mỹ đọc /ˈkrɛɾɪt/ (nguyên âm /ɛ/ ngắn, âm /d/ giữa nguyên âm vỗ nhẹ thành flap /ɾ/)."
+    },
+    {
+      "id": "pos_mc_0495",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "inanimate_of",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Before November's freezing rain moved in, Dad oiled ____ to stop it from rattling.",
+      "opts": [
+        "the storm shutter's rust hinge",
+        "the hinge of storm shutter's",
+        "the hinge of the storm shutter",
+        "storm shutter's the hinge"
+      ],
+      "a": "C",
+      "exp": "Bộ phận cơ khí của vật vô tri ('hinge' của 'storm shutter') dùng cấu trúc sở hữu với 'of': 'the hinge of the storm shutter'.",
+      "trans": "Trước khi đợt mưa băng tháng Mười Một kéo tới, bố tra dầu vào bản lề của cánh cửa chớp chắn bão để nó hết kêu lạch cạch.",
+      "tip": "Từ 'shutter' (cửa chớp) trong tiếng Anh Mỹ đọc /ˈʃʌɾər/ (âm /t/ kép giữa nguyên âm vỗ nhẹ thành flap /ɾ/, âm /r/ uốn lưỡi cuối)."
+    },
+    {
+      "id": "pos_mc_0496",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "compound_poss",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Never leave payroll drafts face up by the shared printer where you might mix them with ____ routing sheet.",
+      "opts": [
+        "someone else's",
+        "someone's else",
+        "someone elses'",
+        "someone's else's"
+      ],
+      "a": "A",
+      "exp": "Với đại từ ghép có 'else' ('someone else'), dấu sở hữu ''s' luôn đặt ở từ cuối cùng: 'someone else's', không viết 'someone's else'.",
+      "trans": "Đừng bao giờ để ngửa bản nháp bảng lương cạnh máy in dùng chung nơi bạn dễ làm lẫn với phiếu số định tuyến ngân hàng của người khác.",
+      "tip": "Từ 'else's' đọc /ˈɛlsɪz/ (nguyên âm /ɛ/ ngắn, thêm âm tiết /ɪz/ sau âm /s/)."
+    },
+    {
+      "id": "pos_mc_0497",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "double_poss",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: How did you uncover that overlooked local scholarship for first-generation commuters?\nB: A financial-aid advisor of ____ forwarded the application link right before the deadline closed.",
+      "opts": [
+        "Khoa",
+        "Khoas",
+        "he",
+        "Khoa's"
+      ],
+      "a": "D",
+      "exp": "Trong sở hữu kép với tên riêng ('a financial-aid advisor of + Tên's'), bắt buộc thêm ''s' sau tên riêng: 'Khoa's'.",
+      "trans": "A: Sao bạn tìm ra suất học bổng địa phương ít người biết cho sinh viên đi về thế hệ đầu tiên đó hay vậy?\nB: Một cố vấn hỗ trợ tài chính của Khoa đã chuyển tiếp đường link nộp hồ sơ ngay trước khi đóng hạn.",
+      "tip": "Từ 'advisor' (cố vấn) đọc /ədˈvaɪzər/ (nhấn âm hai, chữ 's' đọc /z/ hữu thanh, kết thúc bằng /ər/)."
+    },
+    {
+      "id": "pos_mc_0498",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "compound_poss",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Before checking in for the reunion flight, I borrowed my ____ digital luggage scale to avoid overweight fees.",
+      "opts": [
+        "brother's-in-law",
+        "brothers'-in-law",
+        "brother-in-law's",
+        "brother-in-laws'"
+      ],
+      "a": "C",
+      "exp": "Danh từ ghép có gạch nối số ít ('my brother-in-law') luôn đặt ''s' ở từ CUỐI CÙNG: 'brother-in-law's', không đặt ở 'brother'.",
+      "trans": "Trước khi làm thủ tục cho chuyến bay sum họp gia đình, tôi mượn chiếc cân hành lý điện tử của anh rể để tránh phí quá cân.",
+      "tip": "Từ 'fees' (các khoản phí) đọc /fiːz/ (nguyên âm /iː/ căng, đuôi '-s' đọc /z/ hữu thanh sau nguyên âm)."
+    },
+    {
+      "id": "pos_mc_0499",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "joint_separate",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "The charity board announced ____ separate pledge totals because Hannah raised money for bike helmets while Duc funded swim lessons.",
+      "opts": [
+        "Hannah and Duc's",
+        "Hannah's and Duc's",
+        "Hannah's and Duc",
+        "Hannah and Ducs'"
+      ],
+      "a": "B",
+      "exp": "'separate pledge totals' và hai mục tiêu gây quỹ riêng biệt chứng tỏ sở hữu RIÊNG -> thêm ''s' vào CẢ HAI tên: 'Hannah's and Duc's'.",
+      "trans": "Ban từ thiện công bố hai khoản tổng tiền quyên góp riêng biệt của Hannah và của Đức vì Hannah gây quỹ mua mũ bảo hiểm xe đạp còn Đức tài trợ các lớp học bơi.",
+      "tip": "Từ 'helmets' (mũ bảo hiểm) đọc /ˈhɛlmɪts/ (nguyên âm /ɛ/ ngắn, đuôi '-s' đọc /s/ vô thanh sau /t/)."
+    },
+    {
+      "id": "pos_mc_0500",
+      "type": "mc",
+      "tag": "possessive",
+      "subskill": "homophone_trap",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "At Saturday's block-party milestone, residents applauded a retired carpenter ____ free tool library has saved local families thousands.",
+      "opts": [
+        "whose",
+        "who's",
+        "who",
+        "whom"
+      ],
+      "a": "A",
+      "exp": "Mệnh đề quan hệ sở hữu (người thợ mộc nghỉ hưu CÓ thư viện dụng cụ miễn phí đã giúp các gia đình tiết kiệm hàng nghìn đô) -> dùng 'whose' trước 'free tool library'.",
+      "trans": "Tại buổi lễ kỷ niệm tiệc khu phố hôm thứ Bảy, cư dân vỗ tay chúc mừng một bác thợ mộc nghỉ hưu có thư viện dụng cụ miễn phí đã giúp các gia đình địa phương tiết kiệm hàng nghìn đô la.",
+      "tip": "Từ 'library' (thư viện) đọc /ˈlaɪbrɛri/ (nhấn âm đầu, giữ rõ nguyên âm /ɛ/ và hai âm /r/ uốn lưỡi)."
     }
   ]
 }

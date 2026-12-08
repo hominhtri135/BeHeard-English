@@ -8798,6 +8798,989 @@
       "exp": "Bị động với 'get' ('got + V3') diễn tả thay đổi bất ngờ ngoài dự tính trong quá khứ → 'got reassigned' (bị chuyển/phân bổ lại sang địa điểm khác).",
       "trans": "A: Mình tưởng địa điểm cưới ngoài sân của anh chị họ bạn đặt ở nhà kính thực vật rồi chứ!\nB: Đúng thế, cho tới khi cả buổi lễ bị chuyển sang sảnh tiệc gạch vì phải sửa mái đột xuất.",
       "tip": "'Venue' (địa điểm tổ chức) có 2 âm tiết /ˈvɛnjuː/, nhấn âm 1; âm /ɛ/ là nguyên âm nửa mở, lướt âm /j/ trước /uː/."
+    },
+    {
+      "id": "pasv_mc_0451",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "present_passive",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: How quickly do shoppers receive store credit after mailing back a defective toaster?\nB: Once the returned package arrives at our Ohio warehouse, every refund ____ within two business days.",
+      "opts": [
+        "processes",
+        "are processed",
+        "is processed",
+        "is processing"
+      ],
+      "a": "C",
+      "exp": "Hiện tại đơn bị động diễn tả quy trình cố định, chủ ngữ số ít 'every refund' → 'is processed' (được xử lý).",
+      "trans": "A: Khách mua hàng nhận tín dụng cửa hàng nhanh cỡ nào sau khi gửi trả máy nướng bánh mì bị lỗi?\nB: Ngay khi kiện hàng gửi trả về tới kho ở Ohio, mọi khoản hoàn tiền đều được xử lý trong vòng hai ngày làm việc.",
+      "tip": "'Warehouse' (nhà kho) có 2 âm tiết /ˈwɛrhaʊs/, nhấn âm 1; âm /ɛ/ là nguyên âm nửa mở kết hợp âm /r/ cuộn lưỡi kiểu Mỹ."
+    },
+    {
+      "id": "pasv_mc_0452",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "past_passive",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Our building's rusty tankless water heater ____ by a licensed plumber yesterday morning before anyone took a shower.",
+      "opts": [
+        "was replaced",
+        "were replaced",
+        "replaced",
+        "was replacing"
+      ],
+      "a": "A",
+      "exp": "Quá khứ đơn bị động với mốc 'yesterday morning' và chủ ngữ số ít 'water heater' → 'was replaced' (đã được thay mới).",
+      "trans": "Máy nước nóng trực tiếp bị gỉ của tòa nhà đã được một thợ ống nước có chứng chỉ thay mới sáng hôm qua trước khi có người đi tắm.",
+      "tip": "'Plumber' (thợ sửa ống nước) có 2 âm tiết /ˈplʌmɚ/, nhấn âm 1; chữ 'b' hoàn toàn câm và đuôi '-er' đọc nhẹ /ɚ/."
+    },
+    {
+      "id": "pasv_mc_0453",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "future_passive",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Because temperatures in Minneapolis dip below freezing tonight, all icy elementary school sidewalks ____ before 6 AM tomorrow.",
+      "opts": [
+        "will salt",
+        "salted",
+        "will be salting",
+        "will be salted"
+      ],
+      "a": "D",
+      "exp": "Tương lai đơn bị động ('will be + V3') với mốc 'before 6 AM tomorrow' → 'will be salted' (sẽ được rắc muối chống trượt).",
+      "trans": "Vì nhiệt độ ở Minneapolis tối nay xuống dưới mức đóng băng, toàn bộ vỉa hè đóng băng quanh trường tiểu học sẽ được rắc muối trước 6 giờ sáng mai."
+    },
+    {
+      "id": "pasv_mc_0454",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "modal_passive",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: I just noticed a thirty-five-dollar wire fee on our freelance checking account.\nB: Don't worry — first-time transfer fees ____ by calling the credit union support desk.",
+      "opts": [
+        "can waive",
+        "can be waiving",
+        "can be waived",
+        "be waived"
+      ],
+      "a": "C",
+      "exp": "Bị động với động từ khuyết thiếu ('can be + V3') → 'can be waived' (có thể được miễn phí).",
+      "trans": "A: Mình vừa thấy khoản phí chuyển khoản 35 đô trên tài khoản thanh toán làm tự do của tụi mình.\nB: Đừng lo — phí chuyển khoản lần đầu có thể được miễn nếu gọi bộ phận hỗ trợ của hiệp hội tín dụng.",
+      "tip": "'Account' (tài khoản) có 2 âm tiết /əˈkaʊnt/, nhấn âm 2; giữ rõ nguyên âm đôi /aʊ/ và cụm cuối /nt/."
+    },
+    {
+      "id": "pasv_mc_0455",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "present_passive",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "At our neighborhood bakery in Portland, spent espresso grounds and eggshells ____ in sealed green compost bins every evening.",
+      "opts": [
+        "is collected",
+        "are collected",
+        "collect",
+        "are collecting"
+      ],
+      "a": "B",
+      "exp": "Hiện tại đơn bị động cho thói quen hằng tối ('every evening'), chủ ngữ ghép số nhiều 'spent espresso grounds and eggshells' → 'are collected'.",
+      "trans": "Tại tiệm bánh gần nhà ở Portland, bã espresso và vỏ trứng được thu gom vào các thùng ủ phân xanh đậy kín mỗi tối.",
+      "tip": "'Compost' (phân ủ hữu cơ) có 2 âm tiết /ˈkɑːmpoʊst/, nhấn âm 1; mở rộng âm /ɑː/ kiểu Mỹ và bật gọn cụm /st/ cuối."
+    },
+    {
+      "id": "pasv_mc_0456",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "past_passive",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Twelve reusable plastic moving crates ____ to Khoa and Linh's new townhouse in San Jose last Saturday afternoon.",
+      "opts": [
+        "delivered",
+        "was delivered",
+        "were delivering",
+        "were delivered"
+      ],
+      "a": "D",
+      "exp": "Quá khứ đơn bị động ('last Saturday afternoon') với chủ ngữ số nhiều 'Twelve reusable plastic moving crates' → 'were delivered'.",
+      "trans": "Mười hai thùng nhựa chuyển nhà tái sử dụng đã được giao tới căn nhà phố mới của Khoa và Linh ở San Jose chiều thứ Bảy tuần trước."
+    },
+    {
+      "id": "pasv_mc_0457",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "negative_passive",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Official graduation diplomas ____ until all overdue library books and lab locker fees are cleared with the registrar.",
+      "opts": [
+        "aren't released",
+        "isn't released",
+        "don't release",
+        "aren't releasing"
+      ],
+      "a": "A",
+      "exp": "Phủ định Hiện tại đơn bị động với chủ ngữ số nhiều 'Official graduation diplomas' → 'aren't released' (không được cấp/phát).",
+      "trans": "Bằng tốt nghiệp chính thức không được cấp phát cho đến khi toàn bộ sách thư viện quá hạn và phí tủ phòng thí nghiệm được thanh toán với phòng đào tạo.",
+      "tip": "'Diplomas' (bằng tốt nghiệp) có 3 âm tiết /dɪˈploʊməz/, nhấn âm 2; đuôi '-s' sau nguyên âm đọc hữu thanh /z/."
+    },
+    {
+      "id": "pasv_mc_0458",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "future_passive",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Since our connecting flight from Seattle was canceled overnight, how are we getting a hotel room?\nB: Printed meal and motel vouchers ____ right after you scan your boarding pass at Gate B12.",
+      "opts": [
+        "will issue",
+        "issued",
+        "will be issued",
+        "are issuing"
+      ],
+      "a": "C",
+      "exp": "Tương lai đơn bị động ('will be + V3') cho hành động sắp diễn ra sau khi quét thẻ lên máy bay → 'will be issued' (sẽ được phát).",
+      "trans": "A: Vì chuyến bay nối chuyến từ Seattle bị hủy qua đêm, tụi mình nhận phòng khách sạn kiểu gì đây?\nB: Phiếu ăn uống và nhà nghỉ bản in sẽ được phát ngay sau khi bạn quét thẻ lên máy bay ở cửa B12.",
+      "tip": "'Vouchers' (phiếu ưu đãi/phiếu đổi) có 2 âm tiết /ˈvaʊtʃɚz/, nhấn âm 1; âm đầu /v/ chạm răng trên môi dưới, đuôi /ɚz/."
+    },
+    {
+      "id": "pasv_mc_0459",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "passive_prep",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Every first-aid kit along the community running trail is stocked ____ sterile bandages, antiseptic wipes, and ice packs.",
+      "opts": [
+        "by",
+        "to",
+        "from",
+        "with"
+      ],
+      "a": "D",
+      "exp": "Cụm bị động cố định 'be stocked with + vật phẩm' (được trang bị/dự trữ đầy thứ gì) → chọn 'with'.",
+      "trans": "Mọi hộp sơ cứu dọc đường chạy bộ cộng đồng đều được trang bị đầy băng gạc vô trùng, khăn lau sát khuẩn và túi chườm lạnh."
+    },
+    {
+      "id": "pasv_mc_0460",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "modal_passive",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Unused neighborhood theater gift certificates must ____ at the box office before December 31 to keep the bonus balance.",
+      "opts": [
+        "redeem",
+        "be redeemed",
+        "be redeeming",
+        "redeemed"
+      ],
+      "a": "B",
+      "exp": "Bị động với 'must' ('must be + V3') → 'be redeemed' (phải được quy đổi).",
+      "trans": "Phiếu quà tặng rạp chiếu phim khu phố chưa dùng phải được quy đổi tại quầy vé trước ngày 31 tháng 12 để giữ số dư thưởng.",
+      "tip": "'Balance' (số dư) có 2 âm tiết /ˈbæləns/, nhấn âm 1; mở rộng miệng cho âm /æ/ và khép gọn đuôi /ns/."
+    },
+    {
+      "id": "pasv_mc_0461",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "present_passive",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "In our apartment complex in Austin, flattened cardboard boxes ____ separately from rinsed glass jars on Wednesday mornings.",
+      "opts": [
+        "are sorted",
+        "is sorted",
+        "sort",
+        "are sorting"
+      ],
+      "a": "A",
+      "exp": "Hiện tại đơn bị động diễn tả lịch thu gom cố định ('on Wednesday mornings'), chủ ngữ số nhiều 'cardboard boxes' → 'are sorted'.",
+      "trans": "Ở khu chung cư của tụi mình tại Austin, thùng các-tông ép phẳng được phân loại riêng với hũ thủy tinh đã tráng sạch vào sáng thứ Tư."
+    },
+    {
+      "id": "pasv_mc_0462",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "past_passive",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Did Mai spend all weekend building those tall oak bookshelves by herself?\nB: No, both shelving units ____ by two friendly handymen in under an hour.",
+      "opts": [
+        "assembled",
+        "was assembled",
+        "were assembling",
+        "were assembled"
+      ],
+      "a": "D",
+      "exp": "Quá khứ đơn bị động với chủ ngữ số nhiều 'both shelving units' và tác nhân 'by two friendly handymen' → 'were assembled'.",
+      "trans": "A: Mai đã dành cả cuối tuần tự lắp mấy cái kệ sách gỗ sồi cao đó à?\nB: Không, cả hai bộ kệ được hai anh thợ sửa chữa thân thiện lắp ráp xong trong chưa đầy một tiếng.",
+      "tip": "'Oak' (gỗ sồi) chỉ có 1 âm tiết /oʊk/; tròn môi dần cho nguyên âm đôi /oʊ/ và bật rõ âm /k/ cuối."
+    },
+    {
+      "id": "pasv_mc_0463",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "negative_passive",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "When Uncle Tuan paid his property tax bill two hours late, a penalty ____ because of his spotless ten-year record.",
+      "opts": [
+        "didn't charge",
+        "wasn't charged",
+        "weren't charged",
+        "wasn't charging"
+      ],
+      "a": "B",
+      "exp": "Phủ định Quá khứ đơn bị động với chủ ngữ số ít 'a penalty' → 'wasn't charged' (không bị tính phí phạt).",
+      "trans": "Khi chú Tuấn đóng hóa đơn thuế nhà đất trễ hai tiếng, khoản phạt không bị tính nhờ lịch sử mười năm thanh toán chuẩn mực."
+    },
+    {
+      "id": "pasv_mc_0464",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "future_passive",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Your updated Da Nang resort lease agreement ____ to both co-signers' email addresses once the deposit clears.",
+      "opts": [
+        "will forward",
+        "will be forwarded",
+        "forwarded",
+        "is forwarding"
+      ],
+      "a": "B",
+      "exp": "Tương lai đơn bị động ('will be + V3') với mệnh đề thời gian 'once the deposit clears' → 'will be forwarded' (sẽ được chuyển tiếp).",
+      "trans": "Bản hợp đồng thuê khu nghỉ dưỡng Đà Nẵng cập nhật của bạn sẽ được chuyển tiếp tới email của cả hai người đồng ký ngay khi tiền cọc hoàn tất.",
+      "tip": "'Deposit' (tiền đặt cọc) có 3 âm tiết /dɪˈpɑːzɪt/, nhấn âm 2; mở rộng âm /ɑː/ kiểu Mỹ và đọc chữ 's' thành /z/."
+    },
+    {
+      "id": "pasv_mc_0465",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "passive_prep",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "The slender trunk of each newly planted maple sapling is wrapped ____ breathable burlap to guard against frost.",
+      "opts": [
+        "at",
+        "by",
+        "in",
+        "of"
+      ],
+      "a": "C",
+      "exp": "Cụm bị động cố định 'be wrapped in + chất liệu' (được bọc trong vật liệu gì) → chọn 'in'.",
+      "trans": "Thân cây mảnh của mỗi cây phong non mới trồng được bọc bằng vải bố thoáng khí để chống sương giá.",
+      "tip": "'Sapling' (cây non) có 2 âm tiết /ˈsæplɪŋ/, nhấn âm 1; âm /æ/ mở rộng miệng và kết thúc bằng âm mũi /ŋ/."
+    },
+    {
+      "id": "pasv_mc_0466",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "modal_passive",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Should I shred these expired bank statements before recycling them?\nB: Definitely — any document showing an account number should ____ into fine strips first.",
+      "opts": [
+        "be shredded",
+        "shred",
+        "be shredding",
+        "shredded"
+      ],
+      "a": "A",
+      "exp": "Bị động với 'should' ('should be + V3') → 'be shredded' (nên được hủy cắt vụn).",
+      "trans": "A: Mình có nên cho máy hủy mấy bản sao kê ngân hàng hết hạn này trước khi tái chế không?\nB: Chắc chắn rồi — mọi giấy tờ có số tài khoản nên được cắt thành dải nhỏ trước."
+    },
+    {
+      "id": "pasv_mc_0467",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "pres_cont_passive",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Please use the side stairs today — the recreation center's rubber hallway mats ____ right now.",
+      "opts": [
+        "are scrubbed",
+        "is being scrubbed",
+        "are scrubbing",
+        "are being scrubbed"
+      ],
+      "a": "D",
+      "exp": "Hiện tại tiếp diễn bị động với dấu hiệu 'right now' và chủ ngữ số nhiều 'hallway mats' → 'are being scrubbed' (đang được chà rửa).",
+      "trans": "Hôm nay vui lòng đi cầu thang bên hông nhé — thảm cao su hành lang của trung tâm thể thao ngay lúc này đang được chà rửa.",
+      "tip": "'Stairs' (cầu thang) chỉ có 1 âm tiết /stɛrz/; âm /ɛ/ là nguyên âm nửa mở nối mượt sang /r/ và đuôi /z/."
+    },
+    {
+      "id": "pasv_mc_0468",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "negative_passive",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Greasy pizza boxes ____ in standard curbside paper bins because oil ruins clean cardboard pulp.",
+      "opts": [
+        "don't accept",
+        "isn't accepted",
+        "aren't accepted",
+        "haven't accept"
+      ],
+      "a": "C",
+      "exp": "Phủ định Hiện tại đơn bị động diễn tả quy định tái chế, chủ ngữ số nhiều 'Greasy pizza boxes' → 'aren't accepted'.",
+      "trans": "Hộp pizza dính dầu mỡ không được nhận vào thùng giấy tái chế lề đường tiêu chuẩn vì dầu làm hỏng bột giấy sạch."
+    },
+    {
+      "id": "pasv_mc_0469",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "future_passive",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "After Sunday's charity coat drive wraps up at 4 PM, two hundred gently worn parkas ____ to downtown family shelters.",
+      "opts": [
+        "will donate",
+        "will be donated",
+        "donated",
+        "are donating"
+      ],
+      "a": "B",
+      "exp": "Tương lai đơn bị động ('will be + V3') chỉ kế hoạch quyên góp sau 4 giờ chiều Chủ nhật → 'will be donated'.",
+      "trans": "Sau khi đợt quyên góp áo khoác từ thiện Chủ nhật kết thúc lúc 4 giờ chiều, hai trăm chiếc áo parka ít dùng sẽ được trao tặng cho các mái ấm gia đình ở trung tâm.",
+      "tip": "'Charity' (từ thiện) có 3 âm tiết /ˈtʃærəɾi/, nhấn âm 1; âm 't' giữa hai nguyên âm vỗ nhẹ thành /ɾ/ kiểu Mỹ."
+    },
+    {
+      "id": "pasv_mc_0470",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "passive_prep",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: How do tenants prove they paid their final water bill before moving out of the dorm annex?\nB: Every clearance receipt is signed ____ the housing coordinator on the third floor.",
+      "opts": [
+        "at",
+        "with",
+        "of",
+        "by"
+      ],
+      "a": "D",
+      "exp": "Trong câu bị động, dùng giới từ 'by' trước người/tác nhân thực hiện hành động ('the housing coordinator').",
+      "trans": "A: Người thuê chứng minh đã đóng hóa đơn nước cuối cùng thế nào trước khi dọn khỏi khu phụ ký túc xá?\nB: Mọi biên lai xác nhận đều được điều phối viên nhà ở tầng ba ký tên.",
+      "tip": "'Receipt' (biên lai) có 2 âm tiết /rɪˈsiːt/, nhấn âm 2; nhớ chữ 'p' hoàn toàn câm, không đọc /p/."
+    },
+    {
+      "id": "pasv_mc_0471",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "pres_perf_passive",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Since daybreak, clogged storm drains along Elm Avenue ____ by city crews so heavy rain won't flood the crosswalk.",
+      "opts": [
+        "cleared",
+        "has been cleared",
+        "have been cleared",
+        "were clearing"
+      ],
+      "a": "C",
+      "exp": "Hiện tại hoàn thành bị động với 'Since daybreak' và chủ ngữ số nhiều 'clogged storm drains' → 'have been cleared'.",
+      "trans": "Từ lúc rạng sáng, các cống thoát nước mưa bị tắc dọc đại lộ Elm đã được đội công nhân thành phố khơi thông để mưa lớn không gây ngập vạch sang đường.",
+      "tip": "'Been' trong câu bị động đọc gọn 1 âm tiết /bɪn/ kiểu Mỹ, không kéo dài thành nguyên âm dài /iː/."
+    },
+    {
+      "id": "pasv_mc_0472",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "modal_passive",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "In our condo lease, ceiling smoke alarms must ____ by maintenance staff every April and October.",
+      "opts": [
+        "be inspected",
+        "inspect",
+        "be inspecting",
+        "inspected"
+      ],
+      "a": "A",
+      "exp": "Bị động với 'must' ('must be + V3') → 'be inspected' (phải được kiểm tra định kỳ).",
+      "trans": "Trong hợp đồng thuê căn hộ của tụi mình, chuông báo khói gắn trần phải được nhân viên bảo trì kiểm tra vào mỗi tháng Tư và tháng Mười.",
+      "tip": "'Lease' (hợp đồng thuê nhà) chỉ có 1 âm tiết /liːs/; kéo dài nguyên âm /iː/ và kết thúc bằng âm vô thanh /s/."
+    },
+    {
+      "id": "pasv_mc_0473",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "negative_passive",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Clearance floor-model dining chairs ____ next week if buyers miss the final Saturday pickup window.",
+      "opts": [
+        "won't hold",
+        "aren't holding",
+        "won't be held",
+        "won't be hold"
+      ],
+      "a": "C",
+      "exp": "Phủ định Tương lai đơn bị động ('won't be + V3'), quá khứ phân từ của 'hold' là 'held' → 'won't be held'.",
+      "trans": "Ghế ăn hàng trưng bày xả kho sẽ không được giữ lại vào tuần sau nếu người mua lỡ khung giờ lấy hàng cuối cùng vào thứ Bảy."
+    },
+    {
+      "id": "pasv_mc_0474",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "pres_cont_passive",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Why does the hallway outside the student financial aid office smell like fresh primer?\nB: Both cinder-block walls ____ soft off-white right now before parent orientation weekend.",
+      "opts": [
+        "are repainting",
+        "is being repainted",
+        "have repainted",
+        "are being repainted"
+      ],
+      "a": "D",
+      "exp": "Hiện tại tiếp diễn bị động với 'right now' giải thích mùi sơn lót đang thoang thoảng ngay lúc nói, chủ ngữ số nhiều 'Both cinder-block walls' → 'are being repainted'.",
+      "trans": "A: Sao hành lang bên ngoài phòng hỗ trợ tài chính sinh viên lại có mùi sơn lót mới thế?\nB: Ngay lúc này cả hai bức tường gạch đang được sơn lại màu trắng ngà dịu mắt trước cuối tuần định hướng phụ huynh.",
+      "tip": "'Primer' (sơn lót) có 2 âm tiết /ˈpraɪmɚ/, nhấn âm 1; bật cụm /pr/, kéo nguyên âm đôi /aɪ/ và thả nhẹ /ɚ/."
+    },
+    {
+      "id": "pasv_mc_0475",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "be_going_to_passive",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Next Monday morning, our third-floor dryer vent duct ____ by a certified technician to lower lint fire risk.",
+      "opts": [
+        "is going to vacuum",
+        "is going to be vacuumed",
+        "are going to be vacuumed",
+        "is going be vacuumed"
+      ],
+      "a": "B",
+      "exp": "Bị động với 'be going to' cho lịch bảo trì đã chốt ('Next Monday morning'), chủ ngữ số ít 'dryer vent duct' → 'is going to be vacuumed'.",
+      "trans": "Sáng thứ Hai tuần tới, ống thông gió máy sấy tầng ba nhà mình sẽ được kỹ thuật viên có chứng chỉ hút sạch bụi để giảm nguy cơ cháy xơ vải."
+    },
+    {
+      "id": "pasv_mc_0476",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "pres_perf_passive",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Over forty paperback novels ____ to the cedar Little Free Library box outside Minh's duplex since April.",
+      "opts": [
+        "have been donated",
+        "has been donated",
+        "have donated",
+        "were donating"
+      ],
+      "a": "A",
+      "exp": "Hiện tại hoàn thành bị động với 'since April' và chủ ngữ số nhiều 'Over forty paperback novels' → 'have been donated'.",
+      "trans": "Hơn bốn mươi cuốn tiểu thuyết bìa mềm đã được quyên góp vào tủ sách cộng đồng bằng gỗ tuyết tùng trước nhà song lập của Minh từ tháng Tư.",
+      "tip": "'Cedar' (gỗ tuyết tùng) có 2 âm tiết /ˈsiːdɚ/, nhấn âm 1; kéo dài /iː/ và kết thúc bằng âm /ɚ/ cuộn lưỡi."
+    },
+    {
+      "id": "pasv_mc_0477",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "yn_passive",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: ____ the duplicate monthly software charge already been reversed on your business debit card?\nB: Yes, the credit showed up right after lunch.",
+      "opts": [
+        "Have",
+        "Did",
+        "Was",
+        "Has"
+      ],
+      "a": "D",
+      "exp": "Câu hỏi Yes/No Hiện tại hoàn thành bị động ('... already been reversed') với chủ ngữ số ít 'the duplicate monthly software charge' → dùng 'Has'.",
+      "trans": "A: Khoản phí phần mềm hằng tháng bị trừ trùng trên thẻ ghi nợ doanh nghiệp của bạn đã được hoàn hủy chưa?\nB: Rồi, tiền hoàn hiện lên ngay sau bữa trưa.",
+      "tip": "'Duplicate' (trùng lặp, tính từ) có 3 âm tiết /ˈduːplɪkət/, nhấn âm 1; âm cuối giảm nhẹ thành /kət/."
+    },
+    {
+      "id": "pasv_mc_0478",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "past_cont_passive",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "When Thao stepped out to the Chicago O'Hare rideshare curb at 7 PM, the slushy pickup lanes ____ by two municipal salt trucks.",
+      "opts": [
+        "was being cleared",
+        "were being cleared",
+        "were clearing",
+        "had clearing"
+      ],
+      "a": "B",
+      "exp": "Quá khứ tiếp diễn bị động diễn tả việc đang xảy ra lúc 7 giờ tối ('When Thao stepped out...'), chủ ngữ số nhiều 'pickup lanes' → 'were being cleared'.",
+      "trans": "Khi Thảo bước ra lề đón xe công nghệ ở sân bay O'Hare Chicago lúc 7 giờ tối, các làn đón đầy tuyết tan đang được hai xe rắc muối thành phố dọn sạch."
+    },
+    {
+      "id": "pasv_mc_0479",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "passive_prep",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "That neighborhood zero-waste cafe in Ho Chi Minh City is well known ____ its refundable stainless-steel takeout tumblers.",
+      "opts": [
+        "by",
+        "with",
+        "for",
+        "to"
+      ],
+      "a": "C",
+      "exp": "Cụm bị động cố định 'be known for + điểm nổi bật' (nổi tiếng vì điều gì) → chọn 'for'.",
+      "trans": "Quán cà phê không rác thải gần khu đó ở TP. Hồ Chí Minh rất nổi tiếng với những chiếc ly inox mang đi có hoàn tiền cọc.",
+      "tip": "'Tumblers' (ly giữ nhiệt/cốc có nắp) có 2 âm tiết /ˈtʌmblɚz/, nhấn âm 1; giữ cụm /mbl/ rõ và kết thúc bằng /ɚz/."
+    },
+    {
+      "id": "pasv_mc_0480",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "wh_passive",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "How often ____ the water-bottle refill filters along the riverside bike path swapped out during summer?",
+      "opts": [
+        "are",
+        "is",
+        "do",
+        "has"
+      ],
+      "a": "A",
+      "exp": "Câu hỏi Wh- ở Hiện tại đơn bị động ('How often') với chủ ngữ số nhiều 'filters' và V3 'swapped out' → chọn 'are'.",
+      "trans": "Các lõi lọc nước châm bình dọc đường đạp xe ven sông được thay mới bao lâu một lần vào mùa hè?"
+    },
+    {
+      "id": "pasv_mc_0481",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "pres_cont_passive",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Can I print my signed tax-deduction letter from the shared cloud folder right now?\nB: Give it ten minutes — last quarter's charity receipts ____ into one PDF by our bookkeeper.",
+      "opts": [
+        "is being compiled",
+        "are compiling",
+        "were compiled",
+        "are being compiled"
+      ],
+      "a": "D",
+      "exp": "Hiện tại tiếp diễn bị động cho hành động đang diễn ra ngay lúc này ('Give it ten minutes'), chủ ngữ số nhiều 'charity receipts' → 'are being compiled'.",
+      "trans": "A: Giờ mình in thư khấu trừ thuế đã ký từ thư mục đám mây dùng chung được không?\nB: Đợi mười phút nhé — biên lai từ thiện quý trước đang được nhân viên sổ sách gom vào một tệp PDF.",
+      "tip": "'Receipts' (các biên lai) có 2 âm tiết /rɪˈsiːts/, nhấn âm 2; chữ 'p' câm hoàn toàn, bật gọn cụm /ts/ cuối."
+    },
+    {
+      "id": "pasv_mc_0482",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "wh_passive",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Which neighborhood park volunteer ____ the annual recycling-champion plaque awarded to last Sunday?",
+      "opts": [
+        "did",
+        "were",
+        "was",
+        "has"
+      ],
+      "a": "C",
+      "exp": "Câu hỏi Wh- ở Quá khứ đơn bị động ('last Sunday') với chủ ngữ số ít 'the annual recycling-champion plaque' → chọn 'was'.",
+      "trans": "Tình nguyện viên công viên khu phố nào đã được trao bảng vinh danh quán quân tái chế thường niên Chủ nhật tuần trước?",
+      "tip": "'Plaque' (bảng vinh danh) chỉ có 1 âm tiết /plæk/; âm 'a' đọc bẹt mở /æ/ và đuôi '-que' đọc gọn /k/."
+    },
+    {
+      "id": "pasv_mc_0483",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "be_going_to_passive",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Once our relocation grant goes through, two padded wardrobe boxes and six dish barrels ____ straight to Denver by freight truck.",
+      "opts": [
+        "are going to be hauled",
+        "is going to be hauled",
+        "are going to haul",
+        "going to be hauled"
+      ],
+      "a": "A",
+      "exp": "Bị động với 'be going to' cho kế hoạch đã lên, chủ ngữ ghép số nhiều 'two padded wardrobe boxes and six dish barrels' → 'are going to be hauled'.",
+      "trans": "Ngay khi khoản hỗ trợ chuyển chỗ ở được duyệt, hai thùng tủ quần áo có đệm và sáu thùng đựng bát đĩa sẽ được xe tải hàng chở thẳng đến Denver."
+    },
+    {
+      "id": "pasv_mc_0484",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "pres_perf_passive",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Have we heard anything back about the dripping kitchen faucet we logged on the tenant portal?\nB: Good news — the worn rubber washer ____ and our landlord left a repair receipt on the counter.",
+      "opts": [
+        "have been swapped",
+        "has been swapped",
+        "was swapping",
+        "has swapped"
+      ],
+      "a": "B",
+      "exp": "Hiện tại hoàn thành bị động báo tin vừa hoàn tất (kết quả hiện tại có biên lai trên bếp), chủ ngữ số ít 'the worn rubber washer' → 'has been swapped'.",
+      "trans": "A: Tụi mình có nhận phản hồi gì về vòi bếp rỉ nước đã báo trên cổng cư dân chưa?\nB: Tin vui đây — vòng đệm cao su mòn đã được thay xong và chủ nhà để lại biên lai sửa chữa trên mặt bếp rồi.",
+      "tip": "'Faucet' (vòi nước, tiếng Anh Mỹ) có 2 âm tiết /ˈfɔːsət/, nhấn âm 1; âm 'c' trước 'e' đọc là /s/."
+    },
+    {
+      "id": "pasv_mc_0485",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "yn_passive",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "____ all twenty folding patio tables safely strapped down before Friday's outdoor block-party raffle?",
+      "opts": [
+        "Was",
+        "Did",
+        "Have",
+        "Were"
+      ],
+      "a": "D",
+      "exp": "Câu hỏi Yes/No Quá khứ đơn bị động với chủ ngữ số nhiều 'all twenty folding patio tables' và V3 'strapped down' → dùng 'Were'.",
+      "trans": "Cả hai mươi chiếc bàn gấp ngoài sân có được chằng dây an toàn trước buổi bốc thăm tiệc khu phố thứ Sáu không?"
+    },
+    {
+      "id": "pasv_mc_0486",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "past_cont_passive",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "While neighbors sipped hot cider on the porch at 10 AM, forty young oak and magnolia trees ____ along the sunny curb strip.",
+      "opts": [
+        "were planting",
+        "was being planted",
+        "were being planted",
+        "had planted"
+      ],
+      "a": "C",
+      "exp": "Quá khứ tiếp diễn bị động diễn tả hành động diễn ra song song trong quá khứ ('While neighbors sipped...'), chủ ngữ số nhiều 'forty young oak and magnolia trees' → 'were being planted'.",
+      "trans": "Trong lúc hàng xóm nhâm nhi nước táo nóng trên hiên lúc 10 giờ sáng, bốn mươi cây sồi và mộc lan non đang được trồng dọc dải đất ven lề đầy nắng.",
+      "tip": "'Porch' (hiên nhà) chỉ có 1 âm tiết /pɔːrtʃ/; uốn lưỡi cho /r/ trước khi bật mạnh âm /tʃ/ cuối."
+    },
+    {
+      "id": "pasv_mc_0487",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "pres_cont_passive",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Hang tight at the tailor counter — the cuffs on Dat's gray interview slacks ____ with matching thread right now.",
+      "opts": [
+        "is being hemmed",
+        "are hemming",
+        "are being hemmed",
+        "have hemmed"
+      ],
+      "a": "C",
+      "exp": "Hiện tại tiếp diễn bị động ('right now'), chủ ngữ số nhiều 'the cuffs' → 'are being hemmed' (đang được lên lai).",
+      "trans": "Đợi chút ở quầy thợ may nhé — gấu quần tây xám đi phỏng vấn của Đạt ngay lúc này đang được lên lai bằng chỉ cùng màu.",
+      "tip": "'Thread' (sợi chỉ) chỉ có 1 âm tiết /θrɛd/; âm /ɛ/ là nguyên âm nửa mở, đặt đầu lưỡi nhẹ giữa hai hàm răng cho /θ/."
+    },
+    {
+      "id": "pasv_mc_0488",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "wh_passive",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: I left my old laptop battery inside a zip bag for Earth Week.\nB: Where ____ household e-waste batteries collected on campus this year?",
+      "opts": [
+        "is",
+        "are",
+        "do",
+        "have"
+      ],
+      "a": "B",
+      "exp": "Câu hỏi Wh- ở Hiện tại đơn bị động với chủ ngữ số nhiều 'household e-waste batteries' và V3 'collected' → chọn 'are'.",
+      "trans": "A: Mình bỏ pin laptop cũ vào túi zip cho Tuần lễ Trái Đất rồi.\nB: Năm nay pin rác thải điện tử gia dụng được thu gom ở đâu trong khuôn viên trường thế?"
+    },
+    {
+      "id": "pasv_mc_0489",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "wh_passive",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "By whom ____ the notarized apartment lease co-signed when your younger brother moved to Boston for grad school?",
+      "opts": [
+        "was",
+        "were",
+        "did",
+        "has"
+      ],
+      "a": "A",
+      "exp": "Câu hỏi Wh- ở Quá khứ đơn bị động ('when your younger brother moved...') với chủ ngữ số ít 'the notarized apartment lease' → dùng 'was'.",
+      "trans": "Bản hợp đồng thuê căn hộ có công chứng đã được ai đồng ký khi em trai bạn chuyển tới Boston học cao học?",
+      "tip": "'Notarized' (được công chứng) có 3 âm tiết /ˈnoʊɾəraɪzd/, nhấn âm 1; âm 't' giữa hai nguyên âm vỗ nhẹ thành /ɾ/."
+    },
+    {
+      "id": "pasv_mc_0490",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "be_going_to_passive",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Before next week's food-bank pantry morning in Can Tho, five hundred reusable canvas rice bags ____ with bilingual nutrition labels.",
+      "opts": [
+        "is going to be stamped",
+        "are going to stamp",
+        "are going be stamped",
+        "are going to be stamped"
+      ],
+      "a": "D",
+      "exp": "Bị động với 'be going to', chủ ngữ số nhiều 'five hundred reusable canvas rice bags' → 'are going to be stamped'.",
+      "trans": "Trước buổi phát thực phẩm ngân hàng lương thực tuần tới ở Cần Thơ, năm trăm túi gạo vải bố tái sử dụng sẽ được đóng dấu nhãn dinh dưỡng song ngữ."
+    },
+    {
+      "id": "pasv_mc_0491",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "pres_perf_passive",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Is the community pantry still accepting unopened peanut-butter jars this week?\nB: Yes, though two full shelves ____ neatly since Tuesday by high school volunteers.",
+      "opts": [
+        "has been organized",
+        "have been organized",
+        "have organized",
+        "were organizing"
+      ],
+      "a": "B",
+      "exp": "Hiện tại hoàn thành bị động với 'since Tuesday' và chủ ngữ số nhiều 'two full shelves' → 'have been organized'.",
+      "trans": "A: Kho thực phẩm cộng đồng tuần này vẫn nhận hũ bơ đậu phộng chưa khui chứ?\nB: Vẫn nhận, dù hai kệ đầy đã được các tình nguyện viên cấp ba sắp xếp gọn gàng từ thứ Ba rồi.",
+      "tip": "'Shelves' (các cái kệ) chỉ có 1 âm tiết /ʃɛlvz/; âm /ɛ/ là nguyên âm nửa mở, nối chắc cụm hữu thanh cuối /lvz/."
+    },
+    {
+      "id": "pasv_mc_0492",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "yn_passive",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "____ the historic neighborhood plaza's brick crosswalks be repainted before the city's centennial ribbon-cutting ceremony?",
+      "opts": [
+        "Are",
+        "Have",
+        "Do",
+        "Will"
+      ],
+      "a": "D",
+      "exp": "Câu hỏi Yes/No Tương lai đơn bị động với 'be repainted' nguyên thể → cần trợ động từ 'Will'.",
+      "trans": "Các vạch sang đường lát gạch ở quảng trường khu phố lịch sử có được sơn lại trước lễ cắt băng kỷ niệm 100 năm thành phố không?",
+      "tip": "'Plaza's' (của quảng trường) có 2 âm tiết /ˈplɑːzəz/, nhấn âm 1; dùng âm /ɑː/ rộng kiểu Mỹ."
+    },
+    {
+      "id": "pasv_mc_0493",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "past_cont_passive",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "When I biked past the fire station during Friday's safety fair, residents' expired kitchen extinguishers ____ for free at the curb.",
+      "opts": [
+        "were being recharged",
+        "was being recharged",
+        "were recharging",
+        "had recharged"
+      ],
+      "a": "A",
+      "exp": "Quá khứ tiếp diễn bị động ('When I biked past...'), chủ ngữ số nhiều 'extinguishers' → 'were being recharged' (đang được nạp lại bình).",
+      "trans": "Khi mình đạp xe ngang trạm cứu hỏa trong hội chợ an toàn thứ Sáu, bình chữa cháy nhà bếp hết hạn của cư dân đang được nạp lại miễn phí ngay lề đường."
+    },
+    {
+      "id": "pasv_mc_0494",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "past_perf_passive",
+      "context": "daily_life",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Before the escrow officer handed over the brass front-door keys, every basement utility meter ____ and photographed for our file.",
+      "opts": [
+        "has been recorded",
+        "had recorded",
+        "had been recorded",
+        "was recording"
+      ],
+      "a": "C",
+      "exp": "Quá khứ hoàn thành bị động ('had been + V3') diễn tả việc ghi nhận đồng hồ điện nước hoàn tất trước mốc quá khứ 'handed over the brass front-door keys'.",
+      "trans": "Trước khi nhân viên ký quỹ trao chùm chìa khóa cửa trước bằng đồng, mọi đồng hồ điện nước tầng hầm đã được ghi số và chụp ảnh lưu hồ sơ.",
+      "tip": "'Escrow' (tài khoản/dịch vụ ký quỹ) có 2 âm tiết /ˈɛskroʊ/, nhấn âm 1; âm /ɛ/ là nguyên âm nửa mở, kết thúc bằng /oʊ/."
+    },
+    {
+      "id": "pasv_mc_0495",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "get_passive",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Were you stuck paying that unexpected fifty-dollar annual card renewal fee?\nB: Nope — it ____ within five minutes after I spoke politely with the retention specialist.",
+      "opts": [
+        "got waive",
+        "got waived",
+        "was waiving",
+        "got waiving"
+      ],
+      "a": "B",
+      "exp": "Bị động với 'get' ('got + V3') trong văn nói tự nhiên diễn tả kết quả nhận được trong quá khứ → 'got waived' (được miễn phí).",
+      "trans": "A: Bạn có bị kẹt phải đóng khoản phí gia hạn thẻ thường niên 50 đô bất ngờ đó không?\nB: Không — khoản đó được miễn trong vòng năm phút sau khi mình nói chuyện lịch sự với chuyên viên chăm sóc giữ chân khách hàng.",
+      "tip": "'Waived' (được miễn) chỉ có 1 âm tiết /weɪvd/; giữ nguyên âm đôi /eɪ/ và bật gọn cụm hữu thanh cuối /vd/."
+    },
+    {
+      "id": "pasv_mc_0496",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "intransitive_trap",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Although the neighborhood's wooden fence was inspected right before midnight, a sudden sleet squall ____ over Lake Michigan around 2 AM.",
+      "opts": [
+        "occurred",
+        "was occurred",
+        "had been occurred",
+        "got occurred"
+      ],
+      "a": "A",
+      "exp": "'Occur' (xảy ra) là nội động từ thuần túy, KHÔNG BAO GIỜ chia bị động ('was/had been/got occurred' đều sai) → chọn chủ động 'occurred'.",
+      "trans": "Dù hàng rào gỗ khu phố đã được kiểm tra ngay trước nửa đêm, một trận mưa tuyết đột ngột đã xảy ra trên hồ Michigan khoảng 2 giờ sáng.",
+      "tip": "'Occurred' (đã xảy ra) có 2 âm tiết /əˈkɜːrd/, nhấn âm 2; kéo nguyên âm rhotic /ɜːr/ rồi chạm gọn đuôi /d/."
+    },
+    {
+      "id": "pasv_mc_0497",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "past_perf_passive",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Did customs hold up your family's shipped moving boxes when you flew back to Hanoi?\nB: Fortunately not — all customs forms ____ and notarized two weeks before departure.",
+      "opts": [
+        "had been verified",
+        "have been verified",
+        "had verified",
+        "were verifying"
+      ],
+      "a": "A",
+      "exp": "Quá khứ hoàn thành bị động ('had been + V3') diễn tả việc xác minh giấy tờ hoàn tất hai tuần trước mốc quá khứ 'before departure / when you flew back'.",
+      "trans": "A: Hải quan có giữ mấy thùng đồ chuyển nhà gửi vận chuyển của gia đình bạn khi bạn bay về Hà Nội không?\nB: May là không — toàn bộ tờ khai hải quan đã được xác minh và công chứng hai tuần trước khi khởi hành.",
+      "tip": "'Verified' (được xác minh) có 3 âm tiết /ˈvɛrəfaɪd/, nhấn âm 1; âm /ɛ/ là nguyên âm nửa mở nối liền âm /r/."
+    },
+    {
+      "id": "pasv_mc_0498",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "get_passive",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Because two renters submitted identical apartment unit numbers on the utility site, Quynh's autopay discount accidentally ____ for one billing cycle.",
+      "opts": [
+        "got cancel",
+        "was canceling",
+        "got canceling",
+        "got canceled"
+      ],
+      "a": "D",
+      "exp": "Bị động với 'get' ('got + V3') diễn tả sự cố ngoài ý muốn trong quá khứ → 'got canceled' (bị hủy nhầm, chính tả tiếng Anh Mỹ một chữ 'l').",
+      "trans": "Vì hai người thuê nhập trùng số căn hộ trên trang điện nước, mức giảm giá thanh toán tự động của Quỳnh vô tình bị hủy mất một chu kỳ hóa đơn."
+    },
+    {
+      "id": "pasv_mc_0499",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "intransitive_trap",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Once our student co-op sealed the damp basement crawlspace and installed fresh insulation, the musty basement odor completely ____ within a week.",
+      "opts": [
+        "was vanished",
+        "got vanished",
+        "vanished",
+        "had been vanished"
+      ],
+      "a": "C",
+      "exp": "'Vanish' (biến mất) là nội động từ, KHÔNG có thể bị động ('was/got/had been vanished' đều sai) → chọn chủ động 'vanished'.",
+      "trans": "Sau khi hợp tác xã sinh viên bịt kín khoang hầm thấp bị ẩm và lắp lớp cách nhiệt mới, mùi ẩm mốc tầng hầm biến mất hoàn toàn trong vòng một tuần.",
+      "tip": "'Odor' (mùi, chính tả Mỹ) có 2 âm tiết /ˈoʊdɚ/, nhấn âm 1; kết thúc nhẹ bằng âm /ɚ/ cuộn lưỡi."
+    },
+    {
+      "id": "pasv_mc_0500",
+      "type": "mc",
+      "tag": "passive",
+      "subskill": "get_passive",
+      "context": "family_friends",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: How did your parents celebrate paying off their twenty-year home mortgage last Friday?\nB: They cooked pho at home right after the final payoff deed ____ at the county clerk's office!",
+      "opts": [
+        "got stamp",
+        "got stamped",
+        "got stamping",
+        "was stamping"
+      ],
+      "a": "B",
+      "exp": "Bị động với 'get' ('got + V3') diễn tả cột mốc hoàn tất trong quá khứ giao tiếp tự nhiên → 'got stamped' (được đóng dấu xác nhận).",
+      "trans": "A: Bố mẹ bạn ăn mừng việc trả hết khoản vay thế chấp nhà 20 năm thứ Sáu tuần trước thế nào?\nB: Bố mẹ nấu phở ở nhà ngay sau khi giấy xác nhận tất toán cuối cùng được đóng dấu tại văn phòng lục sự quận!",
+      "tip": "'Mortgage' (khoản vay thế chấp) có 2 âm tiết /ˈmɔːrɡɪdʒ/, nhấn âm 1; nhớ chữ 't' hoàn toàn câm, đuôi bật /dʒ/."
     }
   ]
 }
