@@ -1753,6 +1753,8 @@ function syncTopicSelectionInPlace({ syncSummary = true } = {}) {
     const selectedInCat = catTopics.filter((t) => selectedSet.has(t.id)).length;
     const allSelectedInCat = selectedInCat === catTopics.length && catTopics.length > 0;
 
+    section.classList.toggle('has-selected', selectedInCat > 0);
+
     const pill = section.querySelector('.cat-count-pill');
     if (pill) {
       pill.textContent = `${selectedInCat}/${catTopics.length}`;
@@ -1760,7 +1762,16 @@ function syncTopicSelectionInPlace({ syncSummary = true } = {}) {
     }
     const toggleBtn = section.querySelector('[data-action="toggle-category"]');
     if (toggleBtn) {
-      toggleBtn.textContent = allSelectedInCat ? 'Bỏ chọn nhóm' : 'Chọn cả nhóm';
+      toggleBtn.classList.toggle('is-all-selected', allSelectedInCat);
+      toggleBtn.removeAttribute('aria-label');
+      const fullLabel = toggleBtn.querySelector('.cat-select-label-full');
+      const shortLabel = toggleBtn.querySelector('.cat-select-label-short');
+      if (fullLabel || shortLabel) {
+        if (fullLabel) fullLabel.textContent = allSelectedInCat ? 'Bỏ cả nhóm' : 'Chọn cả nhóm';
+        if (shortLabel) shortLabel.textContent = allSelectedInCat ? 'Bỏ hết' : 'Chọn hết';
+      } else {
+        toggleBtn.textContent = allSelectedInCat ? 'Bỏ cả nhóm' : 'Chọn cả nhóm';
+      }
     }
   });
 

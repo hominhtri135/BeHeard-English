@@ -270,7 +270,7 @@ export function renderTopicsByCategory(
     const gridId = `cat-grid-${cat.id}`;
 
     const section = document.createElement('div');
-    section.className = `topic-category ${isOpen ? 'is-open' : 'is-collapsed'}`;
+    section.className = `topic-category ${isOpen ? 'is-open' : 'is-collapsed'}${selectedInCat > 0 ? ' has-selected' : ''}`;
     section.setAttribute('data-category', cat.id);
     section.innerHTML = `
       <div class="topic-cat-header ${isOpen ? 'is-open' : 'is-collapsed'}">
@@ -282,7 +282,7 @@ export function renderTopicsByCategory(
           aria-expanded="${isOpen ? 'true' : 'false'}"
           aria-controls="${escapeHtml(gridId)}"
         >
-          <span class="cat-chevron" aria-hidden="true">${icon('chevron-down', { size: 16 })}</span>
+          <span class="cat-chevron" aria-hidden="true">${icon('chevron-down', { size: 15 })}</span>
           <span class="cat-icon" aria-hidden="true">${categoryIcon(cat.id, { size: 15 })}</span>
           <span class="cat-name-vi">${escapeHtml(cat.nameVi)}</span>
           <span class="cat-name-en">${escapeHtml(cat.name)}</span>
@@ -290,10 +290,16 @@ export function renderTopicsByCategory(
         </button>
         <button
           type="button"
-          class="btn-link-sm"
+          class="btn-link-sm ${allSelectedInCat ? 'is-all-selected' : ''}"
           data-action="toggle-category"
           data-category="${escapeHtml(cat.id)}"
-        >${allSelectedInCat ? 'Bỏ chọn nhóm' : 'Chọn cả nhóm'}</button>
+        >
+          <span class="cat-select-chip">
+            <span class="cat-select-label-full">${allSelectedInCat ? 'Bỏ cả nhóm' : 'Chọn cả nhóm'}</span>
+            <span class="cat-select-label-short">${allSelectedInCat ? 'Bỏ hết' : 'Chọn hết'}</span>
+          </span>
+          <span class="sr-only"> ${escapeHtml(cat.nameVi)}</span>
+        </button>
       </div>
       <div id="${escapeHtml(gridId)}" class="topic-grid-collapse ${isOpen ? 'is-open' : ''}" ${isOpen ? '' : 'inert'}>
         <div class="topic-grid-inner">
