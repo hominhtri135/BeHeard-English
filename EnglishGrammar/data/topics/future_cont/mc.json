@@ -6839,6 +6839,989 @@
       "a": "A",
       "exp": "'Recognize' (nhận ra — tiếng Anh Mỹ viết '-ize') là động từ trạng thái nhận thức, không chia tiếp diễn cho khoảnh khắc nhận diện ('will still be recognizing' sai). Dùng 'will still recognize' với 'still' nằm giữa 'will' và động từ chính.",
       "trans": "Ngay cả nhiều tháng sau khi giải chạy vui trong khu phố khép lại, mấy chú chó địa phương đi dạo trong công viên vẫn sẽ nhận ra tiếng còi đồng vui tai của người dẫn chương trình."
+    },
+    {
+      "id": "fc_mc_0351",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "point_in_time",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "At 7:10 AM tomorrow, I ____ my navy blazer before heading to the campus internship fair.",
+      "opts": [
+        "will steaming",
+        "will be steam",
+        "will be steaming",
+        "was steaming"
+      ],
+      "a": "C",
+      "exp": "Mốc giờ cụ thể trong tương lai ('At 7:10 AM tomorrow') dùng thì tương lai tiếp diễn 'will be + V-ing' ('will be steaming'). Không bỏ 'be', không dùng động từ nguyên mẫu sau 'will be', và không chia quá khứ 'was'.",
+      "trans": "Lúc 7 giờ 10 sáng mai, mình sẽ đang là hơi chiếc áo blazer xanh đậm trước khi đi hội chợ thực tập ở trường.",
+      "tip": "Từ 'blazer' (áo khoác vest kiểu trẻ trung) gồm 2 âm tiết, nhấn âm đầu: /ˈbleɪzər/ (kéo rõ nguyên âm đôi /eɪ/ và uốn lưỡi /ər/ ở cuối)."
+    },
+    {
+      "id": "fc_mc_0352",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "yn_question",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: ____ your cousin Khoa set up his dorm desk at 11 AM Saturday?\nB: Yeah, we're bringing a cordless drill and two extra shelves.",
+      "opts": [
+        "Will you be helping",
+        "Do you be helping",
+        "Will you helping",
+        "Were you helping"
+      ],
+      "a": "A",
+      "exp": "Câu hỏi Yes/No ở thì tương lai tiếp diễn có dạng 'Will + S + be + V-ing...?' → 'Will you be helping'. Không dùng trợ động từ 'do', không thiếu 'be', và không chia quá khứ 'were' cho mốc thứ Bảy tới.",
+      "trans": "A: Lúc 11 giờ sáng thứ Bảy bạn sẽ đang giúp em họ Khoa lắp bàn học ký túc xá à?\nB: Ừ, bọn mình mang theo máy khoan không dây với hai tấm kệ thêm.",
+      "tip": "Từ 'cordless' (không dây) gồm 2 âm tiết, nhấn âm đầu: /ˈkɔːrdləs/ (uốn lưỡi /r/ rõ trước /d/ theo giọng Mỹ)."
+    },
+    {
+      "id": "fc_mc_0353",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "negative_form",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "After 9 PM tonight, the campus library cafe ____ iced espresso because finals cleaning starts early.",
+      "opts": [
+        "won't pouring",
+        "doesn't be pouring",
+        "won't be pour",
+        "won't be pouring"
+      ],
+      "a": "D",
+      "exp": "Phủ định thì tương lai tiếp diễn dùng 'won't be + V-ing' ('won't be pouring'). Không bỏ 'be', không dùng 'doesn't be', và phải chia '-ing' cho động từ 'pour'.",
+      "trans": "Sau 9 giờ tối nay, quán cà phê thư viện trường sẽ không pha espresso đá nữa vì ca dọn dẹp tuần thi cuối kỳ bắt đầu sớm.",
+      "tip": "Từ 'espresso' (cà phê espresso) gồm 3 âm tiết, nhấn âm hai: /ɛˈsprɛsoʊ/ (dùng âm /s/, không đọc thành 'ex-', giữ rõ nguyên âm /ɛ/)."
+    },
+    {
+      "id": "fc_mc_0354",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "wh_question",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Which mentor ____ our online resume clinic at 3 PM Thursday?",
+      "opts": [
+        "will leading",
+        "will be leading",
+        "does be leading",
+        "will been leading"
+      ],
+      "a": "B",
+      "exp": "Khi 'Which mentor' làm chủ ngữ câu hỏi, theo sau là 'will be + V-ing' ('will be leading'). Không bỏ 'be', không dùng 'does be', và không thay 'be' bằng 'been'.",
+      "trans": "Người cố vấn nào sẽ đang dẫn dắt buổi sửa sơ yếu lý lịch trực tuyến của tụi mình lúc 3 giờ chiều thứ Năm?",
+      "tip": "Từ 'resume' (sơ yếu lý lịch) gồm 3 âm tiết, nhấn âm đầu: /ˈrɛzəˌmeɪ/ (giữ nguyên âm /ɛ/ ở âm đầu và kết thúc bằng /eɪ/)."
+    },
+    {
+      "id": "fc_mc_0355",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "wh_question",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Where ____ for your organic chemistry quiz at 4 PM tomorrow?\nB: Probably in the quiet cubicle row on the fourth floor.",
+      "opts": [
+        "you will be reviewing",
+        "will you reviewing",
+        "will you be reviewing",
+        "will be you reviewing"
+      ],
+      "a": "C",
+      "exp": "Câu hỏi Wh- ở thì tương lai tiếp diễn đảo 'will' lên trước chủ ngữ: 'Wh- + will + S + be + V-ing...?' → 'will you be reviewing'. Không giữ trật tự 'you will', không bỏ 'be', và không đảo cả 'be' trước 'you'.",
+      "trans": "A: Lúc 4 giờ chiều mai cậu sẽ đang ôn bài kiểm tra hóa hữu cơ ở đâu?\nB: Chắc ở dãy bàn ngăn yên tĩnh trên tầng bốn.",
+      "tip": "Từ 'chemistry' (hóa học) gồm 3 âm tiết, nhấn âm đầu: /ˈkɛmɪstri/ (chữ 'ch' đọc /k/, nguyên âm đầu là /ɛ/)."
+    },
+    {
+      "id": "fc_mc_0356",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "expected_routine",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Every weekday this fall, the blue campus shuttle ____ nursing majors off directly at the downtown clinic.",
+      "opts": [
+        "will dropping",
+        "will be drop",
+        "was dropping",
+        "will be dropping"
+      ],
+      "a": "D",
+      "exp": "Lịch trình định kỳ dự kiến diễn ra trong học kỳ mùa thu dùng 'will be + V-ing'. Động từ 1 âm tiết 'drop' gấp đôi phụ âm cuối 'p' → 'will be dropping'.",
+      "trans": "Mỗi ngày trong tuần vào mùa thu này, tuyến xe trung chuyển màu xanh của trường sẽ đều đặn đưa sinh viên điều dưỡng thẳng tới phòng khám trung tâm."
+    },
+    {
+      "id": "fc_mc_0357",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "polite_inquiry",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: ____ by the campus bookstore before noon?\nB: Sure will! Do you need me to grab a blue exam booklet for you?",
+      "opts": [
+        "Will you be stopping",
+        "Will you stopping",
+        "Did you be stopping",
+        "Will be you stopping"
+      ],
+      "a": "A",
+      "exp": "Để hỏi lịch sự xem bạn học có tiện ghé hiệu sách trường không, tiếng Anh Mỹ rất hay dùng 'Will you be + V-ing...?' ('Will you be stopping'). Nhớ gấp đôi 'p' ở 'stop' → 'stopping'.",
+      "trans": "A: Trước trưa cậu sẽ ghé qua hiệu sách của trường chứ?\nB: Chắc chắn rồi! Cậu có cần mình mua hộ quyển giấy thi màu xanh không?",
+      "tip": "Từ 'booklet' (sổ tay mỏng / tập giấy thi) gồm 2 âm tiết, nhấn âm đầu: /ˈbʊklət/ (dùng nguyên âm ngắn /ʊ/, không kéo dài thành /uː/)."
+    },
+    {
+      "id": "fc_mc_0358",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "point_in_time",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "This time tomorrow afternoon, our intramural squad ____ warm-up passes before the soccer game.",
+      "opts": [
+        "will trading",
+        "will be trading",
+        "will be trade",
+        "were trading"
+      ],
+      "a": "B",
+      "exp": "Cụm 'This time tomorrow afternoon' báo hiệu hành động đang diễn ra ở tương lai → 'will be + V-ing'. Bỏ 'e' câm ở 'trade' → 'will be trading'.",
+      "trans": "Giờ này chiều mai, đội nội bộ trường mình sẽ đang chuyền bóng khởi động trước trận đá bóng.",
+      "tip": "Từ 'soccer' (bóng đá — Anh Mỹ) gồm 2 âm tiết, nhấn âm đầu: /ˈsɑːkər/ (mở miệng /ɑː/ và uốn lưỡi /ər/ ở cuối)."
+    },
+    {
+      "id": "fc_mc_0359",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "negative_form",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "If steady rain hits campus Sunday morning, seniors ____ graduation rehearsal photos on the lawn.",
+      "opts": [
+        "won't taking",
+        "don't be taking",
+        "won't been taking",
+        "won't be taking"
+      ],
+      "a": "D",
+      "exp": "Phủ định thì tương lai tiếp diễn dùng 'won't be + V-ing' ('won't be taking', bỏ 'e' câm ở 'take'). Không thiếu 'be', không dùng 'don't be', và không dùng 'been'.",
+      "trans": "Nếu trời mưa rả rích ở khuôn viên trường sáng Chủ nhật, sinh viên năm cuối sẽ không chụp ảnh tổng duyệt lễ tốt nghiệp trên bãi cỏ đâu.",
+      "tip": "Từ 'rehearsal' (buổi tổng duyệt) gồm 3 âm tiết, nhấn âm hai: /rɪˈhɜːrsəl/ (uốn lưỡi nguyên âm /ɜːr/ rõ ở âm giữa)."
+    },
+    {
+      "id": "fc_mc_0360",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "yn_question",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: ____ at the campus radio booth during tonight's midterms countdown?\nB: Yes, Linh and I have the 10 PM indie rock slot.",
+      "opts": [
+        "Are you be hosting",
+        "Will you hosting",
+        "Will you be hosting",
+        "Will you be host"
+      ],
+      "a": "C",
+      "exp": "Câu hỏi Yes/No tương lai tiếp diễn dùng 'Will + S + be + V-ing...?' → 'Will you be hosting'. Không dùng 'Are you be', không bỏ 'be', và không giữ nguyên mẫu 'host'.",
+      "trans": "A: Cậu sẽ đang dẫn chương trình ở phòng phát thanh trường trong buổi đếm ngược giữa kỳ tối nay à?\nB: Ừ, Linh và mình phụ trách khung giờ nhạc indie rock lúc 10 giờ tối."
+    },
+    {
+      "id": "fc_mc_0361",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "point_in_time",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Right at 8:15 AM tomorrow, Trang ____ highlighters and sticky tabs into her backpack.",
+      "opts": [
+        "will zipping",
+        "will be zipping",
+        "will be zip",
+        "will been zipping"
+      ],
+      "a": "B",
+      "exp": "Hành động đang diễn ra đúng 8:15 sáng mai dùng 'will be + V-ing'. Động từ 1 âm tiết 'zip' gấp đôi 'p' → 'will be zipping'.",
+      "trans": "Đúng 8 giờ 15 sáng mai, Trang sẽ đang kéo khóa cất bút nhớ dòng và giấy đánh dấu trang vào ba lô."
+    },
+    {
+      "id": "fc_mc_0362",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "polite_inquiry",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "____ Dad's gray sedan to your downtown career interview tomorrow afternoon?",
+      "opts": [
+        "Will you driving",
+        "Do you be driving",
+        "Will be you driving",
+        "Will you be driving"
+      ],
+      "a": "D",
+      "exp": "Câu hỏi lịch sự về kế hoạch đi lại của người thân dùng 'Will + S + be + V-ing...?' → 'Will you be driving' (bỏ 'e' câm ở 'drive').",
+      "trans": "Chiều mai anh sẽ lái chiếc xe sedan màu xám của bố đi phỏng vấn xin việc ở trung tâm chứ?",
+      "tip": "Từ 'sedan' (xe hơi 4 cửa) gồm 2 âm tiết, nhấn âm hai: /səˈdæn/ (âm đầu lướt nhẹ /ə/, âm hai mở miệng /æ/)."
+    },
+    {
+      "id": "fc_mc_0363",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "expected_routine",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Any free snacks during Friday's thesis study marathon?\nB: Yep, the student union ____ warm chocolate chip cookies all afternoon.",
+      "opts": [
+        "will be handing out",
+        "will handing out",
+        "will be hand out",
+        "was handing out"
+      ],
+      "a": "A",
+      "exp": "Hoạt động diễn ra liên tục suốt buổi chiều theo kế hoạch dùng 'will be + V-ing' ('will be handing out'). Không bỏ 'be', không dùng 'hand' nguyên mẫu, và không chia quá khứ 'was'.",
+      "trans": "A: Buổi cày luận văn chiều thứ Sáu có đồ ăn nhẹ miễn phí không?\nB: Có chứ, hội sinh viên sẽ phát bánh quy sô-cô-la chip ấm suốt buổi chiều."
+    },
+    {
+      "id": "fc_mc_0364",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "negative_form",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Don't ping Professor Miller on Slack between two and four tomorrow—he ____ messages during student interviews.",
+      "opts": [
+        "won't answering",
+        "isn't be answering",
+        "won't be answering",
+        "won't be answer"
+      ],
+      "a": "C",
+      "exp": "Phủ định tương lai tiếp diễn dùng 'won't be + V-ing' ('won't be answering') cho khoảng giờ xác định 'between two and four tomorrow'.",
+      "trans": "Đừng nhắn Slack cho Giáo sư Miller từ hai đến bốn giờ chiều mai—thầy sẽ không trả lời tin nhắn trong lúc phỏng vấn sinh viên đâu.",
+      "tip": "Từ 'professor' (giáo sư) gồm 3 âm tiết, nhấn âm hai: /prəˈfɛsər/ (giữ rõ nguyên âm /ɛ/ ở âm nhấn và uốn lưỡi /ər/ ở cuối)."
+    },
+    {
+      "id": "fc_mc_0365",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "wh_question",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "What lab station ____ at 10:30 AM tomorrow during the physics practical?",
+      "opts": [
+        "Devon will be using",
+        "will Devon be using",
+        "will Devon using",
+        "does Devon be using"
+      ],
+      "a": "B",
+      "exp": "Câu hỏi Wh- có chủ ngữ 'Devon' cần đảo 'will' lên trước: 'will Devon be using' (bỏ 'e' câm ở 'use'). Không dùng trật tự khẳng định và không bỏ 'be'.",
+      "trans": "Lúc 10 giờ 30 sáng mai trong bài thi thực hành vật lý, Devon sẽ đang dùng bàn thí nghiệm nào?",
+      "tip": "Từ 'physics' (vật lý học) gồm 2 âm tiết, nhấn âm đầu: /ˈfɪzɪks/ (âm 's' đầu rung thành /z/, âm 's' cuối vô thanh /s/)."
+    },
+    {
+      "id": "fc_mc_0366",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "wh_question",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: Which terminal ____ through tomorrow morning on your way to the Boston fellowship?\nB: Terminal C—my shuttle drops me off right by Gate 14.",
+      "opts": [
+        "will you be flying",
+        "you will be flying",
+        "will you flying",
+        "will you be fly"
+      ],
+      "a": "A",
+      "exp": "Đảo trợ động từ 'will' trước chủ ngữ 'you' theo công thức 'Wh- + will + S + be + V-ing...?' → 'will you be flying'.",
+      "trans": "A: Sáng mai cậu sẽ bay qua nhà ga nào trên đường đi nhận học bổng ở Boston?\nB: Nhà ga C—xe trung chuyển trả mình ngay gần Cổng 14.",
+      "tip": "Từ 'terminal' (nhà ga sân bay) gồm 3 âm tiết, nhấn âm đầu: /ˈtɜːrmənəl/ (uốn lưỡi nguyên âm /ɜːr/ ở âm đầu)."
+    },
+    {
+      "id": "fc_mc_0367",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "when_clause",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "When the textbook rental counter ____ at nine tomorrow, a dozen sophomores will already be waiting outside.",
+      "opts": [
+        "will open",
+        "will be opening",
+        "opened",
+        "opens"
+      ],
+      "a": "D",
+      "exp": "Trong mệnh đề thời gian bắt đầu bằng 'when' nói về tương lai, KHÔNG dùng 'will' — chia thì hiện tại đơn. Chủ ngữ số ít 'the textbook rental counter' → 'opens'.",
+      "trans": "Khi quầy thuê giáo trình mở cửa lúc chín giờ sáng mai, khoảng chục sinh viên năm hai đã đứng chờ sẵn bên ngoài rồi.",
+      "tip": "Từ 'textbook' (sách giáo trình) gồm 2 âm tiết, nhấn âm đầu: /ˈtɛkstˌbʊk/ (giữ rõ nguyên âm /ɛ/ và cụm phụ âm /kst/)."
+    },
+    {
+      "id": "fc_mc_0368",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "yn_question",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: ____ laps at the rec center pool before tomorrow's economics lecture?\nB: Yeah, a quick thirty-minute swim wakes me right up.",
+      "opts": [
+        "Will you swimming",
+        "Did you be swimming",
+        "Will you be swimming",
+        "Will you be swim"
+      ],
+      "a": "C",
+      "exp": "Câu hỏi Yes/No tương lai tiếp diễn dùng 'Will + S + be + V-ing...?'. Động từ 'swim' gấp đôi 'm' → 'Will you be swimming'.",
+      "trans": "A: Cậu sẽ đang bơi vài vòng ở hồ bơi trung tâm thể thao trước bài giảng kinh tế sáng mai à?\nB: Ừ, bơi nhanh ba mươi phút giúp mình tỉnh táo hẳn."
+    },
+    {
+      "id": "fc_mc_0369",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "point_in_time",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "At 2 PM Saturday, if the breeze stays mild, our watercolor class ____ maple trees near the clock tower.",
+      "opts": [
+        "will be sketching",
+        "will sketching",
+        "will be sketch",
+        "was sketching"
+      ],
+      "a": "A",
+      "exp": "Diễn tả hành động đang diễn ra tại 'At 2 PM Saturday', dùng 'will be + V-ing' ('will be sketching'). Không bỏ 'be', không giữ nguyên mẫu 'sketch', và không chia quá khứ 'was'.",
+      "trans": "Lúc 2 giờ chiều thứ Bảy, nếu gió vẫn dịu nhẹ, lớp màu nước của tụi mình sẽ đang phác họa mấy cây phong gần tháp đồng hồ."
+    },
+    {
+      "id": "fc_mc_0370",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "negative_form",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "Next Thursday night, our campus theater club ____ new flyers because every seat is already sold out.",
+      "opts": [
+        "won't printing",
+        "doesn't be printing",
+        "won't be print",
+        "won't be printing"
+      ],
+      "a": "D",
+      "exp": "Phủ định thì tương lai tiếp diễn có cấu trúc 'won't be + V-ing' → 'won't be printing'. Không bỏ 'be' và không dùng 'doesn't be'.",
+      "trans": "Tối thứ Năm tới, câu lạc bộ kịch của trường sẽ không in thêm tờ rơi nữa vì mọi ghế đã bán hết sạch rồi.",
+      "tip": "Từ 'flyers' (tờ rơi — chính tả chuẩn Anh Mỹ) gồm 2 âm tiết, nhấn âm đầu: /ˈflaɪərz/ (lướt từ /aɪ/ sang /ər/ uốn lưỡi)."
+    },
+    {
+      "id": "fc_mc_0371",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "while_parallel",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "While Minh irons his white dress shirt tonight, his roommate ____ flashcard decks for Spanish.",
+      "opts": [
+        "will sorting",
+        "will be sort",
+        "was sorting",
+        "will be sorting"
+      ],
+      "a": "D",
+      "exp": "Hai hành động diễn ra song song tối nay: mệnh đề 'while' chia hiện tại đơn ('irons'), mệnh đề chính dùng tương lai tiếp diễn 'will be + V-ing' ('will be sorting').",
+      "trans": "Trong lúc Minh ủi chiếc áo sơ mi trắng tối nay, bạn cùng phòng của cậu ấy sẽ đang phân loại bộ thẻ ghi nhớ tiếng Tây Ban Nha."
+    },
+    {
+      "id": "fc_mc_0372",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "polite_inquiry",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "A: ____ past Mom's pharmacy on your way back from your night seminar?\nB: Yes, I can pick up her prescription around 8:30.",
+      "opts": [
+        "Will you heading",
+        "Will you be heading",
+        "Do you be heading",
+        "Will be you heading"
+      ],
+      "a": "B",
+      "exp": "Hỏi lịch sự về lộ trình sẵn có của người khác dùng 'Will you be + V-ing...?' ('Will you be heading'). Giữ đúng trật tự đảo ngữ và không bỏ 'be'.",
+      "trans": "A: Trên đường từ buổi hội thảo tối về, em sẽ đi ngang hiệu thuốc của mẹ chứ?\nB: Có ạ, em ghé lấy đơn thuốc cho mẹ tầm 8 giờ rưỡi được.",
+      "tip": "Từ 'seminar' (buổi học thảo luận chuyên đề) gồm 3 âm tiết, nhấn âm đầu: /ˈsɛməˌnɑːr/ (nguyên âm đầu /ɛ/, kết thúc bằng /ɑːr/ uốn lưỡi)."
+    },
+    {
+      "id": "fc_mc_0373",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "expected_routine",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "q": "All during finals week, the main dining hall ____ hot chicken noodle soup past midnight.",
+      "opts": [
+        "will ladling",
+        "will be ladle",
+        "will be ladling",
+        "did ladle"
+      ],
+      "a": "C",
+      "exp": "Lịch phục vụ dự kiến diễn ra xuyên suốt tuần thi dùng 'will be + V-ing'. Bỏ 'e' câm ở 'ladle' → 'will be ladling'.",
+      "trans": "Suốt cả tuần thi cuối kỳ, nhà ăn chính của trường sẽ múc phục vụ súp gà mì nóng quá nửa đêm."
+    },
+    {
+      "id": "fc_mc_0374",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "wh_question",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "How many remote interns ____ the cybersecurity orientation call at 11 AM Monday?",
+      "opts": [
+        "will be joining",
+        "will joining",
+        "will been joining",
+        "does be joining"
+      ],
+      "a": "A",
+      "exp": "Cụm 'How many remote interns' làm chủ ngữ nên theo sau trực tiếp là 'will be + V-ing' ('will be joining'). Không bỏ 'be' và không dùng 'been'.",
+      "trans": "Sẽ có bao nhiêu thực tập sinh làm từ xa đang tham gia buổi định hướng an ninh mạng lúc 11 giờ sáng thứ Hai?",
+      "tip": "Từ 'orientation' (buổi định hướng) gồm 5 âm tiết, nhấn âm bốn: /ˌɔːriɛnˈteɪʃən/ (kéo rõ /eɪ/ ở âm nhấn '-ta-')."
+    },
+    {
+      "id": "fc_mc_0375",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "yn_question",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: ____ the midterm essays in the faculty lounge at 2 PM Wednesday?\nB: No, she reserved an office down the hall so nobody interrupts her.",
+      "opts": [
+        "Will grading Dr. Okafor",
+        "Does Dr. Okafor be grading",
+        "Will Dr. Okafor grading",
+        "Will Dr. Okafor be grading"
+      ],
+      "a": "D",
+      "exp": "Câu hỏi Yes/No tương lai tiếp diễn giữ công thức 'Will + S + be + V-ing...?'. Với chủ ngữ 'Dr. Okafor', ta dùng 'Will Dr. Okafor be grading'.",
+      "trans": "A: Lúc 2 giờ chiều thứ Tư Tiến sĩ Okafor sẽ đang chấm bài luận giữa kỳ ở phòng chờ giảng viên à?\nB: Không, cô đặt một phòng làm việc cuối hành lang để không ai làm phiền.",
+      "tip": "Từ 'faculty' (đội ngũ giảng viên / khoa) gồm 3 âm tiết, nhấn âm đầu: /ˈfækəlti/ (mở miệng /æ/ và giữ rõ âm /l/ trước /t/)."
+    },
+    {
+      "id": "fc_mc_0376",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "when_clause",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "When your study-abroad flight ____ at Tan Son Nhat at 6 PM Sunday, your parents will be waving near Exit B.",
+      "opts": [
+        "will land",
+        "will be landing",
+        "lands",
+        "landed"
+      ],
+      "a": "C",
+      "exp": "Sau liên từ thời gian 'when' cho sự việc tương lai, dùng thì hiện tại đơn thay vì 'will'. Chủ ngữ số ít 'your study-abroad flight' → 'lands'.",
+      "trans": "Khi chuyến bay du học của con hạ cánh xuống Tân Sơn Nhất lúc 6 giờ tối Chủ nhật, bố mẹ sẽ đang vẫy tay gần Cổng ra B."
+    },
+    {
+      "id": "fc_mc_0377",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "polite_inquiry",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: ____ your spare graphing calculator during Friday's statistics final?\nB: Not at all—my exam is on Thursday, so feel free to borrow it.",
+      "opts": [
+        "Will you using",
+        "Will you be using",
+        "Are you be using",
+        "Will you been using"
+      ],
+      "a": "B",
+      "exp": "Hỏi khéo để mượn đồ mà không gây áp lực dùng 'Will you be + V-ing...?' → 'Will you be using' (bỏ 'e' câm ở 'use').",
+      "trans": "A: Trong bài thi cuối kỳ môn thống kê thứ Sáu cậu có dùng chiếc máy tính đồ thị dự phòng không?\nB: Không hề—mình thi vào thứ Năm, nên cậu cứ tự nhiên mượn nhé.",
+      "tip": "Từ 'calculator' (máy tính cầm tay) gồm 4 âm tiết, nhấn âm đầu: /ˈkælkjəˌleɪɾər/ (vỗ nhẹ lưỡi /ɾ/ giữa /eɪ/ và /ər/ kiểu Mỹ)."
+    },
+    {
+      "id": "fc_mc_0378",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "negative_form",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Until the ankle brace comes off next month, Priya ____ full-contact drills with the varsity soccer team.",
+      "opts": [
+        "won't be running",
+        "won't running",
+        "won't be run",
+        "doesn't be running"
+      ],
+      "a": "A",
+      "exp": "Diễn tả hành động không diễn ra trong khoảng thời gian tương lai ('Until... next month'), dùng 'won't be + V-ing'. Gấp đôi 'n' ở 'run' → 'won't be running'.",
+      "trans": "Cho đến khi tháo nẹp cổ chân vào tháng tới, Priya sẽ không tập các bài va chạm trực tiếp cùng đội tuyển bóng đá trường."
+    },
+    {
+      "id": "fc_mc_0379",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "expected_routine",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "If Saturday afternoon turns sunny and crisp, tour guides ____ visiting high school families around the engineering quad.",
+      "opts": [
+        "will leading",
+        "will be lead",
+        "will be leading",
+        "were leading"
+      ],
+      "a": "C",
+      "exp": "Mệnh đề điều kiện loại 1 'If...' đi với hiện tại đơn ('turns'), còn mệnh đề chính diễn tả hoạt động dự kiến đang diễn ra suốt chiều thứ Bảy dùng 'will be + V-ing' ('will be leading').",
+      "trans": "Nếu chiều thứ Bảy trời nắng ráo và se mát, các hướng dẫn viên trường sẽ dẫn các gia đình học sinh cấp ba đi tham quan sân khu kỹ thuật.",
+      "tip": "Từ 'engineering' (ngành kỹ thuật) gồm 4 âm tiết, nhấn âm ba: /ˌɛndʒəˈnɪrɪŋ/ (nhấn rõ âm /nɪr/ uốn lưỡi, mở đầu bằng /ɛ/)."
+    },
+    {
+      "id": "fc_mc_0380",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "while_parallel",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Sounds busy before tomorrow's graduation ceremony!\nB: It really is—while the marching band ____ brass instruments backstage, volunteers will be setting up folding chairs.",
+      "opts": [
+        "will tune",
+        "tunes",
+        "will be tuning",
+        "tuned"
+      ],
+      "a": "B",
+      "exp": "Trong mệnh đề 'while' nói về tương lai, KHÔNG dùng 'will' hay 'will be + V-ing'; dùng hiện tại đơn (hoặc hiện tại tiếp diễn). Với chủ ngữ tập hợp số ít 'the marching band', chọn 'tunes'.",
+      "trans": "A: Nghe bận rộn ghê trước lễ tốt nghiệp ngày mai!\nB: Đúng thế—trong lúc ban nhạc diễu hành lên dây kèn đồng sau cánh gà, tình nguyện viên sẽ đang xếp ghế gấp.",
+      "tip": "Từ 'ceremony' (buổi lễ) gồm 4 âm tiết, nhấn âm đầu: /ˈsɛrəˌmoʊni/ (giữ nguyên âm /ɛ/ ở âm đầu và /oʊ/ ở âm thứ ba)."
+    },
+    {
+      "id": "fc_mc_0381",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "when_clause",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Call me back around nine—by the time my dorm washer ____ its spin cycle, I'll be reviewing lecture slides.",
+      "opts": [
+        "finishes",
+        "will finish",
+        "will be finishing",
+        "finished"
+      ],
+      "a": "A",
+      "exp": "Mệnh đề thời gian sau 'by the time' luôn chia hiện tại đơn khi nói về tương lai, KHÔNG dùng 'will'. Chủ ngữ số ít 'my dorm washer' → 'finishes'.",
+      "trans": "Gọi lại cho mình tầm chín giờ nhé—đến lúc máy giặt ký túc xá vắt xong, mình sẽ đang xem lại slide bài giảng.",
+      "tip": "Từ 'lecture' (bài giảng đại học) gồm 2 âm tiết, nhấn âm đầu: /ˈlɛktʃər/ (nguyên âm /ɛ/, kết thúc bằng âm /tʃər/ uốn lưỡi)."
+    },
+    {
+      "id": "fc_mc_0382",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "yn_question",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "____ your sister's live capstone presentation on YouTube at 1 PM Friday?",
+      "opts": [
+        "Will both grandparents watching",
+        "Do both grandparents be watching",
+        "Will both grandparents be watching",
+        "Will be both grandparents watching"
+      ],
+      "a": "C",
+      "exp": "Câu hỏi Yes/No thì tương lai tiếp diễn đặt 'Will' trước toàn bộ cụm chủ ngữ 'both grandparents', tiếp theo là 'be watching'. Không bỏ 'be' và không đẩy 'be' ra trước chủ ngữ.",
+      "trans": "Lúc 1 giờ chiều thứ Sáu, cả ông và bà sẽ đang xem buổi thuyết trình đồ án tốt nghiệp phát trực tiếp của chị cậu trên YouTube chứ?"
+    },
+    {
+      "id": "fc_mc_0383",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "while_parallel",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "While our barista steams oat milk for the study group at 9 AM tomorrow, Quynh ____ printed handout packets on the patio table.",
+      "opts": [
+        "will stacking",
+        "will be stacking",
+        "will be stack",
+        "was stacking"
+      ],
+      "a": "B",
+      "exp": "Mệnh đề 'while' chia hiện tại đơn ('steams') diễn tả nền song song; mệnh đề chính dùng tương lai tiếp diễn 'will be + V-ing' ('will be stacking').",
+      "trans": "Trong lúc nhân viên pha chế đánh sữa yến mạch cho nhóm học lúc 9 giờ sáng mai, Quỳnh sẽ đang xếp chồng bộ tài liệu in trên bàn ngoài sân hiên.",
+      "tip": "Từ 'patio' (sân hiên ngoài trời) gồm 3 âm tiết, nhấn âm đầu: /ˈpæɾiˌoʊ/ (vỗ nhẹ lưỡi /ɾ/ giữa /æ/ và /i/ trong giọng Mỹ)."
+    },
+    {
+      "id": "fc_mc_0384",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "adverb_placement",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Can Nam join our mock interview right at 5 PM?\nB: Doubt it—he ____ bugs in his internship coding test.",
+      "opts": [
+        "still will be fixing",
+        "will be still fix",
+        "will fixing still be",
+        "will still be fixing"
+      ],
+      "a": "D",
+      "exp": "Trong câu khẳng định thì tương lai tiếp diễn, trạng từ 'still' đặt giữa 'will' và 'be': 'will still be + V-ing' ('will still be fixing').",
+      "trans": "A: Nam có vào buổi phỏng vấn thử đúng 5 giờ chiều được không?\nB: Khó đấy—cậu ấy chắc vẫn sẽ đang sửa lỗi trong bài kiểm tra lập trình thực tập."
+    },
+    {
+      "id": "fc_mc_0385",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "when_clause",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "When the proctor ____ the ten-minute warning at 11:20 AM, everyone will still be checking their calculus graphs.",
+      "opts": [
+        "calls",
+        "will call",
+        "will be calling",
+        "called"
+      ],
+      "a": "A",
+      "exp": "Mệnh đề 'when' chỉ thời điểm tương lai dùng thì hiện tại đơn, không dùng 'will'. Chủ ngữ số ít 'the proctor' → 'calls'.",
+      "trans": "Khi giám thị báo còn mười phút lúc 11 giờ 20 sáng, mọi người vẫn sẽ đang kiểm tra lại đồ thị giải tích của mình.",
+      "tip": "Từ 'calculus' (môn giải tích) gồm 3 âm tiết, nhấn âm đầu: /ˈkælkjələs/ (mở miệng /æ/ và giữ rõ cụm /lkj/)."
+    },
+    {
+      "id": "fc_mc_0386",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "adverb_placement",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Because the campus-to-airport express bus hits Friday traffic, we ____ luggage past Gate 6 at 4 PM.",
+      "opts": [
+        "won't probably be rolling",
+        "probably won't be rolling",
+        "won't be probably rolling",
+        "probably won't rolling"
+      ],
+      "a": "B",
+      "exp": "Trong câu phủ định với 'won't', trạng từ 'probably' đứng TRƯỚC 'won't': 'probably won't be rolling' (KHÔNG viết 'won't probably be rolling').",
+      "trans": "Vì xe buýt nhanh từ trường ra sân bay gặp kẹt xe thứ Sáu, lúc 4 giờ chiều tụi mình có lẽ sẽ chưa kéo hành lý qua Cổng 6 đâu.",
+      "tip": "Từ 'luggage' (hành lý) gồm 2 âm tiết, nhấn âm đầu: /ˈlʌɡɪdʒ/ (nguyên âm ngắn /ʌ/ ở âm đầu, kết thúc bằng /dʒ/)."
+    },
+    {
+      "id": "fc_mc_0387",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "expected_routine",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Throughout graduation week, the campus flower stall ____ sunflower bouquets near the south arch.",
+      "opts": [
+        "will tying",
+        "will be tie",
+        "will be tying",
+        "was tying"
+      ],
+      "a": "C",
+      "exp": "Hoạt động diễn ra đều đặn suốt tuần lễ tốt nghiệp dùng 'will be + V-ing'. Động từ kết thúc bằng '-ie' ('tie') đổi thành '-ying' → 'will be tying'.",
+      "trans": "Xuyên suốt tuần lễ tốt nghiệp, quầy hoa trong trường sẽ bó sẵn những bó hướng dương gần cổng vòm phía nam.",
+      "tip": "Từ 'bouquets' (bó hoa) gồm 2 âm tiết, nhấn âm hai: /boʊˈkeɪz/ (hoặc /buːˈkeɪz/, chữ 'qu' đọc /k/ và đuôi '-et' đọc /eɪ/)."
+    },
+    {
+      "id": "fc_mc_0388",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "wh_question",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Our study-abroad health clearance takes forever!\nB: Who ____ immunization forms at the student clinic at 1 PM tomorrow?",
+      "opts": [
+        "will signing",
+        "will be sign",
+        "will been signing",
+        "will be signing"
+      ],
+      "a": "D",
+      "exp": "'Who' làm chủ ngữ câu hỏi nên đi thẳng với 'will be + V-ing' → 'will be signing'. Không bỏ 'be', không dùng nguyên mẫu 'sign', và không dùng 'been'.",
+      "trans": "A: Thủ tục xác nhận sức khỏe đi du học của tụi mình lâu quá trời!\nB: Lúc 1 giờ chiều mai ai sẽ đang ký giấy tiêm chủng ở phòng y tế sinh viên thế?",
+      "tip": "Từ 'clinic' (phòng khám / phòng y tế) gồm 2 âm tiết, nhấn âm đầu: /ˈklɪnɪk/ (cả hai nguyên âm đều là /ɪ/ ngắn, gọn)."
+    },
+    {
+      "id": "fc_mc_0389",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "while_parallel",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "While cool October gusts rattle the library windows Sunday evening, grad students ____ grant proposals beside the heaters.",
+      "opts": [
+        "will polishing",
+        "will be polishing",
+        "will be polish",
+        "were polishing"
+      ],
+      "a": "B",
+      "exp": "Mệnh đề 'while' chia hiện tại đơn ('rattle') cho bối cảnh thời tiết song song; mệnh đề chính dùng tương lai tiếp diễn 'will be + V-ing' ('will be polishing').",
+      "trans": "Trong lúc những cơn gió lạnh tháng Mười làm rung cửa sổ thư viện tối Chủ nhật, các học viên cao học sẽ đang trau chuốt đề án xin tài trợ bên cạnh máy sưởi.",
+      "tip": "Từ 'proposals' (bản đề xuất / đề án) gồm 3 âm tiết, nhấn âm hai: /prəˈpoʊzəlz/ (kéo rõ /oʊ/ ở âm nhấn và âm 's' rung thành /z/)."
+    },
+    {
+      "id": "fc_mc_0390",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "adverb_placement",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Even past 10:30 PM tomorrow, our student film crew ____ sound levels inside the auditorium.",
+      "opts": [
+        "will definitely be balancing",
+        "definitely will balancing",
+        "will be definitely balance",
+        "will balancing definitely be"
+      ],
+      "a": "A",
+      "exp": "Trạng từ nhấn mạnh mức độ chắc chắn 'definitely' nằm giữa 'will' và 'be': 'will definitely be balancing' (bỏ 'e' câm ở 'balance').",
+      "trans": "Ngay cả sau 10 giờ rưỡi tối mai, nhóm làm phim sinh viên của tụi mình chắc chắn vẫn sẽ đang cân chỉnh âm lượng trong hội trường.",
+      "tip": "Từ 'auditorium' (hội trường) gồm 5 âm tiết, nhấn âm ba: /ˌɔːdəˈtɔːriəm/ (nhấn rõ /tɔːr/ uốn lưỡi kiểu Mỹ)."
+    },
+    {
+      "id": "fc_mc_0391",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "adverb_placement",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Before 7 AM Monday, most freshmen on our hall ____ from pulling an all-nighter.",
+      "opts": [
+        "won't still be waking up",
+        "still won't waking up",
+        "still won't be waking up",
+        "won't be still wake up"
+      ],
+      "a": "C",
+      "exp": "Trong câu phủ định với 'won't', trạng từ 'still' đứng TRƯỚC 'won't': 'still won't be waking up' (KHÔNG viết 'won't still be...').",
+      "trans": "Trước 7 giờ sáng thứ Hai, hầu hết sinh viên năm nhất dãy hành lang mình vẫn sẽ chưa thức dậy sau đêm thức trắng ôn bài đâu."
+    },
+    {
+      "id": "fc_mc_0392",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "adverb_placement",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "A: Should we drop by Uncle Tuan's house right after graduation rehearsal?\nB: Sure, he ____ celebratory spring rolls in the kitchen by five.",
+      "opts": [
+        "already will rolling",
+        "will rolling already be",
+        "will be already roll",
+        "will already be rolling"
+      ],
+      "a": "D",
+      "exp": "Trạng từ 'already' chen giữa 'will' và 'be' trong câu khẳng định tương lai tiếp diễn: 'will already be rolling'.",
+      "trans": "A: Tụi mình ghé nhà chú Tuấn ngay sau buổi tổng duyệt lễ tốt nghiệp nhé?\nB: Được đấy, tầm năm giờ chú sẽ đang cuốn sẵn nem ăn mừng trong bếp rồi."
+    },
+    {
+      "id": "fc_mc_0393",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "stative_verb_trap",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "q": "Starting next semester, every campus meal card ____ twenty dollars in bonus bakery credit.",
+      "opts": [
+        "will include",
+        "will be including",
+        "will including",
+        "will been including"
+      ],
+      "a": "A",
+      "exp": "'Include' (bao gồm) là động từ trạng thái chỉ thành phần có sẵn, KHÔNG chia tiếp diễn ('will be including' sai tự nhiên trong ngữ cảnh quy định cố định). Dùng tương lai đơn 'will include'.",
+      "trans": "Bắt đầu từ học kỳ tới, mỗi thẻ ăn trong trường sẽ bao gồm hai mươi đô la tiền thưởng mua đồ tiệm bánh.",
+      "tip": "Từ 'semester' (học kỳ — Anh Mỹ) gồm 3 âm tiết, nhấn âm hai: /səˈmɛstər/ (giữ rõ nguyên âm /ɛ/ ở âm giữa và đuôi /ər/ uốn lưỡi)."
+    },
+    {
+      "id": "fc_mc_0394",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "when_clause",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "The instant the recruiter ____ screen-sharing permissions at 10 AM, Mateo will already be loading his UX case study.",
+      "opts": [
+        "will enable",
+        "will be enabling",
+        "enables",
+        "enabled"
+      ],
+      "a": "C",
+      "exp": "Cụm liên từ thời gian 'The instant' (ngay khoảnh khắc) tương tự 'when' — theo sau là thì hiện tại đơn khi nói về tương lai, cấm dùng 'will'. Chủ ngữ số ít 'the recruiter' → 'enables'.",
+      "trans": "Ngay khoảnh khắc nhà tuyển dụng bật quyền chia sẻ màn hình lúc 10 giờ sáng, Mateo sẽ đang tải sẵn dự án nghiên cứu UX của cậu ấy rồi.",
+      "tip": "Từ 'recruiter' (nhà tuyển dụng) gồm 3 âm tiết, nhấn âm hai: /rɪˈkruːɾər/ (vỗ lưỡi nhẹ /ɾ/ giữa /uː/ và /ər/ kiểu Mỹ)."
+    },
+    {
+      "id": "fc_mc_0395",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "while_parallel",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "While the registrar's office ____ final diploma spellings next Tuesday morning, graduating seniors will be picking up honor cords.",
+      "opts": [
+        "will verify",
+        "verifies",
+        "will be verifying",
+        "verified"
+      ],
+      "a": "B",
+      "exp": "Trong mệnh đề 'while' nói về thời điểm tương lai, không dùng 'will' hay 'will be + V-ing'. Chủ ngữ số ít 'the registrar's office' đi với hiện tại đơn → 'verifies' (đổi '-y' thành '-ies').",
+      "trans": "Trong lúc phòng đào tạo xác minh chính tả bằng tốt nghiệp lần cuối vào sáng thứ Ba tới, sinh viên sắp tốt nghiệp sẽ đang nhận dây đeo danh dự.",
+      "tip": "Từ 'diploma' (bằng tốt nghiệp) gồm 3 âm tiết, nhấn âm hai: /dəˈploʊmə/ (hoặc /dɪˈploʊmə/, khép môi rõ ở /oʊ/)."
+    },
+    {
+      "id": "fc_mc_0396",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "adverb_placement",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "A: Think Elena's delayed bus from the Chicago interview will reach campus by midnight?\nB: No chance—at midnight she ____ past Indiana tollbooths.",
+      "opts": [
+        "will be probably still riding",
+        "probably will riding still be",
+        "will still probably be ride",
+        "will probably still be riding"
+      ],
+      "a": "D",
+      "exp": "Khi kết hợp cả 'probably' và 'still' trong câu khẳng định tương lai tiếp diễn, cả hai đặt giữa 'will' và 'be' theo thứ tự tự nhiên: 'will probably still be + V-ing' ('will probably still be riding').",
+      "trans": "A: Cậu có nghĩ chuyến xe buýt bị trễ của Elena từ buổi phỏng vấn ở Chicago sẽ về tới trường trước nửa đêm không?\nB: Không đời nào—nửa đêm cậu ấy chắc vẫn sẽ đang chạy qua mấy trạm thu phí ở Indiana."
+    },
+    {
+      "id": "fc_mc_0397",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "stative_verb_trap",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Even after you buy a sleeker case next fall, those lab lockers in Hall 3 ____ strictly to enrolled chemistry majors.",
+      "opts": [
+        "will still belong",
+        "will still be belonging",
+        "will still belonging",
+        "will been belonging"
+      ],
+      "a": "A",
+      "exp": "'Belong' (thuộc về) là động từ trạng thái sở hữu, KHÔNG bao giờ chia dạng tiếp diễn ('will still be belonging' sai chuẩn). Dùng 'will still belong' với 'still' giữa 'will' và 'belong'.",
+      "trans": "Ngay cả sau khi cậu mua hộp đựng gọn hơn vào mùa thu tới, những tủ khóa phòng thí nghiệm ở Tòa 3 vẫn sẽ thuộc quyền sử dụng riêng của sinh viên chuyên ngành hóa đang theo học."
+    },
+    {
+      "id": "fc_mc_0398",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "stative_verb_trap",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Once final exams wrap up next Thursday afternoon, sleep-deprived juniors ____ every quiet hour of recovery yoga.",
+      "opts": [
+        "will truly be appreciating",
+        "will truly appreciating",
+        "will truly appreciate",
+        "will been appreciating"
+      ],
+      "a": "C",
+      "exp": "'Appreciate' (trân trọng / biết ơn) là động từ trạng thái cảm xúc, không chia tiếp diễn ở đây ('will truly be appreciating' sai tự nhiên). Dùng 'will truly appreciate'.",
+      "trans": "Một khi kỳ thi cuối kỳ khép lại chiều thứ Năm tới, các sinh viên năm ba thiếu ngủ sẽ thực sự trân trọng từng giờ tập yoga phục hồi yên tĩnh.",
+      "tip": "Từ 'appreciate' (trân trọng) gồm 4 âm tiết, nhấn âm hai: /əˈpriːʃiˌeɪt/ (kéo dài /iː/ và bật rõ âm /ʃ/ trước /i/)."
+    },
+    {
+      "id": "fc_mc_0399",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "stative_verb_trap",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Even if bright sunshine warms the quad Saturday morning, the shaded north stairs ____ slick enough to demand boots.",
+      "opts": [
+        "will still be seeming",
+        "will still seeming",
+        "will been seeming",
+        "will still seem"
+      ],
+      "a": "D",
+      "exp": "'Seem' (có vẻ / dường như) là động từ nối chỉ trạng thái, KHÔNG chia tiếp diễn ('will still be seeming' sai chuẩn). Dùng 'will still seem'.",
+      "trans": "Ngay cả khi nắng ấm chiếu sáng sân trường sáng thứ Bảy, bậc thang râm mát phía bắc vẫn sẽ có vẻ trơn đủ để phải mang bốt."
+    },
+    {
+      "id": "fc_mc_0400",
+      "type": "mc",
+      "tag": "future_cont",
+      "subskill": "stative_verb_trap",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "q": "Long after the senior choir concert concludes in May, alumni sitting in the balcony ____ the conductor's tearful farewell speech.",
+      "opts": [
+        "will still be remembering",
+        "will still remember",
+        "will still remembering",
+        "will been remembering"
+      ],
+      "a": "B",
+      "exp": "'Remember' (nhớ) là động từ trạng thái nhận thức, không chia tiếp diễn cho ký ức lâu dài ('will still be remembering' sai chuẩn). Dùng tương lai đơn 'will still remember'.",
+      "trans": "Rất lâu sau khi buổi hòa nhạc hợp xướng sinh viên năm cuối khép lại vào tháng Năm, các cựu sinh viên ngồi trên ban công vẫn sẽ nhớ mãi bài phát biểu chia tay đầy xúc động của nhạc trưởng.",
+      "tip": "Từ 'alumni' (cựu sinh viên — số nhiều) gồm 3 âm tiết, nhấn âm hai: /əˈlʌmnaɪ/ (nhấn rõ /lʌm/ và kết thúc bằng nguyên âm đôi /aɪ/)."
     }
   ]
 }

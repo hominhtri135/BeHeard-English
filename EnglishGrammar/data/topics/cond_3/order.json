@@ -9543,6 +9543,1417 @@
       ],
       "exp": "Đảo ngữ phủ định loại 3 đặt 'not' ngay sau chủ ngữ: 'Had Maya not packed a sunhat,'. Thực tế là Maya có mang theo mũ che nắng nên trận bóng chày ở sân vận động hôm Chủ nhật đã không làm cô ấy kiệt sức.",
       "trans": "Nếu Maya không mang theo mũ che nắng thì trận bóng ở sân vận động hôm Chủ nhật đã làm cô ấy kiệt sức rồi."
+    },
+    {
+      "id": "c3_order_0351",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "if_first_pos",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "orientation",
+        "double-checked",
+        "alarm",
+        "I",
+        "morning",
+        "attended",
+        "my",
+        "would've",
+        "I'd",
+        "if"
+      ],
+      "a": "If I'd double-checked my morning alarm, I would've attended orientation.",
+      "altAnswers": [
+        "I would've attended orientation if I'd double-checked my morning alarm."
+      ],
+      "exp": "Câu điều kiện loại 3 bắt đầu bằng mệnh đề 'If + S + had + V3,' ('I'd' = 'I had') và theo sau là mệnh đề kết quả 'S + would've + V3'. Có thể đảo mệnh đề kết quả lên trước và bỏ dấu phẩy. Thực tế là tôi ĐÃ KHÔNG kiểm tra kỹ chuông báo thức buổi sáng nên đã không tham dự buổi định hướng.",
+      "trans": "Nếu tôi kiểm tra kỹ đồng hồ báo thức buổi sáng thì tôi đã tham dự buổi định hướng rồi.",
+      "tip": "Cụm 'would've' đọc gọn là /ˈwʊdəv/ (2 âm tiết, chữ 'l' câm); danh từ 'orientation' (/ˌɔːriɛnˈteɪʃən/, 5 âm tiết) nhấn ở âm thứ tư và giữ nguyên âm ngắn /ɛ/."
+    },
+    {
+      "id": "c3_order_0352",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "if_first_pos",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "clarified",
+        "hours",
+        "professor",
+        "everything",
+        "attended",
+        "office",
+        "our",
+        "would've",
+        "we'd",
+        "if"
+      ],
+      "a": "If we'd attended office hours, our professor would've clarified everything.",
+      "altAnswers": [
+        "Our professor would've clarified everything if we'd attended office hours."
+      ],
+      "exp": "Ghép vế điều kiện 'If we'd attended office hours,' ('we'd' = 'we had') với vế kết quả 'our professor would've clarified everything.'. Thực tế là chúng tôi ĐÃ KHÔNG đến giờ tiếp sinh viên nên giáo sư đã không giải thích rõ mọi thứ cho nhóm.",
+      "trans": "Nếu tụi mình đến giờ tiếp sinh viên thì giáo sư đã làm rõ mọi thắc mắc rồi.",
+      "tip": "Danh từ 'professor' (/prəˈfɛsər/, 3 âm tiết) nhấn ở âm thứ hai với nguyên âm ngắn /ɛ/ và đuôi /-ər/ cong lưỡi; danh từ 'hours' (/ˈaʊərz/) có chữ 'h' câm."
+    },
+    {
+      "id": "c3_order_0353",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "if_first_pos",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "callbacks",
+        "resume",
+        "scheduled",
+        "internship",
+        "uploaded",
+        "recruiters",
+        "your",
+        "would've",
+        "you'd",
+        "if"
+      ],
+      "a": "If you'd uploaded your internship resume, recruiters would've scheduled callbacks.",
+      "altAnswers": [
+        "Recruiters would've scheduled callbacks if you'd uploaded your internship resume."
+      ],
+      "exp": "Mẫu điều kiện loại 3 chuẩn: 'If you'd uploaded your internship resume,' ('you'd' = 'you had') + 'recruiters would've scheduled callbacks.'. Thực tế là bạn ĐÃ KHÔNG tải sơ yếu lý lịch thực tập lên nên nhà tuyển dụng đã không xếp lịch gọi phỏng vấn tiếp.",
+      "trans": "Nếu bạn tải sơ yếu lý lịch thực tập lên thì nhà tuyển dụng đã xếp lịch gọi lại rồi."
+    },
+    {
+      "id": "c3_order_0354",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "if_first_pos",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "arrived",
+        "transcript",
+        "aid",
+        "Mom",
+        "forwarded",
+        "financial",
+        "our",
+        "would've",
+        "had",
+        "if"
+      ],
+      "a": "If Mom had forwarded our transcript, financial aid would've arrived.",
+      "altAnswers": [
+        "Financial aid would've arrived if Mom had forwarded our transcript."
+      ],
+      "exp": "Đặt vế giả định quá khứ 'If Mom had forwarded our transcript,' trước vế kết quả 'financial aid would've arrived.' (hoặc đảo ngược hai vế và bỏ dấu phẩy). Thực tế là mẹ ĐÃ KHÔNG chuyển tiếp bảng điểm của chúng tôi nên khoản hỗ trợ tài chính đã chưa được giải ngân.",
+      "trans": "Nếu mẹ chuyển tiếp bảng điểm của tụi mình thì tiền hỗ trợ tài chính đã về rồi.",
+      "tip": "Động từ 'forwarded' (/ˈfɔːrwərdɪd/, 3 âm tiết) nhấn ở âm đầu, giữ cả hai âm /r/ cong lưỡi và đọc đuôi '-ed' là /ɪd/; tính từ 'financial' (/fəˈnænʃəl/) nhấn âm thứ hai."
+    },
+    {
+      "id": "c3_order_0355",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "if_first_pos",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "manageable",
+        "pho",
+        "felt",
+        "midterms",
+        "warm",
+        "eaten",
+        "three-hour",
+        "would've",
+        "we'd",
+        "if"
+      ],
+      "a": "If we'd eaten warm pho, three-hour midterms would've felt manageable.",
+      "altAnswers": [
+        "Three-hour midterms would've felt manageable if we'd eaten warm pho."
+      ],
+      "exp": "Mệnh đề 'if' loại 3 dùng phân từ hai bất quy tắc 'eaten' (eat – ate – eaten) sau 'we'd' (= we had); vế chính dùng 'would've felt' (feel – felt – felt). Thực tế là chúng tôi ĐÃ KHÔNG ăn bát phở nóng nên các bài thi giữa kỳ dài ba tiếng đã không có cảm giác nhẹ nhàng hơn.",
+      "trans": "Nếu tụi mình ăn phở nóng thì mấy bài thi giữa kỳ ba tiếng đã dễ thở hơn rồi.",
+      "tip": "Danh từ 'midterms' (/ˈmɪdtɜːrmz/, 2 âm tiết) giữ âm cong lưỡi /ɜːr/; tính từ 'manageable' (/ˈmænɪdʒəbəl/, 4 âm tiết) nhấn ở âm đầu với nguyên âm bẹt /æ/."
+    },
+    {
+      "id": "c3_order_0356",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "if_first_neg",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "orientation",
+        "change",
+        "made",
+        "gate",
+        "have",
+        "misread",
+        "my",
+        "I'd",
+        "hadn't",
+        "I",
+        "if"
+      ],
+      "a": "If I hadn't misread my gate change, I'd have made orientation.",
+      "altAnswers": [
+        "I'd have made orientation if I hadn't misread my gate change."
+      ],
+      "exp": "Mệnh đề 'if' phủ định loại 3 dùng 'hadn't + V3' ('hadn't misread'), đi cùng vế kết quả 'I'd have made' ('I'd' ở đây là 'I would'). Thực tế là tôi ĐÃ đọc nhầm thông báo đổi cửa ra máy bay nên tôi đã không kịp dự buổi định hướng.",
+      "trans": "Nếu mình không đọc nhầm thông báo đổi cổng bay thì mình đã kịp dự buổi định hướng rồi."
+    },
+    {
+      "id": "c3_order_0357",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "if_first_neg",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "money",
+        "resumes",
+        "saved",
+        "printing",
+        "delayed",
+        "I",
+        "would've",
+        "hadn't",
+        "I",
+        "if"
+      ],
+      "a": "If I hadn't delayed printing resumes, I would've saved money.",
+      "altAnswers": [
+        "I would've saved money if I hadn't delayed printing resumes."
+      ],
+      "exp": "Cấu trúc 'delay + V-ing' ('delayed printing resumes') nằm trong vế 'if' phủ định loại 3 'hadn't delayed'; vế chính là 'I would've saved money.'. Thực tế là tôi ĐÃ trì hoãn việc in sơ yếu lý lịch nên tôi đã không tiết kiệm được tiền (vì phải in gấp đắt hơn).",
+      "trans": "Nếu mình không chần chừ chuyện in sơ yếu lý lịch thì mình đã tiết kiệm được tiền rồi.",
+      "tip": "Danh từ 'resumes' (/ˈrɛzəmeɪz/, 3 âm tiết) trong tiếng Anh Mỹ nhấn âm đầu với nguyên âm ngắn /ɛ/ và âm cuối /-meɪz/; 'would've' đọc gọn /ˈwʊdəv/."
+    },
+    {
+      "id": "c3_order_0358",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "if_first_neg",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "less",
+        "essays",
+        "hurt",
+        "stretching",
+        "typing",
+        "skipped",
+        "would've",
+        "hadn't",
+        "you",
+        "if"
+      ],
+      "a": "If you hadn't skipped stretching, typing essays would've hurt less.",
+      "altAnswers": [
+        "Typing essays would've hurt less if you hadn't skipped stretching."
+      ],
+      "exp": "Sau 'skip' là danh động từ 'stretching', còn cụm 'typing essays' làm chủ ngữ của vế chính 'would've hurt less' (hurt – hurt – hurt). Thực tế là bạn ĐÃ bỏ qua việc giãn cơ nên việc gõ bài luận đã đau mỏi hơn.",
+      "trans": "Nếu bạn không bỏ qua bước giãn cơ thì việc gõ các bài luận đã đỡ đau mỏi hơn.",
+      "tip": "Danh động từ 'stretching' (/ˈstrɛtʃɪŋ/, 2 âm tiết) giữ nguyên âm ngắn /ɛ/ và cụm phụ âm đầu /str-/; phân từ hai 'hurt' (/hɜːrt/, 1 âm tiết) có âm /ɜːr/ cong lưỡi."
+    },
+    {
+      "id": "c3_order_0359",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "if_first_neg",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "continued",
+        "walkways",
+        "workshop",
+        "flooded",
+        "campus",
+        "Saturday's",
+        "would've",
+        "hadn't",
+        "hail",
+        "if"
+      ],
+      "a": "If hail hadn't flooded campus walkways, Saturday's workshop would've continued.",
+      "altAnswers": [
+        "Saturday's workshop would've continued if hail hadn't flooded campus walkways.",
+        "If hail hadn't flooded walkways, Saturday's campus workshop would've continued.",
+        "Saturday's campus workshop would've continued if hail hadn't flooded walkways."
+      ],
+      "exp": "Mệnh đề 'if' phủ định loại 3 'If hail hadn't flooded campus walkways,' đi với vế kết quả 'Saturday's workshop would've continued.'. Thực tế là mưa đá ĐÃ làm ngập lối đi trong khuôn viên trường nên buổi hội thảo thứ Bảy đã không thể tiếp tục.",
+      "trans": "Nếu mưa đá không làm ngập các lối đi trong khuôn viên trường thì buổi hội thảo hôm thứ Bảy đã tiếp tục rồi."
+    },
+    {
+      "id": "c3_order_0360",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "if_first_neg",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "crisp",
+        "karaoke",
+        "stayed",
+        "pronunciation",
+        "midnight",
+        "my",
+        "attended",
+        "would've",
+        "hadn't",
+        "I",
+        "if"
+      ],
+      "a": "If I hadn't attended midnight karaoke, my pronunciation would've stayed crisp.",
+      "altAnswers": [
+        "My pronunciation would've stayed crisp if I hadn't attended midnight karaoke."
+      ],
+      "exp": "Ghép vế điều kiện phủ định 'If I hadn't attended midnight karaoke,' với vế chính 'my pronunciation would've stayed crisp.' (có thể đảo hai vế và bỏ dấu phẩy). Thực tế là tôi ĐÃ đi hát karaoke lúc nửa đêm nên phát âm của tôi đã không giữ được rõ ràng sắc nét.",
+      "trans": "Nếu mình không đi hát karaoke lúc nửa đêm thì phát âm của mình đã giữ được rõ nét rồi."
+    },
+    {
+      "id": "c3_order_0361",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "result_neg",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "panicked",
+        "cards",
+        "have",
+        "citation",
+        "I",
+        "numbered",
+        "my",
+        "wouldn't",
+        "I'd",
+        "if"
+      ],
+      "a": "If I'd numbered my citation cards, I wouldn't have panicked.",
+      "altAnswers": [
+        "I wouldn't have panicked if I'd numbered my citation cards."
+      ],
+      "exp": "Vế 'if' khẳng định dùng 'I'd numbered' (= I had numbered), còn vế kết quả phủ định dùng 'I wouldn't have panicked'. Lưu ý 'panic' thêm 'k' trước '-ed' thành 'panicked'. Thực tế là tôi ĐÃ KHÔNG đánh số mấy tấm thẻ trích dẫn nên tôi ĐÃ hoảng loạn.",
+      "trans": "Nếu tôi đánh số các thẻ trích dẫn của mình thì tôi đã không hoảng loạn.",
+      "tip": "Động từ 'panicked' (/ˈpænɪkt/, 2 âm tiết) đọc đuôi '-ed' là /t/ vô thanh sau /k/; danh từ 'citation' (/saɪˈteɪʃən/, 3 âm tiết) nhấn ở âm thứ hai."
+    },
+    {
+      "id": "c3_order_0362",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "result_neg",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "waited",
+        "badge",
+        "have",
+        "lab",
+        "I",
+        "packed",
+        "my",
+        "wouldn't",
+        "I'd",
+        "if"
+      ],
+      "a": "If I'd packed my lab badge, I wouldn't have waited.",
+      "altAnswers": [
+        "I wouldn't have waited if I'd packed my lab badge."
+      ],
+      "exp": "Kết hợp điều kiện khẳng định 'If I'd packed my lab badge,' với kết quả phủ định 'I wouldn't have waited.'. Thực tế là tôi ĐÃ KHÔNG mang thẻ phòng thí nghiệm trong túi nên tôi ĐÃ phải đứng chờ.",
+      "trans": "Nếu mình bỏ sẵn thẻ phòng thí nghiệm vào túi thì mình đã không phải đứng đợi rồi."
+    },
+    {
+      "id": "c3_order_0363",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "result_neg",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "glitched",
+        "alerts",
+        "have",
+        "recordings",
+        "concert",
+        "practice",
+        "silenced",
+        "wouldn't",
+        "they'd",
+        "if"
+      ],
+      "a": "If they'd silenced concert alerts, practice recordings wouldn't have glitched.",
+      "altAnswers": [
+        "Practice recordings wouldn't have glitched if they'd silenced concert alerts.",
+        "If they'd silenced practice alerts, concert recordings wouldn't have glitched.",
+        "Concert recordings wouldn't have glitched if they'd silenced practice alerts."
+      ],
+      "exp": "Vế 'if' dùng quá khứ hoàn thành rút gọn 'they'd silenced' (= they had silenced); vế kết quả phủ định dùng 'wouldn't have glitched'. Thực tế là họ ĐÃ KHÔNG tắt thông báo buổi hòa nhạc nên các bản thu âm tập luyện ĐÃ bị trục trặc.",
+      "trans": "Nếu họ tắt thông báo đêm nhạc đi thì mấy bản ghi âm tập dượt đã không bị lỗi.",
+      "tip": "Danh từ 'recordings' (/rɪˈkɔːrdɪŋz/, 3 âm tiết) nhấn âm thứ hai với /r/ cong lưỡi; động từ 'glitched' (/ɡlɪtʃt/, 1 âm tiết) đọc đuôi '-ed' là /t/ vô thanh sau /tʃ/."
+    },
+    {
+      "id": "c3_order_0364",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "result_neg",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "warped",
+        "thermos",
+        "have",
+        "handouts",
+        "her",
+        "tightened",
+        "her",
+        "Linh",
+        "wouldn't",
+        "had",
+        "if"
+      ],
+      "a": "If Linh had tightened her thermos, her handouts wouldn't have warped.",
+      "altAnswers": [
+        "Her handouts wouldn't have warped if Linh had tightened her thermos."
+      ],
+      "exp": "Mệnh đề 'if' loại 3 khẳng định 'If Linh had tightened her thermos,' nối với kết quả phủ định 'her handouts wouldn't have warped.' ('warp' = cong vênh vì ẩm). Thực tế là Linh ĐÃ KHÔNG vặn chặt bình giữ nhiệt nên các tờ tài liệu phát tay của cô ấy ĐÃ bị cong vênh.",
+      "trans": "Nếu Linh vặn chặt nắp bình giữ nhiệt thì mấy tờ tài liệu của cô ấy đã không bị cong vênh."
+    },
+    {
+      "id": "c3_order_0365",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "result_neg",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "wandered",
+        "numbers",
+        "have",
+        "room",
+        "I",
+        "texted",
+        "cousin",
+        "my",
+        "wouldn't",
+        "had",
+        "if"
+      ],
+      "a": "If my cousin had texted room numbers, I wouldn't have wandered.",
+      "altAnswers": [
+        "I wouldn't have wandered if my cousin had texted room numbers."
+      ],
+      "exp": "Mệnh đề 'if' dùng 'had texted' đi với kết quả phủ định 'I wouldn't have wandered.' (không nhầm với 'wondered'). Thực tế là anh/chị/em họ của tôi ĐÃ KHÔNG nhắn số phòng thi nên tôi ĐÃ đi lòng vòng tìm kiếm.",
+      "trans": "Nếu anh họ mình nhắn số phòng thì mình đã không phải đi lang thang tìm rồi.",
+      "tip": "Động từ 'wandered' (/ˈwɑːndərd/, 2 âm tiết, đi lang thang) dùng nguyên âm mở /ɑː/ ở tiếng Anh Mỹ, khác nguyên âm /ʌ/; danh từ 'cousin' (/ˈkʌzən/, 2 âm tiết) nhấn ở âm đầu."
+    },
+    {
+      "id": "c3_order_0366",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "flipped_clause",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "cheering",
+        "strong",
+        "avoided",
+        "voice",
+        "I'd",
+        "stayed",
+        "speaking",
+        "if",
+        "would've",
+        "my"
+      ],
+      "a": "My speaking voice would've stayed strong if I'd avoided cheering.",
+      "altAnswers": [
+        "If I'd avoided cheering, my speaking voice would've stayed strong."
+      ],
+      "exp": "Khi mệnh đề kết quả đứng trước ('My speaking voice would've stayed strong'), KHÔNG đặt dấu phẩy trước 'if'; nếu đảo 'If I'd avoided cheering,' lên đầu thì thêm dấu phẩy. Thực tế là tôi ĐÃ KHÔNG tránh cổ vũ hò hét nên giọng nói của tôi đã không giữ được khỏe.",
+      "trans": "Giọng nói của mình đã giữ được khỏe nếu mình tránh hò hét cổ vũ."
+    },
+    {
+      "id": "c3_order_0367",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "flipped_clause",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "upfront",
+        "thesis",
+        "paid",
+        "shop",
+        "I'd",
+        "my",
+        "bound",
+        "copy",
+        "if",
+        "would've",
+        "the"
+      ],
+      "a": "The copy shop would've bound my thesis if I'd paid upfront.",
+      "altAnswers": [
+        "If I'd paid upfront, the copy shop would've bound my thesis."
+      ],
+      "exp": "Mệnh đề chính đặt trước dùng phân từ hai 'bound' (bind – bound – bound, đóng gáy sách), theo sau là 'if I'd paid upfront' (không có dấu phẩy). Thực tế là tôi ĐÃ KHÔNG trả tiền trước nên tiệm in đã không đóng gáy luận văn cho tôi.",
+      "trans": "Tiệm photo đã đóng gáy luận văn của mình nếu mình thanh toán trước.",
+      "tip": "Phân từ hai 'bound' (/baʊnd/, 1 âm tiết) dùng nguyên âm đôi /aʊ/ và giữ phụ âm cuối /-nd/; trạng từ 'upfront' (/ˌʌpˈfrʌnt/, 2 âm tiết) nhấn ở âm thứ hai."
+    },
+    {
+      "id": "c3_order_0368",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "flipped_clause",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "faster",
+        "conference",
+        "cleared",
+        "Boston's",
+        "had",
+        "reached",
+        "traffic",
+        "if",
+        "would've",
+        "I"
+      ],
+      "a": "I would've reached Boston's conference if traffic had cleared faster.",
+      "altAnswers": [
+        "If traffic had cleared faster, I would've reached Boston's conference."
+      ],
+      "exp": "Vế kết quả 'I would've reached Boston's conference' đứng trước vế điều kiện 'if traffic had cleared faster.' (đảo ngược thì thêm dấu phẩy sau 'faster'). Thực tế là giao thông ĐÃ KHÔNG thông thoáng nhanh hơn nên tôi đã không đến kịp hội thảo ở Boston.",
+      "trans": "Mình đã đến kịp hội thảo ở Boston nếu đường bớt kẹt nhanh hơn."
+    },
+    {
+      "id": "c3_order_0369",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "flipped_clause",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "worked",
+        "portfolio",
+        "had",
+        "managers",
+        "hyperlink",
+        "my",
+        "reviewed",
+        "the",
+        "hiring",
+        "if",
+        "would've"
+      ],
+      "a": "Hiring managers would've reviewed my portfolio if the hyperlink had worked.",
+      "altAnswers": [
+        "If the hyperlink had worked, hiring managers would've reviewed my portfolio.",
+        "Hiring managers would've reviewed the portfolio if my hyperlink had worked.",
+        "If my hyperlink had worked, hiring managers would've reviewed the portfolio."
+      ],
+      "exp": "Trật tự câu đảo vế: 'Hiring managers would've reviewed my portfolio' + 'if the hyperlink had worked.' (không phẩy trước 'if'). Thực tế là đường dẫn ĐÃ KHÔNG hoạt động nên các quản lý tuyển dụng đã không xem hồ sơ năng lực của tôi.",
+      "trans": "Các quản lý tuyển dụng đã xem bộ hồ sơ năng lực của mình nếu đường link hoạt động.",
+      "tip": "Danh từ 'portfolio' (/pɔːrtˈfoʊlioʊ/, 4 âm tiết) nhấn ở âm thứ hai với âm /r/ cong lưỡi ở âm đầu; 'would've' đọc nhanh là /ˈwʊdəv/."
+    },
+    {
+      "id": "c3_order_0370",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "flipped_clause",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "lifted",
+        "brighter",
+        "had",
+        "photos",
+        "fog",
+        "looked",
+        "graduation",
+        "fall",
+        "outdoor",
+        "if",
+        "would've"
+      ],
+      "a": "Outdoor graduation photos would've looked brighter if fall fog had lifted.",
+      "altAnswers": [
+        "If fall fog had lifted, outdoor graduation photos would've looked brighter."
+      ],
+      "exp": "Đặt vế chính 'Outdoor graduation photos would've looked brighter' trước vế điều kiện 'if fall fog had lifted.'. Thực tế là sương mù mùa thu ĐÃ KHÔNG tan nên ảnh tốt nghiệp ngoài trời đã không trông sáng sủa hơn.",
+      "trans": "Ảnh tốt nghiệp ngoài trời đã trông sáng hơn nếu sương mù mùa thu tan đi."
+    },
+    {
+      "id": "c3_order_0371",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "flipped_neg",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "formats",
+        "bounced",
+        "file",
+        "applications",
+        "verified",
+        "have",
+        "had",
+        "scholarship",
+        "applicants",
+        "if",
+        "wouldn't"
+      ],
+      "a": "Scholarship applications wouldn't have bounced if applicants had verified file formats.",
+      "altAnswers": [
+        "If applicants had verified file formats, scholarship applications wouldn't have bounced.",
+        "Applications wouldn't have bounced if scholarship applicants had verified file formats.",
+        "If scholarship applicants had verified file formats, applications wouldn't have bounced."
+      ],
+      "exp": "Vế kết quả phủ định đặt đầu câu: 'Scholarship applications wouldn't have bounced' + 'if applicants had verified file formats.'. Thực tế là các ứng viên ĐÃ KHÔNG kiểm tra định dạng tệp nên đơn xin học bổng ĐÃ bị hệ thống trả lại.",
+      "trans": "Đơn xin học bổng đã không bị hệ thống trả về nếu các ứng viên kiểm tra kỹ định dạng tệp.",
+      "tip": "Động từ 'verified' (/ˈvɛrəfaɪd/, 3 âm tiết) mở đầu với nguyên âm ngắn /ɛ/ và giữ /r/ rõ; 'bounced' (/baʊnst/, 1 âm tiết) đọc đuôi '-ed' là /t/ vô thanh sau /s/."
+    },
+    {
+      "id": "c3_order_0372",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "flipped_neg",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "chamomile",
+        "presentation",
+        "chosen",
+        "jitters",
+        "I'd",
+        "my",
+        "ruined",
+        "have",
+        "caffeine",
+        "if",
+        "wouldn't"
+      ],
+      "a": "Caffeine jitters wouldn't have ruined my presentation if I'd chosen chamomile.",
+      "altAnswers": [
+        "If I'd chosen chamomile, caffeine jitters wouldn't have ruined my presentation."
+      ],
+      "exp": "Ghép vế kết quả phủ định 'Caffeine jitters wouldn't have ruined my presentation' với 'if I'd chosen chamomile.' (choose – chose – chosen). Thực tế là tôi ĐÃ KHÔNG chọn trà hoa cúc nên cơn bồn chồn vì caffeine ĐÃ làm hỏng bài thuyết trình của tôi.",
+      "trans": "Cơn run vì caffeine đã không làm hỏng bài thuyết trình của mình nếu mình chọn trà hoa cúc."
+    },
+    {
+      "id": "c3_order_0373",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "flipped_neg",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "alerts",
+        "registration",
+        "campus",
+        "roommate",
+        "shared",
+        "missed",
+        "I'd",
+        "have",
+        "my",
+        "if",
+        "wouldn't"
+      ],
+      "a": "My roommate wouldn't have missed registration if I'd shared campus alerts.",
+      "altAnswers": [
+        "If I'd shared campus alerts, my roommate wouldn't have missed registration."
+      ],
+      "exp": "Vế chính phủ định 'My roommate wouldn't have missed registration' đứng trước 'if I'd shared campus alerts.' (không cần dấu phẩy trước 'if'). Thực tế là tôi ĐÃ KHÔNG chia sẻ thông báo từ trường nên bạn cùng phòng ĐÃ lỡ lịch đăng ký môn.",
+      "trans": "Bạn cùng phòng của mình đã không lỡ đợt đăng ký học phần nếu mình chia sẻ thông báo của trường.",
+      "tip": "Danh từ 'registration' (/ˌrɛdʒɪˈstreɪʃən/, 4 âm tiết) nhấn ở âm thứ ba, mở đầu bằng nguyên âm ngắn /ɛ/; danh từ 'roommate' (/ˈruːmmeɪt/, 2 âm tiết) nhấn ở âm đầu."
+    },
+    {
+      "id": "c3_order_0374",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "flipped_neg",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "listings",
+        "calculators",
+        "campus",
+        "overpaid",
+        "compared",
+        "for",
+        "I'd",
+        "have",
+        "I",
+        "if",
+        "wouldn't"
+      ],
+      "a": "I wouldn't have overpaid for calculators if I'd compared campus listings.",
+      "altAnswers": [
+        "If I'd compared campus listings, I wouldn't have overpaid for calculators."
+      ],
+      "exp": "Cụm động từ đi với giới từ 'overpay for' ('wouldn't have overpaid for calculators') kết hợp vế 'if' đứng sau 'if I'd compared campus listings.'. Thực tế là tôi ĐÃ KHÔNG so sánh các tin rao bán trong trường nên tôi ĐÃ trả giá quá đắt cho máy tính.",
+      "trans": "Mình đã không mua hớ máy tính nếu mình chịu so sánh mấy bài rao trong trường."
+    },
+    {
+      "id": "c3_order_0375",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "flipped_neg",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "breakfast",
+        "finals",
+        "eaten",
+        "dizzy",
+        "during",
+        "I'd",
+        "gotten",
+        "have",
+        "I",
+        "if",
+        "wouldn't"
+      ],
+      "a": "I wouldn't have gotten dizzy during finals if I'd eaten breakfast.",
+      "altAnswers": [
+        "If I'd eaten breakfast, I wouldn't have gotten dizzy during finals.",
+        "During finals, I wouldn't have gotten dizzy if I'd eaten breakfast.",
+        "During finals, if I'd eaten breakfast, I wouldn't have gotten dizzy.",
+        "If I'd eaten breakfast during finals, I wouldn't have gotten dizzy.",
+        "I wouldn't have gotten dizzy if I'd eaten breakfast during finals."
+      ],
+      "exp": "Kết quả phủ định dùng phân từ hai chuẩn tiếng Anh Mỹ 'gotten' ('wouldn't have gotten dizzy during finals'), nối với 'if I'd eaten breakfast.'. Thực tế là tôi ĐÃ KHÔNG ăn sáng nên tôi ĐÃ bị chóng mặt trong lúc thi cuối kỳ.",
+      "trans": "Mình đã không bị chóng mặt giữa kỳ thi cuối kỳ nếu mình ăn sáng.",
+      "tip": "Danh từ 'breakfast' (/ˈbrɛkfəst/, 2 âm tiết) dùng nguyên âm ngắn /ɛ/ ở âm đầu (không đọc /eɪ/); phân từ hai 'gotten' (/ˈɡɑːtən/, 2 âm tiết) rất phổ biến trong tiếng Anh Mỹ."
+    },
+    {
+      "id": "c3_order_0376",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "had_been",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "derivatives",
+        "full",
+        "calculus",
+        "been",
+        "reviewed",
+        "booths",
+        "have",
+        "tutoring",
+        "we'd",
+        "hadn't",
+        "if"
+      ],
+      "a": "If tutoring booths hadn't been full, we'd have reviewed calculus derivatives.",
+      "altAnswers": [
+        "We'd have reviewed calculus derivatives if tutoring booths hadn't been full."
+      ],
+      "exp": "Điều kiện loại 3 phủ định với 'be': 'If tutoring booths hadn't been full,' + 'we'd have reviewed calculus derivatives.' ('we'd' = 'we would'). Thực tế là các bàn học kèm ĐÃ kín chỗ nên chúng tôi đã không ôn phần đạo hàm giải tích được.",
+      "trans": "Nếu các bàn gia sư không kín chỗ thì tụi mình đã ôn phần đạo hàm giải tích rồi.",
+      "tip": "Phân từ hai 'been' đọc ngắn là /bɪn/ (1 âm tiết) kiểu Mỹ; từ 'tutoring' (/ˈtuːɾərɪŋ/, 3 âm tiết, bổ nghĩa cho 'booths') vỗ nhẹ âm 't' giữa hai nguyên âm thành /ɾ/."
+    },
+    {
+      "id": "c3_order_0377",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "had_been",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "dinner",
+        "sluggish",
+        "orientation",
+        "been",
+        "caught",
+        "customs",
+        "Minh",
+        "airport",
+        "would've",
+        "hadn't",
+        "if"
+      ],
+      "a": "If airport customs hadn't been sluggish, Minh would've caught orientation dinner.",
+      "altAnswers": [
+        "Minh would've caught orientation dinner if airport customs hadn't been sluggish."
+      ],
+      "exp": "Dùng 'hadn't been' trước tính từ 'sluggish' (chậm chạp) trong mệnh đề 'if', kết hợp 'would've caught' (catch – caught – caught) ở vế chính. Thực tế là thủ tục hải quan sân bay ĐÃ rất chậm nên Minh đã không kịp dự bữa tối định hướng.",
+      "trans": "Nếu hải quan sân bay không làm chậm chạp thì Minh đã kịp bữa tối định hướng rồi."
+    },
+    {
+      "id": "c3_order_0378",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "had_been",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "exams",
+        "icy",
+        "to",
+        "been",
+        "biked",
+        "sidewalks",
+        "students",
+        "campus",
+        "would've",
+        "hadn't",
+        "if"
+      ],
+      "a": "If campus sidewalks hadn't been icy, students would've biked to exams.",
+      "altAnswers": [
+        "Students would've biked to exams if campus sidewalks hadn't been icy."
+      ],
+      "exp": "Mệnh đề 'if' loại 3 dùng 'hadn't been icy', nối với vế kết quả 'students would've biked to exams.'. Thực tế là vỉa hè trong trường ĐÃ đóng băng trơn trượt nên sinh viên đã không đạp xe đi thi.",
+      "trans": "Nếu vỉa hè trong trường không đóng băng thì sinh viên đã đạp xe đi thi rồi.",
+      "tip": "Động từ 'biked' (/baɪkt/, 1 âm tiết) đọc đuôi '-ed' là /t/ vô thanh sau /k/; 'been' trong tiếng Anh Mỹ đọc gọn thành /bɪn/."
+    },
+    {
+      "id": "c3_order_0379",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "had_been",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "rebuttal",
+        "muffled",
+        "every",
+        "been",
+        "heard",
+        "speakers",
+        "judges",
+        "auditorium",
+        "would've",
+        "hadn't",
+        "if"
+      ],
+      "a": "If auditorium speakers hadn't been muffled, judges would've heard every rebuttal.",
+      "altAnswers": [
+        "Judges would've heard every rebuttal if auditorium speakers hadn't been muffled."
+      ],
+      "exp": "Cụm 'hadn't been muffled' (không bị nghẹt/bịt tiếng) ở vế 'if' đi với 'would've heard' (hear – heard – heard). Thực tế là loa hội trường ĐÃ bị rè nghẹt nên ban giám khảo đã không nghe rõ từng phần phản biện.",
+      "trans": "Nếu loa hội trường không bị nghẹt tiếng thì ban giám khảo đã nghe rõ từng lượt phản biện."
+    },
+    {
+      "id": "c3_order_0380",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "had_been",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "earplugs",
+        "quieter",
+        "without",
+        "been",
+        "studied",
+        "hallways",
+        "juniors",
+        "dorm",
+        "would've",
+        "had",
+        "if"
+      ],
+      "a": "If dorm hallways had been quieter, juniors would've studied without earplugs.",
+      "altAnswers": [
+        "Juniors would've studied without earplugs if dorm hallways had been quieter."
+      ],
+      "exp": "Vế 'if' khẳng định với 'be': 'If dorm hallways had been quieter,' + 'juniors would've studied without earplugs.' ('juniors' = sinh viên năm ba ở Mỹ). Thực tế là hành lang ký túc xá ĐÃ KHÔNG yên tĩnh hơn nên sinh viên năm ba đã không thể ôn bài mà thiếu nút bịt tai.",
+      "trans": "Nếu hành lang ký túc xá yên tĩnh hơn thì sinh viên năm ba đã ôn bài mà không cần nút bịt tai.",
+      "tip": "Tính từ 'quieter' (/ˈkwaɪəɾər/, 3 âm tiết) vỗ nhẹ âm 't' giữa hai nguyên âm thành /ɾ/ và giữ đuôi /-ər/ cong lưỡi; danh từ 'dorm' (/dɔːrm/, 1 âm tiết) là cách gọi tắt ký túc xá ở Mỹ."
+    },
+    {
+      "id": "c3_order_0381",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "could_have",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "dollars",
+        "ID",
+        "twenty",
+        "student",
+        "saved",
+        "my",
+        "I",
+        "shown",
+        "could've",
+        "I'd",
+        "if"
+      ],
+      "a": "If I'd shown my student ID, I could've saved twenty dollars.",
+      "altAnswers": [
+        "I could've saved twenty dollars if I'd shown my student ID."
+      ],
+      "exp": "Dùng 'could've + V3' ('could've saved') để diễn tả khả năng/cơ hội tiết kiệm tiền trong quá khứ nếu điều kiện khác đi; phân từ hai của 'show' là 'shown'. Thực tế là tôi ĐÃ KHÔNG xuất trình thẻ sinh viên nên đã không thể tiết kiệm được hai mươi đô.",
+      "trans": "Nếu mình đưa thẻ sinh viên ra thì mình đã có thể tiết kiệm được hai mươi đô la.",
+      "tip": "Cụm 'could've' đọc gọn là /ˈkʊdəv/ (2 âm tiết, chữ 'l' câm); số từ 'twenty' (/ˈtwɛnti/, 2 âm tiết) giữ nguyên âm ngắn /ɛ/ ở âm đầu."
+    },
+    {
+      "id": "c3_order_0382",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "could_have",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "slides",
+        "folders",
+        "edited",
+        "cloud",
+        "teammates",
+        "synced",
+        "remote",
+        "could've",
+        "we'd",
+        "if"
+      ],
+      "a": "If we'd synced cloud folders, remote teammates could've edited slides.",
+      "altAnswers": [
+        "Remote teammates could've edited slides if we'd synced cloud folders."
+      ],
+      "exp": "Vế chính dùng 'could've edited' diễn tả khả năng/cơ hội có thể đã chỉnh sửa slide từ xa; vế 'if' dùng quá khứ hoàn thành rút gọn 'we'd synced'. Thực tế là chúng tôi ĐÃ KHÔNG đồng bộ thư mục đám mây nên đồng đội làm từ xa đã không thể chỉnh sửa slide.",
+      "trans": "Nếu tụi mình đồng bộ các thư mục đám mây thì đồng đội từ xa đã có thể chỉnh sửa slide rồi."
+    },
+    {
+      "id": "c3_order_0383",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "could_have",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "lines",
+        "sandwiches",
+        "cafeteria",
+        "skipped",
+        "noisy",
+        "you",
+        "packed",
+        "could've",
+        "you'd",
+        "if"
+      ],
+      "a": "If you'd packed sandwiches, you could've skipped noisy cafeteria lines.",
+      "altAnswers": [
+        "You could've skipped noisy cafeteria lines if you'd packed sandwiches."
+      ],
+      "exp": "'Could've skipped' biểu thị cơ hội/khả năng tránh xếp hàng ở nhà ăn trong quá khứ nếu đã mang đồ ăn trưa; vế 'if' là 'If you'd packed sandwiches,'. Thực tế là bạn ĐÃ KHÔNG mang bánh mì kẹp theo nên bạn đã không thể bỏ qua hàng chờ ồn ào ở căn-tin.",
+      "trans": "Nếu bạn mang theo bánh mì kẹp thì bạn đã có thể tránh hàng chờ ồn ào ở căn-tin rồi.",
+      "tip": "Danh từ 'cafeteria' (/ˌkæfəˈtɪriə/, 5 âm tiết) nhấn ở âm thứ ba; danh từ 'sandwiches' (/ˈsænwɪtʃɪz/, 3 âm tiết) thường nuốt nhẹ chữ 'd' khi nói nhanh kiểu Mỹ."
+    },
+    {
+      "id": "c3_order_0384",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "could_have",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "sections",
+        "advisor",
+        "calculus",
+        "swapped",
+        "our",
+        "we",
+        "asked",
+        "could've",
+        "we'd",
+        "if"
+      ],
+      "a": "If we'd asked our advisor, we could've swapped calculus sections.",
+      "altAnswers": [
+        "We could've swapped calculus sections if we'd asked our advisor."
+      ],
+      "exp": "Trong điều kiện loại 3, 'could've swapped' nêu khả năng/cơ hội đổi lớp học phần trong quá khứ; vế 'if' dùng 'we'd asked' (= we had asked). Thực tế là chúng tôi ĐÃ KHÔNG hỏi cố vấn học tập nên đã không thể đổi sang nhóm lớp giải tích khác.",
+      "trans": "Nếu tụi mình hỏi cố vấn học tập thì tụi mình đã có thể đổi ca lớp giải tích rồi."
+    },
+    {
+      "id": "c3_order_0385",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "might_have",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "calmer",
+        "Trang",
+        "much",
+        "with",
+        "sounded",
+        "I",
+        "rehearsed",
+        "might've",
+        "I'd",
+        "if"
+      ],
+      "a": "If I'd rehearsed with Trang, I might've sounded much calmer.",
+      "altAnswers": [
+        "I might've sounded much calmer if I'd rehearsed with Trang."
+      ],
+      "exp": "Cụm 'might've + V3' ('might've sounded') diễn tả khả năng không chắc chắn trong quá khứ giả định (có lẽ đã nghe bình tĩnh hơn nhiều). Thực tế là tôi ĐÃ KHÔNG tập dượt cùng Trang nên không chắc liệu giọng nói có bình tĩnh hơn không.",
+      "trans": "Nếu mình tập dượt trước cùng Trang thì có lẽ giọng mình đã nghe bình tĩnh hơn nhiều.",
+      "tip": "Cụm 'might've' (/ˈmaɪɾəv/, 2 âm tiết) vỗ nhẹ âm 't' giữa hai nguyên âm thành /ɾ/ kiểu Mỹ; động từ 'rehearsed' (/rɪˈhɜːrst/, 2 âm tiết) đọc đuôi '-ed' là /t/ sau /s/."
+    },
+    {
+      "id": "c3_order_0386",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "might_have",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "easier",
+        "properly",
+        "quizzes",
+        "felt",
+        "biology",
+        "rested",
+        "morning",
+        "might've",
+        "I'd",
+        "if"
+      ],
+      "a": "If I'd rested properly, morning biology quizzes might've felt easier.",
+      "altAnswers": [
+        "Morning biology quizzes might've felt easier if I'd rested properly."
+      ],
+      "exp": "Dùng 'might've felt' để diễn tả khả năng không chắc chắn trong quá khứ (có lẽ đã thấy dễ hơn) đi kèm vế 'if' quá khứ hoàn thành 'If I'd rested properly,'. Thực tế là tôi ĐÃ KHÔNG nghỉ ngơi đầy đủ trước mấy bài kiểm tra sinh học buổi sáng.",
+      "trans": "Nếu mình nghỉ ngơi đầy đủ thì có lẽ mấy bài kiểm tra sinh học buổi sáng đã có cảm giác dễ hơn."
+    },
+    {
+      "id": "c3_order_0387",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "might_have",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "labs",
+        "stalled",
+        "graduate",
+        "toured",
+        "shuttles",
+        "delegates",
+        "airport",
+        "might've",
+        "hadn't",
+        "if"
+      ],
+      "a": "If airport shuttles hadn't stalled, delegates might've toured graduate labs.",
+      "altAnswers": [
+        "Delegates might've toured graduate labs if airport shuttles hadn't stalled."
+      ],
+      "exp": "'Might've toured' nêu khả năng không chắc chắn trong quá khứ ('có lẽ đã tham quan') sau mệnh đề điều kiện phủ định 'If airport shuttles hadn't stalled,'. Thực tế là xe trung chuyển sân bay ĐÃ bị chết máy/kẹt lại nên các đại biểu đã không kịp tham quan phòng thí nghiệm cao học.",
+      "trans": "Nếu xe trung chuyển sân bay không bị đứng máy thì có lẽ các đại biểu đã đi tham quan các phòng thí nghiệm cao học.",
+      "tip": "Danh từ 'delegates' (/ˈdɛləɡəts/, 3 âm tiết) mở đầu với nguyên âm ngắn /ɛ/; từ 'graduate' khi bổ nghĩa danh từ đọc /ˈɡrædʒuət/ (3 âm tiết, nhấn âm đầu)."
+    },
+    {
+      "id": "c3_order_0388",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "might_have",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "smoothly",
+        "nights",
+        "gone",
+        "vocabulary",
+        "gaming",
+        "memorizing",
+        "skipped",
+        "might've",
+        "you'd",
+        "if"
+      ],
+      "a": "If you'd skipped gaming nights, memorizing vocabulary might've gone smoothly.",
+      "altAnswers": [
+        "Memorizing vocabulary might've gone smoothly if you'd skipped gaming nights."
+      ],
+      "exp": "Cụm danh động từ 'memorizing vocabulary' làm chủ ngữ của 'might've gone smoothly' (go – went – gone), chỉ khả năng không chắc chắn trong quá khứ. Thực tế là bạn ĐÃ KHÔNG bỏ mấy đêm chơi game nên việc học thuộc từ vựng đã không trôi chảy lắm (có lẽ đã suôn sẻ hơn nếu bạn bỏ chơi game).",
+      "trans": "Nếu bạn bỏ qua mấy đêm chơi game thì có lẽ việc học thuộc từ vựng đã diễn ra suôn sẻ."
+    },
+    {
+      "id": "c3_order_0389",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "question_cond3",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "libraries",
+        "studied",
+        "closed",
+        "blizzards",
+        "have",
+        "you",
+        "had",
+        "if",
+        "would",
+        "where",
+        "?"
+      ],
+      "a": "Where would you have studied if blizzards had closed libraries?",
+      "altAnswers": [
+        "If blizzards had closed libraries, where would you have studied?"
+      ],
+      "exp": "Câu hỏi điều kiện loại 3 đảo 'would' trước chủ ngữ: 'Where would you have studied' + 'if blizzards had closed libraries?'. Cũng có thể đưa vế 'if' lên trước kèm dấu phẩy. Thực tế là bão tuyết ĐÃ KHÔNG khiến các thư viện phải đóng cửa.",
+      "trans": "Bạn đã học bài ở đâu nếu bão tuyết làm đóng cửa các thư viện?",
+      "tip": "Danh từ 'libraries' (/ˈlaɪbrɛriz/, 3 âm tiết) nhớ phát âm đủ cả hai âm /r/ và nguyên âm ngắn /ɛ/; danh từ 'blizzards' (/ˈblɪzərdz/, 2 âm tiết) giữ đuôi /-ərdz/ cong lưỡi."
+    },
+    {
+      "id": "c3_order_0390",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "question_cond3",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "died",
+        "borrowed",
+        "yours",
+        "have",
+        "calculator",
+        "you",
+        "had",
+        "if",
+        "would",
+        "what",
+        "?"
+      ],
+      "a": "What calculator would you have borrowed if yours had died?",
+      "altAnswers": [
+        "If yours had died, what calculator would you have borrowed?"
+      ],
+      "exp": "Cụm nghi vấn 'What calculator' đứng đầu câu hỏi, tiếp theo là 'would + S + have + V3' ('would you have borrowed') và vế 'if yours had died?'. Thực tế là máy tính của bạn ĐÃ KHÔNG bị hết pin/hỏng.",
+      "trans": "Bạn sẽ mượn chiếc máy tính nào nếu chiếc của bạn bị sập nguồn?"
+    },
+    {
+      "id": "c3_order_0391",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "question_cond3",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "shifted",
+        "hours",
+        "deadlines",
+        "office",
+        "attended",
+        "have",
+        "had",
+        "Noah",
+        "if",
+        "would",
+        "?"
+      ],
+      "a": "Would Noah have attended office hours if deadlines had shifted?",
+      "altAnswers": [
+        "If deadlines had shifted, would Noah have attended office hours?"
+      ],
+      "exp": "Câu hỏi Yes/No điều kiện loại 3 bắt đầu bằng 'Would + S + have + V3': 'Would Noah have attended office hours' + 'if deadlines had shifted?'. Thực tế là các hạn chót nộp bài ĐÃ KHÔNG thay đổi.",
+      "trans": "Noah có đi giờ tiếp sinh viên không nếu các hạn chót nộp bài thay đổi?",
+      "tip": "Danh từ 'deadlines' (/ˈdɛdlaɪnz/, 2 âm tiết) nhấn ở âm đầu với nguyên âm ngắn /ɛ/; động từ 'shifted' (/ˈʃɪftɪd/, 2 âm tiết) đọc đuôi '-ed' là /ɪd/ sau âm /t/."
+    },
+    {
+      "id": "c3_order_0392",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "question_cond3",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "volunteered",
+        "thesis",
+        "Mai",
+        "your",
+        "proofread",
+        "hadn't",
+        "if",
+        "would've",
+        "who",
+        "?"
+      ],
+      "a": "Who would've proofread your thesis if Mai hadn't volunteered?",
+      "altAnswers": [
+        "If Mai hadn't volunteered, who would've proofread your thesis?"
+      ],
+      "exp": "Khi 'Who' làm chủ ngữ câu hỏi loại 3, nối thẳng 'Who would've + V3' ('proofread' giữ nguyên cách viết ở V3); vế 'if' phủ định là 'if Mai hadn't volunteered?'. Thực tế là Mai ĐÃ xung phong đọc hiệu đính luận văn cho bạn.",
+      "trans": "Ai sẽ đọc soát lỗi luận văn cho bạn nếu Mai không tình nguyện giúp?"
+    },
+    {
+      "id": "c3_order_0393",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "question_cond3",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "matched",
+        "picked",
+        "salaries",
+        "have",
+        "internship",
+        "Chloe",
+        "had",
+        "if",
+        "would",
+        "which",
+        "?"
+      ],
+      "a": "Which internship would Chloe have picked if salaries had matched?",
+      "altAnswers": [
+        "If salaries had matched, which internship would Chloe have picked?"
+      ],
+      "exp": "Cụm 'Which internship' mở đầu câu hỏi, đảo 'would' trước 'Chloe', theo sau là 'have picked' và vế 'if salaries had matched?'. Thực tế là mức lương của các suất thực tập ĐÃ KHÔNG ngang nhau.",
+      "trans": "Chloe đã chọn suất thực tập nào nếu mức lương ngang nhau?",
+      "tip": "Danh từ 'internship' (/ˈɪntɜːrnʃɪp/, 3 âm tiết) nhấn âm đầu và giữ nguyên âm cong lưỡi /ɜːr/; danh từ 'salaries' (/ˈsæləriz/, 3 âm tiết) dùng nguyên âm bẹt /æ/."
+    },
+    {
+      "id": "c3_order_0394",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "had_had",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "sparkled",
+        "mics",
+        "readings",
+        "wireless",
+        "poetry",
+        "had",
+        "clubs",
+        "had",
+        "would've",
+        "if"
+      ],
+      "a": "If clubs had had wireless mics, poetry readings would've sparkled.",
+      "altAnswers": [
+        "Poetry readings would've sparkled if clubs had had wireless mics."
+      ],
+      "exp": "Cấu trúc 'had had' chuẩn mực: 'had' đầu là trợ động từ quá khứ hoàn thành, 'had' sau là phân từ hai của 'have' (có). Thực tế là các câu lạc bộ ĐÃ KHÔNG có micro không dây nên những buổi đọc thơ đã không tỏa sáng như thế.",
+      "trans": "Nếu các câu lạc bộ có micro không dây thì mấy buổi đọc thơ đã thật sự nổi bật rồi."
+    },
+    {
+      "id": "c3_order_0395",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "had_had",
+      "context": "food_cafe",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "theses",
+        "outlets",
+        "polished",
+        "shops",
+        "seniors",
+        "had",
+        "coffee",
+        "had",
+        "would've",
+        "if"
+      ],
+      "a": "If coffee shops had had outlets, seniors would've polished theses.",
+      "altAnswers": [
+        "Seniors would've polished theses if coffee shops had had outlets."
+      ],
+      "exp": "Dùng 'had had' trong mệnh đề 'if' loại 3 để chia quá khứ hoàn thành cho động từ 'have' ('If coffee shops had had outlets,'). Thực tế là các quán cà phê ĐÃ KHÔNG có ổ cắm điện nên sinh viên năm cuối đã không ở đó trau chuốt luận văn.",
+      "trans": "Nếu các quán cà phê có ổ cắm điện thì sinh viên năm cuối đã trau chuốt luận văn ở đó rồi.",
+      "tip": "Danh từ số nhiều 'theses' (/ˈθiːsiːz/, 2 âm tiết) mở đầu bằng âm /θ/ và kéo dài đuôi /-siːz/; động từ 'polished' (/ˈpɑːlɪʃt/, 2 âm tiết) đọc đuôi '-ed' là /t/ sau /ʃ/."
+    },
+    {
+      "id": "c3_order_0396",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "passive_cond3",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "refunded",
+        "vanished",
+        "textbooks",
+        "been",
+        "rented",
+        "have",
+        "receipts",
+        "had",
+        "wouldn't",
+        "if"
+      ],
+      "a": "If receipts had vanished, rented textbooks wouldn't have been refunded.",
+      "altAnswers": [
+        "Rented textbooks wouldn't have been refunded if receipts had vanished."
+      ],
+      "exp": "Mệnh đề chính dùng bị động điều kiện loại 3 phủ định 'wouldn't have been + V3' ('wouldn't have been refunded') vì giáo trình thuê là vật được hoàn tiền. Thực tế là hóa đơn ĐÃ KHÔNG bị mất nên sách giáo trình thuê ĐÃ được hoàn tiền.",
+      "trans": "Nếu hóa đơn biến mất thì sách giáo trình thuê đã không được hoàn tiền.",
+      "tip": "Danh từ 'receipts' (/rɪˈsiːts/, 2 âm tiết) nhấn ở âm thứ hai và có chữ 'p' hoàn toàn câm; phân từ hai 'been' đọc ngắn gọn là /bɪn/ trong tiếng Anh Mỹ."
+    },
+    {
+      "id": "c3_order_0397",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "passive_cond3",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "admitted",
+        "expired",
+        "students",
+        "been",
+        "exchange",
+        "have",
+        "visas",
+        "had",
+        "wouldn't",
+        "if"
+      ],
+      "a": "If visas had expired, exchange students wouldn't have been admitted.",
+      "altAnswers": [
+        "Exchange students wouldn't have been admitted if visas had expired."
+      ],
+      "exp": "Chủ ngữ 'exchange students' (sinh viên trao đổi) chịu hành động xét nhập cảnh nên dùng bị động loại 3 phủ định: 'wouldn't have been admitted'. Thực tế là thị thực ĐÃ KHÔNG hết hạn nên sinh viên trao đổi ĐÃ được cho nhập cảnh.",
+      "trans": "Nếu thị thực đã hết hạn thì sinh viên trao đổi đã không được cho phép nhập cảnh."
+    },
+    {
+      "id": "c3_order_0398",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "passive_cond3",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "excused",
+        "arrived",
+        "exams",
+        "been",
+        "missed",
+        "notes",
+        "clinic",
+        "had",
+        "would've",
+        "if"
+      ],
+      "a": "If clinic notes had arrived, missed exams would've been excused.",
+      "altAnswers": [
+        "Missed exams would've been excused if clinic notes had arrived."
+      ],
+      "exp": "Bị động điều kiện loại 3 khẳng định 'would've been + V3' ('would've been excused' = được miễn/chấp nhận vắng có phép) đi với vế 'if clinic notes had arrived'. Thực tế là giấy xác nhận phòng khám ĐÃ KHÔNG đến nên các bài thi bỏ lỡ đã không được tính là vắng có phép.",
+      "trans": "Nếu giấy xác nhận của phòng khám đến kịp thì mấy bài thi bị lỡ đã được miễn trừ có phép."
+    },
+    {
+      "id": "c3_order_0399",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "inverted_had",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "indoors",
+        "rehearsal",
+        "studied",
+        "seniors",
+        "canceled",
+        "graduating",
+        "storms",
+        "heavy",
+        "would've",
+        "had"
+      ],
+      "a": "Had heavy storms canceled rehearsal, graduating seniors would've studied indoors.",
+      "altAnswers": [
+        "Graduating seniors would've studied indoors had heavy storms canceled rehearsal."
+      ],
+      "exp": "Đảo ngữ điều kiện loại 3 lược bỏ 'if' và đưa 'Had' lên đầu mệnh đề điều kiện: 'Had heavy storms canceled rehearsal,'. Có thể đặt vế đảo ngữ ra sau mà không cần dấu phẩy. Thực tế là bão lớn ĐÃ KHÔNG hủy buổi tổng duyệt nên sinh viên sắp tốt nghiệp đã không học trong nhà.",
+      "trans": "Nếu bão lớn làm hủy buổi tổng duyệt thì sinh viên sắp tốt nghiệp đã học bài trong nhà rồi.",
+      "tip": "Động từ 'canceled' (/ˈkænsəld/, 2 âm tiết) viết một chữ 'l' theo chuẩn tiếng Anh Mỹ và đọc đuôi '-ed' là /d/; trạng từ 'indoors' (/ˌɪnˈdɔːrz/, 2 âm tiết) giữ /r/ cong lưỡi."
+    },
+    {
+      "id": "c3_order_0400",
+      "type": "order",
+      "tag": "cond_3",
+      "subskill": "inverted_had",
+      "context": "daily_life",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "everything",
+        "drafts",
+        "erased",
+        "thesis",
+        "crashes",
+        "exported",
+        "not",
+        "Nam",
+        "would've",
+        "had"
+      ],
+      "a": "Had Nam not exported thesis drafts, crashes would've erased everything.",
+      "altAnswers": [
+        "Crashes would've erased everything had Nam not exported thesis drafts."
+      ],
+      "exp": "Đảo ngữ phủ định loại 3 đặt 'not' ngay sau chủ ngữ: 'Had Nam not exported thesis drafts,' (tuyệt đối không viết tắt 'Hadn't' ở đầu câu). Thực tế là Nam ĐÃ xuất lưu các bản nháp luận văn nên sự cố treo máy đã không xóa sạch mọi thứ.",
+      "trans": "Nếu Nam không xuất lưu các bản nháp luận văn thì lỗi sập máy đã xóa sạch mọi thứ rồi."
     }
   ]
 }

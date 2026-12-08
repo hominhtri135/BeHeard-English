@@ -8433,6 +8433,1256 @@
       "exp": "Phê bình/tiếc nuối hành động quá khứ: 'Megan + shouldn't have + cranked + her earbuds + past safe volume limits'.",
       "trans": "Đáng lẽ Megan không nên vặn tai nghe vượt quá mức âm lượng an toàn.",
       "tip": "Từ 'earbuds' (/ˈɪrbʌdz/, 2 âm tiết, tai nghe nhét tai) giữ âm /ɪr/ cong lưỡi rõ ở âm đầu và bật nhẹ /dz/ ở cuối."
+    },
+    {
+      "id": "mod_order_0351",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "ability_can",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "kiosks",
+        "can",
+        "view",
+        "students",
+        "grades",
+        "campus",
+        "on"
+      ],
+      "a": "Students can view grades on campus kiosks.",
+      "altAnswers": [
+        "On campus kiosks, students can view grades."
+      ],
+      "exp": "Cấu trúc khẳng định chỉ khả năng/tiện ích: 'Students + can + view + grades + on campus kiosks'. Cụm nơi chốn 'on campus kiosks' có thể đảo lên đầu câu kèm dấu phẩy.",
+      "trans": "Sinh viên có thể xem điểm trên các ki-ốt điện tử trong khuôn viên trường.",
+      "tip": "Từ 'kiosks' (/ˈkiːɑːsks/, 2 âm tiết, ki-ốt tra cứu) nhấn âm đầu 'ki-' và bật gọn cụm phụ âm cuối /sks/."
+    },
+    {
+      "id": "mod_order_0352",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "promise_will",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "letter",
+        "I",
+        "proofread",
+        "scholarship",
+        "will",
+        "your",
+        "tonight"
+      ],
+      "a": "I will proofread your scholarship letter tonight.",
+      "altAnswers": [
+        "Tonight, I will proofread your scholarship letter."
+      ],
+      "exp": "Lời hứa hỗ trợ dùng 'S + will + V nguyên mẫu + O': 'I + will + proofread + your scholarship letter + tonight'. Trạng từ 'tonight' có thể đứng đầu hoặc cuối câu.",
+      "trans": "Tối nay mình sẽ đọc soát lỗi thư xin học bổng giúp bạn.",
+      "tip": "Động từ 'proofread' (/ˈpruːfriːd/, 2 âm tiết, đọc soát lỗi) nhấn âm đầu 'proof-' với cả hai nguyên âm dài; ở quá khứ phần '-read' đổi sang /rɛd/."
+    },
+    {
+      "id": "mod_order_0353",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "inability_cant",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "without",
+        "iced",
+        "study",
+        "Mai",
+        "coffee",
+        "can't"
+      ],
+      "a": "Mai can't study without iced coffee.",
+      "altAnswers": [
+        "Without iced coffee, Mai can't study."
+      ],
+      "exp": "Câu phủ định với 'can't': 'Mai + can't + study + without iced coffee'. Có thể đảo 'without iced coffee' lên đầu câu để nhấn mạnh điều kiện quen thuộc.",
+      "trans": "Mai không thể học bài nếu thiếu cà phê đá."
+    },
+    {
+      "id": "mod_order_0354",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "advice_should",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "resumes",
+        "Friday",
+        "attach",
+        "before",
+        "applicants",
+        "should",
+        "updated"
+      ],
+      "a": "Applicants should attach updated resumes before Friday.",
+      "altAnswers": [
+        "Before Friday, applicants should attach updated resumes."
+      ],
+      "exp": "Lời khuyên nộp hồ sơ: 'Applicants + should + attach + updated resumes + before Friday'. Tính từ phân từ 'updated' đứng ngay trước danh từ 'resumes'.",
+      "trans": "Ứng viên nên đính kèm sơ yếu lý lịch đã cập nhật trước thứ Sáu.",
+      "tip": "Từ 'applicants' (/ˈæplɪkənts/, 3 âm tiết, ứng viên) nhấn âm đầu 'ap-' và bật gọn cụm phụ âm /nts/ ở cuối."
+    },
+    {
+      "id": "mod_order_0355",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "obligation_must",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "coats",
+        "experiments",
+        "must",
+        "chemists",
+        "during",
+        "wear",
+        "lab"
+      ],
+      "a": "Chemists must wear lab coats during experiments.",
+      "altAnswers": [
+        "During experiments, chemists must wear lab coats.",
+        "Chemists must wear coats during lab experiments.",
+        "During lab experiments, chemists must wear coats.",
+        "Lab chemists must wear coats during experiments.",
+        "During experiments, lab chemists must wear coats."
+      ],
+      "exp": "Nội quy an toàn bắt buộc: 'Chemists + must + wear + lab coats + during experiments'. Cụm 'during experiments' có thể đặt ở đầu hoặc cuối câu.",
+      "trans": "Các nhà hóa học phải mặc áo blouse phòng thí nghiệm trong khi làm thí nghiệm.",
+      "tip": "Từ 'chemists' (/ˈkɛmɪsts/, 2 âm tiết) đọc chữ 'ch' thành /k/ cứng và dùng nguyên âm /ɛ/ gọn ở âm đầu."
+    },
+    {
+      "id": "mod_order_0356",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "visas",
+        "have",
+        "student",
+        "carry",
+        "valid",
+        "to",
+        "interns"
+      ],
+      "a": "Interns have to carry valid student visas.",
+      "altAnswers": [
+        "Student interns have to carry valid visas."
+      ],
+      "exp": "Nghĩa vụ với 'have to': 'Interns + have to + carry + valid student visas'. Trật tự tính từ: 'valid' (còn hạn) đứng trước danh từ phụ 'student' và danh từ chính 'visas'.",
+      "trans": "Thực tập sinh phải mang theo thị thực sinh viên còn hiệu lực."
+    },
+    {
+      "id": "mod_order_0357",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "permission_may",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "two",
+        "rent",
+        "biology",
+        "I",
+        "may",
+        "textbooks",
+        "used",
+        "?"
+      ],
+      "a": "May I rent two used biology textbooks?",
+      "exp": "Câu xin phép lịch sự đảo 'May' lên đầu: 'May + I + rent + two used biology textbooks?'. Trật tự cụm danh từ là số lượng ('two') + tính từ ('used') + môn học ('biology') + 'textbooks'.",
+      "trans": "Em có thể thuê hai cuốn giáo trình sinh học cũ không ạ?"
+    },
+    {
+      "id": "mod_order_0358",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "advice_shouldnt",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "exams",
+        "breakfast",
+        "before",
+        "you",
+        "skip",
+        "morning",
+        "shouldn't"
+      ],
+      "a": "You shouldn't skip breakfast before morning exams.",
+      "altAnswers": [
+        "Before morning exams, you shouldn't skip breakfast."
+      ],
+      "exp": "Lời khuyên phủ định: 'You + shouldn't + skip + breakfast + before morning exams'. Sau 'shouldn't' luôn là động từ nguyên mẫu 'skip'.",
+      "trans": "Bạn không nên bỏ bữa sáng trước các kỳ thi buổi sáng.",
+      "tip": "Từ 'breakfast' (/ˈbrɛkfəst/, 2 âm tiết, bữa sáng) đọc nguyên âm đầu là /ɛ/ gọn, KHÔNG đọc giống động từ 'break' (/eɪ/)."
+    },
+    {
+      "id": "mod_order_0359",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "possibility_may",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "walking",
+        "delay",
+        "tour",
+        "rain",
+        "may",
+        "Saturday's",
+        "campus"
+      ],
+      "a": "Rain may delay Saturday's campus walking tour.",
+      "exp": "Diễn tả khả năng thời tiết: 'Rain + may + delay + Saturday's campus walking tour'. Sở hữu cách 'Saturday's' mở đầu cụm danh từ tân ngữ.",
+      "trans": "Mưa có thể làm hoãn chuyến đi bộ tham quan khuôn viên trường vào thứ Bảy."
+    },
+    {
+      "id": "mod_order_0360",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "request_can",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "jazz",
+        "record",
+        "you",
+        "university",
+        "can",
+        "tonight's",
+        "recital",
+        "?"
+      ],
+      "a": "Can you record tonight's university jazz recital?",
+      "exp": "Câu nhờ vả đảo 'Can' lên trước chủ ngữ: 'Can + you + record + tonight's university jazz recital?'. Lưu ý động từ 'record' nhấn âm hai.",
+      "trans": "Cậu quay lại buổi độc tấu nhạc jazz tối nay của trường đại học giúp mình được không?",
+      "tip": "Từ 'recital' (/rɪˈsaɪɾəl/, 3 âm tiết, buổi biểu diễn nhạc) nhấn âm hai '-ci-' và biến 't' thành âm vỗ /ɾ/ mềm trong tiếng Mỹ."
+    },
+    {
+      "id": "mod_order_0361",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "prohibition_mustnt",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "candles",
+        "inside",
+        "burn",
+        "scented",
+        "dorms",
+        "mustn't",
+        "residents"
+      ],
+      "a": "Residents mustn't burn scented candles inside dorms.",
+      "altAnswers": [
+        "Inside dorms, residents mustn't burn scented candles."
+      ],
+      "exp": "Quy định cấm phòng cháy: 'Residents + mustn't + burn + scented candles + inside dorms'. Cụm 'inside dorms' có thể đưa lên đầu câu.",
+      "trans": "Cư dân không được đốt nến thơm bên trong ký túc xá.",
+      "tip": "Từ 'scented' (/ˈsɛntɪd/, 2 âm tiết, có mùi thơm) câm chữ 'c', dùng nguyên âm /ɛ/ gọn và giữ rõ cụm /nt/."
+    },
+    {
+      "id": "mod_order_0362",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "polite_request",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "sister",
+        "quiz",
+        "vocabulary",
+        "you",
+        "my",
+        "could",
+        "on",
+        "?"
+      ],
+      "a": "Could you quiz my sister on vocabulary?",
+      "exp": "Yêu cầu lịch sự với cụm 'quiz someone on something' (kiểm tra/đố bài ai về chủ đề gì): 'Could + you + quiz + my sister + on vocabulary?'.",
+      "trans": "Bạn có thể dò bài từ vựng giúp em gái mình được không?",
+      "tip": "Từ 'vocabulary' (/voʊˈkæbjəlɛri/, 5 âm tiết, từ vựng) nhấn âm hai '-cab-', đọc rõ nguyên âm /ɛ/ ở '-ler-' và giữ /r/ cong lưỡi."
+    },
+    {
+      "id": "mod_order_0363",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "prohibition_mustnt",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "tea",
+        "near",
+        "iced",
+        "computers",
+        "sip",
+        "mustn't",
+        "readers"
+      ],
+      "a": "Readers mustn't sip iced tea near computers.",
+      "altAnswers": [
+        "Near computers, readers mustn't sip iced tea.",
+        "Readers near computers mustn't sip iced tea."
+      ],
+      "exp": "Nội quy khu máy tính thư viện: 'Readers + mustn't + sip + iced tea + near computers'. Không tách rời cụm 'iced tea'.",
+      "trans": "Người đọc không được uống trà đá gần máy tính."
+    },
+    {
+      "id": "mod_order_0364",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "promise_will",
+      "context": "work_online",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "links",
+        "forward",
+        "tonight",
+        "internship",
+        "I",
+        "will"
+      ],
+      "a": "I will forward internship links tonight.",
+      "altAnswers": [
+        "Tonight, I will forward internship links."
+      ],
+      "exp": "Lời hứa chuyển tiếp thông tin: 'I + will + forward + internship links + tonight'. Trạng từ thời gian 'tonight' đứng cuối hoặc đầu câu đều đúng.",
+      "trans": "Tối nay mình sẽ chuyển tiếp các đường link thực tập cho bạn.",
+      "tip": "Từ 'forward' (/ˈfɔːrwərd/, 2 âm tiết, chuyển tiếp) giữ rõ cả hai âm /r/ cong lưỡi trong giọng Mỹ."
+    },
+    {
+      "id": "mod_order_0365",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "wh_question",
+      "context": "study_campus",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "cards",
+        "activate",
+        "freshmen",
+        "library",
+        "should",
+        "where",
+        "their",
+        "?"
+      ],
+      "a": "Where should freshmen activate their library cards?",
+      "exp": "Câu hỏi Wh- với 'should': 'Where + should + S (freshmen) + V nguyên mẫu (activate) + O (their library cards)?'. Lưu ý không chèn 'do' vào câu hỏi có modal verb.",
+      "trans": "Sinh viên năm nhất nên kích hoạt thẻ thư viện ở đâu?",
+      "tip": "Từ 'freshmen' (/ˈfrɛʃmən/, 2 âm tiết, sinh viên năm nhất) đọc nguyên âm đầu /ɛ/ gọn và giảm âm hai thành /mən/."
+    },
+    {
+      "id": "mod_order_0366",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "possibility_may",
+      "context": "travel_airport",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "early",
+        "might",
+        "flight",
+        "slightly",
+        "board",
+        "our",
+        "study-abroad"
+      ],
+      "a": "Our study-abroad flight might board slightly early.",
+      "exp": "Phỏng đoán với 'might': 'Our study-abroad flight + might + board + slightly early'. Trạng từ mức độ 'slightly' bổ nghĩa trực tiếp ngay trước 'early'.",
+      "trans": "Chuyến bay du học của tụi mình có thể lên máy bay sớm hơn một chút."
+    },
+    {
+      "id": "mod_order_0367",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "ability_can",
+      "context": "shopping",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "discounted",
+        "August",
+        "can",
+        "laptops",
+        "until",
+        "buy",
+        "graduates"
+      ],
+      "a": "Graduates can buy discounted laptops until August.",
+      "altAnswers": [
+        "Until August, graduates can buy discounted laptops."
+      ],
+      "exp": "Câu khẳng định nêu ưu đãi: 'Graduates + can + buy + discounted laptops + until August'. Cụm thời gian 'until August' có thể đặt đầu câu.",
+      "trans": "Sinh viên mới tốt nghiệp có thể mua laptop giảm giá cho đến tháng Tám.",
+      "tip": "Khi là danh từ số nhiều, 'graduates' (/ˈɡrædʒuəts/, 3 âm tiết, sinh viên tốt nghiệp) giảm nhẹ âm cuối thành /əts/, khác động từ kết thúc bằng /eɪts/."
+    },
+    {
+      "id": "mod_order_0368",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "health_sports",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "waivers",
+        "sign",
+        "medical",
+        "have",
+        "to",
+        "runners",
+        "varsity"
+      ],
+      "a": "Varsity runners have to sign medical waivers.",
+      "exp": "Nghĩa vụ bắt buộc với chủ ngữ số nhiều: 'Varsity runners + have to + sign + medical waivers'. Tránh bỏ sót 'to' giữa 'have' và 'sign'.",
+      "trans": "Các vận động viên chạy đội tuyển trường phải ký giấy miễn trừ y tế.",
+      "tip": "Từ 'waivers' (/ˈweɪvərz/, 2 âm tiết, giấy miễn trừ trách nhiệm) nhấn âm đầu 'wai-', giữ /ər/ cong lưỡi và âm /z/ cuối."
+    },
+    {
+      "id": "mod_order_0369",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "advice_should",
+      "context": "weather_weekend",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "fieldwork",
+        "notebooks",
+        "pack",
+        "geology",
+        "should",
+        "hikers",
+        "for"
+      ],
+      "a": "Hikers should pack notebooks for geology fieldwork.",
+      "altAnswers": [
+        "For geology fieldwork, hikers should pack notebooks.",
+        "Hikers should pack geology notebooks for fieldwork.",
+        "For fieldwork, hikers should pack geology notebooks."
+      ],
+      "exp": "Lời khuyên chuẩn bị đi thực địa: 'Hikers + should + pack + notebooks + for geology fieldwork'. Cụm mục đích 'for geology fieldwork' có thể đảo lên đầu câu.",
+      "trans": "Người đi thực địa nên mang sổ tay cho buổi khảo sát địa chất.",
+      "tip": "Từ 'geology' (/dʒiˈɑːlədʒi/, 4 âm tiết, địa chất học) nhấn mạnh âm hai '-o-' (/ɑː/) và giữ hai âm /dʒ/ rõ."
+    },
+    {
+      "id": "mod_order_0370",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "permission_may",
+      "context": "entertainment",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "script",
+        "overnight",
+        "I",
+        "drama",
+        "your",
+        "may",
+        "borrow",
+        "?"
+      ],
+      "a": "May I borrow your drama script overnight?",
+      "exp": "Câu xin phép lịch sự: 'May + I + borrow + your drama script + overnight?'. Trạng từ 'overnight' đặt tự nhiên ở cuối câu.",
+      "trans": "Mình có thể mượn kịch bản diễn kịch của bạn qua đêm không?"
+    },
+    {
+      "id": "mod_order_0371",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "daily_life",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "tonight",
+        "binders",
+        "organize",
+        "to",
+        "lab",
+        "has",
+        "Son"
+      ],
+      "a": "Son has to organize lab binders tonight.",
+      "altAnswers": [
+        "Tonight, Son has to organize lab binders."
+      ],
+      "exp": "Chủ ngữ ngôi ba số ít 'Son' đi với 'has to + V nguyên mẫu': 'Son + has to + organize + lab binders + tonight'.",
+      "trans": "Tối nay Sơn phải sắp xếp lại các bìa kẹp tài liệu thí nghiệm.",
+      "tip": "Từ 'binders' (/ˈbaɪndərz/, 2 âm tiết, bìa còng kẹp giấy) nhấn âm đầu 'bind-', cong lưỡi /ər/ và bật nhẹ /z/ ở cuối."
+    },
+    {
+      "id": "mod_order_0372",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "past_ability_could",
+      "context": "family_friends",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "effortlessly",
+        "French",
+        "translate",
+        "could",
+        "lectures",
+        "aunt",
+        "my"
+      ],
+      "a": "My aunt could translate French lectures effortlessly.",
+      "altAnswers": [
+        "My aunt could effortlessly translate French lectures.",
+        "My French aunt could translate lectures effortlessly.",
+        "My French aunt could effortlessly translate lectures."
+      ],
+      "exp": "Khả năng trong quá khứ dùng 'could + V nguyên mẫu': 'My aunt + could + translate + French lectures + effortlessly'. Trạng từ 'effortlessly' cũng có thể chen giữa 'could' và 'translate'.",
+      "trans": "Cô của tôi từng có thể dịch các bài giảng tiếng Pháp một cách nhẹ nhàng."
+    },
+    {
+      "id": "mod_order_0373",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "inability_cant",
+      "context": "food_cafe",
+      "difficulty": "easy",
+      "source": "authored",
+      "tokens": [
+        "campus",
+        "points",
+        "use",
+        "off",
+        "can't",
+        "dining",
+        "sophomores"
+      ],
+      "a": "Sophomores can't use dining points off campus.",
+      "altAnswers": [
+        "Off campus, sophomores can't use dining points."
+      ],
+      "exp": "Cấu trúc phủ định: 'Sophomores + can't + use + dining points + off campus'. Cụm 'off campus' (bên ngoài khuôn viên trường) không cần mạo từ 'the'.",
+      "trans": "Sinh viên năm hai không thể dùng điểm ăn uống ở bên ngoài khuôn viên trường."
+    },
+    {
+      "id": "mod_order_0374",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "polite_request",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "pitch",
+        "before",
+        "reviewing",
+        "mind",
+        "elevator",
+        "would",
+        "my",
+        "noon",
+        "you",
+        "?"
+      ],
+      "a": "Would you mind reviewing my elevator pitch before noon?",
+      "exp": "Lời nhờ rất lịch sự: 'Would you mind + V-ing (reviewing) + O (my elevator pitch) + before noon?'. 'Elevator pitch' là bài tự giới thiệu ngắn gọn 30–60 giây khi đi tìm việc.",
+      "trans": "Bạn có phiền xem qua bài giới thiệu bản thân ngắn gọn của mình trước buổi trưa không?",
+      "tip": "Từ 'elevator' (/ˈɛləveɪɾər/, 4 âm tiết, thang máy) dùng nguyên âm đầu /ɛ/, có âm vỗ /ɾ/ ở '-tor' và giữ /r/ cong lưỡi cuối."
+    },
+    {
+      "id": "mod_order_0375",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "person",
+        "theses",
+        "defend",
+        "have",
+        "in",
+        "did",
+        "seniors",
+        "to",
+        "?"
+      ],
+      "a": "Did seniors have to defend theses in person?",
+      "exp": "Câu hỏi quá khứ với 'have to': 'Did + S (seniors) + have to + V nguyên mẫu (defend) + theses + in person?'. Nhớ đưa 'have' về nguyên mẫu sau 'Did'.",
+      "trans": "Sinh viên năm cuối có phải bảo vệ khóa luận trực tiếp không?",
+      "tip": "Từ 'theses' (/ˈθiːsiːz/, 2 âm tiết, các khóa luận) là dạng số nhiều bất quy tắc với âm thứ hai đọc kéo dài /iːz/ và rung nhẹ."
+    },
+    {
+      "id": "mod_order_0376",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "had_better",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "departure",
+        "passports",
+        "better",
+        "before",
+        "photocopy",
+        "had",
+        "their",
+        "juniors",
+        "visiting"
+      ],
+      "a": "Visiting juniors had better photocopy their passports before departure.",
+      "altAnswers": [
+        "Before departure, visiting juniors had better photocopy their passports."
+      ],
+      "exp": "Lời khuyên nhấn mạnh với 'had better + V nguyên mẫu': 'Visiting juniors + had better + photocopy + their passports + before departure'.",
+      "trans": "Sinh viên năm ba đến học trao đổi tốt hơn hết là phô-tô hộ chiếu trước khi khởi hành.",
+      "tip": "Từ 'departure' (/dɪˈpɑːrtʃər/, 3 âm tiết, giờ khởi hành) nhấn âm hai '-par-' và giữ rõ cả hai âm /r/ cong lưỡi."
+    },
+    {
+      "id": "mod_order_0377",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "manuals",
+        "statistics",
+        "anymore",
+        "purchase",
+        "hardcover",
+        "to",
+        "don't",
+        "have",
+        "freshmen"
+      ],
+      "a": "Freshmen don't have to purchase hardcover statistics manuals anymore.",
+      "exp": "Không còn bắt buộc nữa: 'Freshmen + don't have to + purchase + hardcover statistics manuals + anymore'. Trạng từ 'anymore' đặt cuối câu phủ định.",
+      "trans": "Sinh viên năm nhất không còn phải mua sách hướng dẫn thống kê bìa cứng nữa.",
+      "tip": "Từ 'statistics' (/stəˈtɪstɪks/, 3 âm tiết, môn thống kê) nhấn âm hai '-tis-' với âm /ɪ/ gọn."
+    },
+    {
+      "id": "mod_order_0378",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "would_rather",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "sessions",
+        "rather",
+        "outdoors",
+        "exam",
+        "jog",
+        "after",
+        "would",
+        "intense",
+        "Kien"
+      ],
+      "a": "Kien would rather jog outdoors after intense exam sessions.",
+      "altAnswers": [
+        "After intense exam sessions, Kien would rather jog outdoors."
+      ],
+      "exp": "Diễn tả sở thích/ưu tiên: 'Kien + would rather + jog + outdoors + after intense exam sessions'. Sau 'would rather' là động từ nguyên mẫu không 'to'.",
+      "trans": "Kiên thích chạy bộ ngoài trời hơn sau những ca thi căng thẳng."
+    },
+    {
+      "id": "mod_order_0379",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "deduction_must_cant",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "remote",
+        "every",
+        "so",
+        "be",
+        "buried",
+        "walkway",
+        "classes",
+        "must",
+        "snow"
+      ],
+      "a": "Snow buried every walkway, so classes must be remote.",
+      "exp": "Suy luận logic ở hiện tại: nêu bằng chứng ('Snow buried every walkway') + ', so' + kết luận ('classes must be remote').",
+      "trans": "Tuyết phủ kín mọi lối đi rồi, nên chắc chắn các lớp học chuyển sang trực tuyến.",
+      "tip": "Từ 'remote' (/rɪˈmoʊt/, 2 âm tiết, học/làm từ xa) nhấn âm hai '-mote' với nguyên âm đôi /oʊ/ tròn môi."
+    },
+    {
+      "id": "mod_order_0380",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "be_able_to",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "lectures",
+        "stream",
+        "to",
+        "be",
+        "will",
+        "alumni",
+        "able",
+        "campus",
+        "soon"
+      ],
+      "a": "Soon alumni will be able to stream campus lectures.",
+      "altAnswers": [
+        "Alumni will be able to stream campus lectures soon.",
+        "Alumni will soon be able to stream campus lectures."
+      ],
+      "exp": "Khả năng trong tương lai dùng 'will be able to + V nguyên mẫu'. Trạng từ 'soon' có thể đứng đầu câu, cuối câu hoặc ngay sau 'will'.",
+      "trans": "Chẳng bao lâu nữa cựu sinh viên sẽ có thể xem phát trực tuyến các bài giảng của trường.",
+      "tip": "Từ 'alumni' (/əˈlʌmnaɪ/, 3 âm tiết, các cựu sinh viên) nhấn âm hai '-lum-' và kết thúc bằng nguyên âm đôi /aɪ/."
+    },
+    {
+      "id": "mod_order_0381",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "would_rather",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "midnight",
+        "texts",
+        "not",
+        "past",
+        "would",
+        "answer",
+        "study",
+        "I",
+        "rather"
+      ],
+      "a": "I would rather not answer study texts past midnight.",
+      "altAnswers": [
+        "Past midnight, I would rather not answer study texts."
+      ],
+      "exp": "Phủ định của 'would rather' đặt 'not' ngay sau 'rather': 'I + would rather not + answer + study texts + past midnight'.",
+      "trans": "Tôi không muốn trả lời tin nhắn học tập sau nửa đêm."
+    },
+    {
+      "id": "mod_order_0382",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "polite_request",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "tips",
+        "tonight",
+        "nursing",
+        "share",
+        "interview",
+        "could",
+        "her",
+        "Hannah",
+        "Aunt",
+        "?"
+      ],
+      "a": "Could Aunt Hannah share her nursing interview tips tonight?",
+      "exp": "Đề nghị lịch sự: 'Could + Aunt Hannah + share + her nursing interview tips + tonight?'. Cụm 'nursing interview tips' (mẹo phỏng vấn ngành điều dưỡng) có danh từ chính 'tips' ở cuối.",
+      "trans": "Tối nay dì Hannah có thể chia sẻ mẹo phỏng vấn ngành điều dưỡng của dì không?"
+    },
+    {
+      "id": "mod_order_0383",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "wh_question",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "partners",
+        "study",
+        "six",
+        "accommodate",
+        "can",
+        "cafe",
+        "campus",
+        "which",
+        "?"
+      ],
+      "a": "Which campus cafe can accommodate six study partners?",
+      "exp": "Câu hỏi chủ ngữ với 'Which + N': giữ trật tự xuôi 'Which campus cafe + can + accommodate + six study partners?'.",
+      "trans": "Quán cà phê nào trong trường có đủ chỗ cho sáu bạn học nhóm?",
+      "tip": "Động từ 'accommodate' (/əˈkɑːmədeɪt/, 4 âm tiết, chứa đủ/đáp ứng) nhấn âm hai '-com-' và viết hai chữ 'c', hai chữ 'm'."
+    },
+    {
+      "id": "mod_order_0384",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "had_better",
+      "context": "work_online",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "voicemail",
+        "follow-up",
+        "not",
+        "that",
+        "better",
+        "ignore",
+        "recruiter's",
+        "had",
+        "we"
+      ],
+      "a": "We had better not ignore that recruiter's follow-up voicemail.",
+      "exp": "Cảnh báo phủ định: 'We + had better not + ignore + that recruiter's follow-up voicemail'. Không đặt 'not' trước 'better'.",
+      "trans": "Tụi mình tốt hơn hết là đừng phớt lờ tin nhắn thoại theo dõi của nhà tuyển dụng đó.",
+      "tip": "Từ 'recruiter's' (/rɪˈkruːɾərz/, 3 âm tiết, của nhà tuyển dụng) nhấn âm hai '-crui-', có âm vỗ /ɾ/ mềm và giữ /r/ cong lưỡi."
+    },
+    {
+      "id": "mod_order_0385",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "deduction_must_cant",
+      "context": "study_campus",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "inside",
+        "auditorium",
+        "dark",
+        "be",
+        "Professor",
+        "looks",
+        "so",
+        "can't",
+        "Cho",
+        "the"
+      ],
+      "a": "The auditorium looks dark, so Professor Cho can't be inside.",
+      "exp": "Suy luận phủ định chắc chắn: 'The auditorium looks dark, so + Professor Cho + can't be + inside'. Nhớ dùng 'can't be' (không dùng 'mustn't be').",
+      "trans": "Hội trường trông tối om, nên Giáo sư Cho không thể đang ở bên trong được.",
+      "tip": "Từ 'auditorium' (/ˌɔːdɪˈtɔːriəm/, 5 âm tiết, hội trường/giảng đường lớn) nhấn chính âm ba '-to-' với âm /ɔːr/ cong lưỡi."
+    },
+    {
+      "id": "mod_order_0386",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "travel_airport",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "fees",
+        "conference",
+        "pay",
+        "to",
+        "baggage",
+        "have",
+        "didn't",
+        "Loc",
+        "yesterday"
+      ],
+      "a": "Yesterday Loc didn't have to pay conference baggage fees.",
+      "altAnswers": [
+        "Loc didn't have to pay conference baggage fees yesterday."
+      ],
+      "exp": "Phủ định quá khứ của 'have to': 'Loc + didn't have to + pay + conference baggage fees'. Trạng từ 'yesterday' có thể đứng đầu hoặc cuối câu.",
+      "trans": "Hôm qua Lộc không phải trả phí hành lý cho chuyến đi hội thảo."
+    },
+    {
+      "id": "mod_order_0387",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "modal_form",
+      "context": "shopping",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "paying",
+        "prices",
+        "compare",
+        "bookstore",
+        "before",
+        "to",
+        "ought",
+        "you"
+      ],
+      "a": "You ought to compare bookstore prices before paying.",
+      "altAnswers": [
+        "Before paying, you ought to compare bookstore prices."
+      ],
+      "exp": "Cấu trúc 'ought to + V nguyên mẫu': 'You + ought to + compare + bookstore prices + before paying'. Đừng quên 'to' sau 'ought'.",
+      "trans": "Bạn nên so sánh giá hiệu sách trước khi thanh toán.",
+      "tip": "Động từ 'compare' (/kəmˈpɛr/, 2 âm tiết, so sánh) nhấn âm hai '-pare' với nguyên âm /ɛ/ rõ và cong lưỡi /r/ cuối."
+    },
+    {
+      "id": "mod_order_0388",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "past_ability_could",
+      "context": "health_sports",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "equations",
+        "those",
+        "tiny",
+        "read",
+        "couldn't",
+        "Oanh",
+        "chemistry",
+        "glasses",
+        "without"
+      ],
+      "a": "Without glasses, Oanh couldn't read those tiny chemistry equations.",
+      "altAnswers": [
+        "Oanh couldn't read those tiny chemistry equations without glasses."
+      ],
+      "exp": "Không thể làm gì trong quá khứ: 'Oanh + couldn't + read + those tiny chemistry equations + without glasses'. Cụm 'without glasses' đảo được lên đầu câu.",
+      "trans": "Không đeo kính, Oanh không thể đọc được những phương trình hóa học nhỏ xíu đó.",
+      "tip": "Từ 'equations' (/ɪˈkweɪʒənz/, 3 âm tiết, phương trình) nhấn âm hai '-qua-' và đọc âm giữa '-t-' thành /ʒ/ rung mềm."
+    },
+    {
+      "id": "mod_order_0389",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "wh_question",
+      "context": "weather_weekend",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "lunch",
+        "finish",
+        "after",
+        "might",
+        "workshop",
+        "time",
+        "Sunday's",
+        "what",
+        "?"
+      ],
+      "a": "What time might Sunday's workshop finish after lunch?",
+      "exp": "Câu hỏi dự đoán giờ kết thúc: 'What time + might + S (Sunday's workshop) + V nguyên mẫu (finish) + after lunch?'.",
+      "trans": "Buổi tập huấn Chủ nhật có thể kết thúc lúc mấy giờ sau bữa trưa?"
+    },
+    {
+      "id": "mod_order_0390",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "advice_shouldnt",
+      "context": "entertainment",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "club",
+        "speech",
+        "jokes",
+        "during",
+        "stiff",
+        "memorize",
+        "shouldn't",
+        "contestants"
+      ],
+      "a": "Contestants shouldn't memorize stiff jokes during speech club.",
+      "altAnswers": [
+        "During speech club, contestants shouldn't memorize stiff jokes."
+      ],
+      "exp": "Lời khuyên phủ định: 'Contestants + shouldn't + memorize + stiff jokes + during speech club'. Cụm 'during speech club' đứng đầu hay cuối câu đều tự nhiên.",
+      "trans": "Thí sinh không nên học thuộc lòng những câu đùa gượng gạo trong buổi sinh hoạt câu lạc bộ hùng biện.",
+      "tip": "Từ 'memorize' (/ˈmɛməraɪz/, 3 âm tiết, học thuộc lòng) nhấn âm đầu 'mem-' với nguyên âm /ɛ/ gọn và kết thúc bằng âm /z/."
+    },
+    {
+      "id": "mod_order_0391",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "have_to",
+      "context": "daily_life",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "fall",
+        "passcodes",
+        "locker",
+        "every",
+        "renew",
+        "to",
+        "have",
+        "Tien",
+        "does",
+        "?"
+      ],
+      "a": "Does Tien have to renew locker passcodes every fall?",
+      "exp": "Câu hỏi hiện tại đơn với chủ ngữ số ít 'Tien': mượn 'Does' và đưa 'have to' về nguyên mẫu ('Does Tien have to renew...?').",
+      "trans": "Tiên có phải đổi mới mã tủ đồ mỗi mùa thu không?"
+    },
+    {
+      "id": "mod_order_0392",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "polite_request",
+      "context": "family_friends",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "building",
+        "engineering",
+        "tour",
+        "our",
+        "to",
+        "like",
+        "cousin",
+        "your",
+        "would",
+        "?"
+      ],
+      "a": "Would your cousin like to tour our engineering building?",
+      "altAnswers": [
+        "Would our cousin like to tour your engineering building?"
+      ],
+      "exp": "Lời mời lịch sự với 'Would + S + like + to V?': hai tính từ sở hữu 'your' và 'our' có thể đổi vị trí cho nhau mà câu vẫn đúng ngữ pháp.",
+      "trans": "Anh chị em họ của bạn có muốn tham quan tòa nhà kỹ thuật của tụi mình không?"
+    },
+    {
+      "id": "mod_order_0393",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "be_able_to",
+      "context": "food_cafe",
+      "difficulty": "medium",
+      "source": "authored",
+      "tokens": [
+        "dinners",
+        "cook",
+        "to",
+        "able",
+        "be",
+        "will",
+        "Nhi",
+        "finals",
+        "after"
+      ],
+      "a": "After finals, Nhi will be able to cook dinners.",
+      "altAnswers": [
+        "Nhi will be able to cook dinners after finals."
+      ],
+      "exp": "Khả năng tương lai: 'Nhi + will be able to + cook + dinners'. Cụm thời gian 'after finals' đặt ở đầu câu kèm dấu phẩy hoặc đặt cuối câu.",
+      "trans": "Sau kỳ thi cuối kỳ, Nhi sẽ có thể tự nấu các bữa tối."
+    },
+    {
+      "id": "mod_order_0394",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "should_have",
+      "context": "work_online",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "emailing",
+        "formulas",
+        "spreadsheet",
+        "before",
+        "quarterly",
+        "have",
+        "those",
+        "double-checked",
+        "should",
+        "Owen"
+      ],
+      "a": "Owen should have double-checked those quarterly spreadsheet formulas before emailing.",
+      "altAnswers": [
+        "Before emailing, Owen should have double-checked those quarterly spreadsheet formulas."
+      ],
+      "exp": "Tiếc nuối/phê bình việc đáng lẽ phải làm: 'Owen + should have + double-checked + those quarterly spreadsheet formulas + before emailing'.",
+      "trans": "Đáng lẽ Owen nên kiểm tra kỹ lại các công thức bảng tính hằng quý đó trước khi gửi email.",
+      "tip": "Từ 'quarterly' (/ˈkwɔːrtərli/, 3 âm tiết, hằng quý) nhấn âm đầu 'quar-' và giữ rõ cả hai âm /r/ cong lưỡi."
+    },
+    {
+      "id": "mod_order_0395",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "deduction_must_cant",
+      "context": "study_campus",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "calculus",
+        "failed",
+        "have",
+        "both",
+        "can't",
+        "quizzes",
+        "she",
+        "so",
+        "practice",
+        "aced",
+        "Lan"
+      ],
+      "a": "Lan aced both practice quizzes, so she can't have failed calculus.",
+      "altAnswers": [
+        "Lan failed calculus, so she can't have aced both practice quizzes."
+      ],
+      "exp": "Suy luận phủ định chắc chắn về quá khứ: 'Lan aced both practice quizzes, so + she + can't have + failed + calculus'. Động từ 'ace' nghĩa là đạt điểm xuất sắc.",
+      "trans": "Lan đạt điểm cao chót vót cả hai bài kiểm tra thử, nên cậu ấy không thể nào đã trượt môn giải tích.",
+      "tip": "Từ 'calculus' (/ˈkælkjələs/, 3 âm tiết, môn giải tích) nhấn âm đầu 'cal-' với nguyên âm /æ/ mở rõ."
+    },
+    {
+      "id": "mod_order_0396",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "should_have",
+      "context": "travel_airport",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "luggage",
+        "checked",
+        "inside",
+        "samples",
+        "glass",
+        "fragile",
+        "packed",
+        "have",
+        "shouldn't",
+        "we"
+      ],
+      "a": "We shouldn't have packed fragile glass samples inside checked luggage.",
+      "exp": "Tự trách về việc quá khứ: 'We + shouldn't have + packed + fragile glass samples + inside checked luggage'. Tính từ 'fragile' đứng trước chất liệu 'glass'.",
+      "trans": "Đáng lẽ tụi mình không nên gói các mẫu thủy tinh dễ vỡ vào hành lý ký gửi.",
+      "tip": "Trong tiếng Anh Mỹ, 'fragile' (/ˈfrædʒəl/, 2 âm tiết, dễ vỡ) đọc đuôi '-ile' ngắn là /əl/ (khác tiếng Anh-Anh đọc /aɪl/)."
+    },
+    {
+      "id": "mod_order_0397",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "be_able_to",
+      "context": "shopping",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "anywhere",
+        "study",
+        "to",
+        "able",
+        "been",
+        "has",
+        "Phat",
+        "headphones",
+        "noise-canceling",
+        "buying",
+        "since"
+      ],
+      "a": "Since buying noise-canceling headphones, Phat has been able to study anywhere.",
+      "altAnswers": [
+        "Phat has been able to study anywhere since buying noise-canceling headphones."
+      ],
+      "exp": "Khả năng ở thì hiện tại hoàn thành: 'Phat + has been able to + study + anywhere'. Cụm 'since buying noise-canceling headphones' đảo được giữa đầu và cuối câu.",
+      "trans": "Từ khi mua tai nghe chống ồn, Phát đã có thể học bài ở bất cứ đâu."
+    },
+    {
+      "id": "mod_order_0398",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "should_have",
+      "context": "health_sports",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "tours",
+        "freshman",
+        "orientation",
+        "during",
+        "sneakers",
+        "cushioned",
+        "worn",
+        "have",
+        "should",
+        "Nora"
+      ],
+      "a": "Nora should have worn cushioned sneakers during freshman orientation tours.",
+      "altAnswers": [
+        "During freshman orientation tours, Nora should have worn cushioned sneakers."
+      ],
+      "exp": "Tiếc nuối quá khứ dùng 'should have + V3': 'Nora + should have + worn + cushioned sneakers + during freshman orientation tours'. (wear–wore–worn).",
+      "trans": "Đáng lẽ Nora nên mang giày thể thao có đệm êm trong các chuyến tham quan định hướng tân sinh viên.",
+      "tip": "Từ 'cushioned' (/ˈkʊʃənd/, 2 âm tiết, có đệm êm) dùng nguyên âm /ʊ/ ngắn ở âm đầu và đuôi '-ed' đọc thành /d/ nhẹ."
+    },
+    {
+      "id": "mod_order_0399",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "possibility_may",
+      "context": "weather_weekend",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "survey",
+        "botany",
+        "outdoor",
+        "the",
+        "delayed",
+        "have",
+        "might",
+        "hailstorm",
+        "night's",
+        "last"
+      ],
+      "a": "Last night's hailstorm might have delayed the outdoor botany survey.",
+      "exp": "Phỏng đoán điều có thể đã xảy ra trong quá khứ: 'Last night's hailstorm + might have + delayed + the outdoor botany survey'.",
+      "trans": "Trận mưa đá tối qua có thể đã làm trễ buổi khảo sát thực vật học ngoài trời.",
+      "tip": "Từ 'botany' (/ˈbɑːtəni/, 3 âm tiết, thực vật học) nhấn âm đầu 'bot-' và đọc lướt nhẹ hai âm cuối '-tə-ni'."
+    },
+    {
+      "id": "mod_order_0400",
+      "type": "order",
+      "tag": "modal_verbs",
+      "subskill": "deduction_must_cant",
+      "context": "entertainment",
+      "difficulty": "hard",
+      "source": "authored",
+      "tokens": [
+        "begun",
+        "have",
+        "must",
+        "keynote",
+        "guest",
+        "the",
+        "so",
+        "full",
+        "looks",
+        "seat",
+        "auditorium",
+        "every"
+      ],
+      "a": "Every auditorium seat looks full, so the guest keynote must have begun.",
+      "exp": "Suy luận chắc chắn về quá khứ: 'Every auditorium seat looks full, so + the guest keynote + must have + begun'. (begin–began–begun).",
+      "trans": "Mọi ghế trong hội trường trông đều đã kín chỗ, nên chắc chắn bài phát biểu chính của khách mời đã bắt đầu rồi.",
+      "tip": "Từ 'keynote' (/ˈkiːnoʊt/, 2 âm tiết, bài phát biểu chính/chủ đề) nhấn âm đầu 'key-' với nguyên âm /iː/ dài và đuôi /oʊt/ rõ."
     }
   ]
 }
