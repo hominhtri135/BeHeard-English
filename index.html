@@ -264,19 +264,13 @@
       will-change: clip-path;
     }
 
-    /* Freeze non-VT CSS transitions & pause backdrop-filter blur during theme snapshot/wipe */
+    /* Freeze non-VT CSS transitions during theme snapshot/wipe (preserve backdrop-filter glass) */
     html.is-vt-theme,
     html.is-vt-theme *,
     html.is-vt-theme *::before,
     html.is-vt-theme *::after {
       transition-duration: 0s !important;
       transition-delay: 0s !important;
-    }
-
-    html.is-vt-theme .theme-toggle,
-    html.is-vt-theme .hero-kpi {
-      backdrop-filter: none !important;
-      -webkit-backdrop-filter: none !important;
     }
 
     /* Pure-GPU opacity veil fallback (unsupported browsers & low-power devices) */

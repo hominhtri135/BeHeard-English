@@ -107,6 +107,10 @@ const state = {
   // Confirm modal callback & modal focus stack
   confirmCallback: null,
   modalStack: [],
+
+  // App install prompt state
+  deferredInstallPrompt: null,
+  isInstallingApp: false,
 };
 
 const dom = {};
@@ -116,6 +120,7 @@ function cacheDom() {
   dom.appMain = document.getElementById('app-main');
   dom.appError = document.getElementById('app-load-error');
   dom.presetMistakeCount = document.getElementById('preset-mistake-count');
+  dom.installAppBtn = document.getElementById('install-app-btn');
   dom.themeToggleBtn = document.getElementById('theme-toggle-btn');
   dom.themeColorMeta = document.querySelector('meta[name="theme-color"]');
 
@@ -196,6 +201,9 @@ function cacheDom() {
   dom.confirmTitle = document.getElementById('confirm-title');
   dom.confirmMessage = document.getElementById('confirm-message');
   dom.confirmOkBtn = document.getElementById('confirm-ok-btn');
+  dom.installModal = document.getElementById('install-modal');
+  dom.installModalDynamic = document.getElementById('install-modal-dynamic');
+  dom.installModalFooter = document.getElementById('install-modal-footer');
   dom.toastContainer = document.getElementById('toast-container');
 }
 
@@ -725,7 +733,11 @@ function getTopActiveDialog() {
 }
 
 function hasBlockingModalOpen() {
-  return isModalEffectivelyOpen(dom.statsModal) || isModalEffectivelyOpen(dom.confirmModal);
+  return (
+    isModalEffectivelyOpen(dom.statsModal) ||
+    isModalEffectivelyOpen(dom.confirmModal) ||
+    isModalEffectivelyOpen(dom.installModal)
+  );
 }
 
 function syncBodyModalLock() {
@@ -902,6 +914,240 @@ function switchStatsTab(tabName) {
 
 function closeStatsModal({ restoreFocus = true } = {}) {
   closeModal(dom.statsModal, { restoreFocus });
+}
+
+/* ==================== APP INSTALL MODAL & SERVICE WORKER ==================== */
+
+const INSTALL_INLINE_ICONS = Object.freeze({
+  share:
+    '<svg class="icon" xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" x2="12" y1="2" y2="15"/></svg>',
+  'plus-square':
+    '<svg class="icon" xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M8 12h8"/><path d="M12 8v8"/></svg>',
+  'more-vertical':
+    '<svg class="icon" xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="1"/><circle cx="12" cy="5" r="1"/><circle cx="12" cy="19" r="1"/></svg>',
+});
+
+function detectInstallMode() {
+  if (state.deferredInstallPrompt) return 'native';
+  const ua = typeof navigator !== 'undefined' ? String(navigator.userAgent || '') : '';
+  const platform = typeof navigator !== 'undefined' ? String(navigator.platform || '') : '';
+  const maxTouchPoints =
+    typeof navigator !== 'undefined' && typeof navigator.maxTouchPoints === 'number'
+      ? navigator.maxTouchPoints
+      : 0;
+
+  if (/FBAN|FBAV|FB_IAB|Zalo|Instagram|Line\/|Musical_ly|TikTok|BytedanceWebview/i.test(ua)) {
+    return 'in_app';
+  }
+  const isIos =
+    /iPhone|iPad|iPod/i.test(ua) || (platform === 'MacIntel' && maxTouchPoints > 1);
+  if (isIos) {
+    if (/CriOS|FxiOS|EdgiOS|OPiOS/i.test(ua)) return 'ios_alt';
+    return 'ios_safari';
+  }
+  return 'android_manual';
+}
+
+function renderInstallModalContent() {
+  if (!dom.installModalDynamic || !dom.installModalFooter) return;
+  const mode = detectInstallMode();
+
+  if (mode === 'native') {
+    dom.installModalDynamic.innerHTML = `
+      <div class="install-note-card">
+        ${icon('info', { size: 16 })}
+        <span>Nhấn <strong>Đồng ý cài đặt</strong> để thêm Grammar Master dưới dạng ứng dụng trên máy.</span>
+      </div>
+    `;
+    dom.installModalFooter.innerHTML = `
+      <button type="button" class="btn-sec install-btn-later" data-action="close-install">Để sau</button>
+      <button type="button" id="install-confirm-btn" class="btn btn-gold install-btn-confirm" data-action="confirm-install-app">
+        ${icon('download', { size: 17, strokeWidth: 2.2 })}
+        <span>Đồng ý cài đặt</span>
+      </button>
+    `;
+    return;
+  }
+
+  if (mode === 'ios_safari') {
+    dom.installModalDynamic.innerHTML = `
+      <div class="install-steps-card">
+        <p class="install-steps-title">Hướng dẫn cài trên iPhone / iPad (Safari)</p>
+        <ol class="install-steps">
+          <li class="install-step">
+            <span class="install-step-num" aria-hidden="true">1</span>
+            <span class="install-step-text">Chạm biểu tượng <span class="nowrap"><strong>Chia sẻ</strong> <span class="install-inline-badge" aria-hidden="true">${INSTALL_INLINE_ICONS.share}</span></span> ở thanh dưới cùng trình duyệt.</span>
+          </li>
+          <li class="install-step">
+            <span class="install-step-num" aria-hidden="true">2</span>
+            <span class="install-step-text">Cuộn nhẹ và chọn <strong>Thêm vào Màn hình</strong> <span class="nowrap"><strong>chính</strong> <span class="install-inline-badge" aria-hidden="true">${INSTALL_INLINE_ICONS['plus-square']}</span>.</span></span>
+          </li>
+          <li class="install-step">
+            <span class="install-step-num" aria-hidden="true">3</span>
+            <span class="install-step-text">Nhấn <span class="nowrap"><strong>Thêm</strong> <span class="install-inline-badge" aria-hidden="true">${icon('check', { size: 13, strokeWidth: 2.6 })}</span></span> ở góc trên phải để hoàn tất.</span>
+          </li>
+        </ol>
+      </div>
+    `;
+  } else if (mode === 'ios_alt') {
+    dom.installModalDynamic.innerHTML = `
+      <div class="install-steps-card">
+        <p class="install-steps-title">Hướng dẫn cài trên iPhone / iPad</p>
+        <ol class="install-steps">
+          <li class="install-step">
+            <span class="install-step-num" aria-hidden="true">1</span>
+            <span class="install-step-text">Chạm biểu tượng <strong>Chia sẻ</strong> <span class="install-inline-badge" aria-hidden="true">${INSTALL_INLINE_ICONS.share}</span> ở góc trên phải trình duyệt.</span>
+          </li>
+          <li class="install-step">
+            <span class="install-step-num" aria-hidden="true">2</span>
+            <span class="install-step-text">Chọn <strong>Thêm vào Màn hình chính</strong> <span class="install-inline-badge" aria-hidden="true">${INSTALL_INLINE_ICONS['plus-square']}</span> rồi nhấn <strong>Thêm</strong>.</span>
+          </li>
+        </ol>
+        <p class="install-steps-hint">Nếu không thấy tùy chọn này, hãy mở trang bằng trình duyệt <strong>Safari</strong>.</p>
+      </div>
+    `;
+  } else if (mode === 'in_app') {
+    dom.installModalDynamic.innerHTML = `
+      <div class="install-note-card is-warn">
+        ${icon('info', { size: 16 })}
+        <span>Hãy mở trang bằng <strong>Chrome</strong> (Android) hoặc <strong>Safari</strong> (iPhone) để cài đặt ứng dụng.</span>
+      </div>
+    `;
+  } else {
+    dom.installModalDynamic.innerHTML = `
+      <div class="install-steps-card">
+        <p class="install-steps-title">Hướng dẫn cài trên trình duyệt điện thoại</p>
+        <ol class="install-steps">
+          <li class="install-step">
+            <span class="install-step-num" aria-hidden="true">1</span>
+            <span class="install-step-text">Chạm biểu tượng menu <span class="install-inline-badge" aria-hidden="true">${INSTALL_INLINE_ICONS['more-vertical']}</span> ở góc trên phải trình duyệt.</span>
+          </li>
+          <li class="install-step">
+            <span class="install-step-num" aria-hidden="true">2</span>
+            <span class="install-step-text">Chọn <strong>Cài đặt ứng dụng</strong> (hoặc <strong>Thêm vào màn hình chính</strong>) và xác nhận.</span>
+          </li>
+        </ol>
+      </div>
+    `;
+  }
+
+  dom.installModalFooter.innerHTML = `
+    <button type="button" id="install-done-btn" class="btn-modal-ok install-btn-done" data-action="close-install">Đã hiểu</button>
+  `;
+}
+
+function openInstallModal() {
+  if (!dom.installModal) return;
+  renderInstallModalContent();
+  const focusTarget =
+    document.getElementById('install-confirm-btn') ||
+    document.getElementById('install-done-btn') ||
+    dom.installModal.querySelector('[data-action="close-install"]');
+  openModal(dom.installModal, focusTarget);
+}
+
+function closeInstallModal({ restoreFocus = true } = {}) {
+  closeModal(dom.installModal, { restoreFocus });
+}
+
+async function handleConfirmInstallApp() {
+  const promptEvent = state.deferredInstallPrompt;
+  if (!promptEvent || state.isInstallingApp) {
+    renderInstallModalContent();
+    return;
+  }
+  state.isInstallingApp = true;
+  const confirmBtn = document.getElementById('install-confirm-btn');
+  if (confirmBtn) confirmBtn.disabled = true;
+  // Clear before prompting because beforeinstallprompt is one-shot per specification
+  state.deferredInstallPrompt = null;
+
+  try {
+    if (typeof promptEvent.prompt === 'function') {
+      await promptEvent.prompt();
+    }
+    const choice = await promptEvent.userChoice;
+    const isInstalledNow =
+      document.documentElement.getAttribute('data-app-installed') === 'true';
+    closeInstallModal({ restoreFocus: !isInstalledNow });
+    if (choice && choice.outcome === 'accepted') {
+      if (!isInstalledNow) {
+        showToast('Đang cài đặt Grammar Master vào màn hình chính...', 'success');
+      }
+    } else {
+      showToast('Bạn có thể cài đặt lại bất cứ lúc nào.', 'info');
+    }
+  } catch {
+    closeInstallModal();
+    showToast('Chưa thể mở hộp thoại cài đặt. Hãy thử lại sau.', 'warn');
+  } finally {
+    state.isInstallingApp = false;
+    if (confirmBtn) confirmBtn.disabled = false;
+  }
+}
+
+function initInstallPrompt() {
+  window.addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault();
+    state.deferredInstallPrompt = e;
+    if (isModalEffectivelyOpen(dom.installModal)) {
+      renderInstallModalContent();
+      document.getElementById('install-confirm-btn')?.focus({ preventScroll: true });
+    }
+  });
+
+  window.addEventListener('appinstalled', () => {
+    state.deferredInstallPrompt = null;
+    document.documentElement.setAttribute('data-app-installed', 'true');
+    if (isModalEffectivelyOpen(dom.installModal)) {
+      closeInstallModal({ restoreFocus: false });
+    }
+    showToast('Đã cài đặt ứng dụng thành công!', 'success');
+  });
+
+  try {
+    if (window.matchMedia) {
+      const mq = window.matchMedia('(display-mode: standalone)');
+      if (mq.matches) {
+        document.documentElement.setAttribute('data-standalone', 'true');
+      }
+      const onStandaloneChange = (ev) => {
+        if (ev.matches) {
+          document.documentElement.setAttribute('data-standalone', 'true');
+          if (isModalEffectivelyOpen(dom.installModal)) {
+            closeInstallModal({ restoreFocus: false });
+          }
+        }
+      };
+      if (typeof mq.addEventListener === 'function') {
+        mq.addEventListener('change', onStandaloneChange);
+      } else if (typeof mq.addListener === 'function') {
+        mq.addListener(onStandaloneChange);
+      }
+    }
+  } catch {
+    // Ignore unsupported matchMedia APIs
+  }
+}
+
+function initServiceWorker() {
+  if (typeof navigator === 'undefined' || !('serviceWorker' in navigator)) return;
+  const { protocol, hostname } = window.location || {};
+  const isAllowedOrigin =
+    protocol === 'https:' ||
+    hostname === 'localhost' ||
+    hostname === '127.0.0.1' ||
+    hostname === '[::1]';
+  if (!isAllowedOrigin) return;
+
+  const register = () => {
+    navigator.serviceWorker.register('./sw.js', { scope: './' }).catch(() => {});
+  };
+  if (document.readyState === 'complete') {
+    register();
+  } else {
+    window.addEventListener('load', register, { once: true });
+  }
 }
 
 /* ==================== HELPERS ==================== */
@@ -1659,6 +1905,9 @@ function syncViewClasses() {
   const inQuiz = state.view === 'test';
   document.body.classList.toggle('is-in-quiz', inQuiz);
   dom.appShell?.classList.toggle('is-in-quiz', inQuiz);
+  if (inQuiz && isModalEffectivelyOpen(dom.installModal)) {
+    closeInstallModal({ restoreFocus: false });
+  }
   syncStickyLaunchBar();
 }
 
@@ -3069,6 +3318,7 @@ function bindEvents() {
       // Close modal when clicking backdrop
       if (e.target === dom.statsModal) closeStatsModal();
       if (e.target === dom.confirmModal) closeConfirmModal();
+      if (e.target === dom.installModal) closeInstallModal();
       return;
     }
 
@@ -3077,6 +3327,15 @@ function bindEvents() {
     switch (action) {
       case 'toggle-theme':
         toggleTheme();
+        break;
+      case 'open-install-modal':
+        openInstallModal();
+        break;
+      case 'close-install':
+        closeInstallModal();
+        break;
+      case 'confirm-install-app':
+        handleConfirmInstallApp();
         break;
       case 'open-stats':
         openStatsModal();
@@ -3829,6 +4088,10 @@ function bindEvents() {
         closeConfirmModal();
         return;
       }
+      if (isModalEffectivelyOpen(dom.installModal)) {
+        closeInstallModal();
+        return;
+      }
       if (isModalEffectivelyOpen(dom.statsModal)) {
         closeStatsModal();
         return;
@@ -3982,12 +4245,15 @@ async function init() {
   initTheme();
   initSetupLayoutListener();
   initScrollFades();
+  initInstallPrompt();
   bindEvents();
 
   if (window.location.protocol === 'file:') {
     // Banner is already displayed by classic inline script; skip failing fetch
     return;
   }
+
+  initServiceWorker();
 
   try {
     const manifest = await loadManifest();

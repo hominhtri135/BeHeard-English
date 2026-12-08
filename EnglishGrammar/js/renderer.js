@@ -282,7 +282,7 @@ export function renderTopicsByCategory(
           aria-expanded="${isOpen ? 'true' : 'false'}"
           aria-controls="${escapeHtml(gridId)}"
         >
-          <span class="cat-chevron" aria-hidden="true">${icon('chevron-down', { size: 15 })}</span>
+          <span class="cat-chevron" aria-hidden="true"><span class="cat-chevron-glyph">${icon('chevron-down', { size: 14 })}</span></span>
           <span class="cat-icon" aria-hidden="true">${categoryIcon(cat.id, { size: 15 })}</span>
           <span class="cat-name-vi">${escapeHtml(cat.nameVi)}</span>
           <span class="cat-name-en">${escapeHtml(cat.name)}</span>

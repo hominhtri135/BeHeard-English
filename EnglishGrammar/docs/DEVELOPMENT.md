@@ -88,7 +88,7 @@ Mọi cặp màu chữ/nền phải đạt chuẩn tương phản **WCAG AA** (`
 - **Nút chuyển đổi:** Dạng **chỉ biểu tượng (icon-only)** `#theme-toggle-btn` (`moon` / `sun`), luôn cập nhật `aria-label` và `aria-pressed`.
 - **Hiệu ứng chuyển theme:**
   - Ưu tiên **`document.startViewTransition()`** lan tròn (`clip-path: circle(...)` từ tâm `#theme-toggle-btn` trên `::view-transition-new(root)`).
-  - Đóng băng chuyển tiếp DOM & tạm tắt `backdrop-filter` qua **`html.is-vt-theme`** (tự dọn ở `vt.finished` + timeout an toàn), thời lượng thích ứng `320–440ms`, trì hoãn `saveTheme()` khỏi callback chụp (flush trên `pagehide`), và fallback thuần GPU **`.theme-fade-veil`** (`opacity` `200ms`) trên trình duyệt chưa hỗ trợ View Transitions API hoặc thiết bị cấu hình thấp (`saveData`, RAM `<= 2 GB`, CPU `<= 2`).
+  - Đóng băng chuyển tiếp DOM về `0` qua **`html.is-vt-theme`** (**giữ nguyên `backdrop-filter`** để không chớp mất hiệu ứng kính mờ trên nút/thanh nổi; tự dọn ở `vt.finished` + timeout an toàn), thời lượng thích ứng `320–440ms`, trì hoãn `saveTheme()` khỏi callback chụp (flush trên `pagehide`), và fallback thuần GPU **`.theme-fade-veil`** (`opacity` `200ms`) trên trình duyệt chưa hỗ trợ View Transitions API hoặc thiết bị cấu hình thấp (`saveData`, RAM `<= 2 GB`, CPU `<= 2`).
   - Bỏ qua toàn bộ hiệu ứng khi bật **`prefers-reduced-motion: reduce`** (kiểm tra ở cả CSS media query lẫn hàm `prefersReducedMotion()` trong JS).
 
 ---
@@ -121,7 +121,7 @@ Toàn bộ asset nằm trong `./assets/` và `./site.webmanifest` (không dùng 
 - **Favicon tab trình duyệt PA 3 tối giản (thuần vector 3 chấm):**
   - `./assets/favicon.svg`, `./assets/favicon.ico`, `./assets/favicon-16x16.png`, `./assets/favicon-32x32.png`
   - Thiết kế 3 chấm màu `#558be5` / `#003fc0` / `#011083` kèm dải vàng đáy `#FFD700` trong khung bo góc viền `#031383`, sắc nét ở `16×16` và `32×32`.
-- **PWA & Open Graph:** `./assets/apple-touch-icon.png` (`180×180`), `./assets/icon-192.png`, `./assets/icon-512.png`, `./assets/og-cover.png` (`1200×630`) và `./site.webmanifest`.
+- **PWA & Open Graph:** `./assets/apple-touch-icon.png` (`180×180`), `./assets/icon-192.png`, `./assets/icon-512.png` (`purpose: "any"`), `./assets/icon-maskable-192.png`, `./assets/icon-maskable-512.png` (`purpose: "maskable"`, nền đục `#031383` và toàn bộ khung biểu tượng nằm gọn trong vùng an toàn tròn `80%`, `r = 204.8px` trên `512×512`), `./assets/og-cover.png` (`1200×630`), `./site.webmanifest` và `./sw.js`.
 - **Quy tắc URL:** Mọi đường dẫn trong `index.html` và `site.webmanifest` dùng `./`. **Ngoại lệ duy nhất:** các thẻ chia sẻ mạng xã hội `og:url`, `og:image`, `twitter:image` dùng URL **HTTPS canonical tuyệt đối** (`https://beheard-english.github.io/EnglishGrammar/...`).
 
 ---
@@ -131,6 +131,7 @@ Toàn bộ asset nằm trong `./assets/` và `./site.webmanifest` (không dùng 
 - **Khởi động nhẹ:** Khi mở trang, **chỉ fetch `./data/manifest.json`** với `{ cache: 'no-cache' }`.
 - **Tải lười theo yêu cầu:** Chỉ `fetch()` các tệp `data/topics/<topic>/<mode>.json` cho chủ đề và dạng bài người học chọn, kèm query cache-busting **`?v=<version>-<updatedAt>`** (qua `buildRelativeFileUrl()`, lưu ý `file` trong manifest đã có prefix `data/topics/...` nên không nhân đôi `./data/data/...`).
 - **Cache bộ nhớ an toàn:** Lưu trong `Map` theo key `"<topicId>:<mode>"` và luôn **trả về bản sao nông (`[...arr]`)** để code gọi không làm biến đổi cache.
+- **Service Worker App-Shell (`./sw.js`):** Dùng đường dẫn `./` 100%, chiến lược **Network-First** cho shell (`.html`, `.css`, `.js`, `.webmanifest`, `data/manifest.json`), **Stale-While-Revalidate** cho `assets/*`, và **Cache-First** theo đúng URL `?v=...` cho tối đa `40` tệp `data/topics/**` đã mở. **Tuyệt đối không pre-cache `data/topics/**`** lúc `install` để giữ nguyên cơ chế lazy-load nhẹ.
 - **Banner `file://` thân thiện:** Đặt một classic `<script>` nhỏ trong `index.html` kiểm tra `window.location.protocol === 'file:'` (chạy được cả khi trình duyệt chặn ES Modules) để hiện thông báo dễ hiểu cho người học thay vì màn hình trắng. Hướng dẫn chạy HTTP server cục bộ để trong `README.md`.
 
 ---
@@ -197,8 +198,8 @@ Toàn bộ asset nằm trong `./assets/` và `./site.webmanifest` (không dùng 
 Chạy từ thư mục gốc dự án (luôn thêm `PYTHONDONTWRITEBYTECODE=1` khi chạy Python để không tạo `__pycache__/`):
 
 ```bash
-# 1. Kiểm tra cú pháp ES Modules
-node --check js/*.js
+# 1. Kiểm tra cú pháp ES Modules & Service Worker
+node --check js/*.js sw.js
 
 # 2. Kiểm định toàn bộ 20 chủ đề / 80 tệp / 40.000 câu
 PYTHONDONTWRITEBYTECODE=1 python3 scripts/validate_db.py --all --strict --min-count 500 --report
