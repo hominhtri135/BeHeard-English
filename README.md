@@ -1,6 +1,6 @@
 # Be Heard English — Learning Hub
 
-Monorepo chứa các **ứng dụng web tĩnh độc lập** phục vụ lớp học **Be Heard Speaking** (luyện tiếng Anh Mỹ giao tiếp tự nhiên cho sinh viên & người đi làm Việt Nam).
+Monorepo chứa các **ứng dụng web tĩnh độc lập** phục vụ lớp học **Be Heard Speaking** (luyện tiếng Anh Mỹ giao tiếp tự nhiên cho sinh viên & người đi làm Việt Nam). Hỗ trợ giao diện **Light / Dark mode** (tự nhận diện `prefers-color-scheme`) và bộ biểu tượng **inline Lucide SVG** tự khép kín.
 
 - **Trang chủ (GitHub Pages):** https://hominhtri135.github.io/BeHeard-English/
 - **Grammar Master (Live):** https://hominhtri135.github.io/BeHeard-English/EnglishGrammar/
@@ -14,10 +14,10 @@ Mỗi thư mục con viết hoa (`PascalCase`) là một ứng dụng độc l�
 
 | Ứng dụng | Thư mục | Trình độ | Trạng thái | Mô tả & Quy mô | Link trực tiếp |
 | --- | --- | :-: | :-: | --- | --- |
-| 🚀 **Grammar Master** | `EnglishGrammar/` | A1–B1 | **Active** | 20 chủ đề ngữ pháp × 4 dạng bài (`mc`, `order`, `fill`, `error`), **20.000 câu** (250/mode) biên soạn thủ công chuẩn Anh–Mỹ (**50%** mục tiêu dài hạn 40.000 câu) | [Mở app](https://hominhtri135.github.io/BeHeard-English/EnglishGrammar/) · [README](./EnglishGrammar/README.md) |
-| 🗣️ **Speaking Shadowing** | — | A1–B2 | *Planned* | Luyện nói đuổi, nối âm & ngữ điệu giao tiếp kiểu Mỹ | *Sắp ra mắt* |
-| 📚 **Vocabulary Builder** | — | A1–B1 | *Planned* | Học từ vựng & cụm từ (collocations/phrasal verbs) theo ngữ cảnh đời thực | *Sắp ra mắt* |
-| 🎧 **Listening Lab** | — | A1–B2 | *Planned* | Nghe hiểu hội thoại tốc độ tự nhiên của người Mỹ | *Sắp ra mắt* |
+| **Grammar Master** | `EnglishGrammar/` | A1–B1 | **Active** (`v3.0.0`) | **40.000 câu (100%)** = 20 chủ đề (đủ 12 thì chuẩn + 8 chủ đề ngữ pháp trọng tâm) × 4 dạng bài (`mc`, `order`, `fill`, `error`) × 500 câu · `280 curated + 39.720 authored` · `14.907 altAnswers` (~`38M`) | [Mở app](https://hominhtri135.github.io/BeHeard-English/EnglishGrammar/) · [README](./EnglishGrammar/README.md) |
+| **Speaking Shadowing** | — | A1–B2 | *Planned* | Luyện nhịp điệu, trọng âm và nối âm qua mẫu câu giao tiếp đời sống tự nhiên chuẩn Anh–Mỹ | *Sắp ra mắt* |
+| **Vocabulary Builder** | — | A1–B1 | *Planned* | Hệ thống từ vựng, cụm động từ và cách kết hợp từ theo ngữ cảnh đời thực | *Sắp ra mắt* |
+| **Listening Lab** | — | A1–B2 | *Planned* | Bài tập nghe hiểu hội thoại ngắn tốc độ tự nhiên của người Mỹ | *Sắp ra mắt* |
 
 ---
 
@@ -25,33 +25,34 @@ Mỗi thư mục con viết hoa (`PascalCase`) là một ứng dụng độc l�
 
 ```text
 BeHeard-English/
-├── index.html                  # Portal trang chủ tự khép kín (đọc ./projects.json)
+├── index.html                  # Portal trang chủ tự khép kín (đọc ./projects.json, Lucide SVG, Light/Dark)
 ├── projects.json               # Danh bạ đăng ký các dự án con & roadmap
-├── start.sh                    # Khởi chạy HTTP server cục bộ (cổng 8080)
-├── .nojekyll                   # Tắt Jekyll để phục vụ thẳng trên GitHub Pages
+├── start.sh                    # HTTP server cục bộ dùng chung (cổng 8080, phục vụ / và /<SubProject>/)
+├── .nojekyll                   # Tắt Jekyll cho toàn bộ monorepo trên GitHub Pages
 ├── .gitignore                  # Quy tắc bỏ qua file tạm, cache, backup, secret
 ├── README.md                   # Tổng quan repository (file này)
 ├── AGENTS.md                   # Trung tâm định tuyến luật ngắn gọn cho AI agents
 ├── docs/                       # Tài liệu quy chuẩn dùng chung toàn hệ sinh thái
 │   ├── README.md               # Mục lục toàn bộ docs (root + sub-projects)
-│   ├── APP_DEVELOPMENT.md      # Chuẩn code static web, UI/UX, bảo mật, responsive
+│   ├── APP_DEVELOPMENT.md      # Chuẩn static web, Lucide SVG, Light/Dark mode, bảo mật, responsive
 │   ├── ENGLISH_STANDARDS.md    # Chuẩn tiếng Anh Mỹ giao tiếp, CEFR, QA 2 lớp
 │   ├── ADDING_NEW_PROJECT.md   # Hướng dẫn tạo & đăng ký dự án con mới
 │   └── GIT_AND_DEPLOY.md       # Quy trình Git, /mnt/DATA fileMode & GitHub Pages
-└── EnglishGrammar/             # Dự án con độc lập #1 — Grammar Master (v2)
+└── EnglishGrammar/             # Dự án con độc lập #1 — Grammar Master (40.000 câu, v3.0.0)
     ├── AGENTS.md               # Router luật cục bộ cho EnglishGrammar
     ├── README.md               # Hướng dẫn chi tiết Grammar Master
-    ├── index.html
-    ├── start.sh
-    ├── css/
-    ├── js/
-    ├── data/
-    ├── scripts/
+    ├── index.html              # Điểm vào chính (anti-flash theme script + ES module)
+    ├── css/                    # Giao diện responsive + Light/Dark tokens
+    ├── js/                     # 7 ES modules thuần (gồm icons.js inline Lucide SVG)
+    ├── data/                   # Thuần runtime: manifest.json + topics/ (80 file, ~38M)
+    ├── scripts/                # validate_db.py (gộp sẵn Schema v2), build_manifest.py, test_engine.mjs
     └── docs/
-        ├── ARCHITECTURE.md     # Kiến trúc & hợp đồng 6 module JS
-        ├── DATA_WORKFLOW.md    # Quy trình sửa/mở rộng 50→500 & thêm thì mới
+        ├── ARCHITECTURE.md     # Kiến trúc & hợp đồng 7 module JS
+        ├── DATA_WORKFLOW.md    # Hiện trạng 40.000 câu (100%), bảo trì & CLI scripts
         └── AUTHORING_GUIDE.md  # Hiến pháp biên soạn 100% thủ công chuẩn Anh–Mỹ
 ```
+
+*(Các app con dùng chung `.nojekyll` và `./start.sh` ở root; chỉ bổ sung 2 file riêng khi cần tách 1 app con thành repository độc lập.)*
 
 ---
 

@@ -1,6 +1,6 @@
-# Be Heard Grammar Question Bank — Authoring Guide (v2)
+# Be Heard Grammar Question Bank — Authoring Guide (v2 Schema · 40,000-Item Bank)
 
-> **Constitution for all 14 Topic Authors and QA Reviewers.**  
+> **Constitution for all 20 Topic Authors and QA Reviewers (`v3.0.0` — 40,000 items, 100% complete).**  
 > Every item in `EnglishGrammar/data/topics/<topic>/<mode>.json` must follow this guide before merging.
 
 ---
@@ -48,59 +48,54 @@ Replace these whenever writing new items or polishing legacy curated items:
 - **DO NOT** write or run any Python, JavaScript, or shell script to generate, permute, template-fill, or bulk-translate questions.
 - **Every single question must be hand-authored directly as natural JSON.** No Mad-Libs slots (`"Tom plays soccer on Monday"` / `"Anna plays tennis on Tuesday"`). Every item should feel like a unique, memorable micro-scene.
 - Scripts in `scripts/` may **ONLY** be used to validate (`validate_db.py`) and rebuild metadata (`build_manifest.py`).
-- Allowed `source` values: `"curated"`, `"authored"`, `"manual"`. **`"generated"` is strictly banned** by both `schema.json` and `validate_db.py`.
+- Allowed `source` values: `"curated"`, `"authored"`, `"manual"`. **`"generated"` is strictly banned** by both `scripts/validate_db.py` (inlined Schema v2) and `scripts/build_manifest.py`.
 
 ---
 
-## 3. Working with Legacy Curated Items (`data/curated/*.json`)
+## 3. Preserving the 280 Legacy Curated Items
 
-**Never edit or delete `data/curated/<topic>.json`.** Those 14 files preserve the 280 original extracted items (10 `mc` + 10 `order` per topic).
+The 14 original topics (`LEGACY_TOPICS` in `scripts/validate_db.py`) include **280 preserved legacy items** (`10 mc + 10 order` per topic = `20` per topic). The former standalone snapshot directory `data/curated/` has been removed during repo cleanup so `data/` contains strictly runtime files (`manifest.json` and `topics/`); the original raw snapshots remain archived in Git history at commit `f37b271`.
 
-When creating `data/topics/<topic>/<mode>.json` for Phase 1 (50 items/mode = 200 items/topic):
+- **Never delete or re-tag `0001`–`0010`** in `mc.json` or `order.json` for any of the 14 legacy topics — keep `source: "curated"` and their original IDs (`<prefix>_mc_0001`..`0010`, `<prefix>_order_0001`..`0010`). `validate_db.py` enforces `curated_n >= 10` on those files whenever `N >= 50`.
+- **6 expanded tenses** (`past_cont`, `future_cont`, `future_perf`, `present_perf_cont`, `past_perf_cont`, `future_perf_cont`) have no legacy items (`curated_n == 0`, 100% `source: "authored"`).
+- **Current bank scale (`v3.0.0`, 100% complete):** **40,000 items** (`20` topics × `4` modes × `500` items = `280 curated + 39,720 authored + 0 generated`, `14,907` `altAnswers`, ~`38M`):
+  1. **`mc.json` (500 items)**: `0001`–`0010` `curated` (14 legacy topics) + `0011`–`0500` `authored` (or `0001`–`0500` `authored` on the 6 added tenses).
+  2. **`order.json` (500 items)**: `0001`–`0010` `curated` (14 legacy topics) + `0011`–`0500` `authored` (or `0001`–`0500` `authored` on the 6 added tenses).
+  3. **`fill.json` (500 items)**: `0001`–`0500` `authored`.
+  4. **`error.json` (500 items)**: `0001`–`0500` `authored`.
+- **Polishing legacy items:** You may fix outdated/British wording (`stewardess` → `flight attendant`, `cinema` → `movie theater`), articles, casing quirks (`tV` → `TV`), commas, `altAnswers`, or enrich `exp`/`trans`/`tip` while preserving the original `id` and `source: "curated"`.
 
-1. **`mc.json` (50 items)**:
-   - Items `0001`–`0010`: Carry over all 10 legacy `mc` items with `source: "curated"` and IDs `<prefix>_mc_0001`..`0010`.
-   - **Editorially polish them**:
-     - Fix outdated/British wording (e.g., `stewardess` → `flight attendant`, `cinema` → `movie theater`).
-     - Fix missing articles or awkward phrasing (e.g., `wear uniform` → `wear a uniform`).
-     - Upgrade weak/obviously-fake distractors to plausible learner errors.
-     - Add `context` (from the 10 allowed codes).
-     - Expand brief 1-line `exp` into a helpful 2–3 line Vietnamese explanation with real context + learner pitfall, and add `tip` where genuinely useful.
-   - Items `0011`–`0050`: Hand-author **40 NEW** `mc` items with `source: "authored"`.
-2. **`order.json` (50 items)**:
-   - Items `0001`–`0010`: Carry over all 10 legacy `order` items with `source: "curated"` and IDs `<prefix>_order_0001`..`0010`.
-   - **Editorially polish them**: fix typos/casing quirks (e.g., `tV` → `TV`), missing commas after leading `If`-clauses in `a`, missing `altAnswers`, outdated terms, and enrich `context` + `exp` + `tip`. Ensure ordinary first word is lowercased in `tokens` and `?`/`!` is a separate final token when `a` ends with `?`/`!`.
-   - Items `0011`–`0050`: Hand-author **40 NEW** `order` items with `source: "authored"`.
-3. **`fill.json` (50 items)**:
-   - Items `0001`–`0050`: Hand-author **50 NEW** `fill` items with `source: "authored"`.
-4. **`error.json` (50 items)**:
-   - Items `0001`–`0050`: Hand-author **50 NEW** `error` items with `source: "authored"`.
-
-### Scaling Beyond Phase 1 (50 → 500 per mode)
-Never renumber existing IDs. Append new hand-authored items starting at `0051` up to `0500` (4-digit zero-padded: `ps_mc_0051` .. `ps_mc_0500`). Re-check all file ratios on the full file with `validate_db.py`.
+### Expanding Beyond 500 Items per Mode
+Never renumber existing IDs. Append new hand-authored items starting at `0501` (`ps_mc_0501`, zero-padded 4+ digits) with `source: "authored"` or `"manual"`. Re-check all file ratios on the full file with `validate_db.py`.
 
 ---
 
-## 4. The 14 Grammar Topics & ID Prefixes
+## 4. The 20 Grammar Topics & ID Prefixes (All 12 Tenses + 8 Core Topics)
 
-Output location: `EnglishGrammar/data/topics/<topic>/<mode>.json` where `<mode>` ∈ `{mc, order, fill, error}`.
+Output location: `EnglishGrammar/data/topics/<topic>/<mode>.json` where `<mode>` ∈ `{mc, order, fill, error}` (`80` files total).
 
-| # | Topic ID | Prefix | English Name | Vietnamese Name | Category | Level |
-| :-: | --- | :-: | --- | --- | --- | :-: |
-| 1 | `present_simple` | `ps` | Present Simple | Hiện tại đơn | `tenses` | A1 |
-| 2 | `past_simple` | `pas` | Past Simple | Quá khứ đơn | `tenses` | A1 |
-| 3 | `future_simple` | `fs` | Future Simple | Tương lai đơn | `tenses` | A1–A2 |
-| 4 | `present_cont` | `pc` | Present Continuous | Hiện tại tiếp diễn | `tenses` | A1 |
-| 5 | `present_perf` | `pp` | Present Perfect | Hiện tại hoàn thành | `tenses` | A2 |
-| 6 | `past_perf` | `pap` | Past Perfect | Quá khứ hoàn thành | `tenses` | B1 |
-| 7 | `cond_3` | `c3` | Conditional Type 3 | Câu điều kiện loại 3 | `clauses` | B1 |
-| 8 | `wish` | `wsh` | Wish Sentences | Câu ước với Wish | `clauses` | A2–B1 |
-| 9 | `passive` | `pasv` | Passive Voice | Câu bị động | `structures` | A2–B1 |
-| 10 | `modal_verbs` | `mod` | Modal Verbs | Động từ khuyết thiếu | `structures` | A1–A2 |
-| 11 | `comp_adj` | `cmp` | Comparative Adjectives | So sánh hơn | `modifiers` | A1–A2 |
-| 12 | `sup_adj` | `sup` | Superlative Adjectives | So sánh nhất | `modifiers` | A1–A2 |
-| 13 | `possessive` | `pos` | Possessive Case | Sở hữu cách & Đại từ sở hữu | `modifiers` | A1 |
-| 14 | `word_type` | `wt` | Word Type | Từ loại (Danh – Động – Tính – Trạng) | `vocabulary` | A2–B1 |
+| # | Topic ID | Prefix | English Name | Vietnamese Name | Category | Level | Curated? |
+| :-: | --- | :-: | --- | --- | --- | :-: | :-: |
+| 1 | `present_simple` | `ps` | Present Simple | Hiện tại đơn | `tenses` | A1 | Legacy (`20`) |
+| 2 | `past_simple` | `pas` | Past Simple | Quá khứ đơn | `tenses` | A1 | Legacy (`20`) |
+| 3 | `future_simple` | `fs` | Future Simple | Tương lai đơn | `tenses` | A1–A2 | Legacy (`20`) |
+| 4 | `present_cont` | `pc` | Present Continuous | Hiện tại tiếp diễn | `tenses` | A1 | Legacy (`20`) |
+| 5 | `past_cont` | `pac` | Past Continuous | Quá khứ tiếp diễn | `tenses` | A2 | `0` (authored) |
+| 6 | `future_cont` | `fc` | Future Continuous | Tương lai tiếp diễn | `tenses` | B1 | `0` (authored) |
+| 7 | `present_perf` | `pp` | Present Perfect | Hiện tại hoàn thành | `tenses` | A2 | Legacy (`20`) |
+| 8 | `past_perf` | `pap` | Past Perfect | Quá khứ hoàn thành | `tenses` | B1 | Legacy (`20`) |
+| 9 | `future_perf` | `fp` | Future Perfect | Tương lai hoàn thành | `tenses` | B1 | `0` (authored) |
+| 10 | `present_perf_cont` | `ppc` | Present Perfect Continuous | Hiện tại hoàn thành tiếp diễn | `tenses` | B1 | `0` (authored) |
+| 11 | `past_perf_cont` | `papc` | Past Perfect Continuous | Quá khứ hoàn thành tiếp diễn | `tenses` | B1 | `0` (authored) |
+| 12 | `future_perf_cont` | `fpc` | Future Perfect Continuous | Tương lai hoàn thành tiếp diễn | `tenses` | B1 | `0` (authored) |
+| 13 | `cond_3` | `c3` | Conditional Type 3 | Câu điều kiện loại 3 | `clauses` | B1 | Legacy (`20`) |
+| 14 | `wish` | `wsh` | Wish Sentences | Câu ước với Wish | `clauses` | A2–B1 | Legacy (`20`) |
+| 15 | `passive` | `pasv` | Passive Voice | Câu bị động | `structures` | A2–B1 | Legacy (`20`) |
+| 16 | `modal_verbs` | `mod` | Modal Verbs | Động từ khuyết thiếu | `structures` | A1–A2 | Legacy (`20`) |
+| 17 | `comp_adj` | `cmp` | Comparative Adjectives | So sánh hơn | `modifiers` | A1–A2 | Legacy (`20`) |
+| 18 | `sup_adj` | `sup` | Superlative Adjectives | So sánh nhất | `modifiers` | A1–A2 | Legacy (`20`) |
+| 19 | `possessive` | `pos` | Possessive Case | Sở hữu cách & Đại từ sở hữu | `modifiers` | A1 | Legacy (`20`) |
+| 20 | `word_type` | `wt` | Word Type | Từ loại (Danh – Động – Tính – Trạng) | `vocabulary` | A2–B1 | Legacy (`20`) |
 
 ---
 
@@ -125,26 +120,26 @@ Blend **everyday American life** with **natural Vietnam-relatable situations** w
 
 ---
 
-## 6. Exact Quotas per 50-Item File (and Scaling Rules)
+## 6. Exact Quotas per File (`N = 500` Complete Standard & Scaling Rules)
 
-All percentages scale linearly with file size `N` (`N = 50` in Phase 1; long-term target `N = 500`).
+All percentages scale linearly with file size `N`. All 80 files are currently complete at **`N = 500`** (`225E / 200M / 75H`, `150` mini-dialogues per `mc`/`fill` file, `0/3` cross-mode overlaps).
 
-| Metric | Target (N = 50) | Validator Accepted Range | Scaling Rule |
-| --- | --- | --- | --- |
-| Total items | `50` | `>= 50` (with `--min-count 50`) | Long-term `500` |
-| Curated items (`mc` & `order`) | `10` | `>= 10` when `N >= 50` | IDs `0001`–`0010` |
-| Difficulty: `easy` (A1) | `22–23` (45%) | `19–26` | `[0.38, 0.52]` |
-| Difficulty: `medium` (A2) | `20` (40%) | `17–23` | `[0.34, 0.46]` |
-| Difficulty: `hard` (B1) | `7–8` (15%) | `5–11` | `[0.10, 0.22]` |
-| Mini-dialogues (`A: ...\nB: ...`) in `mc` & `fill` | `~15` (30%) | `11–20` | `[0.22, 0.40]` |
-| Mini-dialogues in `order` & `error` | `0` | `== 0` | Always `0` |
-| Distinct `context` codes | `8–10` | `>= 7` of 10 | `>= 7` |
-| Max items per single `context` | `<= 8` | `<= 12` | `<= 0.24 * N` |
-| Distinct `subskill` values | `6–10` | `>= 5` | `>= 5` (`snake_case`) |
-| Max items per single `subskill` | `<= 12` | `<= 15` | `<= 0.30 * N` |
-| Answer balance `A / B / C / D` (`mc` AND `error`) | `12–13` each (25%) | `10–15` each | `[round(0.20*N), round(0.30*N)]` |
-| Speaking `tip` coverage | `18–22` (35–45%) | `>= 15` | `>= 0.30 * N` |
-| Cross-mode exact completed-sentence overlaps | `0` | `<= 3` per topic | Across all 4 files of a topic |
+| Metric | Target (`N = 500`) | Accepted Range (`N = 500`) | Baseline (`N = 50`) | Scaling Rule |
+| --- | --- | --- | --- | --- |
+| Total items | `500` | `>= 500` (`--min-count 500`) | `>= 50` | Exact `500` per file |
+| Curated items (`mc` & `order`, 14 `LEGACY_TOPICS`) | `10` | `>= 10` when `N >= 50` | `>= 10` | IDs `0001`–`0010` (`0` for 6 added tenses) |
+| Difficulty: `easy` (A1) | `225` (45%) | `190–260` | `19–26` | `[0.38, 0.52]` |
+| Difficulty: `medium` (A2) | `200` (40%) | `170–230` | `17–23` | `[0.34, 0.46]` |
+| Difficulty: `hard` (B1) | `75` (15%) | `50–110` | `5–11` | `[0.10, 0.22]` |
+| Mini-dialogues (`A: ...\nB: ...`) in `mc` & `fill` | `150` (30%) | `110–200` | `11–20` | `[0.22, 0.40]` |
+| Mini-dialogues in `order` & `error` | `0` | `== 0` | `== 0` | Always `0` |
+| Distinct `context` codes | `10` | `>= 7` of 10 | `>= 7` | `>= 7` |
+| Max items per single `context` | `<= 60` | `<= 120` | `<= 12` | `<= 0.24 * N` |
+| Distinct `subskill` values | `8–15+` | `>= 5` | `>= 5` | `>= 5` (`snake_case`) |
+| Max items per single `subskill` | `<= 100` | `<= 150` | `<= 15` | `<= 0.30 * N` |
+| Answer balance `A / B / C / D` (`mc` AND `error`) | `125` each (25%) | `100–150` each | `10–15` each | `[round(0.20*N), round(0.30*N)]` |
+| Speaking `tip` coverage | `200–275` (40–55%) | `>= 150` | `>= 15` | `>= 0.30 * N` |
+| Cross-mode exact completed-sentence overlaps | `0` | `<= 3` per topic | `<= 3` | Across all 4 files of a topic |
 
 ### How to Balance `A / B / C / D` in `error` Mode (Stop Dumping Errors in B!)
 
@@ -170,9 +165,11 @@ A common mistake is putting almost every error in slot **B** (main verb). Intent
 
 ---
 
-## 7. Schema v2 Field Contract
+## 7. Schema v2 Field Contract (Enforced Directly by `scripts/validate_db.py`)
 
-File wrapper (`data/topics/<topic>/<mode>.json`):
+All Schema v2 rules (formerly duplicated in `data/schema.json`) are enforced in pure Python inside `scripts/validate_db.py` (`additionalProperties: false` on root wrapper and `unevaluatedProperties: false` per mode — no extra/cross-mode keys allowed).
+
+File wrapper (`data/topics/<topic>/<mode>.json`, `schemaVersion` must be integer `2`, `items` non-empty):
 ```json
 {
   "topic": "present_simple",
@@ -183,17 +180,19 @@ File wrapper (`data/topics/<topic>/<mode>.json`):
 ```
 
 ### Common Fields (Every Item)
-- `id` *(required)*: `<prefix>_<mode>_0001` (lowercase `a-z0-9_`, globally unique across all 56 files).
+- `id` *(required)*: `<prefix>_<mode>_0001` (lowercase `a-z0-9_`, exact `\A...\Z`, globally unique across all 80 files).
 - `type` *(required)*: `"mc" | "order" | "fill" | "error"` (must match wrapper `mode`).
-- `tag` *(required)*: One of the 14 topic IDs (must match wrapper `topic`).
-- `subskill` *(required)*: Non-empty `snake_case` string (e.g., `third_person_es`, `yn_question`, `adv_of_manner`).
+- `tag` *(required)*: One of the 20 topic IDs (must match wrapper `topic`).
+- `subskill` *(required)*: Non-empty `snake_case` string (`\A[a-z][a-z0-9]*(?:_[a-z0-9]+)*\Z`, e.g., `third_person_es`, `yn_question`, `adv_of_manner`).
 - `context` *(required)*: One of the 10 context codes.
 - `difficulty` *(required)*: `"easy" | "medium" | "hard"`.
 - `source` *(required)*: `"curated" | "authored" | "manual"` (NEVER `"generated"`).
-- `exp` *(required)*: **2–3 lines in Vietnamese** explaining: (1) real-life speaking context / grammar rule, (2) why the correct answer fits (and briefly why tempting distractors fail), (3) common Vietnamese learner pitfall.
-- `trans` *(required)*: Natural Vietnamese translation (not word-for-word machine translation). For mini-dialogues, preserve `A: ...\nB: ...`.
-- `tip` *(optional — omit key when unused, never `""`)*: Genuinely useful American English speaking, pronunciation, linking, contraction, or pragmatics tip in Vietnamese (cover `>= 30%`, aim `35–45%`). No filler like *"Hãy nhớ kỹ quy tắc này!"*.
-- `patternId`, `conceptId` *(optional)*: Legacy/editorial tracking tags if useful.
+- `exp` *(required, min 10 non-whitespace chars)*: **2–3 lines in Vietnamese** explaining: (1) real-life speaking context / grammar rule, (2) why the correct answer fits (and briefly why tempting distractors fail), (3) common Vietnamese learner pitfall.
+- `trans` *(required, min 3 non-whitespace chars)*: Natural Vietnamese translation (not word-for-word machine translation). For mini-dialogues, preserve `A: ...\nB: ...`.
+- `tip` *(optional, min 5 non-whitespace chars — omit key when unused, never `""`)*: Genuinely useful American English speaking, pronunciation, linking, contraction, or pragmatics tip in Vietnamese (cover `>= 30%`, aim `40–55%`). No filler like *"Hãy nhớ kỹ quy tắc này!"*.
+- `patternId`, `conceptId` *(optional, non-empty string)*: Legacy/editorial tracking tags if useful.
+
+*(Note: minimum lengths for English fields — `mc.q` ≥ 5, `fill.q` ≥ 5, `error.q` ≥ 10, `order.a` ≥ 5, `order.altAnswers[*]` ≥ 5, `error.correctedSentence` ≥ 5.)*
 
 ### Mode-Specific Rules
 
@@ -400,19 +399,20 @@ File wrapper (`data/topics/<topic>/<mode>.json`):
 Every topic must pass **both** layers before it is marked done.
 
 ### Layer 1: Automated Technical Validation (`validate_db.py`)
-Run on your topic (and before updating the manifest):
+Run on your topic (or the full 40,000-item bank) before updating the manifest:
 ```bash
-python3 EnglishGrammar/scripts/validate_db.py --topic <topic_id> --strict --report
+PYTHONDONTWRITEBYTECODE=1 python3 EnglishGrammar/scripts/validate_db.py --topic <topic_id> --strict --min-count 500 --report
+PYTHONDONTWRITEBYTECODE=1 python3 EnglishGrammar/scripts/validate_db.py --all --strict --min-count 500 --report
 ```
 - **Must exit with code `0` (zero errors).**
 - Review every `WARNING` too (British/outdated terms, unexpected capitalization in `order` tokens, etc.) and fix unless intentionally justified.
-- Check overall progress across all 14 topics:
+- Check overall progress across all 20 topics:
   ```bash
-  python3 EnglishGrammar/scripts/validate_db.py --progress
+  PYTHONDONTWRITEBYTECODE=1 python3 EnglishGrammar/scripts/validate_db.py --progress --min-count 500 --target-count 500
   ```
 - Pull a random audit sample for human review:
   ```bash
-  python3 EnglishGrammar/scripts/validate_db.py --topic <topic_id> --sample 12 --seed 42
+  PYTHONDONTWRITEBYTECODE=1 python3 EnglishGrammar/scripts/validate_db.py --topic <topic_id> --sample 12 --seed 42
   ```
 
 ### Layer 2: Native American ESL Reviewer Checklist (PASS / FAIL)

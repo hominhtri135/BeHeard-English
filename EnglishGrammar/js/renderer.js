@@ -1,17 +1,39 @@
 /**
  * renderer.js — Safe, XSS-proof DOM rendering for Be Heard | Grammar Master.
- * Strict escapeHtml() everywhere, zero inline event handlers, DocumentFragment batching.
+ * Strict escapeHtml() everywhere, zero inline event handlers, DocumentFragment batching,
+ * self-contained inline Lucide SVG icons via icons.js.
  */
 
 import { isMiniDialogue, MODE_ORDER } from './quiz-engine.js';
+import { icon, modeIcon, topicIcon, categoryIcon } from './icons.js';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
 
 export const MODE_META_VI = Object.freeze({
-  mc: { icon: '📝', label: 'Trắc nghiệm', en: 'Multiple Choice', desc: 'Chọn 1 đáp án đúng nhất cho chỗ trống' },
-  order: { icon: '🧩', label: 'Sắp xếp câu', en: 'Sentence Order', desc: 'Chạm từng từ theo đúng trật tự câu' },
-  fill: { icon: '✍️', label: 'Điền từ', en: 'Fill in the Blank', desc: 'Tự gõ dạng từ đúng theo gợi ý' },
-  error: { icon: '🔍', label: 'Tìm lỗi sai', en: 'Error Identification', desc: 'Chọn vị trí sai [A]–[D] trong câu' },
+  mc: {
+    icon: 'list-checks',
+    label: 'Trắc nghiệm',
+    en: 'Multiple Choice',
+    desc: 'Chọn 1 đáp án đúng nhất cho chỗ trống',
+  },
+  order: {
+    icon: 'arrow-left-right',
+    label: 'Sắp xếp câu',
+    en: 'Sentence Order',
+    desc: 'Chạm từng từ theo đúng trật tự câu',
+  },
+  fill: {
+    icon: 'pen-line',
+    label: 'Điền từ',
+    en: 'Fill in the Blank',
+    desc: 'Tự gõ dạng từ đúng theo gợi ý',
+  },
+  error: {
+    icon: 'search-check',
+    label: 'Tìm lỗi sai',
+    en: 'Error Identification',
+    desc: 'Chọn vị trí sai [A]–[D] trong câu',
+  },
 });
 
 export const DIFF_META_VI = Object.freeze({
@@ -63,6 +85,38 @@ function formatDateTimeVi(isoStr) {
   } catch {
     return '—';
   }
+}
+
+function toLocalDayKey(date) {
+  const y = date.getFullYear();
+  const m = String(date.getMonth() + 1).padStart(2, '0');
+  const d = String(date.getDate()).padStart(2, '0');
+  return `${y}-${m}-${d}`;
+}
+
+function computeStudyStreakDays(history) {
+  if (!Array.isArray(history) || history.length === 0) return 0;
+  const days = new Set();
+  for (const h of history) {
+    if (!h || !h.date) continue;
+    const d = new Date(h.date);
+    if (!Number.isNaN(d.getTime())) days.add(toLocalDayKey(d));
+  }
+  if (days.size === 0) return 0;
+
+  const cursor = new Date();
+  cursor.setHours(0, 0, 0, 0);
+  if (!days.has(toLocalDayKey(cursor))) {
+    cursor.setDate(cursor.getDate() - 1);
+    if (!days.has(toLocalDayKey(cursor))) return 0;
+  }
+
+  let streak = 0;
+  while (days.has(toLocalDayKey(cursor))) {
+    streak += 1;
+    cursor.setDate(cursor.getDate() - 1);
+  }
+  return streak;
 }
 
 export function estimateTopicModePool(modeMeta, settings, progress, topicId, mode, totalContexts = 10) {
@@ -147,6 +201,17 @@ export function computeTopicCoverage(topic, progress) {
   return { seen, total, pct };
 }
 
+export function renderSplitPreviewHtml(enabledModes, modeQuotas) {
+  const chips = enabledModes
+    .map((m) => {
+      const label = MODE_META_VI[m]?.label || m;
+      const count = Number(modeQuotas?.[m]) || 0;
+      return `<span class="split-item">${modeIcon(m, { size: 13 })}<span>${escapeHtml(label)}: <strong>${count}</strong></span></span>`;
+    })
+    .join('<span class="split-sep" aria-hidden="true">·</span>');
+  return `<span class="split-label">Phân bổ dự kiến:</span> ${chips}`;
+}
+
 function htmlToElement(html) {
   const tpl = document.createElement('template');
   tpl.innerHTML = html.trim();
@@ -191,6 +256,7 @@ export function renderTopicsByCategory(container, { manifest, settings, progress
     section.innerHTML = `
       <div class="topic-cat-header">
         <div class="topic-cat-title">
+          <span class="cat-icon" aria-hidden="true">${categoryIcon(cat.id, { size: 15 })}</span>
           <span class="cat-name-vi">${escapeHtml(cat.nameVi)}</span>
           <span class="cat-name-en">${escapeHtml(cat.name)}</span>
           <span class="cat-count-pill">${selectedInCat}/${catTopics.length}</span>
@@ -228,13 +294,15 @@ export function renderTopicsByCategory(container, { manifest, settings, progress
         if (res.isApprox) anyApprox = true;
       }
 
-      const targetTotal = Number(topic.targetCount) || 2000;
-      const bankTooltip = `Hiện có ${formatNumber(topic.count)} / ${formatNumber(targetTotal)} câu mục tiêu dài hạn`;
-      const availLabel = `${anyApprox ? '~' : ''}${availSum} câu`;
+      const topicTooltip = `${topic.nameVi} (${topic.name}) — Đã luyện ${formatNumber(cov.seen)} / ${formatNumber(cov.total)} câu`;
+      const availLabel = `${anyApprox ? '~' : ''}${formatNumber(availSum)} câu`;
       const isWeak = accPct !== null && accPct < 60;
+      const levelSlug = String(topic.level || 'A1')
+        .toLowerCase()
+        .replace(/[^a-z0-9-]+/g, '-');
 
       const card = htmlToElement(`
-        <label class="topic-card ${isSelected ? 'is-selected' : ''} ${isWeak ? 'is-weak-topic' : ''}" title="${escapeHtml(bankTooltip)}">
+        <label class="topic-card ${isSelected ? 'is-selected' : ''} ${isWeak ? 'is-weak-topic' : ''}" title="${escapeHtml(topicTooltip)}">
           <input
             type="checkbox"
             class="topic-checkbox"
@@ -244,17 +312,20 @@ export function renderTopicsByCategory(container, { manifest, settings, progress
           >
           <div class="topic-card-body">
             <div class="topic-card-top">
-              <span class="level-pill level-${escapeHtml(String(topic.level || 'A1').toLowerCase())}">${escapeHtml(topic.level)}</span>
+              <span class="topic-top-left">
+                <span class="topic-icon-badge" aria-hidden="true">${topicIcon(topic.id, { size: 15 })}</span>
+                <span class="level-pill level-${escapeHtml(levelSlug)}">${escapeHtml(topic.level)}</span>
+              </span>
               <span class="avail-pill ${availSum === 0 ? 'is-empty' : ''}">${escapeHtml(availLabel)}</span>
             </div>
             <div class="topic-name-en">${escapeHtml(topic.name)}</div>
             <div class="topic-name-vi">${escapeHtml(topic.nameVi)}</div>
             <div class="topic-meta-row">
-              <span class="topic-seen-text">Đã làm ${cov.seen}/${cov.total}</span>
+              <span class="topic-seen-text">Đã luyện ${formatNumber(cov.seen)}/${formatNumber(cov.total)}</span>
               ${
                 accPct !== null
                   ? `<span class="topic-acc-pill ${accPct < 60 ? 'is-low' : accPct >= 80 ? 'is-high' : ''}">${accPct}% đúng</span>`
-                  : `<span class="topic-bank-hint">${topic.count}/${formatNumber(targetTotal)}</span>`
+                  : `<span class="topic-bank-hint">${cov.pct > 0 ? `${cov.pct}%` : 'Mới'}</span>`
               }
             </div>
             <div class="mini-bar" aria-hidden="true">
@@ -273,7 +344,8 @@ export function renderTopicsByCategory(container, { manifest, settings, progress
     frag.appendChild(
       htmlToElement(`
         <div class="empty-inline">
-          Không tìm thấy chủ đề phù hợp với "<strong>${escapeHtml(searchQuery)}</strong>".
+          ${icon('search', { size: 16, className: 'empty-inline-icon' })}
+          <span>Không tìm thấy chủ đề phù hợp với "<strong>${escapeHtml(searchQuery)}</strong>".</span>
         </div>
       `)
     );
@@ -313,7 +385,7 @@ export function renderModeCards(container, { settings, manifest, progress }) {
           data-mode="${escapeHtml(mode)}"
           ${isEnabled ? 'checked' : ''}
         >
-        <div class="mode-card-icon" aria-hidden="true">${info.icon}</div>
+        <div class="mode-card-icon" aria-hidden="true">${modeIcon(mode, { size: 22 })}</div>
         <div class="mode-card-content">
           <div class="mode-card-title">${escapeHtml(info.label)}</div>
           <div class="mode-card-en">${escapeHtml(info.en)}</div>
@@ -355,7 +427,7 @@ export function renderCountControls(container, { settings, modeQuotas, modeAvail
         htmlToElement(`
           <div class="count-row">
             <div class="count-row-label">
-              <span>${info.icon} <strong>${escapeHtml(info.label)}</strong></span>
+              <span class="count-mode-name">${modeIcon(mode, { size: 16 })}<strong>${escapeHtml(info.label)}</strong></span>
               <input
                 type="number"
                 class="num-input"
@@ -384,10 +456,6 @@ export function renderCountControls(container, { settings, modeQuotas, modeAvail
     frag.appendChild(list);
   } else {
     const val = Number(settings.totalCount) || 20;
-    const splitSummary = enabledModes
-      .map((m) => `${MODE_META_VI[m].icon} ${MODE_META_VI[m].label}: ${modeQuotas[m] || 0}`)
-      .join(' · ');
-
     frag.appendChild(
       htmlToElement(`
         <div class="total-count-box">
@@ -412,7 +480,7 @@ export function renderCountControls(container, { settings, modeQuotas, modeAvail
             aria-label="Thanh trượt tổng số câu"
             data-action="total-count-slider"
           >
-          <div class="split-preview">Phân bổ dự kiến: ${escapeHtml(splitSummary)}</div>
+          <div class="split-preview">${renderSplitPreviewHtml(enabledModes, modeQuotas)}</div>
         </div>
       `)
     );
@@ -483,7 +551,7 @@ export function renderSummaryBar(container, { summary, settings }) {
           <span class="summary-stat-lbl">Thể loại</span>
         </div>
         <div class="summary-stat">
-          <span class="summary-stat-val">${plannedTotal}</span>
+          <span class="summary-stat-val">${formatNumber(plannedTotal)}</span>
           <span class="summary-stat-lbl">Câu dự kiến</span>
         </div>
         <div class="summary-stat">
@@ -497,17 +565,17 @@ export function renderSummaryBar(container, { summary, settings }) {
       </div>
       ${
         errorMsg
-          ? `<div class="summary-alert is-error" role="alert">⚠️ ${escapeHtml(errorMsg)}</div>`
+          ? `<div class="summary-alert is-error" role="alert">${icon('alert-triangle', { size: 16 })}<span>${escapeHtml(errorMsg)}</span></div>`
           : ''
       }
       ${
         !errorMsg && warnings.length > 0
-          ? `<div class="summary-alert is-warn">💡 ${warnings.map((w) => escapeHtml(w)).join(' • ')}</div>`
+          ? `<div class="summary-alert is-warn">${icon('lightbulb', { size: 16 })}<span>${warnings.map((w) => escapeHtml(w)).join(' · ')}</span></div>`
           : ''
       }
       ${
         !errorMsg && plannedTotal > 40 && settings.viewMode !== 'focus'
-          ? `<div class="summary-alert is-tip">✨ Đề dài (${plannedTotal} câu) — gợi ý bật <strong>Chế độ tập trung (Focus)</strong> trong Tùy chỉnh nâng cao để làm từng câu đỡ mỏi mắt!</div>`
+          ? `<div class="summary-alert is-tip">${icon('sparkles', { size: 16 })}<span>Đề dài (${plannedTotal} câu) — gợi ý bật <strong>Từng câu tập trung</strong> trong Tùy chỉnh nâng cao để làm bài đỡ mỏi mắt.</span></div>`
           : ''
       }
     </div>
@@ -540,7 +608,7 @@ function renderDialogueOrPrompt(rawText, blankText = null, mode = 'mc') {
           const body = renderTextWithBlank(m[2], blankText, mode);
           return `
             <div class="dialogue-line dialogue-${speaker.toLowerCase()}">
-              <span class="speaker-pill speaker-${speaker.toLowerCase()}">${speaker}</span>
+              <span class="speaker-pill speaker-${speaker.toLowerCase()}" aria-label="Người nói ${speaker}">${speaker}</span>
               <span class="dialogue-bubble">${body}</span>
             </div>
           `;
@@ -620,16 +688,16 @@ function renderFeedbackHtml(item, gradeResult, settings) {
   if (!gradeResult) return '';
 
   let statusCls = 'feedback-wrong';
-  let statusIcon = '❌';
+  let statusIconHtml = icon('x-circle', { size: 19 });
   let statusTitle = 'Chưa đúng';
 
   if (gradeResult.correct) {
     statusCls = 'feedback-correct';
-    statusIcon = '✅';
+    statusIconHtml = icon('check-circle-2', { size: 19 });
     statusTitle = 'Chính xác!';
   } else if (gradeResult.unanswered) {
     statusCls = 'feedback-skipped';
-    statusIcon = '⚪';
+    statusIconHtml = icon('circle-dashed', { size: 19 });
     statusTitle = 'Chưa trả lời (bỏ trống)';
   }
 
@@ -676,22 +744,22 @@ function renderFeedbackHtml(item, gradeResult, settings) {
 
   const expHtml =
     settings.showExplanation && item.exp
-      ? `<div class="fb-exp"><strong>📖 Giải thích:</strong> ${escapeHtml(item.exp)}</div>`
+      ? `<div class="fb-exp"><span class="fb-label">${icon('book-open', { size: 14 })}<strong>Giải thích:</strong></span> ${escapeHtml(item.exp)}</div>`
       : '';
 
   const transHtml = item.trans
-    ? `<div class="fb-trans"><strong>🇻🇳 Dịch nghĩa:</strong> ${renderMultilineTranslation(item.trans)}</div>`
+    ? `<div class="fb-trans"><span class="fb-label">${icon('languages', { size: 14 })}<strong>Dịch nghĩa:</strong></span> ${renderMultilineTranslation(item.trans)}</div>`
     : '';
 
   const tipHtml =
     settings.showSpeakingTip && item.tip
-      ? `<div class="fb-tip"><span class="fb-tip-badge">🗣️ Mẹo nói kiểu Mỹ:</span> ${escapeHtml(item.tip)}</div>`
+      ? `<div class="fb-tip"><span class="fb-tip-badge">${icon('mic', { size: 14 })}<span>Mẹo nói kiểu Mỹ:</span></span> ${escapeHtml(item.tip)}</div>`
       : '';
 
   return `
     <div class="feedback-box ${statusCls}" role="status">
       <div class="fb-header">
-        <span class="fb-icon" aria-hidden="true">${statusIcon}</span>
+        <span class="fb-icon" aria-hidden="true">${statusIconHtml}</span>
         <span class="fb-title">${escapeHtml(statusTitle)}</span>
       </div>
       ${answerHtml}
@@ -715,7 +783,7 @@ export function buildQuestionCardElement({
 }) {
   const isRevealed = Boolean(gradeResult);
   const isLocked = isGraded || isRevealed;
-  const modeInfo = MODE_META_VI[item.type] || { icon: '❓', label: item.type };
+  const modeInfo = MODE_META_VI[item.type] || { icon: 'help-circle', label: item.type };
   const diffInfo = DIFF_META_VI[item.difficulty] || DIFF_META_VI.medium;
   const topicMeta = topicMap.get(item.tag);
   const ctxMeta = contextMap.get(item.context);
@@ -728,17 +796,23 @@ export function buildQuestionCardElement({
     (settings.showContextTag === 'after_grade' && isRevealed);
 
   const pills = [];
-  pills.push(`<span class="q-badge badge-mode">${modeInfo.icon} ${escapeHtml(modeInfo.label)}</span>`);
+  pills.push(
+    `<span class="q-badge badge-mode">${modeIcon(item.type, { size: 12 })}<span>${escapeHtml(modeInfo.label)}</span></span>`
+  );
   if (settings.showDifficulty) {
     pills.push(
       `<span class="q-badge ${diffInfo.cls}">${escapeHtml(diffInfo.label)} · ${escapeHtml(diffInfo.cefr)}</span>`
     );
   }
   if (isMiniDialogue(item)) {
-    pills.push(`<span class="q-badge badge-dialogue">💬 Hội thoại</span>`);
+    pills.push(
+      `<span class="q-badge badge-dialogue">${icon('message-circle', { size: 12 })}<span>Hội thoại</span></span>`
+    );
   }
   if (showTopic && topicMeta) {
-    pills.push(`<span class="q-badge badge-topic">${escapeHtml(topicMeta.nameVi)}</span>`);
+    pills.push(
+      `<span class="q-badge badge-topic">${topicIcon(topicMeta.id, { size: 12 })}<span>${escapeHtml(topicMeta.nameVi)}</span></span>`
+    );
   }
   if (showCtx && ctxMeta) {
     pills.push(`<span class="q-badge badge-ctx">${escapeHtml(ctxMeta.nameVi)}</span>`);
@@ -755,7 +829,7 @@ export function buildQuestionCardElement({
 
   const transHintHtml =
     settings.showTranslationHint && !isRevealed && item.trans
-      ? `<div class="q-trans-hint">🇻🇳 <em>Gợi ý nghĩa:</em> ${renderMultilineTranslation(item.trans)}</div>`
+      ? `<div class="q-trans-hint"><span class="fb-label">${icon('languages', { size: 14 })}<em>Gợi ý nghĩa:</em></span> ${renderMultilineTranslation(item.trans)}</div>`
       : '';
 
   let bodyHtml = '';
@@ -773,6 +847,7 @@ export function buildQuestionCardElement({
         if (gradeResult) {
           if (idx === gradeResult.expectedIndex) cls = 'is-correct';
           else if (idx === selectedIdx && !gradeResult.correct) cls = 'is-wrong';
+          else cls = 'is-dim';
         } else if (idx === selectedIdx) {
           cls = 'is-selected';
         }
@@ -805,6 +880,11 @@ export function buildQuestionCardElement({
     const tokens = item.displayTokens || item.tokens || [];
     const placedIndices = Array.isArray(answer) ? answer : [];
     const placedSet = new Set(placedIndices);
+    const chipStateCls = gradeResult
+      ? gradeResult.correct
+        ? 'is-chip-correct'
+        : 'is-chip-wrong'
+      : '';
 
     const placedHtml =
       placedIndices.length === 0
@@ -812,7 +892,7 @@ export function buildQuestionCardElement({
         : placedIndices
             .map((tokIdx, pos) => {
               const word = tokens[tokIdx] ?? '';
-              return `<button type="button" class="word-chip in-answer" data-action="order-remove" data-qid="${escapeHtml(item.id)}" data-pos="${pos}" ${isLocked ? 'disabled' : ''}>${escapeHtml(word)}</button>`;
+              return `<button type="button" class="word-chip in-answer ${chipStateCls}" data-action="order-remove" data-qid="${escapeHtml(item.id)}" data-pos="${pos}" ${isLocked ? 'disabled' : ''}>${escapeHtml(word)}</button>`;
             })
             .join('');
 
@@ -825,16 +905,24 @@ export function buildQuestionCardElement({
 
     const instantBtn =
       settings.feedbackMode === 'instant' && !isLocked
-        ? `<button type="button" class="btn-instant-check" data-action="instant-check" data-qid="${escapeHtml(item.id)}" ${placedIndices.length === 0 ? 'disabled' : ''}>Kiểm tra câu này ✓</button>`
+        ? `<button type="button" class="btn-instant-check" data-action="instant-check" data-qid="${escapeHtml(item.id)}" ${placedIndices.length === 0 ? 'disabled' : ''}>${icon('check', { size: 15, strokeWidth: 2.3 })}<span>Kiểm tra câu này</span></button>`
         : '';
+
+    const areaStateCls = gradeResult
+      ? gradeResult.correct
+        ? 'is-correct'
+        : gradeResult.unanswered
+        ? ''
+        : 'is-wrong'
+      : '';
 
     bodyHtml = `
       <div class="order-instruction">Sắp xếp các từ thành câu tiếng Anh tự nhiên:</div>
       ${transHintHtml}
-      <div class="reorder-area ${placedIndices.length > 0 ? 'has-chips' : ''}" aria-label="Câu bạn đang ghép">${placedHtml}</div>
+      <div class="reorder-area ${placedIndices.length > 0 ? 'has-chips' : ''} ${areaStateCls}" aria-label="Câu bạn đang ghép">${placedHtml}</div>
       <div class="order-toolbar">
-        <button type="button" class="btn-chip-tool" data-action="order-undo" data-qid="${escapeHtml(item.id)}" ${isLocked || placedIndices.length === 0 ? 'disabled' : ''}>↩ Hoàn tác</button>
-        <button type="button" class="btn-chip-tool" data-action="order-clear" data-qid="${escapeHtml(item.id)}" ${isLocked || placedIndices.length === 0 ? 'disabled' : ''}>🗑 Xóa hết</button>
+        <button type="button" class="btn-chip-tool" data-action="order-undo" data-qid="${escapeHtml(item.id)}" ${isLocked || placedIndices.length === 0 ? 'disabled' : ''}>${icon('undo-2', { size: 14 })}<span>Hoàn tác</span></button>
+        <button type="button" class="btn-chip-tool" data-action="order-clear" data-qid="${escapeHtml(item.id)}" ${isLocked || placedIndices.length === 0 ? 'disabled' : ''}>${icon('trash-2', { size: 14 })}<span>Xóa hết</span></button>
         <span class="order-count-hint">${placedIndices.length}/${tokens.length} từ</span>
       </div>
       <div class="word-bank" aria-label="Kho từ gợi ý">${bankHtml}</div>
@@ -848,20 +936,20 @@ export function buildQuestionCardElement({
 
     const instantBtn =
       settings.feedbackMode === 'instant' && !isLocked
-        ? `<button type="button" class="btn-instant-check" data-action="instant-check" data-qid="${escapeHtml(item.id)}" ${!val.trim() ? 'disabled' : ''}>Kiểm tra câu này ✓</button>`
+        ? `<button type="button" class="btn-instant-check" data-action="instant-check" data-qid="${escapeHtml(item.id)}" ${!val.trim() ? 'disabled' : ''}>${icon('check', { size: 15, strokeWidth: 2.3 })}<span>Kiểm tra câu này</span></button>`
         : '';
 
     bodyHtml = `
       ${renderDialogueOrPrompt(item.q, val.trim() ? val.trim() : null, 'fill')}
       ${transHintHtml}
       <div class="fill-cues">
-        <span class="hint-badge">Từ gợi ý: <strong>${escapeHtml(item.hint || '')}</strong></span>
+        <span class="hint-badge">${icon('lightbulb', { size: 13 })}<span>Từ gợi ý: <strong>${escapeHtml(item.hint || '')}</strong></span></span>
         ${showPos ? `<span class="pos-pill">${escapeHtml(posDisplay)}</span>` : ''}
       </div>
       <div class="fill-input-row">
         <input
           type="text"
-          class="fill-input ${gradeResult ? (gradeResult.correct ? 'is-correct' : 'is-wrong') : ''}"
+          class="fill-input ${gradeResult ? (gradeResult.correct ? 'is-correct' : gradeResult.unanswered ? 'is-skipped' : 'is-wrong') : ''}"
           value="${escapeHtml(val)}"
           placeholder="Nhập đáp án tiếng Anh..."
           autocomplete="off"
@@ -885,6 +973,7 @@ export function buildQuestionCardElement({
         if (gradeResult) {
           if (idx === gradeResult.expectedIndex) cls = 'is-correct';
           else if (idx === selectedIdx && !gradeResult.correct) cls = 'is-wrong';
+          else cls = 'is-dim';
         } else if (idx === selectedIdx) {
           cls = 'is-selected';
         }
@@ -945,8 +1034,9 @@ export function renderQuizContent(container, state) {
     container.appendChild(
       htmlToElement(`
         <div class="empty-card">
-          <h3>😕 Không có câu hỏi nào phù hợp</h3>
-          <p>Hãy thử mở rộng bộ lọc độ khó, ngữ cảnh, hoặc tắt chế độ "Chỉ câu từng sai".</p>
+          <div class="empty-card-icon" aria-hidden="true">${icon('search', { size: 28 })}</div>
+          <h3>Không có câu hỏi nào phù hợp</h3>
+          <p>Hãy thử mở rộng bộ lọc độ khó, ngữ cảnh, hoặc tắt chế độ "Chỉ câu sai".</p>
         </div>
       `)
     );
@@ -996,10 +1086,12 @@ export function renderQuizContent(container, state) {
       correct: 'câu đúng',
       unanswered: 'câu bỏ trống',
     };
+    const emptyIcon = reviewFilter === 'wrong' || reviewFilter === 'unanswered' ? 'check-circle-2' : 'info';
     frag.appendChild(
       htmlToElement(`
-        <div class="empty-card">
-          <p>🎉 Không có <strong>${escapeHtml(filterLabels[reviewFilter] || 'câu hỏi')}</strong> nào trong bài này!</p>
+        <div class="empty-card empty-card-inline">
+          ${icon(emptyIcon, { size: 20 })}
+          <p>Không có <strong>${escapeHtml(filterLabels[reviewFilter] || 'câu hỏi')}</strong> nào trong bài này.</p>
         </div>
       `)
     );
@@ -1036,12 +1128,12 @@ export function renderQuizContent(container, state) {
     if (showGroupHeaders && item.type !== lastMode) {
       partNum += 1;
       lastMode = item.type;
-      const mInfo = MODE_META_VI[item.type] || { icon: '📘', label: item.type, desc: '' };
+      const mInfo = MODE_META_VI[item.type] || { icon: 'book-open', label: item.type, desc: '' };
       const countInSection = filteredEntries.filter((e) => e.item.type === item.type).length;
       frag.appendChild(
         htmlToElement(`
           <div class="quiz-section-header">
-            <h2 class="quiz-section-title">${mInfo.icon} Phần ${partNum}: ${escapeHtml(mInfo.label)} <span class="section-count">(${countInSection} câu)</span></h2>
+            <h2 class="quiz-section-title">${modeIcon(item.type, { size: 19 })}<span>Phần ${partNum}: ${escapeHtml(mInfo.label)}</span> <span class="section-count">(${countInSection} câu)</span></h2>
             <p class="quiz-section-desc">${escapeHtml(mInfo.desc)}</p>
           </div>
         `)
@@ -1098,14 +1190,14 @@ export function renderFocusNavigator(container, { items, answers, itemResults, f
 /* ==================== SCORE / REVIEW PANEL ==================== */
 
 function getEncouragementVi(percent, passed) {
-  if (percent === 100) return 'Xuất sắc tuyệt đối! Phong độ đỉnh cao 🌟';
-  if (passed && percent >= 90) return 'Quá ấn tượng! Bạn nắm rất chắc ngữ pháp này 🚀';
-  if (passed) return 'Chúc mừng bạn đã vượt qua mục tiêu đề ra 👏';
-  if (percent >= 60) return 'Khá tốt rồi! Ôn kỹ lại các câu sai là bật lên ngay 💪';
-  return 'Đừng nản nhé! Xem kỹ giải thích & mẹo nói rồi làm lại các câu sai nào 🎯';
+  if (percent === 100) return 'Xuất sắc tuyệt đối! Phong độ thật ấn tượng.';
+  if (passed && percent >= 90) return 'Rất ấn tượng! Bạn nắm rất chắc các cấu trúc này.';
+  if (passed) return 'Chúc mừng bạn đã vượt qua mức điểm đạt.';
+  if (percent >= 60) return 'Khá tốt rồi! Ôn kỹ lại các câu sai là bật lên ngay.';
+  return 'Đừng nản nhé! Xem kỹ giải thích và mẹo nói rồi thử làm lại các câu sai.';
 }
 
-function buildBreakdownTableHtml(entries, labelFn, passScore) {
+function buildBreakdownTableHtml(entries, renderLabelHtml, passScore) {
   if (entries.length === 0) return '<p class="muted">Không có dữ liệu.</p>';
   const rows = entries
     .map(([key, st]) => {
@@ -1117,7 +1209,7 @@ function buildBreakdownTableHtml(entries, labelFn, passScore) {
 
       return `
         <tr class="${rowCls}">
-          <td class="bd-name">${escapeHtml(labelFn(key))}</td>
+          <td class="bd-name">${renderLabelHtml(key)}</td>
           <td class="bd-score">${st.correct}/${st.total}</td>
           <td class="bd-bar-cell">
             <div class="bd-bar"><div class="bd-bar-fill" style="width:${pct}%"></div></div>
@@ -1158,20 +1250,24 @@ export function renderScorePanel(container, { grade, durationSec, passScore, cyc
 
   const cycledHtml =
     Array.isArray(cycledKeys) && cycledKeys.length > 0
-      ? `<div class="cycled-notice">🔁 Bạn đã hoàn thành hết câu mới ở <strong>${cycledKeys.length}</strong> nhóm chủ đề/thể loại — hệ thống đã tự động xoay vòng lại các câu cũ nhất.</div>`
+      ? `<div class="cycled-notice">${icon('refresh-cw', { size: 15 })}<span>Bạn đã luyện hết câu mới ở <strong>${cycledKeys.length}</strong> nhóm chủ đề — bài tập đã tự động xoay vòng lại các câu cũ nhất.</span></div>`
       : '';
+
+  const statusPillHtml = passed
+    ? `${icon('trophy', { size: 15 })}<span>Đạt chuẩn (≥ ${passScore}%)</span>`
+    : `${icon('target', { size: 15 })}<span>Chưa đạt chuẩn (${passScore}%)</span>`;
 
   const panel = htmlToElement(`
     <div class="score-wrapper">
       <div class="score-hero ${passed ? 'is-pass' : 'is-fail'}">
-        <div class="score-status-pill">${passed ? `🏆 Đạt mục tiêu (≥ ${passScore}%)` : `🎯 Chưa đạt mục tiêu (${passScore}%)`}</div>
-        <h2 class="score-heading">Hoàn thành bài luyện tập!</h2>
+        <div class="score-status-pill">${statusPillHtml}</div>
+        <h2 class="score-heading">Hoàn thành bài luyện tập</h2>
         <div class="score-percent-big">${grade.percent}%</div>
         <div class="score-metrics-row">
-          <span>✅ Đúng: <strong>${grade.correct}/${grade.total}</strong></span>
-          <span>❌ Sai: <strong>${grade.wrong}</strong></span>
-          <span>⚪ Bỏ trống: <strong>${grade.unanswered}</strong></span>
-          <span>⏱️ Thời gian: <strong>${escapeHtml(formatDuration(durationSec))}</strong></span>
+          <span class="score-metric">${icon('check-circle-2', { size: 16 })}<span>Đúng: <strong>${grade.correct}/${grade.total}</strong></span></span>
+          <span class="score-metric">${icon('x-circle', { size: 16 })}<span>Sai: <strong>${grade.wrong}</strong></span></span>
+          <span class="score-metric">${icon('circle-dashed', { size: 16 })}<span>Bỏ trống: <strong>${grade.unanswered}</strong></span></span>
+          <span class="score-metric">${icon('timer', { size: 16 })}<span>Thời gian: <strong>${escapeHtml(formatDuration(durationSec))}</strong></span></span>
         </div>
         <p class="score-encouragement">${escapeHtml(getEncouragementVi(grade.percent, passed))}</p>
       </div>
@@ -1181,32 +1277,33 @@ export function renderScorePanel(container, { grade, durationSec, passScore, cyc
       <div class="score-actions">
         ${
           retryCount > 0
-            ? `<button type="button" class="btn btn-retry-wrong" data-action="retry-wrong">🎯 Làm lại câu sai (${retryCount})</button>`
+            ? `<button type="button" class="btn btn-retry-wrong" data-action="retry-wrong">${icon('target', { size: 17 })}<span>Làm lại câu sai (${retryCount})</span></button>`
             : ''
         }
-        <button type="button" class="btn btn-gold" data-action="new-same-config">🔄 Đề mới cùng cấu hình</button>
-        <button type="button" class="btn btn-outline-primary" data-action="back-to-setup">⚙️ Quay về tùy chỉnh</button>
+        <button type="button" class="btn btn-gold" data-action="new-same-config">${icon('refresh-cw', { size: 17 })}<span>Đề mới cùng cấu hình</span></button>
+        <button type="button" class="btn btn-outline-primary" data-action="back-to-setup">${icon('sliders-horizontal', { size: 17 })}<span>Quay về tùy chỉnh</span></button>
       </div>
 
       <div class="breakdown-grid">
         <div class="breakdown-card">
-          <h3>📚 Kết quả theo chủ đề</h3>
+          <h3>${icon('book-open', { size: 16 })}<span>Kết quả theo chủ đề</span></h3>
           ${buildBreakdownTableHtml(
             topicEntries,
             (tid) => {
               const t = topicMap.get(tid);
-              return t ? `${t.nameVi} (${t.name})` : tid;
+              const text = t ? `${t.nameVi} (${t.name})` : tid;
+              return `<span class="bd-label">${topicIcon(tid, { size: 14 })}<span>${escapeHtml(text)}</span></span>`;
             },
             passScore
           )}
         </div>
         <div class="breakdown-card">
-          <h3>🎮 Kết quả theo thể loại</h3>
+          <h3>${icon('layout-grid', { size: 16 })}<span>Kết quả theo thể loại</span></h3>
           ${buildBreakdownTableHtml(
             modeEntries,
             (mid) => {
               const m = MODE_META_VI[mid];
-              return m ? `${m.icon} ${m.label}` : mid;
+              return `<span class="bd-label">${modeIcon(mid, { size: 14 })}<span>${escapeHtml(m ? m.label : mid)}</span></span>`;
             },
             passScore
           )}
@@ -1249,6 +1346,7 @@ export function renderStatsModalBody(container, { manifest, progress, history, t
   const accPct = statTotal === 0 ? 0 : Math.round((statCorrect / statTotal) * 100);
   const wrongCount = Object.keys(progress?.wrong || {}).length;
   const attemptsCount = Array.isArray(history) ? history.length : 0;
+  const streakDays = computeStudyStreakDays(history);
 
   const topicBarsHtml = topics
     .map((t) => {
@@ -1256,11 +1354,12 @@ export function renderStatsModalBody(container, { manifest, progress, history, t
       const st = progress?.topicStats?.[t.id];
       const tAcc = st && st.total > 0 ? `${Math.round((st.correct / st.total) * 100)}% đúng` : 'Chưa làm';
       const lowCls = st && st.total > 0 && st.correct / st.total < 0.6 ? 'is-low' : '';
+      const rowTip = `${t.nameVi} — Đã luyện ${formatNumber(cov.seen)} / ${formatNumber(cov.total)} câu (${cov.pct}%)`;
       return `
-        <div class="stat-topic-row" title="Mục tiêu dài hạn: ${formatNumber(t.targetCount || 2000)} câu">
+        <div class="stat-topic-row" title="${escapeHtml(rowTip)}">
           <div class="stat-topic-top">
-            <span class="stat-topic-name"><strong>${escapeHtml(t.nameVi)}</strong> <small>(${escapeHtml(t.name)})</small></span>
-            <span class="stat-topic-meta">${cov.seen}/${cov.total} câu · <span class="stat-acc ${lowCls}">${escapeHtml(tAcc)}</span></span>
+            <span class="stat-topic-name">${topicIcon(t.id, { size: 14 })}<span><strong>${escapeHtml(t.nameVi)}</strong> <small>(${escapeHtml(t.name)})</small></span></span>
+            <span class="stat-topic-meta">${formatNumber(cov.seen)}/${formatNumber(cov.total)} · <span class="stat-acc ${lowCls}">${escapeHtml(tAcc)}</span></span>
           </div>
           <div class="mini-bar lg"><div class="mini-bar-fill" style="width:${cov.pct}%"></div></div>
         </div>
@@ -1271,7 +1370,7 @@ export function renderStatsModalBody(container, { manifest, progress, history, t
   const recent = (history || []).slice(0, 20);
   const historyHtml =
     recent.length === 0
-      ? `<div class="empty-inline">Chưa có bài luyện tập nào được lưu. Hoàn thành bài đầu tiên để xem lịch sử nhé!</div>`
+      ? `<div class="empty-inline">Chưa có bài luyện tập nào được lưu. Hoàn thành bài đầu tiên để xem lịch sử nhé.</div>`
       : `
         <div class="table-scroll">
           <table class="history-table">
@@ -1297,14 +1396,20 @@ export function renderStatsModalBody(container, { manifest, progress, history, t
                       : h.topics
                           .map((id) => topicMap.get(id)?.nameVi || id)
                           .join(', ') || '—';
-                  const modeIcons = (h.modes || [])
-                    .map((m) => MODE_META_VI[m]?.icon || m)
-                    .join(' ');
+                  const modeIconsHtml =
+                    Array.isArray(h.modes) && h.modes.length > 0
+                      ? `<span class="hist-mode-icons">${h.modes
+                          .map((m) => {
+                            const label = MODE_META_VI[m]?.label || m;
+                            return `<span class="hist-mode-chip" title="${escapeHtml(label)}">${modeIcon(m, { size: 13, label })}</span>`;
+                          })
+                          .join('')}</span>`
+                      : '—';
                   return `
                     <tr>
                       <td>${escapeHtml(formatDateTimeVi(h.date))}</td>
                       <td>${escapeHtml(topicText)}</td>
-                      <td>${escapeHtml(modeIcons || '—')}</td>
+                      <td>${modeIconsHtml}</td>
                       <td>${h.score}/${h.total}</td>
                       <td><strong>${h.percent}%</strong></td>
                       <td>${escapeHtml(formatDuration(h.durationSec))}</td>
@@ -1323,7 +1428,7 @@ export function renderStatsModalBody(container, { manifest, progress, history, t
       <div class="stats-kpi-grid">
         <div class="kpi-card">
           <div class="kpi-val">${formatNumber(totalSeen)} / ${formatNumber(totalBank)}</div>
-          <div class="kpi-lbl">Đã phủ ngân hàng (${coveragePct}%)</div>
+          <div class="kpi-lbl">Đã luyện (${coveragePct}%)</div>
         </div>
         <div class="kpi-card">
           <div class="kpi-val">${statTotal === 0 ? '—' : `${accPct}%`}</div>
@@ -1331,33 +1436,39 @@ export function renderStatsModalBody(container, { manifest, progress, history, t
         </div>
         <div class="kpi-card kpi-mistakes">
           <div class="kpi-val">${formatNumber(wrongCount)}</div>
-          <div class="kpi-lbl">Kho câu từng sai</div>
-          <button type="button" class="btn-kpi-action" data-action="practice-mistakes-now" ${wrongCount === 0 ? 'disabled' : ''}>🎯 Ôn ngay</button>
+          <div class="kpi-lbl">Câu cần ôn lại</div>
+          <button type="button" class="btn-kpi-action" data-action="practice-mistakes-now" ${wrongCount === 0 ? 'disabled' : ''}>${icon('target', { size: 12 })}<span>Ôn ngay</span></button>
         </div>
         <div class="kpi-card">
           <div class="kpi-val">${formatNumber(attemptsCount)}</div>
           <div class="kpi-lbl">Bài đã hoàn thành</div>
+          ${
+            streakDays > 0
+              ? `<span class="kpi-streak-pill">${icon('flame', { size: 12 })}<span>Chuỗi ${streakDays} ngày</span></span>`
+              : ''
+          }
         </div>
       </div>
 
       <section class="stats-section">
-        <h4>📊 Độ phủ theo chủ đề</h4>
+        <h4>${icon('bar-chart-3', { size: 16 })}<span>Tiến độ theo chủ đề</span></h4>
         <div class="stat-topic-list">${topicBarsHtml}</div>
       </section>
 
       <section class="stats-section">
-        <h4>🕒 20 lần làm bài gần nhất</h4>
+        <h4>${icon('clock', { size: 16 })}<span>20 lần làm bài gần nhất</span></h4>
         ${historyHtml}
       </section>
 
       <section class="stats-section stats-data-actions">
-        <h4>💾 Sao lưu & Quản lý dữ liệu</h4>
+        <h4>${icon('save', { size: 16 })}<span>Sao lưu &amp; Quản lý tiến độ</span></h4>
+        <p class="data-actions-note">Tự động lưu tiến độ học trên thiết bị này. Tải tệp sao lưu khi muốn chuyển sang máy khác.</p>
         <div class="data-btn-group">
-          <button type="button" class="btn-sec" data-action="export-backup">⬇️ Export JSON</button>
-          <button type="button" class="btn-sec" data-action="trigger-import">⬆️ Import JSON</button>
+          <button type="button" class="btn-sec" data-action="export-backup">${icon('download', { size: 15 })}<span>Sao lưu tiến độ</span></button>
+          <button type="button" class="btn-sec" data-action="trigger-import">${icon('upload', { size: 15 })}<span>Khôi phục tiến độ</span></button>
           <input type="file" id="import-backup-input" class="hidden" accept=".json,application/json">
-          <button type="button" class="btn-sec btn-sec-warn" data-action="confirm-reset-seen-all">🔁 Đặt lại lịch sử đã làm</button>
-          <button type="button" class="btn-sec btn-sec-danger" data-action="confirm-clear-all">🗑️ Xóa toàn bộ dữ liệu</button>
+          <button type="button" class="btn-sec btn-sec-warn" data-action="confirm-reset-seen-all">${icon('rotate-ccw', { size: 15 })}<span>Đặt lại câu đã luyện</span></button>
+          <button type="button" class="btn-sec btn-sec-danger" data-action="confirm-clear-all">${icon('trash-2', { size: 15 })}<span>Xóa toàn bộ tiến độ</span></button>
         </div>
       </section>
     </div>

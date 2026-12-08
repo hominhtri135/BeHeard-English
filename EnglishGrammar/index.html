@@ -3,8 +3,32 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Be Heard | Grammar Master — Luyện ngữ pháp tiếng Anh Mỹ thực chiến A1–B1 với 4 dạng bài tập tương tác.">
+  <meta name="description" content="Be Heard | Grammar Master — Luyện ngữ pháp tiếng Anh Mỹ giao tiếp tự nhiên (A1–B1) với 4 dạng bài tập tương tác.">
+  <meta name="theme-color" content="#031383">
   <title>Be Heard | Grammar Master</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23031383'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='system-ui,sans-serif' font-size='28' font-weight='800' fill='%23FFD700'%3EBH%3C/text%3E%3C/svg%3E">
+  <script>
+    (function () {
+      var theme = 'light';
+      try {
+        var saved = window.localStorage.getItem('beheard_grammar_v2_theme');
+        if (saved === 'light' || saved === 'dark') {
+          theme = saved;
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          theme = 'dark';
+        }
+      } catch (e) {
+        try {
+          if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            theme = 'dark';
+          }
+        } catch (err) {}
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute('content', theme === 'dark' ? '#070c1f' : '#031383');
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
@@ -12,45 +36,71 @@
 </head>
 <body>
   <div class="app-shell">
-    <!-- Top Brand Header -->
+    <!-- Top Brand Hero Header -->
     <header class="app-header">
-      <div class="brand-group">
-        <div class="brand-badge-row">
-          <span class="brand-pill">Be Heard Speaking</span>
-          <span class="bank-meta-pill" id="bank-meta-badge">Đang tải ngân hàng...</span>
+      <div class="header-inner">
+        <div class="header-top-row">
+          <a href="../" class="hdr-btn hdr-btn-home" title="Quay về trang chủ Be Heard English">
+            <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+            <span>Trang chủ</span>
+          </a>
+
+          <div class="header-actions">
+            <button type="button" class="hdr-btn hdr-btn-stats" data-action="open-stats">
+              <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
+              <span>Thống kê &amp; Lịch sử</span>
+            </button>
+            <button type="button" class="hdr-btn hdr-btn-mistakes" id="header-mistake-btn" data-action="practice-mistakes-now">
+              <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+              <span>Ôn câu sai</span>
+              <span class="mistake-pill is-zero" id="header-mistake-count">0</span>
+            </button>
+            <button
+              type="button"
+              class="hdr-btn hdr-btn-theme"
+              id="theme-toggle-btn"
+              data-action="toggle-theme"
+              aria-label="Chuyển sang chế độ tối"
+              aria-pressed="false"
+              title="Đổi giao diện sáng / tối"
+            >
+              <svg class="icon icon-moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+              <svg class="icon icon-sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+              <span class="theme-toggle-label" id="theme-toggle-label">Tối</span>
+            </button>
+          </div>
         </div>
-        <h1 class="app-title">🚀 Grammar Master</h1>
-        <p class="app-subtitle">Luyện ngữ pháp tiếng Anh Mỹ giao tiếp tự nhiên (A1–B1)</p>
-      </div>
-      <div class="header-actions">
-        <a href="../" class="hdr-btn hdr-btn-home" title="Quay về Be Heard English Learning Hub">
-          <span aria-hidden="true">←</span>
-          <span>Trang chủ</span>
-        </a>
-        <button type="button" class="hdr-btn hdr-btn-stats" data-action="open-stats">
-          <span aria-hidden="true">📊</span>
-          <span>Thống kê &amp; Lịch sử</span>
-        </button>
-        <button type="button" class="hdr-btn hdr-btn-mistakes" id="header-mistake-btn" data-action="practice-mistakes-now">
-          <span aria-hidden="true">🎯</span>
-          <span>Ôn câu sai</span>
-          <span class="mistake-pill is-zero" id="header-mistake-count">0</span>
-        </button>
+
+        <div class="brand-group">
+          <div class="brand-badge-row">
+            <span class="brand-pill">
+              <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg>
+              <span>Be Heard Speaking</span>
+            </span>
+            <span class="bank-meta-pill" id="bank-meta-badge">Đang tải kho bài tập...</span>
+          </div>
+          <div class="title-row">
+            <span class="brand-emblem" aria-hidden="true">
+              <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg>
+            </span>
+            <div class="title-copy">
+              <h1 class="app-title">Grammar Master</h1>
+              <p class="app-subtitle">Luyện ngữ pháp tiếng Anh Mỹ giao tiếp tự nhiên (A1–B1)</p>
+            </div>
+          </div>
+        </div>
       </div>
     </header>
 
-    <!-- Local file:// protocol warning banner (shown via classic inline script below) -->
+    <!-- Local file opening notice (shown via classic inline script below) -->
     <div id="file-protocol-banner" class="protocol-banner hidden" role="alert">
-      <div class="protocol-banner-title">⚠️ Không thể tải dữ liệu khi mở trực tiếp bằng <code>file://</code></div>
+      <div class="protocol-banner-title">
+        <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+        <span>Vui lòng mở ứng dụng qua đường dẫn trang web</span>
+      </div>
       <p>
-        Trình duyệt chặn nạp tệp JSON &amp; ES Modules khi mở trực tiếp file HTML.
-        Để sử dụng ứng dụng:
+        Trình duyệt không hỗ trợ tải bài tập khi mở trực tiếp tệp trên máy. Hãy truy cập đúng địa chỉ trang web của lớp học <strong>Be Heard English</strong> để bắt đầu luyện tập.
       </p>
-      <ul>
-        <li><strong>Cách 1 (Khuyên dùng trên máy tính):</strong> Mở terminal tại thư mục <code>EnglishGrammar/</code> và chạy <code>./start.sh</code> (hoặc <code>python3 -m http.server 8080</code>), sau đó truy cập <code>http://localhost:8080</code>.</li>
-        <li><strong>Cách 2 (VS Code):</strong> Cài extension <em>Live Server</em> rồi bấm <strong>Go Live</strong>.</li>
-        <li><strong>Cách 3 (Online):</strong> Đẩy thư mục lên <strong>GitHub Pages</strong> — mọi đường dẫn đều đã tương thích sẵn!</li>
-      </ul>
     </div>
     <script>
       if (window.location && window.location.protocol === 'file:') {
@@ -67,57 +117,75 @@
       <!-- 1-click Presets -->
       <section class="panel panel-presets" aria-label="Cấu hình nhanh">
         <div class="panel-head-inline">
-          <h2 class="panel-title-sm">⚡ Chọn nhanh cấu hình</h2>
-          <span class="panel-hint-sm">1 chạm là sẵn sàng luyện tập</span>
+          <h2 class="panel-title-sm">
+            <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg>
+            <span>Chọn nhanh cấu hình</span>
+          </h2>
+          <span class="panel-hint-sm">Một chạm là sẵn sàng luyện tập</span>
         </div>
         <div class="preset-bar">
           <button type="button" class="preset-chip" data-action="apply-preset" data-preset="quick">
-            <span class="preset-icon" aria-hidden="true">⚡</span>
+            <svg class="icon preset-icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg>
             <span>Luyện nhanh <strong>(10)</strong></span>
           </button>
           <button type="button" class="preset-chip" data-action="apply-preset" data-preset="standard">
-            <span class="preset-icon" aria-hidden="true">📘</span>
+            <svg class="icon preset-icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
             <span>Chuẩn <strong>(20)</strong></span>
           </button>
           <button type="button" class="preset-chip" data-action="apply-preset" data-preset="comprehensive">
-            <span class="preset-icon" aria-hidden="true">🏆</span>
+            <svg class="icon preset-icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
             <span>Tổng ôn <strong>(40)</strong></span>
           </button>
           <button type="button" class="preset-chip" data-action="apply-preset" data-preset="mock_exam">
-            <span class="preset-icon" aria-hidden="true">⏱️</span>
+            <svg class="icon preset-icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></svg>
             <span>Thi thử bấm giờ <strong>(30 / 15p)</strong></span>
           </button>
           <button type="button" class="preset-chip preset-chip-mistake" data-action="apply-preset" data-preset="mistakes">
-            <span class="preset-icon" aria-hidden="true">🎯</span>
+            <svg class="icon preset-icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
             <span>Ôn câu từng sai</span>
           </button>
         </div>
       </section>
 
-      <!-- Step 1: Topics (UNLIMITED 1 -> ALL 14+) -->
+      <!-- Step 1: Topics -->
       <section class="panel" aria-labelledby="topics-heading">
         <div class="panel-header">
           <div>
-            <h2 id="topics-heading" class="panel-title">🎯 1. Chọn chủ đề ngữ pháp</h2>
-            <p class="panel-subtitle">Không giới hạn số lượng — chọn từ 1 đến tất cả chủ đề bạn muốn luyện.</p>
+            <h2 id="topics-heading" class="panel-title">
+              <span class="step-num" aria-hidden="true">1</span>
+              <span>Chọn chủ đề ngữ pháp</span>
+            </h2>
+            <p class="panel-subtitle">Chọn từ 1 đến tất cả chủ đề bạn muốn luyện tập hôm nay.</p>
           </div>
           <div class="search-wrap">
-            <span class="search-icon" aria-hidden="true">🔎</span>
+            <svg class="icon search-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
             <input
               type="search"
               id="topic-search"
               class="search-input"
-              placeholder="Tìm chủ đề (vd: Present, bị động, A2)..."
+              placeholder="Tìm chủ đề (vd: Present, A2)..."
               aria-label="Tìm chủ đề ngữ pháp"
             >
           </div>
         </div>
 
         <div class="quick-topic-actions">
-          <button type="button" class="btn-tag" data-action="select-all-topics">✓ Chọn tất cả</button>
-          <button type="button" class="btn-tag" data-action="clear-all-topics">✕ Bỏ chọn</button>
-          <button type="button" class="btn-tag" data-action="select-tenses-topics">🕒 Chỉ chọn các thì</button>
-          <button type="button" class="btn-tag btn-tag-warn" data-action="select-weak-topics">📉 Chủ đề yếu</button>
+          <button type="button" class="btn-tag" data-action="select-all-topics">
+            <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>
+            <span>Chọn tất cả</span>
+          </button>
+          <button type="button" class="btn-tag" data-action="clear-all-topics">
+            <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+            <span>Bỏ chọn</span>
+          </button>
+          <button type="button" class="btn-tag" data-action="select-tenses-topics">
+            <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span>Chỉ chọn các thì</span>
+          </button>
+          <button type="button" class="btn-tag btn-tag-warn" data-action="select-weak-topics">
+            <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="22 17 13.5 8.5 8.5 13.5 2 7"/><polyline points="16 17 22 17 22 11"/></svg>
+            <span>Chủ đề cần cải thiện</span>
+          </button>
         </div>
 
         <div id="topics-container" class="topics-container"></div>
@@ -127,8 +195,11 @@
       <section class="panel" aria-labelledby="modes-heading">
         <div class="panel-header">
           <div>
-            <h2 id="modes-heading" class="panel-title">🎮 2. Thể loại &amp; Số lượng câu</h2>
-            <p class="panel-subtitle">Kết hợp linh hoạt 4 dạng bài tập tương tác chuẩn tiếng Anh Mỹ.</p>
+            <h2 id="modes-heading" class="panel-title">
+              <span class="step-num" aria-hidden="true">2</span>
+              <span>Thể loại &amp; Số lượng câu</span>
+            </h2>
+            <p class="panel-subtitle">Kết hợp linh hoạt 4 dạng bài tập tương tác tiếng Anh Mỹ giao tiếp tự nhiên.</p>
           </div>
         </div>
 
@@ -165,18 +236,23 @@
           aria-controls="advanced-panel"
         >
           <span class="adv-toggle-left">
-            <span aria-hidden="true">⚙️</span>
+            <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="21" x2="14" y1="4" y2="4"/><line x1="10" x2="3" y1="4" y2="4"/><line x1="21" x2="12" y1="12" y2="12"/><line x1="8" x2="3" y1="12" y2="12"/><line x1="21" x2="16" y1="20" y2="20"/><line x1="12" x2="3" y1="20" y2="20"/><line x1="14" x2="14" y1="2" y2="6"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="16" x2="16" y1="18" y2="22"/></svg>
             <span>Tùy chỉnh nâng cao</span>
             <small class="adv-toggle-hint">Độ khó · Ngữ cảnh · Hội thoại · Thời gian · Gợi ý học</small>
           </span>
-          <span class="adv-chevron" aria-hidden="true">▸</span>
+          <span class="adv-chevron" aria-hidden="true">
+            <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>
+          </span>
         </button>
 
         <div id="advanced-panel" class="advanced-panel hidden">
           <div class="adv-grid">
             <!-- Group A: Difficulty & Dialogue -->
             <div class="adv-card">
-              <h3 class="adv-card-title">📈 Độ khó &amp; Hình thức câu</h3>
+              <h3 class="adv-card-title">
+                <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></svg>
+                <span>Độ khó &amp; Hình thức câu</span>
+              </h3>
 
               <div class="adv-field">
                 <span class="adv-label">Mức độ khó (CEFR)</span>
@@ -204,12 +280,15 @@
 
             <!-- Group B: Pool & Topic Distribution -->
             <div class="adv-card">
-              <h3 class="adv-card-title">🎲 Nguồn câu hỏi &amp; Phân bổ</h3>
+              <h3 class="adv-card-title">
+                <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22"/><path d="m18 2 4 4-4 4"/><path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2"/><path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8"/><path d="m18 14 4 4-4 4"/></svg>
+                <span>Cách chọn câu &amp; Phân bổ</span>
+              </h3>
 
               <div class="adv-field">
-                <span class="adv-label">Chiến lược lấy câu</span>
+                <span class="adv-label">Cách lấy câu hỏi</span>
                 <div class="seg-group">
-                  <button type="button" class="seg-btn" data-action="set-setting" data-setting="poolStrategy" data-value="unseen_first">Ưu tiên câu mới</button>
+                  <button type="button" class="seg-btn" data-action="set-setting" data-setting="poolStrategy" data-value="unseen_first" title="Ưu tiên câu mới chưa làm">Ưu tiên câu mới</button>
                   <button type="button" class="seg-btn" data-action="set-setting" data-setting="poolStrategy" data-value="mistakes_only">Chỉ câu sai</button>
                   <button type="button" class="seg-btn" data-action="set-setting" data-setting="poolStrategy" data-value="all">Toàn bộ</button>
                 </div>
@@ -225,20 +304,29 @@
               </div>
 
               <div class="adv-inline-action">
-                <button type="button" class="btn-sec btn-sec-sm" data-action="reset-seen-selected">🔁 Đặt lại câu đã làm (nhóm đang chọn)</button>
+                <button type="button" class="btn-sec btn-sec-sm" data-action="reset-seen-selected">
+                  <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+                  <span>Đặt lại câu đã luyện (nhóm đang chọn)</span>
+                </button>
               </div>
             </div>
 
             <!-- Group C: Speaking Contexts (full width across 2 cols) -->
             <div class="adv-card adv-card-wide">
-              <h3 class="adv-card-title">💬 Ngữ cảnh giao tiếp (10 chủ đề đời sống)</h3>
-              <p class="adv-note">Bỏ lọc hoặc chọn "Tất cả" để lấy câu đa dạng mọi tình huống thực tế.</p>
+              <h3 class="adv-card-title">
+                <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+                <span>Ngữ cảnh giao tiếp đời sống</span>
+              </h3>
+              <p class="adv-note">Chọn "Tất cả" để luyện đa dạng mọi tình huống trò chuyện hằng ngày.</p>
               <div id="context-pills" class="pill-row pill-wrap"></div>
             </div>
 
             <!-- Group D: Layout, View, Feedback -->
             <div class="adv-card">
-              <h3 class="adv-card-title">🖥️ Bố cục &amp; Chế độ chấm điểm</h3>
+              <h3 class="adv-card-title">
+                <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/><path d="M14 4h7"/><path d="M14 9h7"/><path d="M14 15h7"/><path d="M14 20h7"/></svg>
+                <span>Bố cục &amp; Chế độ chấm điểm</span>
+              </h3>
 
               <div class="adv-field">
                 <span class="adv-label">Sắp xếp thể loại</span>
@@ -251,8 +339,8 @@
               <div class="adv-field">
                 <span class="adv-label">Kiểu hiển thị</span>
                 <div class="seg-group">
-                  <button type="button" class="seg-btn" data-action="set-setting" data-setting="viewMode" data-value="scroll">Cuộn tất cả (Scroll)</button>
-                  <button type="button" class="seg-btn" data-action="set-setting" data-setting="viewMode" data-value="focus">Từng câu (Focus)</button>
+                  <button type="button" class="seg-btn" data-action="set-setting" data-setting="viewMode" data-value="scroll">Cuộn tất cả</button>
+                  <button type="button" class="seg-btn" data-action="set-setting" data-setting="viewMode" data-value="focus">Từng câu tập trung</button>
                 </div>
               </div>
 
@@ -272,7 +360,10 @@
 
             <!-- Group E: Timer & Pass Score -->
             <div class="adv-card">
-              <h3 class="adv-card-title">⏱️ Đồng hồ &amp; Mục tiêu điểm</h3>
+              <h3 class="adv-card-title">
+                <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></svg>
+                <span>Đồng hồ &amp; Mức điểm đạt</span>
+              </h3>
 
               <div class="adv-field">
                 <span class="adv-label">Chế độ bấm giờ</span>
@@ -298,7 +389,7 @@
               </div>
 
               <div id="timer-perq-wrap" class="adv-field hidden">
-                <span class="adv-label">Số giây cho mỗi câu (Focus) / nhân tổng câu (Scroll)</span>
+                <span class="adv-label">Thời gian mỗi câu (tự nhân tổng câu khi cuộn tất cả)</span>
                 <div class="timer-row">
                   <input type="number" id="timer-perq-input" class="num-input" min="5" max="600" value="45" aria-label="Số giây mỗi câu">
                   <span class="unit-label">giây / câu</span>
@@ -314,7 +405,7 @@
 
               <div class="adv-field">
                 <div class="adv-label-row">
-                  <span class="adv-label">Mức điểm đạt (Pass %)</span>
+                  <span class="adv-label">Mức điểm đạt</span>
                   <strong id="pass-score-val" class="pass-val-badge">80%</strong>
                 </div>
                 <input type="range" id="pass-score-input" class="range-slider" min="50" max="100" step="5" value="80" aria-label="Mức điểm đạt">
@@ -323,7 +414,10 @@
 
             <!-- Group F: Study Aids (full width) -->
             <div class="adv-card adv-card-wide">
-              <h3 class="adv-card-title">💡 Trợ giúp &amp; Hiển thị học tập</h3>
+              <h3 class="adv-card-title">
+                <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
+                <span>Trợ giúp &amp; Hiển thị học tập</span>
+              </h3>
               <div class="study-aids-grid">
                 <div class="adv-field">
                   <label class="adv-label" for="sel-topic-tag">Hiện nhãn chủ đề</label>
@@ -360,12 +454,12 @@
 
                 <label class="switch-row">
                   <input type="checkbox" data-setting="showSpeakingTip">
-                  <span>Hiện <strong>🗣️ Mẹo nói kiểu Mỹ</strong></span>
+                  <span class="inline-label">Hiện <strong>Mẹo nói kiểu Mỹ</strong> sau khi chấm</span>
                 </label>
 
                 <label class="switch-row">
                   <input type="checkbox" data-setting="showWordTypeHints">
-                  <span>Gợi ý từ loại <em>(noun/verb/adj/adv)</em> khi làm bài</span>
+                  <span>Gợi ý từ loại <em>(danh từ, động từ, tính từ, trạng từ)</em></span>
                 </label>
 
                 <label class="switch-row">
@@ -377,7 +471,10 @@
           </div>
 
           <div class="adv-footer">
-            <button type="button" class="btn-sec" data-action="reset-settings">↺ Khôi phục cài đặt mặc định</button>
+            <button type="button" class="btn-sec" data-action="reset-settings">
+              <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+              <span>Khôi phục cài đặt mặc định</span>
+            </button>
           </div>
         </div>
       </section>
@@ -386,11 +483,12 @@
       <section class="launch-zone" aria-label="Tóm tắt bài luyện tập">
         <div id="live-summary-bar" class="summary-bar"></div>
         <button type="button" id="start-quiz-btn" class="btn btn-gold btn-hero" data-action="start-quiz">
-          Start Adventure! 🎮
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+          <span>Bắt đầu luyện tập</span>
         </button>
         <div id="loading-indicator" class="loading-bar hidden" role="status" aria-live="polite">
           <span class="spinner" aria-hidden="true"></span>
-          <span id="loading-text">Đang tải ngân hàng câu hỏi...</span>
+          <span id="loading-text">Đang chuẩn bị bài tập...</span>
         </div>
       </section>
     </main>
@@ -402,11 +500,21 @@
         <div class="hud-top">
           <div class="hud-progress-info">
             <span id="hud-progress-text" class="hud-progress-text">Đã làm 0 / 0</span>
+            <span id="hud-streak" class="hud-streak hidden" aria-live="polite"></span>
           </div>
           <div class="hud-controls">
-            <span id="hud-timer" class="hud-timer hidden" aria-live="off">⏱️ 15:00</span>
-            <button type="button" id="hud-pause-btn" class="hud-btn" data-action="toggle-pause">⏸️ Tạm dừng</button>
-            <button type="button" class="hud-btn hud-btn-exit" data-action="exit-quiz">✕ Thoát</button>
+            <span id="hud-timer" class="hud-timer hidden" aria-live="off">
+              <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></svg>
+              <span id="hud-timer-text">15:00</span>
+            </span>
+            <button type="button" id="hud-pause-btn" class="hud-btn" data-action="toggle-pause">
+              <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="14" y="4" width="4" height="16" rx="1"/><rect x="6" y="4" width="4" height="16" rx="1"/></svg>
+              <span>Tạm dừng</span>
+            </button>
+            <button type="button" class="hud-btn hud-btn-exit" data-action="exit-quiz">
+              <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+              <span>Thoát</span>
+            </button>
           </div>
         </div>
         <div class="hud-bar-track" aria-hidden="true">
@@ -423,7 +531,10 @@
       <!-- Focus Mode Top Navigator -->
       <div id="focus-bar-top" class="focus-nav-panel hidden">
         <div class="focus-nav-header">
-          <span class="focus-nav-title">🗺️ Điều hướng câu hỏi</span>
+          <span class="focus-nav-title">
+            <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"/><circle cx="12" cy="12" r="10"/></svg>
+            <span>Điều hướng câu hỏi</span>
+          </span>
           <span class="focus-legend">
             <span><i class="dot-key dot-cur"></i>Đang xem</span>
             <span><i class="dot-key dot-ans"></i>Đã làm</span>
@@ -441,31 +552,43 @@
         <!-- Pause Mask Overlay -->
         <div id="pause-overlay" class="pause-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="pause-title">
           <div class="pause-box">
-            <div class="pause-icon" aria-hidden="true">⏸️</div>
+            <div class="pause-icon" aria-hidden="true">
+              <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="14" y="4" width="4" height="16" rx="1"/><rect x="6" y="4" width="4" height="16" rx="1"/></svg>
+            </div>
             <h3 id="pause-title">Đang tạm dừng bài làm</h3>
             <p>Các câu hỏi đã được che lại và đồng hồ đã dừng.</p>
-            <button type="button" class="btn btn-gold" data-action="resume-quiz">▶️ Tiếp tục làm bài</button>
+            <button type="button" class="btn btn-gold" data-action="resume-quiz">
+              <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+              <span>Tiếp tục làm bài</span>
+            </button>
           </div>
         </div>
       </div>
 
       <!-- Focus Mode Bottom Prev / Next Bar -->
       <div id="focus-bar-bottom" class="focus-pager hidden">
-        <button type="button" id="focus-prev-btn" class="btn-pager" data-action="focus-prev">← Câu trước</button>
+        <button type="button" id="focus-prev-btn" class="btn-pager" data-action="focus-prev">
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6"/></svg>
+          <span>Câu trước</span>
+        </button>
         <span id="focus-pos-label" class="focus-pos-label">Câu 1 / 1</span>
-        <button type="button" id="focus-next-btn" class="btn-pager" data-action="focus-next">Câu sau →</button>
+        <button type="button" id="focus-next-btn" class="btn-pager" data-action="focus-next">
+          <span>Câu sau</span>
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
       </div>
 
       <!-- Submit Action -->
       <div id="submit-wrap" class="submit-wrap">
         <button type="button" id="submit-quiz-btn" class="btn btn-gold btn-hero" data-action="submit-quiz">
-          Nộp bài &amp; Xem kết quả ✨
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 7 17l-5-5"/><path d="m22 10-7.5 7.5L13 16"/></svg>
+          <span id="submit-quiz-label">Nộp bài &amp; Xem kết quả</span>
         </button>
       </div>
     </section>
 
     <footer class="app-footer">
-      <span><strong>Be Heard | Grammar Master</strong> v2 · Dữ liệu tiếng Anh Mỹ biên soạn thủ công · Lưu tiến độ cục bộ trên trình duyệt</span>
+      <span><strong>Be Heard | Grammar Master</strong> · Tiếng Anh Mỹ giao tiếp tự nhiên · Tự động lưu tiến độ học</span>
     </footer>
   </div>
 
@@ -473,8 +596,13 @@
   <div id="stats-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="stats-modal-title">
     <div class="modal-card modal-lg">
       <div class="modal-header">
-        <h3 id="stats-modal-title">📊 Thống kê &amp; Lịch sử học tập</h3>
-        <button type="button" class="modal-close" data-action="close-stats" aria-label="Đóng">✕</button>
+        <h3 id="stats-modal-title">
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
+          <span>Thống kê &amp; Lịch sử học tập</span>
+        </h3>
+        <button type="button" class="modal-close" data-action="close-stats" aria-label="Đóng">
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
       </div>
       <div id="stats-modal-body" class="modal-body"></div>
     </div>
@@ -485,7 +613,9 @@
     <div class="modal-card modal-sm">
       <div class="modal-header">
         <h3 id="confirm-title">Xác nhận</h3>
-        <button type="button" class="modal-close" data-action="close-confirm" aria-label="Đóng">✕</button>
+        <button type="button" class="modal-close" data-action="close-confirm" aria-label="Đóng">
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
       </div>
       <div class="modal-body">
         <p id="confirm-message" class="confirm-message"></p>

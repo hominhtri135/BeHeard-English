@@ -7,7 +7,10 @@ export const STORAGE_KEYS = Object.freeze({
   settings: 'beheard_grammar_v2_settings',
   progress: 'beheard_grammar_v2_progress',
   history: 'beheard_grammar_v2_history',
+  theme: 'beheard_grammar_v2_theme',
 });
+
+const VALID_THEMES = new Set(['light', 'dark']);
 
 export const BACKUP_VERSION = 2;
 export const MAX_HISTORY = 50;
@@ -521,10 +524,40 @@ export function createStorage(adapter) {
     return updated;
   }
 
+  function loadTheme() {
+    try {
+      const raw = backend.getItem(STORAGE_KEYS.theme);
+      if (VALID_THEMES.has(raw)) return raw;
+    } catch {
+      // Fallback below
+    }
+    try {
+      const fb = fallback.getItem(STORAGE_KEYS.theme);
+      return VALID_THEMES.has(fb) ? fb : null;
+    } catch {
+      return null;
+    }
+  }
+
+  function saveTheme(theme) {
+    if (!VALID_THEMES.has(theme)) return null;
+    try {
+      backend.setItem(STORAGE_KEYS.theme, theme);
+    } catch {
+      fallback.setItem(STORAGE_KEYS.theme, theme);
+    }
+    return theme;
+  }
+
+  function clearTheme() {
+    safeRemove(STORAGE_KEYS.theme);
+  }
+
   function clearAll() {
     safeRemove(STORAGE_KEYS.settings);
     safeRemove(STORAGE_KEYS.progress);
     safeRemove(STORAGE_KEYS.history);
+    // Preserve user's light/dark theme preference on learning data reset
   }
 
   function exportBackup() {
@@ -540,28 +573,26 @@ export function createStorage(adapter) {
 
   function importBackup(rawJson) {
     if (typeof rawJson !== 'string' || !rawJson.trim()) {
-      throw new Error('File sao lưu trống hoặc không phải chuỗi JSON hợp lệ.');
+      throw new Error('Tệp sao lưu đang trống hoặc không hợp lệ.');
     }
 
     let parsed;
     try {
       parsed = JSON.parse(rawJson);
     } catch {
-      throw new Error('Không thể đọc file JSON. Vui lòng kiểm tra lại định dạng tệp sao lưu.');
+      throw new Error('Không thể đọc tệp sao lưu. Vui lòng chọn đúng tệp đã tải về từ ứng dụng.');
     }
 
     if (!isPlainObject(parsed)) {
-      throw new Error('Cấu trúc file sao lưu không hợp lệ (cần là một JSON object).');
+      throw new Error('Cấu trúc tệp sao lưu không hợp lệ.');
     }
 
     if (parsed.version !== BACKUP_VERSION) {
-      throw new Error(
-        `Phiên bản sao lưu không được hỗ trợ (yêu cầu version ${BACKUP_VERSION}).`
-      );
+      throw new Error('Phiên bản tệp sao lưu này không tương thích với ứng dụng hiện tại.');
     }
 
     if (!isPlainObject(parsed.settings)) {
-      throw new Error('Thiếu hoặc sai định dạng mục "settings" trong file sao lưu.');
+      throw new Error('Tệp sao lưu bị thiếu thông tin cài đặt.');
     }
 
     if (
@@ -570,13 +601,11 @@ export function createStorage(adapter) {
       !isPlainObject(parsed.progress.wrong) ||
       !isPlainObject(parsed.progress.topicStats)
     ) {
-      throw new Error(
-        'Thiếu hoặc sai định dạng mục "progress" (seen, wrong, topicStats) trong file sao lưu.'
-      );
+      throw new Error('Tệp sao lưu bị thiếu dữ liệu tiến độ học tập.');
     }
 
     if (!Array.isArray(parsed.history)) {
-      throw new Error('Thiếu hoặc sai định dạng mục "history" (cần là mảng) trong file sao lưu.');
+      throw new Error('Tệp sao lưu bị thiếu dữ liệu lịch sử làm bài.');
     }
 
     for (const h of parsed.history) {
@@ -585,7 +614,7 @@ export function createStorage(adapter) {
         typeof h.score !== 'number' ||
         typeof h.total !== 'number'
       ) {
-        throw new Error('Một bản ghi trong "history" có dữ liệu không hợp lệ.');
+        throw new Error('Một mục trong lịch sử làm bài không hợp lệ.');
       }
     }
 
@@ -616,6 +645,9 @@ export function createStorage(adapter) {
     clearWrong,
     loadHistory,
     addHistory,
+    loadTheme,
+    saveTheme,
+    clearTheme,
     clearAll,
     exportBackup,
     importBackup,
@@ -635,6 +667,9 @@ export const resetSeen = (...args) => defaultStorage.resetSeen(...args);
 export const clearWrong = (...args) => defaultStorage.clearWrong(...args);
 export const loadHistory = (...args) => defaultStorage.loadHistory(...args);
 export const addHistory = (...args) => defaultStorage.addHistory(...args);
+export const loadTheme = (...args) => defaultStorage.loadTheme(...args);
+export const saveTheme = (...args) => defaultStorage.saveTheme(...args);
+export const clearTheme = (...args) => defaultStorage.clearTheme(...args);
 export const clearAll = (...args) => defaultStorage.clearAll(...args);
 export const exportBackup = (...args) => defaultStorage.exportBackup(...args);
 export const importBackup = (...args) => defaultStorage.importBackup(...args);

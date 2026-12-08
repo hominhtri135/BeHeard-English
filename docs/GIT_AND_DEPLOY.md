@@ -1,7 +1,7 @@
 # Quy Trình Git & Deploy GitHub Pages — BeHeard-English
 
 - **Repository:** `hominhtri135/BeHeard-English` (`https://github.com/hominhtri135/BeHeard-English`)
-- **Nhánh chính & deploy:** `main` → GitHub Pages publish từ `main` / `/ (root)` kết hợp file rỗng `.nojekyll`.
+- **Nhánh chính & deploy:** `main` → GitHub Pages publish từ `main` / `/ (root)` kết hợp file rỗng `.nojekyll` ở root (tắt Jekyll cho toàn bộ monorepo; app con không cần nhân bản `.nojekyll` trừ khi tách repo độc lập).
 - **URL live:**
   - Portal trang chủ: `https://hominhtri135.github.io/BeHeard-English/`
   - Dự án con: `https://hominhtri135.github.io/BeHeard-English/<SubProject>/`
@@ -69,8 +69,8 @@ bash -n start.sh
 
 # 2. Kiểm tra dự án con bị thay đổi (VD EnglishGrammar)
 cd EnglishGrammar
-python3 scripts/validate_db.py --all --strict
-python3 scripts/build_manifest.py --require-all
+PYTHONDONTWRITEBYTECODE=1 python3 scripts/validate_db.py --all --strict --min-count 500
+PYTHONDONTWRITEBYTECODE=1 python3 scripts/build_manifest.py --require-all
 node scripts/test_engine.mjs
 node --check js/*.js
 cd ..

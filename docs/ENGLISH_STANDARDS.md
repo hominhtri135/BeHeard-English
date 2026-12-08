@@ -92,7 +92,7 @@ Viết những câu người Mỹ **thực sự nói thành tiếng** trong đ�
   2. Giải thích vì sao đáp án đúng khớp (và vì sao phương án nhiễu dễ nhầm lại sai).
   3. Chỉ rõ **bẫy người Việt hay mắc** (VD: thêm `to` sau modal, quên `-s/-es`, dịch "từ 3 năm" sang `since three years`).
 - **`trans` (Dịch nghĩa — tiếng Việt):** Dịch tự nhiên như lời nói thật (không dịch từng từ kiểu máy). Với hội thoại, giữ đúng cấu trúc `A: ...\nB: ...`.
-- **`tip` (*🗣️ Mẹo nói kiểu Mỹ*, tùy chọn — bỏ hẳn key nếu không dùng, không để `""`):**
+- **`tip` (*Mẹo nói kiểu Mỹ*, tùy chọn — bỏ hẳn key nếu không dùng, không để `""`):**
   - Chia sẻ mẹo phát âm, nối âm, trọng âm, cách dùng thực tế (VD *grab a coffee*, *split the check*, `l` câm trong *should*).
   - **Kiểm tra chính xác ký hiệu IPA** (âm Anh–Mỹ rhotic `/r/`, flap `/ɾ/`, schwa `/ə/`) — tránh viết sáo rỗng kiểu *"Hãy nhớ kỹ quy tắc này!"*.
 
@@ -119,7 +119,7 @@ Viết những câu người Mỹ **thực sự nói thành tiếng** trong đ�
 Mọi gói nội dung mới hoặc chỉnh sửa hàng loạt **phải vượt qua cả 2 lớp** trước khi build manifest / merge:
 
 1. **Lớp 1 — Kiểm định kỹ thuật tự động (`--strict`):**
-   - Chạy validator của dự án con (VD `python3 scripts/validate_db.py --all --strict --report`).
+   - Chạy validator của dự án con (VD `PYTHONDONTWRITEBYTECODE=1 python3 scripts/validate_db.py --all --strict --min-count 500 --report`).
    - Bắt buộc thoát mã `0` (`0` errors; rà soát & xử lý sạch mọi warning về từ Anh–Anh, viết hoa, trùng câu, tỷ lệ).
 2. **Lớp 2 — Đọc duyệt 100% theo vai trò giáo viên tiếng Anh Mỹ:**
    - Kiểm tra độ tự nhiên khi đọc to, tính duy nhất của đáp án, chất lượng distractor, chính tả Anh–Mỹ, sự vắng mặt của "mùi template", độ đầy đủ `altAnswers`, chất lượng `exp`/`trans`/`tip` & độ chính xác IPA.

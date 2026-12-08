@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
   "brand": "Be Heard English",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "categories": [
     {
       "id": "grammar",
       "label": "Ngữ pháp",
       "labelEn": "Grammar",
-      "icon": "📘"
+      "icon": "book-open"
     },
     {
       "id": "speaking",
       "label": "Nói & Phát âm",
       "labelEn": "Speaking",
-      "icon": "🎙️"
+      "icon": "mic"
     },
     {
       "id": "vocabulary",
       "label": "Từ vựng",
       "labelEn": "Vocabulary",
-      "icon": "🗂️"
+      "icon": "layers"
     },
     {
       "id": "listening",
       "label": "Nghe hiểu",
       "labelEn": "Listening",
-      "icon": "🎧"
+      "icon": "headphones"
     }
   ],
   "projects": [
@@ -37,23 +37,21 @@
       "category": "grammar",
       "categoryLabel": "Ngữ pháp",
       "level": "A1–B1",
-      "icon": "🚀",
+      "icon": "graduation-cap",
       "status": "active",
       "path": "./EnglishGrammar/",
       "manifest": "./EnglishGrammar/data/manifest.json",
-      "description": "20 chủ đề ngữ pháp trọng tâm với 4 chế độ Trắc nghiệm, Sắp xếp, Điền từ và Tìm lỗi sai — 100% biên soạn tay chuẩn giao tiếp Mỹ.",
+      "description": "20 chủ đề ngữ pháp trọng tâm với 4 dạng bài Trắc nghiệm, Sắp xếp câu, Điền từ và Tìm lỗi sai — chuẩn tiếng Anh Mỹ giao tiếp tự nhiên.",
       "highlights": [
-        "100% biên soạn tay chuẩn Mỹ",
-        "Hội thoại ngắn A/B thực tế",
-        "Chống lặp câu Unseen-First",
-        "Speaking tips & giải thích tiếng Việt"
+        "Chuẩn tiếng Anh Mỹ giao tiếp tự nhiên",
+        "Hội thoại ngắn A/B sát đời sống",
+        "Tự động ưu tiên câu mới chưa làm",
+        "Mẹo nói tự nhiên & giải thích tiếng Việt"
       ],
       "fallbackStats": {
         "totalQuestions": 40000,
         "topics": 20,
-        "modes": 4,
-        "phase1Target": 4000,
-        "longTermTarget": 40000
+        "modes": 4
       },
       "accentColor": "#031383"
     },
@@ -65,7 +63,7 @@
       "category": "speaking",
       "categoryLabel": "Nói & Phát âm",
       "level": "A1–B2",
-      "icon": "🎙️",
+      "icon": "mic",
       "status": "planned",
       "description": "Luyện nhịp điệu, trọng âm và nối âm qua mẫu câu giao tiếp đời sống tự nhiên chuẩn tiếng Anh Mỹ.",
       "accentColor": "#0284c7"
@@ -78,9 +76,9 @@
       "category": "vocabulary",
       "categoryLabel": "Từ vựng",
       "level": "A1–B1",
-      "icon": "🗂️",
+      "icon": "layers",
       "status": "planned",
-      "description": "Hệ thống từ vựng, phrasal verbs và collocations ứng dụng cao cho giao tiếp hằng ngày, công sở và du lịch.",
+      "description": "Hệ thống từ vựng, cụm động từ và cách kết hợp từ ứng dụng cao cho giao tiếp hằng ngày, công sở và du lịch.",
       "accentColor": "#16a34a"
     },
     {
@@ -91,7 +89,7 @@
       "category": "listening",
       "categoryLabel": "Nghe hiểu",
       "level": "A1–B2",
-      "icon": "🎧",
+      "icon": "headphones",
       "status": "planned",
       "description": "Bài tập nghe hiểu hội thoại ngắn tốc độ tự nhiên, phân tích rút gọn âm và cách diễn đạt bản xứ.",
       "accentColor": "#7c3aed"

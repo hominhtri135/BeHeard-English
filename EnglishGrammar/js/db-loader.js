@@ -22,7 +22,7 @@ export function resolveAnswerIndex(answer) {
 
 export function normalizeItem(raw, topicId = '', mode = '') {
   if (!raw || typeof raw !== 'object') {
-    throw new Error('Dữ liệu câu hỏi không hợp lệ (null/non-object).');
+    throw new Error('Dữ liệu câu hỏi không hợp lệ.');
   }
 
   const tag = String(raw.tag || topicId || '').trim();
@@ -144,7 +144,7 @@ export function createDbLoader(fetchImpl) {
   function getFetch() {
     const fn = fetchImpl || (globalThis && globalThis.fetch);
     if (typeof fn !== 'function') {
-      throw new Error('Môi trường hiện tại không hỗ trợ fetch().');
+      throw new Error('Trình duyệt hiện tại không hỗ trợ tải dữ liệu bài tập.');
     }
     return fn;
   }
@@ -155,7 +155,7 @@ export function createDbLoader(fetchImpl) {
     if (!res || !res.ok) {
       const status = res ? res.status : 'unknown';
       throw new Error(
-        `Không thể tải ./data/manifest.json (HTTP ${status}). Hãy chạy qua ./start.sh hoặc máy chủ web.`
+        `Không thể tải dữ liệu bài tập (HTTP ${status}). Vui lòng mở ứng dụng qua đường dẫn trang web hoặc thử tải lại trang.`
       );
     }
     return res.json();
@@ -163,7 +163,7 @@ export function createDbLoader(fetchImpl) {
 
   async function loadPools(manifest, topicIds, modeIds, onProgress = null) {
     if (!manifest || !Array.isArray(manifest.topics)) {
-      throw new Error('Manifest không hợp lệ.');
+      throw new Error('Danh mục bài tập không hợp lệ.');
     }
 
     const topicMap = new Map(manifest.topics.map((t) => [t.id, t]));
@@ -218,7 +218,7 @@ export function createDbLoader(fetchImpl) {
           if (!res || !res.ok) {
             const status = res ? res.status : 'unknown';
             throw new Error(
-              `Không thể tải ngân hàng câu hỏi ${target.topicId}/${target.mode} (${url}, HTTP ${status}).`
+              `Không thể tải bộ câu hỏi (HTTP ${status}). Vui lòng kiểm tra kết nối và thử lại.`
             );
           }
           const payload = await res.json();

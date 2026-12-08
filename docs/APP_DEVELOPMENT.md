@@ -6,10 +6,12 @@ Tài liệu này quy định các tiêu chuẩn kỹ thuật, giao diện, bảo
 
 ## 1. Kiến Trúc Độc Lập Theo Thư Mục Con
 
-- Mỗi thư mục con viết hoa (`PascalCase`, VD `EnglishGrammar/`, `EnglishVocab/`) là một **ứng dụng web tĩnh tự khép kín (self-contained)**.
-- **Không chia sẻ code/CSS/JS ràng buộc chéo** giữa các thư mục con (mỗi app có `index.html`, `css/`, `js/`, `data/`, `scripts/`, `docs/`, `start.sh`, `README.md`, `AGENTS.md` riêng). Nếu xóa hoặc tách riêng 1 thư mục con, các ứng dụng còn lại vẫn chạy bình thường.
+- Mỗi thư mục con viết hoa (`PascalCase`, VD `EnglishGrammar/`, `VocabularyBuilder/`) là một **ứng dụng web tĩnh tự khép kín (self-contained)**.
+- **Không chia sẻ code/CSS/JS ràng buộc chéo** giữa các thư mục con (mỗi app có `index.html`, `css/`, `js/`, `data/`, `scripts/`, `docs/`, `README.md`, `AGENTS.md` riêng). Nếu xóa hoặc tách riêng 1 thư mục con, các ứng dụng còn lại vẫn chạy bình thường.
 - **Root repo luôn tinh gọn:** chỉ chứa `index.html` (portal tự khép kín), `projects.json`, `start.sh`, `.nojekyll`, `.gitignore`, `README.md`, `AGENTS.md` và `docs/`.
-- Mỗi ứng dụng con nên có liên kết quay về trang chủ portal (`href="../"`, nhãn `← Trang chủ`).
+- **Dùng chung root `.nojekyll` & `./start.sh`:** Trong monorepo, không nhân bản `.nojekyll` hay `start.sh` vào từng app con; chỉ bổ sung 2 file đó nếu cần tách app con thành repository độc lập.
+- **Thư mục `data/` thuần runtime:** Chỉ chứa các file JSON trình duyệt thực sự `fetch()` khi chạy (VD `manifest.json` và `topics/`); quy tắc kiểm chuẩn schema nằm trực tiếp trong `scripts/validate_db.py`.
+- Mỗi ứng dụng con nên có liên kết quay về trang chủ portal (`href="../"`, nhãn `← Trang chủ` hoặc icon mũi tên SVG + `Trang chủ`).
 
 ---
 
@@ -19,7 +21,7 @@ Repo được host dưới **subpath**: `https://hominhtri135.github.io/BeHeard-
 
 - **BẮT BUỘC** dùng đường dẫn tương đối (`./css/style.css`, `./js/app.js`, `./data/manifest.json`, `../`).
 - **CẤM** dùng đường dẫn bắt đầu bằng dấu `/` (leading slash) như `/data/...`, `/css/...`, `/js/...`, `url(/...)` vì sẽ trỏ sai về gốc domain `hominhtri135.github.io/` và gây lỗi `404`.
-- Luôn giữ file rỗng `.nojekyll` ở root repo (và bên trong app con nếu có nhu cầu tách repo độc lập).
+- Giữ file rỗng `.nojekyll` ở **root repo** (đủ tắt Jekyll cho toàn bộ monorepo trên GitHub Pages; chỉ thêm vào app con khi tách thành repo riêng).
 - Không dùng build step bắt buộc (Webpack/Vite/bundler) và không phụ thuộc backend.
 
 ---
@@ -36,11 +38,11 @@ Repo được host dưới **subpath**: `https://hominhtri135.github.io/BeHeard-
 
 ---
 
-## 4. Hệ Nhận Diện Thương Hiệu Be Heard
+## 4. Hệ Nhận Diện Thương Hiệu & Chuẩn UI/UX Be Heard
 
 Tất cả ứng dụng con đồng bộ bảng màu & phong cách trực quan (tham chiếu chuẩn từ `EnglishGrammar/css/style.css`):
 
-| Token CSS | Mã màu | Vai trò |
+| Token CSS (Light) | Mã màu | Vai trò |
 | --- | --- | --- |
 | `--primary` | `#031383` | Deep Royal Navy — màu chủ đạo, tiêu đề, viền nhấn |
 | `--primary-light` | `#1a2a9e` | Navy sáng — gradient header, trạng thái hover |
@@ -53,20 +55,40 @@ Tất cả ứng dụng con đồng bộ bảng màu & phong cách trực quan (
 | `--text-body` | `#1e293b` | Chữ nội dung tương phản cao |
 | `--text-light` | `#4b5c7d` | Chữ phụ / metadata |
 | `--success` / `--error` / `--warn` | `#16a34a` / `#dc2626` / `#d97706` | Phản hồi đúng / sai / cảnh báo |
-| `--tip-border` | `#0284c7` | Nhấn khung *🗣️ Mẹo nói kiểu Mỹ* (`--tip-bg: #f0f9ff`) |
+| `--tip-border` | `#0284c7` | Nhấn khung *Mẹo nói kiểu Mỹ* (`--tip-bg: #f0f9ff`) |
 
 - **Typography:** Font Google `Quicksand` (`500`, `600`, `700`) kèm fallback `system-ui, -apple-system, sans-serif`.
 - **Nút 3D bouncy:** Viền/bóng đáy rõ nét, nhấn xuống nhẹ (`translateY`), bo góc thân thiện, vùng chạm đủ lớn trên mobile (`>= 44px`).
-- **Độ tương phản:** Đảm bảo dễ đọc cho chữ trên nền vàng/navy/xanh nhạt (tránh chữ trắng trên nền vàng `#FFD700`).
+- **Độ tương phản:** Đảm bảo dễ đọc ở **cả Light và Dark mode** (tránh chữ trắng trên nền vàng `#FFD700`).
+
+### 4.1. Biểu tượng: Self-Contained Inline Lucide SVG
+- Sử dụng **Lucide SVG inline tự khép kín** (VD `EnglishGrammar/js/icons.js` hoặc registry `LUCIDE_ICONS` / `renderIcon()` nội tuyến trong root `index.html`).
+- **Không phụ thuộc CDN icon ngoài** (không tải FontAwesome/Lucide script từ CDN) để đảm bảo tốc độ, độ tin cậy và tương thích offline/GitHub Pages.
+- **Tránh lạm dụng emoji** trên giao diện người học (nút, thẻ chủ đề, tab, badge, tiêu đề, cảnh báo); đặt `aria-hidden="true"` cho icon trang trí và `role="img" aria-label="..."` khi icon mang nghĩa độc lập.
+- Trong `projects.json`, dùng **icon key Lucide** (`"book-open"`, `"mic"`, `"layers"`, `"headphones"`, `"graduation-cap"`) thay cho ký tự emoji.
+
+### 4.2. Chế Độ Sáng / Tối (Light / Dark Mode)
+- Mặc định tôn trọng tùy chọn hệ điều hành (`window.matchMedia('(prefers-color-scheme: dark)')`) khi người học chưa chọn thủ công.
+- Lưu lựa chọn vào `localStorage` theo đúng namespace riêng:
+  - Portal trang chủ: `beheard_hub_v1_theme`
+  - Grammar Master: `beheard_grammar_v2_theme`
+  - Ứng dụng con mới: `beheard_<project>_v<N>_theme`
+- Gắn thuộc tính `data-theme="light" | "dark"` lên `document.documentElement` (`<html>`) bằng **một đoạn anti-flash inline `<script>` đặt ngay trong `<head>`** (chạy đồng bộ trước khi paint CSS để không bị chớp trắng khi mở ở Dark mode), đồng thời cập nhật `<meta name="theme-color">` tương ứng.
+- Nút chuyển đổi theme dùng `aria-pressed` rõ ràng và biểu tượng SVG `sun` / `moon`.
+
+### 4.3. Câu Chữ Thân Thiện Người Học (Learner-Friendly Copy)
+- **Không hiển thị chỉ số mục tiêu/phase biên soạn nội bộ** trên UI học viên (đã bỏ `phase1Target`/`longTermTarget` khỏi `projects.json` `fallbackStats`, chỉ còn `{ totalQuestions, topics, modes }`).
+- **Không dùng thuật ngữ kỹ thuật lập trình** trên giao diện học viên — tránh các cụm như `./start.sh`, `Unseen-First`, `localStorage`, `Export/Import JSON`, `cục bộ trên trình duyệt`, `schema`, `manifest`, v.v. Thay bằng cách diễn đạt tự nhiên (VD: *"Ưu tiên câu mới chưa làm"*, *"Sao lưu / Khôi phục tiến độ"*, *"Lưu tự động trên thiết bị này"*).
+- Mọi lệnh terminal / hướng dẫn kỹ thuật giữ gọn trong `README.md` và `docs/`.
 
 ---
 
 ## 5. Lazy-Load JSON, Cache-Busting & Xử Lý `file://`
 
 - **Lazy-load:** Khi mở app, **chỉ fetch `./data/manifest.json`** (`{ cache: 'no-cache' }`). Chỉ tải các file dữ liệu con khi người dùng thực sự chọn chủ đề/chế độ, và cache kết quả trong `Map` (trả về bản sao nông để tránh mutate cache).
-- **Cache-busting:** Khi fetch file JSON dữ liệu, gắn query string `?v=<version>-<updatedAt>` lấy từ `manifest.json` (VD `./data/topics/present_simple/mc.json?v=2.0.0-2026-12-07`).
+- **Cache-busting:** Khi fetch file JSON dữ liệu, gắn query string `?v=<version>-<updatedAt>` lấy từ `manifest.json` (VD `./data/topics/present_simple/mc.json?v=2.12.0-2026-12-08`).
 - **Xử lý mở nhầm bằng `file://`:**
-  - Hiển thị **banner hướng dẫn thân thiện** (dùng 1 đoạn classic `<script>` nhỏ kiểm tra `window.location.protocol === 'file:'` để chạy được ngay cả khi ES module bị trình duyệt chặn), gợi ý `./start.sh`, `python3 -m http.server 8080`, VS Code Live Server hoặc GitHub Pages.
+  - Hiển thị **banner hướng dẫn thân thiện, dễ hiểu cho người học** (dùng 1 đoạn classic `<script>` nhỏ kiểm tra `window.location.protocol === 'file:'` để chạy được ngay cả khi ES module bị trình duyệt chặn), tránh nhồi nhét lệnh terminal khó hiểu trên màn hình học viên; hướng dẫn dev chạy `./start.sh` / `python3 -m http.server` đặt trong `README.md`.
   - **CẤM tạo `offline-bundle.js`** hoặc nhúng toàn bộ kho câu hỏi JSON khổng lồ vào HTML/JS.
 
 ---
@@ -82,13 +104,14 @@ Tất cả ứng dụng con đồng bộ bảng màu & phong cách trực quan (
 
 ---
 
-## 7. Quy Ước `localStorage` & Sao Lưu JSON
+## 7. Quy Ước `localStorage` & Sao Lưu Tiến Độ
 
 - **Namespace bắt buộc:** `beheard_<project>_v<N>_<key>`
-  - Ví dụ ở `EnglishGrammar`: `beheard_grammar_v2_settings`, `beheard_grammar_v2_progress`, `beheard_grammar_v2_history`.
+  - Portal root: `beheard_hub_v1_theme`.
+  - `EnglishGrammar`: `beheard_grammar_v2_settings`, `beheard_grammar_v2_progress`, `beheard_grammar_v2_history`, `beheard_grammar_v2_theme`.
 - **Phòng thủ lỗi:** Bọc mọi lệnh `getItem` / `setItem` / `removeItem` / `JSON.parse` trong `try/catch`; có `in-memory fallback` khi chạy trong Node.js, chế độ ẩn danh bị chặn storage hoặc tràn quota.
 - **Sanitize & giới hạn:** Làm sạch kiểu dữ liệu, clamp số trong ngưỡng hợp lệ khi đọc từ storage, và giới hạn số bản ghi lịch sử (VD `MAX_HISTORY = 50`).
-- **Export / Import Backup JSON:** Cho phép xuất file JSON có `version` + `exportedAt`; khi import phải **validate cấu trúc chặt chẽ trước khi ghi đè** — từ chối file hỏng mà không làm mất dữ liệu hiện tại.
+- **Sao lưu / Khôi phục tệp JSON:** Cho phép xuất file JSON có `version` + `exportedAt`; khi nhập phải **validate cấu trúc chặt chẽ trước khi ghi đè** — từ chối file hỏng mà không làm mất dữ liệu hiện tại.
 
 ---
 
@@ -103,13 +126,13 @@ Tất cả ứng dụng con đồng bộ bảng màu & phong cách trực quan (
 
 1. **Static checks:**
    - `node --check js/*.js` cho toàn bộ ES module.
-   - `bash -n start.sh` (nếu có).
-   - Xác nhận `0` đường dẫn leading `/`, `0` thuộc tính inline `on*=`, `0` `location.reload()`, `0` file `.bak` / `offline-bundle*.js`, `0` `speechSynthesis` / `new Audio` (nếu app không dùng audio).
-2. **Dữ liệu & manifest:** Chạy validator `--strict` và script build manifest của dự án con (nếu có).
+   - `bash -n start.sh` (ở root repo).
+   - Xác nhận `0` đường dẫn leading `/`, `0` thuộc tính inline `on*=`, `0` `location.reload()`, `0` file `.bak` / `offline-bundle*.js`, `0` `speechSynthesis` / `new Audio` (nếu app không dùng audio), không lọt thuật ngữ dev lên UI người học.
+2. **Dữ liệu & manifest:** Chạy validator `--strict` (với `PYTHONDONTWRITEBYTECODE=1`) và script build manifest của dự án con (nếu có).
 3. **Node unit tests:** Chạy bộ test logic thuần (`node scripts/test_*.mjs`).
 4. **Playwright E2E dưới subpath thực tế:**
    - Phục vụ từ root repo để giả lập đúng subpath `/BeHeard-English/<SubProject>/` (hoặc `/<SubProject>/`).
    - Kiểm tra `0` lỗi console, `0` uncaught page error, `0` HTTP 404/500 cục bộ.
    - Kiểm tra lazy-load (mở trang chỉ tải `manifest.json`, không tải sẵn toàn bộ gói dữ liệu).
-   - Kiểm tra desktop và **mobile `390×844`**: `document.documentElement.scrollWidth <= window.innerWidth` (`0px` tràn ngang) trên mọi màn hình & modal.
+   - Kiểm tra cả **Light & Dark mode**, desktop và **mobile `390×844`**: `document.documentElement.scrollWidth <= window.innerWidth` (`0px` tràn ngang) trên mọi màn hình & modal.
    - Dọn sạch server tạm sau khi test.

@@ -24,11 +24,11 @@ from pathlib import Path
 from typing import Any
 
 # ---------------------------------------------------------------------------
-# Configured Metadata (aligned with data/schema.json & docs/AUTHORING_GUIDE.md)
+# Configured Metadata (aligned with scripts/validate_db.py & docs/AUTHORING_GUIDE.md)
 # ---------------------------------------------------------------------------
 
 SCHEMA_VERSION = 2
-MANIFEST_VERSION = "2.12.0"
+MANIFEST_VERSION = "3.0.0"
 PHASE1_TARGET_PER_MODE = 50
 TARGET_PER_MODE = 500
 

@@ -1,6 +1,6 @@
 /**
- * app.js — Main browser controller for Be Heard | Grammar Master (v2).
- * Connects storage, lazy db-loader, quiz-engine, grader, and renderer via clean event delegation.
+ * app.js — Main browser controller for Be Heard | Grammar Master.
+ * Connects storage, lazy db-loader, quiz-engine, grader, icons, and renderer via event delegation.
  */
 
 import {
@@ -13,6 +13,8 @@ import {
   resetSeen,
   loadHistory,
   addHistory,
+  loadTheme,
+  saveTheme,
   clearAll,
   exportBackup,
   importBackup,
@@ -20,11 +22,13 @@ import {
 import { loadManifest, loadPools } from './db-loader.js';
 import { buildQuiz, computeModeQuotas, MODE_ORDER } from './quiz-engine.js';
 import { gradeItem, gradeQuiz } from './grader.js';
+import { icon } from './icons.js';
 import {
   escapeHtml,
   formatDuration,
   formatNumber,
   estimateTopicModePool,
+  renderSplitPreviewHtml,
   renderTopicsByCategory,
   renderModeCards,
   renderCountControls,
@@ -36,6 +40,11 @@ import {
   renderStatsModalBody,
   buildQuestionCardElement,
 } from './renderer.js';
+
+const THEME_META_COLOR = Object.freeze({
+  light: '#031383',
+  dark: '#070c1f',
+});
 
 const state = {
   manifest: null,
@@ -53,6 +62,7 @@ const state = {
   answers: new Map(), // qid -> number (mc/error) | number[] (order displayTokens indices) | string (fill)
   itemResults: new Map(), // qid -> gradeItem result (populated on instant check or final submit)
   recordedIds: new Set(), // qids already written to progress stats
+  instantStreak: 0,
   isGraded: false,
   gradeSummary: null,
   reviewFilter: 'all',
@@ -77,6 +87,9 @@ function cacheDom() {
   dom.mistakeCountPill = document.getElementById('header-mistake-count');
   dom.headerMistakeBtn = document.getElementById('header-mistake-btn');
   dom.bankMetaBadge = document.getElementById('bank-meta-badge');
+  dom.themeToggleBtn = document.getElementById('theme-toggle-btn');
+  dom.themeToggleLabel = document.getElementById('theme-toggle-label');
+  dom.themeColorMeta = document.querySelector('meta[name="theme-color"]');
 
   dom.setupView = document.getElementById('setup-view');
   dom.topicSearch = document.getElementById('topic-search');
@@ -101,8 +114,10 @@ function cacheDom() {
 
   dom.testView = document.getElementById('test-view');
   dom.hudProgressText = document.getElementById('hud-progress-text');
+  dom.hudStreak = document.getElementById('hud-streak');
   dom.hudProgressBar = document.getElementById('hud-progress-bar');
   dom.hudTimer = document.getElementById('hud-timer');
+  dom.hudTimerText = document.getElementById('hud-timer-text');
   dom.hudPauseBtn = document.getElementById('hud-pause-btn');
   dom.quizWarnings = document.getElementById('quiz-warnings');
   dom.scorePanel = document.getElementById('score-panel');
@@ -115,6 +130,7 @@ function cacheDom() {
   dom.quizContent = document.getElementById('quiz-content');
   dom.submitWrap = document.getElementById('submit-wrap');
   dom.submitBtn = document.getElementById('submit-quiz-btn');
+  dom.submitLabel = document.getElementById('submit-quiz-label');
   dom.pauseOverlay = document.getElementById('pause-overlay');
 
   dom.statsModal = document.getElementById('stats-modal');
@@ -126,14 +142,93 @@ function cacheDom() {
   dom.toastContainer = document.getElementById('toast-container');
 }
 
+/* ==================== THEME (LIGHT / DARK) ==================== */
+
+function getSystemTheme() {
+  try {
+    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+      return 'dark';
+    }
+  } catch {
+    // Ignore matchMedia errors
+  }
+  return 'light';
+}
+
+function getCurrentTheme() {
+  const attr = document.documentElement.getAttribute('data-theme');
+  if (attr === 'dark' || attr === 'light') return attr;
+  return loadTheme() || getSystemTheme();
+}
+
+function applyTheme(theme) {
+  const resolved = theme === 'dark' ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', resolved);
+  if (dom.themeColorMeta) {
+    dom.themeColorMeta.setAttribute('content', THEME_META_COLOR[resolved]);
+  }
+  if (dom.themeToggleBtn) {
+    const isDark = resolved === 'dark';
+    dom.themeToggleBtn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+    dom.themeToggleBtn.setAttribute(
+      'aria-label',
+      isDark ? 'Chuyển sang chế độ sáng' : 'Chuyển sang chế độ tối'
+    );
+    dom.themeToggleBtn.setAttribute(
+      'title',
+      isDark ? 'Chuyển sang chế độ sáng' : 'Chuyển sang chế độ tối'
+    );
+  }
+  if (dom.themeToggleLabel) {
+    dom.themeToggleLabel.textContent = resolved === 'dark' ? 'Sáng' : 'Tối';
+  }
+}
+
+function initTheme() {
+  const saved = loadTheme();
+  applyTheme(saved || getSystemTheme());
+
+  try {
+    if (window.matchMedia) {
+      const mq = window.matchMedia('(prefers-color-scheme: dark)');
+      const onSystemChange = (e) => {
+        if (!loadTheme()) {
+          applyTheme(e.matches ? 'dark' : 'light');
+        }
+      };
+      if (typeof mq.addEventListener === 'function') {
+        mq.addEventListener('change', onSystemChange);
+      } else if (typeof mq.addListener === 'function') {
+        mq.addListener(onSystemChange);
+      }
+    }
+  } catch {
+    // Ignore unsupported listener APIs
+  }
+}
+
+function toggleTheme() {
+  const next = getCurrentTheme() === 'dark' ? 'light' : 'dark';
+  saveTheme(next);
+  applyTheme(next);
+}
+
 /* ==================== TOAST & MODALS ==================== */
+
+const TOAST_ICONS = Object.freeze({
+  info: 'info',
+  success: 'check-circle-2',
+  warn: 'alert-triangle',
+  error: 'x-circle',
+});
 
 function showToast(message, type = 'info') {
   if (!dom.toastContainer) return;
   const el = document.createElement('div');
   el.className = `toast toast-${type}`;
   el.setAttribute('role', 'status');
-  el.textContent = message;
+  const iconName = TOAST_ICONS[type] || 'info';
+  el.innerHTML = `${icon(iconName, { size: 16 })}<span>${escapeHtml(message)}</span>`;
   dom.toastContainer.appendChild(el);
   requestAnimationFrame(() => el.classList.add('is-visible'));
   window.setTimeout(() => {
@@ -253,11 +348,11 @@ function computeSetupSummary() {
     s.dialogueFilter === 'dialogue' &&
     (enabledModes.includes('order') || enabledModes.includes('error'))
   ) {
-    warnings.push('Bộ lọc "Chỉ hội thoại A/B" chỉ có ở Trắc nghiệm & Điền từ (Sắp xếp/Tìm lỗi sẽ trả về 0 câu).');
+    warnings.push('Bộ lọc "Hội thoại A/B" chỉ có ở Trắc nghiệm & Điền từ (Sắp xếp/Tìm lỗi sẽ trả về 0 câu).');
   }
   if (!errorMsg && estimatedPool > 0 && estimatedPool < plannedTotal) {
     warnings.push(
-      `Số câu khả dụng (${isApprox ? '~' : ''}${estimatedPool}) ít hơn dự kiến (${plannedTotal}) — hệ thống sẽ lấy tối đa có thể.`
+      `Số câu khả dụng (${isApprox ? '~' : ''}${formatNumber(estimatedPool)}) ít hơn dự kiến (${formatNumber(plannedTotal)}) — bài tập sẽ lấy tối đa có thể.`
     );
   }
   if (
@@ -266,7 +361,7 @@ function computeSetupSummary() {
     unseenRemaining < plannedTotal &&
     estimatedPool >= plannedTotal
   ) {
-    warnings.push('Một số nhóm sắp hết câu mới — hệ thống sẽ tự xoay vòng câu cũ nhất.');
+    warnings.push('Một số nhóm sắp hết câu mới — bài tập sẽ tự xoay vòng câu cũ nhất.');
   }
 
   return {
@@ -294,7 +389,8 @@ function syncHeaderBadges() {
   if (dom.bankMetaBadge && state.manifest) {
     const total = formatNumber(state.manifest.totalQuestions || 0);
     const topicCount = state.manifest.topics?.length || 0;
-    dom.bankMetaBadge.textContent = `${total} câu · ${topicCount} chủ đề · 4 dạng bài`;
+    const modeCount = Array.isArray(state.manifest.modes) ? state.manifest.modes.length : 4;
+    dom.bankMetaBadge.textContent = `${total} câu hỏi · ${topicCount} chủ đề · ${modeCount} dạng bài`;
   }
 }
 
@@ -428,7 +524,7 @@ function applyPreset(presetName) {
       feedbackMode: 'exam',
       timerMode: 'none',
     });
-    showToast('Đã áp dụng: Chuẩn (20 câu · chế độ thi).', 'success');
+    showToast('Đã áp dụng: Chuẩn (20 câu · nộp xong mới chấm).', 'success');
   } else if (presetName === 'comprehensive') {
     updateSettings({
       selectedTopics: allTopicIds,
@@ -460,7 +556,7 @@ function applyPreset(presetName) {
   } else if (presetName === 'mistakes') {
     const wrongEntries = Object.values(state.progress?.wrong || {});
     if (wrongEntries.length === 0) {
-      showToast('Kho câu sai đang trống — hoàn thành 1 bài luyện tập trước nhé!', 'warn');
+      showToast('Chưa có câu sai nào — hoàn thành 1 bài luyện tập trước nhé.', 'warn');
       return;
     }
     const wTopics = [...new Set(wrongEntries.map((e) => e.tag).filter((t) => state.topicMap.has(t)))];
@@ -476,7 +572,7 @@ function applyPreset(presetName) {
       dialogueFilter: 'all',
       timerMode: 'none',
     });
-    showToast(`Đã chọn ${wrongEntries.length} câu trong kho câu từng sai.`, 'success');
+    showToast(`Đã chọn ${wrongEntries.length} câu cần ôn lại.`, 'success');
   }
 }
 
@@ -502,7 +598,12 @@ function updateTimerDisplay() {
   const rem = Math.max(0, state.timerRemainingSec);
   const suffix =
     s.timerMode === 'per_question' && s.viewMode === 'focus' ? ' / câu' : '';
-  dom.hudTimer.textContent = `⏱️ ${formatDuration(rem)}${suffix}`;
+  const text = `${formatDuration(rem)}${suffix}`;
+  if (dom.hudTimerText) {
+    dom.hudTimerText.textContent = text;
+  } else {
+    dom.hudTimer.innerHTML = `${icon('timer', { size: 15 })}<span>${escapeHtml(text)}</span>`;
+  }
 
   const ratio = state.timerInitialSec > 0 ? rem / state.timerInitialSec : 1;
   const redThreshold = state.timerInitialSec <= 60 ? 10 : 30;
@@ -553,7 +654,7 @@ function handleTimeout() {
   if (s.timerMode === 'per_question' && s.viewMode === 'focus' && state.quiz) {
     const isLast = state.focusIndex >= state.quiz.items.length - 1;
     if (!isLast && s.autoSubmitOnTimeout) {
-      showToast('⏰ Hết giờ câu này — chuyển sang câu tiếp theo!', 'warn');
+      showToast('Hết giờ câu này — chuyển sang câu tiếp theo.', 'warn');
       goToFocusIndex(state.focusIndex + 1);
       return;
     }
@@ -561,10 +662,10 @@ function handleTimeout() {
 
   stopTimer();
   if (s.autoSubmitOnTimeout) {
-    showToast('⏰ Hết thời gian! Hệ thống tự động nộp bài.', 'warn');
+    showToast('Hết thời gian! Bài làm đã được nộp tự động.', 'warn');
     finalizeQuiz();
   } else {
-    showToast('⏰ Đã hết thời gian dự kiến — bạn vẫn có thể hoàn thành và nộp bài.', 'warn');
+    showToast('Đã hết thời gian dự kiến — bạn vẫn có thể hoàn thành và nộp bài.', 'warn');
   }
 }
 
@@ -574,13 +675,26 @@ function setPaused(paused) {
   dom.pauseOverlay.classList.toggle('hidden', !paused);
   dom.quizContent.setAttribute('aria-hidden', paused ? 'true' : 'false');
   if (dom.hudPauseBtn) {
-    dom.hudPauseBtn.textContent = paused ? '▶️ Tiếp tục' : '⏸️ Tạm dừng';
+    dom.hudPauseBtn.innerHTML = paused
+      ? `${icon('play', { size: 14 })}<span>Tiếp tục</span>`
+      : `${icon('pause', { size: 14 })}<span>Tạm dừng</span>`;
+  }
+}
+
+function updateStreakPill() {
+  if (!dom.hudStreak) return;
+  if (state.settings.feedbackMode === 'instant' && !state.isGraded && state.instantStreak >= 2) {
+    dom.hudStreak.innerHTML = `${icon('flame', { size: 14 })}<span>${state.instantStreak} đúng liên tiếp</span>`;
+    dom.hudStreak.classList.remove('hidden');
+  } else {
+    dom.hudStreak.classList.add('hidden');
+    dom.hudStreak.textContent = '';
   }
 }
 
 /* ==================== QUIZ LIFECYCLE ==================== */
 
-function setLoading(loading, text = 'Đang tải ngân hàng câu hỏi...') {
+function setLoading(loading, text = 'Đang chuẩn bị bài tập...') {
   state.isLoadingQuiz = loading;
   dom.loadingOverlay?.classList.toggle('hidden', !loading);
   if (dom.loadingText) dom.loadingText.textContent = text;
@@ -633,10 +747,10 @@ async function startQuizWithConfig(customConfig = null, customItems = null) {
     }
 
     try {
-      setLoading(true, 'Đang tải gói câu hỏi đã chọn...');
+      setLoading(true, 'Đang tải bài tập đã chọn...');
       const pools = await loadPools(state.manifest, validTopics, validModes, ({ loaded, total }) => {
         if (dom.loadingText) {
-          dom.loadingText.textContent = `Đang tải ngân hàng câu hỏi (${loaded}/${total} tệp)...`;
+          dom.loadingText.textContent = `Đang tải kho bài tập (${loaded}/${total})...`;
         }
       });
       state.progress = loadProgress();
@@ -647,7 +761,7 @@ async function startQuizWithConfig(customConfig = null, customItems = null) {
       });
     } catch (err) {
       console.error(err);
-      showToast(err?.message || 'Không thể tải dữ liệu câu hỏi.', 'error');
+      showToast('Không thể tải kho bài tập. Vui lòng kiểm tra kết nối và thử lại.', 'error');
       return;
     } finally {
       setLoading(false);
@@ -660,7 +774,7 @@ async function startQuizWithConfig(customConfig = null, customItems = null) {
     return;
   }
 
-  // Record drawn items as seen immediately so "unseen_first" advances on repeat runs
+  // Record drawn items as seen immediately so unseen priority advances on repeat runs
   state.progress = markSeen(built.items);
   syncHeaderBadges();
 
@@ -670,6 +784,7 @@ async function startQuizWithConfig(customConfig = null, customItems = null) {
   state.answers = new Map();
   state.itemResults = new Map();
   state.recordedIds = new Set();
+  state.instantStreak = 0;
   state.isGraded = false;
   state.gradeSummary = null;
   state.reviewFilter = 'all';
@@ -679,19 +794,28 @@ async function startQuizWithConfig(customConfig = null, customItems = null) {
   state.isPaused = false;
 
   dom.pauseOverlay.classList.add('hidden');
+  if (dom.hudPauseBtn) {
+    dom.hudPauseBtn.innerHTML = `${icon('pause', { size: 14 })}<span>Tạm dừng</span>`;
+  }
   dom.setupView.classList.add('hidden');
   dom.testView.classList.remove('hidden');
   dom.scorePanel.classList.add('hidden');
   dom.scorePanel.textContent = '';
   dom.submitWrap.classList.remove('hidden');
-  dom.submitBtn.textContent =
+  const submitText =
     state.settings.feedbackMode === 'instant'
-      ? 'Hoàn thành & Xem tổng kết ✨'
-      : 'Nộp bài & Xem kết quả ✨';
+      ? 'Hoàn thành & Xem tổng kết'
+      : 'Nộp bài & Xem kết quả';
+  if (dom.submitLabel) {
+    dom.submitLabel.textContent = submitText;
+  } else if (dom.submitBtn) {
+    dom.submitBtn.innerHTML = `${icon('check-check', { size: 21, strokeWidth: 2.2 })}<span>${escapeHtml(submitText)}</span>`;
+  }
 
   renderQuizWarnings();
   renderTestWorkspace();
   updateHudProgress();
+  updateStreakPill();
 
   if (state.settings.timerMode !== 'none') {
     startTimer(false);
@@ -722,7 +846,7 @@ function renderQuizWarnings() {
   }
   dom.quizWarnings.classList.remove('hidden');
   dom.quizWarnings.innerHTML = notices
-    .map((msg) => `<div class="quiz-notice-item">ℹ️ ${escapeHtml(msg)}</div>`)
+    .map((msg) => `<div class="quiz-notice-item">${icon('info', { size: 15 })}<span>${escapeHtml(msg)}</span></div>`)
     .join('');
 }
 
@@ -822,6 +946,7 @@ function instantCheckItem(qid) {
   const ans = answerForGrader(item, state.answers.get(qid));
   const result = gradeItem(item, ans);
   state.itemResults.set(qid, result);
+  state.instantStreak = result.correct ? state.instantStreak + 1 : 0;
 
   if (!state.recordedIds.has(qid)) {
     state.recordedIds.add(qid);
@@ -830,6 +955,7 @@ function instantCheckItem(qid) {
   }
 
   rerenderSingleCard(qid);
+  updateStreakPill();
 }
 
 function requestSubmitQuiz() {
@@ -906,6 +1032,7 @@ function finalizeQuiz() {
 
   syncHeaderBadges();
   updateTimerDisplay();
+  updateStreakPill();
   dom.submitWrap.classList.add('hidden');
   dom.scorePanel.classList.remove('hidden');
 
@@ -925,6 +1052,7 @@ function finalizeQuiz() {
 function returnToSetup() {
   stopTimer();
   state.isPaused = false;
+  state.instantStreak = 0;
   dom.pauseOverlay.classList.add('hidden');
   state.view = 'setup';
   state.quiz = null;
@@ -936,6 +1064,7 @@ function returnToSetup() {
 
   dom.testView.classList.add('hidden');
   dom.setupView.classList.remove('hidden');
+  updateStreakPill();
   state.progress = loadProgress();
   state.history = loadHistory();
   renderSetup();
@@ -959,7 +1088,7 @@ function requestExitQuiz() {
 function startMistakesPracticeNow() {
   const wrongEntries = Object.values(state.progress?.wrong || {});
   if (wrongEntries.length === 0) {
-    showToast('Kho câu sai đang trống — bạn làm rất tốt!', 'info');
+    showToast('Chưa có câu sai nào — bạn đang làm rất tốt!', 'info');
     return;
   }
   closeStatsModal();
@@ -983,8 +1112,8 @@ function startMistakesPracticeNow() {
 
 function handleExportBackup() {
   try {
-    const json = exportBackup();
-    const blob = new Blob([json], { type: 'application/json;charset=utf-8' });
+    const payload = exportBackup();
+    const blob = new Blob([payload], { type: 'application/json;charset=utf-8' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     const stamp = new Date().toISOString().slice(0, 10);
@@ -994,9 +1123,9 @@ function handleExportBackup() {
     a.click();
     a.remove();
     URL.revokeObjectURL(url);
-    showToast('Đã tải xuống file sao lưu JSON.', 'success');
+    showToast('Đã tải xuống tệp sao lưu tiến độ.', 'success');
   } catch (err) {
-    showToast(err?.message || 'Lỗi khi xuất sao lưu.', 'error');
+    showToast(err?.message || 'Không thể tạo tệp sao lưu.', 'error');
   }
 }
 
@@ -1011,13 +1140,13 @@ function handleImportFile(file) {
       state.history = restored.history;
       renderSetup();
       openStatsModal();
-      showToast('Khôi phục dữ liệu sao lưu thành công!', 'success');
+      showToast('Khôi phục tiến độ học tập thành công!', 'success');
     } catch (err) {
-      showToast(err?.message || 'File sao lưu không hợp lệ.', 'error');
+      showToast(err?.message || 'Tệp sao lưu không hợp lệ.', 'error');
     }
   };
   reader.onerror = () => {
-    showToast('Không thể đọc file đã chọn.', 'error');
+    showToast('Không thể đọc tệp đã chọn.', 'error');
   };
   reader.readAsText(file, 'utf-8');
 }
@@ -1036,12 +1165,10 @@ function bindEvents() {
     });
   });
 
-  // Advanced panel toggle
+  // Advanced panel toggle (chevron rotated smoothly via CSS on aria-expanded)
   dom.advToggleBtn?.addEventListener('click', () => {
     const isHidden = dom.advPanel.classList.toggle('hidden');
     dom.advToggleBtn.setAttribute('aria-expanded', isHidden ? 'false' : 'true');
-    const chevron = dom.advToggleBtn.querySelector('.adv-chevron');
-    if (chevron) chevron.textContent = isHidden ? '▸' : '▾';
   });
 
   // Global click delegation
@@ -1057,6 +1184,9 @@ function bindEvents() {
     const action = target.getAttribute('data-action');
 
     switch (action) {
+      case 'toggle-theme':
+        toggleTheme();
+        break;
       case 'open-stats':
         openStatsModal();
         break;
@@ -1103,7 +1233,7 @@ function bindEvents() {
           })
           .map((t) => t.id);
         if (weak.length === 0) {
-          showToast('Chưa có chủ đề yếu (<75% đúng). Làm thêm bài để hệ thống phân tích nhé!', 'info');
+          showToast('Chưa có chủ đề yếu (<75% đúng). Làm thêm bài để nhận gợi ý nhé.', 'info');
         } else {
           updateSettings({ selectedTopics: weak });
           showToast(`Đã chọn ${weak.length} chủ đề cần cải thiện.`, 'success');
@@ -1174,10 +1304,10 @@ function bindEvents() {
         const scopeLabel =
           topics.length > 0
             ? `${topics.length} chủ đề & ${modes.length || 4} dạng đang chọn`
-            : 'toàn bộ ngân hàng';
+            : 'toàn bộ kho bài tập';
         openConfirmModal({
-          title: 'Đặt lại câu đã làm?',
-          message: `Đặt lại trạng thái "đã xem" cho ${scopeLabel}? Điểm thống kê và lịch sử làm bài vẫn được giữ nguyên.`,
+          title: 'Đặt lại câu đã luyện?',
+          message: `Đặt lại trạng thái "đã luyện" cho ${scopeLabel}? Điểm thống kê và lịch sử làm bài vẫn được giữ nguyên.`,
           okLabel: 'Đặt lại',
           danger: false,
           onConfirm: () => {
@@ -1186,7 +1316,7 @@ function bindEvents() {
               modes.length > 0 ? modes : null
             );
             renderSetup();
-            showToast('Đã đặt lại trạng thái câu đã làm.', 'success');
+            showToast('Đã đặt lại trạng thái câu đã luyện.', 'success');
           },
         });
         break;
@@ -1336,23 +1466,23 @@ function bindEvents() {
         const total = state.manifest?.totalQuestions || 0;
         const totalLabel = total > 0 ? `Tất cả ${formatNumber(total)} câu hỏi` : 'Tất cả câu hỏi';
         openConfirmModal({
-          title: 'Đặt lại toàn bộ câu đã làm?',
-          message: `${totalLabel} sẽ được đánh dấu lại là "chưa làm". Điểm thống kê và lịch sử vẫn giữ nguyên.`,
+          title: 'Đặt lại toàn bộ câu đã luyện?',
+          message: `${totalLabel} sẽ được đánh dấu lại là "chưa làm". Điểm thống kê và lịch sử vẫn được giữ nguyên.`,
           okLabel: 'Đặt lại tất cả',
           danger: false,
           onConfirm: () => {
             state.progress = resetSeen();
             renderSetup();
             openStatsModal();
-            showToast('Đã đặt lại toàn bộ lịch sử đã làm.', 'success');
+            showToast('Đã đặt lại toàn bộ lịch sử câu đã luyện.', 'success');
           },
         });
         break;
       }
       case 'confirm-clear-all':
         openConfirmModal({
-          title: 'Xóa toàn bộ dữ liệu học tập?',
-          message: 'Hành động này sẽ xóa vĩnh viễn cài đặt, câu đã làm, kho câu sai và lịch sử điểm trên trình duyệt này. Bạn nên Export JSON trước!',
+          title: 'Xóa toàn bộ tiến độ học tập?',
+          message: 'Hành động này sẽ xóa vĩnh viễn cài đặt, câu đã luyện, danh sách câu sai và lịch sử điểm trên thiết bị này. Bạn nên sao lưu tiến độ trước khi xóa.',
           okLabel: 'Xóa vĩnh viễn',
           danger: true,
           onConfirm: () => {
@@ -1362,7 +1492,7 @@ function bindEvents() {
             state.history = loadHistory();
             renderSetup();
             openStatsModal();
-            showToast('Đã xóa toàn bộ dữ liệu đã lưu.', 'info');
+            showToast('Đã xóa toàn bộ tiến độ đã lưu.', 'info');
           },
         });
         break;
@@ -1478,16 +1608,9 @@ function bindEvents() {
         if (rngEl && rngEl !== el) rngEl.value = String(Math.min(120, Math.max(4, n)));
         const preview = box.querySelector('.split-preview');
         const q = computeModeQuotas(state.settings);
-        const modeNames = {
-          mc: '📝 Trắc nghiệm',
-          order: '🧩 Sắp xếp câu',
-          fill: '✍️ Điền từ',
-          error: '🔍 Tìm lỗi sai',
-        };
+        const enabledModes = MODE_ORDER.filter((m) => (state.settings.enabledModes || []).includes(m));
         if (preview) {
-          preview.textContent = `Phân bổ dự kiến: ${Object.entries(q)
-            .map(([m, c]) => `${modeNames[m]}: ${c}`)
-            .join(' · ')}`;
+          preview.innerHTML = renderSplitPreviewHtml(enabledModes, q);
         }
       }
       const summary = computeSetupSummary();
@@ -1573,6 +1696,7 @@ function bindEvents() {
 
 async function init() {
   cacheDom();
+  initTheme();
   bindEvents();
 
   if (window.location.protocol === 'file:') {
@@ -1608,9 +1732,11 @@ async function init() {
     if (dom.appError) {
       dom.appError.classList.remove('hidden');
       dom.appError.innerHTML = `
-        <strong>⚠️ Không thể tải dữ liệu ngân hàng câu hỏi</strong>
-        <p>${escapeHtml(err?.message || 'Lỗi kết nối tới ./data/manifest.json.')}</p>
-        <p>Nếu chạy trên máy tính, hãy mở terminal trong thư mục <code>EnglishGrammar/</code> và chạy <code>./start.sh</code> rồi mở <code>http://localhost:8080</code>.</p>
+        <div class="protocol-banner-title">
+          ${icon('alert-triangle', { size: 18 })}
+          <span>Không thể tải kho bài tập</span>
+        </div>
+        <p>Kết nối tạm thời bị gián đoạn nên chưa thể mở danh sách chủ đề. Vui lòng kiểm tra mạng và tải lại trang.</p>
       `;
     }
   }

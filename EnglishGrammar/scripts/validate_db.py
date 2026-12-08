@@ -25,14 +25,12 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
-try:
-    import jsonschema  # type: ignore
-except ImportError:
-    jsonschema = None
+# ---------------------------------------------------------------------------
+# Constants & Inlined Schema v2 Contract (pure Python, zero external deps;
+# aligned with docs/AUTHORING_GUIDE.md — replaces standalone data/schema.json)
+# ---------------------------------------------------------------------------
 
-# ---------------------------------------------------------------------------
-# Constants (must stay aligned with data/schema.json & docs/AUTHORING_GUIDE.md)
-# ---------------------------------------------------------------------------
+SCHEMA_VERSION = 2
 
 TOPIC_PREFIXES: dict[str, str] = {
     "present_simple": "ps",
@@ -57,7 +55,8 @@ TOPIC_PREFIXES: dict[str, str] = {
     "word_type": "wt",
 }
 
-# Original 14 topics that have immutable legacy snapshots in data/curated/<topic>.json.
+# Original 14 legacy topics whose 280 curated items (10 mc + 10 order each, IDs 0001..0010)
+# are preserved with source="curated" inside data/topics/ (original snapshots archived in Git f37b271).
 # The 6 newly added tenses are 100% hand-authored (curated_n == 0).
 LEGACY_TOPICS: frozenset[str] = frozenset({
     "present_simple",
@@ -109,6 +108,12 @@ COMMON_REQUIRED = {
     "trans",
 }
 COMMON_OPTIONAL = {"tip", "patternId", "conceptId"}
+MODE_REQUIRED_KEYS: dict[str, set[str]] = {
+    "mc": {"q", "opts", "a"},
+    "order": {"tokens", "a"},
+    "fill": {"q", "hint", "a"},
+    "error": {"q", "opts", "a", "correction", "correctedSentence"},
+}
 MODE_ALLOWED_KEYS: dict[str, set[str]] = {
     "mc": COMMON_REQUIRED | COMMON_OPTIONAL | {"q", "opts", "a", "optHints"},
     "order": COMMON_REQUIRED | COMMON_OPTIONAL | {"tokens", "a", "altAnswers"},
@@ -123,8 +128,8 @@ EPS = 1e-9
 # Regexes & Linguistic Dictionaries
 # ---------------------------------------------------------------------------
 
-RE_ID_BASE = re.compile(r"^[a-z0-9_]+$")
-RE_SNAKE_CASE = re.compile(r"^[a-z][a-z0-9]*(?:_[a-z0-9]+)*$")
+RE_ID_BASE = re.compile(r"\A[a-z0-9_]+\Z")
+RE_SNAKE_CASE = re.compile(r"\A[a-z][a-z0-9]*(?:_[a-z0-9]+)*\Z")
 RE_LONG_BLANK = re.compile(r"_{5,}")
 RE_ODD_BLANK = re.compile(r"(?<!_)___(?!_)")
 RE_DIALOGUE_A = re.compile(r"(?m)^\s*A:\s*\S")
@@ -649,19 +654,6 @@ class FileStats:
 # Core Validation
 # ---------------------------------------------------------------------------
 
-def load_schema_validator(data_dir: Path) -> Any:
-    if jsonschema is None:
-        return None
-    schema_path = data_dir / "schema.json"
-    if not schema_path.is_file():
-        return None
-    try:
-        schema = json.loads(schema_path.read_text(encoding="utf-8"))
-        return jsonschema.Draft202012Validator(schema)
-    except Exception:
-        return None
-
-
 def validate_file(
     topic: str,
     mode: str,
@@ -670,7 +662,6 @@ def validate_file(
     min_count: int,
     strict: bool,
     global_ids: dict[str, str],
-    schema_validator: Any,
 ) -> FileStats:
     stats = FileStats(topic=topic, mode=mode, path=path)
     rel = f"{topic}/{mode}.json"
@@ -708,13 +699,13 @@ def validate_file(
     if extra_wrap:
         stats.errors.append(f"[{rel}] unexpected wrapper key(s): {sorted(extra_wrap)}")
 
-    if data.get("topic") != topic:
+    if not isinstance(data.get("topic"), str) or data.get("topic") != topic:
         stats.errors.append(f"[{rel}] wrapper topic={data.get('topic')!r} != expected {topic!r}")
-    if data.get("mode") != mode:
+    if not isinstance(data.get("mode"), str) or data.get("mode") != mode:
         stats.errors.append(f"[{rel}] wrapper mode={data.get('mode')!r} != expected {mode!r}")
     sv = data.get("schemaVersion")
-    if isinstance(sv, bool) or sv != 2:
-        stats.errors.append(f"[{rel}] wrapper schemaVersion={sv!r} (must be integer 2)")
+    if not isinstance(sv, int) or isinstance(sv, bool) or sv != SCHEMA_VERSION:
+        stats.errors.append(f"[{rel}] wrapper schemaVersion={sv!r} (must be integer {SCHEMA_VERSION})")
 
     items = data.get("items")
     if not isinstance(items, list):
@@ -727,7 +718,7 @@ def validate_file(
 
     stats.count = len(items)
     prefix = TOPIC_PREFIXES[topic]
-    re_id_strict = re.compile(rf"^{re.escape(prefix)}_{re.escape(mode)}_[0-9]{{4,}}$")
+    re_id_strict = re.compile(rf"\A{re.escape(prefix)}_{re.escape(mode)}_[0-9]{{4,}}\Z")
 
     seen_q: dict[str, str] = {}
     seen_order_a: dict[str, str] = {}
@@ -754,6 +745,9 @@ def validate_file(
         for req_k in sorted(COMMON_REQUIRED):
             if req_k not in item:
                 item_errs.append(f"missing required field '{req_k}'")
+        for req_k in sorted(MODE_REQUIRED_KEYS[mode]):
+            if req_k not in item:
+                item_errs.append(f"{mode}: missing required field '{req_k}'")
 
         # id
         if isinstance(item_id, str):
@@ -769,9 +763,9 @@ def validate_file(
             item_errs.append("id must be a string")
 
         # type & tag
-        if "type" in item and item["type"] != mode:
+        if "type" in item and (not isinstance(item["type"], str) or item["type"] != mode):
             item_errs.append(f"type={item['type']!r} != file mode {mode!r}")
-        if "tag" in item and item["tag"] != topic:
+        if "tag" in item and (not isinstance(item["tag"], str) or item["tag"] != topic):
             item_errs.append(f"tag={item['tag']!r} != file topic {topic!r}")
 
         # subskill
@@ -846,64 +840,67 @@ def validate_file(
             opts = item.get("opts")
             ans = item.get("a")
 
-            if not isinstance(q, str) or not q.strip():
-                item_errs.append("mc: 'q' must be a non-empty string")
-            else:
-                blank_count = q.count("____")
-                if blank_count != 1:
-                    item_errs.append(f"mc: 'q' must contain '____' exactly once (found {blank_count})")
-                if RE_LONG_BLANK.search(q):
-                    item_errs.append("mc: 'q' contains 5+ consecutive underscores (use exactly '____')")
-                if RE_ODD_BLANK.search(q):
-                    item_errs.append("mc: 'q' contains 3 consecutive underscores (use exactly '____')")
-                if is_mini_dialogue(q):
-                    stats.mini_dialogues += 1
-                norm_q = normalize_sentence(q)
-                if norm_q in seen_q:
-                    item_errs.append(f"mc: duplicate normalized 'q' (same as {seen_q[norm_q]})")
+            if "q" in item:
+                if not isinstance(q, str) or len(q.strip()) < 5:
+                    item_errs.append("mc: 'q' must be a non-empty string (min 5 chars)")
                 else:
-                    seen_q[norm_q] = str(item_id or idx + 1)
-                check_english_lint("q", q, errors=item_errs, warnings=item_warns)
+                    blank_count = q.count("____")
+                    if blank_count != 1:
+                        item_errs.append(f"mc: 'q' must contain '____' exactly once (found {blank_count})")
+                    if RE_LONG_BLANK.search(q):
+                        item_errs.append("mc: 'q' contains 5+ consecutive underscores (use exactly '____')")
+                    if RE_ODD_BLANK.search(q):
+                        item_errs.append("mc: 'q' contains 3 consecutive underscores (use exactly '____')")
+                    if is_mini_dialogue(q):
+                        stats.mini_dialogues += 1
+                    norm_q = normalize_sentence(q)
+                    if norm_q in seen_q:
+                        item_errs.append(f"mc: duplicate normalized 'q' (same as {seen_q[norm_q]})")
+                    else:
+                        seen_q[norm_q] = str(item_id or idx + 1)
+                    check_english_lint("q", q, errors=item_errs, warnings=item_warns)
 
             valid_opts = False
-            if not isinstance(opts, list) or len(opts) != 4:
-                item_errs.append("mc: 'opts' must be a list of exactly 4 strings")
-            else:
-                norm_opts: set[str] = set()
-                all_str = True
-                for oi, opt in enumerate(opts):
-                    lbl = f"opts[{ANSWER_LETTERS[oi]}]"
-                    if not isinstance(opt, str) or not opt.strip():
-                        item_errs.append(f"mc: {lbl} must be a non-empty string")
-                        all_str = False
-                        continue
-                    stripped_opt = opt.strip()
-                    if stripped_opt != opt:
-                        item_errs.append(f"mc: {lbl} has leading/trailing whitespace: {opt!r}")
-                    no = normalize_sentence(stripped_opt)
-                    if no in norm_opts:
-                        item_errs.append(f"mc: duplicate option (case-insensitive): {opt!r}")
-                    norm_opts.add(no)
-                    if RE_META_OPTION.match(stripped_opt) or RE_META_OPTION_CI.match(stripped_opt):
-                        item_errs.append(f"mc: forbidden meta-option in {lbl}: {opt!r}")
-                    if RE_LEAKED_POS.search(stripped_opt):
-                        item_errs.append(f"mc: leaked POS tag inside {lbl}: {opt!r} (use optHints instead)")
-                    check_english_lint(lbl, stripped_opt, errors=item_errs, warnings=item_warns)
-                valid_opts = all_str and len(opts) == 4
+            if "opts" in item:
+                if not isinstance(opts, list) or len(opts) != 4:
+                    item_errs.append("mc: 'opts' must be a list of exactly 4 strings")
+                else:
+                    norm_opts: set[str] = set()
+                    all_str = True
+                    for oi, opt in enumerate(opts):
+                        lbl = f"opts[{ANSWER_LETTERS[oi]}]"
+                        if not isinstance(opt, str) or not opt.strip():
+                            item_errs.append(f"mc: {lbl} must be a non-empty string")
+                            all_str = False
+                            continue
+                        stripped_opt = opt.strip()
+                        if stripped_opt != opt:
+                            item_errs.append(f"mc: {lbl} has leading/trailing whitespace: {opt!r}")
+                        no = normalize_sentence(stripped_opt)
+                        if no in norm_opts:
+                            item_errs.append(f"mc: duplicate option (case-insensitive): {opt!r}")
+                        norm_opts.add(no)
+                        if RE_META_OPTION.match(stripped_opt) or RE_META_OPTION_CI.match(stripped_opt):
+                            item_errs.append(f"mc: forbidden meta-option in {lbl}: {opt!r}")
+                        if RE_LEAKED_POS.search(stripped_opt):
+                            item_errs.append(f"mc: leaked POS tag inside {lbl}: {opt!r} (use optHints instead)")
+                        check_english_lint(lbl, stripped_opt, errors=item_errs, warnings=item_warns)
+                    valid_opts = all_str and len(opts) == 4
 
-            if not isinstance(ans, str) or ans not in ANSWER_LETTER_SET:
-                item_errs.append(f"mc: 'a'={ans!r} must be A|B|C|D")
-            else:
-                stats.answers[ans] += 1
+            if "a" in item:
+                if not isinstance(ans, str) or ans not in ANSWER_LETTER_SET:
+                    item_errs.append(f"mc: 'a'={ans!r} must be A|B|C|D")
+                else:
+                    stats.answers[ans] += 1
 
-            # optHints
+            # optHints (required conditionally when topic/tag == 'word_type')
             if "optHints" in item:
                 hints = item["optHints"]
                 if not isinstance(hints, list) or len(hints) != 4 or any(
                     not isinstance(h, str) or not h.strip() for h in hints
                 ):
                     item_errs.append("mc: 'optHints' must be a list of 4 non-empty strings")
-            elif topic == "word_type":
+            elif topic == "word_type" or item.get("tag") == "word_type":
                 item_errs.append("mc: 'optHints' (4 strings) is REQUIRED for word_type")
 
             if isinstance(q, str) and q.count("____") == 1 and valid_opts and ans in ANSWER_LETTER_SET:
@@ -923,182 +920,191 @@ def validate_file(
             ans = item.get("a")
 
             valid_tokens = False
-            if not isinstance(tokens, list) or not (4 <= len(tokens) <= 13):
-                got = len(tokens) if isinstance(tokens, list) else type(tokens).__name__
-                item_errs.append(f"order: 'tokens' must be a list of 4..13 single-word strings (got {got})")
-            else:
-                ok = True
-                for ti, tok in enumerate(tokens):
-                    if not isinstance(tok, str) or not tok:
-                        item_errs.append(f"order: tokens[{ti}] must be a non-empty string")
-                        ok = False
-                        continue
-                    if re.search(r"\s", tok):
-                        item_errs.append(f"order: tokens[{ti}]={tok!r} contains whitespace (single-word tokens only)")
-                        ok = False
-                    if tok in (".", ",", ";", ":"):
-                        item_errs.append(f"order: tokens[{ti}]={tok!r} should not be a separate token")
-                    elif tok.endswith(".") and tok.lower() not in ORDER_ABBREVIATIONS:
-                        item_errs.append(f"order: tokens[{ti}]={tok!r} should not include trailing period")
-                    elif tok.endswith(","):
-                        item_errs.append(f"order: tokens[{ti}]={tok!r} should not include trailing comma")
+            tok_multi: list[str] | None = None
+            if "tokens" in item:
+                if not isinstance(tokens, list) or not (4 <= len(tokens) <= 13):
+                    got = len(tokens) if isinstance(tokens, list) else type(tokens).__name__
+                    item_errs.append(f"order: 'tokens' must be a list of 4..13 single-word strings (got {got})")
+                else:
+                    ok = True
+                    for ti, tok in enumerate(tokens):
+                        if not isinstance(tok, str) or not tok:
+                            item_errs.append(f"order: tokens[{ti}] must be a non-empty string")
+                            ok = False
+                            continue
+                        if re.search(r"\s", tok):
+                            item_errs.append(f"order: tokens[{ti}]={tok!r} contains whitespace (single-word tokens only)")
+                            ok = False
+                        if tok in (".", ",", ";", ":"):
+                            item_errs.append(f"order: tokens[{ti}]={tok!r} should not be a separate token")
+                        elif tok.endswith(".") and tok.lower() not in ORDER_ABBREVIATIONS:
+                            item_errs.append(f"order: tokens[{ti}]={tok!r} should not include trailing period")
+                        elif tok.endswith(","):
+                            item_errs.append(f"order: tokens[{ti}]={tok!r} should not include trailing comma")
+                        check_english_lint(
+                            f"tokens[{ti}]",
+                            tok,
+                            check_space_punct=False,
+                            errors=item_errs,
+                            warnings=item_warns,
+                        )
+                        # Detect weird camelCase like "tV" (excluding known brands like iPhone, eBay, macOS)
+                        if (
+                            len(tok) >= 2
+                            and tok[0].islower()
+                            and any(c.isupper() for c in tok[1:])
+                            and tok not in KNOWN_MIXED_CASE
+                        ):
+                            item_warns.append(f"order: tokens[{ti}]={tok!r} has unusual mixed casing")
+                    valid_tokens = ok
+                    if valid_tokens:
+                        tok_multi = tokenize_for_multiset(tokens)
+
+            norm_a: str | None = None
+            if "a" in item:
+                if not isinstance(ans, str) or len(ans.strip()) < 5:
+                    item_errs.append("order: 'a' must be a non-empty sentence (min 5 chars)")
+                else:
+                    if "\n" in ans or is_mini_dialogue(ans) or RE_DIALOGUE_A.search(ans):
+                        item_errs.append("order: mini-dialogues / multiline sentences are NOT allowed in order mode")
+                        stats.mini_dialogues += 1
+                    ans_s = ans.strip()
+                    if ans_s != ans:
+                        item_errs.append("order: 'a' has leading/trailing whitespace")
+                    ans_tail = ans_s.rstrip("\"'”’)")
+                    if not ans_tail.endswith((".", "?", "!")):
+                        item_errs.append(f"order: 'a' must end with '.', '?', or '!': {ans!r}")
+                    norm_a = normalize_sentence(ans_s)
+                    if norm_a in seen_order_a:
+                        item_errs.append(f"order: duplicate normalized 'a' (same as {seen_order_a[norm_a]})")
+                    else:
+                        seen_order_a[norm_a] = str(item_id or idx + 1)
                     check_english_lint(
-                        f"tokens[{ti}]",
-                        tok,
-                        check_space_punct=False,
+                        "a",
+                        ans_s,
+                        check_articles=True,
+                        check_double_words=True,
                         errors=item_errs,
                         warnings=item_warns,
                     )
-                    # Detect weird camelCase like "tV" (excluding known brands like iPhone, eBay, macOS)
-                    if (
-                        len(tok) >= 2
-                        and tok[0].islower()
-                        and any(c.isupper() for c in tok[1:])
-                        and tok not in KNOWN_MIXED_CASE
-                    ):
-                        item_warns.append(f"order: tokens[{ti}]={tok!r} has unusual mixed casing")
-                valid_tokens = ok
+                    completed_sentence = ans_s
 
-            if not isinstance(ans, str) or len(ans.strip()) < 5:
-                item_errs.append("order: 'a' must be a non-empty sentence (min 5 chars)")
-            else:
-                if "\n" in ans or is_mini_dialogue(ans) or RE_DIALOGUE_A.search(ans):
-                    item_errs.append("order: mini-dialogues / multiline sentences are NOT allowed in order mode")
-                    stats.mini_dialogues += 1
-                ans_s = ans.strip()
-                if ans_s != ans:
-                    item_errs.append("order: 'a' has leading/trailing whitespace")
-                ans_tail = ans_s.rstrip("\"'”’)")
-                if not ans_tail.endswith((".", "?", "!")):
-                    item_errs.append(f"order: 'a' must end with '.', '?', or '!': {ans!r}")
-                norm_a = normalize_sentence(ans_s)
-                if norm_a in seen_order_a:
-                    item_errs.append(f"order: duplicate normalized 'a' (same as {seen_order_a[norm_a]})")
-                else:
-                    seen_order_a[norm_a] = str(item_id or idx + 1)
-                check_english_lint(
-                    "a",
-                    ans_s,
-                    check_articles=True,
-                    check_double_words=True,
-                    errors=item_errs,
-                    warnings=item_warns,
-                )
-                completed_sentence = ans_s
+                    if valid_tokens and tok_multi is not None:
+                        # End punctuation check
+                        if ans_tail.endswith("?"):
+                            if tokens[-1] != "?":
+                                item_errs.append("order: sentence ends with '?' so tokens[-1] must be separate '?'")
+                        elif ans_tail.endswith("!"):
+                            if tokens[-1] != "!":
+                                item_errs.append("order: sentence ends with '!' so tokens[-1] must be separate '!'")
+                        else:
+                            if tokens[-1] in ("?", "!"):
+                                item_errs.append(f"order: tokens[-1]={tokens[-1]!r} but 'a' ends with {ans_tail[-1]!r}")
 
-                if valid_tokens:
-                    # End punctuation check
-                    if ans_tail.endswith("?"):
-                        if tokens[-1] != "?":
-                            item_errs.append("order: sentence ends with '?' so tokens[-1] must be separate '?'")
-                    elif ans_tail.endswith("!"):
-                        if tokens[-1] != "!":
-                            item_errs.append("order: sentence ends with '!' so tokens[-1] must be separate '!'")
-                    else:
-                        if tokens[-1] in ("?", "!"):
-                            item_errs.append(f"order: tokens[-1]={tokens[-1]!r} but 'a' ends with {ans_tail[-1]!r}")
-
-                    # Multiset match against `a`
-                    tok_multi = tokenize_for_multiset(tokens)
-                    ans_multi = tokenize_for_multiset(ans_s.split())
-                    if tok_multi != ans_multi:
-                        diff_tok = list((Counter(tok_multi) - Counter(ans_multi)).elements())
-                        diff_ans = list((Counter(ans_multi) - Counter(tok_multi)).elements())
-                        item_errs.append(
-                            f"order: token multiset != 'a' (extra in tokens={diff_tok}, missing={diff_ans})"
-                        )
-
-                    # Unshuffled warning
-                    joined = " ".join(tokens)
-                    joined_norm = re.sub(r"[.,;:]", "", normalize_sentence(joined))
-                    ans_norm_nopunct = re.sub(r"[.,;:]", "", normalize_sentence(ans_s))
-                    if joined_norm == ans_norm_nopunct:
-                        item_warns.append("order: 'tokens' are already in canonical answer order (shuffle them)")
-
-                    # Capitalization warning for ordinary first word
-                    for ti, tok in enumerate(tokens):
-                        if tok[0].isupper() and not is_allowed_capitalized_order_token(tok, ans_s):
-                            item_warns.append(
-                                f"order: tokens[{ti}]={tok!r} is capitalized (lowercase ordinary first words; keep proper nouns & I/I'm/I'd/I've/I'll)"
+                        # Multiset match against `a`
+                        ans_multi = tokenize_for_multiset(ans_s.split())
+                        if tok_multi != ans_multi:
+                            diff_tok = list((Counter(tok_multi) - Counter(ans_multi)).elements())
+                            diff_ans = list((Counter(ans_multi) - Counter(tok_multi)).elements())
+                            item_errs.append(
+                                f"order: token multiset != 'a' (extra in tokens={diff_tok}, missing={diff_ans})"
                             )
 
-                    # altAnswers
-                    if "altAnswers" in item:
-                        alts = item["altAnswers"]
-                        if not isinstance(alts, list):
-                            item_errs.append("order: 'altAnswers' must be a list of strings")
-                        else:
-                            seen_alts = {norm_a}
-                            for ai, alt in enumerate(alts):
-                                if not isinstance(alt, str) or len(alt.strip()) < 5:
-                                    item_errs.append(f"order: altAnswers[{ai}] must be a non-empty string (min 5 chars)")
-                                    continue
-                                alt_s = alt.strip()
-                                if "\n" in alt_s:
-                                    item_errs.append(f"order: altAnswers[{ai}] must be single-line")
-                                alt_tail = alt_s.rstrip("\"'”’)")
-                                if not alt_tail.endswith((".", "?", "!")):
-                                    item_errs.append(f"order: altAnswers[{ai}] must end with '.', '?', or '!'")
-                                na = normalize_sentence(alt_s)
-                                if na in seen_alts:
-                                    item_errs.append(f"order: altAnswers[{ai}] duplicates 'a' or another altAnswer")
-                                seen_alts.add(na)
-                                alt_multi = tokenize_for_multiset(alt_s.split())
-                                if alt_multi != tok_multi:
-                                    diff_t = list((Counter(tok_multi) - Counter(alt_multi)).elements())
-                                    diff_a = list((Counter(alt_multi) - Counter(tok_multi)).elements())
-                                    item_errs.append(
-                                        f"order: altAnswers[{ai}] token multiset mismatch (extra={diff_t}, missing={diff_a})"
-                                    )
-                                check_english_lint(
-                                    f"altAnswers[{ai}]",
-                                    alt_s,
-                                    check_articles=True,
-                                    check_double_words=True,
-                                    errors=item_errs,
-                                    warnings=item_warns,
+                        # Unshuffled warning
+                        joined = " ".join(tokens)
+                        joined_norm = re.sub(r"[.,;:]", "", normalize_sentence(joined))
+                        ans_norm_nopunct = re.sub(r"[.,;:]", "", normalize_sentence(ans_s))
+                        if joined_norm == ans_norm_nopunct:
+                            item_warns.append("order: 'tokens' are already in canonical answer order (shuffle them)")
+
+                        # Capitalization warning for ordinary first word
+                        for ti, tok in enumerate(tokens):
+                            if tok[0].isupper() and not is_allowed_capitalized_order_token(tok, ans_s):
+                                item_warns.append(
+                                    f"order: tokens[{ti}]={tok!r} is capitalized (lowercase ordinary first words; keep proper nouns & I/I'm/I'd/I've/I'll)"
                                 )
+
+            # altAnswers (always validated independently of tokens/a validity)
+            if "altAnswers" in item:
+                alts = item["altAnswers"]
+                if not isinstance(alts, list):
+                    item_errs.append("order: 'altAnswers' must be a list of strings")
+                else:
+                    seen_alts = {norm_a} if norm_a is not None else set()
+                    for ai, alt in enumerate(alts):
+                        if not isinstance(alt, str) or len(alt.strip()) < 5:
+                            item_errs.append(f"order: altAnswers[{ai}] must be a non-empty string (min 5 chars)")
+                            continue
+                        alt_s = alt.strip()
+                        if "\n" in alt_s:
+                            item_errs.append(f"order: altAnswers[{ai}] must be single-line")
+                        alt_tail = alt_s.rstrip("\"'”’)")
+                        if not alt_tail.endswith((".", "?", "!")):
+                            item_errs.append(f"order: altAnswers[{ai}] must end with '.', '?', or '!'")
+                        na = normalize_sentence(alt_s)
+                        if na in seen_alts:
+                            item_errs.append(f"order: altAnswers[{ai}] duplicates 'a' or another altAnswer")
+                        seen_alts.add(na)
+                        if tok_multi is not None:
+                            alt_multi = tokenize_for_multiset(alt_s.split())
+                            if alt_multi != tok_multi:
+                                diff_t = list((Counter(tok_multi) - Counter(alt_multi)).elements())
+                                diff_a = list((Counter(alt_multi) - Counter(tok_multi)).elements())
+                                item_errs.append(
+                                    f"order: altAnswers[{ai}] token multiset mismatch (extra={diff_t}, missing={diff_a})"
+                                )
+                        check_english_lint(
+                            f"altAnswers[{ai}]",
+                            alt_s,
+                            check_articles=True,
+                            check_double_words=True,
+                            errors=item_errs,
+                            warnings=item_warns,
+                        )
 
         elif mode == "fill":
             q = item.get("q")
             hint = item.get("hint")
             ans = item.get("a")
 
-            if not isinstance(q, str) or not q.strip():
-                item_errs.append("fill: 'q' must be a non-empty string")
-            else:
-                blank_count = q.count("____")
-                if blank_count != 1:
-                    item_errs.append(f"fill: 'q' must contain '____' exactly once (found {blank_count})")
-                if RE_LONG_BLANK.search(q):
-                    item_errs.append("fill: 'q' contains 5+ consecutive underscores (use exactly '____')")
-                if RE_ODD_BLANK.search(q):
-                    item_errs.append("fill: 'q' contains 3 consecutive underscores (use exactly '____')")
-                if is_mini_dialogue(q):
-                    stats.mini_dialogues += 1
-                norm_q = normalize_sentence(q)
-                if norm_q in seen_q:
-                    item_errs.append(f"fill: duplicate normalized 'q' (same as {seen_q[norm_q]})")
+            if "q" in item:
+                if not isinstance(q, str) or len(q.strip()) < 5:
+                    item_errs.append("fill: 'q' must be a non-empty string (min 5 chars)")
                 else:
-                    seen_q[norm_q] = str(item_id or idx + 1)
-                check_english_lint("q", q, errors=item_errs, warnings=item_warns)
+                    blank_count = q.count("____")
+                    if blank_count != 1:
+                        item_errs.append(f"fill: 'q' must contain '____' exactly once (found {blank_count})")
+                    if RE_LONG_BLANK.search(q):
+                        item_errs.append("fill: 'q' contains 5+ consecutive underscores (use exactly '____')")
+                    if RE_ODD_BLANK.search(q):
+                        item_errs.append("fill: 'q' contains 3 consecutive underscores (use exactly '____')")
+                    if is_mini_dialogue(q):
+                        stats.mini_dialogues += 1
+                    norm_q = normalize_sentence(q)
+                    if norm_q in seen_q:
+                        item_errs.append(f"fill: duplicate normalized 'q' (same as {seen_q[norm_q]})")
+                    else:
+                        seen_q[norm_q] = str(item_id or idx + 1)
+                    check_english_lint("q", q, errors=item_errs, warnings=item_warns)
 
-            if not isinstance(hint, str) or not hint.strip():
-                item_errs.append("fill: 'hint' must be a non-empty string")
-            else:
-                check_english_lint("hint", hint, errors=item_errs, warnings=item_warns)
+            if "hint" in item:
+                if not isinstance(hint, str) or not hint.strip():
+                    item_errs.append("fill: 'hint' must be a non-empty string")
+                else:
+                    check_english_lint("hint", hint, errors=item_errs, warnings=item_warns)
 
             if "posHint" in item:
                 ph = item["posHint"]
                 if not isinstance(ph, str) or not ph.strip():
                     item_errs.append("fill: 'posHint' must be a non-empty string when present")
 
-            if not isinstance(ans, str) or not ans.strip():
-                item_errs.append("fill: 'a' must be a non-empty string")
-            else:
-                if ans.strip() != ans:
-                    item_errs.append("fill: 'a' has leading/trailing whitespace")
-                check_english_lint("a", ans, errors=item_errs, warnings=item_warns)
+            if "a" in item:
+                if not isinstance(ans, str) or not ans.strip():
+                    item_errs.append("fill: 'a' must be a non-empty string")
+                else:
+                    if ans.strip() != ans:
+                        item_errs.append("fill: 'a' has leading/trailing whitespace")
+                    check_english_lint("a", ans, errors=item_errs, warnings=item_warns)
 
             if isinstance(q, str) and q.count("____") == 1 and isinstance(ans, str) and ans.strip():
                 completed_sentence = q.replace("____", ans.strip(), 1)
@@ -1147,110 +1153,115 @@ def validate_file(
             corr_sent = item.get("correctedSentence")
 
             marker_texts: list[str] | None = None
-            if not isinstance(q, str) or not q.strip():
-                item_errs.append("error: 'q' must be a non-empty string")
-            else:
-                if "\n" in q or is_mini_dialogue(q) or RE_DIALOGUE_A.search(q):
-                    item_errs.append("error: mini-dialogues / multiline sentences are NOT allowed in error mode")
-                    stats.mini_dialogues += 1
-                norm_q = normalize_sentence(q)
-                if norm_q in seen_q:
-                    item_errs.append(f"error: duplicate normalized 'q' (same as {seen_q[norm_q]})")
+            if "q" in item:
+                if not isinstance(q, str) or len(q.strip()) < 10:
+                    item_errs.append("error: 'q' must be a non-empty string (min 10 chars)")
                 else:
-                    seen_q[norm_q] = str(item_id or idx + 1)
+                    if "\n" in q or is_mini_dialogue(q) or RE_DIALOGUE_A.search(q):
+                        item_errs.append("error: mini-dialogues / multiline sentences are NOT allowed in error mode")
+                        stats.mini_dialogues += 1
+                    norm_q = normalize_sentence(q)
+                    if norm_q in seen_q:
+                        item_errs.append(f"error: duplicate normalized 'q' (same as {seen_q[norm_q]})")
+                    else:
+                        seen_q[norm_q] = str(item_id or idx + 1)
 
-                matches = RE_ERROR_MARKER.findall(q)
-                letters = [m[0] for m in matches]
-                if letters != ["A", "B", "C", "D"]:
-                    item_errs.append(
-                        f"error: 'q' must contain [A:...] [B:...] [C:...] [D:...] once each in order (found {letters})"
-                    )
+                    matches = RE_ERROR_MARKER.findall(q)
+                    letters = [m[0] for m in matches]
+                    if letters != ["A", "B", "C", "D"]:
+                        item_errs.append(
+                            f"error: 'q' must contain [A:...] [B:...] [C:...] [D:...] once each in order (found {letters})"
+                        )
+                    else:
+                        unwrapped = RE_ERROR_MARKER.sub(lambda m: m.group(2), q)
+                        if "[" in unwrapped or "]" in unwrapped:
+                            item_errs.append("error: 'q' contains stray or malformed '[' / ']' brackets")
+                        marker_texts = [m[1] for m in matches]
+                        for mi, mt in enumerate(marker_texts):
+                            if not mt.strip():
+                                item_errs.append(f"error: marker [{ANSWER_LETTERS[mi]}:...] cannot be empty")
+                            elif mt != mt.strip():
+                                item_errs.append(
+                                    f"error: marker [{ANSWER_LETTERS[mi]}:{mt!r}] has leading/trailing whitespace"
+                                )
+                    # Note: do NOT run a/an or double-word checks on raw error.q because it holds an intentional error
+                    check_english_lint("q", q, errors=item_errs, warnings=item_warns)
+
+            if "opts" in item:
+                if not isinstance(opts, list) or len(opts) != 4:
+                    item_errs.append("error: 'opts' must be a list of exactly 4 strings")
                 else:
-                    unwrapped = RE_ERROR_MARKER.sub(lambda m: m.group(2), q)
-                    if "[" in unwrapped or "]" in unwrapped:
-                        item_errs.append("error: 'q' contains stray or malformed '[' / ']' brackets")
-                    marker_texts = [m[1] for m in matches]
-                    for mi, mt in enumerate(marker_texts):
-                        if not mt.strip():
-                            item_errs.append(f"error: marker [{ANSWER_LETTERS[mi]}:...] cannot be empty")
-                        elif mt != mt.strip():
+                    for oi, opt in enumerate(opts):
+                        if not isinstance(opt, str) or not opt.strip():
+                            item_errs.append(f"error: opts[{ANSWER_LETTERS[oi]}] must be a non-empty string")
+                        elif marker_texts is not None and opt != marker_texts[oi]:
                             item_errs.append(
-                                f"error: marker [{ANSWER_LETTERS[mi]}:{mt!r}] has leading/trailing whitespace"
+                                f"error: opts[{ANSWER_LETTERS[oi]}]={opt!r} != bracketed text {marker_texts[oi]!r}"
                             )
-                # Note: do NOT run a/an or double-word checks on raw error.q because it holds an intentional error
-                check_english_lint("q", q, errors=item_errs, warnings=item_warns)
 
-            if not isinstance(opts, list) or len(opts) != 4:
-                item_errs.append("error: 'opts' must be a list of exactly 4 strings")
-            else:
-                for oi, opt in enumerate(opts):
-                    if not isinstance(opt, str) or not opt.strip():
-                        item_errs.append(f"error: opts[{ANSWER_LETTERS[oi]}] must be a non-empty string")
-                    elif marker_texts is not None and opt != marker_texts[oi]:
-                        item_errs.append(
-                            f"error: opts[{ANSWER_LETTERS[oi]}]={opt!r} != bracketed text {marker_texts[oi]!r}"
-                        )
-
-            if not isinstance(ans, str) or ans not in ANSWER_LETTER_SET:
-                item_errs.append(f"error: 'a'={ans!r} must be A|B|C|D")
-            else:
-                stats.answers[ans] += 1
-
-            if not isinstance(correction, str) or not correction.strip():
-                item_errs.append("error: 'correction' must be a non-empty string")
-            else:
-                if correction.strip() != correction:
-                    item_errs.append("error: 'correction' has leading/trailing whitespace")
-                check_english_lint("correction", correction, errors=item_errs, warnings=item_warns)
-                if (
-                    isinstance(opts, list)
-                    and len(opts) == 4
-                    and ans in ANSWER_LETTER_SET
-                    and isinstance(opts[ANSWER_LETTERS.index(ans)], str)
-                ):
-                    wrong_text = opts[ANSWER_LETTERS.index(ans)]
-                    if correction.strip().lower() == wrong_text.strip().lower():
-                        item_errs.append(
-                            f"error: 'correction'={correction!r} must differ from opts[{ans}]={wrong_text!r}"
-                        )
-
-            if not isinstance(corr_sent, str) or len(corr_sent.strip()) < 5:
-                item_errs.append("error: 'correctedSentence' must be a non-empty sentence (min 5 chars)")
-            else:
-                if "\n" in corr_sent:
-                    item_errs.append("error: 'correctedSentence' must be single-line")
-                if corr_sent.strip() != corr_sent:
-                    item_errs.append("error: 'correctedSentence' has leading/trailing whitespace")
-                norm_cs = normalize_sentence(corr_sent)
-                if norm_cs in seen_error_corr:
-                    item_errs.append(
-                        f"error: duplicate normalized 'correctedSentence' (same as {seen_error_corr[norm_cs]})"
-                    )
+            if "a" in item:
+                if not isinstance(ans, str) or ans not in ANSWER_LETTER_SET:
+                    item_errs.append(f"error: 'a'={ans!r} must be A|B|C|D")
                 else:
-                    seen_error_corr[norm_cs] = str(item_id or idx + 1)
-                check_english_lint(
-                    "correctedSentence",
-                    corr_sent,
-                    check_articles=True,
-                    check_double_words=True,
-                    errors=item_errs,
-                    warnings=item_warns,
-                )
-                completed_sentence = corr_sent
+                    stats.answers[ans] += 1
 
-                if (
-                    isinstance(q, str)
-                    and marker_texts is not None
-                    and ans in ANSWER_LETTER_SET
-                    and isinstance(correction, str)
-                    and correction.strip()
-                ):
-                    expected_cs = build_error_substitution(q, ans, correction)
-                    actual_cs = normalize_punct_spaces(corr_sent)
-                    if expected_cs != actual_cs:
+            if "correction" in item:
+                if not isinstance(correction, str) or not correction.strip():
+                    item_errs.append("error: 'correction' must be a non-empty string")
+                else:
+                    if correction.strip() != correction:
+                        item_errs.append("error: 'correction' has leading/trailing whitespace")
+                    check_english_lint("correction", correction, errors=item_errs, warnings=item_warns)
+                    if (
+                        isinstance(opts, list)
+                        and len(opts) == 4
+                        and ans in ANSWER_LETTER_SET
+                        and isinstance(opts[ANSWER_LETTERS.index(ans)], str)
+                    ):
+                        wrong_text = opts[ANSWER_LETTERS.index(ans)]
+                        if correction.strip().lower() == wrong_text.strip().lower():
+                            item_errs.append(
+                                f"error: 'correction'={correction!r} must differ from opts[{ans}]={wrong_text!r}"
+                            )
+
+            if "correctedSentence" in item:
+                if not isinstance(corr_sent, str) or len(corr_sent.strip()) < 5:
+                    item_errs.append("error: 'correctedSentence' must be a non-empty sentence (min 5 chars)")
+                else:
+                    if "\n" in corr_sent:
+                        item_errs.append("error: 'correctedSentence' must be single-line")
+                    if corr_sent.strip() != corr_sent:
+                        item_errs.append("error: 'correctedSentence' has leading/trailing whitespace")
+                    norm_cs = normalize_sentence(corr_sent)
+                    if norm_cs in seen_error_corr:
                         item_errs.append(
-                            f"error: substitution mismatch -> expected {expected_cs!r}, got {actual_cs!r}"
+                            f"error: duplicate normalized 'correctedSentence' (same as {seen_error_corr[norm_cs]})"
                         )
+                    else:
+                        seen_error_corr[norm_cs] = str(item_id or idx + 1)
+                    check_english_lint(
+                        "correctedSentence",
+                        corr_sent,
+                        check_articles=True,
+                        check_double_words=True,
+                        errors=item_errs,
+                        warnings=item_warns,
+                    )
+                    completed_sentence = corr_sent
+
+                    if (
+                        isinstance(q, str)
+                        and marker_texts is not None
+                        and ans in ANSWER_LETTER_SET
+                        and isinstance(correction, str)
+                        and correction.strip()
+                    ):
+                        expected_cs = build_error_substitution(q, ans, correction)
+                        actual_cs = normalize_punct_spaces(corr_sent)
+                        if expected_cs != actual_cs:
+                            item_errs.append(
+                                f"error: substitution mismatch -> expected {expected_cs!r}, got {actual_cs!r}"
+                            )
 
         if completed_sentence is not None:
             norm_comp = normalize_sentence(completed_sentence)
@@ -1263,17 +1274,11 @@ def validate_file(
                 else:
                     seen_completed_local[norm_comp] = str(item_id or idx + 1)
 
-        # Backup Draft 2020-12 schema check only if no manual error caught on wrapper/item
         for e in item_errs:
             stats.errors.append(f"{ref} {e}")
         for w in item_warns:
             stats.warnings.append(f"{ref} {w}")
         stats.items.append(item)
-
-    if schema_validator is not None and not stats.errors:
-        for serr in schema_validator.iter_errors(data):
-            loc = ".".join(str(p) for p in serr.absolute_path) or "root"
-            stats.errors.append(f"[{rel}] [schema:{loc}] {serr.message}")
 
     # -----------------------------------------------------------------------
     # File-level Count & Ratio Gates
@@ -1623,7 +1628,6 @@ def main(argv: list[str] | None = None) -> int:
         print("No action selected. Use --progress, --topic <id>, or --all (see --help).", file=sys.stderr)
         return 1
 
-    schema_validator = load_schema_validator(data_dir)
     global_ids: dict[str, str] = {}
     all_stats: dict[str, dict[str, FileStats]] = {}
     overlaps: dict[str, tuple[int, list[str]]] = {}
@@ -1643,7 +1647,6 @@ def main(argv: list[str] | None = None) -> int:
                 min_count=args.min_count,
                 strict=args.strict,
                 global_ids=global_ids,
-                schema_validator=schema_validator,
             )
             mode_map[mode] = st
             if st.exists:
