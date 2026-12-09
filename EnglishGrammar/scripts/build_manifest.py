@@ -260,6 +260,9 @@ def ordered_counts(counter: Counter[str], keys: list[str] | tuple[str, ...]) -> 
     return {k: int(counter.get(k, 0)) for k in keys}
 
 
+CORE_SOURCES = frozenset({"curated", "manual"})
+
+
 def build_manifest(
     data_dir: Path,
     *,
@@ -271,6 +274,7 @@ def build_manifest(
     errors: list[str] = []
     topic_entries: list[dict[str, Any]] = []
     total_questions = 0
+    total_core_questions = 0
 
     for tmeta in TOPICS_META:
         tid = tmeta["id"]
@@ -279,6 +283,7 @@ def build_manifest(
         topic_src: Counter[str] = Counter()
         topic_subskills: set[str] = set()
         topic_total = 0
+        topic_core_total = 0
         topic_dialogues = 0
         topic_tips = 0
         modes_out: dict[str, dict[str, Any]] = {}
@@ -301,6 +306,12 @@ def build_manifest(
                     "sources": {"curated": 0, "authored": 0, "manual": 0},
                     "miniDialogues": 0,
                     "tips": 0,
+                    "core": {
+                        "count": 0,
+                        "difficulties": ordered_counts(Counter(), DIFFICULTY_ORDER),
+                        "contexts": {},
+                        "miniDialogues": 0,
+                    },
                 }
                 continue
 
@@ -321,31 +332,46 @@ def build_manifest(
             msub: set[str] = set()
             mdlg = 0
             mtip = 0
+            mcore_cnt = 0
+            mcore_diff: Counter[str] = Counter()
+            mcore_ctx: Counter[str] = Counter()
+            mcore_dlg = 0
 
             for it in items:
                 if not isinstance(it, dict):
                     continue
                 d = it.get("difficulty")
+                c = it.get("context")
+                s = it.get("source")
+                is_core = isinstance(s, str) and s in CORE_SOURCES
+                is_dlg = is_mini_dialogue(it)
+
                 if isinstance(d, str) and d in DIFFICULTY_ORDER:
                     mdiff[d] += 1
                     topic_diff[d] += 1
-                c = it.get("context")
+                    if is_core:
+                        mcore_diff[d] += 1
                 if isinstance(c, str) and c:
                     mctx[c] += 1
                     topic_ctx[c] += 1
-                s = it.get("source")
+                    if is_core:
+                        mcore_ctx[c] += 1
                 if s == "generated":
                     errors.append(f"Forbidden source='generated' found in {rel_path} (id={it.get('id')})")
                 elif isinstance(s, str) and s:
                     msrc[s] += 1
                     topic_src[s] += 1
+                if is_core:
+                    mcore_cnt += 1
                 sub = it.get("subskill")
                 if isinstance(sub, str) and sub:
                     msub.add(sub)
                     topic_subskills.add(sub)
-                if is_mini_dialogue(it):
+                if is_dlg:
                     mdlg += 1
                     topic_dialogues += 1
+                    if is_core:
+                        mcore_dlg += 1
                 tip = it.get("tip")
                 if isinstance(tip, str) and tip.strip():
                     mtip += 1
@@ -354,6 +380,8 @@ def build_manifest(
             cnt = len(items)
             topic_total += cnt
             total_questions += cnt
+            topic_core_total += mcore_cnt
+            total_core_questions += mcore_cnt
 
             modes_out[mid] = {
                 "file": rel_path,
@@ -371,6 +399,12 @@ def build_manifest(
                 },
                 "miniDialogues": mdlg,
                 "tips": mtip,
+                "core": {
+                    "count": mcore_cnt,
+                    "difficulties": ordered_counts(mcore_diff, DIFFICULTY_ORDER),
+                    "contexts": {k: int(mcore_ctx[k]) for k in CONTEXT_IDS if mcore_ctx.get(k, 0) > 0},
+                    "miniDialogues": mcore_dlg,
+                },
             }
 
         topic_entries.append(
@@ -382,6 +416,7 @@ def build_manifest(
                 "level": tmeta["level"],
                 "prefix": tmeta["prefix"],
                 "count": topic_total,
+                "coreCount": topic_core_total,
                 "phase1Target": PHASE1_TARGET_PER_MODE * len(MODE_IDS),
                 "targetCount": TARGET_PER_MODE * len(MODE_IDS),
                 "difficulties": ordered_counts(topic_diff, DIFFICULTY_ORDER),
@@ -411,6 +446,7 @@ def build_manifest(
         "phase1Target": PHASE1_TARGET_PER_MODE,
         "targetPerMode": TARGET_PER_MODE,
         "totalQuestions": total_questions,
+        "coreQuestions": total_core_questions,
         "modes": MODES_META,
         "categories": CATEGORIES_META,
         "contexts": CONTEXTS_META,

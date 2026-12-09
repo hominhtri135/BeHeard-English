@@ -161,7 +161,7 @@ export function createDbLoader(fetchImpl) {
     return res.json();
   }
 
-  async function loadPools(manifest, topicIds, modeIds, onProgress = null) {
+  async function loadPools(manifest, topicIds, modeIds, onProgress = null, options = null) {
     if (!manifest || !Array.isArray(manifest.topics)) {
       throw new Error('Danh mục bài tập không hợp lệ.');
     }
@@ -169,6 +169,7 @@ export function createDbLoader(fetchImpl) {
     const topicMap = new Map(manifest.topics.map((t) => [t.id, t]));
     const uniqueTopics = [...new Set(topicIds || [])];
     const uniqueModes = [...new Set(modeIds || [])];
+    const useExpandedBank = options?.useExpandedBank !== false;
 
     const targets = [];
     for (const topicId of uniqueTopics) {
@@ -177,6 +178,13 @@ export function createDbLoader(fetchImpl) {
       for (const mode of uniqueModes) {
         const modeMeta = topicMeta.modes[mode];
         if (!modeMeta || modeMeta.available === false || !modeMeta.file) continue;
+        if (!useExpandedBank) {
+          const coreCount =
+            typeof modeMeta.core?.count === 'number'
+              ? modeMeta.core.count
+              : (Number(modeMeta.sources?.curated) || 0) + (Number(modeMeta.sources?.manual) || 0);
+          if (coreCount <= 0) continue;
+        }
         targets.push({
           topicId,
           mode,

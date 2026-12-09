@@ -1,10 +1,11 @@
 {
   "schemaVersion": 2,
   "version": "3.4.0",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "phase1Target": 50,
   "targetPerMode": 500,
   "totalQuestions": 40000,
+  "coreQuestions": 280,
   "modes": [
     {
       "id": "mc",
@@ -119,6 +120,7 @@
       "level": "A1",
       "prefix": "ps",
       "count": 2000,
+      "coreCount": 20,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
@@ -209,7 +211,25 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 264
+          "tips": 264,
+          "core": {
+            "count": 10,
+            "difficulties": {
+              "easy": 6,
+              "medium": 3,
+              "hard": 1
+            },
+            "contexts": {
+              "daily_life": 1,
+              "family_friends": 3,
+              "food_cafe": 1,
+              "study_campus": 2,
+              "travel_airport": 1,
+              "weather_weekend": 1,
+              "entertainment": 1
+            },
+            "miniDialogues": 0
+          }
         },
         "order": {
           "file": "data/topics/present_simple/order.json",
@@ -257,7 +277,25 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 269
+          "tips": 269,
+          "core": {
+            "count": 10,
+            "difficulties": {
+              "easy": 7,
+              "medium": 3,
+              "hard": 0
+            },
+            "contexts": {
+              "family_friends": 2,
+              "food_cafe": 1,
+              "work_online": 1,
+              "study_campus": 2,
+              "health_sports": 1,
+              "weather_weekend": 2,
+              "entertainment": 1
+            },
+            "miniDialogues": 0
+          }
         },
         "fill": {
           "file": "data/topics/present_simple/fill.json",
@@ -305,7 +343,17 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 260
+          "tips": 260,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "error": {
           "file": "data/topics/present_simple/error.json",
@@ -353,7 +401,17 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 268
+          "tips": 268,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         }
       }
     },
@@ -365,6 +423,7 @@
       "level": "A1",
       "prefix": "pas",
       "count": 2000,
+      "coreCount": 20,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
@@ -455,7 +514,25 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 279
+          "tips": 279,
+          "core": {
+            "count": 10,
+            "difficulties": {
+              "easy": 6,
+              "medium": 4,
+              "hard": 0
+            },
+            "contexts": {
+              "daily_life": 1,
+              "family_friends": 3,
+              "food_cafe": 1,
+              "travel_airport": 2,
+              "shopping": 1,
+              "weather_weekend": 1,
+              "entertainment": 1
+            },
+            "miniDialogues": 0
+          }
         },
         "order": {
           "file": "data/topics/past_simple/order.json",
@@ -503,7 +580,27 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 294
+          "tips": 294,
+          "core": {
+            "count": 10,
+            "difficulties": {
+              "easy": 9,
+              "medium": 1,
+              "hard": 0
+            },
+            "contexts": {
+              "daily_life": 1,
+              "family_friends": 1,
+              "food_cafe": 1,
+              "work_online": 2,
+              "study_campus": 1,
+              "travel_airport": 1,
+              "health_sports": 1,
+              "weather_weekend": 1,
+              "entertainment": 1
+            },
+            "miniDialogues": 0
+          }
         },
         "fill": {
           "file": "data/topics/past_simple/fill.json",
@@ -551,7 +648,17 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 278
+          "tips": 278,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "error": {
           "file": "data/topics/past_simple/error.json",
@@ -599,7 +706,17 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 280
+          "tips": 280,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         }
       }
     },
@@ -611,6 +728,7 @@
       "level": "A1-A2",
       "prefix": "fs",
       "count": 2000,
+      "coreCount": 20,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
@@ -699,7 +817,25 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 273
+          "tips": 273,
+          "core": {
+            "count": 10,
+            "difficulties": {
+              "easy": 4,
+              "medium": 6,
+              "hard": 0
+            },
+            "contexts": {
+              "daily_life": 2,
+              "family_friends": 2,
+              "work_online": 1,
+              "study_campus": 1,
+              "travel_airport": 1,
+              "weather_weekend": 2,
+              "entertainment": 1
+            },
+            "miniDialogues": 0
+          }
         },
         "order": {
           "file": "data/topics/future_simple/order.json",
@@ -746,7 +882,26 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 272
+          "tips": 272,
+          "core": {
+            "count": 10,
+            "difficulties": {
+              "easy": 7,
+              "medium": 3,
+              "hard": 0
+            },
+            "contexts": {
+              "daily_life": 1,
+              "family_friends": 2,
+              "food_cafe": 1,
+              "work_online": 1,
+              "travel_airport": 1,
+              "health_sports": 1,
+              "weather_weekend": 2,
+              "entertainment": 1
+            },
+            "miniDialogues": 0
+          }
         },
         "fill": {
           "file": "data/topics/future_simple/fill.json",
@@ -793,7 +948,17 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 269
+          "tips": 269,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "error": {
           "file": "data/topics/future_simple/error.json",
@@ -840,7 +1005,17 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 270
+          "tips": 270,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         }
       }
     },
@@ -852,6 +1027,7 @@
       "level": "A1",
       "prefix": "pc",
       "count": 2000,
+      "coreCount": 20,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
@@ -934,7 +1110,26 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 287
+          "tips": 287,
+          "core": {
+            "count": 10,
+            "difficulties": {
+              "easy": 7,
+              "medium": 3,
+              "hard": 0
+            },
+            "contexts": {
+              "daily_life": 1,
+              "family_friends": 2,
+              "food_cafe": 1,
+              "work_online": 1,
+              "study_campus": 2,
+              "travel_airport": 1,
+              "weather_weekend": 1,
+              "entertainment": 1
+            },
+            "miniDialogues": 0
+          }
         },
         "order": {
           "file": "data/topics/present_cont/order.json",
@@ -978,7 +1173,25 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 282
+          "tips": 282,
+          "core": {
+            "count": 10,
+            "difficulties": {
+              "easy": 8,
+              "medium": 2,
+              "hard": 0
+            },
+            "contexts": {
+              "daily_life": 1,
+              "family_friends": 2,
+              "food_cafe": 1,
+              "work_online": 1,
+              "travel_airport": 1,
+              "weather_weekend": 2,
+              "entertainment": 2
+            },
+            "miniDialogues": 0
+          }
         },
         "fill": {
           "file": "data/topics/present_cont/fill.json",
@@ -1022,7 +1235,17 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 278
+          "tips": 278,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "error": {
           "file": "data/topics/present_cont/error.json",
@@ -1066,7 +1289,17 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 277
+          "tips": 277,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         }
       }
     },
@@ -1078,6 +1311,7 @@
       "level": "A2",
       "prefix": "pac",
       "count": 2000,
+      "coreCount": 0,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
@@ -1162,7 +1396,17 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 259
+          "tips": 259,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "order": {
           "file": "data/topics/past_cont/order.json",
@@ -1206,7 +1450,17 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 259
+          "tips": 259,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "fill": {
           "file": "data/topics/past_cont/fill.json",
@@ -1251,7 +1505,17 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 256
+          "tips": 256,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "error": {
           "file": "data/topics/past_cont/error.json",
@@ -1296,7 +1560,17 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 261
+          "tips": 261,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         }
       }
     },
@@ -1308,6 +1582,7 @@
       "level": "B1",
       "prefix": "fc",
       "count": 2000,
+      "coreCount": 0,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
@@ -1389,7 +1664,17 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 289
+          "tips": 289,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "order": {
           "file": "data/topics/future_cont/order.json",
@@ -1432,7 +1717,17 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 282
+          "tips": 282,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "fill": {
           "file": "data/topics/future_cont/fill.json",
@@ -1476,7 +1771,17 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 279
+          "tips": 279,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "error": {
           "file": "data/topics/future_cont/error.json",
@@ -1520,7 +1825,17 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 283
+          "tips": 283,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         }
       }
     },
@@ -1532,6 +1847,7 @@
       "level": "A2",
       "prefix": "pp",
       "count": 2000,
+      "coreCount": 20,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
@@ -1634,7 +1950,24 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 264
+          "tips": 264,
+          "core": {
+            "count": 10,
+            "difficulties": {
+              "easy": 6,
+              "medium": 4,
+              "hard": 0
+            },
+            "contexts": {
+              "daily_life": 2,
+              "family_friends": 1,
+              "food_cafe": 1,
+              "study_campus": 1,
+              "travel_airport": 3,
+              "entertainment": 2
+            },
+            "miniDialogues": 0
+          }
         },
         "order": {
           "file": "data/topics/present_perf/order.json",
@@ -1686,7 +2019,26 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 265
+          "tips": 265,
+          "core": {
+            "count": 10,
+            "difficulties": {
+              "easy": 5,
+              "medium": 5,
+              "hard": 0
+            },
+            "contexts": {
+              "daily_life": 2,
+              "family_friends": 1,
+              "food_cafe": 1,
+              "work_online": 1,
+              "study_campus": 1,
+              "travel_airport": 2,
+              "shopping": 1,
+              "entertainment": 1
+            },
+            "miniDialogues": 0
+          }
         },
         "fill": {
           "file": "data/topics/present_perf/fill.json",
@@ -1740,7 +2092,17 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 261
+          "tips": 261,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "error": {
           "file": "data/topics/present_perf/error.json",
@@ -1794,7 +2156,17 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 268
+          "tips": 268,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         }
       }
     },
@@ -1806,6 +2178,7 @@
       "level": "B1",
       "prefix": "pap",
       "count": 2000,
+      "coreCount": 20,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
@@ -1903,7 +2276,25 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 277
+          "tips": 277,
+          "core": {
+            "count": 10,
+            "difficulties": {
+              "easy": 2,
+              "medium": 5,
+              "hard": 3
+            },
+            "contexts": {
+              "daily_life": 1,
+              "family_friends": 1,
+              "food_cafe": 2,
+              "work_online": 2,
+              "travel_airport": 2,
+              "weather_weekend": 1,
+              "entertainment": 1
+            },
+            "miniDialogues": 0
+          }
         },
         "order": {
           "file": "data/topics/past_perf/order.json",
@@ -1955,7 +2346,26 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 285
+          "tips": 285,
+          "core": {
+            "count": 10,
+            "difficulties": {
+              "easy": 4,
+              "medium": 6,
+              "hard": 0
+            },
+            "contexts": {
+              "daily_life": 1,
+              "family_friends": 2,
+              "food_cafe": 1,
+              "work_online": 1,
+              "study_campus": 1,
+              "travel_airport": 2,
+              "health_sports": 1,
+              "entertainment": 1
+            },
+            "miniDialogues": 0
+          }
         },
         "fill": {
           "file": "data/topics/past_perf/fill.json",
@@ -2006,7 +2416,17 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 278
+          "tips": 278,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "error": {
           "file": "data/topics/past_perf/error.json",
@@ -2057,7 +2477,17 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 282
+          "tips": 282,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         }
       }
     },
@@ -2069,6 +2499,7 @@
       "level": "B1",
       "prefix": "fp",
       "count": 2000,
+      "coreCount": 0,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
@@ -2158,7 +2589,17 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 317
+          "tips": 317,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "order": {
           "file": "data/topics/future_perf/order.json",
@@ -2201,7 +2642,17 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 326
+          "tips": 326,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "fill": {
           "file": "data/topics/future_perf/fill.json",
@@ -2244,7 +2695,17 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 319
+          "tips": 319,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "error": {
           "file": "data/topics/future_perf/error.json",
@@ -2288,7 +2749,17 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 318
+          "tips": 318,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         }
       }
     },
@@ -2300,6 +2771,7 @@
       "level": "B1",
       "prefix": "ppc",
       "count": 2000,
+      "coreCount": 0,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
@@ -2387,7 +2859,17 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 257
+          "tips": 257,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "order": {
           "file": "data/topics/present_perf_cont/order.json",
@@ -2432,7 +2914,17 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 256
+          "tips": 256,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "fill": {
           "file": "data/topics/present_perf_cont/fill.json",
@@ -2478,7 +2970,17 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 256
+          "tips": 256,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "error": {
           "file": "data/topics/present_perf_cont/error.json",
@@ -2522,7 +3024,17 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 256
+          "tips": 256,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         }
       }
     },
@@ -2534,6 +3046,7 @@
       "level": "B1",
       "prefix": "papc",
       "count": 2000,
+      "coreCount": 0,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
@@ -2621,7 +3134,17 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 322
+          "tips": 322,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "order": {
           "file": "data/topics/past_perf_cont/order.json",
@@ -2663,7 +3186,17 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 331
+          "tips": 331,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "fill": {
           "file": "data/topics/past_perf_cont/fill.json",
@@ -2708,7 +3241,17 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 308
+          "tips": 308,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "error": {
           "file": "data/topics/past_perf_cont/error.json",
@@ -2753,7 +3296,17 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 311
+          "tips": 311,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         }
       }
     },
@@ -2765,6 +3318,7 @@
       "level": "B1",
       "prefix": "fpc",
       "count": 2000,
+      "coreCount": 0,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
@@ -2845,7 +3399,17 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 250
+          "tips": 250,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "order": {
           "file": "data/topics/future_perf_cont/order.json",
@@ -2888,7 +3452,17 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 250
+          "tips": 250,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "fill": {
           "file": "data/topics/future_perf_cont/fill.json",
@@ -2931,7 +3505,17 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 250
+          "tips": 250,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "error": {
           "file": "data/topics/future_perf_cont/error.json",
@@ -2974,7 +3558,17 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 250
+          "tips": 250,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         }
       }
     },
@@ -2986,6 +3580,7 @@
       "level": "B1",
       "prefix": "c3",
       "count": 2000,
+      "coreCount": 20,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
@@ -3073,7 +3668,25 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 248
+          "tips": 248,
+          "core": {
+            "count": 10,
+            "difficulties": {
+              "easy": 5,
+              "medium": 5,
+              "hard": 0
+            },
+            "contexts": {
+              "food_cafe": 1,
+              "work_online": 3,
+              "study_campus": 1,
+              "travel_airport": 2,
+              "shopping": 1,
+              "health_sports": 1,
+              "weather_weekend": 1
+            },
+            "miniDialogues": 0
+          }
         },
         "order": {
           "file": "data/topics/cond_3/order.json",
@@ -3118,7 +3731,24 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 250
+          "tips": 250,
+          "core": {
+            "count": 10,
+            "difficulties": {
+              "easy": 3,
+              "medium": 4,
+              "hard": 3
+            },
+            "contexts": {
+              "family_friends": 3,
+              "work_online": 1,
+              "study_campus": 1,
+              "travel_airport": 1,
+              "health_sports": 2,
+              "weather_weekend": 2
+            },
+            "miniDialogues": 0
+          }
         },
         "fill": {
           "file": "data/topics/cond_3/fill.json",
@@ -3163,7 +3793,17 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 246
+          "tips": 246,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "error": {
           "file": "data/topics/cond_3/error.json",
@@ -3208,7 +3848,17 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 245
+          "tips": 245,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         }
       }
     },
@@ -3220,6 +3870,7 @@
       "level": "A2-B1",
       "prefix": "wsh",
       "count": 2000,
+      "coreCount": 20,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
@@ -3304,7 +3955,25 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 273
+          "tips": 273,
+          "core": {
+            "count": 10,
+            "difficulties": {
+              "easy": 4,
+              "medium": 5,
+              "hard": 1
+            },
+            "contexts": {
+              "daily_life": 2,
+              "family_friends": 1,
+              "study_campus": 2,
+              "travel_airport": 1,
+              "shopping": 2,
+              "weather_weekend": 1,
+              "entertainment": 1
+            },
+            "miniDialogues": 0
+          }
         },
         "order": {
           "file": "data/topics/wish/order.json",
@@ -3349,7 +4018,25 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 273
+          "tips": 273,
+          "core": {
+            "count": 10,
+            "difficulties": {
+              "easy": 5,
+              "medium": 4,
+              "hard": 1
+            },
+            "contexts": {
+              "daily_life": 1,
+              "family_friends": 2,
+              "study_campus": 2,
+              "travel_airport": 1,
+              "health_sports": 1,
+              "weather_weekend": 1,
+              "entertainment": 2
+            },
+            "miniDialogues": 0
+          }
         },
         "fill": {
           "file": "data/topics/wish/fill.json",
@@ -3394,7 +4081,17 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 259
+          "tips": 259,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "error": {
           "file": "data/topics/wish/error.json",
@@ -3439,7 +4136,17 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 264
+          "tips": 264,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         }
       }
     },
@@ -3451,6 +4158,7 @@
       "level": "A2-B1",
       "prefix": "pasv",
       "count": 2000,
+      "coreCount": 20,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
@@ -3541,7 +4249,25 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 259
+          "tips": 259,
+          "core": {
+            "count": 10,
+            "difficulties": {
+              "easy": 5,
+              "medium": 3,
+              "hard": 2
+            },
+            "contexts": {
+              "daily_life": 2,
+              "family_friends": 1,
+              "food_cafe": 2,
+              "work_online": 2,
+              "study_campus": 1,
+              "travel_airport": 1,
+              "entertainment": 1
+            },
+            "miniDialogues": 0
+          }
         },
         "order": {
           "file": "data/topics/passive/order.json",
@@ -3588,7 +4314,25 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 259
+          "tips": 259,
+          "core": {
+            "count": 10,
+            "difficulties": {
+              "easy": 3,
+              "medium": 7,
+              "hard": 0
+            },
+            "contexts": {
+              "daily_life": 3,
+              "family_friends": 1,
+              "food_cafe": 2,
+              "work_online": 1,
+              "study_campus": 1,
+              "shopping": 1,
+              "entertainment": 1
+            },
+            "miniDialogues": 0
+          }
         },
         "fill": {
           "file": "data/topics/passive/fill.json",
@@ -3636,7 +4380,17 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 259
+          "tips": 259,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "error": {
           "file": "data/topics/passive/error.json",
@@ -3684,7 +4438,17 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 263
+          "tips": 263,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         }
       }
     },
@@ -3696,6 +4460,7 @@
       "level": "A1-A2",
       "prefix": "mod",
       "count": 2000,
+      "coreCount": 20,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
@@ -3798,7 +4563,24 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 268
+          "tips": 268,
+          "core": {
+            "count": 10,
+            "difficulties": {
+              "easy": 6,
+              "medium": 4,
+              "hard": 0
+            },
+            "contexts": {
+              "daily_life": 2,
+              "work_online": 2,
+              "study_campus": 3,
+              "shopping": 1,
+              "health_sports": 1,
+              "weather_weekend": 1
+            },
+            "miniDialogues": 0
+          }
         },
         "order": {
           "file": "data/topics/modal_verbs/order.json",
@@ -3853,7 +4635,26 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 266
+          "tips": 266,
+          "core": {
+            "count": 10,
+            "difficulties": {
+              "easy": 5,
+              "medium": 4,
+              "hard": 1
+            },
+            "contexts": {
+              "daily_life": 1,
+              "family_friends": 2,
+              "work_online": 1,
+              "study_campus": 2,
+              "travel_airport": 1,
+              "shopping": 1,
+              "health_sports": 1,
+              "entertainment": 1
+            },
+            "miniDialogues": 0
+          }
         },
         "fill": {
           "file": "data/topics/modal_verbs/fill.json",
@@ -3905,7 +4706,17 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 262
+          "tips": 262,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "error": {
           "file": "data/topics/modal_verbs/error.json",
@@ -3958,7 +4769,17 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 262
+          "tips": 262,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         }
       }
     },
@@ -3970,6 +4791,7 @@
       "level": "A1-A2",
       "prefix": "cmp",
       "count": 2000,
+      "coreCount": 20,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
@@ -4053,7 +4875,25 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 248
+          "tips": 248,
+          "core": {
+            "count": 10,
+            "difficulties": {
+              "easy": 6,
+              "medium": 4,
+              "hard": 0
+            },
+            "contexts": {
+              "daily_life": 2,
+              "family_friends": 2,
+              "work_online": 1,
+              "study_campus": 2,
+              "shopping": 1,
+              "weather_weekend": 1,
+              "entertainment": 1
+            },
+            "miniDialogues": 0
+          }
         },
         "order": {
           "file": "data/topics/comp_adj/order.json",
@@ -4097,7 +4937,26 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 246
+          "tips": 246,
+          "core": {
+            "count": 10,
+            "difficulties": {
+              "easy": 4,
+              "medium": 5,
+              "hard": 1
+            },
+            "contexts": {
+              "daily_life": 1,
+              "family_friends": 3,
+              "work_online": 1,
+              "travel_airport": 1,
+              "shopping": 1,
+              "health_sports": 1,
+              "weather_weekend": 1,
+              "entertainment": 1
+            },
+            "miniDialogues": 0
+          }
         },
         "fill": {
           "file": "data/topics/comp_adj/fill.json",
@@ -4141,7 +5000,17 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 248
+          "tips": 248,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "error": {
           "file": "data/topics/comp_adj/error.json",
@@ -4186,7 +5055,17 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 247
+          "tips": 247,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         }
       }
     },
@@ -4198,6 +5077,7 @@
       "level": "A1-A2",
       "prefix": "sup",
       "count": 2000,
+      "coreCount": 20,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
@@ -4286,7 +5166,24 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 254
+          "tips": 254,
+          "core": {
+            "count": 10,
+            "difficulties": {
+              "easy": 7,
+              "medium": 3,
+              "hard": 0
+            },
+            "contexts": {
+              "daily_life": 1,
+              "family_friends": 3,
+              "food_cafe": 2,
+              "study_campus": 2,
+              "travel_airport": 1,
+              "entertainment": 1
+            },
+            "miniDialogues": 0
+          }
         },
         "order": {
           "file": "data/topics/sup_adj/order.json",
@@ -4333,7 +5230,24 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 261
+          "tips": 261,
+          "core": {
+            "count": 10,
+            "difficulties": {
+              "easy": 7,
+              "medium": 3,
+              "hard": 0
+            },
+            "contexts": {
+              "daily_life": 2,
+              "family_friends": 1,
+              "study_campus": 2,
+              "travel_airport": 2,
+              "health_sports": 2,
+              "entertainment": 1
+            },
+            "miniDialogues": 0
+          }
         },
         "fill": {
           "file": "data/topics/sup_adj/fill.json",
@@ -4380,7 +5294,17 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 253
+          "tips": 253,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "error": {
           "file": "data/topics/sup_adj/error.json",
@@ -4427,7 +5351,17 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 255
+          "tips": 255,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         }
       }
     },
@@ -4439,6 +5373,7 @@
       "level": "A1",
       "prefix": "pos",
       "count": 2000,
+      "coreCount": 20,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
@@ -4529,7 +5464,24 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 292
+          "tips": 292,
+          "core": {
+            "count": 10,
+            "difficulties": {
+              "easy": 6,
+              "medium": 3,
+              "hard": 1
+            },
+            "contexts": {
+              "daily_life": 3,
+              "family_friends": 3,
+              "work_online": 1,
+              "study_campus": 1,
+              "travel_airport": 1,
+              "shopping": 1
+            },
+            "miniDialogues": 0
+          }
         },
         "order": {
           "file": "data/topics/possessive/order.json",
@@ -4577,7 +5529,23 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 290
+          "tips": 290,
+          "core": {
+            "count": 10,
+            "difficulties": {
+              "easy": 4,
+              "medium": 4,
+              "hard": 2
+            },
+            "contexts": {
+              "daily_life": 3,
+              "family_friends": 3,
+              "work_online": 1,
+              "study_campus": 2,
+              "shopping": 1
+            },
+            "miniDialogues": 0
+          }
         },
         "fill": {
           "file": "data/topics/possessive/fill.json",
@@ -4625,7 +5593,17 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 285
+          "tips": 285,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "error": {
           "file": "data/topics/possessive/error.json",
@@ -4673,7 +5651,17 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 295
+          "tips": 295,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         }
       }
     },
@@ -4685,6 +5673,7 @@
       "level": "A2-B1",
       "prefix": "wt",
       "count": 2000,
+      "coreCount": 20,
       "phase1Target": 200,
       "targetCount": 2000,
       "difficulties": {
@@ -4777,7 +5766,24 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 264
+          "tips": 264,
+          "core": {
+            "count": 10,
+            "difficulties": {
+              "easy": 4,
+              "medium": 6,
+              "hard": 0
+            },
+            "contexts": {
+              "daily_life": 1,
+              "family_friends": 2,
+              "work_online": 2,
+              "study_campus": 3,
+              "travel_airport": 1,
+              "entertainment": 1
+            },
+            "miniDialogues": 0
+          }
         },
         "order": {
           "file": "data/topics/word_type/order.json",
@@ -4826,7 +5832,24 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 263
+          "tips": 263,
+          "core": {
+            "count": 10,
+            "difficulties": {
+              "easy": 4,
+              "medium": 6,
+              "hard": 0
+            },
+            "contexts": {
+              "daily_life": 2,
+              "family_friends": 1,
+              "work_online": 1,
+              "study_campus": 3,
+              "weather_weekend": 1,
+              "entertainment": 2
+            },
+            "miniDialogues": 0
+          }
         },
         "fill": {
           "file": "data/topics/word_type/fill.json",
@@ -4872,7 +5895,17 @@
             "manual": 0
           },
           "miniDialogues": 150,
-          "tips": 261
+          "tips": 261,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         },
         "error": {
           "file": "data/topics/word_type/error.json",
@@ -4919,7 +5952,17 @@
             "manual": 0
           },
           "miniDialogues": 0,
-          "tips": 273
+          "tips": 273,
+          "core": {
+            "count": 0,
+            "difficulties": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0
+            },
+            "contexts": {},
+            "miniDialogues": 0
+          }
         }
       }
     }

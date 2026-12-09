@@ -30,6 +30,10 @@ export function isMiniDialogue(item) {
   return /^\s*A:\s+/m.test(item.q) && /\r?\n\s*B:\s+/m.test(item.q);
 }
 
+export function isCoreSource(source) {
+  return source === 'curated' || source === 'manual';
+}
+
 export function computeModeQuotas(config = {}) {
   const rawModes = Array.isArray(config.enabledModes)
     ? config.enabledModes
@@ -397,6 +401,7 @@ export function buildQuiz({
   const dialogueFilter = cfg.dialogueFilter || 'all';
   const poolStrategy = cfg.poolStrategy || 'unseen_first';
   const topicDistribution = cfg.topicDistribution || 'balanced';
+  const useExpandedBank = cfg.useExpandedBank !== false;
 
   const seenMap = (progress && progress.seen) || {};
   const wrongMap = (progress && progress.wrong) || {};
@@ -455,6 +460,7 @@ export function buildQuiz({
 
       const filtered = rawPool.filter((item) => {
         if (!item) return false;
+        if (!useExpandedBank && !isCoreSource(item.source)) return false;
         if (!diffSet.has(item.difficulty || 'medium')) return false;
         if (contextSet && !contextSet.has(item.context || 'daily_life')) return false;
         if (mode === 'mc' || mode === 'fill') {

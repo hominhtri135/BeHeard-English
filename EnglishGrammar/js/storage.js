@@ -57,6 +57,7 @@ export const DEFAULT_SETTINGS = Object.freeze({
   showSpeakingTip: true,
   showWordTypeHints: false,
   capitalizeOrderHint: false,
+  useExpandedBank: true,
   passScore: 80,
 });
 
@@ -193,6 +194,9 @@ function sanitizeSettings(raw, base = null) {
   }
   if (typeof raw.capitalizeOrderHint === 'boolean') {
     seed.capitalizeOrderHint = raw.capitalizeOrderHint;
+  }
+  if (typeof raw.useExpandedBank === 'boolean') {
+    seed.useExpandedBank = raw.useExpandedBank;
   }
   if (raw.passScore !== undefined) {
     seed.passScore = clampInt(raw.passScore, 10, 100, seed.passScore);

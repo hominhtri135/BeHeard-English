@@ -79,7 +79,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./css/style.css?v=3.6.0">
+  <link rel="stylesheet" href="./css/style.css?v=3.6.1">
 </head>
 <body>
   <a href="#app-main" class="skip-link">Bỏ qua tới nội dung chính</a>
@@ -483,7 +483,7 @@
                 <span class="adv-opt-pill">Tùy chọn</span>
                 <span id="adv-active-badge-wizard" class="adv-active-badge hidden"></span>
               </h2>
-              <p class="panel-subtitle">Hình thức câu, ngữ cảnh, thời gian làm bài và gợi ý học tập.</p>
+              <p class="panel-subtitle">Nguồn câu hỏi, hình thức câu, ngữ cảnh, thời gian làm bài và gợi ý học tập.</p>
             </div>
           </div>
           <button
@@ -497,7 +497,7 @@
               <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="21" x2="14" y1="4" y2="4"/><line x1="10" x2="3" y1="4" y2="4"/><line x1="21" x2="12" y1="12" y2="12"/><line x1="8" x2="3" y1="12" y2="12"/><line x1="21" x2="16" y1="20" y2="20"/><line x1="12" x2="3" y1="20" y2="20"/><line x1="14" x2="14" y1="2" y2="6"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="16" x2="16" y1="18" y2="22"/></svg>
               <span>Tùy chỉnh nâng cao</span>
               <span id="adv-active-badge" class="adv-active-badge hidden"></span>
-              <small id="adv-toggle-hint" class="adv-toggle-hint">Hình thức câu · Ngữ cảnh · Thời gian · Gợi ý học</small>
+              <small id="adv-toggle-hint" class="adv-toggle-hint">Nguồn câu hỏi · Hình thức câu · Ngữ cảnh · Thời gian</small>
             </span>
             <span class="adv-chevron" aria-hidden="true">
               <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>
@@ -508,15 +508,34 @@
             <div class="advanced-panel-inner">
               <div class="advanced-panel-content">
             <div class="adv-grid">
-              <!-- Group A: Question Format (Single vs A/B Dialogue) -->
+              <!-- Group A: Question Source & Format (Single vs A/B Dialogue) -->
               <div class="adv-card">
                 <h3 class="adv-card-title">
-                  <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2z"/><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"/></svg>
-                  <span>Hình thức câu</span>
+                  <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></svg>
+                  <span>Nguồn câu hỏi &amp; Hình thức câu</span>
                 </h3>
-                <p class="adv-note">Chọn luyện câu đơn hoặc hội thoại 2 lượt A/B.</p>
 
-                <div class="adv-field">
+                <div class="adv-source-block">
+                  <label class="aid-toggle-row adv-source-toggle" for="set-useExpandedBank">
+                    <span class="aid-toggle-copy">
+                      <span class="aid-toggle-title">Kho câu hỏi mở rộng</span>
+                      <span class="aid-toggle-sub">Tắt để chỉ dùng bộ câu hỏi nền tảng gốc.</span>
+                    </span>
+                    <span class="aid-switch">
+                      <input type="checkbox" id="set-useExpandedBank" name="useExpandedBank" class="aid-switch-input sr-only" data-setting="useExpandedBank" checked>
+                      <span class="aid-switch-track" aria-hidden="true"></span>
+                    </span>
+                  </label>
+                  <div id="source-scope-collapse" class="field-collapse adv-source-note-collapse" aria-hidden="true" inert>
+                    <div class="field-collapse-inner">
+                      <p class="adv-source-scope-note">
+                        Đang dùng bộ câu hỏi nền tảng gốc — các chủ đề và dạng bài chưa có câu hỏi sẽ tự tạm khóa.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="adv-field adv-field-divided">
                   <span class="adv-label">Loại câu (áp dụng cho Trắc nghiệm &amp; Điền từ)</span>
                   <div class="seg-group">
                     <button type="button" class="seg-btn" data-action="set-setting" data-setting="dialogueFilter" data-value="all" aria-pressed="false">Tất cả</button>
@@ -1134,6 +1153,6 @@
   <!-- Toast Container -->
   <div id="toast-container" class="toast-container" aria-live="polite"></div>
 
-  <script type="module" src="./js/app.js?v=3.6.0"></script>
+  <script type="module" src="./js/app.js?v=3.6.1"></script>
 </body>
 </html>

@@ -119,8 +119,47 @@ function computeStudyStreakDays(history) {
   return streak;
 }
 
+export function getModeSourceCount(modeMeta, useExpandedBank = true) {
+  if (!modeMeta || modeMeta.available === false) return 0;
+  if (useExpandedBank !== false) {
+    return Number(modeMeta.count) || 0;
+  }
+  if (typeof modeMeta.core?.count === 'number') {
+    return Math.max(0, modeMeta.core.count);
+  }
+  return (Number(modeMeta.sources?.curated) || 0) + (Number(modeMeta.sources?.manual) || 0);
+}
+
+export function getTopicSourceCount(topic, useExpandedBank = true) {
+  if (!topic) return 0;
+  if (useExpandedBank === false && typeof topic.coreCount === 'number') {
+    return Math.max(0, topic.coreCount);
+  }
+  let sum = 0;
+  for (const m of MODE_ORDER) {
+    sum += getModeSourceCount(topic.modes?.[m], useExpandedBank);
+  }
+  return sum;
+}
+
+export function isTopicAvailableForSettings(topic, settings) {
+  return getTopicSourceCount(topic, settings?.useExpandedBank !== false) > 0;
+}
+
+export function isModeAvailableForSettings(mode, manifest, settings) {
+  const useExpanded = settings?.useExpandedBank !== false;
+  const topics = Array.isArray(manifest?.topics) ? manifest.topics : [];
+  const selectedSet = new Set(settings?.selectedTopics || []);
+  const availTopics = topics.filter((t) => getTopicSourceCount(t, useExpanded) > 0);
+  const activeSelected = availTopics.filter((t) => selectedSet.has(t.id));
+  const scope = activeSelected.length > 0 ? activeSelected : availTopics;
+  return scope.some((t) => getModeSourceCount(t.modes?.[mode], useExpanded) > 0);
+}
+
 export function estimateTopicModePool(modeMeta, settings, progress, topicId, mode, totalContexts = 10) {
-  if (!modeMeta || modeMeta.available === false) {
+  const useExpanded = settings?.useExpandedBank !== false;
+  const total = getModeSourceCount(modeMeta, useExpanded);
+  if (total === 0) {
     return { count: 0, isApprox: false };
   }
 
@@ -130,11 +169,17 @@ export function estimateTopicModePool(modeMeta, settings, progress, topicId, mod
     for (const info of Object.values(wrongMap)) {
       if (info && info.tag === topicId && info.type === mode) count += 1;
     }
-    return { count, isApprox: false };
+    return {
+      count: !useExpanded ? Math.min(count, total) : count,
+      isApprox: !useExpanded && count > 0,
+    };
   }
 
-  const total = Number(modeMeta.count) || 0;
-  if (total === 0) return { count: 0, isApprox: false };
+  const fullTotal = Number(modeMeta.count) || 0;
+  const hasCoreStats = !useExpanded && Boolean(modeMeta.core);
+  const statsSource = hasCoreStats ? modeMeta.core : modeMeta;
+  const statsTotal = hasCoreStats ? total : fullTotal || total;
+  const scaleRatio = !useExpanded && !modeMeta.core && fullTotal > 0 ? total / fullTotal : 1;
 
   const activeDiffs =
     Array.isArray(settings.difficulties) && settings.difficulties.length > 0
@@ -142,28 +187,28 @@ export function estimateTopicModePool(modeMeta, settings, progress, topicId, mod
       : ['easy', 'medium', 'hard'];
   const hasDiffFilter = activeDiffs.length < 3;
   const diffCount = hasDiffFilter
-    ? activeDiffs.reduce((sum, d) => sum + Number(modeMeta.difficulties?.[d] || 0), 0)
-    : total;
+    ? activeDiffs.reduce((sum, d) => sum + Number(statsSource.difficulties?.[d] || 0), 0)
+    : statsTotal;
 
   const selectedCtx = Array.isArray(settings.selectedContexts) ? settings.selectedContexts : [];
   const hasCtxFilter = selectedCtx.length > 0 && selectedCtx.length < totalContexts;
   const ctxCount = hasCtxFilter
-    ? selectedCtx.reduce((sum, c) => sum + Number(modeMeta.contexts?.[c] || 0), 0)
-    : total;
+    ? selectedCtx.reduce((sum, c) => sum + Number(statsSource.contexts?.[c] || 0), 0)
+    : statsTotal;
 
   const dlg = settings.dialogueFilter || 'all';
   let hasDlgFilter = false;
-  let dlgCount = total;
+  let dlgCount = statsTotal;
   if (dlg === 'dialogue') {
     if (mode === 'order' || mode === 'error') {
       return { count: 0, isApprox: false };
     }
     hasDlgFilter = true;
-    dlgCount = Number(modeMeta.miniDialogues || 0);
+    dlgCount = Number(statsSource.miniDialogues || 0);
   } else if (dlg === 'single') {
     if (mode === 'mc' || mode === 'fill') {
       hasDlgFilter = true;
-      dlgCount = Math.max(0, total - Number(modeMeta.miniDialogues || 0));
+      dlgCount = Math.max(0, statsTotal - Number(statsSource.miniDialogues || 0));
     }
   }
 
@@ -172,15 +217,21 @@ export function estimateTopicModePool(modeMeta, settings, progress, topicId, mod
 
   if (activeFilterCount === 0) return { count: total, isApprox: false };
   if (activeFilterCount === 1) {
-    if (hasDiffFilter) return { count: diffCount, isApprox: false };
-    if (hasCtxFilter) return { count: ctxCount, isApprox: false };
-    return { count: dlgCount, isApprox: false };
+    if (hasDiffFilter) {
+      return { count: Math.round(diffCount * scaleRatio), isApprox: scaleRatio !== 1 };
+    }
+    if (hasCtxFilter) {
+      return { count: Math.round(ctxCount * scaleRatio), isApprox: scaleRatio !== 1 };
+    }
+    return { count: Math.round(dlgCount * scaleRatio), isApprox: scaleRatio !== 1 };
   }
 
   const minBound = Math.min(diffCount, ctxCount, dlgCount);
-  if (minBound === 0) return { count: 0, isApprox: false };
-  const est = Math.round(total * (diffCount / total) * (ctxCount / total) * (dlgCount / total));
-  return { count: Math.max(0, Math.min(minBound, est)), isApprox: true };
+  if (minBound === 0 || statsTotal === 0) return { count: 0, isApprox: false };
+  const est = Math.round(
+    statsTotal * (diffCount / statsTotal) * (ctxCount / statsTotal) * (dlgCount / statsTotal) * scaleRatio
+  );
+  return { count: Math.max(0, Math.min(total, Math.round(minBound * scaleRatio), est)), isApprox: true };
 }
 
 export function computeTopicCoverage(topic, progress) {
@@ -530,8 +581,9 @@ export function renderTopicsByCategory(
     if (filteredTopics.length === 0) continue;
     visibleCount += filteredTopics.length;
 
-    const selectedInCat = catTopics.filter((t) => selectedSet.has(t.id)).length;
-    const allSelectedInCat = selectedInCat === catTopics.length && catTopics.length > 0;
+    const availCatTopics = catTopics.filter((t) => isTopicAvailableForSettings(t, settings));
+    const selectedInCat = availCatTopics.filter((t) => selectedSet.has(t.id)).length;
+    const allSelectedInCat = selectedInCat === availCatTopics.length && availCatTopics.length > 0;
     const isOpen = isFiltering
       ? true
       : expandedCategories instanceof Set
@@ -556,13 +608,14 @@ export function renderTopicsByCategory(
           <span class="cat-icon" aria-hidden="true">${categoryIcon(cat.id, { size: 15 })}</span>
           <span class="cat-name-vi">${escapeHtml(cat.nameVi)}</span>
           <span class="cat-name-en">${escapeHtml(cat.name)}</span>
-          <span class="cat-count-pill ${selectedInCat > 0 ? 'has-selected' : ''}">${selectedInCat}/${catTopics.length}</span>
+          <span class="cat-count-pill ${selectedInCat > 0 ? 'has-selected' : ''}">${selectedInCat}/${availCatTopics.length}</span>
         </button>
         <button
           type="button"
           class="btn-link-sm ${allSelectedInCat ? 'is-all-selected' : ''}"
           data-action="toggle-category"
           data-category="${escapeHtml(cat.id)}"
+          ${availCatTopics.length === 0 ? 'disabled' : ''}
         >
           <span class="cat-select-chip">
             <span class="cat-select-label-full">${allSelectedInCat ? 'Bỏ cả nhóm' : 'Chọn cả nhóm'}</span>
@@ -580,30 +633,35 @@ export function renderTopicsByCategory(
 
     const grid = section.querySelector('.topic-grid');
     for (const topic of filteredTopics) {
-      const isSelected = selectedSet.has(topic.id);
+      const isAvail = isTopicAvailableForSettings(topic, settings);
+      const isSelected = isAvail && selectedSet.has(topic.id);
       const cov = computeTopicCoverage(topic, progress);
       const st = progress?.topicStats?.[topic.id];
       const hasAcc = st && st.total > 0;
       const accPct = hasAcc ? Math.round((st.correct / st.total) * 100) : null;
 
-      const topicTooltip = `${topic.nameVi} (${topic.name}) — Đã luyện ${formatNumber(cov.seen)}/${formatNumber(cov.total)} câu`;
-      const isWeak = accPct !== null && accPct < 60;
+      const topicTooltip = isAvail
+        ? `${topic.nameVi} (${topic.name}) — Đã luyện ${formatNumber(cov.seen)}/${formatNumber(cov.total)} câu`
+        : `${topic.nameVi} (${topic.name}) — Chưa có câu hỏi trong bộ câu hỏi nền tảng gốc`;
+      const isWeak = isAvail && accPct !== null && accPct < 60;
       const levelSlug = String(topic.level || 'A1')
         .toLowerCase()
         .replace(/[^a-z0-9-]+/g, '-');
       const cbId = `topic-cb-${topic.id}`;
 
-      const metaHtml =
-        cov.seen === 0
-          ? `<span class="topic-bank-hint">Mới</span>`
-          : `<span class="topic-seen-text">Đã làm ${formatNumber(cov.seen)}</span>${
-              accPct !== null
-                ? `<span class="topic-acc-pill ${accPct < 60 ? 'is-low' : accPct >= 80 ? 'is-high' : ''}">${accPct}% đúng</span>`
-                : `<span class="topic-bank-hint">${cov.pct}%</span>`
-            }`;
+      const barPct = isAvail ? cov.pct : 0;
+      const metaHtml = !isAvail
+        ? `<span class="topic-bank-hint topic-unavail-hint">Chưa có câu hỏi</span>`
+        : cov.seen === 0
+        ? `<span class="topic-bank-hint">Mới</span>`
+        : `<span class="topic-seen-text">Đã làm ${formatNumber(cov.seen)}</span>${
+            accPct !== null
+              ? `<span class="topic-acc-pill ${accPct < 60 ? 'is-low' : accPct >= 80 ? 'is-high' : ''}">${accPct}% đúng</span>`
+              : `<span class="topic-bank-hint">${cov.pct}%</span>`
+          }`;
 
       const card = htmlToElement(`
-        <label class="topic-card ${isSelected ? 'is-selected' : ''} ${isWeak ? 'is-weak-topic' : ''}" data-topic="${escapeHtml(topic.id)}" for="${escapeHtml(cbId)}" title="${escapeHtml(topicTooltip)}">
+        <label class="topic-card ${isSelected ? 'is-selected' : ''} ${isWeak ? 'is-weak-topic' : ''} ${!isAvail ? 'is-disabled' : ''}" data-topic="${escapeHtml(topic.id)}" for="${escapeHtml(cbId)}" title="${escapeHtml(topicTooltip)}" ${!isAvail ? 'aria-disabled="true"' : ''}>
           <input
             type="checkbox"
             id="${escapeHtml(cbId)}"
@@ -612,6 +670,7 @@ export function renderTopicsByCategory(
             data-action="toggle-topic"
             data-topic="${escapeHtml(topic.id)}"
             ${isSelected ? 'checked' : ''}
+            ${!isAvail ? 'disabled' : ''}
           >
           <div class="topic-card-body">
             <div class="topic-card-top">
@@ -621,7 +680,7 @@ export function renderTopicsByCategory(
             <div class="topic-name-vi">${escapeHtml(topic.nameVi)}</div>
             <div class="topic-card-footer">
               <div class="mini-bar" aria-hidden="true">
-                <div class="mini-bar-fill" style="width: ${cov.pct}%"></div>
+                <div class="mini-bar-fill" style="width: ${barPct}%"></div>
               </div>
               <div class="topic-meta-row">
                 ${metaHtml}
@@ -674,21 +733,35 @@ export function renderModeCards(container, { settings, manifest, progress }) {
   const frag = document.createDocumentFragment();
   for (const mode of MODE_ORDER) {
     const info = MODE_META_VI[mode];
-    const isEnabled = enabledSet.has(mode);
+    const isAvail = isModeAvailableForSettings(mode, manifest, settings);
+    const isEnabled = isAvail && enabledSet.has(mode);
 
     let modeAvail = 0;
     let approx = false;
-    for (const tid of selectedTopics) {
-      const t = topicMap.get(tid);
-      if (!t) continue;
-      const est = estimateTopicModePool(t.modes?.[mode], settings, progress, tid, mode, totalContexts);
-      modeAvail += est.count;
-      if (est.isApprox) approx = true;
+    if (isAvail) {
+      for (const tid of selectedTopics) {
+        const t = topicMap.get(tid);
+        if (!t) continue;
+        const est = estimateTopicModePool(t.modes?.[mode], settings, progress, tid, mode, totalContexts);
+        modeAvail += est.count;
+        if (est.isApprox) approx = true;
+      }
     }
+
+    const badgeCls = !isAvail
+      ? 'is-unavail'
+      : modeAvail === 0 && selectedTopics.length > 0
+      ? 'is-zero'
+      : '';
+    const badgeText = !isAvail
+      ? 'Chưa có câu hỏi'
+      : selectedTopics.length === 0
+      ? 'Chọn chủ đề'
+      : `${approx ? '~' : ''}${formatNumber(modeAvail)} câu sẵn sàng`;
 
     const cbId = `mode-cb-${mode}`;
     const card = htmlToElement(`
-      <label class="mode-card ${isEnabled ? 'is-selected' : ''}" data-mode="${escapeHtml(mode)}" for="${escapeHtml(cbId)}">
+      <label class="mode-card ${isEnabled ? 'is-selected' : ''} ${!isAvail ? 'is-disabled' : ''}" data-mode="${escapeHtml(mode)}" for="${escapeHtml(cbId)}" ${!isAvail ? 'aria-disabled="true"' : ''}>
         <input
           type="checkbox"
           id="${escapeHtml(cbId)}"
@@ -697,14 +770,15 @@ export function renderModeCards(container, { settings, manifest, progress }) {
           data-action="toggle-mode"
           data-mode="${escapeHtml(mode)}"
           ${isEnabled ? 'checked' : ''}
+          ${!isAvail ? 'disabled' : ''}
         >
         <div class="mode-card-icon" aria-hidden="true">${modeIcon(mode, { size: 22 })}</div>
         <div class="mode-card-content">
           <div class="mode-card-title">${escapeHtml(info.label)}</div>
           <div class="mode-card-en">${escapeHtml(info.en)}</div>
           <div class="mode-card-desc">${escapeHtml(info.desc)}</div>
-          <span class="mode-avail-badge ${modeAvail === 0 && selectedTopics.length > 0 ? 'is-zero' : ''}">
-            ${selectedTopics.length === 0 ? 'Chọn chủ đề' : `${approx ? '~' : ''}${formatNumber(modeAvail)} câu sẵn sàng`}
+          <span class="mode-avail-badge ${badgeCls}">
+            ${badgeText}
           </span>
         </div>
       </label>

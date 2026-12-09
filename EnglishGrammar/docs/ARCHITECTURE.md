@@ -90,7 +90,7 @@ EnglishGrammar/
   - `theme`: `'beheard_grammar_v2_theme'` — `'light'` hoặc `'dark'` (khi chưa lưu, mặc định theo `prefers-color-scheme`).
   - Key thăm dò tạm: `'__beheard_storage_probe__'` (ghi rồi xóa ngay trong `resolveDefaultAdapter()`).
 - **Named exports:**
-  - Hằng số: `STORAGE_KEYS`, `BACKUP_VERSION` (`2`), `MAX_HISTORY` (`50`), `DEFAULT_SETTINGS` (mặc định **`setupLayout: 'auto'`** — giải quyết `'wizard'` tại `<= 600px` và `'full'` tại `> 600px` — **`viewMode: 'focus'`** và **`feedbackMode: 'instant'`**; giữ nguyên khóa lưu trữ **`showSpeakingTip`** để tương thích ngược, nhãn UI là **`"Mẹo phát âm & sử dụng"`**).
+  - Hằng số: `STORAGE_KEYS`, `BACKUP_VERSION` (`2`), `MAX_HISTORY` (`50`), `DEFAULT_SETTINGS` (mặc định **`setupLayout: 'auto'`** — giải quyết `'wizard'` tại `<= 600px` và `'full'` tại `> 600px` — **`viewMode: 'focus'`**, **`feedbackMode: 'instant'`** và **`useExpandedBank: true`**; giữ nguyên khóa lưu trữ **`showSpeakingTip`** để tương thích ngược, nhãn UI là **`"Mẹo phát âm & sử dụng"`**).
   - Helper / Factory: `cloneDefaultSettings()`, `createMemoryAdapter()`, `createStorage(adapter)`.
   - Hàm ủy quyền từ `defaultStorage`: `loadSettings`, `saveSettings`, `resetSettings`, `loadProgress`, `markSeen`, `recordGradingResults`, `resetSeen(topicIds, modeIds)`, `clearWrong(ids)`, `loadHistory`, `addHistory`, `loadTheme`, `saveTheme`, `clearTheme`, `clearAll`, `exportBackup`, `importBackup`.
   - *(Lưu ý: `saveProgress(progress)` nằm trên instance trả về bởi `createStorage()`, không re-export ở top-level.)*
@@ -104,7 +104,7 @@ EnglishGrammar/
   - `normalizeItem(raw, topicId, mode)` — chuẩn hóa item 4 mode (`mc`, `order`, `fill`, `error`), hỗ trợ cả legacy `order` dạng `q: "a / b / c"`.
   - `buildRelativeFileUrl(file, manifest)` — bỏ `./` hoặc `/` thừa ở đầu rồi trả về `./${cleanFile}?v=${version}-${updatedAt}`.
   - `createDbLoader(fetchImpl)` — trả về `{ loadManifest, loadPools, normalizeItem, clearCache, getCachedKeys }`.
-  - Hàm ủy quyền từ `defaultLoader`: `loadManifest()`, `loadPools(manifest, topicIds, modeIds, onProgress)`, `clearCache()`.
+  - Hàm ủy quyền từ `defaultLoader`: `loadManifest()`, `loadPools(manifest, topicIds, modeIds, onProgress, options)` (`options.useExpandedBank === false` bỏ qua fetch các mode/chủ đề có `core.count === 0`), `clearCache()`.
 - **Default export:** `defaultLoader`.
 - **Chiến lược cache:** `loadManifest()` luôn fetch `'./data/manifest.json'` với `{ cache: 'no-cache' }`. `loadPools()` lưu cache `Map` theo key `"${topicId}:${mode}"` và trả về bản sao nông (`[...arr]`).
 
@@ -114,9 +114,10 @@ EnglishGrammar/
   - `MODE_ORDER` — `Object.freeze(['mc', 'order', 'fill', 'error'])`.
   - `shuffleArray(arr, rng = Math.random)` — Fisher–Yates không mutate mảng gốc.
   - `isMiniDialogue(item)` — phát hiện hội thoại 2 lượt `A: ...\nB: ...`.
+  - `isCoreSource(source)` — trả về `true` nếu `source` là `'curated'` hoặc `'manual'`.
   - `computeModeQuotas(config)` — chia số câu theo `countMode`: `'per_mode'` (clamp `0..200`) hoặc `'total'` (chia đều + dồn phần dư).
   - `allocateTopicQuotas({ topicIds, availableByTopic, quota, strategy, topicStats, rng })` — hỗ trợ 3 chiến lược `'balanced'`, `'random'`, `'weak_first'`.
-  - `buildQuiz({ pools, config, progress, rng })` — trả về `{ items, warnings, cycledKeys, requestedTotal, actualTotal, modeQuotas }`.
+  - `buildQuiz({ pools, config, progress, rng })` — trả về `{ items, warnings, cycledKeys, requestedTotal, actualTotal, modeQuotas }` (khi `config.useExpandedBank === false`, chỉ chọn item đạt `isCoreSource(item.source)`).
 - **Tính năng cốt lõi:** Chọn không giới hạn số chủ đề (`1..20+`), lọc `difficulties`, `selectedContexts`, `dialogueFilter` (`'all' | 'single' | 'dialogue'`), ưu tiên `poolStrategy` (`'unseen_first' | 'mistakes_only' | 'all'`), chống trùng `patternId`/`conceptId` 3 tầng, xoay vòng cũ nhất trước (`cycledKeys`), hỗ trợ `layoutMode` (`'grouped' | 'mixed'`), `sortByDifficulty`, `capitalizeOrderHint` (chỉ viết hoa **1** chip khớp từ đầu tiên của `a`).
 
 ### 3.4. `js/grader.js` (Pure ES module)
@@ -141,7 +142,7 @@ EnglishGrammar/
 
 - **Named exports:**
   - Hằng số: `MODE_META_VI`, `DIFF_META_VI`.
-  - Tiện ích: `escapeHtml(value)`, `formatDuration(seconds)`, `formatNumber(n)`, `estimateTopicModePool(modeMeta, settings, progress, topicId, mode, totalContexts = 10)`, `computeTopicCoverage(topic, progress)`, `renderSplitPreviewHtml(enabledModes, modeQuotas)`, `topicMatchesLevel(topicLevel, levelFilter)`.
+  - Tiện ích: `escapeHtml(value)`, `formatDuration(seconds)`, `formatNumber(n)`, `getModeSourceCount(modeMeta, useExpandedBank)`, `getTopicSourceCount(topic, useExpandedBank)`, `isTopicAvailableForSettings(topic, settings)`, `isModeAvailableForSettings(mode, manifest, settings)`, `estimateTopicModePool(modeMeta, settings, progress, topicId, mode, totalContexts = 10)`, `computeTopicCoverage(topic, progress)`, `renderSplitPreviewHtml(enabledModes, modeQuotas)`, `topicMatchesLevel(topicLevel, levelFilter)`.
   - Setup renderers: `renderTopicsByCategory` (thẻ chủ đề tối giản `2` cột mobile / `3` cột desktop với checkbox `.topic-checkbox.sr-only` & badge CEFR góc phải trên, accordion nhóm mobile `.cat-accordion-btn`, lọc trình độ `all`/`a1`/`a2`/`b1`), `renderModeCards` (checkbox `.mode-checkbox.sr-only`, lưới `2×2` xuống tới `360px`), `renderCountControls` (bộ tăng/giảm thống nhất `[−][input][+]` bước **`±5`** `.count-stepper` / `data-action="count-step"`), `renderContextPills`, `renderSummaryBar`.
   - Quiz / Review / Modal renderers: `buildQuestionCardElement` (hiển thị nhãn `"Mẹo phát âm & sử dụng"` từ `settings.showSpeakingTip`), `renderQuizContent`, `renderFocusNavigator`, `renderScorePanel` (`v3.6.0`: dải KPI 4 ô `.score-kpi-strip`, cụm nút phân cấp `1 + 2` `.score-actions` với `.has-retry`/`.is-perfect` và thẻ phân tích kết quả theo chủ đề/thể loại `.breakdown-card` kèm thanh mục tiêu chuẩn), `renderStatsModalBody` (modal bottom-sheet 3 tab `topics` / `history` / `backup`, nút `confirm-reset-seen-all` chỉ hiện khi `totalSeen > 0`, nút **`Ôn ngay`** dùng `data-action="practice-mistakes-now"`).
 - **Vệ sinh DOM & UI/UX:** Mọi văn bản từ JSON đi qua `escapeHtml()`; thẻ `[A:...]..[D:...]` ở `error` parse bằng regex thành `<button type="button" class="err-slot">` thoát chuỗi an toàn; xóa container bằng `container.textContent = ''` và gom chèn bằng `DocumentFragment`; sử dụng SVG từ `icons.js` và câu chữ thân thiện người học.
@@ -189,7 +190,7 @@ EnglishGrammar/
   - **Setup View (`single-DOM` 3 bước + chế độ `Đầy đủ`):**
     - *Bước 1 (Chủ đề):* Thẻ chủ đề tối giản **`2` cột mobile** (`3` cột desktop) với checkbox `.sr-only` và badge CEFR góc phải trên, accordion nhóm (`.cat-accordion-btn`), bộ lọc CEFR (`all`/`a1`/`a2`/`b1`).
     - *Bước 2 (Bài tập):* Thẻ dạng bài checkbox `.sr-only` lưới **`2×2` xuống tới `360px`**; **3 pill `Mức độ khó (CEFR)`** (`easy` / `medium` / `hard` — **không** tính vào `#adv-active-badge`, luôn giữ **ít nhất 1 pill active**); bộ tăng/giảm số câu thống nhất **`[−][input][+]` (`±5`)**; duy nhất 1 cặp `viewMode` / `feedbackMode` (nhãn `"Chấm khi nộp bài"` cho `exam`).
-    - *Bước 3 (Nâng cao):* Tự động bung `#advanced-panel` ở chế độ `wizard`; **Nhóm A là `Hình thức câu`** (`dialogueFilter`: tất cả / câu đơn / hội thoại A–B); **`sortByDifficulty`** đặt trong **Nhóm D (`Trật tự câu & đáp án`)**; nút **`Đặt lại câu đã luyện`** (`reset-seen-selected`) ẩn/hiện mượt bằng `0fr → 1fr` + `inert` theo ngữ cảnh; nhãn `"Mẹo phát âm & sử dụng"` giữ nguyên khóa lưu trữ `showSpeakingTip`.
+    - *Bước 3 (Nâng cao):* Tự động bung `#advanced-panel` ở chế độ `wizard`; **Nhóm A là `Nguồn câu hỏi & Hình thức câu`** (`#set-useExpandedBank` / `useExpandedBank` mặc định `true` mở toàn bộ 40.000 câu; tắt để chỉ dùng `curated`/`manual` và tự khóa xám `.is-disabled` các chủ đề/dạng bài chưa có câu hỏi, cùng `dialogueFilter`: tất cả / câu đơn / hội thoại A–B); **`sortByDifficulty`** đặt trong **Nhóm D (`Trật tự câu & đáp án`)**; nút **`Đặt lại câu đã luyện`** (`reset-seen-selected`) ẩn/hiện mượt bằng `0fr → 1fr` + `inert` theo ngữ cảnh; nhãn `"Mẹo phát âm & sử dụng"` giữ nguyên khóa lưu trữ `showSpeakingTip`.
     - Placeholder **CLS skeleton** tĩnh khi đang fetch `manifest.json` và **Sticky Bottom Bar** (`#sticky-launch-bar`) thích ứng theo từng bước wizard.
   - **Test View & Modal:** Compact Quiz Header (`.is-in-quiz`), modal thống kê **bottom-sheet 3 tab** (`topics` / `history` / `backup`, nút `confirm-reset-seen-all` chỉ hiện khi `totalSeen > 0`) có **focus trap** & phím mũi tên, touch target `>= 44px`, `input`/`select` `font-size >= 16px`, `viewport-fit=cover` + `safe-area-inset-*`.
 - **Câu chữ thân thiện người học:** Không lộ mục tiêu/phase biên soạn nội bộ hay thuật ngữ lập trình trên UI học viên; banner `file://` viết dễ hiểu cho người học.
@@ -201,8 +202,8 @@ EnglishGrammar/
 
 Sinh tự động bởi `scripts/build_manifest.py` (**không sửa tay**).
 
-- **10 khóa cấp cao nhất** (giữ nguyên toàn bộ key để tương thích `test_engine.mjs` và runtime): `schemaVersion` (`2`), `version` (`"3.4.0"`), `updatedAt` (`"2026-12-08"`), `phase1Target` (`50`), `targetPerMode` (`500`), `totalQuestions` (`40000`), `modes` (4), `categories` (5), `contexts` (10), `topics` (20).
-  *(Lưu ý: `phase1Target`/`targetPerMode`/`targetCount` chỉ là metadata nội bộ trong `manifest.json`, **không** hiển thị lên UI học viên.)*
+- **Khóa cấp cao nhất** (giữ nguyên toàn bộ key gốc để tương thích `test_engine.mjs` và runtime): `schemaVersion` (`2`), `version` (`"3.4.0"`), `updatedAt`, `phase1Target` (`50`), `targetPerMode` (`500`), `totalQuestions` (`40000`), `coreQuestions` (`280` câu `curated + manual`), `modes` (4), `categories` (5), `contexts` (10), `topics` (20 — mỗi topic có thêm `coreCount` và từng `modes.<mode>.core` chứa thống kê riêng cho `curated + manual`).
+  *(Lưu ý: `phase1Target`/`targetPerMode`/`targetCount`/`core` chỉ là metadata kỹ thuật trong `manifest.json`, **không** lộ thuật ngữ dev lên UI học viên.)*
 - **Cảnh báo quan trọng về đường dẫn `file`:**
   ```json
   "modes": {

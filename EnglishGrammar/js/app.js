@@ -28,6 +28,9 @@ import {
   escapeHtml,
   formatDuration,
   formatNumber,
+  getModeSourceCount,
+  isTopicAvailableForSettings,
+  isModeAvailableForSettings,
   estimateTopicModePool,
   syncSplitPreview,
   renderTopicsByCategory,
@@ -162,6 +165,7 @@ function cacheDom() {
   dom.advActiveBadgeWizard = document.getElementById('adv-active-badge-wizard');
   dom.advToggleHint = document.getElementById('adv-toggle-hint');
   dom.advPanel = document.getElementById('advanced-panel');
+  dom.sourceScopeCollapse = document.getElementById('source-scope-collapse');
   dom.resetSeenCollapse = document.getElementById('reset-seen-collapse');
   dom.resetSeenSelectedLabel = document.getElementById('reset-seen-selected-label');
 
@@ -1514,6 +1518,62 @@ const USER_BASE_KEYS = new Set([
   'showTranslationHint',
 ]);
 
+function reconcileSelectionForBank(settingsObj, manifest, { allowFallback = false } = {}) {
+  if (!manifest || !settingsObj || settingsObj.useExpandedBank !== false) {
+    return {
+      selectedTopics: [...(settingsObj?.selectedTopics || [])],
+      enabledModes: [...(settingsObj?.enabledModes || [])],
+      changed: false,
+    };
+  }
+
+  const rawTopics = Array.isArray(settingsObj.selectedTopics) ? settingsObj.selectedTopics : [];
+  let nextTopics = rawTopics.filter((id) => {
+    const t = state.topicMap.get(id);
+    return t && isTopicAvailableForSettings(t, settingsObj);
+  });
+  if (allowFallback && nextTopics.length === 0) {
+    const ps = state.topicMap.get('present_simple');
+    if (ps && isTopicAvailableForSettings(ps, settingsObj)) {
+      nextTopics = ['present_simple'];
+    } else {
+      const firstAvail = (manifest.topics || []).find((t) =>
+        isTopicAvailableForSettings(t, settingsObj)
+      );
+      nextTopics = firstAvail ? [firstAvail.id] : [];
+    }
+  }
+
+  const probe = { ...settingsObj, selectedTopics: nextTopics };
+  const rawModes = Array.isArray(settingsObj.enabledModes) ? settingsObj.enabledModes : [];
+  let nextModes = MODE_ORDER.filter(
+    (m) => rawModes.includes(m) && isModeAvailableForSettings(m, manifest, probe)
+  );
+  if (allowFallback && nextModes.length === 0) {
+    nextModes = MODE_ORDER.filter((m) => isModeAvailableForSettings(m, manifest, probe));
+  }
+
+  const changed =
+    nextTopics.length !== rawTopics.length ||
+    nextTopics.some((id, i) => id !== rawTopics[i]) ||
+    nextModes.length !== rawModes.length ||
+    nextModes.some((m, i) => m !== rawModes[i]);
+
+  return { selectedTopics: nextTopics, enabledModes: nextModes, changed };
+}
+
+function getEligibleWrongEntries(settings = state.settings) {
+  const wrongEntries = Object.values(state.progress?.wrong || {});
+  const useExpanded = settings?.useExpandedBank !== false;
+  if (useExpanded || !state.manifest) {
+    return wrongEntries.filter((e) => state.topicMap.has(e?.tag));
+  }
+  return wrongEntries.filter((e) => {
+    const t = state.topicMap.get(e?.tag);
+    return t && getModeSourceCount(t.modes?.[e?.type], false) > 0;
+  });
+}
+
 function cloneUserBase(src = state.settings) {
   const s = src || DEFAULT_SETTINGS;
   return {
@@ -1844,6 +1904,10 @@ function countCustomAdvancedSettings(s = state.settings) {
   const tags = [];
   let count = 0;
 
+  if (s.useExpandedBank !== d.useExpandedBank) {
+    count += 1;
+    tags.push(s.useExpandedBank ? 'Kho mở rộng' : 'Bộ câu hỏi gốc');
+  }
   if (s.sortByDifficulty !== d.sortByDifficulty) {
     count += 1;
     tags.push('Dễ → Khó');
@@ -1914,7 +1978,7 @@ function syncAdvancedBadge() {
       const preview = tags.slice(0, 3).join(' · ');
       dom.advToggleHint.textContent = tags.length > 3 ? `${preview} · +${tags.length - 3}` : preview;
     } else {
-      dom.advToggleHint.textContent = 'Hình thức câu · Ngữ cảnh · Thời gian · Gợi ý học';
+      dom.advToggleHint.textContent = 'Nguồn câu hỏi · Hình thức câu · Ngữ cảnh · Thời gian';
     }
   }
   if (dom.stepperAdvDot) {
@@ -2084,7 +2148,10 @@ function syncModeAvailInPlace() {
   if (cards.length !== MODE_ORDER.length) return false;
 
   const enabledSet = new Set(state.settings.enabledModes || []);
-  const selectedTopics = state.settings.selectedTopics || [];
+  const selectedTopics = (state.settings.selectedTopics || []).filter((id) => {
+    const t = state.topicMap.get(id);
+    return t && isTopicAvailableForSettings(t, state.settings);
+  });
   const totalContexts = Array.isArray(state.manifest.contexts)
     ? state.manifest.contexts.length
     : 10;
@@ -2092,35 +2159,49 @@ function syncModeAvailInPlace() {
   cards.forEach((card) => {
     const mode = card.getAttribute('data-mode');
     if (!mode) return;
-    const isEnabled = enabledSet.has(mode);
+    const isAvail = isModeAvailableForSettings(mode, state.manifest, state.settings);
+    const isEnabled = isAvail && enabledSet.has(mode);
+    card.classList.toggle('is-disabled', !isAvail);
     card.classList.toggle('is-selected', isEnabled);
+    if (!isAvail) {
+      card.setAttribute('aria-disabled', 'true');
+    } else {
+      card.removeAttribute('aria-disabled');
+    }
     const cb = card.querySelector('.mode-checkbox');
-    if (cb) cb.checked = isEnabled;
+    if (cb) {
+      cb.disabled = !isAvail;
+      cb.checked = isEnabled;
+    }
 
     let modeAvail = 0;
     let approx = false;
-    for (const tid of selectedTopics) {
-      const t = state.topicMap.get(tid);
-      if (!t) continue;
-      const est = estimateTopicModePool(
-        t.modes?.[mode],
-        state.settings,
-        state.progress,
-        tid,
-        mode,
-        totalContexts
-      );
-      modeAvail += est.count;
-      if (est.isApprox) approx = true;
+    if (isAvail) {
+      for (const tid of selectedTopics) {
+        const t = state.topicMap.get(tid);
+        if (!t) continue;
+        const est = estimateTopicModePool(
+          t.modes?.[mode],
+          state.settings,
+          state.progress,
+          tid,
+          mode,
+          totalContexts
+        );
+        modeAvail += est.count;
+        if (est.isApprox) approx = true;
+      }
     }
 
     const badge = card.querySelector('.mode-avail-badge');
     if (badge) {
-      badge.classList.toggle('is-zero', modeAvail === 0 && selectedTopics.length > 0);
-      badge.textContent =
-        selectedTopics.length === 0
-          ? 'Chọn chủ đề'
-          : `${approx ? '~' : ''}${formatNumber(modeAvail)} câu sẵn sàng`;
+      badge.classList.toggle('is-unavail', !isAvail);
+      badge.classList.toggle('is-zero', isAvail && modeAvail === 0 && selectedTopics.length > 0);
+      badge.textContent = !isAvail
+        ? 'Chưa có câu hỏi'
+        : selectedTopics.length === 0
+        ? 'Chọn chủ đề'
+        : `${approx ? '~' : ''}${formatNumber(modeAvail)} câu sẵn sàng`;
     }
   });
 
@@ -2139,28 +2220,44 @@ function syncTopicSelectionInPlace({ syncSummary = true } = {}) {
 
   dom.topicsContainer.querySelectorAll('.topic-card[data-topic]').forEach((card) => {
     const tid = card.getAttribute('data-topic');
-    const isSelected = selectedSet.has(tid);
+    const topicMeta = state.topicMap.get(tid);
+    const isAvail = !topicMeta || isTopicAvailableForSettings(topicMeta, state.settings);
+    const isSelected = isAvail && selectedSet.has(tid);
+    card.classList.toggle('is-disabled', !isAvail);
     card.classList.toggle('is-selected', isSelected);
+    if (!isAvail) {
+      card.setAttribute('aria-disabled', 'true');
+    } else {
+      card.removeAttribute('aria-disabled');
+    }
     const cb = card.querySelector('.topic-checkbox');
-    if (cb) cb.checked = isSelected;
+    if (cb) {
+      cb.disabled = !isAvail;
+      cb.checked = isSelected;
+    }
   });
 
   const topics = Array.isArray(state.manifest.topics) ? state.manifest.topics : [];
   dom.topicsContainer.querySelectorAll('.topic-category[data-category]').forEach((section) => {
     const catId = section.getAttribute('data-category');
     const catTopics = topics.filter((t) => t.category === catId);
-    const selectedInCat = catTopics.filter((t) => selectedSet.has(t.id)).length;
-    const allSelectedInCat = selectedInCat === catTopics.length && catTopics.length > 0;
+    const availCatTopics = catTopics.filter((t) =>
+      isTopicAvailableForSettings(t, state.settings)
+    );
+    const selectedInCat = availCatTopics.filter((t) => selectedSet.has(t.id)).length;
+    const allSelectedInCat =
+      selectedInCat === availCatTopics.length && availCatTopics.length > 0;
 
     section.classList.toggle('has-selected', selectedInCat > 0);
 
     const pill = section.querySelector('.cat-count-pill');
     if (pill) {
-      pill.textContent = `${selectedInCat}/${catTopics.length}`;
+      pill.textContent = `${selectedInCat}/${availCatTopics.length}`;
       pill.classList.toggle('has-selected', selectedInCat > 0);
     }
     const toggleBtn = section.querySelector('[data-action="toggle-category"]');
     if (toggleBtn) {
+      toggleBtn.disabled = availCatTopics.length === 0;
       toggleBtn.classList.toggle('is-all-selected', allSelectedInCat);
       toggleBtn.removeAttribute('aria-label');
       const fullLabel = toggleBtn.querySelector('.cat-select-label-full');
@@ -2196,10 +2293,20 @@ function syncModeSelectionInPlace() {
   const enabledSet = new Set(state.settings.enabledModes || []);
   cards.forEach((card) => {
     const mode = card.getAttribute('data-mode');
-    const isEnabled = enabledSet.has(mode);
+    const isAvail = isModeAvailableForSettings(mode, state.manifest, state.settings);
+    const isEnabled = isAvail && enabledSet.has(mode);
+    card.classList.toggle('is-disabled', !isAvail);
     card.classList.toggle('is-selected', isEnabled);
+    if (!isAvail) {
+      card.setAttribute('aria-disabled', 'true');
+    } else {
+      card.removeAttribute('aria-disabled');
+    }
     const cb = card.querySelector('.mode-checkbox');
-    if (cb) cb.checked = isEnabled;
+    if (cb) {
+      cb.disabled = !isAvail;
+      cb.checked = isEnabled;
+    }
   });
 
   const summary = computeSetupSummary();
@@ -2232,27 +2339,86 @@ function syncContextPillsInPlace() {
 
 function updateTopicSelection(selectedTopics) {
   const prev = state.settings;
-  state.settings = saveSettings({ selectedTopics });
-  handleManualSettingsMutation(prev, ['selectedTopics']);
-  if (!syncTopicSelectionInPlace()) {
+  const useExpanded = prev.useExpandedBank !== false;
+  let nextTopics = Array.isArray(selectedTopics) ? [...selectedTopics] : [];
+  if (!useExpanded && state.manifest) {
+    nextTopics = nextTopics.filter((id) => {
+      const t = state.topicMap.get(id);
+      return t && isTopicAvailableForSettings(t, prev);
+    });
+  }
+
+  const nextPatch = { selectedTopics: nextTopics };
+  let modesChanged = false;
+  if (!useExpanded && state.manifest) {
+    const probe = { ...prev, selectedTopics: nextTopics };
+    const prevModes = MODE_ORDER.filter((m) => (prev.enabledModes || []).includes(m));
+    const filteredModes = prevModes.filter((m) =>
+      isModeAvailableForSettings(m, state.manifest, probe)
+    );
+    if (
+      filteredModes.length !== prevModes.length ||
+      filteredModes.some((m, i) => m !== prevModes[i])
+    ) {
+      nextPatch.enabledModes = filteredModes;
+      modesChanged = true;
+    }
+  }
+
+  state.settings = saveSettings(nextPatch);
+  handleManualSettingsMutation(prev, Object.keys(nextPatch));
+  if (!syncTopicSelectionInPlace({ syncSummary: !modesChanged })) {
     renderSetup();
+    return;
+  }
+  if (modesChanged) {
+    const summary = computeSetupSummary();
+    syncCountControls(dom.countControls, {
+      settings: state.settings,
+      modeQuotas: summary.modeQuotas,
+      animate: true,
+    });
+    syncSummaryAndLaunch(summary);
   }
 }
 
 function updateSettings(patch, { rebuildCounts = true, fromPreset = false } = {}) {
   const prev = state.settings;
-  state.settings = saveSettings(patch);
+  const bankChanged =
+    Object.prototype.hasOwnProperty.call(patch || {}, 'useExpandedBank') &&
+    patch.useExpandedBank !== prev.useExpandedBank;
+
+  let effectivePatch = { ...(patch || {}) };
+  if (bankChanged && state.manifest) {
+    const candidate = { ...prev, ...effectivePatch };
+    const rec = reconcileSelectionForBank(candidate, state.manifest, {
+      allowFallback: true,
+    });
+    if (rec.changed) {
+      effectivePatch = {
+        ...effectivePatch,
+        selectedTopics: rec.selectedTopics,
+        enabledModes: rec.enabledModes,
+      };
+    }
+  }
+
+  state.settings = saveSettings(effectivePatch);
   if (!fromPreset) {
-    handleManualSettingsMutation(prev, Object.keys(patch || {}));
+    handleManualSettingsMutation(prev, Object.keys(effectivePatch));
   }
   if (!state.manifest) return;
+
+  if (bankChanged) {
+    renderTopicsOnly();
+  }
   const patchedTopics = syncTopicSelectionInPlace({ syncSummary: false });
   if (!patchedTopics) {
     renderSetup();
     return;
   }
   const summary = computeSetupSummary();
-  if (rebuildCounts) {
+  if (rebuildCounts || bankChanged) {
     syncCountControls(dom.countControls, {
       settings: state.settings,
       modeQuotas: summary.modeQuotas,
@@ -2268,6 +2434,21 @@ function updateSettings(patch, { rebuildCounts = true, fromPreset = false } = {}
   syncAdvancedControlStates();
   syncSummaryAndLaunch(summary);
   updateAllScrollFades();
+
+  if (bankChanged && !fromPreset) {
+    const modeCount = MODE_ORDER.filter((m) =>
+      isModeAvailableForSettings(m, state.manifest, state.settings)
+    ).length;
+    const topicCount = state.manifest.topics.filter((t) =>
+      isTopicAvailableForSettings(t, state.settings)
+    ).length;
+    showToast(
+      state.settings.useExpandedBank === false
+        ? 'Đã chuyển sang bộ câu hỏi gốc — chủ đề và dạng bài chưa có câu hỏi đã tạm khóa.'
+        : `Đã bật kho câu hỏi mở rộng — mở đầy đủ ${topicCount} chủ đề và ${modeCount} dạng bài.`,
+      'info'
+    );
+  }
 }
 
 function isItemAnswered(item, rawAnswer) {
@@ -2296,9 +2477,15 @@ function answerForGrader(item, rawAnswer) {
 function computeSetupSummary() {
   const s = state.settings;
   const manifest = state.manifest;
-  const selectedTopics = (s.selectedTopics || []).filter((id) => state.topicMap.has(id));
-  const enabledModes = MODE_ORDER.filter((m) => (s.enabledModes || []).includes(m));
-  const modeQuotas = computeModeQuotas(s);
+  const useExpanded = s.useExpandedBank !== false;
+  const selectedTopics = (s.selectedTopics || []).filter((id) => {
+    const t = state.topicMap.get(id);
+    return t && isTopicAvailableForSettings(t, s);
+  });
+  const enabledModes = MODE_ORDER.filter(
+    (m) => (s.enabledModes || []).includes(m) && isModeAvailableForSettings(m, manifest, s)
+  );
+  const modeQuotas = computeModeQuotas({ ...s, enabledModes });
   const plannedTotal = Object.values(modeQuotas).reduce((a, b) => a + b, 0);
   const totalContexts = Array.isArray(manifest?.contexts) ? manifest.contexts.length : 10;
 
@@ -2314,13 +2501,15 @@ function computeSetupSummary() {
     for (const m of enabledModes) {
       const modeMeta = t.modes?.[m];
       if (!modeMeta || modeMeta.available === false) continue;
+      const modeTotal = getModeSourceCount(modeMeta, useExpanded);
+      if (modeTotal <= 0) continue;
       const est = estimateTopicModePool(modeMeta, s, state.progress, tid, m, totalContexts);
       modeAvail[m] = (modeAvail[m] || 0) + est.count;
       estimatedPool += est.count;
       if (est.isApprox) isApprox = true;
 
       const seenList = state.progress?.seen?.[`${tid}:${m}`] || [];
-      unseenRemaining += Math.max(0, (Number(modeMeta.count) || 0) - seenList.length);
+      unseenRemaining += Math.max(0, modeTotal - seenList.length);
     }
   }
 
@@ -2328,7 +2517,7 @@ function computeSetupSummary() {
   if (selectedTopics.length === 0) {
     errorMsg = 'Hãy chọn ít nhất 1 chủ đề ngữ pháp để bắt đầu.';
   } else if (enabledModes.length === 0) {
-    errorMsg = 'Hãy chọn ít nhất 1 thể loại bài tập (Trắc nghiệm, Sắp xếp, Điền từ, Tìm lỗi).';
+    errorMsg = 'Hãy chọn ít nhất 1 thể loại bài tập đang khả dụng.';
   } else if ((s.difficulties || []).length === 0) {
     errorMsg = 'Hãy chọn ít nhất 1 mức độ khó (Dễ / Vừa / Khó).';
   } else if (plannedTotal === 0) {
@@ -2336,7 +2525,9 @@ function computeSetupSummary() {
   } else if (s.poolStrategy === 'mistakes_only' && estimatedPool === 0) {
     errorMsg = 'Không có câu sai nào thuộc các chủ đề & thể loại đã chọn.';
   } else if (estimatedPool === 0 && !isApprox) {
-    errorMsg = 'Không có câu hỏi khả dụng với bộ lọc hiện tại (thử đổi bộ lọc Hội thoại hoặc Ngữ cảnh).';
+    errorMsg = useExpanded
+      ? 'Không có câu hỏi khả dụng với bộ lọc hiện tại (thử đổi bộ lọc Hội thoại hoặc Ngữ cảnh).'
+      : 'Không có câu hỏi khả dụng trong bộ câu hỏi nền tảng gốc theo bộ lọc hiện tại (thử đổi bộ lọc hoặc bật Kho câu hỏi mở rộng).';
   }
 
   if (
@@ -2478,6 +2669,7 @@ function syncAdvancedControlStates() {
   }
 
   // Timer conditional fields (smooth 0fr <-> 1fr collapse + inert)
+  setCollapseOpen(dom.sourceScopeCollapse, s.useExpandedBank === false);
   setCollapseOpen(dom.timerTotalWrap, s.timerMode === 'total');
   setCollapseOpen(dom.timerPerQWrap, s.timerMode === 'per_question');
   setCollapseOpen(dom.timerAutoWrap, s.timerMode !== 'none');
@@ -2551,9 +2743,23 @@ function applyPreset(presetName) {
 
   // Toggle-off: clicking the already-active preset restores userBase cleanly
   if (state.activePreset === presetName) {
-    const restored = cloneUserBase(state.userBase || state.settings);
+    const rawRestored = cloneUserBase(state.userBase || state.settings);
+    const restoredWithBank = {
+      ...rawRestored,
+      useExpandedBank: state.settings.useExpandedBank,
+    };
+    const rec = reconcileSelectionForBank(restoredWithBank, state.manifest, {
+      allowFallback: true,
+    });
+    const finalRestored = rec.changed
+      ? {
+          ...rawRestored,
+          selectedTopics: rec.selectedTopics,
+          enabledModes: rec.enabledModes,
+        }
+      : rawRestored;
     state.activePreset = null;
-    updateSettings(restored, { fromPreset: true });
+    updateSettings(finalRestored, { fromPreset: true });
     showToast('Đã tắt cấu hình nhanh — khôi phục lựa chọn trước đó.', 'info');
     return;
   }
@@ -2561,9 +2767,14 @@ function applyPreset(presetName) {
   // Validate mistakes availability BEFORE touching userBase or activePreset
   let wrongEntries = null;
   if (presetName === 'mistakes') {
-    wrongEntries = Object.values(state.progress?.wrong || {});
-    if (wrongEntries.length === 0) {
+    const allWrong = Object.values(state.progress?.wrong || {});
+    if (allWrong.length === 0) {
       showToast('Chưa có câu sai nào — hoàn thành 1 bài luyện tập trước nhé.', 'warn');
+      return;
+    }
+    wrongEntries = getEligibleWrongEntries(state.settings);
+    if (wrongEntries.length === 0) {
+      showToast('Chưa có câu sai nào trong bộ câu hỏi nền tảng gốc.', 'warn');
       return;
     }
   }
@@ -2574,14 +2785,29 @@ function applyPreset(presetName) {
   }
 
   const base = cloneUserBase(state.userBase);
-  const allTopicIds = state.manifest.topics.map((t) => t.id);
-  const fallbackTopic = state.topicMap.has('present_simple')
-    ? ['present_simple']
-    : allTopicIds.slice(0, 1);
-  const validBaseTopics = (base.selectedTopics || []).filter((id) => state.topicMap.has(id));
+  const availTopicIds = state.manifest.topics
+    .filter((t) => isTopicAvailableForSettings(t, state.settings))
+    .map((t) => t.id);
+  const availTopicSet = new Set(availTopicIds);
+  const psTopic = state.topicMap.get('present_simple');
+  const fallbackTopic =
+    psTopic && isTopicAvailableForSettings(psTopic, state.settings)
+      ? ['present_simple']
+      : availTopicIds.slice(0, 1);
+  const validBaseTopics = (base.selectedTopics || []).filter((id) => availTopicSet.has(id));
   const baseTopics = validBaseTopics.length > 0 ? validBaseTopics : fallbackTopic;
-  const validBaseModes = MODE_ORDER.filter((m) => (base.enabledModes || []).includes(m));
-  const baseModes = validBaseModes.length > 0 ? validBaseModes : ['mc', 'order'];
+
+  const availModesFor = (topicIds) =>
+    MODE_ORDER.filter((m) =>
+      isModeAvailableForSettings(m, state.manifest, {
+        ...state.settings,
+        selectedTopics: topicIds,
+      })
+    );
+  const availBaseModes = availModesFor(baseTopics);
+  const validBaseModes = availBaseModes.filter((m) => (base.enabledModes || []).includes(m));
+  const baseModes =
+    validBaseModes.length > 0 ? validBaseModes : availBaseModes.slice(0, 2);
 
   let nextPatch = null;
   let toastMsg = '';
@@ -2611,10 +2837,12 @@ function applyPreset(presetName) {
     };
     toastMsg = `Đã áp dụng Chuẩn: 20 câu · ${nextPatch.selectedTopics.length} chủ đề · ${nextPatch.enabledModes.length} dạng · chấm khi nộp.`;
   } else if (presetName === 'comprehensive') {
+    const compModes = availModesFor(availTopicIds);
+    const compTotal = compModes.length * 10;
     nextPatch = {
       ...base,
-      selectedTopics: [...allTopicIds],
-      enabledModes: [...MODE_ORDER],
+      selectedTopics: [...availTopicIds],
+      enabledModes: [...compModes],
       countMode: 'per_mode',
       perModeCounts: { mc: 10, order: 10, fill: 10, error: 10 },
       topicDistribution: 'balanced',
@@ -2622,12 +2850,13 @@ function applyPreset(presetName) {
       feedbackMode: 'exam',
       timerMode: 'none',
     };
-    toastMsg = `Đã áp dụng Tổng ôn: 40 câu · ${nextPatch.selectedTopics.length} chủ đề · ${nextPatch.enabledModes.length} dạng (10 câu/dạng).`;
+    toastMsg = `Đã áp dụng Tổng ôn: ${compTotal} câu · ${nextPatch.selectedTopics.length} chủ đề · ${nextPatch.enabledModes.length} dạng (10 câu/dạng).`;
   } else if (presetName === 'mock_exam') {
+    const mockModes = availModesFor(baseTopics);
     nextPatch = {
       ...base,
       selectedTopics: [...baseTopics],
-      enabledModes: [...MODE_ORDER],
+      enabledModes: [...mockModes],
       countMode: 'total',
       totalCount: 30,
       poolStrategy: 'unseen_first',
@@ -2641,10 +2870,15 @@ function applyPreset(presetName) {
     };
     toastMsg = `Đã áp dụng Thi thử: 30 câu / 15 phút · ${nextPatch.selectedTopics.length} chủ đề · ${nextPatch.enabledModes.length} dạng.`;
   } else if (presetName === 'mistakes') {
-    const wTopics = [...new Set(wrongEntries.map((e) => e.tag).filter((t) => state.topicMap.has(t)))];
-    const wModes = MODE_ORDER.filter((m) => wrongEntries.some((e) => e.type === m));
-    const targetTopics = wTopics.length > 0 ? wTopics : [...allTopicIds];
-    const targetModes = wModes.length > 0 ? wModes : [...MODE_ORDER];
+    const wTopics = [
+      ...new Set(wrongEntries.map((e) => e.tag).filter((t) => availTopicSet.has(t))),
+    ];
+    const targetTopics = wTopics.length > 0 ? wTopics : [...availTopicIds];
+    const availTargetModes = availModesFor(targetTopics);
+    const wModes = availTargetModes.filter((m) =>
+      wrongEntries.some((e) => e.type === m && targetTopics.includes(e.tag))
+    );
+    const targetModes = wModes.length > 0 ? wModes : availTargetModes;
     const mistakeTotal = Math.max(1, Math.min(40, wrongEntries.length));
     nextPatch = {
       ...base,
@@ -2854,24 +3088,37 @@ async function startQuizWithConfig(customConfig = null, customItems = null) {
         dialogueFilter: 'all',
         poolStrategy: 'all',
         topicDistribution: 'random',
+        useExpandedBank: true,
       },
       progress: state.progress,
     });
   } else {
-    const validTopics = (cfg.selectedTopics || []).filter((id) => state.topicMap.has(id));
-    const validModes = MODE_ORDER.filter((m) => (cfg.enabledModes || []).includes(m));
+    const validTopics = (cfg.selectedTopics || []).filter((id) => {
+      const t = state.topicMap.get(id);
+      return t && isTopicAvailableForSettings(t, cfg);
+    });
+    const probeCfg = { ...cfg, selectedTopics: validTopics };
+    const validModes = MODE_ORDER.filter(
+      (m) => (cfg.enabledModes || []).includes(m) && isModeAvailableForSettings(m, state.manifest, probeCfg)
+    );
     if (validTopics.length === 0 || validModes.length === 0) {
-      showToast('Vui lòng chọn ít nhất 1 chủ đề và 1 thể loại bài tập.', 'error');
+      showToast('Vui lòng chọn ít nhất 1 chủ đề và 1 thể loại bài tập đang khả dụng.', 'error');
       return;
     }
 
     try {
       setLoading(true, 'Đang tải bài tập đã chọn...');
-      const pools = await loadPools(state.manifest, validTopics, validModes, ({ loaded, total }) => {
-        if (dom.loadingText) {
-          dom.loadingText.textContent = `Đang tải kho bài tập (${loaded}/${total})...`;
-        }
-      });
+      const pools = await loadPools(
+        state.manifest,
+        validTopics,
+        validModes,
+        ({ loaded, total }) => {
+          if (dom.loadingText) {
+            dom.loadingText.textContent = `Đang tải kho bài tập (${loaded}/${total})...`;
+          }
+        },
+        { useExpandedBank: cfg.useExpandedBank !== false }
+      );
       state.progress = loadProgress();
       built = buildQuiz({
         pools,
@@ -3444,14 +3691,32 @@ function requestExitQuiz() {
 }
 
 function launchMistakesPractice() {
-  const wrongEntries = Object.values(state.progress?.wrong || {});
-  if (wrongEntries.length === 0) {
+  const allWrong = Object.values(state.progress?.wrong || {});
+  if (allWrong.length === 0) {
     showToast('Chưa có câu sai nào — bạn đang làm rất tốt!', 'info');
     return;
   }
+  const wrongEntries = getEligibleWrongEntries(state.settings);
+  if (wrongEntries.length === 0) {
+    showToast('Chưa có câu sai nào trong bộ câu hỏi nền tảng gốc.', 'warn');
+    return;
+  }
   closeStatsModal({ restoreFocus: false });
-  const wTopics = [...new Set(wrongEntries.map((e) => e.tag).filter((t) => state.topicMap.has(t)))];
-  const wModes = MODE_ORDER.filter((m) => wrongEntries.some((e) => e.type === m));
+  const wTopics = [
+    ...new Set(
+      wrongEntries.map((e) => e.tag).filter((t) => {
+        const tm = state.topicMap.get(t);
+        return tm && isTopicAvailableForSettings(tm, state.settings);
+      })
+    ),
+  ];
+  const wModes = MODE_ORDER.filter(
+    (m) =>
+      isModeAvailableForSettings(m, state.manifest, {
+        ...state.settings,
+        selectedTopics: wTopics,
+      }) && wrongEntries.some((e) => e.type === m)
+  );
   const mistakeConfig = {
     ...state.settings,
     selectedTopics: wTopics,
@@ -3467,9 +3732,14 @@ function launchMistakesPractice() {
 }
 
 function startMistakesPracticeNow() {
-  const wrongEntries = Object.values(state.progress?.wrong || {});
-  if (wrongEntries.length === 0) {
+  const allWrong = Object.values(state.progress?.wrong || {});
+  if (allWrong.length === 0) {
     showToast('Chưa có câu sai nào — bạn đang làm rất tốt!', 'info');
+    return;
+  }
+  const wrongEntries = getEligibleWrongEntries(state.settings);
+  if (wrongEntries.length === 0) {
+    showToast('Chưa có câu sai nào trong bộ câu hỏi nền tảng gốc.', 'warn');
     return;
   }
   if (state.view === 'test' && !state.isGraded) {
@@ -3512,7 +3782,20 @@ function handleImportFile(file) {
   reader.onload = () => {
     try {
       const restored = importBackup(String(reader.result || ''));
-      state.settings = restored.settings;
+      let importedSettings = restored.settings;
+      if (state.manifest) {
+        const rec = reconcileSelectionForBank(importedSettings, state.manifest, {
+          allowFallback: true,
+        });
+        if (rec.changed) {
+          importedSettings = saveSettings({
+            ...importedSettings,
+            selectedTopics: rec.selectedTopics,
+            enabledModes: rec.enabledModes,
+          });
+        }
+      }
+      state.settings = importedSettings;
       state.activePreset = null;
       captureUserBase(state.settings);
       state.progress = restored.progress;
@@ -3680,7 +3963,11 @@ function bindEvents() {
       }
       case 'select-all-topics':
         if (state.manifest) {
-          updateTopicSelection(state.manifest.topics.map((t) => t.id));
+          updateTopicSelection(
+            state.manifest.topics
+              .filter((t) => isTopicAvailableForSettings(t, state.settings))
+              .map((t) => t.id)
+          );
         }
         break;
       case 'clear-all-topics':
@@ -3689,7 +3976,10 @@ function bindEvents() {
       case 'select-tenses-topics':
         if (state.manifest) {
           const tenses = state.manifest.topics
-            .filter((t) => t.category === 'tenses')
+            .filter(
+              (t) =>
+                t.category === 'tenses' && isTopicAvailableForSettings(t, state.settings)
+            )
             .map((t) => t.id);
           updateTopicSelection(tenses);
         }
@@ -3698,12 +3988,18 @@ function bindEvents() {
         if (!state.manifest) break;
         const weak = state.manifest.topics
           .filter((t) => {
+            if (!isTopicAvailableForSettings(t, state.settings)) return false;
             const st = state.progress?.topicStats?.[t.id];
             return st && st.total > 0 && st.correct / st.total < 0.75;
           })
           .map((t) => t.id);
         if (weak.length === 0) {
-          showToast('Chưa có chủ đề yếu (<75% đúng). Làm thêm bài để nhận gợi ý nhé.', 'info');
+          showToast(
+            state.settings.useExpandedBank === false
+              ? 'Chưa có chủ đề yếu (<75% đúng) trong bộ câu hỏi nền tảng gốc.'
+              : 'Chưa có chủ đề yếu (<75% đúng). Làm thêm bài để nhận gợi ý nhé.',
+            'info'
+          );
         } else {
           updateTopicSelection(weak);
           showToast(`Đã chọn ${weak.length} chủ đề cần cải thiện.`, 'success');
@@ -3714,8 +4010,9 @@ function bindEvents() {
         if (!state.manifest) break;
         const catId = target.getAttribute('data-category');
         const catTopics = state.manifest.topics
-          .filter((t) => t.category === catId)
+          .filter((t) => t.category === catId && isTopicAvailableForSettings(t, state.settings))
           .map((t) => t.id);
+        if (catTopics.length === 0) break;
         const cur = new Set(state.settings.selectedTopics || []);
         const allIn = catTopics.every((id) => cur.has(id));
         if (allIn) {
@@ -4089,6 +4386,15 @@ function bindEvents() {
     const action = el.getAttribute('data-action');
     if (action === 'toggle-topic') {
       const tid = el.getAttribute('data-topic');
+      const topicMeta = state.topicMap.get(tid);
+      if (
+        el.disabled ||
+        !topicMeta ||
+        !isTopicAvailableForSettings(topicMeta, state.settings)
+      ) {
+        if ('checked' in el) el.checked = false;
+        return;
+      }
       const cur = new Set(state.settings.selectedTopics || []);
       if (el.checked) cur.add(tid);
       else cur.delete(tid);
@@ -4098,6 +4404,13 @@ function bindEvents() {
 
     if (action === 'toggle-mode') {
       const m = el.getAttribute('data-mode');
+      if (
+        el.disabled ||
+        (state.manifest && !isModeAvailableForSettings(m, state.manifest, state.settings))
+      ) {
+        if ('checked' in el) el.checked = false;
+        return;
+      }
       const cur = new Set(state.settings.enabledModes || []);
       if (el.checked) cur.add(m);
       else cur.delete(m);
@@ -4521,6 +4834,14 @@ async function init() {
             : manifest.topics?.[0]
             ? [manifest.topics[0].id]
             : [],
+      });
+    }
+
+    const rec = reconcileSelectionForBank(state.settings, manifest, { allowFallback: true });
+    if (rec.changed) {
+      state.settings = saveSettings({
+        selectedTopics: rec.selectedTopics,
+        enabledModes: rec.enabledModes,
       });
     }
 

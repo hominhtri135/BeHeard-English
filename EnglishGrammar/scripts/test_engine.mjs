@@ -159,6 +159,15 @@ await suite('1. db-loader (real manifest + lazy loading + caching + legacy)', as
       summedQuestions,
       `Expected manifest.totalQuestions (${manifest.totalQuestions}) to equal summed mode counts (${summedQuestions})`
     );
+    assert.equal(manifest.coreQuestions, 280, 'Expected 280 curated+manual coreQuestions in manifest');
+    const psManifest = manifest.topics.find((t) => t.id === 'present_simple');
+    assert.equal(psManifest.coreCount, 20, 'present_simple should have 20 core items');
+    assert.equal(psManifest.modes.mc.core.count, 10);
+    assert.equal(psManifest.modes.order.core.count, 10);
+    assert.equal(psManifest.modes.fill.core.count, 0);
+    assert.equal(psManifest.modes.error.core.count, 0);
+    const pacManifest = manifest.topics.find((t) => t.id === 'past_cont');
+    assert.equal(pacManifest.coreCount, 0, 'Added tenses should have 0 core items');
   });
 
   await test('buildRelativeFileUrl avoids double data/ prefix and leading slash', () => {
@@ -237,6 +246,23 @@ await suite('1. db-loader (real manifest + lazy loading + caching + legacy)', as
       () => badLoader.loadPools(manifest, ['present_simple'], ['mc']),
       /HTTP 404/
     );
+  });
+
+  await test('loadPools skips empty 0-core modes and topics when options.useExpandedBank is false', async () => {
+    const coreLog = [];
+    const coreLoader = createDbLoader(createFsFetch(APP_ROOT, coreLog));
+    const pools = await coreLoader.loadPools(
+      manifest,
+      ['present_simple', 'past_cont'],
+      ['mc', 'fill'],
+      null,
+      { useExpandedBank: false }
+    );
+    assert.equal(coreLog.length, 1, 'Should only fetch present_simple:mc (skip fill and past_cont)');
+    assert.match(coreLog[0].url, /^\.\/data\/topics\/present_simple\/mc\.json(\?|$)/);
+    assert.ok(Array.isArray(pools['present_simple:mc']));
+    assert.equal(pools['present_simple:fill'], undefined);
+    assert.equal(pools['past_cont:mc'], undefined);
   });
 
   await test('normalizeItem supports legacy order q: "a / b / c" and numeric mc.a', () => {
@@ -1008,6 +1034,70 @@ await suite('2. quiz-engine (unlimited topics, quotas, filters, distributions, u
     assert.equal(noModes.actualTotal, 0);
     assert.equal(noModes.warnings.length, 1);
   });
+
+  await test('useExpandedBank=false returns ONLY curated/manual items and returns 0 for empty core modes/topics', () => {
+    const coreReal = buildQuiz({
+      pools: allPools,
+      config: {
+        selectedTopics: ['present_simple', 'past_cont'],
+        enabledModes: ['mc', 'order', 'fill', 'error'],
+        countMode: 'per_mode',
+        perModeCounts: { mc: 30, order: 30, fill: 10, error: 10 },
+        poolStrategy: 'all',
+        useExpandedBank: false,
+      },
+      rng: mulberry32(1101),
+    });
+    assert.equal(coreReal.actualTotal, 20, 'Should yield 10 curated mc + 10 curated order items');
+    assert.ok(
+      coreReal.items.every(
+        (it) =>
+          (it.source === 'curated' || it.source === 'manual') &&
+          it.tag === 'present_simple' &&
+          (it.type === 'mc' || it.type === 'order')
+      ),
+      'Every returned item when useExpandedBank=false must be curated or manual'
+    );
+
+    const mockMixedPool = {
+      'present_simple:mc': [
+        { id: 'c1', type: 'mc', tag: 'present_simple', difficulty: 'easy', context: 'daily_life', source: 'curated', q: 'C ____.', opts: ['a', 'b', 'c', 'd'], a: 'A' },
+        { id: 'm1', type: 'mc', tag: 'present_simple', difficulty: 'medium', context: 'daily_life', source: 'manual', q: 'M ____.', opts: ['a', 'b', 'c', 'd'], a: 'B' },
+        { id: 'a1', type: 'mc', tag: 'present_simple', difficulty: 'easy', context: 'daily_life', source: 'authored', q: 'A ____.', opts: ['a', 'b', 'c', 'd'], a: 'C' },
+      ],
+    };
+    const coreMock = buildQuiz({
+      pools: mockMixedPool,
+      config: {
+        selectedTopics: ['present_simple'],
+        enabledModes: ['mc'],
+        countMode: 'per_mode',
+        perModeCounts: { mc: 10 },
+        poolStrategy: 'all',
+        useExpandedBank: false,
+      },
+      rng: mulberry32(1102),
+    });
+    assert.deepEqual(
+      coreMock.items.map((it) => it.id).sort(),
+      ['c1', 'm1'],
+      'Mock pool must retain BOTH curated and manual items and exclude authored items'
+    );
+
+    const expandedMock = buildQuiz({
+      pools: mockMixedPool,
+      config: {
+        selectedTopics: ['present_simple'],
+        enabledModes: ['mc'],
+        countMode: 'per_mode',
+        perModeCounts: { mc: 10 },
+        poolStrategy: 'all',
+        useExpandedBank: true,
+      },
+      rng: mulberry32(1103),
+    });
+    assert.equal(expandedMock.actualTotal, 3, 'Expanded mode must include curated, manual, and authored');
+  });
 });
 
 /* ==================== 3. GRADER ==================== */
@@ -1309,6 +1399,7 @@ await suite('4. storage (settings, backup round-trip, malformed rejection, scope
 
     const initial = store.loadSettings();
     assert.deepEqual(initial, cloneDefaultSettings());
+    assert.equal(initial.useExpandedBank, true);
 
     // Partial update merges with current + clamps out-of-range numbers + drops invalid modes
     const saved = store.saveSettings({
@@ -1321,6 +1412,7 @@ await suite('4. storage (settings, backup round-trip, malformed rejection, scope
       timerMinutes: 25,
       passScore: 5, // clamps to 10
       showSpeakingTip: false,
+      useExpandedBank: false,
     });
 
     assert.equal(saved.selectedTopics.length, ALL_TOPIC_IDS.length);
@@ -1333,6 +1425,7 @@ await suite('4. storage (settings, backup round-trip, malformed rejection, scope
     assert.equal(saved.timerMinutes, 25);
     assert.equal(saved.passScore, 10);
     assert.equal(saved.showSpeakingTip, false);
+    assert.equal(saved.useExpandedBank, false);
 
     // Reload from same adapter verifies persistence
     const reloaded = createStorage(adapter).loadSettings();
