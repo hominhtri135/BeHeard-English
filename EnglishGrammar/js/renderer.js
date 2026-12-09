@@ -1939,42 +1939,87 @@ function getEncouragementVi(percent, passed) {
   return 'Đừng nản nhé! Xem kỹ giải thích rồi làm lại các câu sai để nắm chắc hơn.';
 }
 
-function buildBreakdownTableHtml(entries, renderLabelHtml, passScore) {
-  if (entries.length === 0) return '<p class="muted">Không có dữ liệu.</p>';
-  const rows = entries
+function buildBreakdownListHtml(entries, getItemMeta, passScore) {
+  if (entries.length === 0) return '<p class="bd-empty muted">Không có dữ liệu.</p>';
+  const safePass = Math.max(0, Math.min(100, Number(passScore) || 80));
+
+  const items = entries
     .map(([key, st]) => {
-      const pct = st.total === 0 ? 0 : st.percent;
-      let rowCls = '';
-      if (pct < 40) rowCls = 'row-danger';
-      else if (pct < 60) rowCls = 'row-warn';
-      else if (pct >= passScore) rowCls = 'row-pass';
+      const total = Number(st.total) || 0;
+      const correct = Number(st.correct) || 0;
+      const pct = total === 0 ? 0 : Math.max(0, Math.min(100, Number(st.percent) || 0));
+
+      let statusCls = 'is-danger';
+      if (pct >= safePass && total > 0) statusCls = 'is-pass';
+      else if (pct >= 40) statusCls = 'is-warn';
+
+      let hintText;
+      if (pct === 100 && total > 0) {
+        hintText = 'Hoàn hảo · Đạt chuẩn';
+      } else if (pct >= safePass && total > 0) {
+        hintText = `Đạt chuẩn (≥ ${safePass}%)`;
+      } else {
+        const needed = Math.max(1, Math.ceil((safePass * total) / 100) - correct);
+        hintText = `Cần thêm ${needed} câu đúng để đạt ${safePass}%`;
+      }
+
+      const meta = getItemMeta(key, st);
 
       return `
-        <tr class="${rowCls}">
-          <td class="bd-name">${renderLabelHtml(key)}</td>
-          <td class="bd-score">${st.correct}/${st.total}</td>
-          <td class="bd-bar-cell">
-            <div class="bd-bar"><div class="bd-bar-fill" style="width:${pct}%"></div></div>
-          </td>
-          <td class="bd-pct"><strong>${pct}%</strong></td>
-        </tr>
+        <li class="bd-item ${statusCls}">
+          <div class="bd-item-top">
+            <div class="bd-item-info">
+              <span class="bd-item-icon" aria-hidden="true">${meta.iconHtml}</span>
+              <div class="bd-item-titles">
+                <strong>${escapeHtml(meta.title)}</strong>
+                <small>${escapeHtml(meta.subtitle)}</small>
+              </div>
+            </div>
+            <div class="bd-item-right">
+              <span class="bd-item-frac">${correct}/${total}</span>
+              <span class="bd-item-pct">${pct}%</span>
+            </div>
+          </div>
+          <div class="bd-meter-track">
+            <div class="bd-meter-clip"><div class="bd-meter-fill" style="width:${pct}%"></div></div>
+            <span class="bd-meter-target" style="left:${safePass}%" title="Mục tiêu đạt chuẩn ${safePass}%" aria-hidden="true"></span>
+          </div>
+          <div class="bd-item-foot">
+            <span class="bd-item-hint">${escapeHtml(hintText)}</span>
+            <span class="bd-item-goal">Mục tiêu ${safePass}%</span>
+          </div>
+        </li>
       `;
     })
     .join('');
 
+  return `<ul class="bd-list">${items}</ul>`;
+}
+
+function buildBreakdownCardHtml({ title, headIconName, entries, getItemMeta, passScore }) {
+  const safePass = Math.max(0, Math.min(100, Number(passScore) || 80));
+  const passedCount = entries.filter(
+    ([, st]) => st.total > 0 && st.percent >= safePass
+  ).length;
+  let summaryCls = 'is-none';
+  if (entries.length > 0 && passedCount === entries.length) summaryCls = 'is-all-pass';
+  else if (passedCount > 0) summaryCls = 'is-partial';
+
+  const summaryHtml =
+    entries.length > 0
+      ? `<span class="bd-head-summary ${summaryCls}">${passedCount}/${entries.length} đạt chuẩn</span>`
+      : '';
+
   return `
-    <div class="table-scroll">
-      <table class="breakdown-table">
-        <thead>
-          <tr>
-            <th class="bd-col-name">Mục</th>
-            <th class="bd-col-score">Đúng</th>
-            <th class="bd-col-bar">Tỉ lệ</th>
-            <th class="bd-col-pct">%</th>
-          </tr>
-        </thead>
-        <tbody>${rows}</tbody>
-      </table>
+    <div class="breakdown-card">
+      <div class="bd-card-head">
+        <div class="bd-head-title">
+          <span class="bd-head-icon" aria-hidden="true">${icon(headIconName, { size: 15 })}</span>
+          <h3>${escapeHtml(title)}</h3>
+        </div>
+        ${summaryHtml}
+      </div>
+      ${buildBreakdownListHtml(entries, getItemMeta, safePass)}
     </div>
   `;
 }
@@ -1999,59 +2044,86 @@ export function renderScorePanel(container, { grade, durationSec, passScore, cyc
     ? `${icon('trophy', { size: 15 })}<span>Đạt chuẩn (≥ ${passScore}%)</span>`
     : `${icon('target', { size: 15 })}<span>Chưa đạt chuẩn (${passScore}%)</span>`;
 
+  const scoreActionsHtml =
+    retryCount > 0
+      ? `
+        <div class="score-actions has-retry">
+          <button type="button" class="btn btn-gold score-act-primary" data-action="retry-wrong">${icon('target', { size: 17 })}<span>Làm lại câu sai (${retryCount})</span></button>
+          <button type="button" class="btn btn-score-soft score-act-secondary" data-action="new-same-config">${icon('refresh-cw', { size: 16 })}<span>Đề mới tương tự</span></button>
+          <button type="button" class="btn btn-score-ghost score-act-tertiary" data-action="back-to-setup">${icon('sliders-horizontal', { size: 16 })}<span>Tùy chỉnh lại</span></button>
+        </div>
+      `
+      : `
+        <div class="score-actions is-perfect">
+          <button type="button" class="btn btn-gold score-act-primary" data-action="new-same-config">${icon('refresh-cw', { size: 17 })}<span>Đề mới tương tự</span></button>
+          <button type="button" class="btn btn-score-ghost score-act-tertiary" data-action="back-to-setup">${icon('sliders-horizontal', { size: 16 })}<span>Tùy chỉnh lại</span></button>
+        </div>
+      `;
+
+  const topicBreakdownHtml = buildBreakdownCardHtml({
+    title: 'Kết quả theo chủ đề',
+    headIconName: 'book-open',
+    entries: topicEntries,
+    passScore,
+    getItemMeta: (tid, st) => {
+      const t = topicMap.get(tid);
+      return {
+        iconHtml: topicIcon(tid, { size: 15 }),
+        title: t ? t.nameVi : tid,
+        subtitle: t ? t.name : `${st.total} câu đã luyện`,
+      };
+    },
+  });
+
+  const modeBreakdownHtml = buildBreakdownCardHtml({
+    title: 'Kết quả theo thể loại',
+    headIconName: 'layout-grid',
+    entries: modeEntries,
+    passScore,
+    getItemMeta: (mid, st) => {
+      const m = MODE_META_VI[mid];
+      return {
+        iconHtml: modeIcon(mid, { size: 15 }),
+        title: m ? m.label : mid,
+        subtitle: `${st.total} câu đã luyện`,
+      };
+    },
+  });
+
   const panel = htmlToElement(`
     <div class="score-wrapper">
       <div class="score-hero ${passed ? 'is-pass' : 'is-fail'}">
         <div class="score-status-pill">${statusPillHtml}</div>
         <h2 class="score-heading">Hoàn thành bài luyện tập</h2>
         <div class="score-percent-big">${grade.percent}%</div>
-        <div class="score-metrics-row">
-          <span class="score-metric">${icon('check-circle-2', { size: 16 })}<span>Đúng: <strong>${grade.correct}/${grade.total}</strong></span></span>
-          <span class="score-metric">${icon('x-circle', { size: 16 })}<span>Sai: <strong>${grade.wrong}</strong></span></span>
-          <span class="score-metric">${icon('circle-dashed', { size: 16 })}<span>Bỏ trống: <strong>${grade.unanswered}</strong></span></span>
-          <span class="score-metric">${icon('timer', { size: 16 })}<span>Thời gian: <strong>${escapeHtml(formatDuration(durationSec))}</strong></span></span>
+        <div class="score-kpi-strip">
+          <div class="score-kpi-tile">
+            <span class="score-kpi-head">${icon('check-circle-2', { size: 14 })}<span>Đúng</span></span>
+            <strong class="score-kpi-val ${grade.correct > 0 ? 'is-ok' : ''}">${grade.correct}/${grade.total}</strong>
+          </div>
+          <div class="score-kpi-tile">
+            <span class="score-kpi-head">${icon('x-circle', { size: 14 })}<span>Sai</span></span>
+            <strong class="score-kpi-val ${grade.wrong > 0 ? 'is-bad' : ''}">${grade.wrong}</strong>
+          </div>
+          <div class="score-kpi-tile">
+            <span class="score-kpi-head">${icon('circle-dashed', { size: 14 })}<span>Bỏ trống</span></span>
+            <strong class="score-kpi-val">${grade.unanswered}</strong>
+          </div>
+          <div class="score-kpi-tile">
+            <span class="score-kpi-head">${icon('timer', { size: 14 })}<span>Thời gian</span></span>
+            <strong class="score-kpi-val is-time">${escapeHtml(formatDuration(durationSec))}</strong>
+          </div>
         </div>
         <p class="score-encouragement">${escapeHtml(getEncouragementVi(grade.percent, passed))}</p>
       </div>
 
       ${cycledHtml}
 
-      <div class="score-actions">
-        ${
-          retryCount > 0
-            ? `<button type="button" class="btn btn-retry-wrong" data-action="retry-wrong">${icon('target', { size: 17 })}<span>Làm lại câu sai (${retryCount})</span></button>`
-            : ''
-        }
-        <button type="button" class="btn btn-gold" data-action="new-same-config">${icon('refresh-cw', { size: 17 })}<span>Đề mới tương tự</span></button>
-        <button type="button" class="btn btn-outline-primary" data-action="back-to-setup">${icon('sliders-horizontal', { size: 17 })}<span>Quay về tùy chỉnh</span></button>
-      </div>
+      ${scoreActionsHtml}
 
       <div class="breakdown-grid">
-        <div class="breakdown-card">
-          <h3>${icon('book-open', { size: 16 })}<span>Kết quả theo chủ đề</span></h3>
-          ${buildBreakdownTableHtml(
-            topicEntries,
-            (tid) => {
-              const t = topicMap.get(tid);
-              if (!t) {
-                return `<span class="bd-label">${topicIcon(tid, { size: 14 })}<span>${escapeHtml(tid)}</span></span>`;
-              }
-              return `<span class="bd-label">${topicIcon(tid, { size: 14 })}<span class="bd-label-stack"><strong>${escapeHtml(t.nameVi)}</strong><small>${escapeHtml(t.name)}</small></span></span>`;
-            },
-            passScore
-          )}
-        </div>
-        <div class="breakdown-card">
-          <h3>${icon('layout-grid', { size: 16 })}<span>Kết quả theo thể loại</span></h3>
-          ${buildBreakdownTableHtml(
-            modeEntries,
-            (mid) => {
-              const m = MODE_META_VI[mid];
-              return `<span class="bd-label">${modeIcon(mid, { size: 14 })}<span>${escapeHtml(m ? m.label : mid)}</span></span>`;
-            },
-            passScore
-          )}
-        </div>
+        ${topicBreakdownHtml}
+        ${modeBreakdownHtml}
       </div>
 
       <div class="review-tabs" role="tablist" aria-label="Lọc câu hỏi xem lại">
