@@ -181,7 +181,7 @@ EnglishGrammar/
 - **Tách biệt favicon tab trình duyệt PA 3 & logo in-app đầy đủ:**
   - Toàn bộ icon giao diện dùng inline Lucide SVG từ `js/icons.js` (không CDN ngoài).
   - Bảo toàn **`assets/logo.svg`** đầy đủ nhận diện `Be Heard` cho hiển thị trong app (`.brand-emblem-img`).
-  - Tách riêng bộ **favicon tab trình duyệt PA 3 thuần vector** tối giản (`assets/favicon.svg`, `assets/favicon.ico`, `assets/favicon-16x16.png`, `assets/favicon-32x32.png` — 3 chấm `#558be5` / `#003fc0` / `#011083` + dải vàng đáy `#FFD700` trong khung bo góc viền `#031383`).
+  - Tách riêng bộ **favicon tab trình duyệt thuần vector `BH` monogram** tối giản (`assets/favicon.svg`, `assets/favicon.ico`, `assets/favicon-16x16.png`, `assets/favicon-32x32.png` — chữ `BH` trắng thuần `<path>` không dùng `<text>` trên nền gradient `#031383 → #162aa6`, viền sáng mảnh `#5b7ef0` tách tab tối và dải vàng đáy `#FFD700`).
   - Bộ PWA/OG: `assets/apple-touch-icon.png`, `assets/icon-192.png`, `assets/icon-512.png` (`purpose: "any"`), `assets/icon-maskable-192.png`, `assets/icon-maskable-512.png` (`purpose: "maskable"`, vùng an toàn tròn `80%`), `assets/og-cover.png`, `site.webmanifest` và `sw.js` (đường dẫn `./`; riêng `og:url`/`og:image`/`twitter:image` trỏ canonical HTTPS `https://beheard-english.github.io/EnglishGrammar/`).
 - **Light / Dark Mode & Anti-Flash Layout:** Lưu tại `beheard_grammar_v2_theme`, mặc định theo `prefers-color-scheme`; inline `<script>` trong `<head>` gán đồng thời `data-theme` và `data-setup-layout` (`wizard` `<= 600px` / `full` `> 600px`) chống chớp sáng và nhảy bố cục.
 - **Thiết lập 3 bước gọn cho mobile (`360px–390×844`) (`v3.4.0`):**

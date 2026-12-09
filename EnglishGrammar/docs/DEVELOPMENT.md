@@ -118,9 +118,9 @@ Mọi cặp màu chữ/nền phải đạt chuẩn tương phản **WCAG AA** (`
 Toàn bộ asset nằm trong `./assets/` và `./site.webmanifest` (không dùng link chéo ra ngoài hay `data:` URI chắp vá):
 
 - **Logo in-app đầy đủ:** `./assets/logo.svg` — giữ trọn nhận diện thương hiệu Be Heard cho header trong ứng dụng.
-- **Favicon tab trình duyệt PA 3 tối giản (thuần vector 3 chấm):**
+- **Favicon tab trình duyệt thuần vector (`BH` monogram):**
   - `./assets/favicon.svg`, `./assets/favicon.ico`, `./assets/favicon-16x16.png`, `./assets/favicon-32x32.png`
-  - Thiết kế 3 chấm màu `#558be5` / `#003fc0` / `#011083` kèm dải vàng đáy `#FFD700` trong khung bo góc viền `#031383`, sắc nét ở `16×16` và `32×32`.
+  - Thiết kế chữ `BH` trắng thuần `<path>` (không dùng `<text>` / font ngoài) trên nền bo góc gradient `#031383 → #162aa6`, viền trong mảnh `#5b7ef0` tách tab tối và dải vàng đáy `#FFD700`, sắc nét ở `16×16` và `32×32`.
 - **PWA & Open Graph:** `./assets/apple-touch-icon.png` (`180×180`), `./assets/icon-192.png`, `./assets/icon-512.png` (`purpose: "any"`), `./assets/icon-maskable-192.png`, `./assets/icon-maskable-512.png` (`purpose: "maskable"`, nền đục `#031383` và toàn bộ khung biểu tượng nằm gọn trong vùng an toàn tròn `80%`, `r = 204.8px` trên `512×512`), `./assets/og-cover.png` (`1200×630`), `./site.webmanifest` và `./sw.js`.
 - **Quy tắc URL:** Mọi đường dẫn trong `index.html` và `site.webmanifest` dùng `./`. **Ngoại lệ duy nhất:** các thẻ chia sẻ mạng xã hội `og:url`, `og:image`, `twitter:image` dùng URL **HTTPS canonical tuyệt đối** (`https://beheard-english.github.io/EnglishGrammar/...`).
 

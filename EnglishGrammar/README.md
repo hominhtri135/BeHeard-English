@@ -21,7 +21,7 @@
 - **Ưu tiên câu mới chưa làm (`unseen_first`):** Tự xoay vòng các câu cũ nhất (LRU) khi đã phủ hết ngân hàng, không trùng lặp trong cùng chu kỳ.
 - **Trải nghiệm mượt mà 60fps:**
   - **Light / Dark mode** theo `prefers-color-scheme`, anti-flash `<script>` trong `<head>`, hiệu ứng lan tròn `startViewTransition()`, lưu tại `beheard_grammar_v2_theme`.
-  - Biểu tượng **inline Lucide SVG** tự khép kín (`js/icons.js`, không CDN ngoài), **`0` `transition: all`**, tách biệt logo đầy đủ `./assets/logo.svg` khỏi favicon 3 chấm thuần vector PA 3.
+  - Biểu tượng **inline Lucide SVG** tự khép kín (`js/icons.js`, không CDN ngoài), **`0` `transition: all`**, tách biệt logo đầy đủ `./assets/logo.svg` khỏi favicon `BH` monogram thuần vector (`#031383 → #162aa6` + dải vàng `#FFD700`).
   - Chế độ **Chấm ngay (`instant`)** & **Chấm khi nộp bài (`exam`)**, hiển thị **Từng câu (`focus`)** & **Cuộn (`scroll`)**, đồng hồ bấm giờ (có **Tạm dừng** che đề), **`Mẹo phát âm & sử dụng`**, thống kê độ phủ & sao lưu/khôi phục tệp JSON v2.
   - **Cài đặt nhanh trên điện thoại & ôn tập ổn định:** Nút cài đặt nhanh một chạm ngay trên header di động (mở popup hướng dẫn tự nhận diện Android/iOS) kết hợp `site.webmanifest` (icon thích ứng `maskable` 192/512) và `sw.js` app-shell nhẹ giúp mở toàn màn hình và giữ nhanh các chủ đề đã mở mà không tải sẵn toàn bộ kho câu hỏi.
   - Thuần nhẹ, **không âm thanh / TTS**, không cần build step hay backend.
