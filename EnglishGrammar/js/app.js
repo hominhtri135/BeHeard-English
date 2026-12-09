@@ -138,6 +138,7 @@ function cacheDom() {
   dom.topicsContainer = document.getElementById('topics-container');
   dom.modesContainer = document.getElementById('modes-container');
   dom.countControls = document.getElementById('count-controls');
+  dom.diffSelectionMeta = document.getElementById('diff-selection-meta');
   dom.contextPills = document.getElementById('context-pills');
   dom.summaryBar = document.getElementById('live-summary-bar');
   dom.startBtn = document.getElementById('start-quiz-btn');
@@ -2445,7 +2446,7 @@ function syncAdvancedControlStates() {
     }
   });
 
-  // Difficulty pills
+  // Difficulty cards
   const diffSet = new Set(s.difficulties || []);
   document.querySelectorAll('[data-action="toggle-diff"]').forEach((btn) => {
     const d = btn.getAttribute('data-diff');
@@ -2453,6 +2454,15 @@ function syncAdvancedControlStates() {
     btn.classList.toggle('is-active', active);
     btn.setAttribute('aria-pressed', active ? 'true' : 'false');
   });
+  if (dom.diffSelectionMeta) {
+    if (diffSet.size >= 3) {
+      dom.diffSelectionMeta.textContent = 'Đủ 3 mức · Chọn linh hoạt';
+    } else if (diffSet.size === 2) {
+      dom.diffSelectionMeta.textContent = 'Đang chọn 2/3 mức';
+    } else {
+      dom.diffSelectionMeta.textContent = 'Chỉ 1 mức · Chạm để thêm';
+    }
+  }
 
   // Count mode tabs
   document.querySelectorAll('[data-action="set-count-mode"]').forEach((btn) => {
@@ -3790,6 +3800,7 @@ function bindEvents() {
         if (cur.has(d)) {
           if (cur.size <= 1) {
             showToast('Cần giữ ít nhất 1 mức độ khó.', 'warn');
+            triggerPopAnimation(target, 'is-locked-shake', 240);
             break;
           }
           cur.delete(d);
