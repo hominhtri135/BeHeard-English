@@ -97,8 +97,12 @@
   --modal-close-bg-hover: #fee2e2;
   --modal-close-border: rgba(3, 19, 131, 0.10);
   --modal-close-fg: #334155;
-  --modal-scroll-thumb: rgba(3, 19, 131, 0.18);
-  --modal-scroll-thumb-hover: rgba(3, 19, 131, 0.32);
+
+  /* Scrollbars */
+  --scroll-track: #f0f7ff;
+  --scroll-thumb: rgba(3, 19, 131, 0.24);
+  --scroll-thumb-hover: rgba(3, 19, 131, 0.44);
+  --scroll-thumb-active: #031383;
 
   /* Semantic feedback */
   --success: #16a34a;
@@ -324,8 +328,12 @@
   --modal-close-bg-hover: rgba(248, 113, 113, 0.20);
   --modal-close-border: rgba(148, 174, 236, 0.18);
   --modal-close-fg: #c9d6f5;
-  --modal-scroll-thumb: rgba(122, 162, 255, 0.24);
-  --modal-scroll-thumb-hover: rgba(122, 162, 255, 0.42);
+
+  /* Scrollbars */
+  --scroll-track: #070c1f;
+  --scroll-thumb: rgba(122, 162, 255, 0.28);
+  --scroll-thumb-hover: rgba(122, 162, 255, 0.48);
+  --scroll-thumb-active: #7aa2ff;
 
   /* Accessible dark semantic feedback */
   --success: #22c55e;
@@ -592,6 +600,97 @@ html.is-vt-theme .pause-overlay {
 html {
   overflow-x: clip;
   scroll-behavior: smooth;
+}
+
+/* ==================== THEME-SYNCED SCROLLBARS ==================== */
+
+html::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+html::-webkit-scrollbar-track {
+  background: var(--scroll-track);
+}
+
+html::-webkit-scrollbar-thumb {
+  background-color: var(--scroll-thumb);
+  border-radius: var(--r-pill);
+  border: 2px solid var(--scroll-track);
+  background-clip: padding-box;
+}
+
+html::-webkit-scrollbar-thumb:hover {
+  background-color: var(--scroll-thumb-hover);
+}
+
+html::-webkit-scrollbar-thumb:active {
+  background-color: var(--scroll-thumb-active);
+}
+
+html::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+html::-webkit-scrollbar-corner {
+  background: var(--scroll-track);
+}
+
+.modal-body::-webkit-scrollbar,
+.table-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.modal-body::-webkit-scrollbar-track,
+.table-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.modal-body::-webkit-scrollbar-thumb,
+.table-scroll::-webkit-scrollbar-thumb {
+  background-color: var(--scroll-thumb);
+  border-radius: var(--r-pill);
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+.modal-body::-webkit-scrollbar-thumb:hover,
+.table-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: var(--scroll-thumb-hover);
+}
+
+.modal-body::-webkit-scrollbar-thumb:active,
+.table-scroll::-webkit-scrollbar-thumb:active {
+  background-color: var(--scroll-thumb-active);
+}
+
+.modal-body::-webkit-scrollbar-button,
+.table-scroll::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.modal-body::-webkit-scrollbar-corner,
+.table-scroll::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+/* Guarded so Chromium 121+ does not disable ::-webkit-scrollbar* styling */
+@supports not selector(::-webkit-scrollbar) {
+  html {
+    scrollbar-width: thin;
+    scrollbar-color: var(--scroll-thumb) var(--scroll-track);
+  }
+
+  .modal-body,
+  .table-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: var(--scroll-thumb) transparent;
+  }
 }
 
 body {
@@ -4769,31 +4868,6 @@ tr.row-danger .bd-pct { color: var(--error); }
 .modal-body {
   padding: 18px 22px;
   overflow-y: auto;
-  scrollbar-width: thin;
-  scrollbar-color: var(--modal-scroll-thumb) transparent;
-}
-
-.modal-body::-webkit-scrollbar {
-  width: 6px;
-}
-
-.modal-body::-webkit-scrollbar-track {
-  background: transparent;
-}
-
-.modal-body::-webkit-scrollbar-thumb {
-  background: var(--modal-scroll-thumb);
-  border-radius: var(--r-pill);
-}
-
-.modal-body::-webkit-scrollbar-thumb:hover {
-  background: var(--modal-scroll-thumb-hover);
-}
-
-.modal-body::-webkit-scrollbar-button {
-  display: none;
-  width: 0;
-  height: 0;
 }
 
 .modal-footer {

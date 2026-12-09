@@ -4,7 +4,7 @@
  * opened topic files are cached opportunistically up to MAX_CACHED_TOPICS.
  */
 
-const SHELL_CACHE = 'beheard-grammar-shell-v3.5.0';
+const SHELL_CACHE = 'beheard-grammar-shell-v3.5.1';
 const TOPIC_CACHE = 'beheard-grammar-topics-v1';
 const MAX_CACHED_TOPICS = 40;
 
@@ -12,7 +12,7 @@ const SHELL_ASSETS = [
   './',
   './index.html',
   './site.webmanifest',
-  './css/style.css?v=3.5.0',
+  './css/style.css?v=3.5.1',
   './js/app.js?v=3.5.0',
   './js/storage.js',
   './js/db-loader.js',

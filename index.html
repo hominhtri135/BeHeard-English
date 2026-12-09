@@ -145,6 +145,12 @@
       --planned-pill-border: #cbd5e1;
       --planned-pill-text: #3f4f6b;
 
+      /* Scrollbars */
+      --scroll-track: #f0f7ff;
+      --scroll-thumb: rgba(3, 19, 131, 0.24);
+      --scroll-thumb-hover: rgba(3, 19, 131, 0.44);
+      --scroll-thumb-active: #031383;
+
       /* v3.5.0 Design Token Scales */
       --fs-2xs: 0.6875rem; /* 11px — uppercase badges/labels only */
       --fs-xs: 0.75rem;    /* 12px */
@@ -269,6 +275,12 @@
       --planned-pill-bg: rgba(148, 163, 214, 0.14);
       --planned-pill-border: #2c3c72;
       --planned-pill-text: #b8c6e8;
+
+      /* Scrollbars */
+      --scroll-track: #070c1f;
+      --scroll-thumb: rgba(122, 162, 255, 0.28);
+      --scroll-thumb-hover: rgba(122, 162, 255, 0.48);
+      --scroll-thumb-active: #7aa2ff;
     }
 
     *,
@@ -280,6 +292,50 @@
     html {
       overflow-x: clip;
       scroll-behavior: smooth;
+    }
+
+    /* ==================== THEME-SYNCED SCROLLBARS ==================== */
+
+    html::-webkit-scrollbar {
+      width: 10px;
+      height: 10px;
+    }
+
+    html::-webkit-scrollbar-track {
+      background: var(--scroll-track);
+    }
+
+    html::-webkit-scrollbar-thumb {
+      background-color: var(--scroll-thumb);
+      border-radius: var(--r-pill);
+      border: 2px solid var(--scroll-track);
+      background-clip: padding-box;
+    }
+
+    html::-webkit-scrollbar-thumb:hover {
+      background-color: var(--scroll-thumb-hover);
+    }
+
+    html::-webkit-scrollbar-thumb:active {
+      background-color: var(--scroll-thumb-active);
+    }
+
+    html::-webkit-scrollbar-button {
+      display: none;
+      width: 0;
+      height: 0;
+    }
+
+    html::-webkit-scrollbar-corner {
+      background: var(--scroll-track);
+    }
+
+    /* Guarded so Chromium 121+ does not disable ::-webkit-scrollbar* styling */
+    @supports not selector(::-webkit-scrollbar) {
+      html {
+        scrollbar-width: thin;
+        scrollbar-color: var(--scroll-thumb) var(--scroll-track);
+      }
     }
 
     /* Smooth View Transitions (circular radial theme reveal) */
