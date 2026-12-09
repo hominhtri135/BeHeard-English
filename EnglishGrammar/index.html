@@ -79,7 +79,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./css/style.css?v=3.5.1">
+  <link rel="stylesheet" href="./css/style.css?v=3.5.3">
 </head>
 <body>
   <a href="#app-main" class="skip-link">Bỏ qua tới nội dung chính</a>
@@ -243,7 +243,7 @@
           >
             <span class="stepper-num" aria-hidden="true">3</span>
             <span class="stepper-label">Nâng cao</span>
-            <span id="stepper-adv-dot" class="stepper-adv-dot hidden" aria-hidden="true"></span>
+            <span id="stepper-adv-dot" class="stepper-adv-dot" aria-hidden="true"></span>
           </button>
         </nav>
 
@@ -268,14 +268,16 @@
                 aria-label="Tìm chủ đề ngữ pháp"
                 autocomplete="off"
               >
-              <kbd class="search-kbd" aria-hidden="true">/</kbd>
+              <kbd id="topic-search-kbd" class="search-kbd is-visible" aria-hidden="true">/</kbd>
               <button
                 type="button"
                 id="topic-search-clear"
-                class="search-clear-btn hidden"
+                class="search-clear-btn"
                 data-action="clear-topic-search"
                 aria-label="Xóa từ khóa tìm kiếm"
+                aria-hidden="true"
                 title="Xóa tìm kiếm"
+                inert
               >
                 <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
               </button>
@@ -314,7 +316,11 @@
             </button>
           </div>
 
-          <div id="topic-search-meta" class="topic-search-meta hidden" role="status" aria-live="polite"></div>
+          <div id="topic-search-meta-collapse" class="field-collapse topic-search-meta-collapse" aria-hidden="true" inert>
+            <div class="field-collapse-inner">
+              <div id="topic-search-meta" class="topic-search-meta" role="status" aria-live="polite"></div>
+            </div>
+          </div>
 
           <div id="topics-container" class="topics-container">
             <!-- Static skeleton placeholder to prevent CLS during manifest fetch -->
@@ -561,33 +567,45 @@
                   </div>
                 </div>
 
-                <div id="timer-total-wrap" class="adv-field hidden">
-                  <label class="adv-label" for="timer-minutes-input">Số phút làm bài</label>
-                  <div class="timer-row">
-                    <input type="number" id="timer-minutes-input" name="timerMinutes" class="num-input" min="1" max="180" value="15">
-                    <div class="quick-mins">
-                      <button type="button" class="mini-chip" data-action="set-timer-mins" data-mins="5">5p</button>
-                      <button type="button" class="mini-chip" data-action="set-timer-mins" data-mins="10">10p</button>
-                      <button type="button" class="mini-chip" data-action="set-timer-mins" data-mins="15">15p</button>
-                      <button type="button" class="mini-chip" data-action="set-timer-mins" data-mins="30">30p</button>
-                      <button type="button" class="mini-chip" data-action="set-timer-mins" data-mins="45">45p</button>
+                <div class="timer-conditionals">
+                  <div id="timer-total-wrap" class="field-collapse timer-field-collapse" aria-hidden="true" inert>
+                    <div class="field-collapse-inner">
+                      <div class="adv-field">
+                        <label class="adv-label" for="timer-minutes-input">Số phút làm bài</label>
+                        <div class="timer-row">
+                          <input type="number" id="timer-minutes-input" name="timerMinutes" class="num-input" min="1" max="180" value="15">
+                          <div class="quick-mins">
+                            <button type="button" class="mini-chip" data-action="set-timer-mins" data-mins="5">5p</button>
+                            <button type="button" class="mini-chip" data-action="set-timer-mins" data-mins="10">10p</button>
+                            <button type="button" class="mini-chip" data-action="set-timer-mins" data-mins="15">15p</button>
+                            <button type="button" class="mini-chip" data-action="set-timer-mins" data-mins="30">30p</button>
+                            <button type="button" class="mini-chip" data-action="set-timer-mins" data-mins="45">45p</button>
+                          </div>
+                        </div>
+                      </div>
                     </div>
                   </div>
-                </div>
 
-                <div id="timer-perq-wrap" class="adv-field hidden">
-                  <label class="adv-label" for="timer-perq-input">Thời gian mỗi câu (tự nhân tổng câu khi cuộn tất cả)</label>
-                  <div class="timer-row">
-                    <input type="number" id="timer-perq-input" name="timerSecondsPerQ" class="num-input" min="5" max="600" value="45">
-                    <span class="unit-label">giây / câu</span>
+                  <div id="timer-perq-wrap" class="field-collapse timer-field-collapse" aria-hidden="true" inert>
+                    <div class="field-collapse-inner">
+                      <div class="adv-field">
+                        <label class="adv-label" for="timer-perq-input">Thời gian mỗi câu (tự nhân tổng câu khi cuộn tất cả)</label>
+                        <div class="timer-row">
+                          <input type="number" id="timer-perq-input" name="timerSecondsPerQ" class="num-input" min="5" max="600" value="45">
+                          <span class="unit-label">giây / câu</span>
+                        </div>
+                      </div>
+                    </div>
                   </div>
-                </div>
 
-                <div id="timer-auto-wrap" class="hidden">
-                  <label class="switch-row" for="set-autoSubmitOnTimeout">
-                    <input type="checkbox" id="set-autoSubmitOnTimeout" name="autoSubmitOnTimeout" data-setting="autoSubmitOnTimeout">
-                    <span>Tự động nộp bài / chuyển câu khi hết giờ</span>
-                  </label>
+                  <div id="timer-auto-wrap" class="field-collapse timer-field-collapse" aria-hidden="true" inert>
+                    <div class="field-collapse-inner">
+                      <label class="switch-row" for="set-autoSubmitOnTimeout">
+                        <input type="checkbox" id="set-autoSubmitOnTimeout" name="autoSubmitOnTimeout" data-setting="autoSubmitOnTimeout">
+                        <span>Tự động nộp bài / chuyển câu khi hết giờ</span>
+                      </label>
+                    </div>
+                  </div>
                 </div>
 
                 <div class="adv-field">
@@ -765,9 +783,13 @@
             <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polygon points="6 3 20 12 6 21 6 3"/></svg>
             <span>Bắt đầu luyện tập</span>
           </button>
-          <div id="loading-indicator" class="loading-bar hidden" role="status" aria-live="polite">
-            <span class="spinner" aria-hidden="true"></span>
-            <span id="loading-text">Đang chuẩn bị bài tập...</span>
+          <div id="loading-indicator" class="field-collapse loading-bar-collapse" aria-hidden="true" inert>
+            <div class="field-collapse-inner">
+              <div class="loading-bar" role="status" aria-live="polite">
+                <span class="spinner" aria-hidden="true"></span>
+                <span id="loading-text">Đang chuẩn bị bài tập...</span>
+              </div>
+            </div>
           </div>
         </section>
       </section>
@@ -802,7 +824,11 @@
         </div>
 
         <!-- Quiz warnings / cycled notices -->
-        <div id="quiz-warnings" class="quiz-warnings hidden" role="status"></div>
+        <div id="quiz-warnings-collapse" class="field-collapse quiz-warnings-collapse" aria-hidden="true" inert>
+          <div class="field-collapse-inner">
+            <div id="quiz-warnings" class="quiz-warnings" role="status"></div>
+          </div>
+        </div>
 
         <!-- Score & Review Panel (shown after grading) -->
         <div id="score-panel" class="score-panel-host hidden"></div>
@@ -881,7 +907,7 @@
     </main>
 
     <footer class="app-footer">
-      <span><strong>Be Heard | Grammar Master</strong> · Luyện tập ngữ pháp tiếng Anh · Tự động lưu tiến độ học</span>
+      <span><strong>Be Heard | Grammar Master</strong> · Luyện tập ngữ pháp tiếng Anh</span>
     </footer>
   </div>
 
@@ -1060,6 +1086,6 @@
   <!-- Toast Container -->
   <div id="toast-container" class="toast-container" aria-live="polite"></div>
 
-  <script type="module" src="./js/app.js?v=3.5.0"></script>
+  <script type="module" src="./js/app.js?v=3.5.3"></script>
 </body>
 </html>

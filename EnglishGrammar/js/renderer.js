@@ -201,15 +201,285 @@ export function computeTopicCoverage(topic, progress) {
   return { seen, total, pct };
 }
 
+function buildSplitChipHtml(mode, count, extraClass = '') {
+  const label = MODE_META_VI[mode]?.label || mode;
+  const cls = extraClass ? `split-item split-chip ${extraClass}` : 'split-item split-chip';
+  return `<span class="${cls}" data-mode="${escapeHtml(mode)}">${modeIcon(mode, { size: 13 })}<span>${escapeHtml(label)}: <strong class="split-chip-count">${Number(count) || 0}</strong></span></span>`;
+}
+
 export function renderSplitPreviewHtml(enabledModes, modeQuotas) {
-  const chips = enabledModes
-    .map((m) => {
-      const label = MODE_META_VI[m]?.label || m;
-      const count = Number(modeQuotas?.[m]) || 0;
-      return `<span class="split-item">${modeIcon(m, { size: 13 })}<span>${escapeHtml(label)}: <strong>${count}</strong></span></span>`;
-    })
-    .join('<span class="split-sep" aria-hidden="true">·</span>');
-  return `<span class="split-label">Phân bổ dự kiến:</span> ${chips}`;
+  const chips = (enabledModes || [])
+    .map((m) => buildSplitChipHtml(m, modeQuotas?.[m]))
+    .join('');
+  return `<span class="split-label">Phân bổ dự kiến:</span>${chips}`;
+}
+
+function prefersReducedMotion() {
+  try {
+    return Boolean(
+      typeof window !== 'undefined' &&
+        window.matchMedia &&
+        window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    );
+  } catch {
+    return false;
+  }
+}
+
+function setFieldCollapseState(el, open) {
+  if (!el) return;
+  const isOpen = Boolean(open);
+  el.classList.toggle('is-open', isOpen);
+  el.toggleAttribute('inert', !isOpen);
+  el.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
+}
+
+const slotExitState = new WeakMap();
+const slotFlipState = new WeakMap();
+const ghostExitState = new WeakMap();
+const gridHeightState = new WeakMap();
+const chipExitState = new WeakMap();
+const panelEnterState = new WeakMap();
+
+function cancelSlotExit(slot) {
+  const entry = slotExitState.get(slot);
+  if (!entry) return;
+  if (entry.timerId !== null) window.clearTimeout(entry.timerId);
+  if (entry.onEnd) slot.removeEventListener('transitionend', entry.onEnd);
+  slotExitState.delete(slot);
+}
+
+function cancelSlotFlip(slot) {
+  const entry = slotFlipState.get(slot);
+  if (!entry) return;
+  if (entry.timerId !== null) window.clearTimeout(entry.timerId);
+  if (entry.onEnd) slot.removeEventListener('transitionend', entry.onEnd);
+  slotFlipState.delete(slot);
+}
+
+function removeGhostNow(ghost) {
+  if (!ghost) return;
+  const entry = ghostExitState.get(ghost);
+  if (entry) {
+    if (entry.timerId !== null) window.clearTimeout(entry.timerId);
+    if (entry.onEnd) ghost.removeEventListener('transitionend', entry.onEnd);
+    ghostExitState.delete(ghost);
+  }
+  ghost.remove();
+}
+
+function cancelGridHeightAnim(grid) {
+  const entry = gridHeightState.get(grid);
+  if (!entry) return;
+  if (entry.timerId !== null) window.clearTimeout(entry.timerId);
+  if (entry.onEnd) grid.removeEventListener('transitionend', entry.onEnd);
+  gridHeightState.delete(grid);
+}
+
+function cancelChipExit(chip) {
+  const entry = chipExitState.get(chip);
+  if (!entry) return;
+  if (entry.timerId !== null) window.clearTimeout(entry.timerId);
+  if (entry.onEnd) chip.removeEventListener('transitionend', entry.onEnd);
+  chipExitState.delete(chip);
+}
+
+function triggerCountPanelEnter(panelEl) {
+  if (!panelEl || prefersReducedMotion()) return;
+  const prev = panelEnterState.get(panelEl);
+  if (prev) {
+    if (prev.timerId !== null) window.clearTimeout(prev.timerId);
+    if (prev.onEnd) panelEl.removeEventListener('animationend', prev.onEnd);
+    panelEnterState.delete(panelEl);
+  }
+  panelEl.classList.remove('is-panel-enter');
+  void panelEl.offsetWidth;
+  panelEl.classList.add('is-panel-enter');
+  const finish = () => {
+    const cur = panelEnterState.get(panelEl);
+    if (cur) {
+      if (cur.timerId !== null) window.clearTimeout(cur.timerId);
+      if (cur.onEnd) panelEl.removeEventListener('animationend', cur.onEnd);
+      panelEnterState.delete(panelEl);
+    }
+    panelEl.classList.remove('is-panel-enter');
+  };
+  const onEnd = (ev) => {
+    if (ev.target === panelEl && ev.animationName === 'countPanelEnter') {
+      finish();
+    }
+  };
+  panelEl.addEventListener('animationend', onEnd);
+  const timerId = window.setTimeout(finish, 230);
+  panelEnterState.set(panelEl, { timerId, onEnd });
+}
+
+function isSingleColumnPerModeGrid(grid) {
+  if (!grid || typeof window === 'undefined') return false;
+  try {
+    if (typeof window.getComputedStyle === 'function') {
+      const cols = window.getComputedStyle(grid).gridTemplateColumns;
+      if (cols && cols !== 'none') {
+        return cols.trim().split(/\s+/).length <= 1;
+      }
+    }
+    return Boolean(window.matchMedia && window.matchMedia('(max-width: 699px)').matches);
+  } catch {
+    return false;
+  }
+}
+
+function syncSlotControls(slot, rawVal) {
+  if (!slot) return;
+  const val = Math.max(1, Math.min(200, Math.round(Number(rawVal) || 10)));
+  const input = slot.querySelector('[data-action="per-mode-input"]');
+  if (input && document.activeElement !== input) {
+    input.value = String(val);
+  }
+  const decBtn = slot.querySelector('.stepper-dec');
+  const incBtn = slot.querySelector('.stepper-inc');
+  if (decBtn) decBtn.disabled = val <= 1;
+  if (incBtn) incBtn.disabled = val >= 200;
+}
+
+function insertNodeByModeOrder(parent, node, mode, itemSelector) {
+  const targetIdx = MODE_ORDER.indexOf(mode);
+  const siblings = [...parent.querySelectorAll(itemSelector)];
+  const nextSibling = siblings.find((el) => {
+    const m = el.getAttribute('data-mode');
+    return MODE_ORDER.indexOf(m) > targetIdx;
+  });
+  parent.insertBefore(node, nextSibling || null);
+}
+
+function createFloatingGhost(slot, mode, rect, gridRect) {
+  const ghost = document.createElement('div');
+  ghost.className = 'count-row-ghost';
+  ghost.setAttribute('data-ghost-mode', mode);
+  ghost.setAttribute('aria-hidden', 'true');
+  ghost.setAttribute('inert', '');
+
+  const rowEl = slot.querySelector('.count-row');
+  const clone = (rowEl || slot).cloneNode(true);
+  const stripAttrs = (el) => {
+    if (!(el instanceof Element)) return;
+    el.removeAttribute('id');
+    el.removeAttribute('name');
+    el.removeAttribute('for');
+    el.removeAttribute('data-mode');
+    el.removeAttribute('data-action');
+    el.removeAttribute('data-count-scope');
+    if (el.tagName === 'INPUT' || el.tagName === 'BUTTON') {
+      el.setAttribute('tabindex', '-1');
+      el.disabled = true;
+    }
+  };
+  stripAttrs(clone);
+  clone.querySelectorAll('*').forEach(stripAttrs);
+  ghost.appendChild(clone);
+
+  ghost.style.left = `${rect.left - gridRect.left}px`;
+  ghost.style.top = `${rect.top - gridRect.top}px`;
+  ghost.style.width = `${rect.width}px`;
+  ghost.style.height = `${rect.height}px`;
+  return ghost;
+}
+
+export function syncSplitPreview(previewEl, enabledModes, modeQuotas, { animate = true } = {}) {
+  if (!previewEl) return;
+  const orderedModes = MODE_ORDER.filter((m) => (enabledModes || []).includes(m));
+  const enabledSet = new Set(orderedModes);
+  const canAnimate = Boolean(
+    animate &&
+      !prefersReducedMotion() &&
+      previewEl.isConnected &&
+      previewEl.getBoundingClientRect().width > 0
+  );
+
+  if (!previewEl.querySelector('.split-label')) {
+    previewEl.textContent = '';
+    previewEl.appendChild(htmlToElement('<span class="split-label">Phân bổ dự kiến:</span>'));
+  }
+
+  const existingByMode = new Map();
+  previewEl.querySelectorAll(':scope > .split-chip[data-mode]').forEach((chip) => {
+    const m = chip.getAttribute('data-mode');
+    if (m && !existingByMode.has(m)) {
+      existingByMode.set(m, chip);
+    } else {
+      cancelChipExit(chip);
+      chip.remove();
+    }
+  });
+
+  if (!canAnimate) {
+    existingByMode.forEach((chip, mode) => {
+      cancelChipExit(chip);
+      if (!enabledSet.has(mode)) {
+        chip.remove();
+      } else {
+        chip.classList.remove('is-entering', 'is-exiting');
+        chip.removeAttribute('aria-hidden');
+        const countEl = chip.querySelector('.split-chip-count');
+        if (countEl) countEl.textContent = String(Number(modeQuotas?.[mode]) || 0);
+      }
+    });
+    for (const mode of orderedModes) {
+      if (!existingByMode.has(mode)) {
+        const chip = htmlToElement(buildSplitChipHtml(mode, modeQuotas?.[mode]));
+        insertNodeByModeOrder(previewEl, chip, mode, ':scope > .split-chip[data-mode]');
+      }
+    }
+    return;
+  }
+
+  // Exit removed chips smoothly
+  existingByMode.forEach((chip, mode) => {
+    if (enabledSet.has(mode)) return;
+    if (chip.classList.contains('is-exiting')) return;
+    cancelChipExit(chip);
+    chip.classList.remove('is-entering');
+    chip.classList.add('is-exiting');
+    chip.setAttribute('aria-hidden', 'true');
+
+    const finishExit = () => {
+      cancelChipExit(chip);
+      if (chip.isConnected && chip.classList.contains('is-exiting')) {
+        chip.remove();
+      }
+    };
+    const onEnd = (ev) => {
+      if (ev.target === chip && (ev.propertyName === 'opacity' || ev.propertyName === 'transform')) {
+        finishExit();
+      }
+    };
+    chip.addEventListener('transitionend', onEnd);
+    const timerId = window.setTimeout(finishExit, 220);
+    chipExitState.set(chip, { timerId, onEnd });
+  });
+
+  // Update surviving / re-entering chips and create entering chips
+  const enteringChips = [];
+  for (const mode of orderedModes) {
+    const count = Number(modeQuotas?.[mode]) || 0;
+    const existing = existingByMode.get(mode);
+    if (existing) {
+      cancelChipExit(existing);
+      existing.classList.remove('is-exiting', 'is-entering');
+      existing.removeAttribute('aria-hidden');
+      const countEl = existing.querySelector('.split-chip-count');
+      if (countEl) countEl.textContent = String(count);
+    } else {
+      const chip = htmlToElement(buildSplitChipHtml(mode, count, 'is-entering'));
+      insertNodeByModeOrder(previewEl, chip, mode, ':scope > .split-chip[data-mode]');
+      enteringChips.push(chip);
+    }
+  }
+
+  if (enteringChips.length > 0) {
+    void previewEl.offsetWidth;
+    enteringChips.forEach((chip) => chip.classList.remove('is-entering'));
+  }
 }
 
 function htmlToElement(html) {
@@ -445,133 +715,520 @@ export function renderModeCards(container, { settings, manifest, progress }) {
   container.appendChild(frag);
 }
 
+export function buildCountRowSlotElement(mode, rawVal = 10) {
+  const info = MODE_META_VI[mode];
+  if (!info) return null;
+  const val = Math.max(1, Math.min(200, Math.round(Number(rawVal) || 10)));
+  const numId = `per-mode-num-${mode}`;
+
+  return htmlToElement(`
+    <div class="count-row-slot" data-mode="${escapeHtml(mode)}">
+      <div class="count-row-clip">
+        <div class="count-row" data-mode="${escapeHtml(mode)}">
+          <label class="count-mode-name" for="${escapeHtml(numId)}">
+            <span class="count-mode-icon" aria-hidden="true">${modeIcon(mode, { size: 16 })}</span>
+            <strong>${escapeHtml(info.label)}</strong>
+          </label>
+          <div class="count-stepper" role="group" aria-label="Điều chỉnh số câu ${escapeHtml(info.label)}">
+            <button
+              type="button"
+              class="stepper-btn stepper-dec"
+              data-action="count-step"
+              data-count-scope="per_mode"
+              data-mode="${escapeHtml(mode)}"
+              data-delta="-5"
+              aria-label="Giảm 5 câu ${escapeHtml(info.label)}"
+              ${val <= 1 ? 'disabled' : ''}
+            >${icon('minus', { size: 16, strokeWidth: 2.3 })}</button>
+            <input
+              type="number"
+              inputmode="numeric"
+              id="${escapeHtml(numId)}"
+              name="${escapeHtml(numId)}"
+              class="num-input stepper-input"
+              min="1"
+              max="200"
+              step="1"
+              value="${val}"
+              aria-label="Số câu ${escapeHtml(info.label)}"
+              data-action="per-mode-input"
+              data-mode="${escapeHtml(mode)}"
+            >
+            <button
+              type="button"
+              class="stepper-btn stepper-inc"
+              data-action="count-step"
+              data-count-scope="per_mode"
+              data-mode="${escapeHtml(mode)}"
+              data-delta="5"
+              aria-label="Tăng 5 câu ${escapeHtml(info.label)}"
+              ${val >= 200 ? 'disabled' : ''}
+            >${icon('plus', { size: 16, strokeWidth: 2.3 })}</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  `);
+}
+
 export function renderCountControls(container, { settings, modeQuotas }) {
+  if (!container) return;
   container.textContent = '';
   const enabledModes = MODE_ORDER.filter((m) => (settings.enabledModes || []).includes(m));
+  const isEmpty = enabledModes.length === 0;
   const frag = document.createDocumentFragment();
 
-  if (enabledModes.length === 0) {
-    frag.appendChild(
-      htmlToElement('<div class="empty-inline">Hãy bật ít nhất 1 thể loại bài tập để chỉnh số câu.</div>')
-    );
-    container.appendChild(frag);
-    return;
-  }
-
   if (settings.countMode === 'per_mode') {
+    const view = document.createElement('div');
+    view.className = 'count-panel-view count-panel-per-mode';
+    view.setAttribute('data-count-view', 'per_mode');
+
     const list = document.createElement('div');
     list.className = 'per-mode-grid';
     for (const mode of enabledModes) {
-      const info = MODE_META_VI[mode];
-      const val = Math.max(1, Math.min(200, Math.round(Number(settings.perModeCounts?.[mode]) || 10)));
-      const numId = `per-mode-num-${mode}`;
-
-      list.appendChild(
-        htmlToElement(`
-          <div class="count-row" data-mode="${escapeHtml(mode)}">
-            <label class="count-mode-name" for="${escapeHtml(numId)}">
-              <span class="count-mode-icon" aria-hidden="true">${modeIcon(mode, { size: 16 })}</span>
-              <strong>${escapeHtml(info.label)}</strong>
-            </label>
-            <div class="count-stepper" role="group" aria-label="Điều chỉnh số câu ${escapeHtml(info.label)}">
-              <button
-                type="button"
-                class="stepper-btn stepper-dec"
-                data-action="count-step"
-                data-count-scope="per_mode"
-                data-mode="${escapeHtml(mode)}"
-                data-delta="-5"
-                aria-label="Giảm 5 câu ${escapeHtml(info.label)}"
-                ${val <= 1 ? 'disabled' : ''}
-              >${icon('minus', { size: 16, strokeWidth: 2.3 })}</button>
-              <input
-                type="number"
-                inputmode="numeric"
-                id="${escapeHtml(numId)}"
-                name="${escapeHtml(numId)}"
-                class="num-input stepper-input"
-                min="1"
-                max="200"
-                step="1"
-                value="${val}"
-                aria-label="Số câu ${escapeHtml(info.label)}"
-                data-action="per-mode-input"
-                data-mode="${escapeHtml(mode)}"
-              >
-              <button
-                type="button"
-                class="stepper-btn stepper-inc"
-                data-action="count-step"
-                data-count-scope="per_mode"
-                data-mode="${escapeHtml(mode)}"
-                data-delta="5"
-                aria-label="Tăng 5 câu ${escapeHtml(info.label)}"
-                ${val >= 200 ? 'disabled' : ''}
-              >${icon('plus', { size: 16, strokeWidth: 2.3 })}</button>
-            </div>
-          </div>
-        `)
-      );
+      const slot = buildCountRowSlotElement(mode, settings.perModeCounts?.[mode]);
+      if (slot) list.appendChild(slot);
     }
-    frag.appendChild(list);
+    view.appendChild(list);
+
+    const emptyCollapse = htmlToElement(`
+      <div class="field-collapse count-empty-collapse ${isEmpty ? 'is-open' : ''}" ${isEmpty ? 'aria-hidden="false"' : 'aria-hidden="true" inert'}>
+        <div class="field-collapse-inner">
+          <div class="empty-inline">Hãy bật ít nhất 1 thể loại bài tập để chỉnh số câu.</div>
+        </div>
+      </div>
+    `);
+    view.appendChild(emptyCollapse);
+
+    const hintCollapse = htmlToElement(`
+      <div class="field-collapse count-hint-collapse ${isEmpty ? '' : 'is-open'}" ${isEmpty ? 'aria-hidden="true" inert' : 'aria-hidden="false"'}>
+        <div class="field-collapse-inner">
+          <p class="count-stepper-hint">Nhấn − / + để tăng giảm 5 câu, hoặc chạm vào số để nhập trực tiếp.</p>
+        </div>
+      </div>
+    `);
+    view.appendChild(hintCollapse);
+    frag.appendChild(view);
   } else {
     const val = Math.max(1, Math.min(800, Math.round(Number(settings.totalCount) || 20)));
+    const subCount = enabledModes.length > 0 ? enabledModes.length : 1;
 
     frag.appendChild(
       htmlToElement(`
-        <div class="total-count-box">
-          <div class="count-row count-row-total">
-            <label class="count-mode-name count-total-label" for="total-count-num">
-              <strong>Tổng số câu tối đa</strong>
-              <small class="count-total-sub">Chia đều cho ${enabledModes.length} dạng</small>
-            </label>
-            <div class="count-stepper" role="group" aria-label="Điều chỉnh tổng số câu tối đa">
-              <button
-                type="button"
-                class="stepper-btn stepper-dec"
-                data-action="count-step"
-                data-count-scope="total"
-                data-delta="-5"
-                aria-label="Giảm 5 câu tổng số"
-                ${val <= 1 ? 'disabled' : ''}
-              >${icon('minus', { size: 16, strokeWidth: 2.3 })}</button>
-              <input
-                type="number"
-                inputmode="numeric"
-                id="total-count-num"
-                name="total-count-num"
-                class="num-input stepper-input"
-                min="1"
-                max="800"
-                step="1"
-                value="${val}"
-                aria-label="Tổng số câu tối đa"
-                data-action="total-count-input"
-              >
-              <button
-                type="button"
-                class="stepper-btn stepper-inc"
-                data-action="count-step"
-                data-count-scope="total"
-                data-delta="5"
-                aria-label="Tăng 5 câu tổng số"
-                ${val >= 800 ? 'disabled' : ''}
-              >${icon('plus', { size: 16, strokeWidth: 2.3 })}</button>
+        <div class="count-panel-view count-panel-total" data-count-view="total">
+          <div class="field-collapse count-total-collapse ${isEmpty ? '' : 'is-open'}" ${isEmpty ? 'aria-hidden="true" inert' : 'aria-hidden="false"'}>
+            <div class="field-collapse-inner">
+              <div class="total-count-box">
+                <div class="count-row count-row-total">
+                  <label class="count-mode-name count-total-label" for="total-count-num">
+                    <strong>Tổng số câu tối đa</strong>
+                    <small class="count-total-sub">Chia đều cho ${subCount} dạng</small>
+                  </label>
+                  <div class="count-stepper" role="group" aria-label="Điều chỉnh tổng số câu tối đa">
+                    <button
+                      type="button"
+                      class="stepper-btn stepper-dec"
+                      data-action="count-step"
+                      data-count-scope="total"
+                      data-delta="-5"
+                      aria-label="Giảm 5 câu tổng số"
+                      ${val <= 1 ? 'disabled' : ''}
+                    >${icon('minus', { size: 16, strokeWidth: 2.3 })}</button>
+                    <input
+                      type="number"
+                      inputmode="numeric"
+                      id="total-count-num"
+                      name="total-count-num"
+                      class="num-input stepper-input"
+                      min="1"
+                      max="800"
+                      step="1"
+                      value="${val}"
+                      aria-label="Tổng số câu tối đa"
+                      data-action="total-count-input"
+                    >
+                    <button
+                      type="button"
+                      class="stepper-btn stepper-inc"
+                      data-action="count-step"
+                      data-count-scope="total"
+                      data-delta="5"
+                      aria-label="Tăng 5 câu tổng số"
+                      ${val >= 800 ? 'disabled' : ''}
+                    >${icon('plus', { size: 16, strokeWidth: 2.3 })}</button>
+                  </div>
+                </div>
+                <div class="split-preview">${renderSplitPreviewHtml(enabledModes, modeQuotas)}</div>
+              </div>
+              <p class="count-stepper-hint">Nhấn − / + để tăng giảm 5 câu, hoặc chạm vào số để nhập trực tiếp.</p>
             </div>
           </div>
-          <div class="split-preview">${renderSplitPreviewHtml(enabledModes, modeQuotas)}</div>
+          <div class="field-collapse count-empty-collapse ${isEmpty ? 'is-open' : ''}" ${isEmpty ? 'aria-hidden="false"' : 'aria-hidden="true" inert'}>
+            <div class="field-collapse-inner">
+              <div class="empty-inline">Hãy bật ít nhất 1 thể loại bài tập để chỉnh số câu.</div>
+            </div>
+          </div>
         </div>
       `)
     );
   }
 
-  frag.appendChild(
-    htmlToElement(
-      '<p class="count-stepper-hint">Nhấn − / + để tăng giảm 5 câu, hoặc chạm vào số để nhập trực tiếp.</p>'
-    )
+  container.appendChild(frag);
+}
+
+export function syncPerModeCountControls(container, { settings, animate = true }) {
+  if (!container) return false;
+  const view = container.querySelector('.count-panel-per-mode');
+  const grid = view?.querySelector('.per-mode-grid');
+  if (!view || !grid) return false;
+
+  const enabledModes = MODE_ORDER.filter((m) => (settings.enabledModes || []).includes(m));
+  const enabledSet = new Set(enabledModes);
+  const isEmpty = enabledModes.length === 0;
+
+  const emptyCollapse = view.querySelector('.count-empty-collapse');
+  const hintCollapse = view.querySelector('.count-hint-collapse');
+  setFieldCollapseState(emptyCollapse, isEmpty);
+  setFieldCollapseState(hintCollapse, !isEmpty);
+
+  const canAnimate = Boolean(
+    animate &&
+      !prefersReducedMotion() &&
+      grid.isConnected &&
+      grid.getBoundingClientRect().width > 0
   );
 
-  container.appendChild(frag);
+  // Deduplicate existing slots cleanly
+  const existingByMode = new Map();
+  grid.querySelectorAll(':scope > .count-row-slot[data-mode]').forEach((slot) => {
+    const mode = slot.getAttribute('data-mode');
+    if (mode && !existingByMode.has(mode)) {
+      existingByMode.set(mode, slot);
+    } else {
+      cancelSlotExit(slot);
+      cancelSlotFlip(slot);
+      slot.remove();
+    }
+  });
+
+  if (!canAnimate) {
+    cancelGridHeightAnim(grid);
+    grid.style.height = '';
+    grid.style.transition = '';
+    grid.querySelectorAll(':scope > .count-row-ghost').forEach(removeGhostNow);
+
+    existingByMode.forEach((slot, mode) => {
+      cancelSlotExit(slot);
+      cancelSlotFlip(slot);
+      slot.style.transition = '';
+      slot.style.transform = '';
+      if (!enabledSet.has(mode)) {
+        slot.remove();
+      } else {
+        slot.classList.remove('is-entering', 'is-exiting', 'is-grid-enter');
+        slot.removeAttribute('inert');
+        slot.removeAttribute('aria-hidden');
+        syncSlotControls(slot, settings.perModeCounts?.[mode]);
+      }
+    });
+
+    for (const mode of enabledModes) {
+      if (!existingByMode.has(mode)) {
+        const slot = buildCountRowSlotElement(mode, settings.perModeCounts?.[mode]);
+        if (slot) insertNodeByModeOrder(grid, slot, mode, ':scope > .count-row-slot[data-mode]');
+      }
+    }
+    return true;
+  }
+
+  const singleCol = isSingleColumnPerModeGrid(grid);
+
+  if (singleCol) {
+    // Clear any leftover desktop height/ghost state cleanly
+    cancelGridHeightAnim(grid);
+    grid.style.height = '';
+    grid.style.transition = '';
+    grid.querySelectorAll(':scope > .count-row-ghost').forEach(removeGhostNow);
+
+    // 1. Mark removed slots as exiting (0fr + opacity 0 + margin-bottom 0)
+    existingByMode.forEach((slot, mode) => {
+      if (enabledSet.has(mode)) return;
+      cancelSlotFlip(slot);
+      slot.style.transition = '';
+      slot.style.transform = '';
+      if (slot.classList.contains('is-exiting')) return;
+
+      cancelSlotExit(slot);
+      slot.classList.remove('is-entering', 'is-grid-enter');
+      slot.classList.add('is-exiting');
+      slot.setAttribute('aria-hidden', 'true');
+      slot.setAttribute('inert', '');
+
+      const finishExit = () => {
+        cancelSlotExit(slot);
+        if (slot.isConnected && slot.classList.contains('is-exiting')) {
+          slot.remove();
+        }
+      };
+      const onEnd = (ev) => {
+        if (ev.target === slot && ev.propertyName === 'grid-template-rows') {
+          finishExit();
+        }
+      };
+      slot.addEventListener('transitionend', onEnd);
+      const timerId = window.setTimeout(finishExit, 270);
+      slotExitState.set(slot, { timerId, onEnd });
+    });
+
+    // 2. Re-open mid-exit or update surviving slots; insert newly added slots collapsed
+    const enteringSlots = [];
+    for (const mode of enabledModes) {
+      const existing = existingByMode.get(mode);
+      if (existing) {
+        cancelSlotExit(existing);
+        cancelSlotFlip(existing);
+        existing.style.transition = '';
+        existing.style.transform = '';
+        existing.classList.remove('is-exiting', 'is-entering', 'is-grid-enter');
+        existing.removeAttribute('inert');
+        existing.removeAttribute('aria-hidden');
+        syncSlotControls(existing, settings.perModeCounts?.[mode]);
+      } else {
+        const slot = buildCountRowSlotElement(mode, settings.perModeCounts?.[mode]);
+        if (slot) {
+          slot.classList.add('is-entering');
+          insertNodeByModeOrder(grid, slot, mode, ':scope > .count-row-slot[data-mode]');
+          enteringSlots.push(slot);
+        }
+      }
+    }
+
+    if (enteringSlots.length > 0) {
+      void grid.offsetHeight;
+      enteringSlots.forEach((slot) => slot.classList.remove('is-entering'));
+    }
+    return true;
+  }
+
+  /* ---- Desktop Multi-Column (2-col): Floating Ghosts + FLIP Siblings + Smooth Height ---- */
+  cancelGridHeightAnim(grid);
+  const prevH = grid.getBoundingClientRect().height;
+  const gridRect = grid.getBoundingClientRect();
+
+  // Snapshot live rendered rects BEFORE clearing any in-flight FLIP transforms
+  const firstRects = new Map();
+  existingByMode.forEach((slot, mode) => {
+    cancelSlotExit(slot);
+    cancelSlotFlip(slot);
+    if (!slot.classList.contains('is-exiting')) {
+      firstRects.set(mode, slot.getBoundingClientRect());
+    }
+    slot.style.transition = 'none';
+    slot.style.transform = '';
+  });
+
+  // Spawn floating ghosts for exiting modes and remove real slots immediately from grid flow
+  const newGhosts = [];
+  existingByMode.forEach((slot, mode) => {
+    if (enabledSet.has(mode)) return;
+    const rect = firstRects.get(mode);
+    slot.remove();
+    if (rect && rect.width > 0 && rect.height > 0) {
+      const ghost = createFloatingGhost(slot, mode, rect, gridRect);
+      grid.appendChild(ghost);
+      newGhosts.push(ghost);
+    }
+  });
+
+  // Update surviving slots and insert newly entering slots in MODE_ORDER
+  const survivingSlots = [];
+  const enteringSlots = [];
+  for (const mode of enabledModes) {
+    // Remove any stale floating ghost for a mode being re-added
+    grid
+      .querySelectorAll(`:scope > .count-row-ghost[data-ghost-mode="${CSS.escape(mode)}"]`)
+      .forEach(removeGhostNow);
+
+    const existing = existingByMode.get(mode);
+    if (existing) {
+      existing.classList.remove('is-exiting', 'is-entering', 'is-grid-enter');
+      existing.removeAttribute('inert');
+      existing.removeAttribute('aria-hidden');
+      syncSlotControls(existing, settings.perModeCounts?.[mode]);
+      survivingSlots.push({ mode, slot: existing });
+    } else {
+      const slot = buildCountRowSlotElement(mode, settings.perModeCounts?.[mode]);
+      if (slot) {
+        slot.classList.add('is-grid-enter');
+        insertNodeByModeOrder(grid, slot, mode, ':scope > .count-row-slot[data-mode]');
+        enteringSlots.push(slot);
+      }
+    }
+  }
+
+  // Ensure exact MODE_ORDER for real slots without disturbing focused elements unnecessarily
+  const orderedSlots = enabledModes
+    .map((m) => grid.querySelector(`:scope > .count-row-slot[data-mode="${CSS.escape(m)}"]`))
+    .filter(Boolean);
+  for (let i = 0; i < orderedSlots.length; i += 1) {
+    const desired = orderedSlots[i];
+    const currentSlots = [...grid.querySelectorAll(':scope > .count-row-slot[data-mode]')];
+    if (currentSlots[i] !== desired) {
+      grid.insertBefore(desired, currentSlots[i] || null);
+    }
+  }
+
+  // Measure natural target height & last rects of surviving slots
+  grid.style.transition = 'none';
+  grid.style.height = 'auto';
+  const nextH = grid.getBoundingClientRect().height;
+  const heightChanged = Math.abs(prevH - nextH) > 1;
+
+  const flipTargets = [];
+  for (const { mode, slot } of survivingSlots) {
+    const first = firstRects.get(mode);
+    const last = slot.getBoundingClientRect();
+    if (first) {
+      const dx = first.left - last.left;
+      const dy = first.top - last.top;
+      if (Math.abs(dx) > 0.5 || Math.abs(dy) > 0.5) {
+        slot.style.transition = 'none';
+        slot.style.transform = `translate3d(${dx}px, ${dy}px, 0)`;
+        flipTargets.push(slot);
+        continue;
+      }
+    }
+    slot.style.transition = '';
+    slot.style.transform = '';
+  }
+
+  if (heightChanged) {
+    grid.style.height = `${prevH}px`;
+  } else {
+    grid.style.height = '';
+    grid.style.transition = '';
+  }
+
+  // Single layout commit before starting transitions
+  if (newGhosts.length > 0 || enteringSlots.length > 0 || flipTargets.length > 0 || heightChanged) {
+    void grid.offsetHeight;
+  }
+
+  // Play ghost exits
+  for (const ghost of newGhosts) {
+    ghost.classList.add('is-exiting-float');
+    const finishGhost = () => removeGhostNow(ghost);
+    const onEnd = (ev) => {
+      if (ev.target === ghost && (ev.propertyName === 'opacity' || ev.propertyName === 'transform')) {
+        finishGhost();
+      }
+    };
+    ghost.addEventListener('transitionend', onEnd);
+    const timerId = window.setTimeout(finishGhost, 240);
+    ghostExitState.set(ghost, { timerId, onEnd });
+  }
+
+  // Play entering slots
+  for (const slot of enteringSlots) {
+    slot.classList.remove('is-grid-enter');
+  }
+
+  // Play FLIP transitions on surviving slots
+  for (const slot of flipTargets) {
+    slot.style.transition = 'transform 230ms var(--ease-out-expo)';
+    slot.style.transform = 'translate3d(0, 0, 0)';
+    const finishFlip = () => {
+      cancelSlotFlip(slot);
+      slot.style.transition = '';
+      slot.style.transform = '';
+    };
+    const onEnd = (ev) => {
+      if (ev.target === slot && ev.propertyName === 'transform') {
+        finishFlip();
+      }
+    };
+    slot.addEventListener('transitionend', onEnd);
+    const timerId = window.setTimeout(finishFlip, 270);
+    slotFlipState.set(slot, { timerId, onEnd });
+  }
+
+  // Play smooth grid height animation
+  if (heightChanged) {
+    grid.style.transition = 'height 230ms var(--ease-out-expo)';
+    grid.style.height = `${nextH}px`;
+    const finishHeight = () => {
+      cancelGridHeightAnim(grid);
+      grid.style.height = '';
+      grid.style.transition = '';
+    };
+    const onEnd = (ev) => {
+      if (ev.target === grid && ev.propertyName === 'height') {
+        finishHeight();
+      }
+    };
+    grid.addEventListener('transitionend', onEnd);
+    const timerId = window.setTimeout(finishHeight, 270);
+    gridHeightState.set(grid, { timerId, onEnd });
+  }
+
+  return true;
+}
+
+export function syncTotalCountControls(container, { settings, modeQuotas, animate = true }) {
+  if (!container) return false;
+  const view = container.querySelector('.count-panel-total');
+  if (!view) return false;
+
+  const enabledModes = MODE_ORDER.filter((m) => (settings.enabledModes || []).includes(m));
+  const isEmpty = enabledModes.length === 0;
+  const val = Math.max(1, Math.min(800, Math.round(Number(settings.totalCount) || 20)));
+
+  const totalCollapse = view.querySelector('.count-total-collapse');
+  const emptyCollapse = view.querySelector('.count-empty-collapse');
+  setFieldCollapseState(totalCollapse, !isEmpty);
+  setFieldCollapseState(emptyCollapse, isEmpty);
+
+  const subEl = view.querySelector('.count-total-sub');
+  if (subEl && !isEmpty) {
+    subEl.textContent = `Chia đều cho ${enabledModes.length} dạng`;
+  }
+
+  const input = view.querySelector('#total-count-num');
+  if (input && document.activeElement !== input) {
+    input.value = String(val);
+  }
+  const decBtn = view.querySelector('.stepper-dec');
+  const incBtn = view.querySelector('.stepper-inc');
+  if (decBtn) decBtn.disabled = val <= 1;
+  if (incBtn) incBtn.disabled = val >= 800;
+
+  const preview = view.querySelector('.split-preview');
+  if (preview) {
+    syncSplitPreview(preview, enabledModes, modeQuotas, { animate });
+  }
+  return true;
+}
+
+export function syncCountControls(container, { settings, modeQuotas, animate = true }) {
+  if (!container) return;
+  const currentViewEl = container.querySelector(':scope > .count-panel-view');
+  const currentMode = currentViewEl?.getAttribute('data-count-view') || null;
+  const targetMode = settings.countMode === 'total' ? 'total' : 'per_mode';
+
+  if (currentMode === targetMode) {
+    if (targetMode === 'per_mode') {
+      if (syncPerModeCountControls(container, { settings, animate })) return;
+    } else if (syncTotalCountControls(container, { settings, modeQuotas, animate })) {
+      return;
+    }
+  }
+
+  const isTabSwitch = currentMode !== null && currentMode !== targetMode;
+  renderCountControls(container, { settings, modeQuotas });
+  if (isTabSwitch && animate) {
+    const nextView = container.querySelector(':scope > .count-panel-view');
+    triggerCountPanelEnter(nextView);
+  }
 }
 
 export function renderContextPills(container, { manifest, settings }) {

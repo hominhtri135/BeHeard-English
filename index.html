@@ -907,7 +907,8 @@
       position: absolute;
       right: 12px;
       top: 50%;
-      transform: translateY(-50%);
+      transform: translateY(-50%) scale(0.82);
+      opacity: 0;
       padding: 2px 7px;
       border-radius: var(--r-xs);
       border: var(--bw-hairline) solid var(--border);
@@ -917,13 +918,23 @@
       line-height: 1.25;
       font-weight: 700;
       pointer-events: none;
+      transition:
+        opacity var(--dur-fast) var(--ease-standard),
+        transform 170ms var(--ease-out-expo);
+    }
+
+    .search-kbd.is-visible {
+      opacity: 1;
+      transform: translateY(-50%) scale(1);
     }
 
     .search-clear {
       position: absolute;
       right: 7px;
       top: 50%;
-      transform: translateY(-50%);
+      transform: translateY(-50%) scale(0.82);
+      opacity: 0;
+      pointer-events: none;
       width: 28px;
       height: 28px;
       border-radius: var(--r-xs);
@@ -938,19 +949,13 @@
         background-color var(--dur-fast) var(--ease-standard),
         color var(--dur-fast) var(--ease-standard),
         opacity var(--dur-fast) var(--ease-standard),
-        transform var(--dur-fast) var(--ease-out-expo);
-      animation: searchClearIn var(--dur-fast) var(--ease-out-expo) backwards;
+        transform 170ms var(--ease-out-expo);
     }
 
-    @keyframes searchClearIn {
-      from {
-        opacity: 0;
-        transform: translateY(-50%) scale(0.85);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(-50%) scale(1);
-      }
+    .search-clear.is-visible {
+      opacity: 1;
+      transform: translateY(-50%) scale(1);
+      pointer-events: auto;
     }
 
     .search-clear .icon {
@@ -963,7 +968,7 @@
       color: var(--text-main);
     }
 
-    .search-clear:active {
+    .search-clear.is-visible:active {
       transform: translateY(-50%) scale(0.94);
     }
 
@@ -1634,6 +1639,37 @@
 
     /* ==================== UPCOMING / PLANNED SECTION ==================== */
 
+    .section-collapse {
+      display: grid;
+      grid-template-rows: 0fr;
+      opacity: 0;
+      pointer-events: none;
+      transition:
+        grid-template-rows 240ms var(--ease-out-expo),
+        opacity 190ms var(--ease-standard),
+        margin-bottom 240ms var(--ease-out-expo);
+    }
+
+    .hub-section.section-collapse,
+    .hub-section.section-collapse:last-of-type {
+      margin-bottom: 0;
+    }
+
+    .section-collapse.is-open {
+      grid-template-rows: 1fr;
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .hub-section.section-collapse.is-open:last-of-type {
+      margin-bottom: 4px;
+    }
+
+    .section-collapse-inner {
+      overflow: hidden;
+      min-height: 0;
+    }
+
     .roadmap-section {
       padding-top: 24px;
       border-top: var(--bw-hairline) dashed var(--border-soft);
@@ -2112,8 +2148,7 @@
         scroll-behavior: auto !important;
       }
 
-      .card-reveal,
-      .search-clear {
+      .card-reveal {
         animation: none !important;
       }
 
@@ -2268,13 +2303,15 @@
               aria-label="Tìm kiếm ứng dụng học tập"
               autocomplete="off"
             >
-            <span class="search-kbd" id="search-kbd" aria-hidden="true">/</span>
+            <span class="search-kbd is-visible" id="search-kbd" aria-hidden="true">/</span>
             <button
               type="button"
               id="search-clear"
-              class="search-clear hidden"
+              class="search-clear"
               data-action="clear-search"
               aria-label="Xóa từ khóa tìm kiếm"
+              aria-hidden="true"
+              inert
             >
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
                 <path d="M18 6 6 18"/>
@@ -2307,21 +2344,25 @@
       </section>
 
       <!-- Upcoming Apps (Non-clickable) -->
-      <section id="roadmap-section" class="hub-section roadmap-section" aria-labelledby="roadmap-heading">
-        <div class="section-head">
-          <div class="section-title-group">
-            <h2 id="roadmap-heading" class="section-title">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-                <circle cx="12" cy="12" r="10"/>
-                <polyline points="12 6 12 12 16 14"/>
-              </svg>
-              <span>Sắp ra mắt</span>
-            </h2>
-            <span class="section-badge section-badge-muted" id="planned-count-badge">3 sắp ra mắt</span>
+      <section id="roadmap-section" class="hub-section section-collapse is-open" aria-labelledby="roadmap-heading" aria-hidden="false">
+        <div class="section-collapse-inner">
+          <div class="roadmap-section">
+            <div class="section-head">
+              <div class="section-title-group">
+                <h2 id="roadmap-heading" class="section-title">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                    <circle cx="12" cy="12" r="10"/>
+                    <polyline points="12 6 12 12 16 14"/>
+                  </svg>
+                  <span>Sắp ra mắt</span>
+                </h2>
+                <span class="section-badge section-badge-muted" id="planned-count-badge">3 sắp ra mắt</span>
+              </div>
+              <p class="section-hint">Các chuyên mục mới đang được chuẩn bị cho lộ trình học sắp tới</p>
+            </div>
+            <div id="planned-projects" class="roadmap-grid"></div>
           </div>
-          <p class="section-hint">Các chuyên mục mới đang được chuẩn bị cho lộ trình học sắp tới</p>
         </div>
-        <div id="planned-projects" class="roadmap-grid"></div>
       </section>
     </main>
 
@@ -3097,10 +3138,12 @@
       function syncSearchControls() {
         const hasText = state.query.length > 0;
         if (dom.searchClear) {
-          dom.searchClear.classList.toggle('hidden', !hasText);
+          dom.searchClear.classList.toggle('is-visible', hasText);
+          dom.searchClear.toggleAttribute('inert', !hasText);
+          dom.searchClear.setAttribute('aria-hidden', hasText ? 'false' : 'true');
         }
         if (dom.searchKbd) {
-          dom.searchKbd.classList.toggle('hidden', hasText);
+          dom.searchKbd.classList.toggle('is-visible', !hasText);
         }
       }
 
@@ -3316,7 +3359,9 @@
         state.lastRenderKey = renderKey;
 
         dom.activeCountBadge.textContent = `${formatNumber(filteredActive.length)} sẵn sàng`;
-        dom.plannedCountBadge.textContent = `${formatNumber(filteredPlanned.length)} sắp ra mắt`;
+        if (filteredPlanned.length > 0) {
+          dom.plannedCountBadge.textContent = `${formatNumber(filteredPlanned.length)} sắp ra mắt`;
+        }
 
         const totalMatches = filteredActive.length + filteredPlanned.length;
         dom.resultStatus.textContent = hasFilter
@@ -3348,14 +3393,18 @@
             .join('');
         }
 
-        dom.plannedProjects.textContent = '';
         if (filteredPlanned.length === 0) {
-          dom.roadmapSection.classList.add('hidden');
+          dom.roadmapSection.classList.remove('is-open');
+          dom.roadmapSection.setAttribute('inert', '');
+          dom.roadmapSection.setAttribute('aria-hidden', 'true');
         } else {
-          dom.roadmapSection.classList.remove('hidden');
+          dom.plannedProjects.textContent = '';
           dom.plannedProjects.innerHTML = filteredPlanned
             .map((project) => renderPlannedCard(project, shouldReveal))
             .join('');
+          dom.roadmapSection.classList.add('is-open');
+          dom.roadmapSection.removeAttribute('inert');
+          dom.roadmapSection.setAttribute('aria-hidden', 'false');
         }
       }
 
