@@ -193,6 +193,7 @@ EnglishGrammar/
     - Placeholder **CLS skeleton** tĩnh khi đang fetch `manifest.json` và **Sticky Bottom Bar** (`#sticky-launch-bar`) thích ứng theo từng bước wizard.
   - **Test View & Modal:** Compact Quiz Header (`.is-in-quiz`), modal thống kê **bottom-sheet 3 tab** (`topics` / `history` / `backup`, nút `confirm-reset-seen-all` chỉ hiện khi `totalSeen > 0`) có **focus trap** & phím mũi tên, touch target `>= 44px`, `input`/`select` `font-size >= 16px`, `viewport-fit=cover` + `safe-area-inset-*`.
 - **Câu chữ thân thiện người học:** Không lộ mục tiêu/phase biên soạn nội bộ hay thuật ngữ lập trình trên UI học viên; banner `file://` viết dễ hiểu cho người học.
+- **Hệ token thiết kế & tinh chỉnh thị giác (`v3.5.0`):** Chuẩn hóa `:root` (`--fs-2xs..--fs-xl`, `--r-xs..--r-pill`, `--bw-hairline: 1px` / `--bw-control: 1.5px`, `--ctrl-sm..--ctrl-lg`), khung mobile full-bleed `<= 699px`, nút `.score-actions` cao bằng nhau 1 dòng, căn thẳng cột bảng `.breakdown-table`/`.history-table`, tự ẩn thông minh `#focus-bar-bottom` khi xem `#score-panel` qua `IntersectionObserver` trên `.quiz-stage` (`<= 699px`), và cố định chiều cao chống nhảy cho `#stats-modal`.
 
 ---
 

@@ -1279,7 +1279,7 @@ function getEncouragementVi(percent, passed) {
   if (passed && percent >= 90) return 'Rất ấn tượng! Bạn nắm rất chắc các cấu trúc này.';
   if (passed) return 'Chúc mừng bạn đã vượt qua mức điểm đạt.';
   if (percent >= 60) return 'Khá tốt rồi! Ôn kỹ lại các câu sai là bật lên ngay.';
-  return 'Đừng nản nhé! Xem kỹ giải thích và mẹo phát âm & sử dụng rồi thử làm lại các câu sai.';
+  return 'Đừng nản nhé! Xem kỹ giải thích rồi làm lại các câu sai để nắm chắc hơn.';
 }
 
 function buildBreakdownTableHtml(entries, renderLabelHtml, passScore) {
@@ -1310,10 +1310,10 @@ function buildBreakdownTableHtml(entries, renderLabelHtml, passScore) {
       <table class="breakdown-table">
         <thead>
           <tr>
-            <th>Mục</th>
-            <th>Đúng</th>
-            <th>Tỉ lệ</th>
-            <th>%</th>
+            <th class="bd-col-name">Mục</th>
+            <th class="bd-col-score">Đúng</th>
+            <th class="bd-col-bar">Tỉ lệ</th>
+            <th class="bd-col-pct">%</th>
           </tr>
         </thead>
         <tbody>${rows}</tbody>
@@ -1365,7 +1365,7 @@ export function renderScorePanel(container, { grade, durationSec, passScore, cyc
             ? `<button type="button" class="btn btn-retry-wrong" data-action="retry-wrong">${icon('target', { size: 17 })}<span>Làm lại câu sai (${retryCount})</span></button>`
             : ''
         }
-        <button type="button" class="btn btn-gold" data-action="new-same-config">${icon('refresh-cw', { size: 17 })}<span>Đề mới cùng cấu hình</span></button>
+        <button type="button" class="btn btn-gold" data-action="new-same-config">${icon('refresh-cw', { size: 17 })}<span>Đề mới tương tự</span></button>
         <button type="button" class="btn btn-outline-primary" data-action="back-to-setup">${icon('sliders-horizontal', { size: 17 })}<span>Quay về tùy chỉnh</span></button>
       </div>
 
@@ -1498,11 +1498,11 @@ export function renderStatsModalBody(
               <tr>
                 <th>Thời gian</th>
                 <th>Chủ đề</th>
-                <th>Dạng</th>
-                <th>Điểm</th>
-                <th>%</th>
-                <th>Làm trong</th>
-                <th>Kết quả</th>
+                <th class="hist-col-modes">Dạng</th>
+                <th class="hist-col-score">Điểm</th>
+                <th class="hist-col-pct">%</th>
+                <th class="hist-col-dur">Làm trong</th>
+                <th class="hist-col-status">Kết quả</th>
               </tr>
             </thead>
             <tbody>
@@ -1511,11 +1511,11 @@ export function renderStatsModalBody(
                     <tr>
                       <td>${escapeHtml(formatDateTimeVi(h.date))}</td>
                       <td>${escapeHtml(formatHistTopicText(h))}</td>
-                      <td>${formatHistModesHtml(h)}</td>
-                      <td>${h.score}/${h.total}</td>
-                      <td><strong>${h.percent}%</strong></td>
-                      <td>${escapeHtml(formatDuration(h.durationSec))}</td>
-                      <td><span class="hist-badge ${h.pass ? 'is-pass' : 'is-fail'}">${h.pass ? 'Đạt' : 'Chưa đạt'}</span></td>
+                      <td class="hist-cell-modes">${formatHistModesHtml(h)}</td>
+                      <td class="hist-cell-score">${h.score}/${h.total}</td>
+                      <td class="hist-cell-pct"><strong>${h.percent}%</strong></td>
+                      <td class="hist-cell-dur">${escapeHtml(formatDuration(h.durationSec))}</td>
+                      <td class="hist-cell-status"><span class="hist-badge ${h.pass ? 'is-pass' : 'is-fail'}">${h.pass ? 'Đạt' : 'Chưa đạt'}</span></td>
                     </tr>
                   `)
                 .join('')}

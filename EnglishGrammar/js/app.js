@@ -189,6 +189,7 @@ function cacheDom() {
   dom.focusNextBtn = document.getElementById('focus-next-btn');
   dom.focusPosLabel = document.getElementById('focus-pos-label');
   dom.quizContent = document.getElementById('quiz-content');
+  dom.quizStage = dom.quizContent?.closest('.quiz-stage') || null;
   dom.submitWrap = document.getElementById('submit-wrap');
   dom.submitBtn = document.getElementById('submit-quiz-btn');
   dom.submitLabel = document.getElementById('submit-quiz-label');
@@ -1698,6 +1699,9 @@ function initScrollFades() {
     );
   });
   window.addEventListener('resize', updateAllScrollFades, { passive: true });
+  if (document.fonts && typeof document.fonts.ready?.then === 'function') {
+    document.fonts.ready.then(() => updateAllScrollFades());
+  }
   updateAllScrollFades();
 }
 
@@ -2771,6 +2775,7 @@ async function startQuizWithConfig(customConfig = null, customItems = null) {
   }
 
   stopTimer();
+  teardownFocusPagerObserver();
   closeModal(dom.pauseOverlay, { restoreFocus: false, immediate: true });
   state.allowUnload = false;
   state.view = 'test';
@@ -2880,6 +2885,90 @@ function updateHudNumbersOnly(changedQid = null) {
   }
 }
 
+let focusPagerObserver = null;
+let focusStageInView = false;
+let focusPagerMql = null;
+
+function isMobileFocusPagerViewport() {
+  try {
+    return Boolean(window.matchMedia && window.matchMedia('(max-width: 699px)').matches);
+  } catch {
+    return false;
+  }
+}
+
+function applyFocusPagerScoreHidden(shouldHide) {
+  if (!dom.focusBarBottom) return;
+  const hidden = Boolean(shouldHide && isMobileFocusPagerViewport());
+  dom.focusBarBottom.classList.toggle('is-score-hidden', hidden);
+  dom.focusBarBottom.inert = hidden;
+  if (hidden) {
+    dom.focusBarBottom.setAttribute('aria-hidden', 'true');
+  } else {
+    dom.focusBarBottom.removeAttribute('aria-hidden');
+  }
+}
+
+function ensureFocusPagerMediaListener() {
+  if (focusPagerMql || !window.matchMedia) return;
+  focusPagerMql = window.matchMedia('(max-width: 699px)');
+  const onChange = () => {
+    if (!focusPagerObserver) return;
+    applyFocusPagerScoreHidden(!focusStageInView);
+  };
+  if (typeof focusPagerMql.addEventListener === 'function') {
+    focusPagerMql.addEventListener('change', onChange);
+  } else if (typeof focusPagerMql.addListener === 'function') {
+    focusPagerMql.addListener(onChange);
+  }
+}
+
+function teardownFocusPagerObserver() {
+  if (focusPagerObserver) {
+    focusPagerObserver.disconnect();
+    focusPagerObserver = null;
+  }
+  focusStageInView = false;
+  if (dom.focusBarBottom) {
+    dom.focusBarBottom.classList.remove('is-score-hidden');
+    dom.focusBarBottom.inert = false;
+    dom.focusBarBottom.removeAttribute('aria-hidden');
+  }
+}
+
+function syncFocusPagerObserver(showFocusUi) {
+  const shouldObserve = Boolean(
+    state.view === 'test' &&
+      state.isGraded &&
+      showFocusUi &&
+      dom.quizStage &&
+      dom.focusBarBottom
+  );
+  if (!shouldObserve) {
+    teardownFocusPagerObserver();
+    return;
+  }
+
+  ensureFocusPagerMediaListener();
+  const rect = dom.quizStage.getBoundingClientRect();
+  const vh = window.innerHeight || document.documentElement.clientHeight || 0;
+  focusStageInView = rect.height > 0 && rect.top < vh - 80 && rect.bottom > 40;
+  applyFocusPagerScoreHidden(!focusStageInView);
+
+  if (!focusPagerObserver && typeof window.IntersectionObserver === 'function') {
+    focusPagerObserver = new window.IntersectionObserver(
+      (entries) => {
+        const entry = entries[entries.length - 1];
+        if (!entry) return;
+        focusStageInView = Boolean(entry.isIntersecting);
+        applyFocusPagerScoreHidden(!focusStageInView);
+      },
+      { root: null, rootMargin: '0px 0px -80px 0px', threshold: 0 }
+    );
+    focusPagerObserver.observe(dom.quizStage);
+  }
+}
+
 function updateHudProgress() {
   const items = state.quiz?.items || [];
   const total = items.length;
@@ -2905,6 +2994,8 @@ function updateHudProgress() {
     dom.focusPrevBtn.disabled = state.focusIndex <= 0;
     dom.focusNextBtn.disabled = state.focusIndex >= total - 1;
   }
+
+  syncFocusPagerObserver(showFocusUi);
 }
 
 function renderTestWorkspace() {
@@ -3187,6 +3278,7 @@ function finalizeQuiz() {
 
 function returnToSetup() {
   stopTimer();
+  teardownFocusPagerObserver();
   state.isPaused = false;
   state.activeMs = 0;
   state.lastResumeMs = null;
