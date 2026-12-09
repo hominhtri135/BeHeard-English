@@ -2420,12 +2420,22 @@
         }
       }
 
-      function applyTheme(theme) {
+      function syncThemeColorMeta(theme) {
+        const resolved = theme === 'dark' ? 'dark' : 'light';
+        if (dom.themeMeta) {
+          const target = THEME_COLORS[resolved];
+          if (dom.themeMeta.getAttribute('content') !== target) {
+            dom.themeMeta.setAttribute('content', target);
+          }
+        }
+      }
+
+      function applyTheme(theme, options = {}) {
         const next = theme === 'dark' ? 'dark' : 'light';
         state.theme = next;
         document.documentElement.setAttribute('data-theme', next);
-        if (dom.themeMeta) {
-          dom.themeMeta.setAttribute('content', THEME_COLORS[next]);
+        if (!(options && options.deferMeta === true)) {
+          syncThemeColorMeta(next);
         }
         if (dom.themeToggle) {
           const isDark = next === 'dark';
@@ -2493,11 +2503,16 @@
           window.clearTimeout(vtThemeTimer);
           vtThemeTimer = null;
         }
-        document.documentElement.classList.add('is-vt-theme');
+        const rootClass = document.documentElement.classList;
+        if (!rootClass.contains('is-vt-theme')) {
+          rootClass.add('is-vt-theme');
+        }
         vtThemeTimer = window.setTimeout(() => {
           if (themeTransitionSeq === seq) {
+            cancelThemeTransitionAnim();
             document.documentElement.classList.remove('is-vt-theme');
             vtThemeTimer = null;
+            syncThemeColorMeta(state.theme);
             flushPendingThemeSave();
           }
         }, safetyMs);
@@ -2536,13 +2551,34 @@
       }
 
       function cancelThemeTransitionAnim() {
-        if (!themeTransitionAnim) return;
-        try {
-          themeTransitionAnim.cancel();
-        } catch (_cancelErr) {
-          // Ignore errors when cancelling finished or detached animations
+        if (themeTransitionAnim) {
+          try {
+            themeTransitionAnim.cancel();
+          } catch (_cancelErr) {
+            // Ignore errors when cancelling finished or detached animations
+          }
+          themeTransitionAnim = null;
         }
-        themeTransitionAnim = null;
+        try {
+          const rootEl = document.documentElement;
+          const anims =
+            typeof document.getAnimations === 'function'
+              ? document.getAnimations()
+              : rootEl && typeof rootEl.getAnimations === 'function'
+                ? rootEl.getAnimations({ subtree: true })
+                : [];
+          for (const anim of anims) {
+            if (anim && anim.effect && anim.effect.pseudoElement === '::view-transition-new(root)') {
+              try {
+                anim.cancel();
+              } catch (_sweepErr) {
+                // Ignore errors when cancelling finished or detached animations
+              }
+            }
+          }
+        } catch (_listErr) {
+          // Ignore unsupported or restricted getAnimations APIs
+        }
       }
 
       function applyThemeWithGpuFade(prevTheme, next, transitionSeq) {
@@ -2679,7 +2715,7 @@
               applied = true;
               if (themeTransitionSeq === transitionSeq) {
                 pendingTheme = null;
-                applyTheme(next);
+                applyTheme(next, { deferMeta: true });
               }
             });
             if (vt && vt.ready && typeof vt.ready.then === 'function') {
@@ -2738,19 +2774,11 @@
                       {
                         duration,
                         easing: 'cubic-bezier(0.37, 0, 0.63, 1)',
-                        fill: 'both',
+                        fill: 'backwards',
                         pseudoElement: '::view-transition-new(root)'
                       }
                     );
                     themeTransitionAnim = anim;
-                    const clearAnim = () => {
-                      if (themeTransitionAnim === anim) {
-                        themeTransitionAnim = null;
-                      }
-                    };
-                    if (anim && anim.finished && typeof anim.finished.then === 'function') {
-                      anim.finished.then(clearAnim, clearAnim);
-                    }
                   } catch (_animErr) {
                     // Pseudo-element WAAPI unavailable; theme switch already applied
                   }
@@ -2764,7 +2792,9 @@
                   if (themeTransitionSeq === transitionSeq) {
                     pendingTheme = null;
                     if (!applied) applyTheme(next);
+                    cancelThemeTransitionAnim();
                     endVtThemeFreeze(transitionSeq);
+                    syncThemeColorMeta(state.theme);
                     flushPendingThemeSave();
                   }
                 }
@@ -2774,13 +2804,15 @@
               const onFinished = () => {
                 if (themeTransitionSeq === transitionSeq) {
                   pendingTheme = null;
-                  themeTransitionAnim = null;
+                  cancelThemeTransitionAnim();
                   endVtThemeFreeze(transitionSeq);
+                  syncThemeColorMeta(state.theme);
                   flushPendingThemeSave();
                 }
               };
               vt.finished.then(onFinished, onFinished);
             } else {
+              syncThemeColorMeta(state.theme);
               scheduleThemeSave(next, transitionSeq);
             }
             return;
@@ -2791,6 +2823,7 @@
             cancelThemeTransitionAnim();
             endVtThemeFreeze(transitionSeq);
             if (applied) {
+              syncThemeColorMeta(state.theme);
               scheduleThemeSave(next, transitionSeq);
               return;
             }
