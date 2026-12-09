@@ -900,6 +900,7 @@ function openConfirmModal({ title, message, okLabel = 'Xác nhận', danger = fa
   dom.confirmMessage.textContent = message;
   dom.confirmOkBtn.textContent = okLabel;
   dom.confirmOkBtn.classList.toggle('is-danger', Boolean(danger));
+  dom.confirmModal.classList.toggle('is-danger', Boolean(danger));
   state.confirmCallback = onConfirm;
   openModal(dom.confirmModal, dom.confirmOkBtn);
 }

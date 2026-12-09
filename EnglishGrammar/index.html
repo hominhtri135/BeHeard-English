@@ -79,7 +79,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./css/style.css?v=3.4.4">
+  <link rel="stylesheet" href="./css/style.css?v=3.4.6">
 </head>
 <body>
   <a href="#app-main" class="skip-link">Bỏ qua tới nội dung chính</a>
@@ -950,15 +950,21 @@
   <!-- ==================== STATS & HISTORY MODAL ==================== -->
   <div id="stats-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="stats-modal-title">
     <div class="modal-card modal-lg">
-      <div class="sheet-handle" aria-hidden="true"></div>
       <div class="modal-header">
-        <h3 id="stats-modal-title">
-          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
-          <span>Thống kê &amp; Lịch sử học tập</span>
-        </h3>
-        <button type="button" class="modal-close" data-action="close-stats" aria-label="Đóng">
-          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-        </button>
+        <div class="sheet-handle" aria-hidden="true"></div>
+        <div class="modal-header-row">
+          <div class="modal-title-group">
+            <span class="modal-title-icon" aria-hidden="true">
+              <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
+            </span>
+            <h3 id="stats-modal-title">Thống kê &amp; Lịch sử học tập</h3>
+          </div>
+          <button type="button" class="modal-close" data-action="close-stats" aria-label="Đóng">
+            <span class="modal-close-circle" aria-hidden="true">
+              <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+            </span>
+          </button>
+        </div>
       </div>
       <div id="stats-modal-body" class="modal-body"></div>
     </div>
@@ -967,12 +973,21 @@
   <!-- ==================== CONFIRMATION MODAL ==================== -->
   <div id="confirm-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
     <div class="modal-card modal-sm">
-      <div class="sheet-handle" aria-hidden="true"></div>
       <div class="modal-header">
-        <h3 id="confirm-title">Xác nhận</h3>
-        <button type="button" class="modal-close" data-action="close-confirm" aria-label="Đóng">
-          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-        </button>
+        <div class="sheet-handle" aria-hidden="true"></div>
+        <div class="modal-header-row">
+          <div class="modal-title-group">
+            <span class="modal-title-icon" aria-hidden="true">
+              <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg>
+            </span>
+            <h3 id="confirm-title">Xác nhận</h3>
+          </div>
+          <button type="button" class="modal-close" data-action="close-confirm" aria-label="Đóng">
+            <span class="modal-close-circle" aria-hidden="true">
+              <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+            </span>
+          </button>
+        </div>
       </div>
       <div class="modal-body">
         <p id="confirm-message" class="confirm-message"></p>
@@ -987,15 +1002,21 @@
   <!-- ==================== INSTALL APP MODAL ==================== -->
   <div id="install-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="install-modal-title" inert>
     <div class="modal-card modal-sm install-modal-card">
-      <div class="sheet-handle" aria-hidden="true"></div>
       <div class="modal-header">
-        <h3 id="install-modal-title">
-          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>
-          <span>Cài đặt ứng dụng</span>
-        </h3>
-        <button type="button" class="modal-close" data-action="close-install" aria-label="Đóng">
-          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-        </button>
+        <div class="sheet-handle" aria-hidden="true"></div>
+        <div class="modal-header-row">
+          <div class="modal-title-group">
+            <span class="modal-title-icon" aria-hidden="true">
+              <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>
+            </span>
+            <h3 id="install-modal-title">Cài đặt ứng dụng</h3>
+          </div>
+          <button type="button" class="modal-close" data-action="close-install" aria-label="Đóng">
+            <span class="modal-close-circle" aria-hidden="true">
+              <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+            </span>
+          </button>
+        </div>
       </div>
       <div class="modal-body install-modal-body">
         <div class="install-app-card">
@@ -1039,6 +1060,6 @@
   <!-- Toast Container -->
   <div id="toast-container" class="toast-container" aria-live="polite"></div>
 
-  <script type="module" src="./js/app.js?v=3.4.4"></script>
+  <script type="module" src="./js/app.js?v=3.4.6"></script>
 </body>
 </html>
