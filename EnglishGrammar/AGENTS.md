@@ -1,6 +1,6 @@
-# AGENTS.md — Be Heard | Grammar Master (`v3.4.0`)
+# AGENTS.md — Be Heard | Grammar Master (`v3.6.1`)
 
-> **Phạm vi:** Ứng dụng web tĩnh độc lập **Grammar Master (`v3.4.0`)** — luyện ngữ pháp tiếng Anh Mỹ giao tiếp (`A1–B1`), **20 chủ đề (đủ 12 thì chuẩn + 8 trọng tâm) × 4 dạng bài** (`mc`, `order`, `fill`, `error`) × **500 câu** = **40.000 câu (100%)** (`280 curated + 39.720 authored`, `14.907 altAnswers`, ~`38M`).
+> **Phạm vi:** Ứng dụng web tĩnh độc lập **Grammar Master (`v3.6.1`)** — luyện ngữ pháp tiếng Anh Mỹ giao tiếp (`A1–B1`), **20 chủ đề (đủ 12 thì chuẩn + 8 trọng tâm) × 4 dạng bài** (`mc`, `order`, `fill`, `error`) × **500 câu** = **40.000 câu (100%)** (`280 curated + 39.720 authored`, `14.907 altAnswers`, ~`38M`).
 > **Nguyên tắc:** Đây là trung tâm định tuyến gọn — luôn mở đúng tài liệu bên dưới trước khi sửa code hoặc dữ liệu.
 
 ## Bảng Định Tuyến Đọc Tài Liệu

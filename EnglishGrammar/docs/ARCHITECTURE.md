@@ -1,6 +1,6 @@
-# Kiến Trúc & Hợp Đồng Kỹ Thuật — Grammar Master (`v3.4.0`)
+# Kiến Trúc & Hợp Đồng Kỹ Thuật — Grammar Master (`v3.6.1`)
 
-Ứng dụng web tĩnh **Be Heard | Grammar Master** (Schema dữ liệu v2, phát hành **`v3.4.0`**, **40.000 câu — 100% hoàn thiện**) là dự án tự khép kín dùng HTML5 + CSS3 + ES Modules thuần, inline Lucide SVG, header độc lập 2 nút gọn, hệ thống preset thông minh `userBase`, chuyển động 60fps (`0` `transition: all`), Light/Dark mode lan tròn `startViewTransition()`, logo đầy đủ `./assets/logo.svg` tách biệt bộ favicon tab trình duyệt thuần vector PA 3, lazy-load JSON và URL canonical `https://beheard-english.github.io/EnglishGrammar/`.
+Ứng dụng web tĩnh **Be Heard | Grammar Master** (Schema dữ liệu v2, phát hành **`v3.6.1`**, **40.000 câu — 100% hoàn thiện**) là dự án tự khép kín dùng HTML5 + CSS3 + ES Modules thuần, inline Lucide SVG, header độc lập 2 nút gọn, hệ thống preset thông minh `userBase`, chuyển động 60fps (`0` `transition: all`), Light/Dark mode lan tròn `startViewTransition()`, logo đầy đủ `./assets/logo.svg` tách biệt bộ favicon tab trình duyệt thuần vector `BH` monogram, lazy-load JSON và URL canonical `https://beheard-english.github.io/EnglishGrammar/`.
 
 > Xem thêm quy chuẩn phát triển tổng thể tại [`DEVELOPMENT.md`](./DEVELOPMENT.md).
 
@@ -67,7 +67,7 @@ EnglishGrammar/
 ├── scripts/
 │   ├── validate_db.py          # Kiểm định Schema v2 (inlined, thuần Python) & tỷ lệ (read-only)
 │   ├── build_manifest.py       # Sinh lại data/manifest.json
-│   └── test_engine.mjs         # 30 Node.js unit & full-bank integrity tests
+│   └── test_engine.mjs         # 32 Node.js unit & full-bank integrity tests
 └── docs/
     ├── DEVELOPMENT.md          # Chuẩn phát triển, UI/UX, motion 60fps, bảo mật, Git & Pages
     ├── ARCHITECTURE.md         # File này

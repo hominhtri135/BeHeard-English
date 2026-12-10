@@ -1,8 +1,8 @@
-# Be Heard | Grammar Master (`v3.4.0`)
+# Be Heard | Grammar Master (`v3.6.1`)
 
 Ứng dụng web tĩnh độc lập giúp người học Việt Nam luyện tập và củng cố **ngữ pháp tiếng Anh** (chuẩn Anh–Mỹ giao tiếp, trình độ **A1–B1**). Dự án tự khép kín 100% (HTML5 + CSS3 + ES Modules thuần, kèm `.nojekyll` và `.gitignore`), tải lười (lazy-load) từng gói JSON theo chủ đề/dạng bài và triển khai trực tiếp lên **GitHub Pages** (`https://beheard-english.github.io/EnglishGrammar/`).
 
-## Tính năng nổi bật (`v3.4.0`)
+## Tính năng nổi bật (`v3.6.1`)
 
 - **Ngân hàng 40.000 câu biên soạn thủ công (100% hoàn thiện):** **20 chủ đề** (đủ **12 thì tiếng Anh chuẩn** + 8 chủ đề ngữ pháp trọng tâm) × **4 dạng bài** × **500 câu** (`280 curated + 39.720 authored + 0 generated`, **`14.907` `altAnswers`**, ~`38M`).
 - **4 dạng bài tập tương tác:**
@@ -10,13 +10,14 @@
   - **Sắp xếp câu (`order`)** — chạm từ tạo câu, hỗ trợ Hoàn tác / Xóa hết và `10.651` đáp án tương đương (`altAnswers`).
   - **Điền từ (`fill`)** — tự động chấp nhận dạng viết tắt (`doesn't` = `does not`, `won't` = `will not`, `can't` = `cannot`), biến thể chính tả Anh–Mỹ (`traveled`/`travelled`, `gotten`/`got`, `canceled`/`cancelled`...) cùng `4.256` `altAnswers`, đồng thời bảo vệ sở hữu cách (`Tom's`, `parents'`).
   - **Tìm lỗi sai (`error`)** — giữ cố định thứ tự `[A:] → [D:]` trong câu, chạm trực tiếp vào cụm gạch chân hoặc nút A/B/C/D bên dưới; hiện sửa lỗi chi tiết + câu hoàn chỉnh.
-- **Thiết lập đề thông minh & gọn gàng (`v3.4.0`):**
+- **Thiết lập đề thông minh & gọn gàng (`v3.6.1`):**
   - **Header 2 nút tối giản:** `Thống kê` và nút đổi giao diện Sáng/Tối chỉ biểu tượng; bộ đếm câu sai (`#preset-mistake-count`) hiển thị trực tiếp trên chip **`Ôn câu từng sai`** (vẫn có nút **`Ôn ngay`** bên trong modal Thống kê kèm cảnh báo thoát nếu đang làm bài).
   - **5 preset thông minh với `userBase` snapshot:** `Luyện nhanh`, `Tiêu chuẩn`, `Tổng ôn`, `Thi thử`, `Ôn câu từng sai` — lưu lại cấu hình tay của bạn (`userBase`) và khôi phục trọn vẹn khi tắt preset, không làm rò rỉ chủ đề, dạng bài, bộ lọc hay trợ giúp giữa các preset.
   - **Bố cục lai tự động (`Từng bước` `<= 600px` / `Đầy đủ` `> 600px`):**
     - *Bước 1 (Chủ đề):* Chọn không giới hạn `1..20` chủ đề, thẻ tối giản `2` cột mobile / `3` cột desktop, lọc CEFR (`A1` / `A2` / `B1`).
-    - *Bước 2 (Bài tập):* Lưới dạng bài `2×2`, chọn **Độ khó (A1/A2/B1)** ngay tại Bước 2 (luôn giữ ít nhất 1 mức), bộ tăng/giảm số câu `[−][số][+]` (`±5`), chế độ hiển thị & chấm điểm.
-    - *Bước 3 (Nâng cao):* **Hình thức câu** (tất cả / câu đơn / hội thoại A–B), **10 ngữ cảnh giao tiếp**, chiến lược chọn câu, **Trật tự câu & đáp án** (gồm sắp xếp theo độ khó), đồng hồ & trợ giúp học tập.
+    - *Bước 2 (Bài tập):* Lưới dạng bài `2×2`, 3 thẻ chọn **Độ khó CEFR (A1 / A2 / B1)** không checkbox (`.diff-card`, luôn giữ ít nhất 1 mức), bộ tăng/giảm số câu `[−][số][+]` (`±5`), chế độ hiển thị & chấm điểm.
+    - *Bước 3 (Nâng cao):* Công tắc **`Kho câu hỏi mở rộng`** (mặc định bật dùng đủ `40.000` câu; tắt để chỉ dùng bộ câu hỏi nền tảng gốc `curated` + `manual` và tự động xám/khóa các chủ đề & thể loại chưa có câu hỏi), **Hình thức câu** (tất cả / câu đơn / hội thoại A–B), **10 ngữ cảnh giao tiếp**, chiến lược chọn câu, **Trật tự câu & đáp án** (gồm sắp xếp theo độ khó), đồng hồ & trợ giúp học tập.
+  - **Tổng kết kết quả trực quan & thanh cuộn đồng bộ Sáng/Tối:** Bảng kết quả sau khi nộp bài gồm dải KPI 4 ô, cụm nút hành động cân đối (`Làm lại câu sai` / `Đề mới tương tự` / `Tùy chỉnh lại`) và thẻ phân tích chi tiết theo từng chủ đề/thể loại kèm vạch mốc chuẩn đạt.
   - **Nút `Đặt lại câu đã luyện` ẩn/hiện theo ngữ cảnh:** Tự động thu gọn mượt khi chưa có câu đã làm, chưa chọn chủ đề hoặc đang lọc riêng câu từng sai.
 - **Ưu tiên câu mới chưa làm (`unseen_first`):** Tự xoay vòng các câu cũ nhất (LRU) khi đã phủ hết ngân hàng, không trùng lặp trong cùng chu kỳ.
 - **Trải nghiệm mượt mà 60fps:**
@@ -61,7 +62,7 @@ EnglishGrammar/
 ├── scripts/
 │   ├── validate_db.py          # Kiểm định kỹ thuật & Schema v2 (thuần Python, read-only)
 │   ├── build_manifest.py       # Tạo lại data/manifest.json sau khi thêm/sửa câu hỏi
-│   └── test_engine.mjs         # 30 Node.js unit & full-bank integrity tests
+│   └── test_engine.mjs         # 32 Node.js unit & full-bank integrity tests
 └── docs/
     ├── DEVELOPMENT.md          # Chuẩn phát triển, UI/UX, chuyển động 60fps, bảo mật, Git & Pages
     ├── ARCHITECTURE.md         # Kiến trúc & hợp đồng 7 module JS
@@ -133,7 +134,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 scripts/validate_db.py --all --strict --min-co
 # 2. Sinh lại data/manifest.json (cập nhật version, tổng số câu & updatedAt cho cache-busting ?v=...)
 PYTHONDONTWRITEBYTECODE=1 python3 scripts/build_manifest.py --require-all
 
-# 3. Chạy 30 bài test Node.js + tự chấm 100% kho câu hỏi & toàn bộ altAnswers
+# 3. Chạy 32 bài test Node.js + tự chấm 100% kho câu hỏi & toàn bộ altAnswers
 node scripts/test_engine.mjs
 ```
 
